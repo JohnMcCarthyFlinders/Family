@@ -808,10 +808,11 @@ function bioHtml(id, {short=false}={}){
   let h = "";
   if (r){
     const paras = r.bio.split(/\n\s*\n/);
+    const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
     const para = t => { const ls = t.trim().split("\n"); const items = ls.filter(l=>/^- /.test(l));
-      if (!items.length) return `<p>${esc(t)}</p>`;
+      if (!items.length) return `<p>${fmt(t)}</p>`;
       const lead = ls.filter(l=>!/^- /.test(l)).join(" ");
-      return `${lead?`<p>${esc(lead)}</p>`:""}<ul class="bl">${items.map(l=>`<li>${esc(l.slice(2))}</li>`).join("")}</ul>`; };
+      return `${lead?`<p>${fmt(lead)}</p>`:""}<ul class="bl">${items.map(l=>`<li>${fmt(l.slice(2))}</li>`).join("")}</ul>`; };
     h += (short ? paras.slice(0,2) : paras).map(para).join("");
     if (short && paras.length > 2) h += `<p><a href="#/person/${id}">Read the full biography →</a></p>`;
   } else h += autoBio(id);
