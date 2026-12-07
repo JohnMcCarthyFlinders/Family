@@ -157,7 +157,9 @@
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000918173"
    }
   ],
-  "checks": [],
+  "checks": [
+   "James and Maggie's first-cousin relationship depends on their fathers, Moses and Ralph, being brothers. That is very probable, since both lived with or near Rose and both named their children the same way, but no record names Moses's father."
+  ],
   "refs": [
    {
     "label": "Fiddown, Piltown and Clonmore parish register extracts for Kennington baptisms, marriages and burials, transcribed by a family historian (family copy)"
@@ -190,14 +192,14 @@
   ]
  },
  "I262553184620": {
-  "bio": "Moses Kennington was a Church of Ireland farmer at Ballyglassoon, Fiddown, Co. Kilkenny, the elder son of Moses Kennington the Piltown shoemaker. He was born about 1827–32. He married Jane Gamble of Cullenagh, Kilmeaden, Co. Waterford, on 1 October 1862.\n\nThey had at least seven children, and the Clonmore burial register shows how many of them died young: Katy at 16 in 1883, Moses at 19 in 1885, Rosanna at 24 in 1888, Mary Jane at two in 1880, and probably Richard at 12 in 1881. All were buried at Graigavine. Jane herself died in February 1884. Only James (born 1873) and Sarah (born 1875) are known to have lived to marry; Sarah married Robert James Cumming, a farmer of Annestown, Tramore, in Piltown Church in August 1897.\n\nIn 1901 Moses, then 72 and a widower, was still farming at Ballyglassoon with his son James and two farm servants. He was buried on 12 March 1906, aged 79. When James married that July, the register described his father as deceased.\n\nAround 1850 there were three men called Moses Kennington holding land at Ballyglassoon. Griffith's Valuation tells them apart by their fathers' names, as Irish valuers often did: plain \"Moses Kennington\" (about 8 acres), \"Moses Kennington (Henry)\" (18 acres) and \"Moses Kennington (Ralph)\" (also about 18 acres). John Kennington the blacksmith held a smaller plot beside them, and one of the Moses entries also rented a field at Tinnakilly. Moses was then about twenty and probably not yet a landholder in his own right. When he married Jane Gamble on 1 October 1862, at Kilmeaden, Co. Waterford, the civil register indexed him as \"Moses Kensington\", aged 30. The register entry also names his father, so it is the record that would prove whose son he was.",
+  "bio": "Moses Kennington was a Church of Ireland farmer at Ballyglassoon, Fiddown, Co. Kilkenny, the elder son of Moses Kennington the Piltown shoemaker. He was born about 1827–32. He married Jane Gamble of Cullenagh, Kilmeaden, Co. Waterford, on 1 October 1862.\n\nThey had at least seven children, and the Clonmore burial register shows how many of them died young: Katy at 16 in 1883, Moses at 19 in 1885, Rosanna at 24 in 1888, Mary Jane at two in 1880, and probably Richard at 12 in 1881. All were buried at Graigavine. Jane herself died in February 1884. Only James (born 1873) and Sarah (born 1875) are known to have lived to marry; Sarah married Robert James Cumming, a farmer of Annestown, Tramore, in Piltown Church in August 1897.\n\nIn 1901 Moses, then 72 and a widower, was still farming at Ballyglassoon with his son James and two farm servants. He was buried on 12 March 1906, aged 79. When James married that July, the register described his father as deceased.\n\nAround 1850 there were three men called Moses Kennington holding land at Ballyglassoon. Griffith's Valuation tells them apart by their fathers' names, as Irish valuers often did: plain \"Moses Kennington\" (about 8 acres), \"Moses Kennington (Henry)\" (18 acres) and \"Moses Kennington (Ralph)\" (also about 18 acres). John Kennington the blacksmith held a smaller plot beside them, and one of the Moses entries also rented a field at Tinnakilly. Moses was then about twenty and probably not yet a landholder in his own right. He married Jane Gamble by licence in Kilmeaden parish church, Co. Waterford, on 1 October 1862. The civil register calls him \"Moses Kensington\", 30, a bachelor and farmer living at Bessborough, beside Piltown. Jane was 17, of Cullinagh, the daughter of Richard Gamble, a farmer. The clerk left the groom's father's name blank and wrote only his occupation, \"Farmer\".\n\nTwo details tie Moses of Ballyglassoon to Rose and so to Ralph of Corloughan. First, in 1862 Moses was living at Bessborough, where Rose had died four years earlier. Second, the two men named their children the same way. Irish families commonly named the first daughter after the father's mother and the first son after the father's father, and both men's first daughter was a Rosanna (born 1862 and 1864) and both had a son Moses (1863 and 1866). Both families also used Richard, Sarah, James and Mary. That is what you would expect of two brothers who were both sons of Moses and Rose.",
   "records": [
    {
     "label": "1901 census return, Ballyglassoon (Form A)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000918173"
    },
    {
-    "label": "Civil marriage: Moses Kennington (\"Kensington\") and Jane Gamble, Kilmeaden, 1 Oct 1862",
+    "label": "Civil marriage register: Moses Kensington and Jane Gamble, Kilmeaden church, 1 Oct 1862 (Waterford district)",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cima-3314790"
    },
    {
@@ -207,7 +209,7 @@
   ],
   "checks": [
    "The tree had his death as 12 September 1906. The burial register (12 March 1906) and James's July 1906 marriage entry both show he was dead by the spring.",
-   "The tree makes him a brother of Ralph of Corloughan (both sons of Moses the shoemaker), which is why James and Maggie are called first cousins. The family historian thought the same, but no record seen so far names Moses's father. The 1862 marriage register will."
+   "No record yet names his father, because the 1862 register leaves the name blank. That he was Ralph of Corloughan's brother, and so that James and Maggie were first cousins, rests on the family historian's research, the Bessborough link and the matching names. It is very probably right but not proved. His baptism in the Fiddown register (about 1830) would settle it."
   ],
   "refs": [
    {
@@ -637,14 +639,14 @@
   "refs": []
  },
  "I262553185312": {
-  "bio": "Moses Kennington was a shoemaker at Piltown, Co. Kilkenny. He is named as \"Moses Kennington, Shoemaker\" when his daughter Mary married John Newman in Fiddown Church in March 1854 and again when his son Ralph married Margaret Lyndon there in March 1860.\n\nAround 1850 there were three men called Moses Kennington holding land at Ballyglassoon. Griffith's Valuation tells them apart by their fathers' names, as Irish valuers often did: plain \"Moses Kennington\" (about 8 acres), \"Moses Kennington (Henry)\" (18 acres) and \"Moses Kennington (Ralph)\" (also about 18 acres). John Kennington the blacksmith held a smaller plot beside them, and one of the Moses entries also rented a field at Tinnakilly. This Moses is most likely the plain \"Moses\", the senior holder, who needed no father's name to distinguish him. \"Moses (Henry)\" was Henry the shoemaker's son, who married Mary Egan in 1847 and went to Massachusetts. \"Moses (Ralph)\" was a son of a Ralph Kennington of the older generation.\n\nThe tree gives Moses a wife, Rose, who died on 29 November 1858, aged 58, at Bessborough, and was buried at Rathkieran. It also gives him three children: Moses (born about 1830), who farmed at Ballyglassoon, Mary (about 1833) and Ralph (about 1837), who farmed at Corloughan. In 1906 Moses's grandson James married Ralph's daughter Maggie.\n\nWhen he died is not yet known. The tree used to give him a death date that belongs to another Moses Kennington, a farmer of Ballyglassoon who died on 6 October 1894 aged 82 and was buried at Graigavine two days later. Fifteen years later, in November 1909, administration of that man's small estate (£96 15s) was granted to \"Ralph Kennington, Farmer\". Ralph of Corloughan had died in 1905, so this was the other Ralph, a bachelor farmer of Ballyglassoon born about 1839 who died in 1917 aged 77. He was probably the 1894 Moses's son. Two cousins called Ralph, born within a couple of years of each other to fathers both called Moses, is just what the Griffith's entries would lead us to expect.",
+  "bio": "Moses Kennington was a shoemaker at Piltown, Co. Kilkenny. He is named as \"Moses Kennington, Shoemaker\" when his daughter Mary married John Newman in Fiddown Church in March 1854 and again when his son Ralph married Margaret Lyndon there in March 1860.\n\nAround 1850 there were three men called Moses Kennington holding land at Ballyglassoon. Griffith's Valuation tells them apart by their fathers' names, as Irish valuers often did: plain \"Moses Kennington\" (about 8 acres), \"Moses Kennington (Henry)\" (18 acres) and \"Moses Kennington (Ralph)\" (also about 18 acres). John Kennington the blacksmith held a smaller plot beside them, and one of the Moses entries also rented a field at Tinnakilly. This Moses is most likely the plain \"Moses\", the senior holder, who needed no father's name to distinguish him. \"Moses (Henry)\" was Henry the shoemaker's son, who married Mary Egan in 1847 and went to Massachusetts. \"Moses (Ralph)\" was a son of a Ralph Kennington of the older generation.\n\nThe tree gives Moses a wife, Rose, who died on 29 November 1858, aged 58, at Bessborough, and was buried at Rathkieran. It also gives him three children: Moses (born about 1830), who farmed at Ballyglassoon, Mary (about 1833) and Ralph (about 1837), who farmed at Corloughan. In 1906 Moses's grandson James married Ralph's daughter Maggie.\n\nWhen he died is not yet known. The tree used to give him a death date that belongs to another Moses Kennington, a farmer of Ballyglassoon who died on 6 October 1894 aged 82 and was buried at Graigavine two days later. Fifteen years later, in November 1909, administration of that man's small estate (£96 15s) was granted to \"Ralph Kennington, Farmer\". Ralph of Corloughan had died in 1905, so this was the other Ralph, a bachelor farmer of Ballyglassoon born about 1839 who died in 1917 aged 77. It was Ralph Kennington who registered the 1894 death, so this Ralph was almost certainly that Moses's son. Two cousins called Ralph, born within a couple of years of each other to fathers both called Moses, is just what the Griffith's entries would lead us to expect.",
   "records": [
    {
     "label": "Griffith's Valuation, Fiddown parish, Co. Kilkenny (printed 1850): Ballyglassoon and Tinnakilly",
     "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Kennington&firstname=&baronyname=&countyname=KILKENNY&unionname=&parishname="
    },
    {
-    "label": "Civil death index: Moses Kennington, 6 Oct 1894, Carrick-on-Suir district, aged 82",
+    "label": "Civil death register: Moses Kennington, 6 Oct 1894, aged 82, informant Ralph Kennington (Carrick-on-Suir district)",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4003396"
    },
    {
@@ -654,9 +656,9 @@
   ],
   "checks": [
    "This early line rests partly on other members' trees. Details confirmed by a printed register, a clergy list or a professional researcher's report are named in the text; treat everything else as a working reconstruction.",
-   "Still to prove: that Moses of Ballyglassoon (married Jane Gamble, 1862) was a son of this Moses the shoemaker. That link makes James and Maggie first cousins. The 1862 civil marriage register names the groom's father and his occupation, so it would settle the question.",
-   "The 1894 death register should name who reported the death. If it was Ralph Kennington of Ballyglassoon, that would confirm he was the son.",
-   "His parents, Moses Kennington and Mary Brownrigg, rest on other members' trees. A birth about 1787 fits them and fits his wife Rose (born about 1800), but no record of it has been found."
+   "His parents, Moses Kennington and Mary Brownrigg, rest on other members' trees. A birth about 1787 fits them and fits his wife Rose (born about 1800), but no record of it has been found.",
+   "Moses of Ballyglassoon's link to this Moses is circumstantial: the 1862 marriage register leaves his father's name blank, giving only \"Farmer\". But he lived at Bessborough, where Rose died, and he and Ralph named their first daughters Rosanna and sons Moses. See his page for the details.",
+   "The other Moses (died 1894) cannot be the father of Moses (born about 1830) and Mary (born about 1826–33): he was born about 1812."
   ],
   "refs": [
    {
@@ -668,7 +670,7 @@
   ]
  },
  "I262553185313": {
-  "bio": "Rose was the wife of Moses Kennington, the Piltown shoemaker, and the mother of Moses, Mary and Ralph. Her maiden name is still unknown. She died on 29 November 1858, aged 58, while living at Bessborough, the estate beside Piltown, and was buried at Rathkieran. Her granddaughters Rosanna and Rosana, born in the 1860s, were named after her.",
+  "bio": "Rose was the wife of Moses Kennington, the Piltown shoemaker, and the mother of Moses, Mary and Ralph. Her maiden name is still unknown. She died on 29 November 1858, aged 58, while living at Bessborough, the estate beside Piltown, and was buried at Rathkieran. Her granddaughters Rosanna and Rosana, born in the 1860s, were named after her.\n\nTwo details tie Moses of Ballyglassoon to Rose and so to Ralph of Corloughan. First, in 1862 Moses was living at Bessborough, where Rose had died four years earlier. Second, the two men named their children the same way. Irish families commonly named the first daughter after the father's mother and the first son after the father's father, and both men's first daughter was a Rosanna (born 1862 and 1864) and both had a son Moses (1863 and 1866). Both families also used Richard, Sarah, James and Mary. That is what you would expect of two brothers who were both sons of Moses and Rose.",
   "records": [],
   "checks": [
    "This early line rests partly on other members' trees. Details confirmed by a printed register, a clergy list or a professional researcher's report are named in the text; treat everything else as a working reconstruction."
@@ -1150,14 +1152,14 @@
   ]
  },
  "I262557289520": {
-  "bio": "Ralph Kennington is placed in the tree as a son of Moses Kennington and Mary Brownrigg, born about 1789. Nothing else is recorded about him yet. Griffith's Valuation (1850) lists a \"Moses Kennington (Ralph)\" farming about 18 acres at Ballyglassoon, Fiddown, so a Ralph of this generation had a son called Moses. He was probably the Moses Kennington, farmer of Ballyglassoon, who died on 6 October 1894 aged 82 (so born about 1812), and whose son Ralph, a bachelor, farmed there until 1917.",
+  "bio": "Ralph Kennington is placed in the tree as a son of Moses Kennington and Mary Brownrigg, born about 1789. Nothing else is recorded about him yet. Griffith's Valuation (1850) lists a \"Moses Kennington (Ralph)\" farming about 18 acres at Ballyglassoon, Fiddown, so a Ralph of this generation had a son called Moses. He was probably the Moses Kennington, farmer of Ballyglassoon, who died on 6 October 1894 aged 82 (so born about 1812), and whose son Ralph, a bachelor, registered his death, administered his estate in 1909 and farmed at Ballyglassoon until 1917.",
   "records": [
    {
     "label": "Griffith's Valuation, Fiddown parish, Co. Kilkenny (printed 1850): Ballyglassoon and Tinnakilly",
     "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Kennington&firstname=&baronyname=&countyname=KILKENNY&unionname=&parishname="
    },
    {
-    "label": "Civil death index: Moses Kennington, 6 Oct 1894, Carrick-on-Suir district, aged 82",
+    "label": "Civil death register: Moses Kennington, 6 Oct 1894, aged 82, informant Ralph Kennington (Carrick-on-Suir district)",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4003396"
    },
    {
