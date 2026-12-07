@@ -669,23 +669,23 @@ function checksHtml(id){
 }
 
 /* ---- the desk of pinned cards ---- */
-let open = [];           // list of {t:'p'|'pl', k:id}
+let openCards = [];           // list of {t:'p'|'pl', k:id}
 let deskMode = "tile";
 const store = { get(k,d){ try{ return JSON.parse(localStorage.getItem(k)) ?? d; }catch(e){ return d; } }, set(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} } };
 const cardKey = c => c.t + ":" + c.k;
-function isOpen(t,k){ return open.some(c => c.t===t && c.k===k); }
+function isOpen(t,k){ return openCards.some(c => c.t===t && c.k===k); }
 function toggleCard(t, k){
-  const i = open.findIndex(c => c.t===t && c.k===k);
-  if (i >= 0) open.splice(i,1); else open.push({t,k});
+  const i = openCards.findIndex(c => c.t===t && c.k===k);
+  if (i >= 0) openCards.splice(i,1); else openCards.push({t,k});
   renderDesk(i < 0 ? cardKey({t,k}) : null);
 }
 function renderDesk(flash){
-  open = open.filter(c => c.t==="p" ? P[c.k] : placeByKey(c.k));
-  store.set("fv-open", open); store.set("fv-mode", deskMode);
+  openCards = openCards.filter(c => c.t==="p" ? P[c.k] : placeByKey(c.k));
+  store.set("fv-open", openCards); store.set("fv-mode", deskMode);
   const desk = $("#desk");
-  desk.className = `desk ${deskMode}${open.length ? "" : " empty"}`;
-  $("#deskCount").textContent = `${open.length} card${open.length===1?"":"s"}`;
-  $("#cards").innerHTML = [...open].reverse().map(c => c.t==="p" ? personCard(c.k) : placeCard(c.k)).join("");
+  desk.className = `desk ${deskMode}${openCards.length ? "" : " empty"}`;
+  $("#deskCount").textContent = `${openCards.length} card${openCards.length===1?"":"s"}`;
+  $("#cards").innerHTML = [...openCards].reverse().map(c => c.t==="p" ? personCard(c.k) : placeCard(c.k)).join("");
   document.querySelectorAll(".node").forEach(n => n.classList.toggle("open", isOpen("p", n.dataset.id)));
   document.querySelectorAll("[data-card]").forEach(b => { const [t,k] = b.dataset.card.split(":"); b.classList.toggle("on", isOpen(t,k)); });
   if (flash){ const el = document.querySelector(`.card[data-key="${flash}"]`); if (el){ el.classList.add("flash"); $("#cards").scrollTo({top:0, left:0, behavior:"smooth"}); } }
@@ -721,10 +721,10 @@ function placeCard(k){
     </div></article>`;
 }
 function setupDesk(){
-  open = store.get("fv-open", []); deskMode = store.get("fv-mode", "tile");
+  openCards = store.get("fv-open", []); deskMode = store.get("fv-mode", "tile");
   document.querySelectorAll("#desk .mode").forEach(b => b.onclick = () => { deskMode = b.dataset.m; document.querySelectorAll("#desk .mode").forEach(x=>x.classList.toggle("on", x===b)); renderDesk(); });
   document.querySelectorAll("#desk .mode").forEach(x=>x.classList.toggle("on", x.dataset.m===deskMode));
-  $("#closeAll").onclick = () => { open = []; renderDesk(); };
+  $("#closeAll").onclick = () => { openCards = []; renderDesk(); };
   $("#hideDesk").onclick = () => { $("#desk").classList.toggle("min"); $("#hideDesk").textContent = $("#desk").classList.contains("min") ? "Show" : "Hide"; };
   renderDesk();
 }
