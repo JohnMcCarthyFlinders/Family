@@ -1,0 +1,322 @@
+{
+ "I262552053966": {
+  "bio": "Thomas Patrick McCarthy was born in Kilfinane, Co. Limerick, on 20 October 1867 and baptised the next day. He was the son of John McCarthy, who died in Kilfinane in 1887, and his wife Kate.\n\nIn February 1896 he married Norah Fitzgerald of Ardpatrick. On census night 1901 he was a merchant in Kilfinane Town, heading a busy household: his wife Norah, his widowed mother Kate, four small children, a nurse, a general servant and two young clerks. Thomas, Norah and Kate all said they spoke Irish and English, and all three were listed as merchants. The clerks and servants suggest a sizeable shop.\n\nBy 1911 the family had moved to Mortlestown in Ardpatrick, Norah's home parish, where Thomas called himself a \"farmer and shop keeper\". The return says he and Norah had been married 15 years and had had 11 children, of whom 7 were living. Thomas died in Kilfinane on 9 October 1913, aged 45, leaving Norah with a young family; their youngest child, Mary, was not yet two.",
+  "records": [
+   {
+    "label": "1901 census return, Kilfinane Town (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000986463"
+   },
+   {
+    "label": "1911 census return, Mortlestown (Form A, p.1)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002734412"
+   },
+   {
+    "label": "1911 census return, Mortlestown (Form A, p.2)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002734413"
+   }
+  ],
+  "checks": [
+   "The tree gives Thomas two mothers, both called Kate MacCarthy and both drawn from the same 1901 census line. They are almost certainly one person and can be merged.",
+   "The tree lists Patrick (b. abt 1908, d. 1904) alongside Patrick (b. 23 Aug 1907); a death before birth means these are a duplicate of one child."
+  ]
+ },
+ "I262552335782": {
+  "bio": "Norah (Nora) Fitzgerald was born on 31 October 1872 near Kilmallock, Co. Limerick, the daughter of Maurice Fitzgerald, a farmer at Mortlestown in Ardpatrick, and Kate Byrane (or Byrne) of Kilworth, Co. Cork. She married Thomas Patrick McCarthy of Kilfinane in February 1896.\n\nIn 1901 she was 28 and working alongside her husband as a merchant in Kilfinane, an Irish and English speaker. By 1911 she had borne 11 children, 7 of them still living. Three of her children, Mary, Maurice and Thomas, are recorded in the tree as dying in 1903, and two later sons were again named Maurice and Tom. In 1911 the family was living at Mortlestown, Norah's father's townland.\n\nWidowed in 1913 with at least seven children, the youngest a baby, Norah later moved to Dublin, where she died on 29 March 1945.",
+  "records": [
+   {
+    "label": "1901 census return, Kilfinane Town (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000986463"
+   },
+   {
+    "label": "1911 census return, Mortlestown (Form A, p.1)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002734412"
+   }
+  ],
+  "checks": [
+   "Norah has three sets of parents in the tree: two copies of Maurice Fitzgerald & Kate Byrane, plus John Fitzgerald & Johanna Walsh. Two different Maurice Fitzgeralds born 1840–41 also share a death date (7 May 1895). One couple is probably right, and the John Fitzgerald & Johanna Walsh pair are more likely Maurice's parents or another family's."
+  ]
+ },
+ "I262552053082": {
+  "bio": "Robert Gerald McCarthy was born at Kilfinane, Co. Limerick, on 13 February 1909, the son of Thomas Patrick McCarthy, a shopkeeper and farmer, and Norah Fitzgerald. He appears as \"Robert, 2\" in the family's 1911 census return at Mortlestown, Ardpatrick, alongside his parents, his sister Kathleen, his brothers Tom and Patrick, the baby Nora and a grandmother.\n\nHis father died when Robert was four. He married Catherine Kickham, a Youghal-born woman whose family had moved to Enniscorthy, and their son Rory was born in Cork in 1944. Robert died at Clonmel, Co. Tipperary, on 1 May 1967, aged 58.",
+  "records": [
+   {
+    "label": "1911 census return, Mortlestown (Form A, p.1)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002734412"
+   }
+  ],
+  "checks": []
+ },
+ "I262552336254": {
+  "bio": "John McCarthy was born in Kilfinane around 1826 and died there on 4 September 1887. He was the father of Thomas Patrick McCarthy, born in 1867. By 1901 his widow Kate was living with Thomas and working in the family business in Kilfinane Town. The family's trade as merchants in the town may well go back to John's time, but no record in the tree yet shows his occupation.",
+  "records": [],
+  "checks": [
+   "The tree records his birth year (1826) without a source; a Kilfinane parish entry would confirm it."
+  ]
+ },
+ "I262552335905": {
+  "bio": "Kate McCarthy was the widow of John McCarthy of Kilfinane, who died in 1887, and the mother of Thomas Patrick McCarthy. In the 1901 census she was 55, living with Thomas's family in Kilfinane Town and described, like Thomas and Norah, as a merchant. She could read and write and spoke Irish and English. Her own maiden name is not yet known.",
+  "records": [
+   {
+    "label": "1901 census return, Kilfinane Town (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000986463"
+   }
+  ],
+  "checks": [
+   "This person appears twice in the tree (two \"Kate MacCarthy\" records with the same census source) and should be merged.",
+   "The 1911 return at Mortlestown includes a \"Kate McCarthy, 64, mother-in-law\". The tree treats her as Norah's mother, Kate Fitzgerald née Byrane, entered under the household surname, which fits the relationship given. She could instead be this Kate, Thomas's mother, with the relationship mis-entered. Her age (55 in 1901, 64 in 1911) fits either woman."
+  ]
+ },
+ "I262552335896": {
+  "bio": "Kate McCarthy was the widow of John McCarthy of Kilfinane, who died in 1887, and the mother of Thomas Patrick McCarthy. In the 1901 census she was 55, living with Thomas's family in Kilfinane Town and described, like Thomas and Norah, as a merchant. She could read and write and spoke Irish and English. Her own maiden name is not yet known.",
+  "records": [
+   {
+    "label": "1901 census return, Kilfinane Town (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000986463"
+   }
+  ],
+  "checks": [
+   "This person appears twice in the tree (two \"Kate MacCarthy\" records with the same census source) and should be merged.",
+   "The 1911 return at Mortlestown includes a \"Kate McCarthy, 64, mother-in-law\". The tree treats her as Norah's mother, Kate Fitzgerald née Byrane, entered under the household surname, which fits the relationship given. She could instead be this Kate, Thomas's mother, with the relationship mis-entered. Her age (55 in 1901, 64 in 1911) fits either woman."
+  ]
+ },
+ "I262552326856": {
+  "bio": "Maurice Fitzgerald was a farmer at Mortlestown in Ardpatrick, Co. Limerick, born about 1840–41. He married Kate Byrane of Kilworth, Co. Cork, at Mallow on 23 February 1870, and their daughter Norah was born in 1872. Maurice died at Ardpatrick on 7 May 1895, the year before Norah married Thomas McCarthy. By 1911 Norah and her own family were living in Mortlestown.",
+  "records": [],
+  "checks": [
+   "Duplicate: a second Maurice Fitzgerald (bapt. 21 Apr 1841, d. 7 May 1895) with a second Kate Byrane is the same couple and can be merged."
+  ]
+ },
+ "I262552515920": {
+  "bio": "Maurice Fitzgerald was a farmer at Mortlestown in Ardpatrick, Co. Limerick, born about 1840–41. He married Kate Byrane of Kilworth, Co. Cork, at Mallow on 23 February 1870, and their daughter Norah was born in 1872. Maurice died at Ardpatrick on 7 May 1895, the year before Norah married Thomas McCarthy. By 1911 Norah and her own family were living in Mortlestown.",
+  "records": [],
+  "checks": [
+   "Duplicate: a second Maurice Fitzgerald (bapt. 21 Apr 1841, d. 7 May 1895) with a second Kate Byrane is the same couple and can be merged."
+  ]
+ },
+ "I262552326857": {
+  "bio": "Kate Byrane (also written Byrne) was born at Kilworth, Co. Cork, about 1847, a daughter of Eugene Byrne of Kilworth. She married Maurice Fitzgerald of Ardpatrick at Mallow in 1870 and was widowed in 1895. The 1911 census return for her daughter Norah's household at Mortlestown includes a 64-year-old widowed \"mother-in-law\" named Kate, which the tree takes to be her. She died at Ardpatrick on 5 August 1924.",
+  "records": [
+   {
+    "label": "1911 census return, Mortlestown (Form A, p.1)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002734412"
+   }
+  ],
+  "checks": [
+   "In that return the woman is entered under the surname McCarthy, so it is worth checking the original form to be sure she is Kate Fitzgerald and not Thomas's mother.",
+   "Duplicate record for this Kate exists in the tree."
+  ]
+ },
+ "I262552515921": {
+  "bio": "Kate Byrane (also written Byrne) was born at Kilworth, Co. Cork, about 1847, a daughter of Eugene Byrne of Kilworth. She married Maurice Fitzgerald of Ardpatrick at Mallow in 1870 and was widowed in 1895. The 1911 census return for her daughter Norah's household at Mortlestown includes a 64-year-old widowed \"mother-in-law\" named Kate, which the tree takes to be her. She died at Ardpatrick on 5 August 1924.",
+  "records": [
+   {
+    "label": "1911 census return, Mortlestown (Form A, p.1)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002734412"
+   }
+  ],
+  "checks": [
+   "In that return the woman is entered under the surname McCarthy, so it is worth checking the original form to be sure she is Kate Fitzgerald and not Thomas's mother.",
+   "Duplicate record for this Kate exists in the tree."
+  ]
+ },
+ "I262552054140": {
+  "bio": "Patrick Joseph Kickham was born at Castlejohn, Co. Tipperary, on 29 April 1878, one of at least nine children of John Kickham, a slate maker, and Mary Walsh. In 1901 his parents, brother Michael and sister Mary were still at Castlejohn, where the men were slate makers. That was most likely at the slate quarries around Ahenny and Carrick-on-Suir.\n\nBy April 1911 Patrick was a bookkeeper living over his father-in-law Michael Ahern's shop on Market Quay, Youghal. He had married Ahern's daughter Bridget within the previous year. Their first child, Catherine, was born in Youghal that August, followed by Rosemary (1913), Ellen (1914) and John Laurence (1915).\n\nThe family later moved to Enniscorthy, Co. Wexford, where Patrick's mother died in 1917 and his wife in 1940. Patrick died at Enniscorthy on 30 April 1950. The tree notes a probate grant in London in January 1950, which suggests he left property or money in England.",
+  "records": [
+   {
+    "label": "1911 census return, Market Quay, Youghal (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002036091"
+   },
+   {
+    "label": "1901 census return, Castlejohn (parents' household)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai003890924"
+   }
+  ],
+  "checks": [
+   "The tree gives the London probate date (23 Jan 1950) as earlier than his death (30 Apr 1950). One of the two dates needs checking against the probate calendar."
+  ]
+ },
+ "I262552054143": {
+  "bio": "Brigid (Bridget) Josephine Ahern was born in Co. Cork about 1883, the daughter of Michael Ahern, a Youghal shopkeeper. In 1911 she was 28, living in her widowed father's house on Market Quay with her new husband, Patrick Kickham. The return says they had been married less than a year. The household also had a shop assistant, a barmaid and a domestic servant, so her father's business probably included a bar. Brigid and Patrick both gave their language as Irish and English.\n\nHer daughter Catherine was born in Youghal in August 1911, and three more children followed by 1915. The family settled in Enniscorthy, where Brigid died on 20 May 1940.",
+  "records": [
+   {
+    "label": "1911 census return, Market Quay, Youghal (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002036091"
+   }
+  ],
+  "checks": [
+   "Her parents' line rests on a family-tree source only. The 1911 return confirms her father as Michael Ahern, 74, widower, born in Co. Cork."
+  ]
+ },
+ "I262553312930": {
+  "bio": "Michael Ahern was a shopkeeper on Market Quay, Youghal. In the 1911 census he was a 74-year-old widower, born in Co. Cork, reading and writing and speaking Irish and English. His daughter Bridget and her new husband Patrick Kickham were living with him, along with a shop assistant, a barmaid and a domestic servant. His wife's name is not yet in the tree.",
+  "records": [
+   {
+    "label": "1911 census return, Market Quay, Youghal (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002036091"
+   }
+  ],
+  "checks": []
+ },
+ "I262552579584": {
+  "bio": "John Kickham was born at Coolgeric, Co. Tipperary, in 1838 or 1839. He married Mary Walsh at Ballyneale on 24 September 1866, and they had at least nine children, including twins Thomas and James in 1867 and Patrick Joseph in 1878.\n\nIn 1901 the family lived at Castlejohn in the Newtown district of south Tipperary. John, 63, and his son Michael were slate makers, and his daughter Mary kept house. John and his wife both spoke Irish and English, while their grown children were recorded as English-speaking only, a pattern typical of the period. John died at Carrick-on-Suir on 8 December 1907.",
+  "records": [
+   {
+    "label": "1901 census return, Castlejohn (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai003890924"
+   }
+  ],
+  "checks": []
+ },
+ "I262552579585": {
+  "bio": "Mary Walsh married John Kickham at Ballyneale, Co. Tipperary, in September 1866 and raised at least nine children. In 1901 she was 58, living at Castlejohn with her husband, a slate maker; she could read and write and spoke Irish and English. After John's death in 1907 she seems to have moved with her son Patrick's family, since she died at Lymington, Enniscorthy, Co. Wexford, on 18 October 1917.",
+  "records": [
+   {
+    "label": "1901 census return, Castlejohn (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai003890924"
+   }
+  ],
+  "checks": [
+   "The 1901 census gives her birthplace as Co. Kilkenny, while the tree has Mullennaglogh, Co. Tipperary. The two are close to the county boundary, but one of them is wrong."
+  ]
+ },
+ "I262552053080": {
+  "bio": "Catherine Kickham was born at Youghal, Co. Cork, on 11 August 1911, four months after the census found her parents, Patrick Kickham and Bridget Ahern, living above her grandfather Michael Ahern's shop on Market Quay. She grew up in Enniscorthy, Co. Wexford, with her younger sisters Rosemary and Ellen and brother John.\n\nShe married Robert Gerald McCarthy, and their son Rory was born in Cork in 1944. She later lived at Foxrock, Dublin, and died at Leeson Park, Dublin, on 12 June 2001, aged 89.",
+  "records": [],
+  "checks": [
+   "Her birth and death details rest on a family-tree source. A civil birth registration from Youghal in 1911 would confirm them."
+  ]
+ },
+ "I262552727415": {
+  "bio": "James Kennington was born at Piltown, Co. Kilkenny, on 20 March 1873, a son of Moses Kennington and Jane Gamble of Ballyglassoon, Fiddown. The family was Church of Ireland. His mother died when he was ten, and in 1901 James, 27, was farming with his widowed father at Ballyglassoon, with two farm servants.\n\nAbout 1906 he married Margaret (Maggie) Kennington of the neighbouring townland of Corloughan. In 1911 James and Maggie were at Ballyglassoon with their son Moses, 4, and an elderly relative, Richard Power. Maggie had by then had two children, one of whom had died. Their son Richard Percival (\"Percy\") was born the following year. Maggie died in 1930, and James lived on at Ballyglassoon until his death on 25 July 1961, aged 88.\n\nThe tree gives him the nickname \"The Ripper\". No record yet explains where it came from.",
+  "records": [
+   {
+    "label": "1911 census return, Ballyglassoon (Form A, p.1)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002627195"
+   },
+   {
+    "label": "1901 census return, Ballyglassoon (father's household)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000918173"
+   }
+  ],
+  "checks": [
+   "The tree records James's father Moses (b. 1832) and Maggie's father Ralph (b. 1837) as sons of the same parents, which would make James and Maggie first cousins. That is worth confirming.",
+   "Percy is linked to James and Maggie through two separate half-families in the tree, so his parents' family is split in two. Merging them would tidy the chart."
+  ]
+ },
+ "I262552727468": {
+  "bio": "Margaret (Maggie) Kennington was born at Corloughan, Fiddown, Co. Kilkenny, in March 1877, one of eleven children of Ralph Kennington, a farmer, and Margaret Lyndon. In 1901 she was living at home in Corloughan with her parents and siblings Lizzie, James, Ellie and Ralph, and a one-year-old nephew. The census gives Maggie and Ellie the same age, which fits the tree's note that they were twins.\n\nShe married James Kennington of Ballyglassoon about 1906. The 1911 return records that she had borne two children, one of whom was living: Moses, then four. A second surviving son, Percy, was born in 1912. Maggie died at Ballyglassoon on 2 May 1930.",
+  "records": [
+   {
+    "label": "1901 census return, Corloughan (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000918214"
+   },
+   {
+    "label": "1911 census return, Ballyglassoon (Form A, p.1)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002627195"
+   }
+  ],
+  "checks": []
+ },
+ "I262553184620": {
+  "bio": "Moses Kennington, a Church of Ireland farmer at Ballyglassoon, Fiddown, Co. Kilkenny, was born about 1829–32. He married Jane Gamble of Cullenagh, Kilmeaden, Co. Waterford, on 1 October 1862, and they had at least seven children, including James (born 1873). Jane died in 1884. In 1901 Moses, then 72 and a widower, was still farming at Ballyglassoon with his son James and two farm servants. He died on 12 September 1906.",
+  "records": [
+   {
+    "label": "1901 census return, Ballyglassoon (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000918173"
+   }
+  ],
+  "checks": []
+ },
+ "I262553185316": {
+  "bio": "Jane Gamble was born at Cullenagh (Cullinagh), Kilmeaden, Co. Waterford, on 13 January 1845, a daughter of Richard Gamble and Catherine Acheson. She married Moses Kennington of Fiddown, Co. Kilkenny, on 1 October 1862 and bore at least seven children before her death at Cullenagh on 19 February 1884, aged 39.",
+  "records": [],
+  "checks": [
+   "The tree also shows a marriage for Jane to William Godby in 1858, when she would have been 13. It probably belongs to another Jane Gamble, perhaps an older relative, and should be checked."
+  ]
+ },
+ "I262557081310": {
+  "bio": "Ralph Kennington was born at Corloughan, Fiddown, Co. Kilkenny, between 1837 and 1839. He married Margaret Lyndon at Fiddown on 29 March 1860 and farmed at Corloughan, where they raised eleven children. On census night 1901 he was 62, with Margaret and five grown children still at home. The family was Church of Ireland. Ralph died on 23 September 1905, six months after Margaret.",
+  "records": [
+   {
+    "label": "1901 census return, Corloughan (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000918214"
+   }
+  ],
+  "checks": []
+ },
+ "I262557103916": {
+  "bio": "Margaret Lyndon married Ralph Kennington at Fiddown, Co. Kilkenny, on 29 March 1860 and had eleven children over twenty years, including twins Maggie and Ellie in 1877. In 1901 she was 60, the farmer's wife at Corloughan, and could read and write. She died on 17 March 1905.",
+  "records": [
+   {
+    "label": "1901 census return, Corloughan (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000918214"
+   }
+  ],
+  "checks": []
+ },
+ "I262557103200": {
+  "bio": "Richard Gamble was born at Cullinagh House, Kilmeaden, Co. Waterford, on 17 June 1812, and married Catherine Acheson at Comeragh in January 1834. They farmed at Cullenagh for more than sixty years, raising children including Anne (1835), Sarah (1836), Jane (1845), John (1853) and Richard (about 1861).\n\nIn the 1901 census he was 88, a widower, described as \"farmer and householder\", living with his unmarried son Richard. Other Gamble households, headed by William and George, lived on either side. Unusually for a Church of Ireland farmer, he gave his language as Irish and English. He died at Cullenagh on 31 March 1907, aged 94.",
+  "records": [
+   {
+    "label": "1901 census return, Cullenagh (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai001229920"
+   }
+  ],
+  "checks": [
+   "The tree attaches Sydney (Australia) Anglican parish records and an Australian death index to Richard and his wife. Both of them died in Co. Waterford, so those sources almost certainly belong to a different Gamble couple and should be detached."
+  ]
+ },
+ "I262557103201": {
+  "bio": "Catherine Acheson was born at Comeragh, Co. Waterford, on 19 September 1817, the daughter of Robert Acheson and Sarah Gaines. She married Richard Gamble in January 1834, aged 16, and spent her married life at Cullenagh, Kilmeaden. She died at Kilmeaden on 3 June 1896.",
+  "records": [],
+  "checks": [
+   "As with her husband, the Australian sources attached to Catherine conflict with her Irish death and are probably for someone else."
+  ]
+ },
+ "I262552053402": {
+  "bio": "William Warren Carr was born at Lisbigney, near Ballinakill in Queen's County (Laois), about 1857. He married Sarah Daniel at Callan, Co. Kilkenny, in December 1891, and they settled at Raheenarran in the Boolyglass district of west Kilkenny, near Kilmoganny.\n\nThe 1901 census finds William, then 41, with Sarah and six children under eight, the youngest a newborn. His occupation was transcribed as \"farmer servant\". By 1911 he was a farmer, recorded as 53, and Sarah stated they had had ten children in 19 years of marriage, seven of them living. The family was Church of Ireland, though the 1901 form says \"Church of England\". William died at Carrick-on-Suir in September 1922.",
+  "records": [
+   {
+    "label": "1911 census return, Raheenarran (Form A, p.1)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002626910"
+   },
+   {
+    "label": "1901 census return, Raheenarran (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000918090"
+   }
+  ],
+  "checks": [
+   "His age is 41 in 1901 but 53 in 1911, so his real birth year could be anywhere from about 1857 to 1860.",
+   "James (b. 1893) and Herbert (b. 1900) are with the family in 1901 but not in 1911. Herbert may be among the three children who had died; James, at 17, may simply have left home."
+  ]
+ },
+ "I262552053123": {
+  "bio": "Sarah Daniel was born at Whitechurch, Co. Kilkenny, on 10 March 1865, a daughter of James Daniel. She married William Warren Carr at Callan in December 1891. Over the next fifteen years she had ten children, of whom seven were living in 1911; the youngest, Olivia, was born in 1907. In 1901 a twelve-year-old Elizabeth Daniel, probably a niece, was staying with the family. Sarah died at Thomastown in June 1931.",
+  "records": [
+   {
+    "label": "1911 census return, Raheenarran (Form A, p.1)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002626910"
+   },
+   {
+    "label": "1901 census return, Raheenarran (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000918090"
+   }
+  ],
+  "checks": []
+ },
+ "I262552053008": {
+  "bio": "Olivia Carr was born in 1907, the youngest child of William Warren Carr and Sarah Daniel. She appears as a four-year-old \"scholar\" in the family's 1911 return at Raheenarran, Co. Kilkenny, with her brothers Albert, Cecil, Arthur and William and her sister Helena. In September 1935 she married Richard Percival (Percy) Kennington of Ballyglassoon, Fiddown. They lived at Piltown and had three children, including Margaret, born in 1940. Olivia died on 8 July 1970 and is buried at Piltown.",
+  "records": [
+   {
+    "label": "1911 census return, Raheenarran (Form A, p.1)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002626910"
+   }
+  ],
+  "checks": []
+ },
+ "I262552053010": {
+  "bio": "Richard Percival (\"Percy\") Kennington was born in Co. Kilkenny in 1912, the second son of James and Maggie Kennington of Ballyglassoon, Fiddown. He was born the year after the 1911 census recorded the family with one surviving child, Moses. He married Olivia Carr of Raheenarran in 1935, and they had three children, James, Margaret and William. Percy died on 8 October 1993 and is buried at Piltown, Co. Kilkenny.",
+  "records": [],
+  "checks": []
+ }
+}
