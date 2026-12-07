@@ -250,6 +250,8 @@ def main(src, dst):
         json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
     print(f"{len(people)} people, {len(families)} families, {len(sources)} sources -> {dst}")
     print("Top surnames:", Counter(p["surname"] for p in people.values()).most_common(8))
+    import religion
+    religion.main(dst, os.path.join(os.path.dirname(dst), "religion.json"))
 
 
 if __name__ == "__main__":

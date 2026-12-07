@@ -63,6 +63,9 @@ main{flex:1;overflow:auto;min-width:0;position:relative}
 .ptitle h2{font:600 40px/1.05 var(--serif);margin:0}
 .ptitle .years{font:500 20px var(--serif);color:var(--muted);font-style:italic;margin-top:4px}
 .aka{font-size:14px;color:var(--muted);margin-top:4px}
+.rt{display:inline-block;font-size:11px;line-height:1.5;padding:0 6px;border-radius:8px;color:#fff;background:#8c8676;white-space:nowrap}
+.rt.rc{background:#9a3f4a}.rt.prot{background:#2f6690}.rt.both{background:#b8862b}
+.legend i.faint{background:#2f6690;opacity:.35}
 .rel{display:inline-block;margin-top:8px;background:#efe3c4;color:#6a4c12;padding:2px 10px;border-radius:999px;font-size:13.5px;font-weight:600}
 .actions{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
 .btn{border:1px solid var(--green);background:transparent;color:var(--green);padding:6px 12px;border-radius:4px;font-size:14px;font-weight:600;white-space:nowrap}
@@ -449,6 +452,7 @@ function viewPerson(id){
         <h2>${esc(name(p))}${nameCites}</h2>
         ${years(p)?`<div class="years">${esc(years(p))}</div>`:""}
         ${p.aka?`<div class="aka">Also recorded as ${p.aka.map(esc).join("; ")}</div>`:""}
+        ${relOf(id)?`<div class="aka relg"><span class="rt ${relGroup(id)}">${esc(REL_NAME[relOf(id).r])}</span> ${esc(REL_BASIS[relOf(id).b])}${relOf(id).b==="family"?" ":": "}${esc(relOf(id).why)}</div>`:""}
         <span class="rel" title="Relationship to ${esc(name(P[HOME]))}">${esc(cap(relation(id)))}${id!==HOME?` of ${esc(name(P[HOME]))}`:""}</span>
       </div>
       <div class="actions">
@@ -660,6 +664,16 @@ let GEO = {}, theMap = null, pathLayer = null;
 const mapState = {who:"anc", types:{BIRT:1,BAPM:1,MARR:1,RESI:1,DEAT:1,BURI:1,OCCU:1,PROB:0}, y0:1700, y1:2030};
 const geoOf = place => place ? GEO[place.trim()] : null;
 const SURN_COL = ["#3d5f7a","#8a4a52","#a87c2f","#476b55","#6b4f8a","#2f7f84","#9a5b2e","#5e6b2f"];
+let REL = {};
+mapState.colour = "rel";
+const REL_NAME = {rc:"Catholic", coi:"Church of Ireland", coe:"Church of England", mixed:"Church of Ireland and Catholic"};
+const REL_BASIS = {recorded:"recorded", family:"inferred", period:"assumed"};
+const REL_GROUP = {rc:"rc", coi:"prot", coe:"prot", mixed:"both"};
+const REL_COL = {rc:"#9a3f4a", prot:"#2f6690", both:"#b8862b", unk:"#8c8676"};
+const REL_LEG = [["prot","Church of Ireland / England"],["rc","Catholic"],["both","Both at the same place, or a mixed marriage"],["unk","Not known"]];
+const relOf = id => REL[id] || null;
+const relGroup = id => REL_GROUP[relOf(id)?.r] || "unk";
+const relShort = id => { const r = relOf(id); return r ? ({rc:"Catholic", coi:"C. of Ireland", coe:"C. of England", mixed:"C. of I. & Catholic"})[r.r] + (r.b==="recorded" ? "" : "?") : ""; };
 function mapEvents(){
   const anc = ancestorsMap(HOME), out = [];
   const keep = id => mapState.who === "all" || anc.has(id);
@@ -680,11 +694,12 @@ function viewMap(){
     <div class="ctl mapctl">
       <b>Map</b>
       <label><select id="mWho"><option value="anc">Direct ancestors of ${esc(P[HOME].given)}</option><option value="all">Everyone in the tree</option></select></label>
+      <label>Colour by <select id="mCol"><option value="rel">Religion</option><option value="sur">Surname</option></select></label>
       <span class="ty">${[["BIRT","Births"],["BAPM","Baptisms"],["MARR","Marriages"],["RESI","Homes & census"],["DEAT","Deaths"],["BURI","Burials"]].map(([t,l])=>`<label><input type="checkbox" data-t="${t}" ${ts[t]?"checked":""}> ${l}</label>`).join("")}</span>
       <span class="yr">Years <input type="number" id="y0" value="${mapState.y0}" min="1400" max="2030" step="10"> – <input type="number" id="y1" value="${mapState.y1}" min="1400" max="2030" step="10"></span>
     </div>
     <div class="legend" id="mLegend"></div></div>`;
-  $("#mWho").value = mapState.who;
+  $("#mWho").value = mapState.who; $("#mCol").value = mapState.colour;
   theMap = L.map("map", {zoomControl:false, worldCopyJump:true});
   L.control.zoom({position:"topright"}).addTo(theMap);
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom:18, attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(theMap);
@@ -694,31 +709,46 @@ function viewMap(){
     layer.clearLayers();
     const evs = mapEvents(), groups = new Map();
     evs.forEach(x => { const k = x.g.lat.toFixed(3)+","+x.g.lon.toFixed(3); (groups.get(k) || groups.set(k, {g:x.g, items:[]}).get(k)).items.push(x); });
+    const byRel = mapState.colour === "rel";
     const sc = {}; evs.forEach(x => { const s = P[x.pid].surname || "?"; sc[s] = (sc[s]||0)+1; });
     const top = Object.entries(sc).sort((a,b)=>b[1]-a[1]).slice(0, SURN_COL.length).map(x=>x[0]);
     const col = s => SURN_COL[top.indexOf(s)] || "#7a7466";
     const pts = [];
     groups.forEach(({g, items}) => {
-      const cnt = {}; items.forEach(x => { const s = P[x.pid].surname||"?"; cnt[s]=(cnt[s]||0)+1; });
-      const main = Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0][0];
+      const ids = [...new Set(items.flatMap(x => [x.pid, x.with].filter(Boolean)))];
       const ppl = new Set(items.map(x=>x.pid)).size;
-      const mk = L.circleMarker([g.lat, g.lon], {radius: 5 + Math.sqrt(ppl)*2.6, color: col(main), weight: g.approx?1.5:2, dashArray: g.approx?"3 3":null, fillColor: col(main), fillOpacity: g.approx?0.15:0.55}).addTo(layer);
+      let colour, faint = false, relTip = "";
+      if (byRel){
+        const rc = {}; ids.forEach(i => { const gp = relGroup(i); rc[gp] = (rc[gp]||0)+1; });
+        const known = Object.keys(rc).filter(k => k !== "unk");
+        const key = known.includes("both") || (known.includes("rc") && known.includes("prot")) ? "both" : known[0] || "unk";
+        colour = REL_COL[key];
+        faint = !ids.some(i => relOf(i)?.b === "recorded");
+        relTip = Object.entries(rc).map(([k,n]) => `${n} ${({rc:"Catholic",prot:"Protestant",both:"mixed",unk:"unknown"})[k]}`).join(", ");
+      } else {
+        const cnt = {}; items.forEach(x => { const s = P[x.pid].surname||"?"; cnt[s]=(cnt[s]||0)+1; });
+        colour = col(Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0][0]);
+      }
+      const op = g.approx ? 0.15 : faint ? 0.28 : 0.6;
+      const mk = L.circleMarker([g.lat, g.lon], {radius: 5 + Math.sqrt(ppl)*2.6, color: colour, weight: g.approx?1.5:2, dashArray: g.approx?"3 3":null, fillColor: colour, fillOpacity: op}).addTo(layer);
       items.sort((a,b)=>(a.e.sort?.[0]??9999)-(b.e.sort?.[0]??9999));
       const pl = placeFor(items[0].e.place);
       const places = [...new Set(items.map(x=>x.e.place))];
       mk.bindPopup(() => `<div class="mpop"><b>${esc(places[0])}</b>${places.length>1?`<small> and ${places.length-1} spelling${places.length>2?"s":""}</small>`:""}
         ${g.approx?`<div class="note">Approximate position: only ${esc(g.q.split(",")[0])} could be found on the map.</div>`:""}
-        <ul>${items.slice(0,60).map(x=>`<li><span class="y">${x.e.sort?.[0]??"?"}</span> ${esc(x.e.label)} · <a href="#" onclick="toggleCard('p','${x.pid}');return false">${esc(name(P[x.pid]))}</a>${x.with?` &amp; <a href="#" onclick="toggleCard('p','${x.with}');return false">${esc(name(P[x.with]))}</a>`:""}</li>`).join("")}</ul>
+        <ul>${items.slice(0,60).map(x=>`<li><span class="y">${x.e.sort?.[0]??"?"}</span> ${esc(x.e.label)} · <a href="#" onclick="toggleCard('p','${x.pid}');return false">${esc(name(P[x.pid]))}</a>${byRel&&relShort(x.pid)?` <span class="rt ${relGroup(x.pid)}">${esc(relShort(x.pid))}</span>`:""}${x.with?` &amp; <a href="#" onclick="toggleCard('p','${x.with}');return false">${esc(name(P[x.with]))}</a>${byRel&&relShort(x.with)?` <span class="rt ${relGroup(x.with)}">${esc(relShort(x.with))}</span>`:""}`:""}</li>`).join("")}</ul>
         ${pl?`<button class="btn" onclick="toggleCard('pl','${pl.key}')">📍 Pin card for ${esc(pl.name)}</button>`:""}</div>`, {maxWidth: 340});
-      mk.bindTooltip(`${esc(places[0].split(",")[0])} · ${ppl} ${ppl===1?"person":"people"}`);
+      mk.bindTooltip(`${esc(places[0].split(",")[0])} · ${ppl} ${ppl===1?"person":"people"}${relTip?` (${esc(relTip)})`:""}`);
       pts.push([g.lat, g.lon]);
     });
-    $("#mLegend").innerHTML = top.map(s=>`<span><i style="background:${col(s)}"></i>${esc(s)}</span>`).join("") + `<span><i class="ap"></i>approximate</span><span>Pinned people's life paths are drawn as lines.</span>`;
+    $("#mLegend").innerHTML = (byRel
+      ? REL_LEG.map(([k,l])=>`<span><i style="background:${REL_COL[k]}"></i>${esc(l)}</span>`).join("") + `<span><i class="faint"></i>paler: no one there has a recorded religion (inferred from family or period)</span>`
+      : top.map(s=>`<span><i style="background:${col(s)}"></i>${esc(s)}</span>`).join("")) + `<span><i class="ap"></i>approximate</span><span>Pinned people's life paths are drawn as lines.</span>`;
     if (fit && pts.length) theMap.fitBounds(pts, {padding:[40,40], maxZoom:9});
     drawPaths();
   };
   document.querySelectorAll(".mapctl input, .mapctl select").forEach(el => el.onchange = () => {
-    mapState.who = $("#mWho").value;
+    mapState.who = $("#mWho").value; mapState.colour = $("#mCol").value;
     document.querySelectorAll(".mapctl [data-t]").forEach(c => mapState.types[c.dataset.t] = c.checked ? 1 : 0);
     mapState.y0 = +$("#y0").value || 1400; mapState.y1 = +$("#y1").value || 2030;
     draw(el.id === "mWho");
@@ -916,8 +946,8 @@ function route(){
   renderDesk();
 }
 
-Promise.all(["data/tree.json","data/research.json","data/places.json","data/geo.json","data/media.json"].map(u => fetch(u, {cache:"no-cache"}).then(r => r.ok ? r.json() : (u.includes("media") ? [] : {})))).then(([data, research, places, geo, media]) => {
-  R = research; PL = places; GEO = geo; indexMedia(media);
+Promise.all(["data/tree.json","data/research.json","data/places.json","data/geo.json","data/media.json","data/religion.json"].map(u => fetch(u, {cache:"no-cache"}).then(r => r.ok ? r.json() : (u.includes("media") ? [] : {})).catch(() => ({})))).then(([data, research, places, geo, media, religion]) => {
+  R = research; PL = places; GEO = geo; REL = religion || {}; indexMedia(media);
   D = data; P = D.people; F = D.families; S = D.sources; HOME = D.home; focus = HOME;
   homeAnc = ancestorsMap(HOME);
   $("#treeName").textContent = D.name;
