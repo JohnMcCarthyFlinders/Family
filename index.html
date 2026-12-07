@@ -906,7 +906,7 @@ function route(){
   renderDesk();
 }
 
-Promise.all(["data/tree.json","data/research.json","data/places.json","data/geo.json","data/media.json"].map(u => fetch(u).then(r => r.ok ? r.json() : (u.includes("media") ? [] : {})))).then(([data, research, places, geo, media]) => {
+Promise.all(["data/tree.json","data/research.json","data/places.json","data/geo.json","data/media.json"].map(u => fetch(u, {cache:"no-cache"}).then(r => r.ok ? r.json() : (u.includes("media") ? [] : {})))).then(([data, research, places, geo, media]) => {
   R = research; PL = places; GEO = geo; indexMedia(media);
   D = data; P = D.people; F = D.families; S = D.sources; HOME = D.home; focus = HOME;
   homeAnc = ancestorsMap(HOME);
