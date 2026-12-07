@@ -309,6 +309,17 @@ def apply(d):
                     e["place"] = "Waterford Cathedral, Waterford, Ireland"
                     note("I262558352597", "Marriage place (Waterford Cathedral) added from Tony Kennington's research.")
 
+    import register_fixes
+    register_fixes.run(d, note, LOG)
+    merge_person(d, "I262553185131", "I262552053401",
+                 "Two entries for William Warren Carr junior (born 1903 and about 1904) were the same boy, born 25 Feb 1904; merged.")
+    if "I262552053401" in d["people"]:
+        ev = [e for e in d["people"]["I262552053401"]["events"] if e["type"] != "BIRT"]
+        ev.append({"type": "BIRT", "label": "Birth", "date": "25 Feb 1904", "sort": [1904, 2, 25], "place": "Raheenarran, Kilkenny, Ireland"})
+        d["people"]["I262552053401"]["events"] = ev
+        if d["people"]["I262552053401"]["given"] == "William":
+            d["people"]["I262552053401"]["given"] = "William Warren"
+
     merge_duplicate_families(d)
     # Nobody can be their own parent.
     for fid, f in d["families"].items():

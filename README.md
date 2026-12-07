@@ -35,3 +35,13 @@ A bespoke viewer for the McCarthy Family Tree, exported from Ancestry as GEDCOM.
 3. Commit and push `data/tree.json`.
 
 Photos, attached media and notes are not included in Ancestry's GEDCOM export, so only media titles appear.
+
+## Family-held research used in the biographies
+
+Some biographies and corrections draw on research held by the family. The documents themselves are not published here. Each is cited by title on the people it supports:
+
+- F. Fitzsimons & R. Somerville-Woodward, *Report on the Kennington Family* (2005), and Tony Kennington, *The First Irish Kenningtons* (2025): the 17th–18th century Lincolnshire, Yorkshire and Kerry Kenningtons.
+- Fiddown, Piltown and Clonmore parish register extracts and a typed Kennington chronology (1770s–1906): Piltown Kennington baptisms, marriages and burials. The dates in burial lists are burial dates.
+- Valerie Daniels, *Descendants of James Daniel* (2023): the Daniel and Carr families of Kilmoganny.
+
+Corrections based on these sources are listed under "Tidied in this viewer" on each person's page, and they are re-applied by `tools/register_fixes.py`.
