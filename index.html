@@ -155,6 +155,9 @@ details .body a{display:inline-block;margin:2px 10px 2px 0;font-size:14.5px}
 .checks{font-size:13.5px;background:#fbf6ea;border:1px solid #ecdcb6;border-radius:5px;padding:8px 10px;margin:8px 0}
 .checks ul{margin:4px 0 0;padding-left:18px}
 .checks li{margin-bottom:4px}
+.bio ul.bl{margin:0 0 10px;padding-left:20px}
+.bio ul.bl li{margin-bottom:4px;font-size:15.5px}
+.recs span{color:var(--muted)}
 .recs{font-size:13.5px;margin:8px 0;display:flex;flex-direction:column;gap:2px}
 .timeline .place.lk{cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
 .timeline .place.lk:hover{color:var(--green)}
@@ -805,7 +808,11 @@ function bioHtml(id, {short=false}={}){
   let h = "";
   if (r){
     const paras = r.bio.split(/\n\s*\n/);
-    h += (short ? paras.slice(0,2) : paras).map(t=>`<p>${esc(t)}</p>`).join("");
+    const para = t => { const ls = t.trim().split("\n"); const items = ls.filter(l=>/^- /.test(l));
+      if (!items.length) return `<p>${esc(t)}</p>`;
+      const lead = ls.filter(l=>!/^- /.test(l)).join(" ");
+      return `${lead?`<p>${esc(lead)}</p>`:""}<ul class="bl">${items.map(l=>`<li>${esc(l.slice(2))}</li>`).join("")}</ul>`; };
+    h += (short ? paras.slice(0,2) : paras).map(para).join("");
     if (short && paras.length > 2) h += `<p><a href="#/person/${id}">Read the full biography →</a></p>`;
   } else h += autoBio(id);
   return h;
@@ -816,7 +823,9 @@ function checksHtml(id){
   const fx = D.notes?.[id];
   if (fx?.length) h += `<div class="fixed"><b>Tidied in this viewer</b><ul>${fx.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>`;
   if (r?.checks?.length) h += `<div class="checks"><b>Worth checking</b><ul>${r.checks.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>`;
-  if (r?.records?.length) h += `<div class="recs"><b>Original records</b>${r.records.map(x=>`<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.label)} ↗</a>`).join("")}</div>`;
+  const link = x => x.url ? `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.label)} ↗</a>` : `<span>${esc(x.label)}</span>`;
+  if (r?.records?.length) h += `<div class="recs"><b>Records</b>${r.records.map(link).join("")}</div>`;
+  if (r?.refs?.length) h += `<div class="recs"><b>Research &amp; further reading</b>${r.refs.map(link).join("")}</div>`;
   return h;
 }
 

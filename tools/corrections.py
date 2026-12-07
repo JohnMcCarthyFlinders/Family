@@ -161,6 +161,11 @@ def drop_event(d, pid, etype, date, why):
 def tidy(d):
     P, F = d["people"], d["families"]
     for p in P.values():
+        for e in p["events"]:
+            m = re.fullmatch(r"(\d{4})c", (e.get("date") or "").strip())
+            if m:
+                e["date"] = f"abt {m.group(1)}"
+                e["sort"] = [int(m.group(1)), 0, 0]
         # Strip numbering such as "44. Norah" left by another tree's report.
         g = re.sub(r"^\d+\.\s*", "", p["given"] or "")
         if g != p["given"]:
@@ -272,6 +277,37 @@ def apply(d):
     note("I262558357835", "Robert has two sets of parents in the tree (John Kennington with Margret, and John Kennington "
                           "with Margaerie Margerey). The 16th-century Kennington line rests on other members' trees and "
                           "these may be one couple.")
+
+    merge_person(d, "I262558358430", "I262558358623",
+                 "A second John Kennington, father of Robert (born 1543), was the same man and has been merged.")
+    merge_person(d, "I262558358551", "I262558358624",
+                 "\"Margret\", Robert's mother in a second copy of the family, is the same woman as Margaerie (Margerey) and has been merged.")
+    # --- Early Kenningtons: events that belong to other men of the same name ---
+    drop_event(d, "I262558357835", "BAPM", "20 Oct 1639",
+               "Removed a 1639 baptism at Horsington. It is dated five years after Robert's own death and belongs to someone else.")
+    drop_event(d, "I262558356274", "BAPM", "7 Jun 1671",
+               "Removed a 1671 London baptism, which belongs to a different Thomas Kennington.")
+    drop_event(d, "I262558356274", "BURI", None,
+               "Removed a burial at Redbourne, Lincolnshire, taken from a Find a Grave entry for a different Thomas Kennington. This Thomas died in Kerry.")
+    drop_event(d, "I262558356274", "DEAT", "28 April 1670",
+               "Replaced a death date of 28 April 1670 (from the same Find a Grave entry) with 1673. Canon Leslie's clergy lists for Ardfert and Aghadoe record that he died in 1673 as vicar of Knockane and Kilgarvan and rector of Kenmare.")
+    if "I262558356274" in d["people"] and not any(e["type"] == "DEAT" for e in d["people"]["I262558356274"]["events"]):
+        d["people"]["I262558356274"]["events"].append({"type": "DEAT", "label": "Death", "date": "1673", "sort": [1673, 0, 0], "place": "Kilgarvan, County Kerry, Ireland"})
+    drop_event(d, "I262558357702", "BURI", "16 Mar 1649",
+               "Removed a burial in Derbyshire. William was vicar of Bonby, Lincolnshire, until his death, and his will was proved at Lincoln.")
+
+    # Facts from the family historian's research (Tony Kennington, 2025; Fitzsimons report, 2005).
+    P = d["people"]
+    if "I262558356276" in P and not any(e["type"] == "BAPM" for e in P["I262558356276"]["events"]):
+        P["I262558356276"]["events"].append({"type": "BAPM", "label": "Baptism", "date": "19 Apr 1640", "sort": [1640, 4, 19],
+                                              "place": "Great Ayton, Yorkshire, England"})
+        note("I262558356276", "Baptism at Great Ayton, 19 April 1640, added from Tony Kennington's research.")
+    for f in d["families"].values():
+        if f["husb"] == "I262558352597" and f["wife"] == "I262558352598":
+            for e in f["events"]:
+                if e["type"] == "MARR" and not e.get("place"):
+                    e["place"] = "Waterford Cathedral, Waterford, Ireland"
+                    note("I262558352597", "Marriage place (Waterford Cathedral) added from Tony Kennington's research.")
 
     merge_duplicate_families(d)
     # Nobody can be their own parent.
