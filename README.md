@@ -16,6 +16,9 @@ A bespoke viewer for the McCarthy Family Tree, exported from Ancestry as GEDCOM.
 - Everyone else gets a short summary written from the tree's own entries; people who may be living get none.
 - Click a person in the chart or lifespans, ❐ on a family chip, or 📍 on a place to pin a card. Cards stay until closed (×), and can be tiled or lined up side by side.
 
+## Family photographs
+`media/` holds 94 photographs, portraits, headstones and document scans from the family's Ancestry gallery (resized to 1400 px, with thumbnails in `media/thumb/`), and `data/media.json` links each to the people it shows. `tools/media2json.py` builds them from an Ancestry media zip. It leaves out a Find a Grave photo, a church logo and two screenshots of other websites, and merges identical images attached to several people.
+
 ## Map
 `data/geo.json` holds coordinates for every place name in the tree (geocoded with OpenStreetMap's Photon and Nominatim services). Places that could only be located at parish or county level are marked approximate and drawn as dashed circles. Pinned people's life paths are drawn as numbered lines.
 
