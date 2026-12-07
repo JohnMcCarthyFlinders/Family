@@ -190,15 +190,24 @@
   ]
  },
  "I262553184620": {
-  "bio": "Moses Kennington was a Church of Ireland farmer at Ballyglassoon, Fiddown, Co. Kilkenny, the elder son of Moses Kennington the Piltown shoemaker. He was born about 1827–32. He married Jane Gamble of Cullenagh, Kilmeaden, Co. Waterford, on 1 October 1862.\n\nThey had at least seven children, and the Clonmore burial register shows how many of them died young: Katy at 16 in 1883, Moses at 19 in 1885, Rosanna at 24 in 1888, Mary Jane at two in 1880, and probably Richard at 12 in 1881. All were buried at Graigavine. Jane herself died in February 1884. Only James (born 1873) and Sarah (born 1875) are known to have lived to marry; Sarah married Robert James Cumming, a farmer of Annestown, Tramore, in Piltown Church in August 1897.\n\nIn 1901 Moses, then 72 and a widower, was still farming at Ballyglassoon with his son James and two farm servants. He was buried on 12 March 1906, aged 79. When James married that July, the register described his father as deceased.",
+  "bio": "Moses Kennington was a Church of Ireland farmer at Ballyglassoon, Fiddown, Co. Kilkenny, the elder son of Moses Kennington the Piltown shoemaker. He was born about 1827–32. He married Jane Gamble of Cullenagh, Kilmeaden, Co. Waterford, on 1 October 1862.\n\nThey had at least seven children, and the Clonmore burial register shows how many of them died young: Katy at 16 in 1883, Moses at 19 in 1885, Rosanna at 24 in 1888, Mary Jane at two in 1880, and probably Richard at 12 in 1881. All were buried at Graigavine. Jane herself died in February 1884. Only James (born 1873) and Sarah (born 1875) are known to have lived to marry; Sarah married Robert James Cumming, a farmer of Annestown, Tramore, in Piltown Church in August 1897.\n\nIn 1901 Moses, then 72 and a widower, was still farming at Ballyglassoon with his son James and two farm servants. He was buried on 12 March 1906, aged 79. When James married that July, the register described his father as deceased.\n\nAround 1850 there were three men called Moses Kennington holding land at Ballyglassoon. Griffith's Valuation tells them apart by their fathers' names, as Irish valuers often did: plain \"Moses Kennington\" (about 8 acres), \"Moses Kennington (Henry)\" (18 acres) and \"Moses Kennington (Ralph)\" (also about 18 acres). John Kennington the blacksmith held a smaller plot beside them, and one of the Moses entries also rented a field at Tinnakilly. Moses was then about twenty and probably not yet a landholder in his own right. When he married Jane Gamble on 1 October 1862, at Kilmeaden, Co. Waterford, the civil register indexed him as \"Moses Kensington\", aged 30. The register entry also names his father, so it is the record that would prove whose son he was.",
   "records": [
    {
     "label": "1901 census return, Ballyglassoon (Form A)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000918173"
+   },
+   {
+    "label": "Civil marriage: Moses Kennington (\"Kensington\") and Jane Gamble, Kilmeaden, 1 Oct 1862",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-3314790"
+   },
+   {
+    "label": "Griffith's Valuation, Fiddown parish, Co. Kilkenny (printed 1850): Ballyglassoon and Tinnakilly",
+    "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Kennington&firstname=&baronyname=&countyname=KILKENNY&unionname=&parishname="
    }
   ],
   "checks": [
-   "The tree had his death as 12 September 1906. The burial register (12 March 1906) and James's July 1906 marriage entry both show he was dead by the spring."
+   "The tree had his death as 12 September 1906. The burial register (12 March 1906) and James's July 1906 marriage entry both show he was dead by the spring.",
+   "The tree makes him a brother of Ralph of Corloughan (both sons of Moses the shoemaker), which is why James and Maggie are called first cousins. The family historian thought the same, but no record seen so far names Moses's father. The 1862 marriage register will."
   ],
   "refs": [
    {
@@ -215,11 +224,15 @@
   "checks": []
  },
  "I262557081310": {
-  "bio": "Ralph Kennington, a son of Moses Kennington the Piltown shoemaker, was born about 1837. On 29 March 1860, in Fiddown Church, he married Margaret Lyndon of Gurtrush, the daughter of John Lyndon, a farmer. Her father and his father were the witnesses.\n\nRalph farmed at Corloughan, Fiddown, where he and Margaret raised eleven children. They lost several of them young. Molly died at 13 in 1878 after a fall from a pony and trap, and Sarah died at 10 in 1879. Two sons, Moses and Richard, are believed to have joined the Royal Irish Constabulary; Moses died in 1886 aged 23 and Richard in 1889 aged 22. Their eldest daughter, Rosanna, married Henry Taylor in 1888 and died in 1892, aged 30.\n\nOn census night 1901 Ralph was 62, with Margaret and five grown children still at home. Margaret died in March 1905, and Ralph was buried on 23 September 1905, aged 68.",
+  "bio": "Ralph Kennington, a son of Moses Kennington the Piltown shoemaker, was born about 1837. On 29 March 1860, in Fiddown Church, he married Margaret Lyndon of Gurtrush, the daughter of John Lyndon, a farmer. Her father and his father were the witnesses.\n\nRalph farmed at Corloughan, Fiddown, where he and Margaret raised eleven children. They lost several of them young. Molly died at 13 in 1878 after a fall from a pony and trap, and Sarah died at 10 in 1879. Two sons, Moses and Richard, are believed to have joined the Royal Irish Constabulary; Moses died in 1886 aged 23 and Richard in 1889 aged 22. Their eldest daughter, Rosanna, married Henry Taylor in 1888 and died in 1892, aged 30.\n\nOn census night 1901 Ralph was 62, with Margaret and five grown children still at home. Margaret died in March 1905, and Ralph was buried on 23 September 1905, aged 68.\n\nThere were two Ralph Kenningtons of almost the same age in Fiddown. The other, a bachelor farmer at Ballyglassoon, was born about 1839 and died on 10 April 1917, aged 77. He was probably the son of the Moses Kennington who died in 1894, and in 1909 he took out administration of that Moses's estate. This Ralph's father was \"Moses, Shoemaker\".",
   "records": [
    {
     "label": "1901 census return, Corloughan (Form A)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000918214"
+   },
+   {
+    "label": "1911 census: Ralph Kennington, 72, single farmer, Ballyglassoon (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QYLJ-7JW2"
    }
   ],
   "checks": [],
@@ -443,7 +456,7 @@
   ]
  },
  "I262558356274": {
-  "bio": "Thomas Kennington was baptised at Thornton Curtis, Lincolnshire, on 17 February 1623, the eldest son of Robert Kennington and grandson of the Rev. William Kennington of Bonby. He was the first of the family in Ireland.\n\nLike his grandfather, he went to Trinity College, Cambridge, matriculating as a sizar in 1637 at the age of fourteen. He was ordained deacon at Carlisle on 23 September 1638 and priest there on 10 March 1639. From 18 October 1639 he was curate of All Saints, Great Ayton, in North Yorkshire, where he signed the bishops' transcripts and where his daughter Hanna was baptised on 19 April 1640.\n\nBy the mid-1640s he was minister of Easington in Holderness. He sided with Parliament in the Civil War. In 1645 he was driven from his living by the royalist Earl of Newcastle, and in April that year his parishioners petitioned the Committee for Compounding to restore him at £60 a year. They seem to have succeeded, because in 1648 he was named in the will of John Overton of Easington, and his son Josias was born there about that year. The 2005 report calls him \"certainly a Puritan\". Like many ministers who had served under the Commonwealth, he probably lost his living after the Restoration in 1660. Tony Kennington suggests that the Thomas and Anne Kennington who baptised a son John at Wrawby on 29 December 1663 were this Thomas and his wife, back in his home village before leaving for Ireland.\n\nHe was in County Kerry by 1668, when Lieutenant Arthur Carter of Kilbonane and Listry left \"Mr Kennington\", the minister of Kilbonane, a young heifer in his will. In a 1667 report, Sir William Petty said there was only one minister in all the baronies around Kenmare, without churchwardens or service books and \"ready to perish for want of maintenance\"; Tony Kennington believes this was Thomas. Petty was then founding his English Protestant settlement and ironworks at Kenmare, and Thomas served as vicar of Knockane and Kilgarvan and rector of Kenmare. He died in 1673, aged about fifty.",
+  "bio": "Thomas Kennington was baptised at Thornton Curtis, Lincolnshire, on 17 February 1623, the eldest son of Robert Kennington and grandson of the Rev. William Kennington of Bonby. He was the first of the family in Ireland.\n\nLike his grandfather, he went to Trinity College, Cambridge, matriculating as a sizar in 1637 at the age of fourteen. He was ordained deacon at Carlisle on 23 September 1638 and priest there on 10 March 1639. From 18 October 1639 he was curate of All Saints, Great Ayton, in North Yorkshire, where he signed the bishops' transcripts and where his daughter Hanna was baptised on 19 April 1640.\n\nBy the mid-1640s he was minister of Easington in Holderness. He sided with Parliament in the Civil War. In 1645 he was driven from his living by the royalist Earl of Newcastle, and in April that year his parishioners petitioned the Committee for Compounding to restore him at £60 a year. They seem to have succeeded, because in 1648 he was named in the will of John Overton of Easington, and his son Josias was born there about that year. The 2005 report calls him \"certainly a Puritan\". Like many ministers who had served under the Commonwealth, he probably lost his living after the Restoration in 1660. His road to Ireland probably began with the army. Firth and Davies' history of Cromwell's regiments names a Thomas Kennington, \"admitted Trinity College, Cambridge, 1637\", as chaplain to Colonel Le Hunt's regiment in 1649 and then to Colonel Slade's in 1649–50. Both regiments were part of the conquest of Ireland that began when Cromwell landed in August 1649. In December 1650 he was travelling \"on publique service for England\". The same entry links him to Josias, which ties the chaplain securely to the Easington minister.\n\nTony Kennington suggests that the Thomas and Anne Kennington who baptised a son John at Wrawby on 29 December 1663 were this Thomas and his wife, back in his home village before leaving for Ireland.\n\nHe was in County Kerry by 1668, when Lieutenant Arthur Carter of Kilbonane and Listry left \"Mr Kennington\", the minister of Kilbonane, a young heifer in his will. In a 1667 report, Sir William Petty said there was only one minister in all the baronies around Kenmare, without churchwardens or service books and \"ready to perish for want of maintenance\"; Tony Kennington believes this was Thomas. Petty was then founding his English Protestant settlement and ironworks at Kenmare, and Thomas served as vicar of Knockane and Kilgarvan and rector of Kenmare. He died in 1673, aged about fifty.",
   "records": [
    {
     "label": "Alumni Cantabrigienses (Venn), vol. 3: Kennington entries",
@@ -455,7 +468,9 @@
    }
   ],
   "checks": [
-   "This early line rests partly on other members' trees. Details confirmed by a printed register, a clergy list or a professional researcher's report are named in the text; treat everything else as a working reconstruction."
+   "This early line rests partly on other members' trees. Details confirmed by a printed register, a clergy list or a professional researcher's report are named in the text; treat everything else as a working reconstruction.",
+   "A 'Captain Thomas Kennington' also appears in Ireland in the early 1650s. He was tried before courts martial in Dublin in February and March 1651, given a week's imprisonment for disorder over a false muster, and in February 1653 was licensed with Mr Thomas Fugill to dig for hidden money and plate belonging to rebels. He later claimed land at Marshallsrath, Co. Louth, and a Thomas Kennington of Belturbet, merchant, leased land in 1657. A chaplain would not normally hold a captain's rank, so this is probably a different man, perhaps a relative.",
+   "A description of Kerry families moving their cattle to summer mountain pastures ('boolyes'), dated about 1682, has been attributed to Thomas, but he died in 1673. If the attribution is right in substance, the writer was more probably Josias."
   ],
   "refs": [
    {
@@ -466,6 +481,15 @@
    },
    {
     "label": "J.B. Leslie, Ardfert & Aghadoe Clergy and Parishes (Dublin, 1940), as cited in the 2005 report"
+   },
+   {
+    "label": "C. Firth & G. Davies, The Regimental History of Cromwell's Army (Oxford, 1940), pp. 633, 664, as cited in John McCarthy's notes"
+   },
+   {
+    "label": "H. MacLean, I. Gentles & M. Ó Siochrú (eds), 'Minutes of courts martial held in Dublin in the years 1651–3', Archivium Hibernicum 64 (2011)"
+   },
+   {
+    "label": "John McCarthy, research notes on Thomas and Josias Kennington (2026), family copy"
    }
   ]
  },
@@ -497,7 +521,7 @@
   ]
  },
  "I262558356155": {
-  "bio": "Josias Kennington was born about 1648–49 at Easington in Holderness, East Yorkshire, where his father Thomas was minister. Thomas taught him himself, and he followed his father to Kerry. On 5 February 1669 he entered Trinity College Dublin. He took his BA at Easter 1673, the year his father died, and his MA in the spring of 1687.\n\nHis Kerry career is well recorded in Canon Leslie's clergy lists and in Kerry papers:\n- On 7 May 1678 the Crown presented him as vicar of Knockane, one of his father's parishes.\n- On 15 July 1682 he was presented as rector of Kilcrohane, Templenoe and Kenmare.\n- On 29 May 1694 he was appointed to Kilcolman (alias Killaha), Kilgarrylander, Killorglin and neighbouring parishes around Milltown and Castlemaine.\n- From 1700 he was vicar of Kilgarvan again.\n\nHe was also a magistrate. In June 1714 the High Sheriff, Thomas Crosbie, summoned him with the other Kerry magistrates to Tralee to decide how to enforce the law in their baronies, and he took sworn statements from witnesses who had seen a six-gun privateer off the coast.\n\nHe died in 1716 according to Leslie. The tree gives 13 January 1717 at \"Kilcoman\", which is his parish of Kilcolman. Under the old calendar, January 1716 was written as 1716 but falls in 1717 by modern reckoning, so the two dates probably agree. His son William was born about 1685. A John Kennington of Castlemaine, a seneschal of Trinity College's Kerry estates from 1701 to 1704, and a Thomas Kennington of Faranagatt (1717) may have been his brothers or sons.",
+  "bio": "Josias Kennington was born about 1648–49 at Easington in Holderness, East Yorkshire, where his father Thomas was minister. Thomas taught him himself, and he followed his father to Kerry. On 5 February 1669 he entered Trinity College Dublin, aged about twenty. The register (Alumni Dublinenses) gives his birthplace as \"Essington\", says he was schooled by \"Mr Kennington\", and describes his father as clericus, a clergyman. He took his BA at Easter 1673, the year his father died, and his MA in the spring of 1687.\n\nHis Kerry career is well recorded in Canon Leslie's clergy lists and in Kerry papers:\n- On 7 May 1678 the Crown presented him as vicar of Knockane, one of his father's parishes.\n- On 15 July 1682 he was presented as rector of Kilcrohane, Templenoe and Kenmare.\n- On 29 May 1694 he was appointed to Kilcolman (alias Killaha), Kilgarrylander, Killorglin and neighbouring parishes around Milltown and Castlemaine.\n- From 1700 he was vicar of Kilgarvan again.\n\nFor a time in the 1680s he was also in Dublin. Sir William Domvile, the Attorney-General, who died in 1689, left bequests in his will to \"his esteemed clerk and friend, Josias Kennington and his wife, who lived in his house\".\n\nHe was also a magistrate. In June 1714 the High Sheriff, Thomas Crosbie, summoned him with the other Kerry magistrates to Tralee to decide how to enforce the law in their baronies, and he took sworn statements from witnesses who had seen a six-gun privateer off the coast. That same month he and John Blennerhassett signed warrants under the penal laws against Kerry Catholics who had sent their sons to France to be educated, and against several \"Popish school masters\".\n\nHe died in 1716 according to Leslie. The tree gives 13 January 1717 at \"Kilcoman\", which is his parish of Kilcolman. Under the old calendar, January 1716 was written as 1716 but falls in 1717 by modern reckoning, so the two dates probably agree. His son William was born about 1685. A John Kennington of Castlemaine, a seneschal of Trinity College's Kerry estates from 1701 to 1704, and a Thomas Kennington of Faranagatt (1717) may have been his brothers or sons.",
   "records": [
    {
     "label": "Church of Ireland: Kilgarvan parish registers and clergy list",
@@ -506,7 +530,7 @@
   ],
   "checks": [
    "Ralph (born about 1690) is the earliest ancestor proved by record. In 2025 Tony Kennington wrote that Ralph was the son of Josias, of John Kennington of Castlemaine, or of Thomas Kennington of Faranagatt, and the tree follows the Josias option. The Lincolnshire and Kerry generations above Ralph are therefore probable, not proven.",
-   "A forum post places Josias at St Nicholas Within, Dublin, in the late 1600s, and the tree gives William's birthplace as Dublin. The 2005 report, which drew on Leslie and the Trinity records, found him in Kerry throughout and thought William was probably born in Kerry.",
+   "A forum post places Josias at St Nicholas Within, Dublin, in the late 1600s. Sir William Domvile's will, which calls Josias his clerk and says he and his wife lived in Domvile's house, supports a spell in Dublin in the 1680s. That fits William's Dublin birthplace (about 1685), even though Josias held Kerry livings before and after.",
    "Sources disagree on Kenmare: Leslie (via the 2005 report) has Josias presented to Kenmare in 1682, while the Kilgarvan register summary lists Thomas Palmer there from 1673 to 1700."
   ],
   "refs": [
@@ -522,6 +546,15 @@
    {
     "label": "IrelandXO: Rev. Josias Kennington",
     "url": "https://irelandxo.com/node/481546"
+   },
+   {
+    "label": "F. E. Ball, 'Loughlinstown and its history', JRSAI 31 (1901), on the will of Sir William Domvile"
+   },
+   {
+    "label": "M. Quane, 'Banna School, Ardfert', JRSAI 84 (1954), p. 158, citing T. Corcoran (1932)"
+   },
+   {
+    "label": "John McCarthy, research notes on Thomas and Josias Kennington (2026), family copy"
    }
   ]
  },
@@ -604,12 +637,26 @@
   "refs": []
  },
  "I262553185312": {
-  "bio": "Moses Kennington was a shoemaker at Piltown, Co. Kilkenny. He is named as \"Moses Kennington, Shoemaker\" when his daughter Mary married John Newman in Fiddown Church in March 1854 and again when his son Ralph married Margaret Lyndon there in March 1860. He was a witness at both weddings.\n\nHis wife Rose died on 29 November 1858, aged 58, at Bessborough, and was buried at Rathkieran, the old family burial ground near Mooncoin. Their children in the tree are Moses (born about 1827–32), who farmed at Ballyglassoon, Mary (about 1833) and Ralph (about 1837), who farmed at Corloughan. In 1906 Moses's son James married Ralph's daughter Maggie.\n\nMoses outlived his wife by 36 years. He was living at The Avenue, Piltown, when he died in October 1894, and he was buried at Graigavine in Clonmore parish on 8 October 1894. The register gives his age as 82.",
-  "records": [],
+  "bio": "Moses Kennington was a shoemaker at Piltown, Co. Kilkenny. He is named as \"Moses Kennington, Shoemaker\" when his daughter Mary married John Newman in Fiddown Church in March 1854 and again when his son Ralph married Margaret Lyndon there in March 1860.\n\nAround 1850 there were three men called Moses Kennington holding land at Ballyglassoon. Griffith's Valuation tells them apart by their fathers' names, as Irish valuers often did: plain \"Moses Kennington\" (about 8 acres), \"Moses Kennington (Henry)\" (18 acres) and \"Moses Kennington (Ralph)\" (also about 18 acres). John Kennington the blacksmith held a smaller plot beside them, and one of the Moses entries also rented a field at Tinnakilly. This Moses is most likely the plain \"Moses\", the senior holder, who needed no father's name to distinguish him. \"Moses (Henry)\" was Henry the shoemaker's son, who married Mary Egan in 1847 and went to Massachusetts. \"Moses (Ralph)\" was a son of a Ralph Kennington of the older generation.\n\nThe tree gives Moses a wife, Rose, who died on 29 November 1858, aged 58, at Bessborough, and was buried at Rathkieran. It also gives him three children: Moses (born about 1830), who farmed at Ballyglassoon, Mary (about 1833) and Ralph (about 1837), who farmed at Corloughan. In 1906 Moses's grandson James married Ralph's daughter Maggie.\n\nWhen he died is not yet known. The tree used to give him a death date that belongs to another Moses Kennington, a farmer of Ballyglassoon who died on 6 October 1894 aged 82 and was buried at Graigavine two days later. Fifteen years later, in November 1909, administration of that man's small estate (£96 15s) was granted to \"Ralph Kennington, Farmer\". Ralph of Corloughan had died in 1905, so this was the other Ralph, a bachelor farmer of Ballyglassoon born about 1839 who died in 1917 aged 77. He was probably the 1894 Moses's son. Two cousins called Ralph, born within a couple of years of each other to fathers both called Moses, is just what the Griffith's entries would lead us to expect.",
+  "records": [
+   {
+    "label": "Griffith's Valuation, Fiddown parish, Co. Kilkenny (printed 1850): Ballyglassoon and Tinnakilly",
+    "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Kennington&firstname=&baronyname=&countyname=KILKENNY&unionname=&parishname="
+   },
+   {
+    "label": "Civil death index: Moses Kennington, 6 Oct 1894, Carrick-on-Suir district, aged 82",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4003396"
+   },
+   {
+    "label": "Calendar of Wills and Administrations 1909, p. 294: Moses Kennington of Ballyglassoon (FamilySearch image)",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GTMJ-B9B"
+   }
+  ],
   "checks": [
    "This early line rests partly on other members' trees. Details confirmed by a printed register, a clergy list or a professional researcher's report are named in the text; treat everything else as a working reconstruction.",
-   "His age at burial points to a birth around 1812, not 1787 as the tree had. But a man born in 1812 cannot be the son of the Moses Kennington who died about 1795, so either his age was understated by a good many years or his link to Moses Kennington and Mary Brownrigg is wrong. Henry Kennington, who was also a Piltown shoemaker, was alive at the same time; Moses may belong to Henry's branch instead.",
-   "The tree's former death date, 6 Oct 1895, came from the calendar of wills. It probably records the year the will was proved, not the year he died."
+   "Still to prove: that Moses of Ballyglassoon (married Jane Gamble, 1862) was a son of this Moses the shoemaker. That link makes James and Maggie first cousins. The 1862 civil marriage register names the groom's father and his occupation, so it would settle the question.",
+   "The 1894 death register should name who reported the death. If it was Ralph Kennington of Ballyglassoon, that would confirm he was the son.",
+   "His parents, Moses Kennington and Mary Brownrigg, rest on other members' trees. A birth about 1787 fits them and fits his wife Rose (born about 1800), but no record of it has been found."
   ],
   "refs": [
    {
@@ -874,8 +921,13 @@
   ]
  },
  "I262557289516": {
-  "bio": "John Kennington was a blacksmith at The Avenue, Piltown. His gravestone in Fiddown churchyard was put up by his son Richard. He married Anne Matthews, who died on 1 April 1861, aged 50.\n\nTheir daughter Mary, of Ballynameatha, married Joseph Doherty in Fiddown Church on 24 December 1848. Joseph was a widower and wood ranger of Ballyglassoon, the son of James Doherty, a farmer. Henry Kennington and John Corjacques were the witnesses. Their son Richard, also a blacksmith and farmer at The Avenue, married Eliza Gamble, the daughter of Francis Gamble of Cullinagh, in 1867. Richard's son Ralph (1869–1947), farmer and blacksmith of Ballyglassoon, married Maria Power of Tobernabrone in 1915, and they had seven children.\n\nThe family chronology dates John's death to 20 September 1865, aged 78, from The Avenue, with burial at Fiddown.",
-  "records": [],
+  "bio": "John Kennington was a blacksmith at The Avenue, Piltown. His gravestone in Fiddown churchyard was put up by his son Richard. He married Anne Matthews, who died on 1 April 1861, aged 50.\n\nTheir daughter Mary, of Ballynameatha, married Joseph Doherty in Fiddown Church on 24 December 1848. Joseph was a widower and wood ranger of Ballyglassoon, the son of James Doherty, a farmer. Henry Kennington and John Corjacques were the witnesses. Their son Richard, also a blacksmith and farmer at The Avenue, married Eliza Gamble, the daughter of Francis Gamble of Cullinagh, in 1867. Richard's son Ralph (1869–1947), farmer and blacksmith of Ballyglassoon, married Maria Power of Tobernabrone in 1915, and they had seven children.\n\nThe family chronology dates John's death to 20 September 1865, aged 78, from The Avenue, with burial at Fiddown.\n\nGriffith's Valuation (1850) shows John holding a house, offices and about three acres at Ballyglassoon, next to the three Moses Kenningtons.",
+  "records": [
+   {
+    "label": "Griffith's Valuation, Fiddown parish, Co. Kilkenny (printed 1850): Ballyglassoon and Tinnakilly",
+    "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Kennington&firstname=&baronyname=&countyname=KILKENNY&unionname=&parishname="
+   }
+  ],
   "checks": [
    "This early line rests partly on other members' trees. Details confirmed by a printed register, a clergy list or a professional researcher's report are named in the text; treat everything else as a working reconstruction.",
    "The tree gives his death as 29 September 1863; the chronology, citing the Fiddown gravestone, has 20 September 1865 at 78. One of the two needs checking against the stone itself."
@@ -890,11 +942,15 @@
   ]
  },
  "I262557289522": {
-  "bio": "Henry Kennington was a shoemaker at Piltown. His son Moses, born about 1817, married Mary Egan, aged 26, the daughter of James Egan, a farmer of Ballygowan, in Fiddown Church on 16 November 1847. The marriage entry names the groom as \"son of Henry Kennington, Shoemaker\".\n\nThat Moses and Mary emigrated to Worcester, Massachusetts, in the 1850s. Their daughter Margaret, born in Ireland in 1850, married Joseph Whiting at Worcester in 1872 and died in 1932. Their son James Edward was born in 1854 and died at Worcester in 1925. Another son, Moses Henry, was born at Worcester in 1857 and died in 1861. The tree's note that Henry died in Massachusetts in 1864 suggests he followed them.\n\nThe family historian believed Henry's wife was a Margaret from Owning, who died on 1 June 1834, aged 40, and was buried at Rathkieran.",
-  "records": [],
+  "bio": "Henry Kennington was a shoemaker at Piltown. His son Moses, born about 1817, married Mary Egan, aged 26, the daughter of James Egan, a farmer of Ballygowan, in Fiddown Church on 16 November 1847. The marriage entry names the groom as \"son of Henry Kennington, Shoemaker\".\n\nThat Moses and Mary emigrated to Worcester, Massachusetts, in the 1850s. Their daughter Margaret, born in Ireland in 1850, married Joseph Whiting at Worcester in 1872 and died in 1932. Their son James Edward was born in 1854 and died at Worcester in 1925. Another son, Moses Henry, was born at Worcester in 1857 and died in 1861. The tree's note that Henry died in Massachusetts in 1864 suggests he followed them.\n\nThe family historian believed Henry's wife was a Margaret from Owning, who died on 1 June 1834, aged 40, and was buried at Rathkieran.\n\nHenry also had a daughter, Susan, born about 1821, who married George Oats at Kilbeacon on 4 January 1848. Griffith's Valuation (1850) lists his son as \"Moses Kennington (Henry)\" at Ballyglassoon, with about 18 acres; the land presumably changed hands when that Moses emigrated.",
+  "records": [
+   {
+    "label": "Griffith's Valuation, Fiddown parish, Co. Kilkenny (printed 1850): Ballyglassoon and Tinnakilly",
+    "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Kennington&firstname=&baronyname=&countyname=KILKENNY&unionname=&parishname="
+   }
+  ],
   "checks": [
-   "This early line rests partly on other members' trees. Details confirmed by a printed register, a clergy list or a professional researcher's report are named in the text; treat everything else as a working reconstruction.",
-   "Moses Kennington the shoemaker (died 1894) was working in Piltown at the same time and may be a son of Henry's rather than his brother."
+   "This early line rests partly on other members' trees. Details confirmed by a printed register, a clergy list or a professional researcher's report are named in the text; treat everything else as a working reconstruction."
   ],
   "refs": [
    {
@@ -1092,5 +1148,27 @@
     "label": "Valerie Daniels, 'Descendants of James Daniel', handwritten notes, Piltown, December 2023 (family copy)"
    }
   ]
+ },
+ "I262557289520": {
+  "bio": "Ralph Kennington is placed in the tree as a son of Moses Kennington and Mary Brownrigg, born about 1789. Nothing else is recorded about him yet. Griffith's Valuation (1850) lists a \"Moses Kennington (Ralph)\" farming about 18 acres at Ballyglassoon, Fiddown, so a Ralph of this generation had a son called Moses. He was probably the Moses Kennington, farmer of Ballyglassoon, who died on 6 October 1894 aged 82 (so born about 1812), and whose son Ralph, a bachelor, farmed there until 1917.",
+  "records": [
+   {
+    "label": "Griffith's Valuation, Fiddown parish, Co. Kilkenny (printed 1850): Ballyglassoon and Tinnakilly",
+    "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Kennington&firstname=&baronyname=&countyname=KILKENNY&unionname=&parishname="
+   },
+   {
+    "label": "Civil death index: Moses Kennington, 6 Oct 1894, Carrick-on-Suir district, aged 82",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4003396"
+   },
+   {
+    "label": "Calendar of Wills and Administrations 1909, p. 294: Moses Kennington of Ballyglassoon (FamilySearch image)",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GTMJ-B9B"
+   }
+  ],
+  "checks": [
+   "This early line rests partly on other members' trees. Details confirmed by a printed register, a clergy list or a professional researcher's report are named in the text; treat everything else as a working reconstruction.",
+   "The link between this Ralph and the 1850 'Moses (Ralph)' is inferred from the name pattern, not proved."
+  ],
+  "refs": []
  }
 }

@@ -69,12 +69,15 @@ def run(d, note, LOG):
 
     # ---- Moses Kennington the shoemaker (father of Moses and Ralph) ----
     m = "I262553185312"
-    setev(m, "DEAT", "Oct 1894", AV,
-          "Death corrected from 6 Oct 1895 to October 1894. The Clonmore burial register records Moses Kennington of The Avenue, "
-          "aged 82, buried at Graigavine on 8 Oct 1894; the 1895 date is probably the year his will was proved.")
-    setev(m, "BURI", "8 Oct 1894", G)
-    setev(m, "BIRT", "abt 1812", None,
-          "Birth year changed from 1787 to about 1812, from his age (82) at burial.")
+    if m in P:
+        before = len(P[m]["events"])
+        P[m]["events"] = [e for e in P[m]["events"] if not (e["type"] == "DEAT" and e.get("date") == "6 Oct 1895")]
+        if len(P[m]["events"]) < before:
+            why = ("Removed a death date of 6 Oct 1895. It comes from a 1909 will-calendar entry for a different Moses Kennington, "
+                   "a farmer of Ballyglassoon who died on 6 Oct 1894 aged 82 and whose estate was administered by Ralph Kennington, probably his son, a bachelor farmer (about 1839-1917). "
+                   "This Moses is the shoemaker whose son Ralph married at Fiddown in 1860; his own death date is not yet known.")
+            note(m, why)
+            LOG.append("Moses Kennington (shoemaker): " + why)
     # ---- Moses of Ballyglassoon ----
     setev("I262553184620", "DEAT", "Mar 1906", None,
           "Death corrected from 12 Sep 1906 to March 1906: he was buried on 12 Mar 1906, aged 79, and his son James's marriage in July 1906 calls him deceased.")
