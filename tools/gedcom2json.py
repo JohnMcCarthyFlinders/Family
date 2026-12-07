@@ -4,6 +4,7 @@
 Usage: python3 tools/gedcom2json.py "McCarthy Family Tree.ged" data/tree.json
 """
 import html
+import os
 import json
 import re
 import sys
@@ -226,12 +227,24 @@ def main(src, dst):
     home = next((r["xref"].strip("@") for r in records if r["tag"] == "INDI"), None)
 
     data = {
+        "people": people,
+        "families": families,
+        "sources": sources,
+    }
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import corrections
+    corrections.apply(data)
+    people, families = data["people"], data["families"]
+    data = {
         "name": tree_name,
         "exported": exported,
         "home": home,
         "people": people,
         "families": families,
         "sources": sources,
+        "notes": data["notes"],
+        "corrections": data["corrections"],
+        "merged": data.get("merged", {}),
     }
     with open(dst, "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))

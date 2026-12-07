@@ -1,0 +1,285 @@
+"""Corrections applied on top of the Ancestry export.
+
+Each fix records a plain-language note so the viewer can show what was changed
+and why. Re-exporting from Ancestry and re-running gedcom2json.py re-applies them;
+a fix whose people no longer exist is skipped quietly.
+"""
+import re
+
+NOTES = {}   # person id -> list of notes shown on their page
+LOG = []     # every fix, for the README / sources page
+
+
+def note(pid, text):
+    if text not in NOTES.setdefault(pid, []):
+        NOTES[pid].append(text)
+
+
+def _same_event(a, b):
+    return a["type"] == b["type"] and a.get("date") == b.get("date") and a.get("place") == b.get("place")
+
+
+def _merge_cites(dst, src):
+    have = {(c["s"], c.get("page", "")) for c in dst.get("cites", [])}
+    for c in src.get("cites", []):
+        if (c["s"], c.get("page", "")) not in have:
+            dst.setdefault("cites", []).append(c)
+
+
+def merge_events(dst_events, src_events):
+    for e in src_events:
+        twin = next((x for x in dst_events if _same_event(x, e)), None)
+        if twin:
+            _merge_cites(twin, e)
+        else:
+            dst_events.append(e)
+
+
+def merge_person(d, src, dst, why):
+    P, F = d["people"], d["families"]
+    if src not in P or dst not in P:
+        return False
+    a, b = P[src], P[dst]
+    merge_events(b["events"], a["events"])
+    _merge_cites(b, a)
+    full = " ".join(x for x in (a["given"], a["surname"]) if x)
+    mine = " ".join(x for x in (b["given"], b["surname"]) if x)
+    aka = b.setdefault("aka", [])
+    for n in [full] + a.get("aka", []):
+        if n and n != mine and n not in aka:
+            aka.append(n)
+    if not aka:
+        del b["aka"]
+    b["media"] = list(dict.fromkeys(b.get("media", []) + a.get("media", [])))
+    for f in F.values():
+        if f["husb"] == src:
+            f["husb"] = dst
+        if f["wife"] == src:
+            f["wife"] = dst
+        f["chil"] = list(dict.fromkeys(dst if c == src else c for c in f["chil"]))
+    b["famc"] = list(dict.fromkeys(b["famc"] + a["famc"]))
+    b["fams"] = list(dict.fromkeys(b["fams"] + a["fams"]))
+    del P[src]
+    d.setdefault("merged", {})[src] = dst
+    note(dst, why)
+    LOG.append(f"Merged {full} ({src}) into {mine} ({dst}): {why}")
+    return True
+
+
+def merge_family(d, src, dst):
+    P, F = d["people"], d["families"]
+    if src not in F or dst not in F:
+        return
+    a, b = F[src], F[dst]
+    for role in ("husb", "wife"):
+        if not b[role] and a[role]:
+            b[role] = a[role]
+    b["chil"] = list(dict.fromkeys(b["chil"] + a["chil"]))
+    merge_events(b["events"], a["events"])
+    for p in P.values():
+        p["famc"] = list(dict.fromkeys(dst if x == src else x for x in p["famc"]))
+        p["fams"] = list(dict.fromkeys(dst if x == src else x for x in p["fams"]))
+    del F[src]
+
+
+def merge_duplicate_families(d):
+    """After merging people, two families may now have the same couple."""
+    F = d["families"]
+    seen = {}
+    for fid in list(F):
+        f = F.get(fid)
+        if not f or not (f["husb"] and f["wife"]):
+            continue
+        k = (f["husb"], f["wife"])
+        if k in seen:
+            merge_family(d, fid, seen[k])
+        else:
+            seen[k] = fid
+    # A one-parent family whose parent and child already sit in a fuller family is a leftover half.
+    for fid in list(F):
+        f = F.get(fid)
+        if not f or (f["husb"] and f["wife"]):
+            continue
+        parent = f["husb"] or f["wife"]
+        for gid, g in list(F.items()):
+            if gid != fid and parent in (g["husb"], g["wife"]) and set(f["chil"]) & set(g["chil"]):
+                merge_family(d, fid, gid)
+                break
+
+
+def detach_child(d, child, fam, why):
+    P, F = d["people"], d["families"]
+    if fam in F and child in F[fam]["chil"]:
+        F[fam]["chil"].remove(child)
+        P[child]["famc"] = [x for x in P[child]["famc"] if x != fam]
+        note(child, why)
+        if why not in LOG:
+            LOG.append(why)
+
+
+def detach_spouse(d, pid, fam, why):
+    P, F = d["people"], d["families"]
+    if fam not in F:
+        return
+    for role in ("husb", "wife"):
+        if F[fam][role] == pid:
+            F[fam][role] = None
+    P[pid]["fams"] = [x for x in P[pid]["fams"] if x != fam]
+    note(pid, why)
+    LOG.append(why)
+
+
+def drop_sources(d, pid, pattern, why):
+    P, S = d["people"], d["sources"]
+    if pid not in P:
+        return
+    rx = re.compile(pattern, re.I)
+    bad = lambda c: rx.search(S.get(c["s"], {}).get("title", ""))
+    p = P[pid]
+    n = 0
+    for holder in [p] + p["events"]:
+        before = len(holder.get("cites", []))
+        holder["cites"] = [c for c in holder.get("cites", []) if not bad(c)]
+        n += before - len(holder["cites"])
+        if not holder["cites"]:
+            holder.pop("cites", None)
+    if n:
+        note(pid, why)
+        LOG.append(f"{p['given']} {p['surname']}: {why}")
+
+
+def drop_event(d, pid, etype, date, why):
+    P = d["people"]
+    if pid in P:
+        before = len(P[pid]["events"])
+        P[pid]["events"] = [e for e in P[pid]["events"] if not (e["type"] == etype and e.get("date") == date)]
+        if len(P[pid]["events"]) < before:
+            note(pid, why)
+            LOG.append(f"{P[pid]['given']} {P[pid]['surname']}: {why}")
+
+
+def tidy(d):
+    P, F = d["people"], d["families"]
+    for p in P.values():
+        # Strip numbering such as "44. Norah" left by another tree's report.
+        g = re.sub(r"^\d+\.\s*", "", p["given"] or "")
+        if g != p["given"]:
+            p["given"] = g
+        p["surname"] = (p["surname"] or "").strip()
+        p["given"] = re.sub(r"\s+", " ", p["given"]).strip()
+        # Where an exact birth exists, fold approximate census-derived births into it.
+        births = [e for e in p["events"] if e["type"] == "BIRT"]
+        exact = [e for e in births if re.match(r"^\d{1,2}\s", e.get("date", ""))]
+        if exact:
+            keep = exact[0]
+            for e in births:
+                if e is not keep and (not e.get("date") or re.match(r"^(abt|about|c|est)", e["date"], re.I) or e.get("date") == keep.get("date")):
+                    _merge_cites(keep, e)
+                    if not keep.get("place") and e.get("place"):
+                        keep["place"] = e["place"]
+                    p["events"].remove(e)
+    # Drop families left with nobody in them.
+    for fid in list(F):
+        f = F[fid]
+        if not f["husb"] and not f["wife"] and not f["chil"]:
+            del F[fid]
+            for p in P.values():
+                p["famc"] = [x for x in p["famc"] if x != fid]
+                p["fams"] = [x for x in p["fams"] if x != fid]
+
+
+def apply(d):
+    # --- McCarthy, Kilfinane ---
+    merge_person(d, "I262552335896", "I262552335905",
+                 "Two copies of Kate McCarthy, drawn from the same 1901 census entry, were merged.")
+    merge_person(d, "I262552337660", "I262553183440",
+                 "A second Patrick (\"born about 1908, died 1904\") was the 1911 census entry for this Patrick "
+                 "(aged 3) with an unsourced 1904 death added. The census details were moved here and the "
+                 "impossible death dropped.")
+    drop_event(d, "I262553183440", "DEAT", "1904", "Removed an unsourced 1904 death that conflicted with his 1907 birth.")
+
+    # --- Fitzgerald, Ardpatrick ---
+    merge_person(d, "I262552515920", "I262552326856",
+                 "Two Maurice Fitzgeralds of Mortlestown/Ardpatrick, both born 1840–41 and both died 7 May 1895, "
+                 "were one man and have been merged.")
+    merge_person(d, "I262552515921", "I262552326857",
+                 "Two copies of Kate Byrane, wife of Maurice Fitzgerald, were merged.")
+    merge_person(d, "I262553311267", "I262552335782",
+                 "A numbered duplicate (\"44. Norah Fitzgerald\") with the same birth date was merged.")
+    merge_person(d, "I262553458988", "I262553311972",
+                 "\"Maurice Fitzgerald\" (husband of Maria Gubbins) and \"Mauritius Fitzgerald\" (husband of Mary "
+                 "Teresa Gubbins) were the same man — Mauritius is the Latin form used in Catholic registers.")
+    merge_person(d, "I262553458989", "I262553311877",
+                 "\"Maria Gubbins\" and \"Mary Teresa Gubbins\" were the same woman — Maria is the Latin register form.")
+    for fam in ("F54", "F55"):
+        detach_child(d, "I262552335782", fam,
+                     "Norah was also attached as a child of John Fitzgerald and Johanna Walsh. Her parents are Maurice "
+                     "Fitzgerald and Kate Byrane, so that link was removed.")
+    merge_person(d, "I262552515797", "I262552515790", "Duplicate John Fitzgerald merged.")
+    merge_person(d, "I262552515798", "I262552515791", "Duplicate Johanna Walsh merged.")
+    for pid in ("I262552515790", "I262552515791"):
+        note(pid, "This couple was attached to Norah Fitzgerald in error and is not currently connected to the rest of the tree. "
+                  "They may be Maurice Fitzgerald's grandparents or belong to another Fitzgerald family.")
+
+    # --- Kennington ---
+    merge_person(d, "I262557654411", "I262552727468",
+                 "A second \"Maggie Kennington\", wife of James and mother of Moses, was the same woman as "
+                 "Margaret (Maggie) Kennington of Corloughan and has been merged.")
+    merge_duplicate_families(d)
+    # Percy was attached to James and to Maggie through two half-families.
+    fam_jm = next((fid for fid, f in d["families"].items()
+                   if f["husb"] == "I262552727415" and f["wife"] == "I262552727468"), None)
+    if fam_jm:
+        for fid in [fid for fid, f in d["families"].items() if fid != fam_jm and
+                    "I262552053010" in f["chil"] and (f["husb"] in ("I262552727415", None)) and (f["wife"] in ("I262552727468", None))]:
+            merge_family(d, fid, fam_jm)
+        note("I262552053010", "His parents' family was split in two in the tree (one with James only, one with Maggie only); "
+                              "it was rejoined to James and Maggie's family.")
+    detach_spouse(d, "I262553185316", "F38",
+                  "A 1858 marriage to William Godby was attached to this Jane, who was 13 at the time. It belongs to a "
+                  "different Jane Gamble and was detached.")
+
+    # --- Gamble ---
+    for pid in ("I262557103200", "I262557103201"):
+        drop_sources(d, pid, r"sydney|australia",
+                     "Australian records (Sydney Anglican registers, Australian death index) were detached: this couple lived "
+                     "and died in Co. Waterford, so those records belong to another Gamble family.")
+
+    # --- Kickham ---
+    merge_person(d, "I262552579572", "I262552579584", "Duplicate John Kickham (Patrick Joseph's father) merged.")
+    merge_person(d, "I262552579573", "I262552579585", "Duplicate Mary Walsh (Patrick Joseph's mother) merged.")
+    early = ("The 18th-century Kickham line of Kilvenmon, Mullinahone, appears in the tree twice with different parents. "
+             "The copies have been combined, so the alternative parents both show. Neither version is backed by records; "
+             "treat these generations as unproven.")
+    for a, b in (("I262557481716", "I262557481718"), ("I262557482014", "I262557481717"),
+                 ("I262557482019", "I262557480968"), ("I262594648866", "I262557482003"),
+                 ("I262599093901", "I262594648856")):
+        merge_person(d, a, b, early)
+
+    # --- Fitzgerald siblings duplicated when the two Gubbins families were combined ---
+    for a, b in (("I262562602008", "I262553312191"), ("I262562601961", "I262553312192"),
+                 ("I262562602038", "I262553312197"), ("I262562601923", "I262553312198"),
+                 ("I262562601993", "I262553312199")):
+        merge_person(d, a, b, "Duplicate sibling created by the two copies of Mauritius Fitzgerald's family; merged.")
+
+    # --- Other plain duplicates ---
+    merge_person(d, "I262557654491", "I262552727415",
+                 "A second James Kennington (born about 1874, from the 1911 census) was the same man and has been merged.")
+    merge_person(d, "I262557654492", "I262557654412", "Duplicate Moses Kennington (born about 1907) merged.")
+    merge_person(d, "I262599515952", "I262599515939", "Duplicate George Kirkham merged.")
+    note("I262556942324", "Laurence has two mothers in the tree, Ellenor Neill and Joan Cleary, both as wives of Thomas "
+                          "Kickham. A Mullinahone baptism record would show which is right.")
+    note("I262558357835", "Robert has two sets of parents in the tree (John Kennington with Margret, and John Kennington "
+                          "with Margaerie Margerey). The 16th-century Kennington line rests on other members' trees and "
+                          "these may be one couple.")
+
+    merge_duplicate_families(d)
+    # Nobody can be their own parent.
+    for fid, f in d["families"].items():
+        f["chil"] = [c for c in f["chil"] if c not in (f["husb"], f["wife"])]
+    for pid, p in d["people"].items():
+        p["famc"] = [f for f in p["famc"] if f in d["families"] and pid in d["families"][f]["chil"]]
+    tidy(d)
+    d["notes"] = NOTES
+    d["corrections"] = LOG
+    return d

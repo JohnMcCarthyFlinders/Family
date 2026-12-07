@@ -8,6 +8,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <style>
 :root{
   --paper:#f5f0e6; --paper-2:#ede5d4; --card:#fffdf8; --ink:#22281f; --muted:#6b6a5e;
@@ -161,6 +163,38 @@ details .body a{display:inline-block;margin:2px 10px 2px 0;font-size:14.5px}
 .cbtn:hover,.cbtn.on{background:var(--gold);color:#fff;border-color:var(--gold)}
 .btn.on{background:var(--gold);border-color:var(--gold);color:#fff}
 
+
+/* Map */
+#mapwrap{position:absolute;inset:0;z-index:0}
+#map{position:absolute;inset:0;background:#dfe6e3}
+.mapctl{z-index:500;max-width:calc(100% - 28px)}
+.mapctl .ty{display:flex;gap:10px;flex-wrap:wrap}
+.mapctl input[type=number]{width:70px;font:inherit;padding:2px 4px;border:1px solid var(--rule);border-radius:4px}
+#mLegend{z-index:500;display:flex;flex-wrap:wrap;gap:4px 12px;max-width:calc(100% - 340px)}
+#mLegend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+#mLegend i.ap{border:1.5px dashed #777;background:transparent}
+.mpop{font:14px/1.4 var(--sans)}
+.mpop ul{list-style:none;padding:0;margin:6px 0;max-height:220px;overflow:auto}
+.mpop li{padding:2px 0;border-bottom:1px solid #eee}
+.mpop .y{display:inline-block;min-width:38px;color:var(--gold);font-weight:600}
+.mpop .btn{font-size:13px;padding:3px 8px}
+.pnum span{display:grid;place-items:center;width:18px;height:18px;border-radius:50%;color:#fff;font:600 11px var(--sans);border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4)}
+/* Photos */
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.th{border:1px solid var(--rule);background:var(--card);border-radius:6px;padding:0;overflow:hidden;text-align:left;cursor:pointer}
+.th img{width:100%;height:110px;object-fit:cover;display:block;background:var(--paper-2)}
+.th span{display:block;font-size:12px;padding:4px 6px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.th:hover,.th.on{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.card.media{border-top-color:#5b4a3a;width:380px}
+.card .full{width:100%;max-height:320px;object-fit:contain;background:#1d1d1a;border-radius:4px;display:block}
+.seal img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.seal.ph{background:var(--paper-2);overflow:hidden;padding:0}
+.portrait{float:right;width:150px;margin:0 0 10px 16px}
+.portrait img{width:100%;border-radius:5px;display:block;cursor:pointer}
+.fixed{font-size:13.5px;background:#eef2ee;border:1px solid #cfdccf;border-radius:5px;padding:8px 10px;margin:8px 0}
+.fixed ul{margin:4px 0 0;padding-left:18px}
+.gal{margin-bottom:28px}
+
 /* Desk of pinned cards */
 .desk{position:fixed;left:280px;right:0;bottom:29px;z-index:15;pointer-events:none;display:flex;flex-direction:column;align-items:flex-end;padding:0 12px 10px}
 .desk.empty{display:none}
@@ -223,6 +257,7 @@ body>footer{font-size:12.5px;color:var(--muted);padding:6px 20px;border-top:1px 
   <nav id="nav">
     <a href="#/person" data-v="person">Person</a>
     <a href="#/chart" data-v="chart">Tree chart</a>
+    <a href="#/map" data-v="map">Map</a>
     <a href="#/lifespans" data-v="lifespans">Lifespans</a>
     <a href="#/surnames" data-v="surnames">Surnames</a>
     <a href="#/places" data-v="places">Places</a>
@@ -406,7 +441,7 @@ function viewPerson(id){
   const nameCites = sup(p.cites);
   const html = `<div class="page">
     <div class="ptitle">
-      <div class="seal ${p.sex}">${esc((p.given||"?")[0])}${esc((p.surname||"")[0]||"")}</div>
+      ${portraitOf(id)?`<div class="seal ph" style="cursor:pointer" onclick="toggleCard('m','${portraitOf(id).id}')"><img src="${esc(portraitOf(id).thumb||portraitOf(id).file)}" alt=""></div>`:`<div class="seal ${p.sex}">${esc((p.given||"?")[0])}${esc((p.surname||"")[0]||"")}</div>`}
       <div>
         <h2>${esc(name(p))}${nameCites}</h2>
         ${years(p)?`<div class="years">${esc(years(p))}</div>`:""}
@@ -420,6 +455,7 @@ function viewPerson(id){
       </div>
     </div>
     ${(()=>{ const pl = personPlace(p); return `<section class="biosec ${pl?"":"noimg"}"><div><h3>Biography</h3><div class="bio">${bioHtml(id)}</div>${checksHtml(id)}</div>${pl?`<div>${figure(pl)}<button class="btn" style="margin-top:8px" data-card="pl:${pl.key}" onclick="toggleCard('pl','${pl.key}')">Pin place card</button></div>`:""}</section>`; })()}
+    ${(MEDIA_BY[id]||[]).length?`<section class="gal"><h3>Photographs &amp; documents</h3>${thumbs(MEDIA_BY[id])}</section>`:""}
     <div class="grid">
       <section><h3>Life events</h3>${timeline}</section>
       <section class="fam">
@@ -587,6 +623,117 @@ function viewSources(openId){
   document.title = `Sources · ${D.name}`;
 }
 
+/* ---------- family photos & documents ---------- */
+let MEDIA = {}, MEDIA_BY = {};
+function indexMedia(list){
+  MEDIA = {}; MEDIA_BY = {};
+  list.forEach(m => { MEDIA[m.id] = m; m.people.forEach(p => (MEDIA_BY[p] ??= []).push(m)); });
+  const rank = m => (m.cat === "photo" || m.cat === "portrait") ? 0 : m.cat === "headstone" ? 1 : 2;
+  Object.values(MEDIA_BY).forEach(a => a.sort((x, y) => rank(x) - rank(y) || (x.year||9999) - (y.year||9999)));
+}
+const portraitOf = id => { const a = MEDIA_BY[id] || []; return a.find(m => m.prim?.includes(id) && m.cat !== "document") || a.find(m => m.cat === "photo" || m.cat === "portrait"); };
+const CAT = {photo:"Photograph", portrait:"Portrait", document:"Document", headstone:"Headstone", other:"Other"};
+function thumbs(list){
+  return `<div class="thumbs">${list.map(m => `<button class="th" data-card="m:${m.id}" onclick="toggleCard('m','${m.id}')" title="${esc(m.title)}">
+    <img loading="lazy" src="${esc(m.thumb||m.file)}" alt="${esc(m.title)}"><span>${esc(m.title)}</span></button>`).join("")}</div>`;
+}
+function mediaCard(k){
+  const m = MEDIA[k];
+  return `<article class="card media" data-key="m:${k}">
+    <header><span class="seal sm pin">${m.cat==="document"?"📄":m.cat==="headstone"?"🪦":"📷"}</span><div><h5>${esc(m.title)}</h5><small>${esc(CAT[m.cat]||"Image")}${m.date?` · ${esc(m.date)}`:""}${m.place?` · ${esc(m.place)}`:""}</small></div>
+      <button class="x" title="Close card" onclick="toggleCard('m','${k}')">×</button></header>
+    <div class="cbody"><a href="${esc(m.file)}" target="_blank" rel="noopener" title="Open full size"><img class="full" src="${esc(m.file)}" alt="${esc(m.title)}"></a>
+      ${m.desc?`<p>${esc(m.desc)}</p>`:""}
+      <div class="tags">${m.people.filter(p=>P[p]).map(p=>`<button class="tag ${P[p].sex}" data-card="p:${p}" onclick="toggleCard('p','${p}')">${esc(name(P[p]))} <small>${esc(years(P[p]))}</small></button>`).join("")}</div>
+      <p class="note">From the family's Ancestry gallery.</p>
+    </div></article>`;
+}
+
+/* ---------- map ---------- */
+let GEO = {}, theMap = null, pathLayer = null;
+const mapState = {who:"anc", types:{BIRT:1,BAPM:1,MARR:1,RESI:1,DEAT:1,BURI:1,OCCU:1,PROB:0}, y0:1700, y1:2030};
+const geoOf = place => place ? GEO[place.trim()] : null;
+const SURN_COL = ["#3d5f7a","#8a4a52","#a87c2f","#476b55","#6b4f8a","#2f7f84","#9a5b2e","#5e6b2f"];
+function mapEvents(){
+  const anc = ancestorsMap(HOME), out = [];
+  const keep = id => mapState.who === "all" || anc.has(id);
+  Object.values(P).forEach(p => {
+    if (!keep(p.id)) return;
+    p.events.forEach(e => { const g = geoOf(e.place); if (g && mapState.types[e.type]) out.push({pid:p.id, e, g}); });
+  });
+  Object.values(F).forEach(f => f.events.forEach(e => {
+    const g = geoOf(e.place), who = [f.husb, f.wife].filter(x => x && P[x] && keep(x));
+    if (g && who.length && mapState.types[e.type]) out.push({pid:who[0], with:who[1], e, g});
+  }));
+  return out.filter(x => { const y = x.e.sort?.[0]; return y == null ? mapState.y0 <= 1700 : y >= mapState.y0 && y <= mapState.y1; });
+}
+function viewMap(){
+  if (!window.L){ $("#main").innerHTML = `<div class="page"><p class="empty">The map library didn't load. Check your connection and reload.</p></div>`; return; }
+  const ts = mapState.types;
+  $("#main").innerHTML = `<div id="mapwrap"><div id="map"></div>
+    <div class="ctl mapctl">
+      <b>Map</b>
+      <label><select id="mWho"><option value="anc">Direct ancestors of ${esc(P[HOME].given)}</option><option value="all">Everyone in the tree</option></select></label>
+      <span class="ty">${[["BIRT","Births"],["BAPM","Baptisms"],["MARR","Marriages"],["RESI","Homes & census"],["DEAT","Deaths"],["BURI","Burials"]].map(([t,l])=>`<label><input type="checkbox" data-t="${t}" ${ts[t]?"checked":""}> ${l}</label>`).join("")}</span>
+      <span class="yr">Years <input type="number" id="y0" value="${mapState.y0}" min="1400" max="2030" step="10"> – <input type="number" id="y1" value="${mapState.y1}" min="1400" max="2030" step="10"></span>
+    </div>
+    <div class="legend" id="mLegend"></div></div>`;
+  $("#mWho").value = mapState.who;
+  theMap = L.map("map", {zoomControl:false, worldCopyJump:true});
+  L.control.zoom({position:"topright"}).addTo(theMap);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom:18, attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(theMap);
+  const layer = L.layerGroup().addTo(theMap);
+  pathLayer = L.layerGroup().addTo(theMap);
+  const draw = (fit) => {
+    layer.clearLayers();
+    const evs = mapEvents(), groups = new Map();
+    evs.forEach(x => { const k = x.g.lat.toFixed(3)+","+x.g.lon.toFixed(3); (groups.get(k) || groups.set(k, {g:x.g, items:[]}).get(k)).items.push(x); });
+    const sc = {}; evs.forEach(x => { const s = P[x.pid].surname || "?"; sc[s] = (sc[s]||0)+1; });
+    const top = Object.entries(sc).sort((a,b)=>b[1]-a[1]).slice(0, SURN_COL.length).map(x=>x[0]);
+    const col = s => SURN_COL[top.indexOf(s)] || "#7a7466";
+    const pts = [];
+    groups.forEach(({g, items}) => {
+      const cnt = {}; items.forEach(x => { const s = P[x.pid].surname||"?"; cnt[s]=(cnt[s]||0)+1; });
+      const main = Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0][0];
+      const ppl = new Set(items.map(x=>x.pid)).size;
+      const mk = L.circleMarker([g.lat, g.lon], {radius: 5 + Math.sqrt(ppl)*2.6, color: col(main), weight: g.approx?1.5:2, dashArray: g.approx?"3 3":null, fillColor: col(main), fillOpacity: g.approx?0.15:0.55}).addTo(layer);
+      items.sort((a,b)=>(a.e.sort?.[0]??9999)-(b.e.sort?.[0]??9999));
+      const pl = placeFor(items[0].e.place);
+      const places = [...new Set(items.map(x=>x.e.place))];
+      mk.bindPopup(() => `<div class="mpop"><b>${esc(places[0])}</b>${places.length>1?`<small> and ${places.length-1} spelling${places.length>2?"s":""}</small>`:""}
+        ${g.approx?`<div class="note">Approximate position: only ${esc(g.q.split(",")[0])} could be found on the map.</div>`:""}
+        <ul>${items.slice(0,60).map(x=>`<li><span class="y">${x.e.sort?.[0]??"?"}</span> ${esc(x.e.label)} · <a href="#" onclick="toggleCard('p','${x.pid}');return false">${esc(name(P[x.pid]))}</a>${x.with?` &amp; <a href="#" onclick="toggleCard('p','${x.with}');return false">${esc(name(P[x.with]))}</a>`:""}</li>`).join("")}</ul>
+        ${pl?`<button class="btn" onclick="toggleCard('pl','${pl.key}')">📍 Pin card for ${esc(pl.name)}</button>`:""}</div>`, {maxWidth: 340});
+      mk.bindTooltip(`${esc(places[0].split(",")[0])} · ${ppl} ${ppl===1?"person":"people"}`);
+      pts.push([g.lat, g.lon]);
+    });
+    $("#mLegend").innerHTML = top.map(s=>`<span><i style="background:${col(s)}"></i>${esc(s)}</span>`).join("") + `<span><i class="ap"></i>approximate</span><span>Pinned people's life paths are drawn as lines.</span>`;
+    if (fit && pts.length) theMap.fitBounds(pts, {padding:[40,40], maxZoom:9});
+    drawPaths();
+  };
+  document.querySelectorAll(".mapctl input, .mapctl select").forEach(el => el.onchange = () => {
+    mapState.who = $("#mWho").value;
+    document.querySelectorAll(".mapctl [data-t]").forEach(c => mapState.types[c.dataset.t] = c.checked ? 1 : 0);
+    mapState.y0 = +$("#y0").value || 1400; mapState.y1 = +$("#y1").value || 2030;
+    draw(el.id === "mWho");
+  });
+  draw(true);
+  document.title = `Map · ${D.name}`;
+}
+function drawPaths(){
+  if (!theMap || !pathLayer || !document.getElementById("map")) return;
+  pathLayer.clearLayers();
+  openCards.filter(c => c.t === "p").forEach((c, i) => {
+    const p = P[c.k]; if (!p) return;
+    const evs = [...p.events, ...p.fams.flatMap(f => F[f]?.events || [])].filter(e => geoOf(e.place))
+      .sort((a,b)=>(a.sort?a.sort[0]*1e4+a.sort[1]*100+a.sort[2]:1e9)-(b.sort?b.sort[0]*1e4+b.sort[1]*100+b.sort[2]:1e9));
+    const pts = []; evs.forEach(e => { const g = geoOf(e.place), ll = [g.lat, g.lon]; if (!pts.length || pts[pts.length-1][0] !== ll[0] || pts[pts.length-1][1] !== ll[1]) pts.push(ll); });
+    const colr = {M:"#3d5f7a",F:"#8a4a52"}[p.sex] || "#7a7466";
+    if (pts.length > 1) L.polyline(pts, {color: colr, weight: 3, opacity: .85, dashArray: "8 6"}).addTo(pathLayer).bindTooltip(name(p));
+    pts.forEach((ll, j) => L.marker(ll, {icon: L.divIcon({className:"pnum", html:`<span style="background:${colr}">${j+1}</span>`, iconSize:[18,18]})}).addTo(pathLayer).bindTooltip(`${name(p)}: stop ${j+1}`));
+  });
+}
+
 /* ---------- biographies, places & pinned cards ---------- */
 let R = {}, PL = [];
 const LIC = {"CC BY-SA 2.0":"https://creativecommons.org/licenses/by-sa/2.0/","CC BY-SA 3.0":"https://creativecommons.org/licenses/by-sa/3.0/","CC BY-SA 4.0":"https://creativecommons.org/licenses/by-sa/4.0/","CC BY 3.0":"https://creativecommons.org/licenses/by/3.0/","CC0":"https://creativecommons.org/publicdomain/zero/1.0/"};
@@ -663,6 +810,8 @@ function bioHtml(id, {short=false}={}){
 function checksHtml(id){
   const r = R[id], src = sourcing(id);
   let h = `<div class="srcq ${src.k}">${esc(src.label)}</div>`;
+  const fx = D.notes?.[id];
+  if (fx?.length) h += `<div class="fixed"><b>Tidied in this viewer</b><ul>${fx.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>`;
   if (r?.checks?.length) h += `<div class="checks"><b>Worth checking</b><ul>${r.checks.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>`;
   if (r?.records?.length) h += `<div class="recs"><b>Original records</b>${r.records.map(x=>`<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.label)} ↗</a>`).join("")}</div>`;
   return h;
@@ -680,27 +829,29 @@ function toggleCard(t, k){
   renderDesk(i < 0 ? cardKey({t,k}) : null);
 }
 function renderDesk(flash){
-  openCards = openCards.filter(c => c.t==="p" ? P[c.k] : placeByKey(c.k));
+  openCards = openCards.filter(c => c.t==="p" ? P[c.k] : c.t==="m" ? MEDIA[c.k] : placeByKey(c.k));
   store.set("fv-open", openCards); store.set("fv-mode", deskMode);
   const desk = $("#desk");
   desk.className = `desk ${deskMode}${openCards.length ? "" : " empty"}`;
   $("#deskCount").textContent = `${openCards.length} card${openCards.length===1?"":"s"}`;
-  $("#cards").innerHTML = [...openCards].reverse().map(c => c.t==="p" ? personCard(c.k) : placeCard(c.k)).join("");
+  $("#cards").innerHTML = [...openCards].reverse().map(c => c.t==="p" ? personCard(c.k) : c.t==="m" ? mediaCard(c.k) : placeCard(c.k)).join("");
   document.querySelectorAll(".node").forEach(n => n.classList.toggle("open", isOpen("p", n.dataset.id)));
   document.querySelectorAll("[data-card]").forEach(b => { const [t,k] = b.dataset.card.split(":"); b.classList.toggle("on", isOpen(t,k)); });
+  drawPaths();
   if (flash){ const el = document.querySelector(`.card[data-key="${flash}"]`); if (el){ el.classList.add("flash"); $("#cards").scrollTo({top:0, left:0, behavior:"smooth"}); } }
 }
 function personCard(id){
   const p = P[id], pl = personPlace(p);
   const places = [...new Map(p.events.map(e=>placeFor(e.place)).filter(Boolean).map(x=>[x.key,x])).values()];
   return `<article class="card ${p.sex}" data-key="p:${id}">
-    <header><span class="seal sm ${p.sex}">${esc((p.given||"?")[0])}${esc((p.surname||"")[0]||"")}</span>
+    <header>${portraitOf(id)?`<span class="seal sm ph"><img src="${esc(portraitOf(id).thumb||portraitOf(id).file)}" alt=""></span>`:`<span class="seal sm ${p.sex}">${esc((p.given||"?")[0])}${esc((p.surname||"")[0]||"")}</span>`}
       <div><h5>${esc(name(p))}</h5><small>${esc(years(p))}${id!==HOME?` · ${esc(cap(relation(id)))}`:""}</small></div>
       <button class="x" title="Close card" onclick="toggleCard('p','${id}')">×</button></header>
     <div class="cbody">
-      ${figure(pl)}
+      ${portraitOf(id) ? `<a href="#" onclick="toggleCard('m','${portraitOf(id).id}');return false"><img class="full" src="${esc(portraitOf(id).file)}" alt="${esc(portraitOf(id).title)}"></a>` : figure(pl)}
       <div class="bio">${bioHtml(id,{short:true})}</div>
       ${checksHtml(id)}
+      ${(MEDIA_BY[id]||[]).length?`<div class="tags">${MEDIA_BY[id].map(m=>`<button class="tag" data-card="m:${m.id}" onclick="toggleCard('m','${m.id}')">${m.cat==="document"?"📄":m.cat==="headstone"?"🪦":"📷"} ${esc(m.title.slice(0,28))}</button>`).join("")}</div>`:""}
       ${places.length?`<div class="tags">${places.map(x=>`<button class="tag" data-card="pl:${x.key}" onclick="toggleCard('pl','${x.key}')">📍 ${esc(x.name)}</button>`).join("")}</div>`:""}
     </div>
     <footer><a href="#/person/${id}">Profile</a><a href="#/chart/${id}">Centre chart</a></footer>
@@ -733,13 +884,16 @@ const cardBtn = id => `<button class="cbtn" data-card="p:${id}" title="Pin a car
 /* ---------- router ---------- */
 function route(){
   const [, view = "person", arg] = location.hash.replace(/^#/,"").split("/");
-  if ((view === "person" || view === "chart") && arg && P[arg]) focus = arg;
+  const a2 = arg && !P[arg] && D.merged?.[arg] ? D.merged[arg] : arg;
+  if ((view === "person" || view === "chart") && a2 && P[a2]) focus = a2;
   document.querySelectorAll("#nav a").forEach(a => {
     a.classList.toggle("on", a.dataset.v === view);
     if (a.dataset.v === "person" || a.dataset.v === "chart") a.href = `#/${a.dataset.v}/${focus}`;
   });
   $("#side").classList.remove("open");
+  if (view !== "map") theMap = null;
   if (view === "chart") viewChart(focus);
+  else if (view === "map") viewMap();
   else if (view === "lifespans") viewLifespans();
   else if (view === "surnames") viewSurnames();
   else if (view === "places") viewPlaces();
@@ -749,13 +903,13 @@ function route(){
   renderDesk();
 }
 
-Promise.all(["data/tree.json","data/research.json","data/places.json"].map(u => fetch(u).then(r => r.json()))).then(([data, research, places]) => {
-  R = research; PL = places;
+Promise.all(["data/tree.json","data/research.json","data/places.json","data/geo.json","data/media.json"].map(u => fetch(u).then(r => r.ok ? r.json() : (u.includes("media") ? [] : {})))).then(([data, research, places, geo, media]) => {
+  R = research; PL = places; GEO = geo; indexMedia(media);
   D = data; P = D.people; F = D.families; S = D.sources; HOME = D.home; focus = HOME;
   homeAnc = ancestorsMap(HOME);
   $("#treeName").textContent = D.name;
   $("#treeMeta").textContent = `${Object.keys(P).length} people`;
-  $("#foot").innerHTML = `Exported from Ancestry on ${esc(D.exported)}. Biographies draw on the 1901 and 1911 census returns (National Archives of Ireland) and the tree's own entries. Place photographs: Wikimedia Commons, credited on each image.`;
+  $("#foot").innerHTML = `Exported from Ancestry on ${esc(D.exported)}. Census returns: National Archives of Ireland. Place photos: Wikimedia Commons (credited). Family photos: the family's Ancestry gallery. Map © OpenStreetMap contributors.`;
   buildSidebar(); setupSearch();
   $("#menuBtn").onclick = () => $("#side").classList.toggle("open");
   setupDesk();

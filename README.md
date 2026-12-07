@@ -16,11 +16,18 @@ A bespoke viewer for the McCarthy Family Tree, exported from Ancestry as GEDCOM.
 - Everyone else gets a short summary written from the tree's own entries; people who may be living get none.
 - Click a person in the chart or lifespans, ❐ on a family chip, or 📍 on a place to pin a card. Cards stay until closed (×), and can be tiled or lined up side by side.
 
+## Map
+`data/geo.json` holds coordinates for every place name in the tree (geocoded with OpenStreetMap's Photon and Nominatim services). Places that could only be located at parish or county level are marked approximate and drawn as dashed circles. Pinned people's life paths are drawn as numbered lines.
+
+## Corrections
+`tools/corrections.py` fixes errors in the Ancestry tree each time the data is rebuilt: merging duplicate people, removing a wrong parent link and a wrong marriage, detaching Australian records from an Irish couple, and dropping an impossible death date. Every change is listed on the affected person's page under "Tidied in this viewer". The Ancestry tree itself is unchanged.
+
 ## Updating the data
 1. On Ancestry: Trees → Tree settings → Export tree → download the GEDCOM zip.
 2. Unzip it and run:
    ```
    python3 tools/gedcom2json.py "McCarthy Family Tree.ged" data/tree.json
+   python3 tools/media2json.py "McCarthy Family Tree.ged" photos.zip   # optional, rebuilds media/
    ```
 3. Commit and push `data/tree.json`.
 
