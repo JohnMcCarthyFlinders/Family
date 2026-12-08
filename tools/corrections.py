@@ -272,8 +272,6 @@ def apply(d):
                  "A second James Kennington (born about 1874, from the 1911 census) was the same man and has been merged.")
     merge_person(d, "I262557654492", "I262557654412", "Duplicate Moses Kennington (born about 1907) merged.")
     merge_person(d, "I262599515952", "I262599515939", "Duplicate George Kirkham merged.")
-    note("I262556942324", "Laurence has two mothers in the tree, Ellenor Neill and Joan Cleary, both as wives of Thomas "
-                          "Kickham. A Mullinahone baptism record would show which is right.")
     note("I262558357835", "Robert has two sets of parents in the tree (John Kennington with Margret, and John Kennington "
                           "with Margaerie Margerey). The 16th-century Kennington line rests on other members' trees and "
                           "these may be one couple.")
@@ -311,6 +309,43 @@ def apply(d):
 
     import register_fixes
     register_fixes.run(d, note, LOG)
+    # ---- Kickham line: rebuilt from the Mullinahone and Ballingarry Catholic registers ----
+    def famof(h, w):
+        for k, f in d["families"].items():
+            if f["husb"] == h and f["wife"] == w:
+                return k
+    KR = "the Mullinahone Catholic baptism register (Laurence, 8 May 1816: 'Thos Kickham and Ellenor Neill')"
+    fc = famof("I262557480968", "I262557480969")
+    if fc:
+        detach_child(d, "I262556942324", fc,
+                     "Laurence's mother is Ellen (Ellenor) Neill, not Joan Cleary: so says " + KR + ". The second set of parents was removed.")
+    for f in (famof("I262557481718", None), famof("I262557482003", "I262557482005")):
+        if f:
+            detach_child(d, "I262557480968", f,
+                         "Thomas Kickham (husband of Ellen Neill) was detached from his supposed parents. One of them, Charles Joseph Kickham, was born in 1752, seven years after the 1745 birth the tree gave Thomas, and the other set (Thomas Kickham and Mary Elliot) had already been given as Charles Joseph's own parents. "
+                         "Thomas's children were baptised at Mullinahone in 1812–1819, so he was born about 1780–90; the Mullinahone registers begin only in 1809, so no record names his parents.")
+    P = d["people"]
+    if "I262557480968" in P:
+        ev = [e for e in P["I262557480968"]["events"] if e["type"] not in ("BIRT", "DEAT")]
+        ev.append({"type": "BIRT", "label": "Birth", "date": "abt 1785", "sort": [1785, 0, 0], "place": "Mullinahone, Tipperary, Ireland"})
+        P["I262557480968"]["events"] = ev
+        note("I262557480968", "Birth changed from 1745 to about 1785 (his children were baptised in 1812–1819), and the death in 1841 at 96 removed; it did not fit, and probably belongs to the Laurence Kickham of Kilvemnon who died on 19 March 1841.")
+    f = famof("I262557481718", None)
+    fj = famof("I262594648509", "I262594648861")
+    if fj:
+        detach_child(d, "I262557481718", fj, "Charles Joseph Kickham (born 1752) had two sets of parents in the tree; the link to Charles Kickham and Judith McDaniel was removed, leaving Thomas Kickham and Mary Elliot. Neither set is documented.")
+    for k, f2 in list(d["families"].items()):
+        if "I262594648852" in f2["chil"] and f2["husb"] == "I262599090974":
+            detach_child(d, "I262594648852", k,
+                         "'James Kirkham Kickham' (born 1626) was detached from the Kirkhams of Poulton-le-Fylde, Lancashire. Kickham and Kirkham are different surnames, and nothing links this Lancashire family to Mullinahone; the connection came from online trees.")
+    NOTES["I262557480968"] = [n for n in NOTES.get("I262557480968", []) if not n.startswith("The 18th-century Kickham line")]
+    drop_event(d, "I262599515967", "DEAT", "abt 1791", "Removed a death 'about 1791' for John Kirkham, born 1605 – that would make him 186.")
+    drop_event(d, "I262599515961", "DEAT", "abt 1783", "Removed a death 'about 1783' for Elizabeth Kirkham, whose siblings were born in the 1560s–80s.")
+    merge_person(d, "I262599515964", "I262599515972",
+                 "'Alice Bleasdell' and 'Alice Kirkham' were the same woman: both are John Thomas Kirkham's wife and both died on 2 June 1621. Merged.")
+    merge_person(d, "I262599515969", "I262599090974",
+                 "'William George Kirkham' and 'Thomas William Allport Kirkham' were the same man: born at Poulton in March 1599/1600 and died at Woodplumpton on 22 December 1664. Merged.")
+
     merge_person(d, "I262553185131", "I262552053401",
                  "Two entries for William Warren Carr junior (born 1903 and about 1904) were the same boy, born 25 Feb 1904; merged.")
     if "I262552053401" in d["people"]:

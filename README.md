@@ -19,6 +19,10 @@ A bespoke viewer for the McCarthy Family Tree, exported from Ancestry as GEDCOM.
 ## Family photographs
 `media/` holds 94 photographs, portraits, headstones and document scans from the family's Ancestry gallery (resized to 1400 px, with thumbnails in `media/thumb/`), and `data/media.json` links each to the people it shows. `tools/media2json.py` builds them from an Ancestry media zip. It leaves out a Find a Grave photo, a church logo and two screenshots of other websites, and merges identical images attached to several people.
 
+## Records seen (screen captures)
+
+Some person pages have a **Records seen** section: screen captures of the index entries (FamilySearch, irishgenealogy.ie) that the biography rests on, each linked to the original record. They are kept in `media/evidence/` and listed in `data/evidence.json` (same fields as `data/media.json`, plus `url` and `via`).
+
 ## Map
 
 The map colours places by religion by default (Church of Ireland / England, Catholic, both, or not known), with a switch back to surnames. Religion comes from `data/religion.json`, built by `tools/religion.py` when the tree is rebuilt. Each person is marked as recorded (census, church marriage, clergy post), inferred from close family, or assumed by period. Religion is never shown for people who may be living, and is only inferred for people born before the 1911 census.
