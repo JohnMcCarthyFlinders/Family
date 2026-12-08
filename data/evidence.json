@@ -302,5 +302,140 @@
   "h": 533,
   "url": "https://www.irishgenealogy.ie/view/?record_id=cima-3314790",
   "via": "Civil records index, irishgenealogy.ie (Department of Culture)"
+ },
+ {
+  "id": "ev-cced-thomas-kenington-1638",
+  "file": "media/evidence/cced-thomas-kenington-1638.jpg",
+  "thumb": "media/evidence/thumb/cced-thomas-kenington-1638.jpg",
+  "title": "Thomas Kenington: ordained deacon 1638 and priest 1639, Carlisle",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "CCEd person 62153. Ordained deacon on 23 September 1638 and priest on 10 March 1639 by Barnabas Potter, Bishop of Carlisle; described as BA. Search the database for surname 'Kenington'.",
+  "year": 1638,
+  "people": [
+   "I262558356274"
+  ],
+  "prim": [],
+  "w": 1254,
+  "h": 277,
+  "url": "https://theclergydatabase.org.uk/jsp/search/index.jsp",
+  "via": "Clergy of the Church of England Database (CCEd)"
+ },
+ {
+  "id": "ev-cced-william-kennington-bonby",
+  "file": "media/evidence/cced-william-kennington-bonby.jpg",
+  "thumb": "media/evidence/thumb/cced-william-kennington-bonby.jpg",
+  "title": "William Kennington: ordination and Bonby appointments",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "CCEd person 143469. BA, Trinity College, Cambridge; ordained deacon and priest on 14 May 1594 (Peterborough); vicar of Bonby from 11 August 1595; preacher at Bonby 1609.",
+  "year": 1595,
+  "people": [
+   "I262558357702"
+  ],
+  "prim": [],
+  "w": 1254,
+  "h": 326,
+  "url": "https://theclergydatabase.org.uk/jsp/search/index.jsp",
+  "via": "Clergy of the Church of England Database (CCEd)"
+ },
+ {
+  "id": "ev-venn-thomas-kennington-1637",
+  "file": "media/evidence/venn-thomas-kennington-1637.jpg",
+  "thumb": "media/evidence/thumb/venn-thomas-kennington-1637.jpg",
+  "title": "Thomas Kennington: matriculated sizar, Trinity College, Cambridge, 1637",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "The whole of Venn's entry: no age, degree or later career is given.",
+  "year": 1637,
+  "people": [
+   "I262558356274"
+  ],
+  "prim": [],
+  "w": 1220,
+  "h": 136,
+  "url": "https://venn.lib.cam.ac.uk/cgi-bin/search-2018.pl?sur=kennington&suro=w&fir=&firo=c&cit=&cito=c&c=all&z=all&tex=&sye=&eye=&col=all&maxcount=50",
+  "via": "ACAD, A Cambridge Alumni Database (Venn)"
+ },
+ {
+  "id": "ev-venn-william-kennington-1591",
+  "file": "media/evidence/venn-william-kennington-1591.jpg",
+  "thumb": "media/evidence/thumb/venn-william-kennington-1591.jpg",
+  "title": "William Kennington: Venn's entry (Trinity c. 1591; vicar of Bonby 1595–1649)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Matriculated sizar at Trinity about 1591, BA 1594/5, ordained at Peterborough, vicar of Bonby 1595–1649, will proved at Lincoln 1649.",
+  "year": 1591,
+  "people": [
+   "I262558357702"
+  ],
+  "prim": [],
+  "w": 1220,
+  "h": 220,
+  "url": "https://venn.lib.cam.ac.uk/cgi-bin/search-2018.pl?sur=kennington&suro=w&fir=&firo=c&cit=&cito=c&c=all&z=all&tex=&sye=&eye=&col=all&maxcount=50",
+  "via": "ACAD, A Cambridge Alumni Database (Venn)"
+ },
+ {
+  "id": "ev-cspd-1651-capt-john-kenington",
+  "file": "media/evidence/cspd-1651-capt-john-kenington.jpg",
+  "thumb": "media/evidence/thumb/cspd-1651-capt-john-kenington.jpg",
+  "title": "Captain John Kenington's company of planters: Council of State warrant, 20 March 1651",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Calendar of State Papers Domestic, 1651, p. 522 (the printed table is turned sideways in the book; shown here rotated). Six captains, including John Kenington, are to raise, march and transport their companies into Ireland with their wives, children and servants, as planters as well as soldiers.",
+  "year": 1651,
+  "people": [
+   "I262558356274"
+  ],
+  "prim": [],
+  "w": 1568,
+  "h": 341,
+  "url": "https://archive.org/details/abd6186.0003.001.umich.edu/page/522/mode/1up",
+  "via": "Calendar of State Papers Domestic, Interregnum, 1651 (1877), Internet Archive"
+ },
+ {
+  "id": "ev-poulson-easington-incumbents",
+  "file": "media/evidence/poulson-easington-incumbents.jpg",
+  "thumb": "media/evidence/thumb/poulson-easington-incumbents.jpg",
+  "title": "Easington's incumbents: no institution between 1639 and 1715",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Poulson's list shows Henry Collier instituted in December 1639, then 'No institution since 1639; Fox ejected for non-conformity, in 1662'. Thomas Kennington served Easington in the 1640s as a minister put in by Parliament.",
+  "year": 1841,
+  "people": [
+   "I262558356274",
+   "I262558356155"
+  ],
+  "prim": [],
+  "w": 1175,
+  "h": 475,
+  "url": "https://archive.org/details/historyantiquiti02poul/page/374/mode/1up",
+  "via": "G. Poulson, History of Holderness, vol. 2 (1841), p. 374, Internet Archive"
+ },
+ {
+  "id": "ev-hana-kennington-1640",
+  "file": "media/evidence/hana-kennington-1640.jpg",
+  "thumb": "media/evidence/thumb/hana-kennington-1640.jpg",
+  "title": "Hana Kennington: baptism, Great Ayton, 19 April 1640",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "From the Yorkshire bishop's transcripts (Borthwick Institute). Only the father, 'Thomae', is named.",
+  "year": 1640,
+  "people": [
+   "I262558356276",
+   "I262558356274"
+  ],
+  "prim": [],
+  "w": 1254,
+  "h": 611,
+  "url": "https://www.familysearch.org/ark:/61903/1:1:682W-ZPM8",
+  "via": "FamilySearch index of the Yorkshire bishop's transcripts"
  }
 ]

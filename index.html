@@ -190,9 +190,9 @@ details .body a{display:inline-block;margin:2px 10px 2px 0;font-size:14.5px}
 .th{border:1px solid var(--rule);background:var(--card);border-radius:6px;padding:0;overflow:hidden;text-align:left;cursor:pointer}
 .th img{width:100%;height:110px;object-fit:cover;display:block;background:var(--paper-2)}
 .th span{display:block;font-size:12px;padding:4px 6px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.recs .thumbs{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
-.recs .th img{height:130px;object-fit:cover;object-position:center top;background:#fff}
-.recs .th span{white-space:normal}
+.evid .thumbs{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.evid .th img{height:130px;object-fit:contain;object-position:center;background:#fff}
+.evid .th span{white-space:normal}
 .th:hover,.th.on{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
 .card.mcard{border-top-color:#5b4a3a;width:360px}
 .card .full{width:100%;max-height:320px;object-fit:contain;background:#1d1d1a;border-radius:4px;display:block}
@@ -470,7 +470,7 @@ function viewPerson(id){
       return `<section class="biosec ${side?"":"noimg"}"><div><h3>Biography</h3><div class="bio">${bioHtml(id)}</div>${checksHtml(id)}</div>${side?`<div>${side}</div>`:""}</section>`; })()}
     ${(()=>{ const all = MEDIA_BY[id]||[], ph = all.filter(m=>m.cat!=="record"), rc = all.filter(m=>m.cat==="record");
       return (ph.length?`<section class="gal"><h3>Photographs &amp; documents</h3>${thumbs(ph)}</section>`:"")
-        + (rc.length?`<section class="gal recs"><h3>Records seen</h3><p class="note">Screen captures of the record indexes this page relies on. Click one to enlarge it, or follow the link to the original.</p>${thumbs(rc)}</section>`:""); })()}
+        + (rc.length?`<section class="gal evid"><h3>Records seen</h3><p class="note">Screen captures of the record indexes this page relies on. Click one to enlarge it, or follow the link to the original.</p>${thumbs(rc)}</section>`:""); })()}
     <div class="grid">
       <section><h3>Life events</h3>${timeline}</section>
       <section class="fam">
