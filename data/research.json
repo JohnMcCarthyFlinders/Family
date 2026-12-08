@@ -290,7 +290,7 @@
   "checks": []
  },
  "I262552053402": {
-  "bio": "William Warren Carr was born at Lisbigney, near Ballinakill in Queen's County (Laois), about 1857, a son of Henry Carr, a farmer. On 9 November 1891, in Kilmoganny Church, he married Sarah Daniel, and they settled at Raheenarran in the Boolyglass district of west Kilkenny.\n\nThe 1901 census finds William with Sarah and six children under eight, the youngest a newborn. His occupation was transcribed as \"farmer servant\". By 1911 he was a farmer, and Sarah said they had had ten children in 19 years of marriage, seven of them living. The family was Church of Ireland. His son Albert died of wounds in France in January 1918.\n\nWilliam died at Raheenarran on 31 March 1922, aged 64, with his son James present, and is buried at Hugginstown.",
+  "bio": "\nWilliam Warren Carr came from the Protestant farming country around Abbeyleix and Ballinakill in Queen's County (Laois). He gave his own birthplace as Lisbigney, a townland just outside Ballinakill, and he was born about 1857–58.\n\n**His parents.** When he married in 1891, William named his father as Henry Carr, farmer. On 6 December 1855 a Henry Carr, son of another Henry, married Mary Warren, daughter of William Warren, at Abbeyleix. Lisbigney lies in the Abbeyleix registration district. Three things point to this couple as William's parents:\n- The date fits a first son born about 1857.\n- The place is the same.\n- William's unusual middle name is his mother's maiden name, and her father was a William Warren.\n\nCivil registration of births began only in 1864, which is why William has no birth certificate. Henry and Mary's later children do appear in the Abbeyleix birth registers: John Thomas Carr, born 3 June 1865, and George Carr, born 21 February 1868. A John Thomas Carr born in Ireland in 1865 or 1866, son of Henry, married in New York in 1889. A George Carr married Henrietta Johnstone at Abbeyleix in 1889. In 1901 a George A. Carr (born 1868 in Queen's County, Church of Ireland) was living at Haywood Demesne, Ballinakill, with Henrietta, and was working as an agent. That George was very probably William's brother.\n\nThe family was probably not poor. Griffith's Valuation (1850) lists a Henry Carr renting property on Main Street, Ballyroan, three miles from Abbeyleix, from the Rev. William N. Guinness. That may have been either Henry. A Henry Carr died in the Abbeyleix district late in 1894, aged 66, so born about 1828, which fits the bridegroom of 1855.\n\n**Kilkenny.** How William came to west Kilkenny is not known. He married Sarah Daniel in Kilmoganny Church on 9 November 1891, when he was in his early thirties, and they settled at Raheenarran in the Boolyglass district.\n- The 1901 census finds William with Sarah and six children under eight, the youngest a newborn. His occupation was transcribed as \"farmer servant\".\n- By 1911 he was a farmer. Sarah said they had had ten children in 19 years of marriage, seven of them living. The family was Church of Ireland.\n\n**In Kilkenny gaol, 1911.** On 2 October 1911 William was convicted at Kilmoganny petty sessions, before G. J. Greene, J.P., on two charges of trespass in pursuit of game. He was sentenced to fourteen days' imprisonment on each charge, the second term to follow the first. The register also notes sums of money, apparently fines and costs that he had not paid. He was committed to Kilkenny prison on 21 October. The prison register describes him as aged 54 and 5 ft 8½ in tall, with brown hair, grey eyes and a fresh complexion. He could read and write, was married and a member of the Church of Ireland, and was a farmer of 50 acres at Raheenarran. His next of kin was his wife Sarah, and his birthplace was \"Lisbigney, Ballinakill\". It is this record, in his own words, that fixes where he came from.\n\n**Later years.** His son Albert died of wounds in France in January 1918. William died at Raheenarran on 31 March 1922, aged 64, with his son James present, and is buried at Hugginstown.\n",
   "records": [
    {
     "label": "1911 census return, Raheenarran (Form A, p.1)",
@@ -299,15 +299,53 @@
    {
     "label": "1901 census return, Raheenarran (Form A)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000918090"
+   },
+   {
+    "label": "Kilkenny prison general register, October 1911, no. 413 (Ireland, Prison Registers; FamilySearch image)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:689B-12T4"
+   },
+   {
+    "label": "Civil marriage of Henry Carr and Mary Warren, Abbeyleix, 6 Dec 1855 (irishgenealogy.ie; register image)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-3248037"
+   },
+   {
+    "label": "Civil death of Henry Carr, Abbeyleix district, 1894, aged 66 (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-3997105"
+   },
+   {
+    "label": "Marriage of Henry Carr and Mary Warren, 1855 (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QP3Y-9RG8"
+   },
+   {
+    "label": "Birth of George Carr, 21 Feb 1868, parents Henry Carr and Mary Warren (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:F5GQ-6VC"
+   },
+   {
+    "label": "Birth of John Thomas Carr, 3 Jun 1865, parents Henry Carr and Mary Warren (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:FRH5-238"
+   },
+   {
+    "label": "1901 census, George A. Carr, Haywood Demesne, Ballinakill (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QPB5-BT7C"
+   },
+   {
+    "label": "Civil marriage of George Carr and Henrietta Johnstone, Abbeyleix, 24 Jun 1889 (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2156102"
    }
   ],
   "checks": [
-   "His age is 41 in 1901 but 53 in 1911, so his real birth year could be anywhere from about 1857 to 1860.",
+   "That Mary Warren was William's mother is a strong inference, from the 1855 marriage, his father's name, his middle name and his birthplace, but it has not yet been read in a record that names her as his mother. His baptism, about 1857, would be in the Church of Ireland registers of Ballinakill or Abbeyleix (check the Representative Church Body Library in Dublin, or Laois Heritage). His death certificate (1922) does not name parents.",
+   "The 1855 marriage register image at irishgenealogy.ie would give Henry and Mary's addresses, the church, and the fathers' occupations. It can be opened from the link below but could not be read here.",
+   "His age is 41 in 1901, 54 in the prison register of October 1911 and 53 in the 1911 census, so he was born about 1857–58.",
    "The tree had his death as September 1922 at Carrick-on-Suir, probably the registration quarter and district."
   ],
   "refs": [
    {
     "label": "Valerie Daniels, 'Descendants of James Daniel', handwritten notes, Piltown, December 2023 (family copy)"
+   },
+   {
+    "label": "Griffith's Valuation, Queen's County (1850): Henry Carr, Main Street, Ballyroan (askaboutireland.ie)",
+    "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Carr&firstname=Henry&baronyname=&countyname=QUEEN%27S&unionname=&parishname="
    }
   ]
  },
@@ -1450,5 +1488,86 @@
     "url": "https://humphrysfamilytree.com/Kickham/laurence.kilvemnon.html"
    }
   ]
+ },
+ "ICARRHENRY1828": {
+  "bio": "Henry Carr, son of another Henry Carr, married Mary Warren, daughter of William Warren, at Abbeyleix, Queen's County, on 6 December 1855. They were very probably the parents of William Warren Carr, who was born at Lisbigney near Ballinakill about 1857, and who named his father as Henry Carr, farmer, when he married in 1891. Their sons John Thomas (1865) and George (1868) were registered in the Abbeyleix district. A Henry Carr rented property on Main Street, Ballyroan, in 1850, and a Henry Carr died in the Abbeyleix district in late 1894, aged 66.",
+  "records": [
+   {
+    "label": "Civil marriage of Henry Carr and Mary Warren, Abbeyleix, 6 Dec 1855 (irishgenealogy.ie; register image)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-3248037"
+   },
+   {
+    "label": "Marriage, Abbeyleix, 6 Dec 1855 (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QP3Y-9RG8"
+   },
+   {
+    "label": "Civil death of Henry Carr, Abbeyleix district, 1894, aged 66 (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-3997105"
+   }
+  ],
+  "checks": [
+   "Which of the two Henry Carrs (father or son) was the Ballyroan tenant of 1850 is not known."
+  ],
+  "refs": [
+   {
+    "label": "Griffith's Valuation, Queen's County (1850): Henry Carr, Main Street, Ballyroan (askaboutireland.ie)",
+    "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Carr&firstname=Henry&baronyname=&countyname=QUEEN%27S&unionname=&parishname="
+   }
+  ]
+ },
+ "ICARRMARYW": {
+  "bio": "Mary Warren, daughter of William Warren, married Henry Carr at Abbeyleix, Queen's County, on 6 December 1855. Her sons John Thomas (1865) and George (1868) were registered with her as mother. She was very probably also the mother of William Warren Carr, who was named after her father. Warrens remained in the Abbeyleix district well into the twentieth century.",
+  "records": [
+   {
+    "label": "Civil marriage of Henry Carr and Mary Warren, Abbeyleix, 6 Dec 1855 (irishgenealogy.ie; register image)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-3248037"
+   },
+   {
+    "label": "Marriage, Abbeyleix, 6 Dec 1855 (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QP3Y-9RG8"
+   }
+  ],
+  "checks": [
+   "Her birth and death have not been found."
+  ],
+  "refs": []
+ },
+ "ICARRJOHNT1865": {
+  "bio": "John Thomas Carr was born on 3 June 1865 and registered in the Abbeyleix district, a son of Henry Carr and Mary Warren and a younger brother of William Warren Carr. A John Thomas Carr, born in Ireland about 1866 and son of Henry, married in New York County on 2 October 1889, which suggests that he emigrated.",
+  "records": [
+   {
+    "label": "Birth, 3 Jun 1865 (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:FRH5-238"
+   },
+   {
+    "label": "Marriage, New York, 2 Oct 1889 (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:249C-MH9"
+   }
+  ],
+  "checks": [
+   "The New York marriage has not been checked against the Irish birth beyond the name, the father's name and the approximate year."
+  ],
+  "refs": []
+ },
+ "ICARRGEORGE1868": {
+  "bio": "George Carr was born on 21 February 1868 and registered in the Abbeyleix district, a son of Henry Carr and Mary Warren. A George Carr married Henrietta Johnstone at Abbeyleix on 24 June 1889. In 1901 George A. Carr, aged 33, born in Queen's County and Church of Ireland, was an agent living at Haywood Demesne, Ballinakill, with Henrietta and their children Francis (born in Westmeath) and Mary Alice. He was very probably William Warren Carr's younger brother.",
+  "records": [
+   {
+    "label": "Birth, 21 Feb 1868 (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:F5GQ-6VC"
+   },
+   {
+    "label": "Civil marriage of George Carr and Henrietta Johnstone, Abbeyleix, 24 Jun 1889 (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2156102"
+   },
+   {
+    "label": "1901 census, Haywood Demesne (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QPB5-BT7C"
+   }
+  ],
+  "checks": [
+   "The identification of the Haywood agent with Henry and Mary's son rests on name, age, county and religion."
+  ],
+  "refs": []
  }
 }

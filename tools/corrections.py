@@ -346,6 +346,33 @@ def apply(d):
     merge_person(d, "I262599515969", "I262599090974",
                  "'William George Kirkham' and 'Thomas William Allport Kirkham' were the same man: born at Poulton in March 1599/1600 and died at Woodplumpton on 22 December 1664. Merged.")
 
+    # ---- William Warren Carr's parents (civil records, 2026 research) ----
+    def ev(t, label, date, sort, place=None):
+        e = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: e["place"] = place
+        return e
+    def addp(pid, given, surname, sex, events):
+        if pid not in d["people"]:
+            d["people"][pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": [], "fams": [],
+                                "events": events, "media": [], "aka": [], "cites": []}
+    if "I262552053402" in d["people"] and "FCARR1855" not in d["families"]:
+        addp("ICARRHENRY1828", "Henry", "Carr", "M", [
+            ev("BIRT", "Birth", "abt 1828", [1828, 0, 0], "Queen's County, Ireland"),
+            ev("DEAT", "Death", "1894", [1894, 10, 0], "Abbeyleix district, Laois, Ireland")])
+        addp("ICARRMARYW", "Mary", "Warren", "F", [])
+        addp("ICARRJOHNT1865", "John Thomas", "Carr", "M", [
+            ev("BIRT", "Birth", "3 Jun 1865", [1865, 6, 3], "Abbeyleix district, Laois, Ireland")])
+        addp("ICARRGEORGE1868", "George", "Carr", "M", [
+            ev("BIRT", "Birth", "21 Feb 1868", [1868, 2, 21], "Abbeyleix district, Laois, Ireland")])
+        kids = ["I262552053402", "ICARRJOHNT1865", "ICARRGEORGE1868"]
+        d["families"]["FCARR1855"] = {"id": "FCARR1855", "husb": "ICARRHENRY1828", "wife": "ICARRMARYW", "chil": kids,
+                                      "events": [ev("MARR", "Marriage", "6 Dec 1855", [1855, 12, 6], "Abbeyleix, Laois, Ireland")]}
+        d["people"]["ICARRHENRY1828"]["fams"].append("FCARR1855")
+        d["people"]["ICARRMARYW"]["fams"].append("FCARR1855")
+        for k in kids:
+            d["people"][k]["famc"].append("FCARR1855")
+        note("I262552053402", "Parents added: Henry Carr and Mary Warren, married at Abbeyleix on 6 December 1855. William's 1891 marriage names his father as Henry Carr, farmer; his middle name is Mary's maiden name; and he gave his birthplace as Lisbigney, in the Abbeyleix registration district. The link to Mary Warren is a strong inference, not yet read from a baptism.")
+
     merge_person(d, "I262553185131", "I262552053401",
                  "Two entries for William Warren Carr junior (born 1903 and about 1904) were the same boy, born 25 Feb 1904; merged.")
     if "I262552053401" in d["people"]:
