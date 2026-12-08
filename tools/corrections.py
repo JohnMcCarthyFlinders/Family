@@ -373,6 +373,25 @@ def apply(d):
             d["people"][k]["famc"].append("FCARR1855")
         note("I262552053402", "Parents added: Henry Carr and Mary Warren, married at Abbeyleix on 6 December 1855. William's 1891 marriage names his father as Henry Carr, farmer; his middle name is Mary's maiden name; and he gave his birthplace as Lisbigney, in the Abbeyleix registration district. The link to Mary Warren is a strong inference, not yet read from a baptism.")
 
+    # ---- two daughters of William Warren Carr and Sarah Daniel who died young ----
+    if "F64" in d["families"] and "ICARREVE1902" not in d["people"]:
+        addp("ICARREVE1902", "Eveline", "Carr", "F", [
+            ev("BIRT", "Birth", "23 Apr 1902", [1902, 4, 23], "Raheenarran, Kilkenny, Ireland"),
+            ev("DEAT", "Death", "1904", [1904, 0, 0], "Raheenarran, Kilkenny, Ireland")])
+        addp("ICARREVE1905", "Eveline (Eva)", "Carr", "F", [
+            ev("BIRT", "Birth", "12 Apr 1905", [1905, 4, 12], "Raheenarran, Kilkenny, Ireland"),
+            ev("DEAT", "Death", "1906", [1906, 0, 0], "Raheenarran, Kilkenny, Ireland")])
+        ch = d["families"]["F64"]["chil"]
+        for k in ("ICARREVE1902", "ICARREVE1905"):
+            ch.append(k); d["people"][k]["famc"].append("F64")
+        ch.sort(key=lambda c: next((e["sort"] for e in d["people"][c]["events"] if e["type"] == "BIRT" and e.get("sort")), [9999]))
+        note("I262552053123", "Added the two daughters named Eveline who died young (born 1902 and 1905), from the Carrick-on-Suir civil registers, making the ten children Sarah reported in 1911.")
+    if "I262552053398" in d["people"]:
+        P_ = d["people"]["I262552053398"]
+        if not any(e["type"] == "DEAT" for e in P_["events"]):
+            P_["events"].append(ev("DEAT", "Death", "1974", [1974, 0, 0], "Pembroke, Pembrokeshire, Wales"))
+            note("I262552053398", "Death added: Cecil Townsend Carr, born 10 July 1896, died 1974 at Pembroke, Wales (England and Wales death index). The birth date differs by a year from the Irish registration; the unusual name makes the match likely but not certain.")
+
     merge_person(d, "I262553185131", "I262552053401",
                  "Two entries for William Warren Carr junior (born 1903 and about 1904) were the same boy, born 25 Feb 1904; merged.")
     if "I262552053401" in d["people"]:

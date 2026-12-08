@@ -497,5 +497,87 @@
   "h": 980,
   "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Carr&firstname=Henry&baronyname=&countyname=QUEEN%27S&unionname=&parishname=",
   "via": "Griffith's Valuation, askaboutireland.ie"
+ },
+ {
+  "id": "ev-carr-children-1900-1906",
+  "file": "media/evidence/carr-children-1900-1906.jpg",
+  "thumb": "media/evidence/thumb/carr-children-1900-1906.jpg",
+  "title": "Carr births and deaths, Carrick-on-Suir district, 1900–1906",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Civil index entries with mother's surname Daniel: Herbert (1900), Olivia (1906), Eveline (1905), William (1904), and the deaths of Herbert (1903, aged 2), Eveline (1904, aged 2) and Eva (1906, aged 1).",
+  "year": 1906,
+  "people": [
+   "I262552053123",
+   "ICARREVE1905",
+   "ICARREVE1902",
+   "I262552326771",
+   "I262552053401",
+   "I262552053008"
+  ],
+  "prim": [],
+  "w": 840,
+  "h": 1415,
+  "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=&lastname=Carr&location=Carrick%20on%20Suir&yearStart=1900&yearEnd=1906&event-birth=1&event-death=1",
+  "via": "Civil records index, irishgenealogy.ie"
+ },
+ {
+  "id": "ev-carr-helena-births",
+  "file": "media/evidence/carr-helena-births.jpg",
+  "thumb": "media/evidence/thumb/carr-helena-births.jpg",
+  "title": "Two 'Helena Carr' births indexed to Sarah Daniel: 1900 [sic] and 1902",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "The first is Helena Sarah (born 29 September, probably 1899); the second, born 23 April 1902, is probably the Eveline who died in 1904.",
+  "year": 1902,
+  "people": [
+   "I262552053400",
+   "ICARREVE1902"
+  ],
+  "prim": [],
+  "w": 950,
+  "h": 450,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cibi-7153834",
+  "via": "Civil records index, irishgenealogy.ie"
+ },
+ {
+  "id": "ev-carr-albert-cwgc",
+  "file": "media/evidence/carr-albert-cwgc.jpg",
+  "thumb": "media/evidence/thumb/carr-albert-cwgc.jpg",
+  "title": "Private A. Carr, 25109: Commonwealth War Graves record",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "7th Bn Royal Irish Regiment; died 19 January 1918; buried St Sever Cemetery Extension, Rouen, P. VI. E. 6A.",
+  "year": 1918,
+  "people": [
+   "I262552053397"
+  ],
+  "prim": [],
+  "w": 960,
+  "h": 806,
+  "url": "https://www.cwgc.org/find-records/find-war-dead/casualty-details/516474/a-carr/",
+  "via": "Commonwealth War Graves Commission"
+ },
+ {
+  "id": "ev-carr-cecil-death-1974",
+  "file": "media/evidence/carr-cecil-death-1974.jpg",
+  "thumb": "media/evidence/thumb/carr-cecil-death-1974.jpg",
+  "title": "Cecil Townsend Carr: death index, Pembroke, 1974",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "England and Wales death registration index: born 10 July 1896, died 1974, Pembroke, Pembrokeshire.",
+  "year": 1974,
+  "people": [
+   "I262552053398"
+  ],
+  "prim": [],
+  "w": 1254,
+  "h": 546,
+  "url": "https://www.familysearch.org/ark:/61903/1:1:QVCT-KJQN",
+  "via": "FamilySearch index of England and Wales deaths"
  }
 ]

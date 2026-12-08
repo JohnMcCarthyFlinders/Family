@@ -359,6 +359,18 @@
    {
     "label": "1901 census return, Raheenarran (Form A)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000918090"
+   },
+   {
+    "label": "Birth: Eveline Carr, 12 Apr 1905 (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cibi-416293"
+   },
+   {
+    "label": "Death: Eveline Carr, 1904 (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4696685"
+   },
+   {
+    "label": "Death: Eva Carr, 1906 (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4863343"
    }
   ],
   "checks": [
@@ -1202,7 +1214,7 @@
   ]
  },
  "I262552053397": {
-  "bio": "Albert Edward Carr was born at Raheenarran, Kilmoganny, Co. Kilkenny, in 1896, the second son of William Warren Carr and Sarah Daniel. He was at home for the 1901 and 1911 censuses.\n\nHe enlisted at Carrick-on-Suir and joined the South Irish Horse, probably in early 1917. In the autumn of that year the regiment's men were dismounted and became the 7th (South Irish Horse) Battalion of the Royal Irish Regiment, in the 16th (Irish) Division. Private Albert Carr, no. 25109, died of wounds in France on 19 January 1918, aged 21. His service records have not survived, and the battalion war diary does not record when he was wounded. The war diary reports no incidents in the days before his death, so he was probably wounded some time earlier. His headstone reads \"25109 Private, A Carr, Royal Irish Regiment, 19th January 1918\".",
+  "bio": "Albert Edward Carr was born at Raheenarran, Kilmoganny, Co. Kilkenny, in 1896, the second son of William Warren Carr and Sarah Daniel. He was at home for the 1901 and 1911 censuses.\n\nHe enlisted at Carrick-on-Suir and joined the South Irish Horse, probably in early 1917. In the autumn of that year the regiment's men were dismounted and became the 7th (South Irish Horse) Battalion of the Royal Irish Regiment, in the 16th (Irish) Division. Private Albert Carr, no. 25109, died of wounds in France on 19 January 1918, aged 21. His service records have not survived, and the battalion war diary does not record when he was wounded. The war diary reports no incidents in the days before his death, so he was probably wounded some time earlier. He is buried in St Sever Cemetery Extension, Rouen (plot P. VI. E. 6A). Rouen was the base of a great many military hospitals, so he very probably died in hospital there after being brought back from the line. His headstone reads \"25109 Private, A Carr, Royal Irish Regiment, 19th January 1918\".",
   "records": [
    {
     "label": "Soldiers Died in the Great War: Royal Irish Regiment, 7th Battalion (Eddie's Extracts)",
@@ -1211,12 +1223,19 @@
   ],
   "checks": [
    "Valerie Daniels' notes and the tree give his birth as 17 May 1896. An online memorial gives 17 March 1896.",
-   "Soldiers Died in the Great War lists earlier numbers for him, 230212 and 2673 (South Irish Horse).",
-   "His cemetery is not named in the sources to hand. The Commonwealth War Graves Commission record would give it."
+   "Soldiers Died in the Great War gives his birthplace and residence as Kilmoganny, enlistment at Carrick-on-Suir, and earlier numbers 230212 (Army Service Corps) and 2673 (South Irish Horse), so he first served with the Army Service Corps."
   ],
   "refs": [
    {
     "label": "Valerie Daniels, 'Descendants of James Daniel', handwritten notes, Piltown, December 2023 (family copy)"
+   },
+   {
+    "label": "Commonwealth War Graves Commission: Private A. Carr, 25109, 7th Bn Royal Irish Regiment",
+    "url": "https://www.cwgc.org/find-records/find-war-dead/casualty-details/516474/a-carr/"
+   },
+   {
+    "label": "Soldiers Died in the Great War: Royal Irish Regiment, 7th Battalion (transcription)",
+    "url": "https://eddiesextracts.com/rohsdgw/royalirishregiment/riregimentbat07.html"
    }
   ]
  },
@@ -1243,9 +1262,16 @@
   ]
  },
  "I262552053398": {
-  "bio": "Cecil Townsend Carr, a son of William Warren Carr and Sarah Daniel, was born at Raheenarran on 9 July 1897 and was at home for the 1901 and 1911 censuses.",
-  "records": [],
-  "checks": [],
+  "bio": "\nCecil Townsend Carr, a son of William Warren Carr and Sarah Daniel, was born at Raheenarran in July 1897 (his birth was registered at Carrick-on-Suir in the July–September quarter of that year). He was at home for the 1901 and 1911 censuses. His middle name, like his brother Herbert's \"McWilliam\", seems to honour a family connection that has not yet been traced.\n\nHe does not appear in the Irish civil records of marriages or deaths, which suggests that he left Ireland. The England and Wales death index records a Cecil Townsend Carr, born on 10 July 1896, who died at Pembroke, in Pembrokeshire, Wales, in 1974. With so unusual a name this is very probably him. Pembroke Dock was a naval dockyard and army garrison town, and the year's difference in his birth date is the kind of slip often made on later records.\n",
+  "records": [
+   {
+    "label": "Death index: Cecil Townsend Carr, Pembroke, 1974, born 10 Jul 1896 (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QVCT-KJQN"
+   }
+  ],
+  "checks": [
+   "The Pembroke death is matched on name and birthday only. His marriage, if any, and his 1939 Register entry would confirm it."
+  ],
   "refs": [
    {
     "label": "Valerie Daniels, 'Descendants of James Daniel', handwritten notes, Piltown, December 2023 (family copy)"
@@ -1254,8 +1280,15 @@
  },
  "I262552053400": {
   "bio": "Helena Sarah Carr, the eldest daughter of William Warren Carr and Sarah Daniel, was born at Raheenarran on 29 September 1899. She married James Tennyson; her brother James married Teresa Tennyson of Boolyglass.",
-  "records": [],
-  "checks": [],
+  "records": [
+   {
+    "label": "Birth index: Helena Carr, 29 Sep 1900 [sic], Carrick-on-Suir (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cibi-21411"
+   }
+  ],
+  "checks": [
+   "The civil birth index has a Helena Carr, mother's surname Daniel, born 29 September 1900, but Herbert was born in December 1900 and the 1901 census gives Helena's age as one. So 1899 is the likelier year: her birth was probably registered late, with the year mistaken."
+  ],
   "refs": [
    {
     "label": "Valerie Daniels, 'Descendants of James Daniel', handwritten notes, Piltown, December 2023 (family copy)"
@@ -1273,8 +1306,13 @@
   ]
  },
  "I262552053401": {
-  "bio": "William Warren Carr, the youngest son of William Warren Carr and Sarah Daniel, was born at Raheenarran on 25 February 1904 and was at home for the 1911 census.",
-  "records": [],
+  "bio": "\nWilliam Warren Carr, the youngest son of William Warren Carr and Sarah Daniel, was born at Raheenarran on 25 February 1904 and registered at Carrick-on-Suir. He was at home for the 1911 census. He does not appear in the Irish civil records of marriages (to 1947) or deaths (to 1972) under this name, so he may, like his brother Cecil, have left Ireland.\n",
+  "records": [
+   {
+    "label": "Birth: William Carr, 25 Feb 1904, mother Daniel (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cibi-4735131"
+   }
+  ],
   "checks": [],
   "refs": [
    {
@@ -1568,6 +1606,38 @@
   "checks": [
    "The identification of the Haywood agent with Henry and Mary's son rests on name, age, county and religion."
   ],
+  "refs": []
+ },
+ "ICARREVE1902": {
+  "bio": "A daughter of William Warren Carr and Sarah Daniel was born at Raheenarran on 23 April 1902 and registered at Carrick-on-Suir. The birth index gives her name as Helena, but the family's elder Helena was still living, and an Eveline Carr died in the same registration district in 1904, aged two. She was probably baptised Eveline (Valerie Daniels' notes call both of Sarah's lost daughters \"Evaline May\"). Her death left Sarah and William with a second sorrow within a year of Herbert's death in 1903.",
+  "records": [
+   {
+    "label": "Birth index: 'Helena' Carr, 23 Apr 1902, mother Daniel (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cibi-7153834"
+   },
+   {
+    "label": "Death index: Eveline Carr, 1904, aged 2 (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4696685"
+   }
+  ],
+  "checks": [
+   "The name on the birth register should be checked against the image; the link between the 1902 birth and the 1904 death rests on age, district and the family's later use of the name."
+  ],
+  "refs": []
+ },
+ "ICARREVE1905": {
+  "bio": "Eveline Carr, a daughter of William Warren Carr and Sarah Daniel, was born at Raheenarran on 12 April 1905, a year after her elder sister of the same name had died. She was registered at Carrick-on-Suir. She died in 1906, aged one, registered as \"Eva Carr\", a few months before her sister Olivia was born.",
+  "records": [
+   {
+    "label": "Birth: Eveline Carr, 12 Apr 1905, mother Daniel (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cibi-416293"
+   },
+   {
+    "label": "Death index: Eva Carr, 1906, aged 1 (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4863343"
+   }
+  ],
+  "checks": [],
   "refs": []
  }
 }

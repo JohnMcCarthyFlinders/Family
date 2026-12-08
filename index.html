@@ -24,6 +24,14 @@ a:hover{text-decoration:underline}
 button{font:inherit;cursor:pointer}
 
 /* Header */
+.sidesel{position:relative}
+.sidesel>button{background:transparent;color:#f3ecdc;border:1px solid rgba(243,236,220,.45);border-radius:6px;padding:6px 10px;font:inherit;font-size:14px;cursor:pointer}
+.sidepop{position:absolute;right:0;top:40px;z-index:2000;background:var(--paper,#fffdf7);color:var(--ink,#222);border:1px solid #d8cfbb;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:12px 14px;width:330px;font-size:14px}
+.sidepop p{margin:0 0 8px;color:#6b6457}
+.sidepop .sl{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid #eee5d3}
+.sidepop .sl b{flex:1}
+.sidepop .sl button{font:inherit;font-size:13px;padding:3px 8px;border:1px solid #cfc5ae;background:#fff;border-radius:5px;cursor:pointer}
+.sidepop .muted{color:#8c8676;font-size:13px}
 body>header{background:var(--green);color:#f3ecdc;display:flex;align-items:center;gap:24px;padding:10px 20px;flex-wrap:wrap}
 .brand{display:flex;align-items:baseline;gap:12px}
 .brand h1{font:600 28px/1 var(--serif);margin:0;letter-spacing:.01em}
@@ -272,6 +280,7 @@ body>footer{font-size:12.5px;color:var(--muted);padding:6px 20px;border-top:1px 
     <a href="#/places" data-v="places">Places</a>
     <a href="#/sources" data-v="sources">Sources</a>
   </nav>
+  <div class="sidesel" id="sideBox"></div>
   <div class="search">
     <input id="q" type="search" placeholder="Search people…" autocomplete="off" aria-label="Search people">
     <div class="results" id="results"></div>
@@ -952,12 +961,29 @@ function route(){
   renderDesk();
 }
 
-Promise.all(["data/tree.json","data/research.json","data/places.json","data/geo.json","data/media.json","data/religion.json","data/evidence.json"].map(u => fetch(u, {cache:"no-cache"}).then(r => r.ok ? r.json() : (/media|evidence/.test(u) ? [] : {})).catch(() => (/media|evidence/.test(u) ? [] : {})))).then(([data, research, places, geo, media, religion, evidence]) => {
+const SIDE = (() => { const s = new URLSearchParams(location.search).get("side"); return s === "paternal" || s === "maternal" ? s : ""; })();
+const SIDE_NAME = {paternal: "Father's side", maternal: "Mother's side"};
+const DD = SIDE ? `data/${SIDE}/` : "data/";
+Promise.all([DD+"tree.json",DD+"research.json","data/places.json","data/geo.json",DD+"media.json",DD+"religion.json",DD+"evidence.json"].map(u => fetch(u, {cache:"no-cache"}).then(r => r.ok ? r.json() : (/media|evidence/.test(u) ? [] : {})).catch(() => (/media|evidence/.test(u) ? [] : {})))).then(([data, research, places, geo, media, religion, evidence]) => {
   R = research; PL = places; GEO = geo; REL = religion || {}; indexMedia([...(Array.isArray(media)?media:[]), ...(Array.isArray(evidence)?evidence:[])]);
   D = data; P = D.people; F = D.families; S = D.sources; HOME = D.home; focus = HOME;
   homeAnc = ancestorsMap(HOME);
   $("#treeName").textContent = D.name;
-  $("#treeMeta").textContent = `${Object.keys(P).length} people`;
+  $("#treeMeta").textContent = `${SIDE ? SIDE_NAME[SIDE] + " · " : ""}${Object.keys(P).length} people`;
+  if (SIDE) document.title = `${D.name} (${SIDE_NAME[SIDE]})`;
+  else {
+    const base = location.origin + location.pathname;
+    const lnk = s => `${base}?side=${s}`;
+    $("#sideBox").innerHTML = `<button id="shareBtn" title="Links that show only one side of the family">Share a side ▾</button>
+      <div class="sidepop" id="sidePop" hidden>
+        <p>Each link opens the site with only that side of the family: the people, the map, the tree chart and the records.</p>
+        ${["paternal","maternal"].map(s => `<div class="sl"><b>${SIDE_NAME[s]}</b><a href="${esc(lnk(s))}" target="_blank" rel="noopener">Open</a><button data-l="${esc(lnk(s))}">Copy link</button></div>`).join("")}
+        <div class="sl"><b>Whole tree</b><span class="muted">this page</span><button data-l="${esc(base)}">Copy link</button></div>
+      </div>`;
+    $("#shareBtn").onclick = e => { e.stopPropagation(); $("#sidePop").hidden = !$("#sidePop").hidden; };
+    $("#sidePop").onclick = e => { e.stopPropagation(); const b = e.target.closest("button[data-l]"); if (b) { navigator.clipboard?.writeText(b.dataset.l).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy link", 1500); }).catch(() => prompt("Copy this link:", b.dataset.l)); } };
+    document.addEventListener("click", () => { const p = $("#sidePop"); if (p) p.hidden = true; });
+  }
   $("#foot").innerHTML = `Exported from Ancestry on ${esc(D.exported)}. Census returns: National Archives of Ireland. Place photos: Wikimedia Commons (credited). Family photos: the family's Ancestry gallery. Record captures: FamilySearch and irishgenealogy.ie indexes, each linked to the original. Map © OpenStreetMap contributors.`;
   buildSidebar(); setupSearch();
   $("#menuBtn").onclick = () => $("#side").classList.toggle("open");

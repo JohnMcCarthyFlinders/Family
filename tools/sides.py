@@ -1,0 +1,104 @@
+"""Write one-sided copies of the data for sharing a single line of the family.
+
+data/paternal/ and data/maternal/ hold filtered copies of tree.json, research.json,
+media.json, evidence.json and religion.json. A side contains:
+  - the home person and their full siblings (and their descendants),
+  - the parent on that side, all of that parent's ancestors, and every descendant of those ancestors,
+  - the spouses of everyone above (shown as a name only: their own parents are left out).
+The viewer loads these copies when the page is opened with ?side=paternal or ?side=maternal.
+Run after gedcom2json.py, research.py and evidence.py.
+"""
+import json, os, re, sys
+
+SIDES = {"paternal": "husb", "maternal": "wife"}
+
+
+def people_for(d, role):
+    P, F = d["people"], d["families"]
+    home = d["home"]
+    par = [F[f][role] for f in P[home]["famc"] if F[f][role]]
+    anc, stack = set(par), list(par)
+    while stack:
+        i = stack.pop()
+        for f in P[i]["famc"]:
+            for x in (F[f]["husb"], F[f]["wife"]):
+                if x and x not in anc:
+                    anc.add(x); stack.append(x)
+    keep, stack = set(anc) | {home}, list(anc) + [home]
+    while stack:                       # all descendants of the ancestors (and of the home person)
+        i = stack.pop()
+        for f in P[i]["fams"]:
+            for c in F[f]["chil"]:
+                if c not in keep:
+                    keep.add(c); stack.append(c)
+    blood = set(keep)
+    for i in blood:                    # spouses, without their own ancestry
+        for f in P[i]["fams"]:
+            for x in (F[f]["husb"], F[f]["wife"]):
+                if x:
+                    keep.add(x)
+    return keep, blood
+
+
+def filt(d, keep, blood):
+    P, F = d["people"], d["families"]
+    fams = {}
+    for k, f in F.items():
+        h, w = f["husb"], f["wife"]
+        if (h in blood) or (w in blood) or any(c in blood for c in f["chil"]):
+            if (h in keep or not h) and (w in keep or not w):
+                g = dict(f)
+                g["chil"] = [c for c in f["chil"] if c in keep]
+                fams[k] = g
+    ppl = {}
+    for i in keep:
+        p = dict(P[i])
+        p["famc"] = [f for f in p["famc"] if f in fams and (i in blood)]
+        p["fams"] = [f for f in p["fams"] if f in fams]
+        ppl[i] = p
+    used = {c["s"] for p in ppl.values() for c in p.get("cites", []) if isinstance(c, dict) and "s" in c}
+    for p in ppl.values():
+        for e in p["events"]:
+            for c in e.get("cites", []) or []:
+                if isinstance(c, dict) and "s" in c:
+                    used.add(c["s"])
+    out = dict(d)
+    out["people"], out["families"] = ppl, fams
+    out["sources"] = {k: v for k, v in d["sources"].items() if k in used}
+    out["notes"] = {k: v for k, v in d["notes"].items() if k in keep}
+    out["merged"] = {k: v for k, v in d["merged"].items() if v in keep}
+    out["corrections"] = [c for c in d["corrections"] if any(x in keep for x in re.findall(r"I\d{6,}|I[A-Z0-9]+\d{4}", c))]
+    return out
+
+
+def main(root="."):
+    D = os.path.join(root, "data")
+    d = json.load(open(os.path.join(D, "tree.json")))
+    research = json.load(open(os.path.join(D, "research.json")))
+    religion = json.load(open(os.path.join(D, "religion.json")))
+    media = json.load(open(os.path.join(D, "media.json")))
+    evid = json.load(open(os.path.join(D, "evidence.json")))
+    for side, role in SIDES.items():
+        keep, blood = people_for(d, role)
+        os.makedirs(os.path.join(D, side), exist_ok=True)
+        t = filt(d, keep, blood)
+        t["side"] = side
+        def mfilt(lst):
+            out = []
+            for m in lst:
+                ppl = [p for p in m.get("people", []) if p in keep]
+                if ppl:
+                    m2 = dict(m); m2["people"] = ppl; m2["prim"] = [p for p in m.get("prim", []) if p in keep]
+                    out.append(m2)
+            return out
+        files = {"tree.json": t,
+                 "research.json": {k: v for k, v in research.items() if k in keep},
+                 "religion.json": {k: v for k, v in religion.items() if k in keep},
+                 "media.json": mfilt(media), "evidence.json": mfilt(evid)}
+        for name, obj in files.items():
+            json.dump(obj, open(os.path.join(D, side, name), "w"), ensure_ascii=False, separators=(",", ":"))
+        print(f"{side}: {len(t['people'])} people, {len(files['media.json'])} media, {len(files['evidence.json'])} records")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else ".")

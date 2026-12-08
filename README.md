@@ -19,6 +19,17 @@ A bespoke viewer for the McCarthy Family Tree, exported from Ancestry as GEDCOM.
 ## Family photographs
 `media/` holds 94 photographs, portraits, headstones and document scans from the family's Ancestry gallery (resized to 1400 px, with thumbnails in `media/thumb/`), and `data/media.json` links each to the people it shows. `tools/media2json.py` builds them from an Ancestry media zip. It leaves out a Find a Grave photo, a church logo and two screenshots of other websites, and merges identical images attached to several people.
 
+## Sharing one side of the family
+
+The **Share a side** button in the header gives two extra links:
+
+- `?side=paternal`: John's father's side (McCarthy, Kickham, Fitzgerald and their relatives)
+- `?side=maternal`: John's mother's side (Kennington, Carr, Daniel and their relatives)
+
+A side link loads filtered copies of the data from `data/paternal/` or `data/maternal/`, so the people, map, tree chart, sources and record captures all show that side only, and the share button is hidden. The plain address is the master link to the whole tree. These copies are a convenience for sharing, not a privacy barrier: the full data is still in this public repository.
+
+Rebuild order after any change: `tools/gedcom2json.py`, then the research and evidence scripts, then `python3 tools/sides.py`.
+
 ## Records seen (screen captures)
 
 Some person pages have a **Records seen** section: screen captures of the index entries (FamilySearch, irishgenealogy.ie) that the biography rests on, each linked to the original record. They are kept in `media/evidence/` and listed in `data/evidence.json` (same fields as `data/media.json`, plus `url` and `via`).
