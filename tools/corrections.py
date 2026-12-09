@@ -452,6 +452,14 @@ def apply(d):
             d["people"][k]["famc"].append("FDANHENSR")
         note("I262553837161", "Probable father added: Henry Daniel (born about 1775), who held land at Raheenarran in 1830. This rests on the land records and on DNA (nine of John McCarthy's DNA matches descend from Henry Daniel junior, born about 1810), not on a baptism. Treat it as a strong working hypothesis.")
 
+    # ---- Edward Boyle: very probably Sub-Constable Edward Boyle, killed at Carrickshock (2026 research) ----
+    if "I262553837179" in d["people"]:
+        eb = d["people"]["I262553837179"]
+        if not any(e["type"] == "DEAT" for e in eb["events"]):
+            eb["events"].append(ev("DEAT", "Death", "14 Dec 1831", [1831, 12, 14], "Carrickshock, near Hugginstown, Kilkenny, Ireland"))
+            eb["events"].append({"type": "OCCU", "label": "Occupation", "value": "Sub-constable, Leinster Constabulary", "date": "1831", "sort": [1831, 12, 0], "place": "Co. Kilkenny, Ireland"})
+            note("I262553837179", "Death added: very probably the Sub-Constable Edward Boyle of the Leinster Constabulary who was killed at Carrickshock on 14 December 1831. The identification rests on the name, the occupation ('Policeman' in his daughter's 1853 marriage register), the place and the dates; no record yet links the two directly.")
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
