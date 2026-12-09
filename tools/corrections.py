@@ -523,6 +523,13 @@ def apply(d):
         addev("I262553312930", {"type": "OCCU", "label": "Occupation", "value": "Ship carpenter", "date": "1882", "sort": [1882, 0, 0], "place": "Strand Street, Youghal, Cork, Ireland"})
         note("I262552054143", "Birth and mother proven by her civil birth entry (Youghal, 1882, cibi-11905252): father Michael Aherne, ship carpenter, Strand Street; mother Kate Ahern formerly O'Neill. Born 24 April 1882 in Strand Street, Youghal; birth moved from 'about 1883, Co. Cork'.")
 
+    # Kate Ahern (O'Neill)'s civil death entry, Youghal 1892 (read by John McCarthy, Dec 2026)
+    if "IONEILLKATE" in d["people"] and not any(e["type"] == "DEAT" for e in d["people"]["IONEILLKATE"]["events"]):
+        addev("IONEILLKATE", ev("BIRT", "Birth", "abt 1846", [1846, 0, 0]))
+        addev("IONEILLKATE", {"type": "OCCU", "label": "Occupation", "value": "Shopkeeper", "date": "17 Aug 1892", "sort": [1892, 8, 17], "place": "Market Square, Youghal, Cork, Ireland"})
+        addev("IONEILLKATE", ev("DEAT", "Death", "17 Aug 1892", [1892, 8, 17], "Market Square, Youghal, Cork, Ireland"))
+        note("IONEILLKATE", "Death added from the civil register (Youghal, 1892): Kate Ahern, married, 46, shopkeeper, died 17 August 1892 at Market Square of apoplexy (a few hours); informant Michael Ahern, husband, present at death, Market Square. Birth estimated from her age.")
+
     # Kate McCarthy was Catherine Dillon (Kilfinane Catholic registers)
     if "I262552335905" in d["people"] and "IMCCMARIA1857" not in d["people"]:
         k = d["people"]["I262552335905"]
