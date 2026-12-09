@@ -10,7 +10,8 @@ The scripts use fixed paths, so put things back where they were:
 git clone https://github.com/JohnMcCarthyFlinders/Family /home/claude/family
 mkdir -p /home/claude/scripts /home/claude/gedin
 cp /home/claude/family/tools/research/* /home/claude/scripts/
-# Attach "McCarthy Family Tree.ged" (the December 2026 export kept by John) and copy it to:
+# Attach "McCarthy Family Tree.ged" (the December 2026 export kept by John; it may arrive
+# as "McCarthy Family Tree.ged.txt" or inside a .zip, since chat uploads may refuse .ged) and copy it to:
 #   /home/claude/gedin/McCarthy Family Tree.ged
 ```
 
