@@ -25,6 +25,21 @@ button{font:inherit;cursor:pointer}
 
 /* Header */
 .sidesel{position:relative}
+.helpbtn{background:transparent;color:#f3ecdc;border:1px solid rgba(243,236,220,.45);border-radius:50%;width:32px;height:32px;padding:0;font-weight:700;font:inherit;font-size:14px;cursor:pointer}
+.ctitle{color:inherit;text-decoration:underline;text-decoration-color:rgba(0,0,0,.25);text-underline-offset:3px}
+.ctitle:hover{text-decoration-color:currentColor}
+.ctitle .go{font-size:.85em;opacity:.7}
+.card footer a.full{background:var(--green);color:#f3ecdc;padding:3px 10px;border-radius:5px;text-decoration:none}
+details.rnotes{margin:22px 0 8px;border:1px solid #e2d8c2;border-radius:6px;background:#fbf8f0}
+details.rnotes>summary{cursor:pointer;padding:9px 14px;font-weight:600;color:#5b5446}
+details.rnotes>summary small{font-weight:400;color:#8c8676}
+details.rnotes>div{padding:0 14px 12px;font-size:14px}
+#welcome{position:fixed;inset:0;background:rgba(30,32,26,.55);z-index:5000;display:flex;align-items:center;justify-content:center;padding:16px}
+#welcome .box{background:#fffdf7;border-radius:10px;max-width:560px;width:100%;padding:22px 26px;box-shadow:0 20px 50px rgba(0,0,0,.3);font-size:15.5px;line-height:1.5;max-height:90vh;overflow:auto}
+#welcome h2{margin:0 0 8px}
+#welcome ol{padding-left:20px;margin:10px 0}
+#welcome li{margin-bottom:6px}
+#welcome .btn{margin-top:6px}
 .sidesel>button{background:transparent;color:#f3ecdc;border:1px solid rgba(243,236,220,.45);border-radius:6px;padding:6px 10px;font:inherit;font-size:14px;cursor:pointer}
 .sidepop{position:absolute;right:0;top:40px;z-index:2000;background:var(--paper,#fffdf7);color:var(--ink,#222);border:1px solid #d8cfbb;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:12px 14px;width:330px;font-size:14px}
 .sidepop p{margin:0 0 8px;color:#6b6457}
@@ -32,7 +47,7 @@ button{font:inherit;cursor:pointer}
 .sidepop .sl b{flex:1}
 .sidepop .sl button{font:inherit;font-size:13px;padding:3px 8px;border:1px solid #cfc5ae;background:#fff;border-radius:5px;cursor:pointer}
 .sidepop .muted{color:#8c8676;font-size:13px}
-body>header{background:var(--green);color:#f3ecdc;display:flex;align-items:center;gap:24px;padding:10px 20px;flex-wrap:wrap}
+body>header{background:var(--green);color:#f3ecdc;display:flex;align-items:center;gap:16px;padding:10px 20px;flex-wrap:wrap}
 .brand{display:flex;align-items:baseline;gap:12px}
 .brand h1{font:600 28px/1 var(--serif);margin:0;letter-spacing:.01em}
 .brand small{opacity:.7;font-size:13px}
@@ -280,6 +295,7 @@ body>footer{font-size:12.5px;color:var(--muted);padding:6px 20px;border-top:1px 
     <a href="#/places" data-v="places">Places</a>
     <a href="#/sources" data-v="sources">Sources</a>
   </nav>
+  <button class="helpbtn" onclick="showHelp()" title="How to use this site" aria-label="How to use this site">?</button>
   <div class="sidesel" id="sideBox"></div>
   <div class="search">
     <input id="q" type="search" placeholder="Search people…" autocomplete="off" aria-label="Search people">
@@ -476,7 +492,7 @@ function viewPerson(id){
     ${(()=>{ const pl = personPlace(p), pt = portraitOf(id);
       const side = pt ? `<figure class="pic"><img src="${esc(pt.file)}" alt="${esc(pt.title)}" style="aspect-ratio:auto;max-height:340px;object-fit:contain;background:#1d1d1a;cursor:pointer" onclick="toggleCard('m','${pt.id}')"><figcaption>${esc(pt.title)} · family photograph</figcaption></figure>${pl?`<button class="btn" style="margin-top:8px" data-card="pl:${pl.key}" onclick="toggleCard('pl','${pl.key}')">📍 ${esc(pl.name.split(",")[0])}</button>`:""}`
         : pl ? `${figure(pl)}<button class="btn" style="margin-top:8px" data-card="pl:${pl.key}" onclick="toggleCard('pl','${pl.key}')">Pin place card</button>` : "";
-      return `<section class="biosec ${side?"":"noimg"}"><div><h3>Biography</h3><div class="bio">${bioHtml(id)}</div>${checksHtml(id)}</div>${side?`<div>${side}</div>`:""}</section>`; })()}
+      return `<section class="biosec ${side?"":"noimg"}"><div><h3>Biography</h3><div class="bio">${bioHtml(id)}</div>${linksHtml(id)}</div>${side?`<div>${side}</div>`:""}</section>`; })()}
     ${(()=>{ const all = MEDIA_BY[id]||[], ph = all.filter(m=>m.cat!=="record"), rc = all.filter(m=>m.cat==="record");
       return (ph.length?`<section class="gal"><h3>Photographs &amp; documents</h3>${thumbs(ph)}</section>`:"")
         + (rc.length?`<section class="gal evid"><h3>Records seen</h3><p class="note">Screen captures of the record indexes this page relies on. Click one to enlarge it, or follow the link to the original.</p>${thumbs(rc)}</section>`:""); })()}
@@ -487,9 +503,9 @@ function viewPerson(id){
         <h4>Parents</h4>${parents.length?parents.map(chip).join(""):`<p class="empty">Not recorded</p>`}
         <h4>Spouses &amp; children</h4>${unions || `<p class="empty">None recorded</p>`}
         <h4>Siblings</h4>${sibs.length?sibs.map(chip).join(""):`<p class="empty">None recorded</p>`}
-        ${p.media?.length?`<h4>Media on Ancestry</h4><div class="media">${p.media.map(m=>`<span>${esc(m)}</span>`).join("")}</div><p class="empty" style="font-size:13px">Images aren't included in the GEDCOM export.</p>`:""}
       </section>
     </div>
+    ${notesHtml(id)}
     ${cites.length?`<section class="cites"><h3>Sources</h3><ol>${cites.map((c,i)=>`<li id="cite-${i+1}"><a href="#/sources/${c.s}">${esc(S[c.s]?.title||"Source")}</a>${c.page?`<span class="pg">${esc(c.page)}</span>`:""}${c.url?`<a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">View original record ↗</a>`:""}</li>`).join("")}</ol></section>`:""}
   </div>`;
   $("#main").innerHTML = html;
@@ -500,15 +516,16 @@ const cap = s => s ? s[0].toUpperCase()+s.slice(1) : s;
 const safeUrl = u => /^https?:\/\//i.test(u) ? u : "#";
 
 /* ---------- hourglass chart ---------- */
-let chartState = {up: 4, down: 3};
+let chartState = {up: 99, down: 3};
 function viewChart(id){
   $("#main").innerHTML = `<div id="chart">
     <div class="ctl"><b>${esc(name(P[id]))}</b>
-      <label>Ancestors <select id="up">${[1,2,3,4,5,6,8,10].map(n=>`<option ${n===chartState.up?"selected":""}>${n}</option>`).join("")}</select></label>
+      <label>Generations back <select id="up">${[1,2,3,4,5,6,8,99].map(n=>`<option value="${n}" ${n===chartState.up?"selected":""}>${n===99?"All":n}</option>`).join("")}</select></label>
       <label>Descendants <select id="down">${[0,1,2,3,4,5,6].map(n=>`<option ${n===chartState.down?"selected":""}>${n}</option>`).join("")}</select></label>
-      <a class="btn" href="#/person/${id}">Open profile</a>
+      <a class="btn" href="#/person/${id}">Full entry for ${esc(P[id].given||name(P[id]))} →</a>
+      <button class="btn" id="helpBtn2" onclick="showHelp()">How to use this site</button>
     </div>
-    <div class="legend">Click a person to pin their card · ⊙ re-centres the chart · drag to pan · scroll to zoom · ancestors to the left, descendants to the right</div>
+    <div class="legend"><b>Click any name</b> to open a summary card, then <b>“Read the full entry”</b> · ⊙ re-centres the tree on that person · drag to move · scroll or pinch to zoom · ancestors to the left</div>
   </div>`;
   $("#up").onchange = e => { chartState.up = +e.target.value; viewChart(id); };
   $("#down").onchange = e => { chartState.down = +e.target.value; viewChart(id); };
@@ -547,10 +564,10 @@ function viewChart(id){
   const zoom = d3.zoom().scaleExtent([0.2, 2.5]).on("zoom", e => g.attr("transform", e.transform));
   svg.call(zoom);
   const bb = g.node().getBBox(), w = host.clientWidth, h = host.clientHeight;
-  const fit = 0.9*Math.min(w/bb.width, h/bb.height), k = Math.min(1, Math.max(0.7, fit));
-  // Fit everything when it is legible; otherwise centre on the focus person.
-  const cx = fit >= 0.7 ? bb.x+bb.width/2 : 0, cy = fit >= 0.7 ? bb.y+bb.height/2 : 0;
-  svg.call(zoom.transform, d3.zoomIdentity.translate(w/2 - k*cx, h/2 - k*cy + 20).scale(k));
+  const fit = 0.9*Math.min(w/bb.width, h/bb.height), k = Math.min(1, Math.max(0.55, fit));
+  // Fit everything when it is legible; otherwise start with the focus person near the right edge, ancestors fanning out to the left.
+  if (fit >= 0.55) svg.call(zoom.transform, d3.zoomIdentity.translate(w/2 - k*(bb.x+bb.width/2), h/2 - k*(bb.y+bb.height/2) + 20).scale(k));
+  else svg.call(zoom.transform, d3.zoomIdentity.translate(w - k*(bb.x+bb.width) - 40, h/2 + 20).scale(k));
   renderDesk();
 }
 const trunc = (s, n) => s.length > n ? s.slice(0, n-1)+"…" : s;
@@ -676,7 +693,7 @@ function mediaCard(k){
 
 /* ---------- map ---------- */
 let GEO = {}, theMap = null, pathLayer = null;
-const mapState = {who:"anc", types:{BIRT:1,BAPM:1,MARR:1,RESI:1,DEAT:1,BURI:1,OCCU:1,PROB:0}, y0:1700, y1:2030};
+const mapState = {who:"all", types:{BIRT:1,BAPM:1,MARR:1,RESI:1,DEAT:1,BURI:1,OCCU:1,PROB:0}, y0:1400, y1:2030};
 const geoOf = place => place ? GEO[place.trim()] : null;
 const SURN_COL = ["#3d5f7a","#8a4a52","#a87c2f","#476b55","#6b4f8a","#2f7f84","#9a5b2e","#5e6b2f"];
 let REL = {};
@@ -708,7 +725,7 @@ function viewMap(){
   $("#main").innerHTML = `<div id="mapwrap"><div id="map"></div>
     <div class="ctl mapctl">
       <b>Map</b>
-      <label><select id="mWho"><option value="anc">Direct ancestors of ${esc(P[HOME].given)}</option><option value="all">Everyone in the tree</option></select></label>
+      <label><select id="mWho"><option value="all">Everyone in the tree</option><option value="anc">Direct ancestors of ${esc(P[HOME].given)}</option></select></label>
       <label>Colour by <select id="mCol"><option value="rel">Religion</option><option value="sur">Surname</option></select></label>
       <span class="ty">${[["BIRT","Births"],["BAPM","Baptisms"],["MARR","Marriages"],["RESI","Homes & census"],["DEAT","Deaths"],["BURI","Burials"]].map(([t,l])=>`<label><input type="checkbox" data-t="${t}" ${ts[t]?"checked":""}> ${l}</label>`).join("")}</span>
       <span class="yr">Years <input type="number" id="y0" value="${mapState.y0}" min="1400" max="2030" step="10"> – <input type="number" id="y1" value="${mapState.y1}" min="1400" max="2030" step="10"></span>
@@ -768,7 +785,8 @@ function viewMap(){
     mapState.y0 = +$("#y0").value || 1400; mapState.y1 = +$("#y1").value || 2030;
     draw(el.id === "mWho");
   });
-  draw(true);
+  draw(false);
+  theMap.setView([54.3, -4.5], 6);
   document.title = `Map · ${D.name}`;
 }
 function drawPaths(){
@@ -846,22 +864,43 @@ function autoBio(id){
   const d = ev(p,"DEAT"), bu = ev(p,"BURI");
   if (d){ const age = (yr(d)&&yr(b)) ? yr(d)-yr(b) : null; out.push(`${he} died${on(d)}${at(d)}${age!=null&&age>0&&age<110?`, aged about ${age}`:""}.`); }
   if (bu) out.push(`${he} ${d?"was buried":"is buried"}${at(bu)}.`);
-  return `<p>${out.join(" ")}</p><p class="note">This summary is written from the tree's own entries.</p>`;
+  return `<p>${out.join(" ")}</p><p class="note">A short summary drawn from the family-tree data. A fuller biography has not yet been written.</p>`;
 }
 function bioHtml(id, {short=false}={}){
   const r = R[id];
   let h = "";
   if (r){
-    const paras = r.bio.split(/\n\s*\n/);
+    const paras = r.bio.split(/\n\s*\n/).filter(t => !NOTE_PARA.test(t.trim()));
     const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
     const para = t => { const ls = t.trim().split("\n"); const items = ls.filter(l=>/^- /.test(l));
       if (!items.length) return `<p>${fmt(t)}</p>`;
       const lead = ls.filter(l=>!/^- /.test(l)).join(" ");
       return `${lead?`<p>${fmt(lead)}</p>`:""}<ul class="bl">${items.map(l=>`<li>${fmt(l.slice(2))}</li>`).join("")}</ul>`; };
     h += (short ? paras.slice(0,2) : paras).map(para).join("");
-    if (short && paras.length > 2) h += `<p><a href="#/person/${id}">Read the full biography →</a></p>`;
+    if (short && paras.length > 2) h += `<p><a href="#/person/${id}">Continue reading the full entry →</a></p>`;
   } else h += autoBio(id);
   return h;
+}
+const NOTE_PARA = /^\*\*(What changed|Where the confusion came from)\.\*\*/;
+function linksHtml(id){
+  const r = R[id];
+  const link = x => x.url ? `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.label)} ↗</a>` : `<span>${esc(x.label)}</span>`;
+  let h = "";
+  if (r?.records?.length) h += `<div class="recs"><b>Records</b>${r.records.map(link).join("")}</div>`;
+  if (r?.refs?.length) h += `<div class="recs"><b>Further reading</b>${r.refs.map(link).join("")}</div>`;
+  return h;
+}
+function notesHtml(id){
+  const r = R[id], p = P[id], src = sourcing(id), fx = D.notes?.[id] || [];
+  const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+  const extra = r ? r.bio.split(/\n\s*\n/).filter(t => NOTE_PARA.test(t.trim())) : [];
+  let h = `<div class="srcq ${src.k}">${esc(src.label)}</div>`;
+  if (extra.length) h += extra.map(t => `<p>${fmt(t.trim())}</p>`).join("");
+  if (r?.checks?.length) h += `<div class="checks"><b>Open questions and leads</b><ul>${r.checks.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>`;
+  if (fx.length) h += `<div class="fixed"><b>Changes from the original Ancestry tree</b><ul>${fx.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>`;
+  if (p.media?.length) h += `<div class="recs"><b>Items in the Ancestry gallery</b>${p.media.map(m=>`<span>${esc(m)}</span>`).join("")}</div>`;
+  const n = (r?.checks?.length||0) + fx.length + extra.length;
+  return `<details class="rnotes"><summary>Research notes${n?` <small>(${n})</small>`:""}</summary><div>${h}</div></details>`;
 }
 function checksHtml(id){
   const r = R[id], src = sourcing(id);
@@ -903,16 +942,15 @@ function personCard(id){
   const places = [...new Map(p.events.map(e=>placeFor(e.place)).filter(Boolean).map(x=>[x.key,x])).values()];
   return `<article class="card ${p.sex}" data-key="p:${id}">
     <header>${portraitOf(id)?`<span class="seal sm ph"><img src="${esc(portraitOf(id).thumb||portraitOf(id).file)}" alt=""></span>`:`<span class="seal sm ${p.sex}">${esc((p.given||"?")[0])}${esc((p.surname||"")[0]||"")}</span>`}
-      <div><h5>${esc(name(p))}</h5><small>${esc(years(p))}${id!==HOME?` · ${esc(cap(relation(id)))}`:""}</small></div>
+      <div><h5><a class="ctitle" href="#/person/${id}" title="Open the full entry for ${esc(name(p))}">${esc(name(p))} <span class="go">→</span></a></h5><small>${esc(years(p))}${id!==HOME?` · ${esc(cap(relation(id)))}`:""}</small></div>
       <button class="x" title="Close card" onclick="toggleCard('p','${id}')">×</button></header>
     <div class="cbody">
       ${portraitOf(id) ? `<a href="#" onclick="toggleCard('m','${portraitOf(id).id}');return false"><img class="full" src="${esc(portraitOf(id).file)}" alt="${esc(portraitOf(id).title)}"></a>` : figure(pl)}
       <div class="bio">${bioHtml(id,{short:true})}</div>
-      ${checksHtml(id)}
       ${(MEDIA_BY[id]||[]).length?`<div class="tags">${MEDIA_BY[id].map(m=>`<button class="tag" data-card="m:${m.id}" onclick="toggleCard('m','${m.id}')">${ICON(m)} ${esc(m.title.slice(0,28))}</button>`).join("")}</div>`:""}
       ${places.length?`<div class="tags">${places.map(x=>`<button class="tag" data-card="pl:${x.key}" onclick="toggleCard('pl','${x.key}')">📍 ${esc(x.name)}</button>`).join("")}</div>`:""}
     </div>
-    <footer><a href="#/person/${id}">Profile</a><a href="#/chart/${id}">Centre chart</a></footer>
+    <footer><a class="full" href="#/person/${id}">Read the full entry →</a><a href="#/chart/${id}">Centre tree on ${esc(p.given||"them")}</a></footer>
   </article>`;
 }
 function peopleAt(pl){
@@ -940,8 +978,28 @@ function setupDesk(){
 const cardBtn = id => `<button class="cbtn" data-card="p:${id}" title="Pin a card" onclick="event.preventDefault();event.stopPropagation();toggleCard('p','${id}')">❐</button>`;
 
 /* ---------- router ---------- */
+function showHelp(){
+  const who = esc(P[HOME]?.given || "");
+  const side = SIDE ? ` This link shows <b>${SIDE_NAME[SIDE].toLowerCase()}</b> of the family only.` : "";
+  const el = document.createElement("div"); el.id = "welcome";
+  el.innerHTML = `<div class="box" role="dialog" aria-label="How to use this site"><h2>Welcome</h2>
+    <p>This is a family history built around ${who} McCarthy and his ancestors, with biographies, records, photographs and a map.${side}</p>
+    <ol>
+      <li><b>The tree.</b> You start on the family tree. Drag to move around and scroll or pinch to zoom. Ancestors spread out to the left.</li>
+      <li><b>Click any name</b> to open a short summary card. Click the name at the top of the card, or <b>“Read the full entry”</b>, for the full biography, records and family.</li>
+      <li><b>Map</b> shows where everyone was born, married, lived and was buried, coloured by religion. Click a circle to see who was there.</li>
+      <li><b>Search</b> (top right) finds anyone by name. The list on the left is everyone, grouped by surname.</li>
+      <li>Each full entry ends with <b>Sources</b> and an optional <b>Research notes</b> panel for anyone who wants to check the evidence.</li>
+    </ol>
+    <button class="btn" onclick="document.getElementById('welcome').remove()">Start exploring</button></div>`;
+  el.onclick = e => { if (e.target === el) el.remove(); };
+  document.body.appendChild(el);
+  store.set("fv-welcomed", 1);
+}
+
 function route(){
-  const [, view = "person", arg] = location.hash.replace(/^#/,"").split("/");
+  if (!location.hash || location.hash === "#" || location.hash === "#/") { history.replaceState(null, "", `${location.pathname}${location.search}#/chart/${HOME}`); }
+  const [, view = "chart", arg] = location.hash.replace(/^#/,"").split("/");
   const a2 = arg && !P[arg] && D.merged?.[arg] ? D.merged[arg] : arg;
   if ((view === "person" || view === "chart") && a2 && P[a2]) focus = a2;
   document.querySelectorAll("#nav a").forEach(a => {
@@ -974,7 +1032,7 @@ Promise.all([DD+"tree.json",DD+"research.json","data/places.json","data/geo.json
   else {
     const base = location.origin + location.pathname;
     const lnk = s => `${base}?side=${s}`;
-    $("#sideBox").innerHTML = `<button id="shareBtn" title="Links that show only one side of the family">Share a side ▾</button>
+    $("#sideBox").innerHTML = `<button id="shareBtn" title="Links that show only one side of the family">Share ▾</button>
       <div class="sidepop" id="sidePop" hidden>
         <p>Each link opens the site with only that side of the family: the people, the map, the tree chart and the records.</p>
         ${["paternal","maternal"].map(s => `<div class="sl"><b>${SIDE_NAME[s]}</b><a href="${esc(lnk(s))}" target="_blank" rel="noopener">Open</a><button data-l="${esc(lnk(s))}">Copy link</button></div>`).join("")}
@@ -984,12 +1042,13 @@ Promise.all([DD+"tree.json",DD+"research.json","data/places.json","data/geo.json
     $("#sidePop").onclick = e => { e.stopPropagation(); const b = e.target.closest("button[data-l]"); if (b) { navigator.clipboard?.writeText(b.dataset.l).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy link", 1500); }).catch(() => prompt("Copy this link:", b.dataset.l)); } };
     document.addEventListener("click", () => { const p = $("#sidePop"); if (p) p.hidden = true; });
   }
-  $("#foot").innerHTML = `Exported from Ancestry on ${esc(D.exported)}. Census returns: National Archives of Ireland. Place photos: Wikimedia Commons (credited). Family photos: the family's Ancestry gallery. Record captures: FamilySearch and irishgenealogy.ie indexes, each linked to the original. Map © OpenStreetMap contributors.`;
+  $("#foot").innerHTML = `Compiled by John McCarthy from family papers, archives and record indexes; tree data updated ${esc(D.exported)}. Census returns: National Archives of Ireland. Place photos: Wikimedia Commons (credited). Family photos: the family's Ancestry gallery. Record captures: FamilySearch and irishgenealogy.ie indexes, each linked to the original. Map © OpenStreetMap contributors.`;
   buildSidebar(); setupSearch();
   $("#menuBtn").onclick = () => $("#side").classList.toggle("open");
   setupDesk();
   window.addEventListener("hashchange", route);
   route();
+  if (!store.get("fv-welcomed", 0)) showHelp();
 }).catch(err => { $("#main").innerHTML = `<div class="page"><p class="empty">Couldn't load data/tree.json (${esc(err.message)}). If you opened this file directly, serve the folder over http instead.</p></div>`; });
 </script>
 </body>

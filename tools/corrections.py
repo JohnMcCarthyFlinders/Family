@@ -392,6 +392,13 @@ def apply(d):
             P_["events"].append(ev("DEAT", "Death", "1974", [1974, 0, 0], "Pembroke, Pembrokeshire, Wales"))
             note("I262552053398", "Death added: Cecil Townsend Carr, born 10 July 1896, died 1974 at Pembroke, Wales (England and Wales death index). The birth date differs by a year from the Irish registration; the unusual name makes the match likely but not certain.")
 
+    # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
+    if "I262552052830" in d["people"]:
+        pr = d["people"]["I262552052830"]
+        if not any(e["type"] == "DEAT" for e in pr["events"]):
+            pr["events"].append({"type": "DEAT", "label": "Death", "date": "", "sort": None})
+            note("I262552052830", "Recorded as deceased (date not yet entered), as confirmed by his son John.")
+
     merge_person(d, "I262553185131", "I262552053401",
                  "Two entries for William Warren Carr junior (born 1903 and about 1904) were the same boy, born 25 Feb 1904; merged.")
     if "I262552053401" in d["people"]:

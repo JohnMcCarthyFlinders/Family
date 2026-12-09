@@ -20,6 +20,9 @@ C1901CI = "1901 census"
 C1911CI = "1911 census"
 
 SEEDS = {
+    # John's parents (stated by John McCarthy, 2026)
+    "I262552052830": (RC, "stated by his son John"),
+    "I262552052814": (COI, "stated by her son John"),
     # Catholic households (census)
     "I262552053966": (RC, C1901RC + " (Kilfinane)"),
     "I262552335782": (RC, C1901RC + " (Kilfinane)"),
