@@ -137,6 +137,11 @@ sup a{font-size:11px;padding:0 1px}
 .node .nm{font-size:13px;font-weight:600;fill:var(--ink)}
 .node .yr{font-size:11.5px;fill:var(--muted)}
 .link{fill:none;stroke:#b9ab8c;stroke-width:1.4}
+.joinline{fill:none;stroke:#b9ab8c;stroke-width:1.4;stroke-dasharray:5 4}
+.joinhit{fill:none;stroke:transparent;stroke-width:14;cursor:help}
+g.join circle{fill:#b9ab8c}
+g.join:hover .joinline{stroke:var(--green-2);stroke-width:2}
+.legend .jl{color:#a8987a;letter-spacing:1px}
 
 /* Index pages */
 .lede{color:var(--muted);margin-top:-6px;margin-bottom:22px}
@@ -533,7 +538,15 @@ function viewChart(id){
   document.title = `Tree chart · ${name(P[id])}`;
 
   const W = 190, H = 46, colW = 240, rowH = 56;
-  const up = id0 => { const mk = (x, d) => ({id:x, children: d < chartState.up ? parentsOf(x).map(pp => mk(pp, d+1)) : []}); return mk(id0,0); };
+  // An ancestor reached a second time (cousins who married) is drawn only once; the second line of descent
+  // is shown as a dashed "join" that runs into the family's existing bracket.
+  const joins = [];
+  const up = id0 => { const seen = new Set();
+    const mk = (x, d) => { seen.add(x);
+      const ps = d < chartState.up ? parentsOf(x) : [];
+      if (ps.length && ps.every(pp => seen.has(pp))) { joins.push({child:x, parents:ps}); return {id:x, children:[]}; }
+      return {id:x, children: ps.filter(pp => !seen.has(pp)).map(pp => mk(pp, d+1))}; };
+    return mk(id0,0); };
   const down = id0 => { const mk = (x, d) => ({id:x, children: d < chartState.down ? childrenOf(x).sort(bySort).map(c => mk(c, d+1)) : []}); return mk(id0,0); };
   const layout = d3.tree().nodeSize([rowH, colW]).separation((a,b)=> a.parent===b.parent ? 1 : 1.15);
   const A = layout(d3.hierarchy(up(id))), Dn = layout(d3.hierarchy(down(id)));
@@ -543,11 +556,28 @@ function viewChart(id){
   Dn.each(n => { if (n.parent) nodes.push({id:n.data.id, x:n.y, y:n.x}); });
   Dn.links().forEach(l => links.push({sx:l.source.y, sy:l.source.x, tx:l.target.y, ty:l.target.x, dir:1}));
 
+  const pos = new Map(nodes.map(n => [n.id, n]));
+  const joinPaths = joins.map(j => {
+    const c = pos.get(j.child), ps = j.parents.map(x => pos.get(x)).filter(Boolean);
+    if (!c || !ps.length) return null;
+    const px = ps[0].x, ym = d3.mean(ps, q => q.y), bx = px + W/2 + (colW - W)/2 + 12;
+    const sib = childrenOf(j.parents[0]).find(k => k !== j.child && pos.has(k) && parentsOf(k).every(pp => j.parents.includes(pp)));
+    const par = j.parents.map(x => P[x].given || name(P[x])).join(" and ");
+    const tip = `In this tree ${name(P[j.child])} is ${sib ? `a ${P[j.child].sex==="F"?"sister":"brother"} of ${name(P[sib])}` : "also a child of this couple"}, and both are children of ${par}. `
+      + `Two of their descendants married, so this family appears in two branches of the ancestry. It is drawn once, and the dashed line joins the second branch to it. See the full entries for the evidence.`;
+    return {d:`M${c.x - W/2},${c.y}H${bx}V${ym}H${bx-12}`, end:[bx-12, ym], tip, child:j.child};
+  }).filter(Boolean);
+
   const host = $("#chart");
   const svg = d3.select(host).append("svg");
   const g = svg.append("g");
   const elbow = l => { const sx = l.sx + l.dir*W/2, tx = l.tx - l.dir*W/2, mx = (sx+tx)/2; return `M${sx},${l.sy}H${mx}V${l.ty}H${tx}`; };
-  g.selectAll("path").data(links).join("path").attr("class","link").attr("d", elbow);
+  g.selectAll("path.link").data(links).join("path").attr("class","link").attr("d", elbow);
+  const jg = g.selectAll("g.join").data(joinPaths).join("g").attr("class","join");
+  jg.append("path").attr("class","joinline").attr("d", d => d.d);
+  jg.append("path").attr("class","joinhit").attr("d", d => d.d);
+  jg.append("circle").attr("r",3.2).attr("cx", d => d.end[0]).attr("cy", d => d.end[1]);
+  jg.append("title").text(d => d.tip);
   const col = {M:getVar("--m"), F:getVar("--f"), U:getVar("--u")};
   const ng = g.selectAll("g.node").data(nodes).join("g").attr("class", d=>"node"+(d.root?" root":"")).attr("transform", d=>`translate(${d.x-W/2},${d.y-H/2})`)
     .attr("data-id", d => d.id)
@@ -569,6 +599,8 @@ function viewChart(id){
   // Fit everything when it is legible; otherwise start with the focus person near the right edge, ancestors fanning out to the left.
   if (fit >= 0.55) svg.call(zoom.transform, d3.zoomIdentity.translate(w/2 - k*(bb.x+bb.width/2), h/2 - k*(bb.y+bb.height/2) + 20).scale(k));
   else svg.call(zoom.transform, d3.zoomIdentity.translate(w - k*(bb.x+bb.width) - 40, h/2 + 20).scale(k));
+  if (joinPaths.length) $("#chart .legend").insertAdjacentHTML("beforeend", ` · <span class="jl">- - -</span> a dashed line means a family appears in two branches; it is drawn once (hover or tap the line for details)`);
+  jg.on("click", (e,d) => { e.stopPropagation(); toggleCard("p", d.child); });
   renderDesk();
 }
 const trunc = (s, n) => s.length > n ? s.slice(0, n-1)+"…" : s;
