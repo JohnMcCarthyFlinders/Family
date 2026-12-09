@@ -502,7 +502,13 @@ def apply(d):
         d["people"]["IONEILLEDMUND"]["fams"].append("FONEILLED"); d["people"]["IONEILLKATE"]["famc"].append("FONEILLED")
         addev("I262553312930", {"type": "OCCU", "label": "Occupation", "value": "Shipwright", "date": "1868", "sort": [1868, 1, 26], "place": "The Strand, Youghal, Cork, Ireland"})
         addev("IONEILLKATE", {"type": "OCCU", "label": "Occupation", "value": "Shop assistant", "date": "1868", "sort": [1868, 1, 26], "place": "Grattan Street, Youghal, Cork, Ireland"})
-        note("I262553312930", "Probably married twice: to Kate O'Neill at Youghal on 26 January 1868, and to Helena Loughlin there on 26 October 1893. Helena is the 'Eleanor' of the 1901 census, so Bridget and Mary, born about 1882-83, were probably Kate's daughters and Helena their stepmother. Both marriages are from the civil index; the register images have not yet been read.")
+        # The 1893 register entry (read by John McCarthy, Dec 2026)
+        el.setdefault("aka", []).append("Helena Bracken")
+        addev("IAHERNELEANOR", {"type": "OCCU", "label": "Occupation", "value": "Shopkeeper", "date": "26 Oct 1893", "sort": [1893, 10, 26], "place": "Youghal, Cork, Ireland"})
+        addp("ILOUGHLINEDW", "Edward", "Loughlin", "M", [ev("DEAT", "Death", "bef 1893", [1893, 0, 0])])
+        d["families"]["FLOUGHLIN"] = {"id": "FLOUGHLIN", "husb": "ILOUGHLINEDW", "wife": None, "chil": ["IAHERNELEANOR"], "events": []}
+        d["people"]["ILOUGHLINEDW"]["fams"].append("FLOUGHLIN"); d["people"]["IAHERNELEANOR"]["famc"].append("FLOUGHLIN")
+        note("I262553312930", "Married twice, both times in the Catholic chapel at Youghal: to Kate O'Neill in January 1868 (as a bachelor, son of Michael Ahern, farmer), and to Helena Bracken alias Loughlin, a widow and shopkeeper, on 26 October 1893 (as a widower, son of Michael Ahern, deceased). Helena is the 'Eleanor' of the 1901 census, so Bridget and Mary, born about 1882-83, were very probably Kate's daughters and Helena their stepmother. Register entries read by John McCarthy.")
 
     # Kate McCarthy was Catherine Dillon (Kilfinane Catholic registers)
     if "I262552335905" in d["people"] and "IMCCMARIA1857" not in d["people"]:

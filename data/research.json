@@ -130,7 +130,7 @@
   ]
  },
  "I262553312930": {
-  "bio": "Michael Ahern was a shopkeeper on Market Quay, Youghal. In the 1911 census he was a 74-year-old widower, born in Co. Cork, reading and writing and speaking Irish and English. His daughter Bridget and her new husband Patrick Kickham were living with him, along with a shop assistant, a barmaid and a domestic servant. Ten years earlier, in 1901, he was a 63-year-old draper at Market Quay with his wife Eleanor, 56, also a draper, and two daughters, Bridget and Mary, both 18, who were very probably twins. Michael seems to have married twice. A Michael Ahern married Kate O'Neill in the Catholic chapel at Youghal in January 1868 (the day reads as the 26th). The register calls him a bachelor of full age, a shipwright living on The Strand, son of Michael Ahern, farmer; Kate was a spinster and shop assistant of Grattan Street, daughter of Edmund O'Neill, and the witnesses were Thomas McCarthy and Mary Jane O'Neill. The shipwright of 1868 is not yet proved to be the draper of Market Quay, but a shop-assistant wife and a quayside address fit the later business. A Michael Ahern then married Helena Loughlin there on 26 October 1893. Helena fits the 'Eleanor' of the 1901 census: a Helena Ahern died in Youghal in 1908 aged 63, so born about 1845, the same year as Eleanor, and Michael was a widower by 1911. If so, Bridget and Mary, born about 1882-83, were Kate's daughters, and Helena was their stepmother. Kate probably died in the 1880s; a Catherine Ahern aged 46 died in Youghal in 1885, and a Kate Ahern aged 46 in 1892.",
+  "bio": "Michael Ahern was a shopkeeper on Market Quay, Youghal. In the 1911 census he was a 74-year-old widower, born in Co. Cork, reading and writing and speaking Irish and English. His daughter Bridget and her new husband Patrick Kickham were living with him, along with a shop assistant, a barmaid and a domestic servant. Ten years earlier, in 1901, he was a 63-year-old draper at Market Quay with his wife Eleanor, 56, also a draper, and two daughters, Bridget and Mary, both 18, who were very probably twins. Michael seems to have married twice. A Michael Ahern married Kate O'Neill in the Catholic chapel at Youghal in January 1868 (the day reads as the 26th). The register calls him a bachelor of full age, a shipwright living on The Strand, son of Michael Ahern, farmer; Kate was a spinster and shop assistant of Grattan Street, daughter of Edmund O'Neill, and the witnesses were Thomas McCarthy and Mary Jane O'Neill. On 26 October 1893, in the same chapel, Michael Ahern, a widower whose father Michael Ahern had died, married Helena Bracken alias Loughlin, a widow and shopkeeper of Youghal, daughter of the late Edward Loughlin. The father's name ties this widower to the bachelor of 1868, and Helena is plainly the 'Eleanor' who kept the drapery with him at Market Quay in 1901: a Helena Ahern died in Youghal in 1908 aged 63, so born about 1845, the same year as Eleanor, and Michael was a widower again by 1911. The shop may well have been Helena's before it was his. Bridget and Mary, born about 1882-83, ten years before this second marriage, were therefore very probably Kate O'Neill's daughters, and Helena was their stepmother. Kate probably died in the 1880s; a Catherine Ahern aged 46 died in Youghal in 1885, and a Kate Ahern aged 46 in 1892.",
   "records": [
    {
     "label": "1911 census return, Market Quay, Youghal (Form A)",
@@ -141,22 +141,23 @@
     "url": "https://www.familysearch.org/ark:/61903/1:1:QPB2-QTTT"
    },
    {
-    "label": "Civil marriage index: Michael Ahern and Helena Loughlin, 26 Oct 1893, Youghal (irishgenealogy.ie)",
-    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2146064"
-   },
-   {
     "label": "1911 census, Market Quay, Youghal: Michael Ahern, 74, widowed, shopkeeper, Roman Catholic (FamilySearch index)",
     "url": "https://www.familysearch.org/ark:/61903/1:1:QYX8-KVN2"
    },
    {
     "label": "Youghal Catholic chapel marriage register, 1868, p. 1141 no. 50 (register image read by John McCarthy; civil index cima-2985035)",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2985035"
+   },
+   {
+    "label": "Youghal Roman Catholic chapel marriage register, 26 Oct 1893, no. 44 (register image read by John McCarthy; civil index cima-2146064)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2146064"
    }
   ],
   "checks": [
    "Youghal had several Michael Aherns. Read the 1868 and 1893 register images: the 1893 entry should call him a widower, a draper or shopkeeper of Market Quay, and both entries name his father.",
    "The 1868 register names his father as Michael Ahern, farmer. Ancestry's suggestion of 'James Ahern and Ellen Keeffe' as his parents, from other members' trees, does not fit that.",
-   "Read the 1893 register entry (Helena Loughlin): if it calls him a widower and a draper or shopkeeper of Market Quay, the two marriages are the same man."
+   "His occupation in the 1893 entry was read as 'Shepherd', which would be odd in Youghal town; it may be worth a second look in case it is 'Shipwright', as in 1868.",
+   "Kate O'Neill as the mother of Bridget and Mary rests on the dates: the Youghal civil birth entries for 1882-84 give the mother's maiden name and would prove it."
   ]
  },
  "I262552579584": {
@@ -2038,10 +2039,10 @@
   "refs": []
  },
  "IAHERNELEANOR": {
-  "bio": "Helena (Eleanor) Ahern, born Loughlin, was very probably Michael Ahern's second wife. A Michael Ahern married Helena Loughlin at Youghal on 26 October 1893. In the 1901 census 'Eleanor' Ahern was 56 and, like her husband, a draper at Market Quay, where they lived with Michael's daughters Bridget and Mary, both 18. A Helena Ahern died in Youghal in 1908, aged 63, which fits; Michael was a widower in the 1911 census.\n\nBecause she married Michael only in 1893, about ten years after Bridget and Mary were born, she was probably their stepmother rather than their mother.",
+  "bio": "\nHelena Ahern, born Loughlin, was Michael Ahern's second wife. She was the daughter of Edward Loughlin, who had died by 1893, and had been married before, to a Mr Bracken: when she married Michael Ahern in the Catholic chapel at Youghal on 26 October 1893 she was a widow and a shopkeeper, entered in the register as 'Helena Bracken alias Loughlin'. Michael was a widower.\n\nIn the 1901 census she appears as 'Eleanor' Ahern, 56, a draper like her husband, at Market Quay, Youghal, with his daughters Bridget and Mary, both 18. A Helena Ahern died in Youghal in 1908, aged 63, which fits; Michael was a widower in the 1911 census. She was Bridget's stepmother.\n",
   "records": [
    {
-    "label": "Civil marriage index: Michael Ahern and Helena Loughlin, 26 Oct 1893, Youghal (irishgenealogy.ie)",
+    "label": "Youghal Roman Catholic chapel marriage register, 26 Oct 1893, no. 44 (register image read by John McCarthy; civil index cima-2146064)",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2146064"
    },
    {
@@ -2054,7 +2055,8 @@
    }
   ],
   "checks": [
-   "The marriage and death are matched from the civil indexes only. The 1893 register image would confirm that this Michael was the Market Quay draper, a widower, and would give Helena's father's name."
+   "Her first husband, Mr Bracken, and their marriage are not yet traced; a Bracken–Loughlin marriage in or near Youghal before 1893 would give his first name.",
+   "The 1908 death is matched from the civil index only."
   ],
   "refs": []
  },
@@ -2108,7 +2110,7 @@
   ]
  },
  "IONEILLKATE": {
-  "bio": "Catherine (Kate) O'Neill was very probably the mother of Bridget Ahern, John McCarthy's great-grandmother. A Michael Ahern married Kate O'Neill in the Catholic chapel at Youghal in January 1868. The register describes her as of full age, a spinster and shop assistant living in Grattan Street, daughter of Edmund O'Neill; one witness, Mary Jane O'Neill, was probably her sister. Michael's later wife, Helena Loughlin, married him only in 1893, after Bridget and her sister Mary were born about 1882-83, and another researcher's tree independently gives Bridget's mother as Catherine O'Neill.\n\nKate probably died in the 1880s, leaving Michael a widower with young daughters. Two deaths in the Youghal index could be hers: Catherine Ahern, aged 46, in 1885, and Kate Ahern, aged 46, in 1892.",
+  "bio": "Catherine (Kate) O'Neill was very probably the mother of Bridget Ahern, John McCarthy's great-grandmother. A Michael Ahern married Kate O'Neill in the Catholic chapel at Youghal in January 1868. The register describes her as of full age, a spinster and shop assistant living in Grattan Street, daughter of Edmund O'Neill; one witness, Mary Jane O'Neill, was probably her sister. When Michael married again in 1893 he was a widower, and his second wife, Helena Loughlin, married him ten years after Bridget and her sister Mary were born about 1882-83, and another researcher's tree independently gives Bridget's mother as Catherine O'Neill.\n\nKate probably died in the 1880s, leaving Michael a widower with young daughters. Two deaths in the Youghal index could be hers: Catherine Ahern, aged 46, in 1885, and Kate Ahern, aged 46, in 1892.",
   "records": [
    {
     "label": "Youghal Catholic chapel marriage register, 1868, p. 1141 no. 50 (register image read by John McCarthy; civil index cima-2985035)",
@@ -2168,6 +2170,17 @@
    {
     "label": "Youghal Catholic chapel marriage register, 1868, p. 1141 no. 50 (register image read by John McCarthy; civil index cima-2985035)",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2985035"
+   }
+  ],
+  "checks": [],
+  "refs": []
+ },
+ "ILOUGHLINEDW": {
+  "bio": "Edward Loughlin is named, as deceased, as the father of Helena Bracken alias Loughlin in her marriage to Michael Ahern at Youghal on 26 October 1893.",
+  "records": [
+   {
+    "label": "Youghal Roman Catholic chapel marriage register, 26 Oct 1893, no. 44 (register image read by John McCarthy; civil index cima-2146064)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2146064"
    }
   ],
   "checks": [],
