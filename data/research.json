@@ -80,15 +80,21 @@
   "checks": []
  },
  "I262552326857": {
-  "bio": "Kate Byrane (also written Byrne) was born at Kilworth, Co. Cork, about 1847, a daughter of Eugene Byrne of Kilworth. She married Maurice Fitzgerald of Ardpatrick at Mallow in 1870 and was widowed in 1895. The 1911 census return for her daughter Norah's household at Mortlestown includes a 64-year-old widowed \"mother-in-law\" named Kate, which the tree takes to be her. She died at Ardpatrick on 5 August 1924.",
+  "bio": "Kate Byrane (also written Byrne) was born at Kilworth, Co. Cork, about 1847, a daughter of Eugene Byrne of Kilworth. She married Maurice Fitzgerald in the Catholic church at Mallow in February 1870. The civil register describes him as a bachelor and farmer of Mortlestown, Co. Limerick, son of Maurice Fitzgerald, farmer, and her as a spinster of Kilworth, daughter of Eugene Byrne, farmer. The witnesses were J. G. Fitzgerald, probably one of Maurice's brothers, and Bridget Byrne, probably Kate's sister or another relative. She was widowed in 1895. The 1911 census return for her daughter Norah's household at Mortlestown includes a 64-year-old widowed \"mother-in-law\" named Kate, which the tree takes to be her. She died at Ardpatrick on 5 August 1924.",
   "records": [
    {
     "label": "1911 census return, Mortlestown (Form A, p.1)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002734412"
+   },
+   {
+    "label": "Irish civil marriage index: Kate Byrne and Maurice Fitzgerald, Feb 1870, Mallow; father Eugene Byrne (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QGYQ-DLYB"
    }
   ],
   "checks": [
-   "In that return the woman is entered under the surname McCarthy, so it is worth checking the original form to be sure she is Kate Fitzgerald and not Thomas's mother."
+   "In that return the woman is entered under the surname McCarthy, so it is worth checking the original form to be sure she is Kate Fitzgerald and not Thomas's mother.",
+   "Her mother is not yet known. Ancestry suggests a 'Bridget Byrnes' as her mother from other members' trees; a Bridget Byrne witnessed the 1870 marriage, so she is as likely to have been a sister.",
+   "The day of the marriage is given as 18, 23 and 28 February 1870 in different sources; the register image on irishgenealogy.ie would settle it."
   ]
  },
  "I262552054140": {
@@ -148,7 +154,8 @@
    }
   ],
   "checks": [
-   "Youghal had several Michael Aherns. Read the 1868 and 1893 register images: the 1893 entry should call him a widower, a draper or shopkeeper of Market Quay, and both entries name his father."
+   "Youghal had several Michael Aherns. Read the 1868 and 1893 register images: the 1893 entry should call him a widower, a draper or shopkeeper of Market Quay, and both entries name his father.",
+   "Ancestry suggests James Ahern and Ellen Keeffe as his parents, from other members' trees and shared DNA. Not checked against records; his 1868 and 1893 marriage entries name his father."
   ]
  },
  "I262552579584": {
@@ -303,7 +310,9 @@
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000918214"
    }
   ],
-  "checks": [],
+  "checks": [
+   "Her mother is not known. AncestryDNA ThruLines suggests an 'Ellen', wife of a Lyndon of Kilkenny, with five DNA matches descending through Margaret; it comes from other members' trees and gives no surname or source. Margaret married at Fiddown in 1860 as the daughter of John Lyndon."
+  ],
   "refs": [
    {
     "label": "Fiddown, Piltown and Clonmore parish register extracts for Kennington baptisms, marriages and burials, transcribed by a family historian (family copy)"
