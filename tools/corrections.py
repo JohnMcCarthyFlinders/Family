@@ -530,6 +530,13 @@ def apply(d):
         addev("IONEILLKATE", ev("DEAT", "Death", "17 Aug 1892", [1892, 8, 17], "Market Square, Youghal, Cork, Ireland"))
         note("IONEILLKATE", "Death added from the civil register (Youghal, 1892): Kate Ahern, married, 46, shopkeeper, died 17 August 1892 at Market Square of apoplexy (a few hours); informant Michael Ahern, husband, present at death, Market Square. Birth estimated from her age.")
 
+    # Mary Ahern, Bridget's twin: same register page (cibi-11584897), read by John McCarthy
+    if "IAHERNMARY1883" in d["people"]:
+        for e in d["people"]["IAHERNMARY1883"]["events"]:
+            if e["type"] == "BIRT" and e.get("date") == "abt 1883":
+                e.update(date="24 Apr 1882", sort=[1882, 4, 24], place="Strand Street, Youghal, Cork, Ireland")
+                note("IAHERNMARY1883", "Birth from the civil register (Youghal, 1882, cibi-11584897): Bridget's twin, entered on the same page, father Michael Ahern(e), ship carpenter, Strand Street; mother Kate formerly O'Neill.")
+
     # Kate McCarthy was Catherine Dillon (Kilfinane Catholic registers)
     if "I262552335905" in d["people"] and "IMCCMARIA1857" not in d["people"]:
         k = d["people"]["I262552335905"]
