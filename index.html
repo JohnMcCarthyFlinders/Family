@@ -519,7 +519,7 @@ function viewPerson(id){
         : pl ? `${figure(pl)}<button class="btn" style="margin-top:8px" data-card="pl:${pl.key}" onclick="toggleCard('pl','${pl.key}')">Pin place card</button>` : "";
       return `<section class="biosec ${side?"":"noimg"}"><div><h3>Biography</h3><div class="bio">${bioHtml(id)}</div>${linksHtml(id)}</div>${side?`<div>${side}</div>`:""}</section>`; })()}
     ${(()=>{ const qs = picsOf(id).slice(portraitOf(id) ? 0 : 1); if (!qs.length) return "";
-      return `<section class="gal pics"><h3>Places and times</h3><p class="note">Pictures of places and events in this person's life, from Wikimedia Commons. Click one to see it full size.</p><div class="picgrid">${qs.map(q => `<figure><a href="${fileUrl(q.file)}" target="_blank" rel="noopener"><img loading="lazy" src="${imgUrl(q.file, 480)}" alt="${esc(q.title)}"></a><figcaption><b>${esc(q.title)}</b><br>${picCredit(q)}</figcaption></figure>`).join("")}</div></section>`; })()}
+      return `<section class="gal pics"><h3>Places and times</h3><p class="note">${R[id] ? "Pictures of places and events in this person's life" : "Pictures of a place in this person's life"}, from Wikimedia Commons. Click one to see it full size.</p><div class="picgrid">${qs.map(q => `<figure><a href="${fileUrl(q.file)}" target="_blank" rel="noopener"><img loading="lazy" src="${imgUrl(q.file, 480)}" alt="${esc(q.title)}"></a><figcaption><b>${esc(q.title)}</b><br>${picCredit(q)}</figcaption></figure>`).join("")}</div></section>`; })()}
     ${(()=>{ const all = MEDIA_BY[id]||[], ph = all.filter(m=>m.cat!=="record"), rc = all.filter(m=>m.cat==="record");
       return (ph.length?`<section class="gal"><h3>Photographs &amp; documents</h3>${thumbs(ph)}</section>`:"")
         + (rc.length?`<section class="gal evid"><h3>Records seen</h3><p class="note">Screen captures of the record indexes this page relies on. Click one to enlarge it, or follow the link to the original.</p>${thumbs(rc)}</section>`:""); })()}
@@ -905,7 +905,8 @@ function drawPaths(){
 /* ---------- biographies, places & pinned cards ---------- */
 let R = {}, PL = [];
 const LIC = {"CC BY-SA 2.0":"https://creativecommons.org/licenses/by-sa/2.0/","CC BY-SA 3.0":"https://creativecommons.org/licenses/by-sa/3.0/","CC BY-SA 4.0":"https://creativecommons.org/licenses/by-sa/4.0/","CC BY 3.0":"https://creativecommons.org/licenses/by/3.0/","CC0":"https://creativecommons.org/publicdomain/zero/1.0/"};
-const picsOf = id => R[id]?.pics || (R[id]?.pic ? [R[id].pic] : []);
+let PICS = {};
+const picsOf = id => PICS[id] || [];
 const picCredit = q => `${esc(q.author)} · <a href="${fileUrl(q.file)}" target="_blank" rel="noopener">${esc(q.licence)}, Wikimedia Commons</a>`;
 const imgUrl = (f, w=640) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(f)}?width=${w}`;
 const fileUrl = f => `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f.replace(/ /g,"_"))}`;
@@ -1123,7 +1124,8 @@ function route(){
 const SIDE = (() => { const s = new URLSearchParams(location.search).get("side"); return s === "paternal" || s === "maternal" ? s : ""; })();
 const SIDE_NAME = {paternal: "Father's side", maternal: "Mother's side"};
 const DD = SIDE ? `data/${SIDE}/` : "data/";
-Promise.all([DD+"tree.json",DD+"research.json","data/places.json","data/geo.json",DD+"media.json",DD+"religion.json",DD+"evidence.json"].map(u => fetch(u, {cache:"no-cache"}).then(r => r.ok ? r.json() : (/media|evidence/.test(u) ? [] : {})).catch(() => (/media|evidence/.test(u) ? [] : {})))).then(([data, research, places, geo, media, religion, evidence]) => {
+Promise.all([DD+"tree.json",DD+"research.json","data/places.json","data/geo.json",DD+"media.json",DD+"religion.json",DD+"evidence.json",DD+"pics.json"].map(u => fetch(u, {cache:"no-cache"}).then(r => r.ok ? r.json() : (/media|evidence/.test(u) ? [] : {})).catch(() => (/media|evidence/.test(u) ? [] : {})))).then(([data, research, places, geo, media, religion, evidence, pics]) => {
+  PICS = pics || {};
   R = research; PL = places; GEO = geo; REL = religion || {}; indexMedia([...(Array.isArray(media)?media:[]), ...(Array.isArray(evidence)?evidence:[])]);
   D = data; P = D.people; F = D.families; S = D.sources; HOME = D.home; focus = HOME;
   homeAnc = ancestorsMap(HOME);

@@ -1,6 +1,6 @@
 """Write one-sided copies of the data for sharing a single line of the family.
 
-data/paternal/ and data/maternal/ hold filtered copies of tree.json, research.json,
+data/paternal/ and data/maternal/ hold filtered copies of tree.json, research.json, pics.json,
 media.json, evidence.json and religion.json. A side contains:
   - the home person and their full siblings (and their descendants),
   - the parent on that side, all of that parent's ancestors, and every descendant of those ancestors,
@@ -78,6 +78,7 @@ def main(root="."):
     religion = json.load(open(os.path.join(D, "religion.json")))
     media = json.load(open(os.path.join(D, "media.json")))
     evid = json.load(open(os.path.join(D, "evidence.json")))
+    pics = json.load(open(os.path.join(D, "pics.json"))) if os.path.exists(os.path.join(D, "pics.json")) else {}
     for side, role in SIDES.items():
         keep, blood = people_for(d, role)
         os.makedirs(os.path.join(D, side), exist_ok=True)
@@ -94,6 +95,7 @@ def main(root="."):
         files = {"tree.json": t,
                  "research.json": {k: v for k, v in research.items() if k in keep},
                  "religion.json": {k: v for k, v in religion.items() if k in keep},
+                 "pics.json": {k: v for k, v in pics.items() if k in keep},
                  "media.json": mfilt(media), "evidence.json": mfilt(evid)}
         for name, obj in files.items():
             json.dump(obj, open(os.path.join(D, side, name), "w"), ensure_ascii=False, separators=(",", ":"))
