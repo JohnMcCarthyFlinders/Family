@@ -210,12 +210,16 @@
    {
     "label": "Civil marriage: John Kickham and Mary Walsh, 24 Sep 1866, RC chapel, Ballyneale (Carrick-on-Suir district; register entry read by John McCarthy)",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cima-3114735"
+   },
+   {
+    "label": "Possible baptism: Maria Walsh, 28 Sep 1842, Ballyneale, daughter of Michael Walsh and Mary (Ancestry index of the NLI registers)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/2678542"
    }
   ],
   "checks": [
    "The 1901 census gives her birthplace as Co. Kilkenny, while the tree has Mullennaglogh, Co. Tipperary. The two are close to the county boundary, but one of them is wrong.",
-   "Her parents are not yet known. The 1866 marriage register leaves both fathers' names blank. Ancestry's index lists a 'Maria Walsh, daughter of Michael Walsh', baptised at Ballyneale in 1842, but the register itself shows Mary, daughter of William Vaughan (?) and Catherine Scully; Michael Walsh was the godfather. No other Mary Walsh is indexed at Ballyneale for 1839-43, so she was probably baptised in a neighbouring parish, which would fit the Co. Kilkenny birthplace in the 1901 census.",
-   "Naming pattern: the eldest Kickham daughter was Margaret and a son was Michael, so her parents may have been a Michael and a Margaret Walsh. This is only a hint."
+   "Naming pattern: the eldest Kickham daughter was Margaret and a son was Michael, so her parents may have been a Michael and a Margaret Walsh. This is only a hint.",
+   "Her parents are not yet known. The 1866 marriage register leaves both fathers' names blank. The Ballyneale baptism registers (from 1839) index only one Mary Walsh for 1839-43: Maria, baptised 28 September 1842, daughter of Michael Walsh and Mary. That fits her age of 58 in 1901, but not the Co. Kilkenny birthplace the census gives. The register entry, just before the October 1842 heading, should give the mother's maiden name and sponsors. (A Michael Walsh was also godfather at Ballyneale on 16 October 1842, with a Margaret Scully.)"
   ]
  },
  "I262552053080": {
