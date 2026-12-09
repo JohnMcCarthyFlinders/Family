@@ -481,7 +481,7 @@ function viewPerson(id){
   const nameCites = sup(p.cites);
   const html = `<div class="page">
     <div class="ptitle">
-      ${portraitOf(id)?`<div class="seal ph" style="cursor:pointer" onclick="toggleCard('m','${portraitOf(id).id}')"><img src="${esc(portraitOf(id).thumb||portraitOf(id).file)}" alt=""></div>`:`<div class="seal ${p.sex}">${esc((p.given||"?")[0])}${esc((p.surname||"")[0]||"")}</div>`}
+      ${portraitOf(id)?`<div class="seal ph" style="cursor:pointer" onclick="toggleCard('m','${portraitOf(id).id}')"><img src="${esc(portraitOf(id).thumb||portraitOf(id).file)}" alt=""></div>`:R[id]?.pic?`<a class="seal ph" href="${fileUrl(R[id].pic.file)}" target="_blank" rel="noopener" title="${esc(R[id].pic.title)}"><img src="${imgUrl(R[id].pic.file,240)}" alt=""></a>`:`<div class="seal ${p.sex}">${esc((p.given||"?")[0])}${esc((p.surname||"")[0]||"")}</div>`}
       <div>
         <h2>${esc(name(p))}${nameCites}</h2>
         ${years(p)?`<div class="years">${esc(years(p))}</div>`:""}
@@ -497,6 +497,7 @@ function viewPerson(id){
     </div>
     ${(()=>{ const pl = personPlace(p), pt = portraitOf(id);
       const side = pt ? `<figure class="pic"><img src="${esc(pt.file)}" alt="${esc(pt.title)}" style="aspect-ratio:auto;max-height:340px;object-fit:contain;background:#1d1d1a;cursor:pointer" onclick="toggleCard('m','${pt.id}')"><figcaption>${esc(pt.title)} · family photograph</figcaption></figure>${pl?`<button class="btn" style="margin-top:8px" data-card="pl:${pl.key}" onclick="toggleCard('pl','${pl.key}')">📍 ${esc(pl.name.split(",")[0])}</button>`:""}`
+        : R[id]?.pic ? `<figure class="pic"><a href="${fileUrl(R[id].pic.file)}" target="_blank" rel="noopener"><img loading="lazy" src="${imgUrl(R[id].pic.file)}" alt="${esc(R[id].pic.title)}" style="aspect-ratio:auto"></a><figcaption>${esc(R[id].pic.title)} · ${esc(R[id].pic.author)} · <a href="${fileUrl(R[id].pic.file)}" target="_blank" rel="noopener">${esc(R[id].pic.licence)}, Wikimedia Commons</a></figcaption></figure>${pl?`<button class="btn" style="margin-top:8px" data-card="pl:${pl.key}" onclick="toggleCard('pl','${pl.key}')">Pin place card</button>`:""}`
         : pl ? `${figure(pl)}<button class="btn" style="margin-top:8px" data-card="pl:${pl.key}" onclick="toggleCard('pl','${pl.key}')">Pin place card</button>` : "";
       return `<section class="biosec ${side?"":"noimg"}"><div><h3>Biography</h3><div class="bio">${bioHtml(id)}</div>${linksHtml(id)}</div>${side?`<div>${side}</div>`:""}</section>`; })()}
     ${(()=>{ const all = MEDIA_BY[id]||[], ph = all.filter(m=>m.cat!=="record"), rc = all.filter(m=>m.cat==="record");
