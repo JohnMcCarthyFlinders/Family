@@ -139,6 +139,7 @@ sup a{font-size:11px;padding:0 1px}
 @keyframes xring{0%{r:4;opacity:.9}100%{r:26;opacity:0}}
 .ctl{position:absolute;top:14px;left:14px;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:10px 12px;font-size:14px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;box-shadow:0 2px 10px rgba(0,0,0,.06);z-index:2}
 .ctl b{font:600 20px var(--serif);color:var(--green)}
+.btn.reset.away{background:var(--green);color:#fff}
 .ctl select{font:inherit;padding:3px;border:1px solid var(--rule);border-radius:4px;background:#fff}
 .legend{position:absolute;z-index:2;bottom:14px;left:14px;font-size:13px;color:var(--muted);background:rgba(255,253,248,.85);padding:6px 10px;border-radius:4px}
 .node rect{fill:var(--card);stroke:var(--rule);stroke-width:1}
@@ -551,6 +552,7 @@ function viewChart(id){
     <div class="ctl"><b>${esc(name(P[id]))}</b>
       <label>Generations back <select id="up">${[1,2,3,4,5,6,8,99].map(n=>`<option value="${n}" ${n===chartState.up?"selected":""}>${n===99?"All":n}</option>`).join("")}</select></label>
       <label>Descendants <select id="down">${[0,1,2,3,4,5,6].map(n=>`<option ${n===chartState.down?"selected":""}>${n}</option>`).join("")}</select></label>
+      <button class="btn reset${id!==HOME||chartState.up!==99||chartState.down!==3?" away":""}" id="resetTree" title="Back to the whole tree, centred on ${esc(name(P[HOME]))}, with all generations">⟲ Full tree</button>
       <a class="btn" href="#/person/${id}">Full entry for ${esc(P[id].given||name(P[id]))} →</a>
       <button class="btn" id="helpBtn2" onclick="showHelp()">How to use this site</button>
     </div>
@@ -558,6 +560,8 @@ function viewChart(id){
   </div>`;
   $("#up").onchange = e => { chartState.up = +e.target.value; viewChart(id); };
   $("#down").onchange = e => { chartState.down = +e.target.value; viewChart(id); };
+  $("#resetTree").onclick = () => { chartState = {up: 99, down: 3};
+    if (location.hash === `#/chart/${HOME}`) viewChart(HOME); else location.hash = `#/chart/${HOME}`; };
   document.title = `Tree chart · ${name(P[id])}`;
 
   const W = 190, H = 46, colW = 240, rowH = 56;
@@ -784,7 +788,7 @@ const SURN_COL = ["#3d5f7a","#8a4a52","#a87c2f","#476b55","#6b4f8a","#2f7f84","#
 let REL = {};
 mapState.colour = "rel";
 const REL_NAME = {rc:"Catholic", coi:"Church of Ireland", coe:"Church of England", mixed:"Church of Ireland and Catholic"};
-const REL_BASIS = {recorded:"recorded", family:"inferred", period:"assumed"};
+const REL_BASIS = {recorded:"recorded", family:"inferred", marriage:"inferred", period:"assumed"};
 const REL_GROUP = {rc:"rc", coi:"prot", coe:"prot", mixed:"both"};
 const REL_COL = {rc:"#9a3f4a", prot:"#2f6690", both:"#b8862b", unk:"#8c8676"};
 const REL_LEG = [["prot","Church of Ireland / England"],["rc","Catholic"],["both","Both at the same place, or a mixed marriage"],["unk","Not known"]];
