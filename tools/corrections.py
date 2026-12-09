@@ -600,6 +600,19 @@ def apply(d):
     addev("I262553836810", ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "Newtown, Kilculliheen, Kilkenny, Ireland"))
     addev("I262553955283", ev("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], "Blackbog, Boolyglass, Kilkenny, Ireland"))
 
+    # ---- Fitzgerald / Byrne findings, 10 Dec 2026 (Griffith's 1852, 1901 census, death registers read by John McCarthy) ----
+    if "I262553311260" in d["people"] and "IBYRNEBRIDGET" not in d["people"]:
+        addp("IBYRNEBRIDGET", "Bridget", "Byrne", "F", [
+            ev("BIRT", "Birth", "abt 1851", [1851, 0, 0], "Kilworth, Co Cork, Ireland"),
+            ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "Mortlestown, Ardpatrick, Limerick, Ireland"),
+            ev("DEAT", "Death", "2 Nov 1927", [1927, 11, 2], "Kilfinane, Limerick, Ireland")])
+        fam = d["people"]["I262553311260"]["fams"][0]
+        d["families"][fam]["chil"].append("IBYRNEBRIDGET"); d["people"]["IBYRNEBRIDGET"]["famc"].append(fam)
+        note("IBYRNEBRIDGET", "Added from the 1901 census (sister of Catherine Fitzgerald, Mortlestown) and her death register (Kilfinane, 2 Nov 1927; informant Thomas P. McCarthy, grand-nephew).")
+        addev("I262553311972", ev("RESI", "Residence", "1852", [1852, 0, 0], "Mortlestown, Ardpatrick, Limerick, Ireland"))
+        addev("I262553311260", ev("RESI", "Residence", "1852", [1852, 0, 0], "Graigue, Kilworth, Cork, Ireland"))
+        addev("I262552326857", ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "Mortlestown, Ardpatrick, Limerick, Ireland"))
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]

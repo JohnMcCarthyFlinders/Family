@@ -366,3 +366,51 @@ Kathleen (Catherine, "Kitty") McCarthy was born in Co. Limerick on 6 April 1898,
 She later moved to England and died at Finchley, London, on 6 March 1963.
 """, [C1901_MORT17, rec("1901 census return, Kilfinane Town (Form A)", "nai000986463")], [
   "Her life in England (marriage, if any, and occupation) is not yet researched; the England and Wales indexes for 1920-63 should find her."], [])
+
+# ---- Death registers read by John McCarthy, 10 Dec 2026 ----
+D1878MF["label"] = "Death: Maurice Fitzgerald, 17 May 1878, Mortlestown, Ardpatrick; widower, 74, farmer; informant William Fitzgerald, present at death (register read by John McCarthy)"
+D1879EB["label"] = "Death: Eugene Byrne, 25 Aug 1879, Kilworth; married, 73, farmer; informant John Byrne, present at death (register read by John McCarthy)"
+D1928BB = ig("Death: Bridget Byrne, 2 Nov 1927 (registered Feb 1928), Kilfinane; spinster, 76, daughter of a farmer; informant Thomas P. McCarthy, grand-nephew (register read by John McCarthy)", "cide-1649777")
+D1872MF_X = ig("Death: Maurice Fitzgerald, 20 Oct 1872, Killacolla, Rockhill; widower, 80, labourer (register read by John McCarthy) - not this family", "cide-7335197")
+D1864WG = ig("Death: William Gubbins, 20 Sep 1864, Parish of Dromin; married, 50, farmer; informant his brother James Gubbins (register read by John McCarthy) - probably not this William", "cide-8661408")
+
+MF = "I262553311972"
+R[MF]["bio"] = R[MF]["bio"].replace(
+  "Maurice died in 1878, his death registered at Kilmallock with his age as 74.",
+  "Maurice died at Mortlestown on 17 May 1878, a widower aged 74, after three months of 'general debility'. His son William, who was with him when he died, registered the death.")
+R[MF]["checks"] = [c for c in R[MF]["checks"] if not c.startswith("The senior Maurice Fitzgerald of 1852")] + [
+  "The senior Maurice Fitzgerald of 1852 is not yet identified. The Maurice Fitzgerald who died in the Kilmallock district in 1872 aged 80 is ruled out: he was a labourer at Killacolla, Rockhill, not a farmer at Mortlestown. The senior Maurice may have died before civil registration began in 1864."]
+R[MF]["records"] = [r for r in R[MF]["records"] if "cide-7335197" not in r["url"]]
+
+EB = "I262553311260"
+R[EB]["bio"] = R[EB]["bio"].replace(
+  "Eugene died at Kilworth on 25 August 1879; the death was registered at Fermoy with his age as 73.",
+  "Eugene died at Kilworth on 25 August 1879, aged 73, after three months' illness with an ulcerated stomach. He was still married, so his wife outlived him. The death was registered by John Byrne, who was with him when he died, very probably a son.")
+R[EB]["checks"] = R[EB]["checks"] + ["John Byrne, the informant at his death in 1879, is probably a son; nothing yet confirms it."]
+
+KB = "I262552326857"
+R[KB]["records"] = [r for r in R[KB]["records"] if "cide-1649777" not in r["url"]] + [D1928BB]
+R[KB]["checks"] = [c for c in R[KB]["checks"] if not c.startswith("Her sister Bridget Byrne very probably died")]
+R[KB]["bio"] = R[KB]["bio"].rstrip() + (
+  " Her sister Bridget outlived her: she died at Kilfinane on 2 November 1927, aged 76, and her death was registered by her grand-nephew Thomas P. McCarthy, Kate's grandson, who was with her when she died.")
+
+addk("IBYRNEBRIDGET", """
+Bridget Byrne was a daughter of Eugene Byrne, a farmer at Graigue, Kilworth, Co. Cork, and the younger sister of Kate Byrne, who married Maurice Fitzgerald of Mortlestown. She was very probably the Bridget Byrne who witnessed Kate's wedding at Mallow in 1870.
+
+She never married. In 1901 she was living with her widowed sister at Mortlestown, Ardpatrick, both of them described as annuitants, so both had an income of their own. She later lived at Kilfinane with Kate's McCarthy grandchildren, and died there on 2 November 1927, aged 76, of a cerebral haemorrhage. Her death register calls her a spinster and a farmer's daughter; the informant was her grand-nephew Thomas P. McCarthy, who was with her when she died.
+""", [C1901_MORT17, D1928BB], [
+  "Her age is inconsistent: 42 in 1901 (born about 1859) but 76 at her death in 1927 (born about 1851). The Kilworth Catholic baptism register would settle it."], [])
+
+WG = "I262553312164"
+R[WG]["records"] = R[WG]["records"] + [D1864WG]
+R[WG]["checks"] = [
+  "His death is not yet found. Only two William Gubbins deaths were registered in Ireland in 1864: an infant at Tipperary, and a farmer of the parish of Dromin, near Bruff, who died on 20 September 1864 aged 50 (the figure may read 60), his brother James Gubbins registering it. Even at 60 that man was born about 1804, too young to be the father of Mary Teresa (born about 1810), so the tree's date of 27 April 1864 at Emly is unsupported. He may have died before civil registration began in 1864.",
+  "The Dromin farmer is still worth keeping in mind: a William with a brother James fits the family's names, and the Gubbinses of Dromin and Bulgaden may be one family."]
+
+addk("I262552337659", """
+Tom (Thomas) McCarthy was born in Co. Limerick about 1906, a son of Thomas Patrick McCarthy and Norah Fitzgerald. He was five at the 1911 census at Mortlestown, and was seven when his father died in 1913. He was very probably the "Thomas P. McCarthy" who, in November 1927, was with his great-aunt Bridget Byrne when she died at Kilfinane and registered her death.
+
+The family's photographs include a hurling team and a marriage licence for Tom and his wife Christine. He emigrated to the United States, and died on Long Island, New York, on 14 June 1968.
+""", [rec("1911 census return, Mortlestown (Form A, p.1)", "nai002734412"), D1928BB], [
+  "The 'Thomas P.' who registered Bridget Byrne's death could in principle be another McCarthy grandson of Kate, but Tom is the only Thomas in the family; the middle initial (P) is not yet confirmed for him.",
+  "His emigration, his marriage to Christine, and his US records (passenger list, naturalisation, 1940 and 1950 censuses) are not yet researched."], [])
