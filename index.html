@@ -123,11 +123,24 @@ sup a{font-size:11px;padding:0 1px}
 
 /* Chart */
 #chart{position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,#fbf7ee,var(--paper) 70%)}
-#chart svg{width:100%;height:100%;display:block;cursor:grab}
+#chart > svg{width:100%;height:100%;display:block;cursor:grab;position:relative;z-index:1}
+#chartmap{position:absolute;inset:0;z-index:0;opacity:.5;filter:saturate(.55) sepia(.12);pointer-events:none;background:transparent}
+#chartmap .leaflet-control-attribution{pointer-events:auto;font-size:10px;background:rgba(255,253,248,.8)}
+#chartmap .leaflet-container{background:transparent}
+.xmark{position:absolute;z-index:3;pointer-events:none;width:0;height:0;display:none}
+.xmark.on{display:block}
+.xmark svg{position:absolute;left:-16px;top:-16px;width:32px;height:32px;overflow:visible}
+.xmark line{stroke:#b3261e;stroke-width:3.5;stroke-linecap:round}
+.xmark circle{fill:none;stroke:#b3261e;stroke-width:2;opacity:0}
+.xmark.on svg{animation:xflash 1.1s ease-out 2}
+.xmark.on circle{animation:xring 1.1s ease-out 2}
+.xmark span{position:absolute;left:14px;top:-26px;white-space:nowrap;font:600 12px var(--sans,sans-serif);color:#7a1c16;background:rgba(255,253,248,.9);padding:1px 6px;border-radius:3px;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+@keyframes xflash{0%{transform:scale(.4);opacity:0}25%{transform:scale(1.25);opacity:1}60%{transform:scale(1)}100%{transform:scale(1);opacity:1}}
+@keyframes xring{0%{r:4;opacity:.9}100%{r:26;opacity:0}}
 .ctl{position:absolute;top:14px;left:14px;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:10px 12px;font-size:14px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;box-shadow:0 2px 10px rgba(0,0,0,.06);z-index:2}
 .ctl b{font:600 20px var(--serif);color:var(--green)}
 .ctl select{font:inherit;padding:3px;border:1px solid var(--rule);border-radius:4px;background:#fff}
-.legend{position:absolute;bottom:14px;left:14px;font-size:13px;color:var(--muted);background:rgba(255,253,248,.85);padding:6px 10px;border-radius:4px}
+.legend{position:absolute;z-index:2;bottom:14px;left:14px;font-size:13px;color:var(--muted);background:rgba(255,253,248,.85);padding:6px 10px;border-radius:4px}
 .node rect{fill:var(--card);stroke:var(--rule);stroke-width:1}
 .node .bar{stroke:none}
 .node{cursor:pointer}
@@ -524,6 +537,8 @@ const safeUrl = u => /^https?:\/\//i.test(u) ? u : "#";
 
 /* ---------- hourglass chart ---------- */
 let chartState = {up: 99, down: 3};
+let chartMap = null, chartFit = null;
+window.addEventListener("resize", () => { if (chartMap && document.getElementById("chartmap")) chartFit?.(); });
 function viewChart(id){
   $("#main").innerHTML = `<div id="chart">
     <div class="ctl"><b>${esc(name(P[id]))}</b>
@@ -532,7 +547,7 @@ function viewChart(id){
       <a class="btn" href="#/person/${id}">Full entry for ${esc(P[id].given||name(P[id]))} →</a>
       <button class="btn" id="helpBtn2" onclick="showHelp()">How to use this site</button>
     </div>
-    <div class="legend"><b>Click any name</b> to open a summary card, then <b>“Read the full entry”</b> · ⊙ re-centres the tree on that person · drag to move · scroll or pinch to zoom · ancestors to the left</div>
+    <div class="legend"><b>Click any name</b> to open a summary card, then <b>“Read the full entry”</b> · hover over a name to mark where that person mostly lived on the map · ⊙ re-centres the tree on that person · drag to move · scroll or pinch to zoom · ancestors to the left</div>
   </div>`;
   $("#up").onchange = e => { chartState.up = +e.target.value; viewChart(id); };
   $("#down").onchange = e => { chartState.down = +e.target.value; viewChart(id); };
@@ -570,6 +585,34 @@ function viewChart(id){
   }).filter(Boolean);
 
   const host = $("#chart");
+  // Faded map behind the tree: Ireland to the left, with room for Britain (and the Lincolnshire Kenningtons) on wide screens.
+  if (chartMap) { chartMap.remove(); chartMap = null; }
+  const mapDiv = document.createElement("div"); mapDiv.id = "chartmap"; host.prepend(mapDiv);
+  const xm = document.createElement("div"); xm.className = "xmark";
+  xm.innerHTML = `<svg viewBox="-16 -16 32 32"><circle r="4"/><line x1="-9" y1="-9" x2="9" y2="9"/><line x1="9" y1="-9" x2="-9" y2="9"/></svg><span></span>`;
+  host.appendChild(xm);
+  try {
+    chartMap = L.map(mapDiv, {zoomControl:false, attributionControl:false, dragging:false, scrollWheelZoom:false, doubleClickZoom:false,
+      boxZoom:false, keyboard:false, touchZoom:false, tap:false, zoomSnap:0.25, fadeAnimation:false});
+    L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {maxZoom:12, subdomains:"abcd"}).addTo(chartMap);
+    L.control.attribution({position:"topright", prefix:false}).addAttribution('© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · © <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>').addTo(chartMap);
+    const fitMap = () => { chartMap.invalidateSize(false);
+      if (host.clientWidth >= 900) chartMap.fitBounds([[51.3,-10.6],[55.5,0.3]], {paddingTopLeft:[10,70], paddingBottomRight:[10,50], animate:false});
+      else chartMap.fitBounds([[51.4,-10.4],[55.4,-5.5]], {padding:[10,10], animate:false}); };
+    fitMap(); chartFit = fitMap;
+  } catch (e) { chartMap = null; }
+  let xTimer = null;
+  const flashPlace = id => {
+    const m = chartMap && mainPlace(id); xm.classList.remove("on"); clearTimeout(xTimer);
+    if (!m) return;
+    const pt = chartMap.latLngToContainerPoint([m.lat, m.lon]);
+    if (pt.x < 8 || pt.y < 8 || pt.x > host.clientWidth - 8 || pt.y > host.clientHeight - 8) return;
+    xm.style.left = pt.x + "px"; xm.style.top = pt.y + "px";
+    xm.querySelector("span").textContent = m.label + (m.approx ? " (approx.)" : "");
+    void xm.offsetWidth; xm.classList.add("on");
+  };
+  const hidePlace = () => { clearTimeout(xTimer); xTimer = setTimeout(() => xm.classList.remove("on"), 250); };
+
   const svg = d3.select(host).append("svg");
   const g = svg.append("g");
   const elbow = l => { const sx = l.sx + l.dir*W/2, tx = l.tx - l.dir*W/2, mx = (sx+tx)/2; return `M${sx},${l.sy}H${mx}V${l.ty}H${tx}`; };
@@ -582,7 +625,8 @@ function viewChart(id){
   const col = {M:getVar("--m"), F:getVar("--f"), U:getVar("--u")};
   const ng = g.selectAll("g.node").data(nodes).join("g").attr("class", d=>"node"+(d.root?" root":"")).attr("transform", d=>`translate(${d.x-W/2},${d.y-H/2})`)
     .attr("data-id", d => d.id)
-    .on("click", (e,d) => toggleCard("p", d.id));
+    .on("click", (e,d) => { toggleCard("p", d.id); flashPlace(d.id); })
+    .on("mouseenter", (e,d) => flashPlace(d.id)).on("mouseleave", hidePlace);
   ng.append("rect").attr("class","box").attr("width",W).attr("height",H).attr("rx",5);
   ng.append("rect").attr("class","bar").attr("width",5).attr("height",H).attr("rx",2).attr("fill", d => col[P[d.id].sex] || col.U);
   ng.append("text").attr("class","nm").attr("x",13).attr("y",19).text(d => trunc(name(P[d.id]), 24));
@@ -738,6 +782,20 @@ const REL_GROUP = {rc:"rc", coi:"prot", coe:"prot", mixed:"both"};
 const REL_COL = {rc:"#9a3f4a", prot:"#2f6690", both:"#b8862b", unk:"#8c8676"};
 const REL_LEG = [["prot","Church of Ireland / England"],["rc","Catholic"],["both","Both at the same place, or a mixed marriage"],["unk","Not known"]];
 const relOf = id => REL[id] || null;
+/* Where someone mostly lived: residences count most, then birth/baptism and death/burial, then marriage. */
+const VAGUE = /^(co\.?\s|county\s|ireland$|england$|wales$|scotland$|usa$|united states|(antrim|armagh|carlow|cavan|clare|cork|derry|londonderry|donegal|down|dublin|fermanagh|galway|kerry|kildare|kilkenny|laois|leitrim|limerick|longford|louth|mayo|meath|monaghan|offaly|roscommon|sligo|tipperary|tyrone|waterford|westmeath|wexford|wicklow|queen's county|king's county|lincolnshire|yorkshire|devon|kent|surrey|middlesex|lancashire)$)/i;
+const LIVE_W = {RESI:3, CENS:3, OCCU:2, BIRT:2, BAPM:2, CHR:2, DEAT:2, BURI:1.5, MARR:1, PROB:0.5};
+function mainPlace(id){
+  const p = P[id]; if (!p) return null;
+  const evs = [...p.events, ...(p.fams||[]).flatMap(f => (F[f]?.events||[]))];
+  const tally = new Map();
+  evs.forEach(e => { const g = geoOf(e.place); let w = LIVE_W[e.type] || 0; if (!g || !w) return;
+    if (VAGUE.test(e.place.split(",")[0].trim())) w *= 0.3;
+    const k = g.lat.toFixed(2)+","+g.lon.toFixed(2), t = tally.get(k) || {g, w:0, place:e.place, approx:g.approx};
+    t.w += w; tally.set(k, t); });
+  const best = [...tally.values()].sort((a,b) => b.w - a.w)[0];
+  return best ? {lat:best.g.lat, lon:best.g.lon, label:best.place.split(",")[0].trim(), approx:best.approx} : null;
+}
 const relGroup = id => REL_GROUP[relOf(id)?.r] || "unk";
 const relShort = id => { const r = relOf(id); return r ? ({rc:"Catholic", coi:"C. of Ireland", coe:"C. of England", mixed:"C. of I. & Catholic"})[r.r] + (r.b==="recorded" ? "" : "?") : ""; };
 function mapEvents(){
