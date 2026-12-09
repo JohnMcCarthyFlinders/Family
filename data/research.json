@@ -49,15 +49,29 @@
   ]
  },
  "I262552335905": {
-  "bio": "Kate McCarthy was the widow of John McCarthy of Kilfinane, who died in 1887, and the mother of Thomas Patrick McCarthy. In the 1901 census she was 55, living with Thomas's family in Kilfinane Town and described, like Thomas and Norah, as a merchant. She could read and write and spoke Irish and English. Her own maiden name is not yet known.",
+  "bio": "Kate McCarthy was the widow of John McCarthy of Kilfinane, who died in 1887, and the mother of Thomas Patrick McCarthy. In the 1901 census she was 55, living with Thomas's family in Kilfinane Town and described, like Thomas and Norah, as a merchant. She could read and write and spoke Irish and English. Her maiden name was Dillon. John McCarthy married Catherine Dillon in the Catholic church at Kilfinane on 26 January 1856, and the same couple had a daughter Maria baptised there in March 1857, Thomas Patrick on 21 October 1867 (born the day before) and Ellen born on 26 September 1871. Since she married in 1856, she was probably born about 1835 or earlier; the age of 55 given in 1901 is too young, a common slip in that census.",
   "records": [
    {
     "label": "1901 census return, Kilfinane Town (Form A)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000986463"
+   },
+   {
+    "label": "Kilfinane Catholic register: marriage of John McCarthy and Catherine Dillon, 26 Jan 1856 (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:6PVM-2J46"
+   },
+   {
+    "label": "Kilfinane Catholic register: baptism of Maria McCarthy, Mar 1857, parents John McCarthy and Catherine Dillon (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:6PW9-WPXH"
+   },
+   {
+    "label": "Irish civil birth: Thomas McCarty, 20 Oct 1867, parents John McCarty and Catherine Dillon (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QPRD-5VYC"
    }
   ],
   "checks": [
-   "The 1911 return at Mortlestown includes a \"Kate McCarthy, 64, mother-in-law\". The tree treats her as Norah's mother, Kate Fitzgerald née Byrane, entered under the household surname, which fits the relationship given. She could instead be this Kate, Thomas's mother, with the relationship mis-entered. Her age (55 in 1901, 64 in 1911) fits either woman."
+   "The 1911 return at Mortlestown includes a \"Kate McCarthy, 64, mother-in-law\". The tree treats her as Norah's mother, Kate Fitzgerald née Byrane, entered under the household surname, which fits the relationship given. She could instead be this Kate, Thomas's mother, with the relationship mis-entered. Her age (55 in 1901, 64 in 1911) fits either woman.",
+   "Her parents are not yet known. The 1856 entry in the Kilfinane register (National Library of Ireland, registers.nli.ie) names witnesses, who are often relatives.",
+   "Ancestry suggests a Catherine Dillon, born about 1835 in Ireland, living in Lambeth, London, in 1851. Nothing yet ties her to Kilfinane."
   ]
  },
  "I262552326856": {
@@ -94,11 +108,15 @@
   ]
  },
  "I262552054143": {
-  "bio": "Brigid (Bridget) Josephine Ahern was born in Co. Cork about 1883, the daughter of Michael Ahern, a Youghal shopkeeper. In 1911 she was 28, living in her widowed father's house on Market Quay with her new husband, Patrick Kickham. The return says they had been married less than a year. The household also had a shop assistant, a barmaid and a domestic servant, so her father's business probably included a bar. Brigid and Patrick both gave their language as Irish and English.\n\nHer daughter Catherine was born in Youghal in August 1911, and three more children followed by 1915. The family settled in Enniscorthy, where Brigid died on 20 May 1940.",
+  "bio": "Brigid (Bridget) Josephine Ahern was born in Co. Cork about 1883, the daughter of Michael Ahern, a Youghal shopkeeper and draper, and very probably of his first wife, Kate O'Neill, who seems to have died while Bridget was small. Her stepmother Helena (Eleanor) Loughlin married her father in 1893. In 1911 she was 28, living in her widowed father's house on Market Quay with her new husband, Patrick Kickham. The return says they had been married less than a year. The household also had a shop assistant, a barmaid and a domestic servant, so her father's business probably included a bar. Brigid and Patrick both gave their language as Irish and English.\n\nHer daughter Catherine was born in Youghal in August 1911, and three more children followed by 1915. The family settled in Enniscorthy, where Brigid died on 20 May 1940.",
   "records": [
    {
     "label": "1911 census return, Market Quay, Youghal (Form A)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002036091"
+   },
+   {
+    "label": "Civil marriage: Patrick Kickham and Bridget Ahern, 6 Sep 1910, Youghal (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-1881742"
    }
   ],
   "checks": [
@@ -106,7 +124,7 @@
   ]
  },
  "I262553312930": {
-  "bio": "Michael Ahern was a shopkeeper on Market Quay, Youghal. In the 1911 census he was a 74-year-old widower, born in Co. Cork, reading and writing and speaking Irish and English. His daughter Bridget and her new husband Patrick Kickham were living with him, along with a shop assistant, a barmaid and a domestic servant. Ten years earlier, in 1901, he was a 63-year-old draper at Market Quay with his wife Eleanor, 56, also a draper, and two daughters, Bridget and Mary, both 18, who were very probably twins. Eleanor died between 1901 and 1911.",
+  "bio": "Michael Ahern was a shopkeeper on Market Quay, Youghal. In the 1911 census he was a 74-year-old widower, born in Co. Cork, reading and writing and speaking Irish and English. His daughter Bridget and her new husband Patrick Kickham were living with him, along with a shop assistant, a barmaid and a domestic servant. Ten years earlier, in 1901, he was a 63-year-old draper at Market Quay with his wife Eleanor, 56, also a draper, and two daughters, Bridget and Mary, both 18, who were very probably twins. Michael seems to have married twice. A Michael Ahern married Kate O'Neill at Youghal on 26 January 1868, and a Michael Ahern married Helena Loughlin there on 26 October 1893. Helena fits the 'Eleanor' of the 1901 census: a Helena Ahern died in Youghal in 1908 aged 63, so born about 1845, the same year as Eleanor, and Michael was a widower by 1911. If so, Bridget and Mary, born about 1882-83, were Kate's daughters, and Helena was their stepmother. Kate probably died in the 1880s; a Catherine Ahern aged 46 died in Youghal in 1885, and a Kate Ahern aged 46 in 1892.",
   "records": [
    {
     "label": "1911 census return, Market Quay, Youghal (Form A)",
@@ -115,9 +133,23 @@
    {
     "label": "1901 census, Market Quay, Youghal: Michael Ahern, Eleanor, Bridget and Mary (FamilySearch index)",
     "url": "https://www.familysearch.org/ark:/61903/1:1:QPB2-QTTT"
+   },
+   {
+    "label": "Civil marriage index: Michael Ahern and Kate O'Neill, 26 Jan 1868, Youghal (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2985035"
+   },
+   {
+    "label": "Civil marriage index: Michael Ahern and Helena Loughlin, 26 Oct 1893, Youghal (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2146064"
+   },
+   {
+    "label": "1911 census, Market Quay, Youghal: Michael Ahern, 74, widowed, shopkeeper, Roman Catholic (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QYX8-KVN2"
    }
   ],
-  "checks": []
+  "checks": [
+   "Youghal had several Michael Aherns. Read the 1868 and 1893 register images: the 1893 entry should call him a widower, a draper or shopkeeper of Market Quay, and both entries name his father."
+  ]
  },
  "I262552579584": {
   "bio": "John Kickham was baptised at Ballingarry, Co. Tipperary, on 3 May 1839, the son of Laurence Kickham and Catherine Rice. The tree gives his birthplace as Coolgeric, presumably a townland in Ballingarry parish. He married Mary Walsh at Ballyneale on 24 September 1866, and they had at least nine children, including twins Thomas and James in 1867 and Patrick Joseph in 1878.\n\nIn 1901 the family lived at Castlejohn in the Newtown district of south Tipperary. John, 63, and his son Michael were slate makers, and his daughter Mary kept house. John and his wife both spoke Irish and English, while their grown children were recorded as English-speaking only, a pattern typical of the period. John died at Carrick-on-Suir on 8 December 1907.",
@@ -341,7 +373,8 @@
    "That Mary Warren was William's mother is a strong inference, from the 1855 marriage, his father's name, his middle name and his birthplace, but it has not yet been read in a record that names her as his mother. His baptism, about 1857, would be in the Church of Ireland registers of Ballinakill or Abbeyleix (check the Representative Church Body Library in Dublin, or Laois Heritage). His death certificate (1922) does not name parents.",
    "The 1855 marriage register image at irishgenealogy.ie would give Henry and Mary's addresses, the church, and the fathers' occupations. It can be opened from the link below but could not be read here.",
    "His age is 41 in 1901, 54 in the prison register of October 1911 and 53 in the 1911 census, so he was born about 1857–58.",
-   "The tree had his death as September 1922 at Carrick-on-Suir, probably the registration quarter and district."
+   "The tree had his death as September 1922 at Carrick-on-Suir, probably the registration quarter and district.",
+   "Ancestry suggests 'Edward Carr and Catherine Cunningham' as his parents, from other members' trees and shared DNA. That couple lived at Currs, Co. Donegal (Edward 1809-1895); nothing connects them to Lisbigney or Abbeyleix, and William's own marriage names his father as Henry Carr. The suggestion was not accepted."
   ],
   "refs": [
    {
@@ -1995,21 +2028,28 @@
   "refs": []
  },
  "IAHERNELEANOR": {
-  "bio": "Eleanor Ahern, the wife of Michael Ahern, was born in Co. Cork about 1845. In the 1901 census she was 56 and, like her husband, a draper at Market Quay, Youghal, where they lived with their daughters Bridget and Mary, both 18. She had died by April 1911, when Michael was recorded as a widower. She was very probably the mother of Bridget, who married Patrick Kickham in 1910 and was John McCarthy's great-grandmother.",
+  "bio": "Helena (Eleanor) Ahern, born Loughlin, was very probably Michael Ahern's second wife. A Michael Ahern married Helena Loughlin at Youghal on 26 October 1893. In the 1901 census 'Eleanor' Ahern was 56 and, like her husband, a draper at Market Quay, where they lived with Michael's daughters Bridget and Mary, both 18. A Helena Ahern died in Youghal in 1908, aged 63, which fits; Michael was a widower in the 1911 census.\n\nBecause she married Michael only in 1893, about ten years after Bridget and Mary were born, she was probably their stepmother rather than their mother.",
   "records": [
+   {
+    "label": "Civil marriage index: Michael Ahern and Helena Loughlin, 26 Oct 1893, Youghal (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2146064"
+   },
    {
     "label": "1901 census, Market Quay, Youghal: Michael Ahern, Eleanor, Bridget and Mary (FamilySearch index)",
     "url": "https://www.familysearch.org/ark:/61903/1:1:QPB2-QTTT"
+   },
+   {
+    "label": "Civil death index: Helena Ahern, 1908, aged 63, Youghal (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4964555"
    }
   ],
   "checks": [
-   "Her maiden name is not known. The Youghal civil birth registers for 1882–83 (Bridget and Mary) would give it.",
-   "Several Michael Aherns married Ellens in Co. Cork in the 1860s and 1870s; none has yet been tied to this couple."
+   "The marriage and death are matched from the civil indexes only. The 1893 register image would confirm that this Michael was the Market Quay draper, a widower, and would give Helena's father's name."
   ],
   "refs": []
  },
  "IAHERNMARY1883": {
-  "bio": "Mary Ahern was a daughter of Michael and Eleanor Ahern of Market Quay, Youghal. In the 1901 census she and her sister Bridget were both 18, so they were very probably twins, born about 1883.",
+  "bio": "Mary Ahern was a daughter of Michael Ahern of Market Quay, Youghal, very probably by his first wife, Kate O'Neill. In the 1901 census she and her sister Bridget were both 18, so they were very probably twins, born about 1883. The 'Eleanor' then keeping house was probably their stepmother.",
   "records": [
    {
     "label": "1901 census, Market Quay, Youghal: Michael Ahern, Eleanor, Bridget and Mary (FamilySearch index)",
@@ -2056,5 +2096,49 @@
     "label": "Ireland, Select Marriages: Ballinamara, 1 Feb 1859 (Ancestry record hint)"
    }
   ]
+ },
+ "IONEILLKATE": {
+  "bio": "Catherine (Kate) O'Neill was very probably the mother of Bridget Ahern, John McCarthy's great-grandmother. A Michael Ahern married Kate O'Neill at Youghal on 26 January 1868. Michael's later wife, Helena Loughlin, married him only in 1893, after Bridget and her sister Mary were born about 1882-83, and another researcher's tree independently gives Bridget's mother as Catherine O'Neill.\n\nKate probably died in the 1880s, leaving Michael a widower with young daughters. Two deaths in the Youghal index could be hers: Catherine Ahern, aged 46, in 1885, and Kate Ahern, aged 46, in 1892.",
+  "records": [
+   {
+    "label": "Civil marriage index: Michael Ahern and Kate O'Neill, 26 Jan 1868, Youghal (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2985035"
+   },
+   {
+    "label": "Civil death index: Catherine Ahern, 1885, aged 46, Youghal (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-7032563"
+   },
+   {
+    "label": "Civil death index: Kate Ahern, 1892, aged 46, Youghal (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-3738717"
+   }
+  ],
+  "checks": [
+   "Not proven. The Youghal civil birth registers for Bridget and Mary (1882-84) give the mother's maiden name and would settle it.",
+   "The other tree calls her 'Kate the Fenian', a nickname with no source yet found."
+  ],
+  "refs": []
+ },
+ "IMCCMARIA1857": {
+  "bio": "Maria McCarthy was the first known child of John McCarthy and Catherine (Kate) Dillon of Kilfinane, baptised in the Catholic church there in March 1857, a year after her parents married. She was an elder sister of Thomas Patrick McCarthy.",
+  "records": [
+   {
+    "label": "Kilfinane Catholic register: baptism of Maria McCarthy, Mar 1857, parents John McCarthy and Catherine Dillon (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:6PW9-WPXH"
+   }
+  ],
+  "checks": [],
+  "refs": []
+ },
+ "IMCCELLEN1871": {
+  "bio": "Ellen McCarthy was born at Kilfinane on 26 September 1871, a daughter of John McCarthy and Kate Dillon, and a younger sister of Thomas Patrick McCarthy.",
+  "records": [
+   {
+    "label": "Irish civil birth index: Ellen Mc Carthy, 26 Sep 1871, Kilfinane, parents John Mc Carthy and Kate Dillon (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:FPT1-62Z"
+   }
+  ],
+  "checks": [],
+  "refs": []
  }
 }

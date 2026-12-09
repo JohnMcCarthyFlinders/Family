@@ -481,6 +481,36 @@ def apply(d):
         d["families"]["F68"]["chil"].append("IAHERNMARY1883"); d["people"]["IAHERNMARY1883"]["famc"].append("F68")
         addev("I262553312930", {"type": "OCCU", "label": "Occupation", "value": "Draper", "date": "1901", "sort": [1901, 3, 31], "place": "Market Quay, Youghal, Cork, Ireland"})
         note("I262553312930", "Wife added: Eleanor, 56, a draper like her husband, in the 1901 census at Market Quay, Youghal, with their daughters Bridget and Mary, both 18. Her maiden name is not yet known.")
+    # Michael Ahern's two marriages (civil marriage indexes, Youghal; images not yet read)
+    if "IAHERNELEANOR" in d["people"] and "FAHERN1868" not in d["families"]:
+        el = d["people"]["IAHERNELEANOR"]
+        el["given"], el["surname"] = "Helena (Eleanor)", "Loughlin"
+        addev("IAHERNELEANOR", ev("DEAT", "Death", "1908", [1908, 0, 0], "Youghal, Cork, Ireland"))
+        if not d["families"]["F68"]["events"]:
+            d["families"]["F68"]["events"] = [ev("MARR", "Marriage", "26 Oct 1893", [1893, 10, 26], "Youghal, Cork, Ireland")]
+        addp("IONEILLKATE", "Catherine (Kate)", "O'Neill", "F", [])
+        kids = [k for k in d["families"]["F68"]["chil"] if k in ("I262552054143", "IAHERNMARY1883")]
+        for k in kids:
+            d["families"]["F68"]["chil"].remove(k); d["people"][k]["famc"].remove("F68")
+        addfam("FAHERN1868", "I262553312930", "IONEILLKATE", "26 Jan 1868", [1868, 1, 26], "Youghal, Cork, Ireland", kids)
+        note("I262553312930", "Probably married twice: to Kate O'Neill at Youghal on 26 January 1868, and to Helena Loughlin there on 26 October 1893. Helena is the 'Eleanor' of the 1901 census, so Bridget and Mary, born about 1882-83, were probably Kate's daughters and Helena their stepmother. Both marriages are from the civil index; the register images have not yet been read.")
+
+    # Kate McCarthy was Catherine Dillon (Kilfinane Catholic registers)
+    if "I262552335905" in d["people"] and "IMCCMARIA1857" not in d["people"]:
+        k = d["people"]["I262552335905"]
+        k["surname"] = "Dillon"
+        for e in k["events"]:
+            if e["type"] == "BIRT": e["date"], e["sort"] = "abt 1835", [1835, 0, 0]
+        fam = k["fams"][0]
+        if not d["families"][fam]["events"]:
+            d["families"][fam]["events"] = [ev("MARR", "Marriage", "26 Jan 1856", [1856, 1, 26], "Kilfinane, Limerick, Ireland")]
+        addp("IMCCMARIA1857", "Maria", "McCarthy", "F", [ev("BAPM", "Baptism", "23 Mar 1857", [1857, 3, 23], "Kilfinane, Limerick, Ireland")])
+        addp("IMCCELLEN1871", "Ellen", "McCarthy", "F", [ev("BIRT", "Birth", "26 Sep 1871", [1871, 9, 26], "Kilfinane, Limerick, Ireland")])
+        ch = d["families"][fam]["chil"]
+        ch[:0] = ["IMCCMARIA1857"]; ch.append("IMCCELLEN1871")
+        for x in ("IMCCMARIA1857", "IMCCELLEN1871"): d["people"][x]["famc"].append(fam)
+        note("I262552335905", "Maiden name found: Catherine (Kate) Dillon. John McCarthy married Catherine Dillon at Kilfinane on 26 January 1856 (Catholic parish register), and the same couple had Maria baptised in 1857, Thomas on 21 October 1867 and Ellen born in 1871. Birth moved from 'about 1846' (from her age of 55 in 1901) to about 1835, since she married in 1856.")
+
     # William Edward Daniel died in Victoria, Australia
     if "I262553836720" in d["people"]:
         addev("I262553836720", ev("DEAT", "Death", "26 Jul 1898", [1898, 7, 26], "Alberton, Victoria, Australia"))
