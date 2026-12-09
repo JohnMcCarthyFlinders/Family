@@ -218,11 +218,15 @@
    {
     "label": "Baptism: [first name not indexed] Walsh, 14 Nov 1840, Ballyneale, child of Michael Walsh and Margaret Mara (Ancestry index of the NLI registers)",
     "url": "https://www.ancestry.com.au/search/collections/61039/records/2678224"
+   },
+   {
+    "label": "Baptism: Bridget Walsh, 4 Feb 1845, Ballyneale, daughter of Michael Walsh and Margaret 'Mane' (= Mara) (Ancestry index of the NLI registers)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/2678912"
    }
   ],
   "checks": [
    "The 1901 census gives her birthplace as Co. Kilkenny, while the tree has Mullennaglogh, Co. Tipperary. The two are close to the county boundary, but one of them is wrong.",
-   "Her parents (Michael Walsh and Margaret Mara) rest on a single baptism: the only Mary Walsh in the Ballyneale registers for 1839-43, matching her age and her children's names. The entry gives no townland, and the 1901 census says she was born in Co. Kilkenny, so it is probable, not proven. A Michael Walsh and Margaret Mara also had a child baptised at Ballyneale on 14 November 1840, which shows the couple lived in the parish. A Bridget, daughter of Michael and Margaret Walsh, was baptised there on 4 February 1845; her entry should confirm whether the mother was a Mara."
+   "Her parents (Michael Walsh and Margaret Mara) rest on a single baptism: the only Mary Walsh in the Ballyneale registers for 1839-43, matching her age and her children's names. The entry gives no townland, and the 1901 census says she was born in Co. Kilkenny, so it is probable, not proven. A Michael Walsh and Margaret Mara also had a child baptised at Ballyneale on 14 November 1840, which shows the couple lived in the parish. Their daughter Bridget was baptised there on 4 February 1845 (mother indexed as 'Mane', surely Mara). Three children of the couple in the parish, two years apart, with Mary between them, make the identification strong, though still short of proof."
   ]
  },
  "I262552053080": {
@@ -2222,7 +2226,7 @@
   "refs": []
  },
  "IWALSHMICHAEL": {
-  "bio": "Michael Walsh was very probably the father of Mary Walsh, who married John Kickham in 1866. A Mary, daughter of Michael Walsh and Margaret Mara, was baptised at Ballyneale, Co. Tipperary, on 28 September 1842, with Thomas Walsh and Mary Quinn as godparents. He had died by September 1866, when his daughter's marriage register records her father as deceased. A Michael Walsh was also godfather at Ballyneale in October 1842. An earlier child of Michael Walsh and Margaret Mara was baptised at Ballyneale on 14 November 1840, so the couple were living in the parish from at least 1840.",
+  "bio": "Michael Walsh was very probably the father of Mary Walsh, who married John Kickham in 1866. A Mary, daughter of Michael Walsh and Margaret Mara, was baptised at Ballyneale, Co. Tipperary, on 28 September 1842, with Thomas Walsh and Mary Quinn as godparents. He had died by September 1866, when his daughter's marriage register records her father as deceased. A Michael Walsh was also godfather at Ballyneale in October 1842. An earlier child of Michael Walsh and Margaret Mara was baptised at Ballyneale on 14 November 1840, and a daughter Bridget on 4 February 1845, so the couple were living in the parish from at least 1840 to 1845.",
   "records": [
    {
     "label": "Baptism: Mary Walsh, 28 Sep 1842, Ballyneale, daughter of Michael Walsh and Margaret Mara; sponsors Thomas Walsh and Mary Quinn (register read by John McCarthy; Ancestry index wrongly gives the mother as 'Maria Walsh')",
@@ -2231,6 +2235,10 @@
    {
     "label": "Baptism: [first name not indexed] Walsh, 14 Nov 1840, Ballyneale, child of Michael Walsh and Margaret Mara (Ancestry index of the NLI registers)",
     "url": "https://www.ancestry.com.au/search/collections/61039/records/2678224"
+   },
+   {
+    "label": "Baptism: Bridget Walsh, 4 Feb 1845, Ballyneale, daughter of Michael Walsh and Margaret 'Mane' (= Mara) (Ancestry index of the NLI registers)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/2678912"
    }
   ],
   "checks": [
@@ -2239,7 +2247,7 @@
   "refs": []
  },
  "IMARAMARGARET": {
-  "bio": "Margaret Mara (O'Meara) was very probably the mother of Mary Walsh, who married John Kickham in 1866. She and her husband Michael Walsh had a daughter Mary baptised at Ballyneale, Co. Tipperary, on 28 September 1842. Mary's eldest daughter was named Margaret, probably after her. An earlier child of Michael Walsh and Margaret Mara was baptised at Ballyneale on 14 November 1840, so the couple were living in the parish from at least 1840.",
+  "bio": "Margaret Mara (O'Meara) was very probably the mother of Mary Walsh, who married John Kickham in 1866. She and her husband Michael Walsh had a daughter Mary baptised at Ballyneale, Co. Tipperary, on 28 September 1842. Mary's eldest daughter was named Margaret, probably after her. An earlier child of Michael Walsh and Margaret Mara was baptised at Ballyneale on 14 November 1840, and a daughter Bridget on 4 February 1845, so the couple were living in the parish from at least 1840 to 1845.",
   "records": [
    {
     "label": "Baptism: Mary Walsh, 28 Sep 1842, Ballyneale, daughter of Michael Walsh and Margaret Mara; sponsors Thomas Walsh and Mary Quinn (register read by John McCarthy; Ancestry index wrongly gives the mother as 'Maria Walsh')",
@@ -2248,10 +2256,27 @@
    {
     "label": "Baptism: [first name not indexed] Walsh, 14 Nov 1840, Ballyneale, child of Michael Walsh and Margaret Mara (Ancestry index of the NLI registers)",
     "url": "https://www.ancestry.com.au/search/collections/61039/records/2678224"
+   },
+   {
+    "label": "Baptism: Bridget Walsh, 4 Feb 1845, Ballyneale, daughter of Michael Walsh and Margaret 'Mane' (= Mara) (Ancestry index of the NLI registers)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/2678912"
    }
   ],
   "checks": [
    "Identification as Mary Walsh Kickham's parent is probable, not proven: it rests on one baptism entry."
+  ],
+  "refs": []
+ },
+ "IWALSHBRIDGET1845": {
+  "bio": "Bridget Walsh was baptised at Ballyneale, Co. Tipperary, on 4 February 1845, the daughter of Michael Walsh and Margaret Mara (indexed as 'Mane', a misreading of the same name). She was very probably a younger sister of Mary Walsh, who married John Kickham in 1866. Nothing more is yet known of her.",
+  "records": [
+   {
+    "label": "Baptism: Bridget Walsh, 4 Feb 1845, Ballyneale, daughter of Michael Walsh and Margaret 'Mane' (= Mara) (Ancestry index of the NLI registers)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/2678912"
+   }
+  ],
+  "checks": [
+   "The mother's surname is indexed as 'Mane'; the register image would confirm 'Mara'."
   ],
   "refs": []
  }

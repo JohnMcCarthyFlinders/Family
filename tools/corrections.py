@@ -543,6 +543,8 @@ def apply(d):
         addp("IMARAMARGARET", "Margaret", "Mara", "F", [])
         addfam("FWALSHMARA", "IWALSHMICHAEL", "IMARAMARGARET", None, None, None, ["I262552579585"])
         addev("I262552579585", {"type": "BAPM", "label": "Baptism", "date": "28 Sep 1842", "sort": [1842, 9, 28], "place": "Ballyneale, Tipperary, Ireland", "note": "Probable: Mary, daughter of Michael Walsh and Margaret Mara; sponsors Thomas Walsh and Mary Quinn"})
+        addp("IWALSHBRIDGET1845", "Bridget", "Walsh", "F", [{"type": "BAPM", "label": "Baptism", "date": "4 Feb 1845", "sort": [1845, 2, 4], "place": "Ballyneale, Tipperary, Ireland"}])
+        d["families"]["FWALSHMARA"]["chil"].append("IWALSHBRIDGET1845"); d["people"]["IWALSHBRIDGET1845"]["famc"].append("FWALSHMARA")
         note("I262552579585", "Probable parents added: Michael Walsh and Margaret Mara (O'Meara), from the Ballyneale baptism of Mary Walsh on 28 September 1842 (sponsors Thomas Walsh and Mary Quinn). Not proven: the entry gives no townland, and the 1901 census says she was born in Co. Kilkenny.")
 
     # Kate McCarthy was Catherine Dillon (Kilfinane Catholic registers)
