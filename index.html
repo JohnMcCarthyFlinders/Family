@@ -480,7 +480,7 @@ function viewPerson(id){
       <div>
         <h2>${esc(name(p))}${nameCites}</h2>
         ${years(p)?`<div class="years">${esc(years(p))}</div>`:""}
-        ${p.aka?`<div class="aka">Also recorded as ${p.aka.map(esc).join("; ")}</div>`:""}
+        ${p.aka?.length?`<div class="aka">Also recorded as ${p.aka.map(esc).join("; ")}</div>`:""}
         ${relOf(id)?`<div class="aka relg"><span class="rt ${relGroup(id)}">${esc(REL_NAME[relOf(id).r])}</span> ${esc(REL_BASIS[relOf(id).b])}${relOf(id).b==="family"?" ":": "}${esc(relOf(id).why)}</div>`:""}
         <span class="rel" title="Relationship to ${esc(name(P[HOME]))}">${esc(cap(relation(id)))}${id!==HOME?` of ${esc(name(P[HOME]))}`:""}</span>
       </div>

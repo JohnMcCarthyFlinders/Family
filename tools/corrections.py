@@ -432,6 +432,26 @@ def apply(d):
         d["people"]["IDANSAMUEL"]["famc"].append("F76")
         note("IDANSAMUEL", "Added as a probable son of John Daniel of Raheen: Samuel Daniel, son of John Daniel, married Mary Flynn, daughter of John Flynn, at Fiddown (John's parish) on 21 January 1863. Several John Daniels lived in south Kilkenny, so this link is likely rather than proven.")
 
+    # ---- John Daniel's probable father and brother (tithe books, DNA, 2026 research) ----
+    if "I262553837161" in d["people"] and "IDANHENRYSR" not in d["people"] and not d["people"]["I262553837161"]["famc"]:
+        addp("IDANHENRYSR", "Henry", "Daniel", "M", [
+            ev("BIRT", "Birth", "abt 1775", [1775, 0, 0], "Co. Kilkenny, Ireland"),
+            ev("DEAT", "Death", "aft 1830", [1831, 0, 0], "Co. Kilkenny, Ireland")])
+        addp("IDANHENRYJR", "Henry", "Daniel", "M", [
+            ev("BIRT", "Birth", "abt 1810", [1810, 0, 0], "Co. Kilkenny, Ireland"),
+            ev("DEAT", "Death", "1896", [1896, 0, 0], "Carrick-on-Suir district, Ireland")])
+        addp("IDEACONELIZA", "Eliza", "Deacon", "F", [])
+        d["families"]["FDANHENSR"] = {"id": "FDANHENSR", "husb": "IDANHENRYSR", "wife": None,
+                                      "chil": ["I262553837161", "IDANHENRYJR"], "events": []}
+        d["families"]["FDANHENJR"] = {"id": "FDANHENJR", "husb": "IDANHENRYJR", "wife": "IDEACONELIZA", "chil": [],
+                                      "events": [ev("MARR", "Marriage", "1832", [1832, 0, 0], "Diocese of Ossory, Ireland")]}
+        d["people"]["IDANHENRYSR"]["fams"].append("FDANHENSR")
+        d["people"]["IDANHENRYJR"]["fams"].append("FDANHENJR")
+        d["people"]["IDEACONELIZA"]["fams"].append("FDANHENJR")
+        for k in ("I262553837161", "IDANHENRYJR"):
+            d["people"][k]["famc"].append("FDANHENSR")
+        note("I262553837161", "Probable father added: Henry Daniel (born about 1775), who held land at Raheenarran in 1830. This rests on the land records and on DNA (nine of John McCarthy's DNA matches descend from Henry Daniel junior, born about 1810), not on a baptism. Treat it as a strong working hypothesis.")
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
