@@ -333,8 +333,9 @@ const ev = (p, t) => p.events.find(e => e.type === t);
 const birthEv = p => ev(p,"BIRT") || ev(p,"BAPM") || ev(p,"CHR");
 const deathEv = p => ev(p,"DEAT") || ev(p,"BURI");
 const yr = e => e && e.sort ? e.sort[0] : null;
+const yl = e => { const m = /^(bef|aft)\.?\s*(?:\S+\s+)*?(\d{4})/i.exec(e?.date || ""); return m && e.sort ? `${m[1].toLowerCase()} ${m[2]}` : yr(e); };
 function years(p){
-  const b = yr(birthEv(p)), d = yr(deathEv(p));
+  const b = yl(birthEv(p)), d = yl(deathEv(p));
   const dead = deathEv(p);
   if (b == null && d == null) return dead ? "deceased" : "";
   return `${b ?? "?"}–${d ?? (dead ? "?" : "")}`;

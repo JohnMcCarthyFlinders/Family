@@ -470,7 +470,9 @@
   "people": [
    "I262552053402",
    "ICARRHENRY1828",
-   "ICARRMARYW"
+   "ICARRMARYW",
+   "ICARRHENRYSR",
+   "IWARRENWILL"
   ],
   "prim": [],
   "w": 888,
@@ -579,5 +581,128 @@
   "h": 546,
   "url": "https://www.familysearch.org/ark:/61903/1:1:QVCT-KJQN",
   "via": "FamilySearch index of England and Wales deaths"
+ },
+ {
+  "id": "ev-daniel-boyle-1853",
+  "file": "media/evidence/daniel-boyle-1853.jpg",
+  "thumb": "media/evidence/thumb/daniel-boyle-1853.jpg",
+  "title": "James Daniel and Anne Boyle: civil marriage, 14 November 1853",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "The register names the groom's father as John Daniel and the bride's father as Edward Boyle. Registered in Callan district; family notes place the ceremony in Kilmoganny church.",
+  "year": 1853,
+  "people": [
+   "I262552729491",
+   "I262553836810",
+   "I262553837161",
+   "I262553837179"
+  ],
+  "prim": [],
+  "w": 986,
+  "h": 766,
+  "url": "https://www.familysearch.org/ark:/61903/1:1:QGV8-YYTL",
+  "via": "FamilySearch index of Irish civil registration"
+ },
+ {
+  "id": "ev-daniel-power-1858",
+  "file": "media/evidence/daniel-power-1858.jpg",
+  "thumb": "media/evidence/thumb/daniel-power-1858.jpg",
+  "title": "Thomas Daniel and Maria Power: civil marriage, Kilmoganny, 2 August 1858",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Groom's father John Daniel; bride's father George Power.",
+  "year": 1858,
+  "people": [
+   "I262555174523",
+   "IPOWERMARIA",
+   "I262553837161"
+  ],
+  "prim": [],
+  "w": 986,
+  "h": 766,
+  "url": "https://www.familysearch.org/ark:/61903/1:1:QGVD-M41M",
+  "via": "FamilySearch index of Irish civil registration"
+ },
+ {
+  "id": "ev-daniel-flynn-1863",
+  "file": "media/evidence/daniel-flynn-1863.jpg",
+  "thumb": "media/evidence/thumb/daniel-flynn-1863.jpg",
+  "title": "Samuel Daniel and Mary Flynn: civil marriage, Fiddown, 21 January 1863",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Groom's father John Daniel; bride's father John Flynn. Fiddown was John Daniel of Raheen's parish.",
+  "year": 1863,
+  "people": [
+   "IDANSAMUEL",
+   "IFLYNNMARY",
+   "I262553837161"
+  ],
+  "prim": [],
+  "w": 986,
+  "h": 766,
+  "url": "https://www.familysearch.org/ark:/61903/1:1:QGVD-5BDY",
+  "via": "FamilySearch index of Irish civil registration"
+ },
+ {
+  "id": "ev-daniel-griffith-raheen-1850",
+  "file": "media/evidence/daniel-griffith-raheen-1850.jpg",
+  "thumb": "media/evidence/thumb/daniel-griffith-raheen-1850.jpg",
+  "title": "John Daniel in Griffith's Valuation, Raheen, Fiddown, 1850",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Tenant John Daniel, landlord Peter Walsh, townland of Raheen, parish of Fiddown, barony of Iverk. William Daniel held land in the same townland.",
+  "year": 1850,
+  "people": [
+   "I262553837161"
+  ],
+  "prim": [],
+  "w": 996,
+  "h": 762,
+  "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Daniel&countyname=KILKENNY",
+  "via": "Griffith's Valuation, askaboutireland.ie"
+ },
+ {
+  "id": "ev-daniel-griffith-raheenarran-1850",
+  "file": "media/evidence/daniel-griffith-raheenarran-1850.jpg",
+  "thumb": "media/evidence/thumb/daniel-griffith-raheenarran-1850.jpg",
+  "title": "James Daniel in Griffith's Valuation, Raheenarran, 1850",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Tenant James Daniel, landlord the Earl of Bessborough, townland of Raheenarran, parish of Kilmaganny. Henry Daniel held land in the same townland.",
+  "year": 1850,
+  "people": [
+   "I262552729491",
+   "I262553837161"
+  ],
+  "prim": [],
+  "w": 996,
+  "h": 762,
+  "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Daniel&countyname=KILKENNY",
+  "via": "Griffith's Valuation, askaboutireland.ie"
+ },
+ {
+  "id": "ev-warren-griffith-abbeyleix-1850",
+  "file": "media/evidence/warren-griffith-abbeyleix-1850.jpg",
+  "thumb": "media/evidence/thumb/warren-griffith-abbeyleix-1850.jpg",
+  "title": "William Warren in Griffith's Valuation, Curraghacronacon, Abbeyleix, 1850",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Tenant William Warren, landlord Viscount de Vesci, townland of Curraghacronacon, parish and union of Abbeyleix.",
+  "year": 1850,
+  "people": [
+   "IWARRENWILL",
+   "ICARRMARYW"
+  ],
+  "prim": [],
+  "w": 996,
+  "h": 762,
+  "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Warren&firstname=William&countyname=QUEEN%27S",
+  "via": "Griffith's Valuation, askaboutireland.ie"
  }
 ]

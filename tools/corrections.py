@@ -392,6 +392,46 @@ def apply(d):
             P_["events"].append(ev("DEAT", "Death", "1974", [1974, 0, 0], "Pembroke, Pembrokeshire, Wales"))
             note("I262552053398", "Death added: Cecil Townsend Carr, born 10 July 1896, died 1974 at Pembroke, Wales (England and Wales death index). The birth date differs by a year from the Irish registration; the unusual name makes the match likely but not certain.")
 
+    # ---- Olivia Carr's great-grandparents, from fathers named in civil marriage registers (2026 research) ----
+    def add_father(pid, fid, given, surname, child, why):
+        if child in d["people"] and pid not in d["people"] and not d["people"][child]["famc"]:
+            addp(pid, given, surname, "M", [])
+            d["families"][fid] = {"id": fid, "husb": pid, "wife": None, "chil": [child], "events": []}
+            d["people"][pid]["fams"].append(fid)
+            d["people"][child]["famc"].append(fid)
+            note(child, why)
+    add_father("ICARRHENRYSR", "FCARRSR", "Henry", "Carr", "ICARRHENRY1828",
+               "Father added: Henry Carr, named as the groom's father in the civil register of Henry's marriage at Abbeyleix on 6 December 1855.")
+    add_father("IWARRENWILL", "FWARRENW", "William", "Warren", "ICARRMARYW",
+               "Father added: William Warren, named as the bride's father in the civil register of Mary's marriage at Abbeyleix on 6 December 1855.")
+    if "I262553837161" in d["people"]:
+        jd = d["people"]["I262553837161"]
+        for e in jd["events"]:
+            if e["type"] == "BIRT" and e.get("date") == "1805":
+                e.update(date="bef 1804", sort=[1803, 0, 0], place="Co. Kilkenny, Ireland")
+                note("I262553837161", "Birth changed from '1805' to 'before 1804'. His son James was born about 1824 and Thomas about 1826, so John was very probably born in the 1790s or earlier. The Ancestry date had no source.")
+            if e["type"] == "DEAT" and e.get("date") == "1850":
+                e.update(date="aft 1849", sort=[1850, 0, 0], place="Raheen, Fiddown, Kilkenny, Ireland")
+                note("I262553837161", "Death changed from '1850, Raheenarran' to 'after 1849'. John was still the occupier at Raheen in Griffith's Valuation (printed 1850), and no record of his death has yet been found. Two John Daniels died in Carrick-on-Suir district in the 1860s (1864, aged 82; 1866, aged 70); either could be him.")
+    # Thomas Daniel's marriage, and a further son of John Daniel
+    if "I262555174523" in d["people"] and "FDANTHOM1858" not in d["families"]:
+        addp("IPOWERMARIA", "Maria", "Power", "F", [])
+        d["families"]["FDANTHOM1858"] = {"id": "FDANTHOM1858", "husb": "I262555174523", "wife": "IPOWERMARIA", "chil": [],
+                                        "events": [ev("MARR", "Marriage", "2 Aug 1858", [1858, 8, 2], "Kilmaganny, Kilkenny, Ireland")]}
+        d["people"]["I262555174523"]["fams"].append("FDANTHOM1858")
+        d["people"]["IPOWERMARIA"]["fams"].append("FDANTHOM1858")
+        note("I262555174523", "Marriage added: Thomas Daniel, son of John Daniel, married Maria Power, daughter of George Power, at Kilmoganny on 2 August 1858 (civil register, Callan district).")
+    if "F76" in d["families"] and "IDANSAMUEL" not in d["people"]:
+        addp("IDANSAMUEL", "Samuel", "Daniel", "M", [])
+        addp("IFLYNNMARY", "Mary", "Flynn", "F", [])
+        d["families"]["FDANSAM1863"] = {"id": "FDANSAM1863", "husb": "IDANSAMUEL", "wife": "IFLYNNMARY", "chil": [],
+                                       "events": [ev("MARR", "Marriage", "21 Jan 1863", [1863, 1, 21], "Fiddown, Kilkenny, Ireland")]}
+        d["people"]["IDANSAMUEL"]["fams"].append("FDANSAM1863")
+        d["people"]["IFLYNNMARY"]["fams"].append("FDANSAM1863")
+        d["families"]["F76"]["chil"].append("IDANSAMUEL")
+        d["people"]["IDANSAMUEL"]["famc"].append("F76")
+        note("IDANSAMUEL", "Added as a probable son of John Daniel of Raheen: Samuel Daniel, son of John Daniel, married Mary Flynn, daughter of John Flynn, at Fiddown (John's parish) on 21 January 1863. Several John Daniels lived in south Kilkenny, so this link is likely rather than proven.")
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
