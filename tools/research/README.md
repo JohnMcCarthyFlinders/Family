@@ -50,6 +50,19 @@ Resolved:
 - Ahern: Michael Ahern, shipwright, married Kate O'Neill at Youghal in 1868. Their twins Bridget and Mary were born on 24 April 1882 at Strand Street. Kate died on 17 August 1892 at Market Square. Michael married Helena Bracken alias Loughlin in 1893. Bridget married Patrick Kickham on 6 September 1910. No older children were found.
 - Walsh: Mary Walsh Kickham's probable parents are Michael Walsh and Margaret Mara of Ballyneale. They had children baptised there in 1840 (name left blank), 1842 (Mary) and 1845 (Bridget).
 
+## 10 December 2026 session (overnight; stalled for about 7 hours midway)
+
+Found and written up (end of `research_mysteries.py`):
+- Griffith's Valuation 1852 (free at griffiths.librariesireland.ie): "Maurice Fitzgerald, jun." held 33 + 182 acres at Mortlestown from the Court of Chancery; an older Maurice Fitzgerald lived on his land. Eugene Byrne held 43 acres at Graigue, Kilworth, from Messrs Aylmer & Twiste, with five cottiers.
+- 1901 census, Mortlestown house 17: Kate Fitzgerald (née Byrne), widow, with her sister Bridget Byrne and granddaughter Kathleen McCarthy (also counted in Kilfinane). The 1911 "Kate McCarthy, 64, born Co. Cork" is Kate Fitzgerald.
+- Civil death indexes for Maurice Fitzgerald (1878), Maria Fitzgerald (1874), Eugene Byrne (1879), Katherine Fitzgerald (1924), Bridget Byrne (1928, probable).
+- James Gubbins Fitzgerald of Dudley House, Beddington, died 1926; estate £5,771.
+
+Not yet applied to the Ancestry tree. Not done: Gamble/Acheson, early Kilfinane McCarthys, 20th-century relatives (van Hengel, Tom McCarthy in New York).
+
+Browser notes: irishgenealogy.ie search and view pages work in John's Chrome (`/search/?church-or-civil=civil&...`); its register PDFs are CCITT-fax images that neither the Chrome viewer nor screenshots show, so John still reads them. The NAI census search takes hash parameters, e.g. `#census_year=1901&townland__icontains=Mortlestown&county=Limerick&limit=100`.
+
 Still open:
+- The senior Maurice Fitzgerald of Mortlestown in 1852 (a Maurice Fitzgerald died in the Kilmallock district in 1872 aged 80).
 - The mothers of Anne Boyle and James Daniel.
 - The godparents of the Kickham children (1867-80), which might name Walsh or Mara relatives and so prove Mary Walsh's parents.
