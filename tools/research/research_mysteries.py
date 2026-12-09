@@ -271,3 +271,98 @@ for pid in ("IWALSHMICHAEL", "IMARAMARGARET"):
     R[pid]["bio"] = R[pid]["bio"].replace("An earlier child of Michael Walsh and Margaret Mara was baptised at Ballyneale on 14 November 1840,",
       "An earlier child of theirs was baptised at Ballyneale on 14 November 1840 (the priest left the child's name blank), with godparents who seem both to have been Maras, one of them Mary Mara,")
 R[MW]["checks"] = [c.replace("(mother indexed as 'Mane', surely Mara)", "(the register reads 'Mara')").replace("Three children of the couple", "Three children of the couple, the 1840 one with Mara godparents,") for c in R[MW]["checks"]]
+
+# ---- Session of 10 December 2026: Fitzgerald / Gubbins / Byrne (Griffith's, 1901-11 census, civil indexes) ----
+IG = "https://www.irishgenealogy.ie/view/?record_id="
+GV = "https://griffiths.librariesireland.ie/record/"
+def ig(label, rid): return {"label": label + " (irishgenealogy.ie index)", "url": IG + rid}
+GV_MORT = {"label": "Griffith's Valuation, Mortlestown, parish of Particles, 1852: Maurice Fitzgerald jun. (Libraries Ireland)", "url": GV + "799842"}
+GV_MORT_P = {"label": "Griffith's Valuation, printed page for Mortlestown (holdings 5a-5d)", "url": "https://griffiths.librariesireland.ie/page/163172?record=799842"}
+GV_GRAIGUE = {"label": "Griffith's Valuation, Graigue, parish of Kilworth, 1852: Eugene Byrne (Libraries Ireland)", "url": GV + "301742"}
+C1901_MORT17 = rec("1901 census return, Mortlestown house 17: Catherine Fitzgerald, Bridget Byrne, Catherine McCarthy (Form A)", "nai000986992")
+D1878MF = ig("Death: Maurice Fitzgerald, 1878, Kilmallock, aged 74", "cide-6235750")
+D1874MF = ig("Death: Maria Fitzgerald, registered 1874, Kilmallock, aged 63", "cidenc-355269")
+D1872MF = ig("Death: Maurice Fitzgerald, 1872, Kilmallock, aged 80", "cide-7335197")
+D1879EB = ig("Death: Eugene Byrne, 1879, Fermoy, aged 73", "cide-6204801")
+D1924KF = ig("Death: Katherine Fitzgerald, 1924, Kilmallock, aged 79", "cide-2728958")
+D1928BB = ig("Death: Bridget Byrne, 1928, Kilmallock, aged 76", "cide-1649777")
+D1906RG = ig("Death: Robert Gubbins, 1906, Tipperary, aged 82", "cide-4871821")
+D1891HG = ig("Death: Hanora Gubbins, 1891, Mallow, aged 68", "cide-3783514")
+P1926JGF = {"label": "England & Wales probate calendar 1926: James Gubbins Fitzgerald of Dudley House, Beddington (Ancestry)", "url": "https://www.ancestry.com.au/discoveryui-content/view/5121749:1904"}
+
+addk("I262553311972", """
+Maurice (Mauritius) Fitzgerald was born about 1804, probably in the parish of Knockainey, Co. Limerick, and married Mary Teresa Gubbins at Bulgaden in July 1830. Over the next 25 years they had about sixteen children, born between 1830 and 1855 and mostly at Ardpatrick, among them Maurice (1840), the great-great-grandfather of John McCarthy.
+
+Griffith's Valuation, printed for this part of Limerick in 1852, shows how substantial the family was. "Maurice Fitzgerald, jun." held a house, office and 33 acres at Mortlestown directly from the Court of Chancery, which was then administering the landlord's estate. He also held a second, larger holding of 182 acres with a house and offices, listed as vacant, and between them the two were valued at £140 a year, among the largest farms in the townland. On his land lived a second, older "Maurice Fitzgerald" in a house and office, and Ellen Walsh in a house and garden. The "jun." means there was a senior Maurice Fitzgerald alive in 1852, very probably his father living on the family farm.
+
+Maurice died in 1878, his death registered at Kilmallock with his age as 74. His son Maurice farmed at Mortlestown after him, and his son William was still farming there in 1901 and 1911.
+""", [GV_MORT, GV_MORT_P, D1878MF], [
+  "The senior Maurice Fitzgerald of 1852 is not yet identified. A Maurice Fitzgerald died in the Kilmallock district in 1872 aged 80; he would fit as an older relative, though if he was this Maurice's father the ages (born about 1792 and 1804) are very close. His death register entry (irishgenealogy.ie image) should give his townland.",
+  "His own parents are unknown. The tree names his birthplace as Knockainey ('Knockany and Patrickswell') without a source."], [])
+
+addk("I262553311877", """
+Mary Teresa Gubbins was born about 1810, a daughter of William Gubbins and Margaret Madden, whose family was baptised at Bulgaden near Kilmallock. She married Maurice Fitzgerald at Bulgaden in July 1830 and spent her married life at Mortlestown in Ardpatrick, where in 1852 the Fitzgeralds held more than 200 acres. She bore about sixteen children; one of her sons was named James Gubbins Fitzgerald, keeping her family's name alive.
+
+She died on 31 December 1873. Her death was registered at Kilmallock early in 1874, under the name Maria Fitzgerald, aged 63, which fits a birth about 1810.
+
+Several of her brothers and sisters are recorded in other members' trees as emigrants to the United States: Joseph, James and Catherine to Chicago, Edward to Morris, Illinois, and John to the California gold country, where he is said to have died at Jackson, Amador County, in 1884. Her brother Robert stayed in Ireland and became an auctioneer in Tipperary Town; a Robert Gubbins died in the Tipperary district in 1906, aged 82.
+""", [D1874MF, D1906RG], [
+  "The emigrant brothers and sisters rest on other members' trees, not on records attached here. Their dates are uncertain: Catherine and Fannie are both given the same death date (3 May 1916) in Chicago, which is probably a copying error, and Find a Grave gives James M. Gubbins of Chicago a birth year of 1827 rather than 1834."], [])
+
+addk("I262553312164", """
+William Gubbins was the father of Mary Teresa Gubbins, who married Maurice Fitzgerald of Mortlestown in 1830. He and his wife Margaret Madden had their children baptised at Bulgaden, near Kilmallock, from about 1818 to the 1830s. The tree gives his death as 27 April 1864 at Emly, Co. Tipperary.
+""", [], [
+  "His death is not yet confirmed. The only William Gubbins death indexed for 1864 in this area is in the Kilmallock district aged 50, which is too young for a man whose children were born from about 1818. Civil death registration began in 1864, so the entry should be findable on irishgenealogy.ie under Tipperary or Kilmallock if the date is right."], [])
+
+addk("I262553312166", """
+Margaret Madden was the wife of William Gubbins and the mother of Mary Teresa Gubbins (born about 1810). Two of her sons, Joseph and James, carried Madden as a middle name. The tree records her death in 1868 at Ballinacurra, in the parish of Kilbreedy, near Kilmallock.
+""", [], [
+  "No death of a Margaret Gubbins is indexed on irishgenealogy.ie for 1864-72, so the 1868 date and place need a source."], [])
+
+addk("I262553311260", """
+Eugene Byrne was born about 1806 and farmed at Graigue, just outside Kilworth, Co. Cork. The tithe applotment of 1828 lists him with 123 acres, the second largest holding in the townland (tithe acres were usually the larger Irish acre).
+
+Griffith's Valuation (1852) shows him holding a house, offices and 43 acres at Graigue from Messrs Aylmer and Twiste, valued at £54 5s, with good land valued at more than £1 an acre. Five cottages on his holding were let to David Finn, Margaret McNamara, James Hanlon, John Gearan and Daniel Fenton, probably labourers who worked his farm.
+
+His daughter Kate married Maurice Fitzgerald of Mortlestown in 1870, and his daughter Bridget, who never married, later lived with Kate at Mortlestown. Eugene died at Kilworth on 25 August 1879; the death was registered at Fermoy with his age as 73.
+""", [GV_GRAIGUE, D1879EB, C1901_MORT17], [
+  "The fall from 123 acres in 1828 to 43 in 1852 may partly reflect different acres (Irish acres in the tithe, statute acres in Griffith's), but he may also have given up land during the Famine years.",
+  "His wife is not known. The Kilworth Catholic registers, which begin in 1829, should show the baptisms of Kate (about 1847) and Bridget (about 1852-59) with their mother's name."], [])
+
+# Kate Byrane: 1901 household, sister Bridget, the 1911 'Kate McCarthy' resolved, death index
+KB = "I262552326857"
+R[KB]["bio"] = R[KB]["bio"].rstrip() + "\n\n" + (
+  "On census night 1901, six years a widow, she was living in her own house at Mortlestown as \"Catherine Fitzgerald\", 50, an annuitant, "
+  "born in Co. Cork, who could read and write and spoke Irish and English. With her were her unmarried sister Bridget Byrne, also an annuitant, "
+  "and her three-year-old granddaughter Catherine McCarthy (Kathleen, Norah's eldest daughter). Kathleen was also entered on her parents' return "
+  "in Kilfinane that night, so she was counted twice. Her brother-in-law William Fitzgerald was farming in the same townland. Her death in 1924 was registered "
+  "at Kilmallock as Katherine Fitzgerald, aged 79.")
+R[KB]["records"] = R[KB]["records"] + [C1901_MORT17, D1924KF, D1928BB]
+R[KB]["checks"] = [c for c in R[KB]["checks"] if not c.startswith("In that return the woman is entered under the surname McCarthy")
+                   and not c.startswith("Her mother is not yet known.")] + [
+  "The 1911 return lists the mother-in-law as Kate McCarthy, 64, born in Co. Cork. Thomas McCarthy's own mother was born in Co. Limerick (1901 census), so this is Kate Fitzgerald née Byrne entered under the household's surname. Resolved.",
+  "Her sister Bridget Byrne very probably died in the Kilmallock district in 1928, aged 76 (index only; her age in 1901 was 42, so the ages disagree by several years).",
+  "Her mother is not yet known. The Kilworth Catholic baptism registers (from 1829) should name her."]
+
+KD = "I262552335905"
+R[KD]["checks"] = [c for c in R[KD]["checks"] if not c.startswith("The 1911 return at Mortlestown")]
+
+R["I262552326856"]["bio"] = R["I262552326856"]["bio"].rstrip() + "\n\n" + (
+  "He grew up on one of the largest farms in Mortlestown: in 1852 his father, also Maurice, held over 200 acres there. His brother William was still "
+  "farming in Mortlestown in 1901 and 1911, and another brother, James Gubbins Fitzgerald, was probably the \"J. G. Fitzgerald\" who witnessed his "
+  "wedding in 1870.")
+R["I262552326856"]["records"] = R["I262552326856"]["records"] + [GV_MORT, D1878MF]
+
+addk("I262553312188", """
+James Gubbins Fitzgerald was born at Mortlestown, Ardpatrick, in December 1850, one of the youngest sons of Maurice Fitzgerald and Mary Teresa Gubbins, and carried his mother's surname as his middle name. He was very probably the "J. G. Fitzgerald" who witnessed his brother Maurice's marriage at Mallow in 1870.
+
+He later settled in England. When he died on 7 May 1926 he was living at Dudley House, Beddington, Surrey, south of Croydon. Probate was granted in London on 8 June 1926 to the National Bank Limited, and his estate came to £5,771 8s 11d, a considerable sum. A bank acting as executor suggests he had no wife or children to act for him.
+""", [P1926JGF], [
+  "His career in England is not yet known. The 1881-1911 England censuses should find him; he does not appear under the obvious search terms, so he may be indexed as 'J. G.' or with a mis-spelt surname."], [])
+
+addk("I262552335783", """
+Kathleen (Catherine, "Kitty") McCarthy was born in Co. Limerick on 6 April 1898, the eldest daughter of Thomas Patrick McCarthy and Norah Fitzgerald. On census night 1901, aged three, she was counted twice: as "Kitty E." with her parents above the shop in Kilfinane, and as "Catherine McCarthy, granddaughter" in her grandmother Kate Fitzgerald's house at Mortlestown. In 1911 she was 12 and living with the family at Mortlestown.
+
+She later moved to England and died at Finchley, London, on 6 March 1963.
+""", [C1901_MORT17, rec("1901 census return, Kilfinane Town (Form A)", "nai000986463")], [
+  "Her life in England (marriage, if any, and occupation) is not yet researched; the England and Wales indexes for 1920-63 should find her."], [])
