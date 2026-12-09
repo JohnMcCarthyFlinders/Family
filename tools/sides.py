@@ -4,13 +4,15 @@ data/paternal/ and data/maternal/ hold filtered copies of tree.json, research.js
 media.json, evidence.json and religion.json. A side contains:
   - the home person and their full siblings (and their descendants),
   - the parent on that side, all of that parent's ancestors, and every descendant of those ancestors,
-  - the spouses of everyone above (shown as a name only: their own parents are left out).
+  - the spouses of everyone above (shown as a name only: their own parents are left out),
+    except the home person's other parent, who belongs only to the other side.
 The viewer loads these copies when the page is opened with ?side=paternal or ?side=maternal.
 Run after gedcom2json.py, research.py and evidence.py.
 """
 import json, os, re, sys
 
 SIDES = {"paternal": "husb", "maternal": "wife"}
+DROP = set()   # the other parent, removed from a side but blanked (not dropped) in the parents' family
 
 
 def people_for(d, role):
@@ -37,6 +39,11 @@ def people_for(d, role):
             for x in (F[f]["husb"], F[f]["wife"]):
                 if x:
                     keep.add(x)
+    other = "wife" if role == "husb" else "husb"
+    for f in P[home]["famc"]:            # the other parent appears only on their own side
+        x = F[f][other]
+        if x and x not in blood:
+            keep.discard(x); DROP.add(x)
     return keep, blood
 
 
@@ -45,9 +52,11 @@ def filt(d, keep, blood):
     fams = {}
     for k, f in F.items():
         h, w = f["husb"], f["wife"]
+        if h in DROP: h = None
+        if w in DROP: w = None
         if (h in blood) or (w in blood) or any(c in blood for c in f["chil"]):
             if (h in keep or not h) and (w in keep or not w):
-                g = dict(f)
+                g = dict(f); g["husb"], g["wife"] = h, w
                 g["chil"] = [c for c in f["chil"] if c in keep]
                 fams[k] = g
     ppl = {}
@@ -80,6 +89,7 @@ def main(root="."):
     evid = json.load(open(os.path.join(D, "evidence.json")))
     pics = json.load(open(os.path.join(D, "pics.json"))) if os.path.exists(os.path.join(D, "pics.json")) else {}
     for side, role in SIDES.items():
+        DROP.clear()
         keep, blood = people_for(d, role)
         os.makedirs(os.path.join(D, side), exist_ok=True)
         t = filt(d, keep, blood)
