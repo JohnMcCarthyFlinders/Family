@@ -708,6 +708,28 @@
   "via": "Ireland, Tithe Applotment Books (Ancestry index)"
  },
  {
+  "id": "ev-ahern-1901",
+  "file": "media/evidence/ahern-1901.jpg",
+  "thumb": "media/evidence/thumb/ahern-1901.jpg",
+  "title": "Michael Ahern's household: 1901 census, Market Quay, Youghal",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Michael Ahern, 63, draper, Roman Catholic; his wife Eleanor, 56; and their daughters Bridget and Mary, both 18.",
+  "year": 1901,
+  "people": [
+   "I262553312930",
+   "IAHERNELEANOR",
+   "I262552054143",
+   "IAHERNMARY1883"
+  ],
+  "prim": [],
+  "w": 896,
+  "h": 858,
+  "url": "https://www.familysearch.org/ark:/61903/1:1:QPB2-QTTT",
+  "via": "FamilySearch index of the census of Ireland (images at the National Archives of Ireland)"
+ },
+ {
   "id": "ev-warren-griffith-abbeyleix-1850",
   "file": "media/evidence/warren-griffith-abbeyleix-1850.jpg",
   "thumb": "media/evidence/thumb/warren-griffith-abbeyleix-1850.jpg",

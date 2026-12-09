@@ -460,6 +460,64 @@ def apply(d):
             eb["events"].append({"type": "OCCU", "label": "Occupation", "value": "Sub-constable, Leinster Constabulary", "date": "1831", "sort": [1831, 12, 0], "place": "Co. Kilkenny, Ireland"})
             note("I262553837179", "Death added: very probably the Sub-Constable Edward Boyle of the Leinster Constabulary who was killed at Carrickshock on 14 December 1831. The identification rests on the name, the occupation ('Policeman' in his daughter's 1853 marriage register), the place and the dates; no record yet links the two directly.")
 
+    # ---- Findings from Ancestry record hints, December 2026 ----
+    def addfam(fid, h, w, date, sort, place, kids=()):
+        if fid in d["families"]: return
+        d["families"][fid] = {"id": fid, "husb": h, "wife": w, "chil": list(kids),
+                              "events": [ev("MARR", "Marriage", date, sort, place)] if date or place else []}
+        for x in (h, w):
+            if x: d["people"][x]["fams"].append(fid)
+        for k in kids: d["people"][k]["famc"].append(fid)
+    def addev(pid, e):
+        if pid in d["people"] and not any(x["type"] == e["type"] and x.get("date") == e.get("date") for x in d["people"][pid]["events"]):
+            d["people"][pid]["events"].append(e)
+    # Michael Ahern's wife Eleanor and the twin daughters (1901 census)
+    if "F68" in d["families"] and not d["families"]["F68"]["wife"]:
+        addp("IAHERNELEANOR", "Eleanor", "", "F", [ev("BIRT", "Birth", "abt 1845", [1845, 0, 0], "Co. Cork, Ireland"),
+            ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "Market Quay, Youghal, Cork, Ireland")])
+        d["families"]["F68"]["wife"] = "IAHERNELEANOR"; d["people"]["IAHERNELEANOR"]["fams"].append("F68")
+        addp("IAHERNMARY1883", "Mary", "Ahern", "F", [ev("BIRT", "Birth", "abt 1883", [1883, 0, 0], "Co. Cork, Ireland"),
+            ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "Market Quay, Youghal, Cork, Ireland")])
+        d["families"]["F68"]["chil"].append("IAHERNMARY1883"); d["people"]["IAHERNMARY1883"]["famc"].append("F68")
+        addev("I262553312930", {"type": "OCCU", "label": "Occupation", "value": "Draper", "date": "1901", "sort": [1901, 3, 31], "place": "Market Quay, Youghal, Cork, Ireland"})
+        note("I262553312930", "Wife added: Eleanor, 56, a draper like her husband, in the 1901 census at Market Quay, Youghal, with their daughters Bridget and Mary, both 18. Her maiden name is not yet known.")
+    # William Edward Daniel died in Victoria, Australia
+    if "I262553836720" in d["people"]:
+        addev("I262553836720", ev("DEAT", "Death", "26 Jul 1898", [1898, 7, 26], "Alberton, Victoria, Australia"))
+        addev("I262553836720", ev("PROB", "Probate", "3 Oct 1898", [1898, 10, 3], "Victoria, Australia"))
+        note("I262553836720", "Death added: William Edward Daniel died at Alberton, Victoria, on 26 July 1898; the Victorian death index names his parents as James Daniel and (Anne) Boyle. Probate was granted on 3 October 1898.")
+    # James Daniel junior: baptism index gives 23 May 1869
+    if "I262553955285" in d["people"]:
+        for e in d["people"]["I262553955285"]["events"]:
+            if e["type"] == "BIRT" and e.get("date") == "3 May 1869":
+                e.update(date="23 May 1869", sort=[1869, 5, 23])
+                note("I262553955285", "Birth date corrected from 3 May to 23 May 1869, as in the Kilmoganny baptism index (RootsIreland, via Ancestry) and Valerie Daniels' notes.")
+    # William Warren Carr junior: Pembrokeshire
+    if "I262552053401" in d["people"] and "FCARRWWJ1939" not in d["families"]:
+        addp("IJAMESALICEM", "Alice M.", "James", "F", [])
+        addfam("FCARRWWJ1939", "I262552053401", "IJAMESALICEM", "Apr 1939", [1939, 4, 0], "Haverfordwest, Pembrokeshire, Wales")
+        addev("I262552053401", ev("RESI", "Residence", "1945", [1945, 0, 0], "Pembroke, Pembrokeshire, Wales"))
+        addev("I262552053401", ev("DEAT", "Death", "1 Dec 1981", [1981, 12, 1], "Pembroke, Pembrokeshire, Wales"))
+        addev("I262552053401", ev("BURI", "Burial", "7 Dec 1981", [1981, 12, 7], "Pembrokeshire, Wales"))
+        note("I262552053401", "Added from English and Welsh indexes: married Alice M. James at Haverfordwest in the April–June quarter of 1939; living at Pembroke in 1945; died 1 December 1981 (registered at Pembroke, born 25 February 1904) and buried 7 December 1981.")
+    # Thomas Daniel's second marriage, 1866
+    if "I262555174523" in d["people"] and "FDANTHOM1866" not in d["families"]:
+        addp("INORWOODELIZA", "Eliza", "Norwood", "F", [])
+        addfam("FDANTHOM1866", "I262555174523", "INORWOODELIZA", "26 Jun 1866", [1866, 6, 26], "Fiddown, Kilkenny, Ireland")
+        note("I262555174523", "Second marriage added: Thomas Daniell, son of John Daniell, married Eliza Norwood in Fiddown church on 26 June 1866 (marriage index; the bride's name is indexed as 'Elira'). In 1901 Thomas was at Blackbog with his wife Eliza.")
+    # Abraham Daniel (born about 1832), another son of John Daniel
+    if "I262555174524" in d["people"] and "FDANABR1859" not in d["families"]:
+        addp("IMCCULLAGHMARY", "Mary", "McCullagh", "F", [])
+        addfam("FDANABR1859", "I262555174524", "IMCCULLAGHMARY", "1 Feb 1859", [1859, 2, 1], "Ballinamara, Kilkenny, Ireland")
+        addev("I262555174524", ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "Rahelty, Ballinamara, Kilkenny, Ireland"))
+        note("I262555174524", "Marriage added: Abraham Daniel, son of John Daniel, married Mary McCullagh at Ballinamara on 1 February 1859. In 1901 he farmed at Rahelty in the same parish.")
+    # 1926 census residences
+    for pid in ("I262552053123", "I262552053008", "I262552053399"):
+        addev(pid, ev("RESI", "Residence", "1926", [1926, 4, 18], "Raheenarran, Boolyglass, Kilkenny, Ireland"))
+    addev("I262553955276", ev("RESI", "Residence", "1926", [1926, 4, 18], "Mount Oliver, Rathsaran, Laois, Ireland"))
+    addev("I262553836810", ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "Newtown, Kilculliheen, Kilkenny, Ireland"))
+    addev("I262553955283", ev("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], "Blackbog, Boolyglass, Kilkenny, Ireland"))
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
