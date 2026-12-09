@@ -510,6 +510,12 @@ def apply(d):
         d["people"]["ILOUGHLINEDW"]["fams"].append("FLOUGHLIN"); d["people"]["IAHERNELEANOR"]["famc"].append("FLOUGHLIN")
         note("I262553312930", "Married twice, both times in the Catholic chapel at Youghal: to Kate O'Neill in January 1868 (as a bachelor, son of Michael Ahern, farmer), and to Helena Bracken alias Loughlin, a widow and shopkeeper, on 26 October 1893 (as a widower, son of Michael Ahern, deceased). Helena is the 'Eleanor' of the 1901 census, so Bridget and Mary, born about 1882-83, were very probably Kate's daughters and Helena their stepmother. Register entries read by John McCarthy.")
 
+    # Patrick Kickham and Bridget Ahern: 1910 register entry no. 242 (read from the image, Dec 2026)
+    if "F3" in d["families"] and not d["families"]["F3"]["events"]:
+        d["families"]["F3"]["events"].append(ev("MARR", "Marriage", "6 Sep 1910", [1910, 9, 6], "Youghal, Cork, Ireland"))
+        addev("I262552054140", {"type": "OCCU", "label": "Occupation", "value": "Accountant", "date": "6 Sep 1910", "sort": [1910, 9, 6], "place": "Youghal, Cork, Ireland"})
+        note("I262552054140", "Marriage added from the civil register (Youghal, 1910, no. 242): married Bridget Ahern in the Catholic church of Youghal on 6 September 1910. Both of full age and living in Youghal; he an accountant, bachelor, son of John Kickham, shopkeeper; she a spinster, daughter of Michael Ahern, shopkeeper. Witnesses Michael Hennessy and Mary Ahern; officiant D. Keller, P.P.")
+
     # Kate McCarthy was Catherine Dillon (Kilfinane Catholic registers)
     if "I262552335905" in d["people"] and "IMCCMARIA1857" not in d["people"]:
         k = d["people"]["I262552335905"]

@@ -98,7 +98,7 @@
   ]
  },
  "I262552054140": {
-  "bio": "Patrick Joseph Kickham was born at Castlejohn, Co. Tipperary, on 29 April 1878, one of at least nine children of John Kickham, a slate maker, and Mary Walsh. In 1901 his parents, brother Michael and sister Mary were still at Castlejohn, where the men were slate makers. That was most likely at the slate quarries around Ahenny and Carrick-on-Suir.\n\nBy April 1911 Patrick was a bookkeeper living over his father-in-law Michael Ahern's shop on Market Quay, Youghal. He had married Ahern's daughter Bridget within the previous year. Their first child, Catherine, was born in Youghal that August, followed by Rosemary (1913), Ellen (1914) and John Laurence (1915).\n\nThe family later moved to Enniscorthy, Co. Wexford, where Patrick's mother died in 1917 and his wife in 1940. Patrick died at Enniscorthy on 30 April 1950. The tree notes a probate grant in London in January 1950, which suggests he left property or money in England.",
+  "bio": "Patrick Joseph Kickham was born at Castlejohn, Co. Tipperary, on 29 April 1878, one of at least nine children of John Kickham, a slate maker, and Mary Walsh. In 1901 his parents, brother Michael and sister Mary were still at Castlejohn, where the men were slate makers. That was most likely at the slate quarries around Ahenny and Carrick-on-Suir.\n\nBy April 1911 Patrick was a bookkeeper living over his father-in-law Michael Ahern's shop on Market Quay, Youghal. He had married Ahern's daughter Bridget in the Catholic church at Youghal on 6 September 1910. The register calls him an accountant and his father, John Kickham, a shopkeeper, though John had been a slate maker in 1901. Their first child, Catherine, was born in Youghal that August, followed by Rosemary (1913), Ellen (1914) and John Laurence (1915).\n\nThe family later moved to Enniscorthy, Co. Wexford, where Patrick's mother died in 1917 and his wife in 1940. Patrick died at Enniscorthy on 30 April 1950. The tree notes a probate grant in London in January 1950, which suggests he left property or money in England.",
   "records": [
    {
     "label": "1911 census return, Market Quay, Youghal (Form A)",
@@ -107,6 +107,10 @@
    {
     "label": "1901 census return, Castlejohn (parents' household)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai003890924"
+   },
+   {
+    "label": "Civil marriage: Patrick Kickham and Bridget Ahern, 6 Sep 1910, Youghal (irishgenealogy.ie)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-1881742"
    }
   ],
   "checks": [
@@ -114,7 +118,7 @@
   ]
  },
  "I262552054143": {
-  "bio": "Brigid (Bridget) Josephine Ahern was born in Co. Cork about 1883, the daughter of Michael Ahern, a Youghal shopkeeper and draper, and very probably of his first wife, Kate O'Neill, who seems to have died while Bridget was small. Her stepmother Helena (Eleanor) Loughlin married her father in 1893. In 1911 she was 28, living in her widowed father's house on Market Quay with her new husband, Patrick Kickham. The return says they had been married less than a year. The household also had a shop assistant, a barmaid and a domestic servant, so her father's business probably included a bar. Brigid and Patrick both gave their language as Irish and English.\n\nHer daughter Catherine was born in Youghal in August 1911, and three more children followed by 1915. The family settled in Enniscorthy, where Brigid died on 20 May 1940.",
+  "bio": "Brigid (Bridget) Josephine Ahern was born in Co. Cork about 1883, the daughter of Michael Ahern, a Youghal shopkeeper and draper, and very probably of his first wife, Kate O'Neill, who seems to have died while Bridget was small. Her stepmother Helena (Eleanor) Loughlin married her father in 1893. She married Patrick Kickham, an accountant, in the Catholic church at Youghal on 6 September 1910. The register names her father as Michael Ahern, shopkeeper, and the witnesses were Michael Hennessy and her sister Mary Ahern. In 1911 she was 28, living in her widowed father's house on Market Quay with Patrick. The return says they had been married less than a year. The household also had a shop assistant, a barmaid and a domestic servant, so her father's business probably included a bar. Brigid and Patrick both gave their language as Irish and English.\n\nHer daughter Catherine was born in Youghal in August 1911, and three more children followed by 1915. The family settled in Enniscorthy, where Brigid died on 20 May 1940.",
   "records": [
    {
     "label": "1911 census return, Market Quay, Youghal (Form A)",
@@ -126,7 +130,7 @@
    }
   ],
   "checks": [
-   "Her parents' line rests on a family-tree source only. The 1911 return confirms her father as Michael Ahern, 74, widower, born in Co. Cork."
+   "Her father is now proven by two records: the 1910 marriage register (father Michael Ahern, shopkeeper) and the 1911 census. Her mother is not yet proven; the marriage register does not name mothers, so her Youghal birth entry is still needed."
   ]
  },
  "I262553312930": {
