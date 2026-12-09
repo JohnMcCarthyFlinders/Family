@@ -493,6 +493,15 @@ def apply(d):
         for k in kids:
             d["families"]["F68"]["chil"].remove(k); d["people"][k]["famc"].remove("F68")
         addfam("FAHERN1868", "I262553312930", "IONEILLKATE", "26 Jan 1868", [1868, 1, 26], "Youghal, Cork, Ireland", kids)
+        # The 1868 register entry (read by John McCarthy, Dec 2026)
+        addp("IAHERNMICHSR", "Michael", "Ahern", "M", [{"type": "OCCU", "label": "Occupation", "value": "Farmer", "date": "1868", "sort": [1868, 1, 26]}])
+        addp("IONEILLEDMUND", "Edmund", "O'Neill", "M", [])
+        d["families"]["FAHERNSR"] = {"id": "FAHERNSR", "husb": "IAHERNMICHSR", "wife": None, "chil": ["I262553312930"], "events": []}
+        d["people"]["IAHERNMICHSR"]["fams"].append("FAHERNSR"); d["people"]["I262553312930"]["famc"].append("FAHERNSR")
+        d["families"]["FONEILLED"] = {"id": "FONEILLED", "husb": "IONEILLEDMUND", "wife": None, "chil": ["IONEILLKATE"], "events": []}
+        d["people"]["IONEILLEDMUND"]["fams"].append("FONEILLED"); d["people"]["IONEILLKATE"]["famc"].append("FONEILLED")
+        addev("I262553312930", {"type": "OCCU", "label": "Occupation", "value": "Shipwright", "date": "1868", "sort": [1868, 1, 26], "place": "The Strand, Youghal, Cork, Ireland"})
+        addev("IONEILLKATE", {"type": "OCCU", "label": "Occupation", "value": "Shop assistant", "date": "1868", "sort": [1868, 1, 26], "place": "Grattan Street, Youghal, Cork, Ireland"})
         note("I262553312930", "Probably married twice: to Kate O'Neill at Youghal on 26 January 1868, and to Helena Loughlin there on 26 October 1893. Helena is the 'Eleanor' of the 1901 census, so Bridget and Mary, born about 1882-83, were probably Kate's daughters and Helena their stepmother. Both marriages are from the civil index; the register images have not yet been read.")
 
     # Kate McCarthy was Catherine Dillon (Kilfinane Catholic registers)
