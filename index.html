@@ -244,6 +244,11 @@ details .body a{display:inline-block;margin:2px 10px 2px 0;font-size:14.5px}
 .fixed{font-size:13.5px;background:#eef2ee;border:1px solid #cfdccf;border-radius:5px;padding:8px 10px;margin:8px 0}
 .fixed ul{margin:4px 0 0;padding-left:18px}
 .gal{margin-bottom:28px}
+.picgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.picgrid figure{margin:0;background:var(--card);border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.picgrid img{width:100%;height:160px;object-fit:cover;display:block;background:var(--paper-2)}
+.picgrid figcaption{font-size:12px;color:var(--muted);padding:7px 9px;line-height:1.4}
+.picgrid figcaption b{color:var(--ink,#222);font-weight:600}
 
 /* Desk of pinned cards */
 .desk{position:fixed;left:280px;right:0;bottom:29px;z-index:15;pointer-events:none;display:flex;flex-direction:column;align-items:flex-end;padding:0 12px 10px}
@@ -494,7 +499,7 @@ function viewPerson(id){
   const nameCites = sup(p.cites);
   const html = `<div class="page">
     <div class="ptitle">
-      ${portraitOf(id)?`<div class="seal ph" style="cursor:pointer" onclick="toggleCard('m','${portraitOf(id).id}')"><img src="${esc(portraitOf(id).thumb||portraitOf(id).file)}" alt=""></div>`:R[id]?.pic?`<a class="seal ph" href="${fileUrl(R[id].pic.file)}" target="_blank" rel="noopener" title="${esc(R[id].pic.title)}"><img src="${imgUrl(R[id].pic.file,240)}" alt=""></a>`:`<div class="seal ${p.sex}">${esc((p.given||"?")[0])}${esc((p.surname||"")[0]||"")}</div>`}
+      ${portraitOf(id)?`<div class="seal ph" style="cursor:pointer" onclick="toggleCard('m','${portraitOf(id).id}')"><img src="${esc(portraitOf(id).thumb||portraitOf(id).file)}" alt=""></div>`:picsOf(id)[0]?`<a class="seal ph" href="${fileUrl(picsOf(id)[0].file)}" target="_blank" rel="noopener" title="${esc(picsOf(id)[0].title)}"><img src="${imgUrl(picsOf(id)[0].file,240)}" alt=""></a>`:`<div class="seal ${p.sex}">${esc((p.given||"?")[0])}${esc((p.surname||"")[0]||"")}</div>`}
       <div>
         <h2>${esc(name(p))}${nameCites}</h2>
         ${years(p)?`<div class="years">${esc(years(p))}</div>`:""}
@@ -510,9 +515,11 @@ function viewPerson(id){
     </div>
     ${(()=>{ const pl = personPlace(p), pt = portraitOf(id);
       const side = pt ? `<figure class="pic"><img src="${esc(pt.file)}" alt="${esc(pt.title)}" style="aspect-ratio:auto;max-height:340px;object-fit:contain;background:#1d1d1a;cursor:pointer" onclick="toggleCard('m','${pt.id}')"><figcaption>${esc(pt.title)} · family photograph</figcaption></figure>${pl?`<button class="btn" style="margin-top:8px" data-card="pl:${pl.key}" onclick="toggleCard('pl','${pl.key}')">📍 ${esc(pl.name.split(",")[0])}</button>`:""}`
-        : R[id]?.pic ? `<figure class="pic"><a href="${fileUrl(R[id].pic.file)}" target="_blank" rel="noopener"><img loading="lazy" src="${imgUrl(R[id].pic.file)}" alt="${esc(R[id].pic.title)}" style="aspect-ratio:auto"></a><figcaption>${esc(R[id].pic.title)} · ${esc(R[id].pic.author)} · <a href="${fileUrl(R[id].pic.file)}" target="_blank" rel="noopener">${esc(R[id].pic.licence)}, Wikimedia Commons</a></figcaption></figure>${pl?`<button class="btn" style="margin-top:8px" data-card="pl:${pl.key}" onclick="toggleCard('pl','${pl.key}')">Pin place card</button>`:""}`
+        : picsOf(id)[0] ? (q => `<figure class="pic"><a href="${fileUrl(q.file)}" target="_blank" rel="noopener"><img loading="lazy" src="${imgUrl(q.file)}" alt="${esc(q.title)}" style="aspect-ratio:auto"></a><figcaption>${esc(q.title)} · ${picCredit(q)}</figcaption></figure>`)(picsOf(id)[0]) + (pl?`<button class="btn" style="margin-top:8px" data-card="pl:${pl.key}" onclick="toggleCard('pl','${pl.key}')">Pin place card</button>`:"")
         : pl ? `${figure(pl)}<button class="btn" style="margin-top:8px" data-card="pl:${pl.key}" onclick="toggleCard('pl','${pl.key}')">Pin place card</button>` : "";
       return `<section class="biosec ${side?"":"noimg"}"><div><h3>Biography</h3><div class="bio">${bioHtml(id)}</div>${linksHtml(id)}</div>${side?`<div>${side}</div>`:""}</section>`; })()}
+    ${(()=>{ const qs = picsOf(id).slice(portraitOf(id) ? 0 : 1); if (!qs.length) return "";
+      return `<section class="gal pics"><h3>Places and times</h3><p class="note">Pictures of places and events in this person's life, from Wikimedia Commons. Click one to see it full size.</p><div class="picgrid">${qs.map(q => `<figure><a href="${fileUrl(q.file)}" target="_blank" rel="noopener"><img loading="lazy" src="${imgUrl(q.file, 480)}" alt="${esc(q.title)}"></a><figcaption><b>${esc(q.title)}</b><br>${picCredit(q)}</figcaption></figure>`).join("")}</div></section>`; })()}
     ${(()=>{ const all = MEDIA_BY[id]||[], ph = all.filter(m=>m.cat!=="record"), rc = all.filter(m=>m.cat==="record");
       return (ph.length?`<section class="gal"><h3>Photographs &amp; documents</h3>${thumbs(ph)}</section>`:"")
         + (rc.length?`<section class="gal evid"><h3>Records seen</h3><p class="note">Screen captures of the record indexes this page relies on. Click one to enlarge it, or follow the link to the original.</p>${thumbs(rc)}</section>`:""); })()}
@@ -898,6 +905,8 @@ function drawPaths(){
 /* ---------- biographies, places & pinned cards ---------- */
 let R = {}, PL = [];
 const LIC = {"CC BY-SA 2.0":"https://creativecommons.org/licenses/by-sa/2.0/","CC BY-SA 3.0":"https://creativecommons.org/licenses/by-sa/3.0/","CC BY-SA 4.0":"https://creativecommons.org/licenses/by-sa/4.0/","CC BY 3.0":"https://creativecommons.org/licenses/by/3.0/","CC0":"https://creativecommons.org/publicdomain/zero/1.0/"};
+const picsOf = id => R[id]?.pics || (R[id]?.pic ? [R[id].pic] : []);
+const picCredit = q => `${esc(q.author)} · <a href="${fileUrl(q.file)}" target="_blank" rel="noopener">${esc(q.licence)}, Wikimedia Commons</a>`;
 const imgUrl = (f, w=640) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(f)}?width=${w}`;
 const fileUrl = f => `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f.replace(/ /g,"_"))}`;
 function placeFor(str){
