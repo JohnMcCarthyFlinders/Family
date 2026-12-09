@@ -537,6 +537,14 @@ def apply(d):
                 e.update(date="24 Apr 1882", sort=[1882, 4, 24], place="Strand Street, Youghal, Cork, Ireland")
                 note("IAHERNMARY1883", "Birth from the civil register (Youghal, 1882, cibi-11584897): Bridget's twin, entered on the same page, father Michael Ahern(e), ship carpenter, Strand Street; mother Kate formerly O'Neill.")
 
+    # Mary Walsh Kickham's probable parents: Ballyneale baptism 28 Sep 1842 (register read by John McCarthy, Dec 2026)
+    if "I262552579585" in d["people"] and "FWALSHMARA" not in d["families"]:
+        addp("IWALSHMICHAEL", "Michael", "Walsh", "M", [ev("DEAT", "Death", "bef 1866", [1866, 0, 0])])
+        addp("IMARAMARGARET", "Margaret", "Mara", "F", [])
+        addfam("FWALSHMARA", "IWALSHMICHAEL", "IMARAMARGARET", None, None, None, ["I262552579585"])
+        addev("I262552579585", {"type": "BAPM", "label": "Baptism", "date": "28 Sep 1842", "sort": [1842, 9, 28], "place": "Ballyneale, Tipperary, Ireland", "note": "Probable: Mary, daughter of Michael Walsh and Margaret Mara; sponsors Thomas Walsh and Mary Quinn"})
+        note("I262552579585", "Probable parents added: Michael Walsh and Margaret Mara (O'Meara), from the Ballyneale baptism of Mary Walsh on 28 September 1842 (sponsors Thomas Walsh and Mary Quinn). Not proven: the entry gives no townland, and the 1901 census says she was born in Co. Kilkenny.")
+
     # Kate McCarthy was Catherine Dillon (Kilfinane Catholic registers)
     if "I262552335905" in d["people"] and "IMCCMARIA1857" not in d["people"]:
         k = d["people"]["I262552335905"]

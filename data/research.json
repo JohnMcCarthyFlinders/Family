@@ -201,7 +201,7 @@
   "checks": []
  },
  "I262552579585": {
-  "bio": "Mary Walsh married John Kickham in the Catholic chapel at Ballyneale, Co. Tipperary, on 24 September 1866. The civil register calls her 25, a servant living at Mullennaglogh, whose father was already dead; it names neither father, and the witnesses were Patrick Phelan and Mary Sheehan. She and John raised at least nine children. In 1901 she was 58, living at Castlejohn with her husband, a slate maker; she could read and write and spoke Irish and English. After John's death in 1907 she seems to have moved with her son Patrick's family, since she died at Lymington, Enniscorthy, Co. Wexford, on 18 October 1917.",
+  "bio": "Mary Walsh was very probably the Mary baptised at Ballyneale, Co. Tipperary, on 28 September 1842, daughter of Michael Walsh and Margaret Mara (O'Meara); her godparents were Thomas Walsh and Mary Quinn. That date fits her age in the 1901 census, and her own children's names fit it too: her eldest daughter was Margaret and one of her sons Michael, following the usual Irish custom of naming children after their grandparents.\n\nMary married John Kickham in the Catholic chapel at Ballyneale, Co. Tipperary, on 24 September 1866. The civil register calls her 25, a servant living at Mullennaglogh, whose father was already dead; it names neither father, and the witnesses were Patrick Phelan and Mary Sheehan. She and John raised at least nine children. In 1901 she was 58, living at Castlejohn with her husband, a slate maker; she could read and write and spoke Irish and English. After John's death in 1907 she seems to have moved with her son Patrick's family, since she died at Lymington, Enniscorthy, Co. Wexford, on 18 October 1917.",
   "records": [
    {
     "label": "1901 census return, Castlejohn (Form A)",
@@ -212,14 +212,13 @@
     "url": "https://www.irishgenealogy.ie/view/?record_id=cima-3114735"
    },
    {
-    "label": "Possible baptism: Maria Walsh, 28 Sep 1842, Ballyneale, daughter of Michael Walsh and Mary (Ancestry index of the NLI registers)",
+    "label": "Baptism: Mary Walsh, 28 Sep 1842, Ballyneale, daughter of Michael Walsh and Margaret Mara; sponsors Thomas Walsh and Mary Quinn (register read by John McCarthy; Ancestry index wrongly gives the mother as 'Maria Walsh')",
     "url": "https://www.ancestry.com.au/search/collections/61039/records/2678542"
    }
   ],
   "checks": [
    "The 1901 census gives her birthplace as Co. Kilkenny, while the tree has Mullennaglogh, Co. Tipperary. The two are close to the county boundary, but one of them is wrong.",
-   "Naming pattern: the eldest Kickham daughter was Margaret and a son was Michael, so her parents may have been a Michael and a Margaret Walsh. This is only a hint.",
-   "Her parents are not yet known. The 1866 marriage register leaves both fathers' names blank. The Ballyneale baptism registers (from 1839) index only one Mary Walsh for 1839-43: Maria, baptised 28 September 1842, daughter of Michael Walsh and Mary. That fits her age of 58 in 1901, but not the Co. Kilkenny birthplace the census gives. The register entry, just before the October 1842 heading, should give the mother's maiden name and sponsors. (A Michael Walsh was also godfather at Ballyneale on 16 October 1842, with a Margaret Scully.)"
+   "Her parents (Michael Walsh and Margaret Mara) rest on a single baptism: the only Mary Walsh in the Ballyneale registers for 1839-43, matching her age and her children's names. The entry gives no townland, and the 1901 census says she was born in Co. Kilkenny, so it is probable, not proven. Brothers or sisters baptised at Ballyneale to Michael Walsh and Margaret Mara, or Walsh godparents at her children's baptisms, would strengthen it."
   ]
  },
  "I262552053080": {
@@ -2216,6 +2215,32 @@
    }
   ],
   "checks": [],
+  "refs": []
+ },
+ "IWALSHMICHAEL": {
+  "bio": "Michael Walsh was very probably the father of Mary Walsh, who married John Kickham in 1866. A Mary, daughter of Michael Walsh and Margaret Mara, was baptised at Ballyneale, Co. Tipperary, on 28 September 1842, with Thomas Walsh and Mary Quinn as godparents. He had died by September 1866, when his daughter's marriage register records her father as deceased. A Michael Walsh was also godfather at Ballyneale in October 1842.",
+  "records": [
+   {
+    "label": "Baptism: Mary Walsh, 28 Sep 1842, Ballyneale, daughter of Michael Walsh and Margaret Mara; sponsors Thomas Walsh and Mary Quinn (register read by John McCarthy; Ancestry index wrongly gives the mother as 'Maria Walsh')",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/2678542"
+   }
+  ],
+  "checks": [
+   "Identification as Mary Walsh Kickham's parent is probable, not proven: it rests on one baptism entry."
+  ],
+  "refs": []
+ },
+ "IMARAMARGARET": {
+  "bio": "Margaret Mara (O'Meara) was very probably the mother of Mary Walsh, who married John Kickham in 1866. She and her husband Michael Walsh had a daughter Mary baptised at Ballyneale, Co. Tipperary, on 28 September 1842. Mary's eldest daughter was named Margaret, probably after her.",
+  "records": [
+   {
+    "label": "Baptism: Mary Walsh, 28 Sep 1842, Ballyneale, daughter of Michael Walsh and Margaret Mara; sponsors Thomas Walsh and Mary Quinn (register read by John McCarthy; Ancestry index wrongly gives the mother as 'Maria Walsh')",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/2678542"
+   }
+  ],
+  "checks": [
+   "Identification as Mary Walsh Kickham's parent is probable, not proven: it rests on one baptism entry."
+  ],
   "refs": []
  }
 }
