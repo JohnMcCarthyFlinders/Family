@@ -175,7 +175,7 @@
   ]
  },
  "I262552579584": {
-  "bio": "John Kickham was baptised at Ballingarry, Co. Tipperary, on 3 May 1839, the son of Laurence Kickham and Catherine Rice. The tree gives his birthplace as Coolgeric, presumably a townland in Ballingarry parish. He married Mary Walsh at Ballyneale on 24 September 1866, and they had at least nine children, including twins Thomas and James in 1867 and Patrick Joseph in 1878.\n\nIn 1901 the family lived at Castlejohn in the Newtown district of south Tipperary. John, 63, and his son Michael were slate makers, and his daughter Mary kept house. John and his wife both spoke Irish and English, while their grown children were recorded as English-speaking only, a pattern typical of the period. John died at Carrick-on-Suir on 8 December 1907.",
+  "bio": "John Kickham was baptised at Ballingarry, Co. Tipperary, on 3 May 1839, the son of Laurence Kickham and Catherine Rice. The tree gives his birthplace as Coolgeric, presumably a townland in Ballingarry parish. He married Mary Walsh in the Catholic chapel at Ballyneale on 24 September 1866. The civil register gives him as 28, a slate master living at Castlejohn, and her as 25, a servant at Mullennaglogh; both their fathers were dead, and the witnesses were Patrick Phelan and Mary Sheehan. They had at least nine children, including twins Thomas and James in 1867 and Patrick Joseph in 1878.\n\nIn 1901 the family lived at Castlejohn in the Newtown district of south Tipperary. John, 63, and his son Michael were slate makers, and his daughter Mary kept house. John and his wife both spoke Irish and English, while their grown children were recorded as English-speaking only, a pattern typical of the period. John died at Carrick-on-Suir on 8 December 1907.",
   "records": [
    {
     "label": "1901 census return, Castlejohn (Form A)",
@@ -192,20 +192,33 @@
    {
     "label": "1901 census, Castlejohn (FamilySearch index)",
     "url": "https://www.familysearch.org/ark:/61903/1:1:QPB5-GRQX"
+   },
+   {
+    "label": "Civil marriage: John Kickham and Mary Walsh, 24 Sep 1866, RC chapel, Ballyneale (Carrick-on-Suir district; register entry read by John McCarthy)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-3114735"
    }
   ],
   "checks": []
  },
  "I262552579585": {
-  "bio": "Mary Walsh married John Kickham at Ballyneale, Co. Tipperary, in September 1866 and raised at least nine children. In 1901 she was 58, living at Castlejohn with her husband, a slate maker; she could read and write and spoke Irish and English. After John's death in 1907 she seems to have moved with her son Patrick's family, since she died at Lymington, Enniscorthy, Co. Wexford, on 18 October 1917.",
+  "bio": "Mary Walsh married John Kickham in the Catholic chapel at Ballyneale, Co. Tipperary, on 24 September 1866. The civil register calls her 25, a servant living at Mullennaglogh, whose father was already dead; it names neither father, and the witnesses were Patrick Phelan and Mary Sheehan. She and John raised at least nine children. In 1901 she was 58, living at Castlejohn with her husband, a slate maker; she could read and write and spoke Irish and English. After John's death in 1907 she seems to have moved with her son Patrick's family, since she died at Lymington, Enniscorthy, Co. Wexford, on 18 October 1917.",
   "records": [
    {
     "label": "1901 census return, Castlejohn (Form A)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai003890924"
+   },
+   {
+    "label": "Civil marriage: John Kickham and Mary Walsh, 24 Sep 1866, RC chapel, Ballyneale (Carrick-on-Suir district; register entry read by John McCarthy)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-3114735"
+   },
+   {
+    "label": "Possible baptism: Maria Walsh, 28 Sep 1842, Ballyneale, daughter of Michael Walsh and Mary (Ancestry index of the NLI registers)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/2678542"
    }
   ],
   "checks": [
-   "The 1901 census gives her birthplace as Co. Kilkenny, while the tree has Mullennaglogh, Co. Tipperary. The two are close to the county boundary, but one of them is wrong."
+   "The 1901 census gives her birthplace as Co. Kilkenny, while the tree has Mullennaglogh, Co. Tipperary. The two are close to the county boundary, but one of them is wrong.",
+   "Her parents are not yet known. The 1866 marriage register leaves both fathers' names blank. The Ballyneale baptism registers (from 1839) have only one Mary Walsh for 1839-43: Maria, baptised 28 September 1842, daughter of Michael Walsh and Mary. That fits her age of 58 in 1901, but not the Co. Kilkenny birthplace the census gives; the register page (mother's maiden name, townland, sponsors) would test it."
   ]
  },
  "I262552053080": {
