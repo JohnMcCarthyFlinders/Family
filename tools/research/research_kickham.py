@@ -1,0 +1,82 @@
+# Kickham line, rebuilt from the Catholic parish registers (exec'd from research.py)
+FSK = "https://www.familysearch.org/ark:/61903/1:1:"
+def fs(label, ark): return {"label": label + " (FamilySearch index)", "url": FSK + ark}
+NLI = {"label": "National Library of Ireland: Catholic parish registers (browse Mullinahone, Callan and Ballingarry)", "url": "https://registers.nli.ie/"}
+HUM = {"label": "Mark Humphrys, Kickham family of Mullinahone: Laurence Kickham of Kilvemnon (1770–1841)", "url": "https://humphrysfamilytree.com/Kickham/laurence.kilvemnon.html"}
+HUMC = {"label": "Mark Humphrys, Kickham family of Mullinahone: Charles Kickham and Mary Clancy and their children", "url": "https://humphrysfamilytree.com/Kickham/charles.html"}
+KNOCK = {"label": "Dictionary of Irish Biography: Charles Joseph Kickham (1828–1882)", "url": "https://www.dib.ie/biography/kickham-charles-joseph-a4521"}
+UNPROVEN = ("Anything above Thomas Kickham and Ellen Neill rests on other members' trees. The Mullinahone Catholic registers "
+            "begin only about 1809, so no surviving church record can name Thomas's parents.")
+
+addk("I262557480968", """
+Thomas Kickham is the earliest Kickham on this line who is proved by record. With his wife Ellen (Ellenor) Neill, or O'Neill, he had at least four children baptised in the Catholic chapel of Mullinahone, Co. Tipperary:
+- Martin, 28 October 1812
+- John, 5 May 1814
+- Laurence, 8 May 1816
+- Mary, 14 April 1819
+A daughter Ellen, born about 1825, is also given to them in the tree, without a record. If Martin was the first child, Thomas and Ellen probably married about 1811, and Thomas was born about 1780–90.
+
+**What changed.** The tree used to make Thomas a son of Charles Joseph Kickham of Kilvemnon (born 1752) and, at the same time, of Thomas Kickham and Mary Elliot. It also gave him a birth in 1745 and a death in 1841 at 96. None of that fits a man whose children were born in 1812–19, and the two sets of parents contradicted each other, so they have been removed. The 1841 death belongs to Laurence Kickham of Kilvemnon, who died on 19 March 1841 aged 71.
+
+**Where the confusion came from.** On 8 May 1816 two Kickham boys were baptised at Mullinahone: Laurence, son of Thomas Kickham and Ellen Neill (this line), and Thomas, son of Laurence Kickham of Kilvemnon and Johanna Cleary. Online trees seem to have crossed the two entries, so Thomas ended up with Laurence of Kilvemnon's dates and with Johanna (Joan) Cleary as a second wife.
+
+**The famous Kickhams.** Mullinahone was home to the Kickham family of Charles Joseph Kickham (1828–1882), the Fenian and author of Knocknagow, whose father John kept a draper's shop in the village. Kickham is an uncommon surname and the family names (Thomas, John, Laurence, Charles) recur in both groups, so a relationship is likely. But no record yet joins Thomas to them, and the tree no longer claims one.
+""", [fs("Baptism of Martin Kickham, Mullinahone, 28 Oct 1812", "X39P-RDX4"),
+      fs("Baptism of John Kickham, Mullinahone, 5 May 1814", "X392-H78R"),
+      fs("Baptism of Laurence Kickham, Mullinahone, 8 May 1816", "X39K-PC85"),
+      fs("Baptism of Mary Kickham, Mullinahone, 14 Apr 1819", "X39N-JG2L")],
+ [UNPROVEN, "The marriage of Thomas and Ellen has not been found; it may predate the Mullinahone registers or have taken place in Ellen's parish."],
+ [NLI, HUM, HUMC, KNOCK])
+
+addk("I262557481467", """
+Ellen (Ellenor) Neill, also written O'Neill, was the wife of Thomas Kickham of Mullinahone, Co. Tipperary. She is named as the mother at the baptisms of Martin (1812), John (1814), Laurence (1816) and Mary (1819) in the Mullinahone Catholic registers. Nothing is yet known of her birth, her family or her death.
+""", [fs("Baptism of Laurence Kickham, Mullinahone, 8 May 1816", "X39K-PC85"),
+      fs("Baptism of Martin Kickham, Mullinahone, 28 Oct 1812", "X39P-RDX4")], [], [NLI])
+
+addk("I262556942324", """
+Laurence Kickham was baptised in the Catholic chapel of Mullinahone, Co. Tipperary, on 8 May 1816, the son of Thomas Kickham and Ellen (Ellenor) Neill. The register settles his mother's name. The tree had also given him a second mother, Joan Cleary, but she was really Johanna Cleary, wife of Laurence Kickham of Kilvemnon, whose son Thomas was baptised at Mullinahone the same day. She has been removed.
+
+On 26 February 1835 a Laurence Kickham married Catherine Rice in the Catholic parish of Callan, Co. Kilkenny, a few miles east of Mullinahone. The couple's children were baptised at:
+- Callan: Edward, 6 February 1836
+- Ballingarry, Co. Tipperary: John, 3 May 1839, the future slate maker of Castlejohn; Catherine, 10 June 1841
+The tree also gives them a Bridget, born at Ballingarry on 22 February 1838.
+William, who died at Castlejohn in 1881, was probably born around 1842.
+
+The tree has Laurence marrying again, to Mary Bryan, after Catherine's death.
+""", [fs("Baptism of Laurence Kickham, Mullinahone, 8 May 1816", "X39K-PC85"),
+      fs("Marriage of Laurence Kickham and Catherine Rice, Callan, 26 Feb 1835", "6KB8-K6LY"),
+      fs("Baptism of Edward Kickham, Callan, 6 Feb 1836", "62ZY-HNXR"),
+      fs("Baptism of John Kickham, Ballingarry, 3 May 1839", "XSL2-981N"),
+      fs("Baptism of Catherine Kickham, Ballingarry, 10 Jun 1841", "XSLM-MY4X")],
+ ["Weak point: the Laurence baptised in 1816 would have been only 18 when he married Catherine Rice in 1835, very young for a rural Irishman of the time. Catherine was born about 1806, ten years older. There was more than one Laurence Kickham in the district: another, with a wife Mary Sandy, had a daughter Betty baptised at Mullinahone in 1832. So the Laurence who married Catherine Rice may have been an older cousin. The link between the 1816 baptism and the 1835 marriage is the tree's assumption, not a record.",
+  "Edward (1836) and Catherine (1841) are not yet in the tree."],
+ [NLI, HUM])
+
+addk("I262557481475", """
+Catherine Rice married Laurence Kickham in the Catholic parish of Callan, Co. Kilkenny, on 26 February 1835. The tree gives her birth as 1806 at Tullamaine, a townland in Callan parish. She is named as the mother at the baptisms of Edward (Callan, 1836) and of Bridget (1838), John (1839) and Catherine (1841) at Ballingarry, Co. Tipperary.
+""", [fs("Marriage of Laurence Kickham and Catherine Rice, Callan, 26 Feb 1835", "6KB8-K6LY"),
+      fs("Baptism of John Kickham, Ballingarry, 3 May 1839", "XSL2-981N")],
+ ["The 1806 birth at Tullamaine comes from the tree and has not been checked against the Callan registers."], [NLI])
+
+# extend John's own entry with the record trail
+R["I262552579584"]["bio"] = R["I262552579584"]["bio"].replace(
+    "John Kickham was born at Coolgeric, Co. Tipperary, in 1838 or 1839.",
+    "John Kickham was baptised at Ballingarry, Co. Tipperary, on 3 May 1839, the son of Laurence Kickham and Catherine Rice. The tree gives his birthplace as Coolgeric, presumably a townland in Ballingarry parish.")
+R["I262552579584"]["records"] = R["I262552579584"].get("records", []) + [
+    fs("Baptism, Ballingarry, 3 May 1839", "XSL2-981N"),
+    fs("Civil marriage to Mary Walsh, Ballyneale, 24 Sep 1866", "QGV8-JJLD"),
+    fs("1901 census, Castlejohn", "QPB5-GRQX")]
+
+for pid, ark, lab in (("I262557481469", "X39P-RDX4", "Martin"), ("I262557481470", "X392-H78R", "John"), ("I262557481472", "X39N-JG2L", "Mary")):
+    d0 = {"I262557481469": "28 October 1812", "I262557481470": "5 May 1814", "I262557481472": "14 April 1819"}[pid]
+    extra = (" The tree says he went to America and died in Santa Clara County, California, on 28 August 1907; that has not been checked."
+             if pid == "I262557481470" else "")
+    addk(pid, f"""
+{lab} Kickham was baptised in the Catholic chapel of Mullinahone, Co. Tipperary, on {d0}, a child of Thomas Kickham and Ellen Neill and a sibling of Laurence, from whom Catherine McCarthy (née Kickham) descends.{extra}
+""", [fs(f"Baptism of {lab} Kickham, Mullinahone", ark)], [], [NLI])
+
+addk("I262557481717", """
+Laurence Kickham of Kilvemnon was a Catholic farmer at Kilvemnon, south of Mullinahone, Co. Tipperary. His gravestone gives his death as 19 March 1841, aged 71, so he was born about 1770. He married Johanna Cleary, who died at Kilvemnon on 8 June 1866. Their children were baptised at Mullinahone between about 1808 and 1816: Edward, Michael (1809), Charles (1811), Catherine (1813) and Thomas (8 May 1816).
+
+He is not a direct ancestor. He matters to this tree because his family was mixed up with that of Thomas Kickham and Ellen Neill. His son Thomas was baptised on the same day as their son Laurence, and the tree had given Laurence of Kilvemnon's death to Thomas, and his wife to Thomas as well.
+""", [], ["Online trees make him a son of Thomas Kickham (died about 1800) and a grandson of Charles Kickham (died 1767). Mark Humphrys, who has worked through the Mullinahone records, calls this possible but unproved."], [HUM])

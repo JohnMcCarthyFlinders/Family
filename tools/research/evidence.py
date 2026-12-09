@@ -1,0 +1,190 @@
+"""Screen captures of records, kept with the viewer.
+Writes media/evidence/*.jpg (+ thumbs) and data/evidence.json.
+Each entry: source capture file, slug, people, title, caption, url, year."""
+import json, os, sys
+from PIL import Image
+
+T = "/home/claude/evid_raw/mcp-claude-in-chrome-blob-"
+FS = "https://www.familysearch.org/ark:/61903/1:1:"
+CPR = "FamilySearch index of the Catholic parish registers (National Library of Ireland microfilms)"
+CEN = "FamilySearch index of the census of Ireland (images at the National Archives of Ireland)"
+IG = "Civil records index, irishgenealogy.ie (Department of Culture)"
+
+E = [
+ ("1796702861479-bev82l-fcde95c5.png", "kickham-laurence-1816", ["I262556942324", "I262557480968", "I262557481467"],
+  "Laurence Kickham: baptism, Mullinahone, 8 May 1816",
+  "Parents 'Thos Kickham' and 'Ellenor Neill'. This settles Laurence's mother; the tree's alternative, Joan Cleary, was wrong.",
+  FS + "X39K-PC85", 1816, CPR),
+ ("1796702861479-j5itrg-688d5963.png", "kickham-john-1814", ["I262557481470", "I262557480968", "I262557481467"],
+  "John Kickham: baptism, Mullinahone, 5 May 1814", "Parents Thomas Kickham and Ellen Neill.", FS + "X392-H78R", 1814, CPR),
+ ("1796702861480-qc9vyh-e4012f81.png", "kickham-martin-1812", ["I262557481469", "I262557480968", "I262557481467"],
+  "Martin Kickham: baptism, Mullinahone, 28 Oct 1812", "Parents Thomas Kickham and Ellen O'Neill; the earliest known child of the marriage.", FS + "X39P-RDX4", 1812, CPR),
+ ("1796702861480-j5ymng-04454dbd.png", "kickham-mary-1819", ["I262557481472", "I262557480968", "I262557481467"],
+  "Mary Kickham: baptism, Mullinahone, 14 Apr 1819", "Parents Thomas Kickham and Ellen Neill.", FS + "X39N-JG2L", 1819, CPR),
+ ("1796702929923-65vstt-d30b0bcd.png", "kickham-laurence-rice-1835", ["I262556942324", "I262557481475"],
+  "Laurence Kickham and Catherine Rice: marriage, Callan, 26 Feb 1835",
+  "Indexed as 'Lane Kickham' and 'Cathe Rice', in Callan Catholic parish, Co. Kilkenny, a few miles from Mullinahone.", FS + "6KB8-K6LY", 1835, CPR),
+ ("1796702929923-rgoor2-85ce1403.png", "kickham-edward-1836", ["I262556942324", "I262557481475"],
+  "Edward Kickham: baptism, Callan, 6 Feb 1836",
+  "Son of 'Laurc' Kickham and Catherine Rice, born within a year of the marriage. Edward is not yet in the tree.", FS + "62ZY-HNXR", 1836, CPR),
+ ("1796702861480-mintp2-7e81ec8d.png", "kickham-john-1839", ["I262552579584", "I262556942324", "I262557481475"],
+  "John Kickham: baptism, Ballingarry, 3 May 1839",
+  "Parents 'Laurce Kickham' and 'Cath Rice'. This is John of Castlejohn, the slate maker, Catherine McCarthy's grandfather.", FS + "XSL2-981N", 1839, CPR),
+ ("1796702929923-mz1s39-f0f5ede5.png", "kickham-walsh-1866", ["I262552579584", "I262552579585"],
+  "John Kickham and Mary Walsh: civil marriage, Ballyneale, 24 Sep 1866",
+  "John 28, Mary 25. Registered in Carrick-on-Suir district.", FS + "QGV8-JJLD", 1866,
+  "FamilySearch index of Irish civil registration"),
+ ("1796703146076-whsh36-6eb4983f.png", "kickham-john-1901", ["I262552579584"],
+  "John Kickham: 1901 census, Castlejohn",
+  "Head of household, 63, married, slate maker, Roman Catholic, born in Co. Tipperary.", FS + "QPB5-GRQX", 1901, CEN),
+ ("1796703146076-r4qgo2-89d90dd9.png", "kickham-patrick-1911", ["I262552054140", "I262552054143"],
+  "Patrick Kickham: 1911 census, Market Quay, Youghal",
+  "Son-in-law of the head (Michael Ahern), 32, married, book keeper, Roman Catholic, born in Co. Tipperary.", FS + "QYX8-KV2M", 1911, CEN),
+ ("1796703146077-znomul-d1397a44.png", "carr-william-1911", ["I262552053402", "I262552053123"],
+  "William W. Carr: 1911 census, Raheenarran",
+  "Head, 53, married farmer, Church of Ireland, born in Queen's County (Laois).", FS + "QYGF-ZR6Z", 1911, CEN),
+ ("1796703146077-akusxy-90ca0da0.png", "kennington-james-1911", ["I262552727415", "I262552727468"],
+  "James Kennington: 1911 census, Ballyglassoon",
+  "Head, 37, married farmer, Church of Ireland, born in Co. Kilkenny.", FS + "QYL4-CST2", 1911, CEN),
+ ("1796703146077-z4ux4i-fa8206ed.png", "kennington-ralph-1911", ["I262553185312", "I262553184620"],
+  "Ralph Kennington: 1911 census, Ballyglassoon",
+  "Head of household, 72, a single farmer, Church of Ireland. He is the Ralph who took out administration in 1909 for the Moses Kennington who died in 1894, and is not Ralph of Corloughan, who had married in 1860.",
+  FS + "QYLJ-7JW2", 1911, CEN),
+ ("1796703213978-njf327-41326a08.png", "kennington-moses-1894", ["I262553185312", "I262553184620"],
+  "Moses Kennington: civil death index, Carrick-on-Suir, 6 Oct 1894",
+  "Aged 82; the register names Ralph Kennington as informant, and the 1909 administration calls the dead man a farmer of Ballyglassoon. This is not Moses the shoemaker, whose death the tree once gave this date.",
+  "https://www.irishgenealogy.ie/view/?record_id=cide-4003396", 1894, IG),
+ ("1796703213978-nmjsca-28990470.png", "kennington-moses-gamble-1862", ["I262553184620", "I262553185316"],
+  "Moses Kennington ('Kensington') and Jane Gamble: civil marriage, 1 Oct 1862",
+  "Registered in Waterford district (the ceremony was at Kilmeaden). The register gives Moses as 30, a bachelor and farmer of Bessborough, and leaves his father's name blank.",
+  "https://www.irishgenealogy.ie/view/?record_id=cima-3314790", 1862, IG),
+]
+
+CC = "Clergy of the Church of England Database (CCEd)"
+E += [
+ ("1796715586536-ddbkc9-13846fd1.png", "cced-thomas-kenington-1638", ["I262558356274"],
+  "Thomas Kenington: ordained deacon 1638 and priest 1639, Carlisle",
+  "CCEd person 62153. Ordained deacon on 23 September 1638 and priest on 10 March 1639 by Barnabas Potter, Bishop of Carlisle; described as BA. Search the database for surname 'Kenington'.",
+  "https://theclergydatabase.org.uk/jsp/search/index.jsp", 1638, CC),
+ ("1796715551909-vv2cv1-11cdb460.png", "cced-william-kennington-bonby", ["I262558357702"],
+  "William Kennington: ordination and Bonby appointments",
+  "CCEd person 143469. BA, Trinity College, Cambridge; ordained deacon and priest on 14 May 1594 (Peterborough); vicar of Bonby from 11 August 1595; preacher at Bonby 1609.",
+  "https://theclergydatabase.org.uk/jsp/search/index.jsp", 1595, CC),
+ ("1796715638724-ufaze5-039dbe50.png", "venn-thomas-kennington-1637", ["I262558356274"],
+  "Thomas Kennington: matriculated sizar, Trinity College, Cambridge, 1637",
+  "The whole of Venn's entry: no age, degree or later career is given.",
+  "https://venn.lib.cam.ac.uk/cgi-bin/search-2018.pl?sur=kennington&suro=w&fir=&firo=c&cit=&cito=c&c=all&z=all&tex=&sye=&eye=&col=all&maxcount=50", 1637, "ACAD, A Cambridge Alumni Database (Venn)"),
+ ("1796715638725-nmo6ir-fc57b0d2.png", "venn-william-kennington-1591", ["I262558357702"],
+  "William Kennington: Venn's entry (Trinity c. 1591; vicar of Bonby 1595–1649)",
+  "Matriculated sizar at Trinity about 1591, BA 1594/5, ordained at Peterborough, vicar of Bonby 1595–1649, will proved at Lincoln 1649.",
+  "https://venn.lib.cam.ac.uk/cgi-bin/search-2018.pl?sur=kennington&suro=w&fir=&firo=c&cit=&cito=c&c=all&z=all&tex=&sye=&eye=&col=all&maxcount=50", 1591, "ACAD, A Cambridge Alumni Database (Venn)"),
+ ("1796715779082-na2w08-7eba9060.png", "cspd-1651-capt-john-kenington", ["I262558356274"],
+  "Captain John Kenington's company of planters: Council of State warrant, 20 March 1651",
+  "Calendar of State Papers Domestic, 1651, p. 522 (the printed table is turned sideways in the book; shown here rotated). Six captains, including John Kenington, are to raise, march and transport their companies into Ireland with their wives, children and servants, as planters as well as soldiers.",
+  "https://archive.org/details/abd6186.0003.001.umich.edu/page/522/mode/1up", 1651, "Calendar of State Papers Domestic, Interregnum, 1651 (1877), Internet Archive"),
+ ("1796720043740-d1wyw1-6f970455.png", "poulson-easington-incumbents", ["I262558356274", "I262558356155"],
+  "Easington's incumbents: no institution between 1639 and 1715",
+  "Poulson's list shows Henry Collier instituted in December 1639, then 'No institution since 1639; Fox ejected for non-conformity, in 1662'. Thomas Kennington served Easington in the 1640s as a minister put in by Parliament.",
+  "https://archive.org/details/historyantiquiti02poul/page/374/mode/1up", 1841, "G. Poulson, History of Holderness, vol. 2 (1841), p. 374, Internet Archive"),
+ ("1796719944278-fuj655-aacb1cc3.png", "hana-kennington-1640", ["I262558356276", "I262558356274"],
+  "Hana Kennington: baptism, Great Ayton, 19 April 1640",
+  "From the Yorkshire bishop's transcripts (Borthwick Institute). Only the father, 'Thomae', is named.",
+  "https://www.familysearch.org/ark:/61903/1:1:682W-ZPM8", 1640, "FamilySearch index of the Yorkshire bishop's transcripts"),
+]
+
+E += [
+ ("1796737205659-9z4pet-fe4c5693.png", "carr-prison-1911", ["I262552053402"],
+  "William Carr in the Kilkenny prison register, October 1911",
+  "No. 413, William Carr, 54, 5 ft 8½ in, brown hair, grey eyes, fresh complexion; born Lisbigney, Ballinakill; of Rahanarran, Kilmoganny; next of kin his wife Sarah; farmer (50 acres). Convicted at Kilmoganny petty sessions on 2 Oct 1911 of trespass in pursuit of game (two charges).",
+  "https://www.familysearch.org/ark:/61903/1:1:689B-12T4", 1911, "Ireland, Prison Registers (National Archives of Ireland), FamilySearch image"),
+ ("1796737775149-x3thd8-1dcf6b67.png", "carr-warren-1855", ["I262552053402", "ICARRHENRY1828", "ICARRMARYW", "ICARRHENRYSR", "IWARRENWILL"],
+  "Henry Carr and Mary Warren: civil marriage, Abbeyleix, 6 December 1855",
+  "The groom's father was Henry Carr and the bride's father William Warren. These were very probably William Warren Carr's parents.",
+  "https://www.familysearch.org/ark:/61903/1:1:QP3Y-9RG8", 1855, "FamilySearch index of Irish civil registration"),
+ ("1796737725796-yze6ib-cabb1f6c.png", "carr-griffith-ballyroan-1850", ["ICARRHENRY1828", "I262552053402"],
+  "Henry Carr in Griffith's Valuation, Ballyroan, 1850",
+  "Henry Carr, tenant on Main Street, Ballyroan (Abbeyleix union), landlord the Rev. William N. Guinness.",
+  "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Carr&firstname=Henry&baronyname=&countyname=QUEEN%27S&unionname=&parishname=", 1850, "Griffith's Valuation, askaboutireland.ie"),
+]
+
+E += [
+ ("1796738607723-toyfop-eeee08a6.png", "carr-children-1900-1906", ["I262552053123", "ICARREVE1905", "ICARREVE1902", "I262552326771", "I262552053401", "I262552053008"],
+  "Carr births and deaths, Carrick-on-Suir district, 1900–1906",
+  "Civil index entries with mother's surname Daniel: Herbert (1900), Olivia (1906), Eveline (1905), William (1904), and the deaths of Herbert (1903, aged 2), Eveline (1904, aged 2) and Eva (1906, aged 1).",
+  "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=&lastname=Carr&location=Carrick%20on%20Suir&yearStart=1900&yearEnd=1906&event-birth=1&event-death=1", 1906, "Civil records index, irishgenealogy.ie"),
+ ("1796738611814-7p0cxs-7a58d750.png", "carr-helena-births", ["I262552053400", "ICARREVE1902"],
+  "Two 'Helena Carr' births indexed to Sarah Daniel: 1900 [sic] and 1902",
+  "The first is Helena Sarah (born 29 September, probably 1899); the second, born 23 April 1902, is probably the Eveline who died in 1904.",
+  "https://www.irishgenealogy.ie/view/?record_id=cibi-7153834", 1902, "Civil records index, irishgenealogy.ie"),
+ ("1796738676468-i5h8hw-1e8af623.png", "carr-albert-cwgc", ["I262552053397"],
+  "Private A. Carr, 25109: Commonwealth War Graves record",
+  "7th Bn Royal Irish Regiment; died 19 January 1918; buried St Sever Cemetery Extension, Rouen, P. VI. E. 6A.",
+  "https://www.cwgc.org/find-records/find-war-dead/casualty-details/516474/a-carr/", 1918, "Commonwealth War Graves Commission"),
+ ("1796738549376-lihjmt-4469f2a4.png", "carr-cecil-death-1974", ["I262552053398"],
+  "Cecil Townsend Carr: death index, Pembroke, 1974",
+  "England and Wales death registration index: born 10 July 1896, died 1974, Pembroke, Pembrokeshire.",
+  "https://www.familysearch.org/ark:/61903/1:1:QVCT-KJQN", 1974, "FamilySearch index of England and Wales deaths"),
+]
+
+
+IGX = "Griffith's Valuation, askaboutireland.ie"
+CIV = "FamilySearch index of Irish civil registration"
+E += [
+ ("daniel-boyle-1853.png", "daniel-boyle-1853", ["I262552729491", "I262553836810", "I262553837161", "I262553837179"],
+  "James Daniel and Anne Boyle: civil marriage, 14 November 1853",
+  "The register names the groom's father as John Daniel and the bride's father as Edward Boyle. Registered in Callan district; family notes place the ceremony in Kilmoganny church.",
+  "https://www.familysearch.org/ark:/61903/1:1:QGV8-YYTL", 1853, CIV),
+ ("daniel-power-1858.png", "daniel-power-1858", ["I262555174523", "IPOWERMARIA", "I262553837161"],
+  "Thomas Daniel and Maria Power: civil marriage, Kilmoganny, 2 August 1858",
+  "Groom's father John Daniel; bride's father George Power.",
+  "https://www.familysearch.org/ark:/61903/1:1:QGVD-M41M", 1858, CIV),
+ ("daniel-flynn-1863.png", "daniel-flynn-1863", ["IDANSAMUEL", "IFLYNNMARY", "I262553837161"],
+  "Samuel Daniel and Mary Flynn: civil marriage, Fiddown, 21 January 1863",
+  "Groom's father John Daniel; bride's father John Flynn. Fiddown was John Daniel of Raheen's parish.",
+  "https://www.familysearch.org/ark:/61903/1:1:QGVD-5BDY", 1863, CIV),
+ ("daniel-griffith-john-raheen.png", "daniel-griffith-raheen-1850", ["I262553837161"],
+  "John Daniel in Griffith's Valuation, Raheen, Fiddown, 1850",
+  "Tenant John Daniel, landlord Peter Walsh, townland of Raheen, parish of Fiddown, barony of Iverk. William Daniel held land in the same townland.",
+  "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Daniel&countyname=KILKENNY", 1850, IGX),
+ ("daniel-griffith-james-raheenarran.png", "daniel-griffith-raheenarran-1850", ["I262552729491", "I262553837161"],
+  "James Daniel in Griffith's Valuation, Raheenarran, 1850",
+  "Tenant James Daniel, landlord the Earl of Bessborough, townland of Raheenarran, parish of Kilmaganny. Henry Daniel held land in the same townland.",
+  "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Daniel&countyname=KILKENNY", 1850, IGX),
+ ("daniel-tithe-1828-1830.png", "daniel-tithe-1828-1830", ["I262553837161", "IDANHENRYSR", "IDANHENRYJR", "I262552729491"],
+  "Daniels in the tithe books: Raheen, 1828, and Raheenarran and Blackbog, 1830",
+  "Index entries: John Daniel and James Daniel at Rahan (Raheen), Fiddown, 1828; Henry Daniel at Rahinarin (Raheenarran), Kilmaganny, 1830; and a second Henry Daniel, indexed with a 'junior' suffix (shown as 'Juris Doctor'), at Blackbog, 1830.",
+  "https://www.ancestry.com.au/search/collections/1270/?name=_Daniel&name_x=_1&residence=_kilkenny-ireland", 1830, "Ireland, Tithe Applotment Books (Ancestry index)"),
+ ("ahern-1901.png", "ahern-1901", ["I262553312930", "IAHERNELEANOR", "I262552054143", "IAHERNMARY1883"],
+  "Michael Ahern's household: 1901 census, Market Quay, Youghal",
+  "Michael Ahern, 63, draper, Roman Catholic; his wife Eleanor, 56; and their daughters Bridget and Mary, both 18.",
+  "https://www.familysearch.org/ark:/61903/1:1:QPB2-QTTT", 1901, CEN),
+ ("warren-griffith-curraghacronacon.png", "warren-griffith-abbeyleix-1850", ["IWARRENWILL", "ICARRMARYW"],
+  "William Warren in Griffith's Valuation, Curraghacronacon, Abbeyleix, 1850",
+  "Tenant William Warren, landlord Viscount de Vesci, townland of Curraghacronacon, parish and union of Abbeyleix.",
+  "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Warren&firstname=William&countyname=QUEEN%27S", 1850, IGX),
+]
+
+
+def main(repo):
+    out = os.path.join(repo, "media/evidence"); os.makedirs(out + "/thumb", exist_ok=True)
+    js = []
+    for src, slug, people, title, desc, url, year, via in E:
+        p = T + src
+        f, th = f"media/evidence/{slug}.jpg", f"media/evidence/thumb/{slug}.jpg"
+        if os.path.exists(p):
+            im = Image.open(p).convert("RGB")
+            im.save(os.path.join(repo, f), quality=82, optimize=True)
+            W, H = im.size
+            box = (int(W * .25), int(H * .28), int(W * .75), int(H * .82)) if "familysearch" in url and 2 <= W / H <= 3 else (0, 0, W, H) if H < W * .45 else (0, 0, W, int(H * .75))
+            t = im.crop(box); t.thumbnail((420, 300)); t.save(os.path.join(repo, th), quality=80)
+        if not os.path.exists(os.path.join(repo, f)):
+            print("missing", slug); continue
+        w, h = Image.open(os.path.join(repo, f)).size
+        js.append({"id": "ev-" + slug, "file": f, "thumb": th, "title": title, "cat": "record", "date": "", "place": "",
+                   "desc": desc, "year": year, "people": people, "prim": [], "w": w, "h": h, "url": url, "via": via})
+    json.dump(js, open(os.path.join(repo, "data/evidence.json"), "w"), ensure_ascii=False, indent=1)
+    print(len(js), "evidence captures")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else ".")

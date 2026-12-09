@@ -1,0 +1,273 @@
+# ---- Remaining mysteries, worked from Ancestry hints and civil indexes (Dec 2026) ----
+M1868A = igr("Civil marriage index: Michael Ahern and Kate O'Neill, 26 Jan 1868, Youghal", "cima-2985035")
+M1893A = igr("Civil marriage index: Michael Ahern and Helena Loughlin, 26 Oct 1893, Youghal", "cima-2146064")
+D1908A = igr("Civil death index: Helena Ahern, 1908, aged 63, Youghal", "cide-4964555")
+M1910K = igr("Civil marriage: Patrick Kickham and Bridget Ahern, 6 Sep 1910, Youghal", "cima-1881742")
+C1911A = fsa("1911 census, Market Quay, Youghal: Michael Ahern, 74, widowed, shopkeeper, Roman Catholic", "QYX8-KVN2")
+D1885A = igr("Civil death index: Catherine Ahern, 1885, aged 46, Youghal", "cide-7032563")
+D1892A = igr("Civil death index: Kate Ahern, 1892, aged 46, Youghal", "cide-3738717")
+
+MA = "I262553312930"
+R[MA]["bio"] = R[MA]["bio"].replace(
+  "Eleanor died between 1901 and 1911.",
+  "Michael seems to have married twice. A Michael Ahern married Kate O'Neill at Youghal on 26 January 1868, and a Michael Ahern married Helena Loughlin there on 26 October 1893. Helena fits the 'Eleanor' of the 1901 census: a Helena Ahern died in Youghal in 1908 aged 63, so born about 1845, the same year as Eleanor, and Michael was a widower by 1911. If so, Bridget and Mary, born about 1882-83, were Kate's daughters, and Helena was their stepmother. Kate probably died in the 1880s; a Catherine Ahern aged 46 died in Youghal in 1885, and a Kate Ahern aged 46 in 1892.")
+R[MA]["records"] = R[MA].get("records", []) + [M1868A, M1893A, C1911A]
+R[MA]["checks"] = R[MA].get("checks", []) + [
+  "Youghal had several Michael Aherns. Read the 1868 and 1893 register images: the 1893 entry should call him a widower, a draper or shopkeeper of Market Quay, and both entries name his father."]
+
+addk("IAHERNELEANOR", """
+Helena (Eleanor) Ahern, born Loughlin, was very probably Michael Ahern's second wife. A Michael Ahern married Helena Loughlin at Youghal on 26 October 1893. In the 1901 census 'Eleanor' Ahern was 56 and, like her husband, a draper at Market Quay, where they lived with Michael's daughters Bridget and Mary, both 18. A Helena Ahern died in Youghal in 1908, aged 63, which fits; Michael was a widower in the 1911 census.
+
+Because she married Michael only in 1893, about ten years after Bridget and Mary were born, she was probably their stepmother rather than their mother.
+""", [M1893A, FS1901A, D1908A], ["The marriage and death are matched from the civil indexes only. The 1893 register image would confirm that this Michael was the Market Quay draper, a widower, and would give Helena's father's name."], [])
+
+addk("IONEILLKATE", """
+Catherine (Kate) O'Neill was very probably the mother of Bridget Ahern, John McCarthy's great-grandmother. A Michael Ahern married Kate O'Neill at Youghal on 26 January 1868. Michael's later wife, Helena Loughlin, married him only in 1893, after Bridget and her sister Mary were born about 1882-83, and another researcher's tree independently gives Bridget's mother as Catherine O'Neill.
+
+Kate probably died in the 1880s, leaving Michael a widower with young daughters. Two deaths in the Youghal index could be hers: Catherine Ahern, aged 46, in 1885, and Kate Ahern, aged 46, in 1892.
+""", [M1868A, D1885A, D1892A], [
+  "Not proven. The Youghal civil birth registers for Bridget and Mary (1882-84) give the mother's maiden name and would settle it.",
+  "The other tree calls her 'Kate the Fenian', a nickname with no source yet found."], [])
+
+addk("IAHERNMARY1883", """
+Mary Ahern was a daughter of Michael Ahern of Market Quay, Youghal, very probably by his first wife, Kate O'Neill. In the 1901 census she and her sister Bridget were both 18, so they were very probably twins, born about 1883. The 'Eleanor' then keeping house was probably their stepmother.
+""", [FS1901A], [], [])
+
+R["I262552054143"]["bio"] = R["I262552054143"]["bio"].replace(
+  "the daughter of Michael Ahern, a Youghal shopkeeper.",
+  "the daughter of Michael Ahern, a Youghal shopkeeper and draper, and very probably of his first wife, Kate O'Neill, who seems to have died while Bridget was small. Her stepmother Helena (Eleanor) Loughlin married her father in 1893.")
+R["I262552054143"]["records"] = R["I262552054143"].get("records", []) + [M1910K]
+
+# William Warren Carr: Ancestry's suggested parents (Edward Carr and Catherine Cunningham) belong to a Donegal family
+WW = "I262552053402"
+R[WW]["checks"] = R[WW].get("checks", []) + [
+  "Ancestry suggests 'Edward Carr and Catherine Cunningham' as his parents, from other members' trees and shared DNA. That couple lived at Currs, Co. Donegal (Edward 1809-1895); nothing connects them to Lisbigney or Abbeyleix, and William's own marriage names his father as Henry Carr. The suggestion was not accepted."]
+
+# Kate McCarthy = Catherine Dillon
+KM1856 = fsa("Kilfinane Catholic register: marriage of John McCarthy and Catherine Dillon, 26 Jan 1856", "6PVM-2J46")
+KB1857 = fsa("Kilfinane Catholic register: baptism of Maria McCarthy, Mar 1857, parents John McCarthy and Catherine Dillon", "6PW9-WPXH")
+KB1867 = fsa("Irish civil birth: Thomas McCarty, 20 Oct 1867, parents John McCarty and Catherine Dillon", "QPRD-5VYC")
+KT = "I262552335905"
+R[KT]["bio"] = R[KT]["bio"].replace("Her own maiden name is not yet known.",
+  "Her maiden name was Dillon. John McCarthy married Catherine Dillon in the Catholic church at Kilfinane on 26 January 1856, and the same couple had a daughter Maria baptised there in March 1857, Thomas Patrick on 21 October 1867 (born the day before) and Ellen born on 26 September 1871. Since she married in 1856, she was probably born about 1835 or earlier; the age of 55 given in 1901 is too young, a common slip in that census.")
+R[KT]["records"] = R[KT].get("records", []) + [KM1856, KB1857, KB1867]
+R[KT]["checks"] = R[KT].get("checks", []) + [
+  "Her parents are not yet known. The 1856 entry in the Kilfinane register (National Library of Ireland, registers.nli.ie) names witnesses, who are often relatives.",
+  "Ancestry suggests a Catherine Dillon, born about 1835 in Ireland, living in Lambeth, London, in 1851. Nothing yet ties her to Kilfinane."]
+addk("IMCCMARIA1857", """
+Maria McCarthy was the first known child of John McCarthy and Catherine (Kate) Dillon of Kilfinane, baptised in the Catholic church there in March 1857, a year after her parents married. She was an elder sister of Thomas Patrick McCarthy.
+""", [KB1857], [], [])
+addk("IMCCELLEN1871", """
+Ellen McCarthy was born at Kilfinane on 26 September 1871, a daughter of John McCarthy and Kate Dillon, and a younger sister of Thomas Patrick McCarthy.
+""", [fsa("Irish civil birth index: Ellen Mc Carthy, 26 Sep 1871, Kilfinane, parents John Mc Carthy and Kate Dillon", "FPT1-62Z")], [], [])
+
+# Kate Byrane (Byrne): the Mallow marriage, 1870
+KBY = "I262552326857"
+KBM = fsa("Irish civil marriage index: Kate Byrne and Maurice Fitzgerald, Feb 1870, Mallow; father Eugene Byrne", "QGYQ-DLYB")
+R[KBY]["bio"] = R[KBY]["bio"].replace("She married Maurice Fitzgerald of Ardpatrick at Mallow in 1870 and was widowed in 1895.",
+  "She married Maurice Fitzgerald in the Catholic church at Mallow in February 1870. The civil register describes him as a bachelor and farmer of Mortlestown, Co. Limerick, son of Maurice Fitzgerald, farmer, and her as a spinster of Kilworth, daughter of Eugene Byrne, farmer. The witnesses were J. G. Fitzgerald, probably one of Maurice's brothers, and Bridget Byrne, probably Kate's sister or another relative. She was widowed in 1895.")
+R[KBY]["records"] = R[KBY].get("records", []) + [KBM]
+R[KBY]["checks"] = R[KBY].get("checks", []) + [
+  "Her mother is not yet known. Ancestry suggests a 'Bridget Byrnes' as her mother from other members' trees; a Bridget Byrne witnessed the 1870 marriage, so she is as likely to have been a sister.",
+  "The day of the marriage is given as 18, 23 and 28 February 1870 in different sources; the register image on irishgenealogy.ie would settle it."]
+
+# Leads from Ancestry's DNA-based suggestions (other members' trees, not records)
+R["I262557103916"]["checks"] = R["I262557103916"].get("checks", []) + [
+  "Her mother is not known. AncestryDNA ThruLines suggests an 'Ellen', wife of a Lyndon of Kilkenny, with five DNA matches descending through Margaret; it comes from other members' trees and gives no surname or source. Margaret married at Fiddown in 1860 as the daughter of John Lyndon."]
+R[MA]["checks"] = R[MA].get("checks", []) + [
+  "Ancestry suggests James Ahern and Ellen Keeffe as his parents, from other members' trees and shared DNA. Not checked against records; his 1868 and 1893 marriage entries name his father."]
+
+# The 1868 Youghal register entry, read from the image (John McCarthy, Dec 2026)
+REG1868 = {"label": "Youghal Catholic chapel marriage register, 1868, p. 1141 no. 50 (register image read by John McCarthy; civil index cima-2985035)",
+           "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2985035"}
+R[MA]["bio"] = R[MA]["bio"].replace(
+  "A Michael Ahern married Kate O'Neill at Youghal on 26 January 1868,",
+  "A Michael Ahern married Kate O'Neill in the Catholic chapel at Youghal in January 1868 (the day reads as the 26th). The register calls him a bachelor of full age, a shipwright living on The Strand, son of Michael Ahern, farmer; Kate was a spinster and shop assistant of Grattan Street, daughter of Edmund O'Neill, and the witnesses were Thomas McCarthy and Mary Jane O'Neill. The shipwright of 1868 is not yet proved to be the draper of Market Quay, but a shop-assistant wife and a quayside address fit the later business.")
+R[MA]["bio"] = R[MA]["bio"].replace("later business. and a Michael Ahern married Helena", "later business. A Michael Ahern then married Helena")
+R[MA]["records"] = [r for r in R[MA]["records"] if r is not M1868A] + [REG1868]
+R[MA]["checks"] = [c for c in R[MA]["checks"] if not c.startswith("Ancestry suggests James Ahern")] + [
+  "The 1868 register names his father as Michael Ahern, farmer. Ancestry's suggestion of 'James Ahern and Ellen Keeffe' as his parents, from other members' trees, does not fit that.",
+  "Read the 1893 register entry (Helena Loughlin): if it calls him a widower and a draper or shopkeeper of Market Quay, the two marriages are the same man."]
+R["IONEILLKATE"]["bio"] = R["IONEILLKATE"]["bio"].replace(
+  "A Michael Ahern married Kate O'Neill at Youghal on 26 January 1868.",
+  "A Michael Ahern married Kate O'Neill in the Catholic chapel at Youghal in January 1868. The register describes her as of full age, a spinster and shop assistant living in Grattan Street, daughter of Edmund O'Neill; one witness, Mary Jane O'Neill, was probably her sister.")
+R["IONEILLKATE"]["records"] = [REG1868] + [r for r in R["IONEILLKATE"]["records"] if r is not M1868A]
+addk("IAHERNMICHSR", """
+Michael Ahern, a farmer, is named as the father of Michael Ahern, shipwright of The Strand, Youghal, in his son's marriage to Kate O'Neill in January 1868. Nothing more is yet known of him; the identification of his son with Michael Ahern, the later draper of Market Quay, is probable but not proven.
+""", [REG1868], [], [])
+addk("IONEILLEDMUND", """
+Edmund O'Neill is named as the father of Kate O'Neill in her marriage to Michael Ahern at Youghal in January 1868. His occupation in the register is hard to read (possibly labourer).
+""", [REG1868], [], [])
+
+# The 1893 Youghal register entry, read from the image (John McCarthy, Dec 2026)
+REG1893 = {"label": "Youghal Roman Catholic chapel marriage register, 26 Oct 1893, no. 44 (register image read by John McCarthy; civil index cima-2146064)",
+           "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2146064"}
+R[MA]["bio"] = R[MA]["bio"].replace(
+  "The shipwright of 1868 is not yet proved to be the draper of Market Quay, but a shop-assistant wife and a quayside address fit the later business. A Michael Ahern then married Helena Loughlin there on 26 October 1893. Helena fits the 'Eleanor' of the 1901 census: a Helena Ahern died in Youghal in 1908 aged 63, so born about 1845, the same year as Eleanor, and Michael was a widower by 1911. If so, Bridget and Mary, born about 1882-83, were Kate's daughters, and Helena was their stepmother.",
+  "On 26 October 1893, in the same chapel, Michael Ahern, a widower whose father Michael Ahern had died, married Helena Bracken alias Loughlin, a widow and shopkeeper of Youghal, daughter of the late Edward Loughlin. The father's name ties this widower to the bachelor of 1868, and Helena is plainly the 'Eleanor' who kept the drapery with him at Market Quay in 1901: a Helena Ahern died in Youghal in 1908 aged 63, so born about 1845, the same year as Eleanor, and Michael was a widower again by 1911. The shop may well have been Helena's before it was his. Bridget and Mary, born about 1882-83, ten years before this second marriage, were therefore very probably Kate O'Neill's daughters, and Helena was their stepmother.")
+R[MA]["records"] = [r for r in R[MA]["records"] if r is not M1893A] + [REG1893]
+R[MA]["checks"] = [c for c in R[MA]["checks"] if not c.startswith("Read the 1893 register entry")] + [
+  "His occupation in the 1893 entry was read as 'Shepherd', which would be odd in Youghal town; it may be worth a second look in case it is 'Shipwright', as in 1868.",
+  "Kate O'Neill as the mother of Bridget and Mary rests on the dates: the Youghal civil birth entries for 1882-84 give the mother's maiden name and would prove it."]
+R["IAHERNELEANOR"]["bio"] = """
+Helena Ahern, born Loughlin, was Michael Ahern's second wife. She was the daughter of Edward Loughlin, who had died by 1893, and had been married before, to a Mr Bracken: when she married Michael Ahern in the Catholic chapel at Youghal on 26 October 1893 she was a widow and a shopkeeper, entered in the register as 'Helena Bracken alias Loughlin'. Michael was a widower.
+
+In the 1901 census she appears as 'Eleanor' Ahern, 56, a draper like her husband, at Market Quay, Youghal, with his daughters Bridget and Mary, both 18. A Helena Ahern died in Youghal in 1908, aged 63, which fits; Michael was a widower in the 1911 census. She was Bridget's stepmother.
+"""
+R["IAHERNELEANOR"]["records"] = [REG1893, FS1901A, D1908A]
+R["IAHERNELEANOR"]["checks"] = ["Her first husband, Mr Bracken, and their marriage are not yet traced; a Bracken–Loughlin marriage in or near Youghal before 1893 would give his first name.",
+  "The 1908 death is matched from the civil index only."]
+R["IONEILLKATE"]["bio"] = R["IONEILLKATE"]["bio"].replace(
+  "Michael's later wife, Helena Loughlin, married him only in 1893, after Bridget and her sister Mary were born about 1882-83,",
+  "When Michael married again in 1893 he was a widower, and his second wife, Helena Loughlin, married him ten years after Bridget and her sister Mary were born about 1882-83,")
+addk("ILOUGHLINEDW", """
+Edward Loughlin is named, as deceased, as the father of Helena Bracken alias Loughlin in her marriage to Michael Ahern at Youghal on 26 October 1893.
+""", [REG1893], [], [])
+
+
+# 1910 marriage register, no. 242 (image read Dec 2026)
+PK = "I262552054140"; BA = "I262552054143"
+R[PK]["bio"] = R[PK]["bio"].replace(
+  "He had married Ahern's daughter Bridget within the previous year.",
+  "He had married Ahern's daughter Bridget in the Catholic church at Youghal on 6 September 1910. The register calls him an accountant and his father, John Kickham, a shopkeeper, though John had been a slate maker in 1901.")
+R[PK]["records"] = R[PK].get("records", []) + [M1910K]
+R[BA]["bio"] = R[BA]["bio"].replace(
+  "In 1911 she was 28,",
+  "She married Patrick Kickham, an accountant, in the Catholic church at Youghal on 6 September 1910. The register names her father as Michael Ahern, shopkeeper, and the witnesses were Michael Hennessy and her sister Mary Ahern. In 1911 she was 28,")
+R[BA]["checks"] = [c for c in R[BA].get("checks", []) if not c.startswith("Her parents' line rests")] + [
+  "Her father is now proven by two records: the 1910 marriage register (father Michael Ahern, shopkeeper) and the 1911 census. Her mother is not yet proven; the marriage register does not name mothers, so her Youghal birth entry is still needed."]
+R[BA]["bio"] = R[BA]["bio"].replace("on Market Quay with her new husband, Patrick Kickham.", "on Market Quay with Patrick.")
+
+# Bridget's civil birth entry, 1882 (cibi-11905252, read by John McCarthy, Dec 2026): proves Kate O'Neill as her mother
+B1882 = {"label": "Civil birth: Bridget Ahern, 1882, Youghal; father Michael Aherne, Strand Street, ship carpenter; mother Kate Ahern formerly O'Neill (register entry read by John McCarthy)",
+         "url": "https://www.irishgenealogy.ie/view/?record_id=cibi-11905252"}
+KO = "IONEILLKATE"
+R[KO]["bio"] = R[KO]["bio"].replace(
+  "was very probably the mother of Bridget Ahern, John McCarthy's great-grandmother.",
+  "was the mother of Bridget Ahern, John McCarthy's great-grandmother. Bridget's civil birth entry in 1882 names her parents as Michael Aherne, a ship carpenter of Strand Street, Youghal, and Kate Ahern, formerly O'Neill.")
+R[KO]["records"] = R[KO].get("records", []) + [B1882]
+R[KO]["checks"] = [c for c in R[KO].get("checks", []) if not c.startswith("Not proven")]
+R[BA]["bio"] = R[BA]["bio"].replace("was born in Co. Cork about 1883", "was born in Youghal, Co. Cork, in 1882").replace(
+  "and very probably of his first wife, Kate O'Neill, who seems to have died while Bridget was small.",
+  "and his first wife, Kate O'Neill, who seems to have died while Bridget was small. Her civil birth entry gives her father as Michael Aherne, a ship carpenter of Strand Street, and her mother as Kate Ahern, formerly O'Neill. Her father later turned shopkeeper and draper.")
+R[BA]["records"] = [B1882] + R[BA].get("records", [])
+R[BA]["checks"] = [c for c in R[BA]["checks"] if not c.startswith("Her father is now proven")] + [
+  "Both parents are now proven: her 1882 birth entry names Michael Aherne and Kate formerly O'Neill, and her 1910 marriage and the 1911 census confirm her father. The exact birth day is in the register image."]
+R[MA]["bio"] = R[MA]["bio"].replace("were therefore very probably Kate O'Neill's daughters", "were Kate O'Neill's daughters (Bridget's 1882 birth entry names her mother as Kate formerly O'Neill and her father as a ship carpenter of Strand Street)")
+R[MA]["records"] = R[MA]["records"] + [B1882]
+R[MA]["checks"] = [c for c in R[MA]["checks"] if not c.startswith("Kate O'Neill as the mother") and not c.startswith("His occupation in the 1893")] + [
+  "In 1868 he was a shipwright of The Strand and in 1882 a ship carpenter of Strand Street, so the 1893 occupation read as 'Shepherd' is very probably 'Shipwright'."]
+R["IAHERNMARY1883"]["bio"] = R["IAHERNMARY1883"]["bio"].replace("very probably by his first wife, Kate O'Neill", "by his first wife, Kate O'Neill, who is named as Bridget's mother in her 1882 birth entry")
+R["I262553312930"]["bio"] = R["I262553312930"]["bio"]
+R[BA]["bio"] = R[BA]["bio"].replace("the daughter of Michael Ahern, a Youghal shopkeeper and draper, and his first wife", "the daughter of Michael Ahern and his first wife")
+R[KO]["bio"] = R[KO]["bio"].replace(", and another researcher's tree independently gives Bridget's mother as Catherine O'Neill.", ". Another researcher's tree also gives Bridget's mother as Catherine O'Neill.")
+R[MA]["bio"] = R[MA]["bio"].replace("Michael seems to have married twice.", "Michael married twice.")
+R[MA]["checks"] = [c for c in R[MA]["checks"] if not c.startswith("Youghal had several Michael Aherns")]
+R[KO]["checks"] = R[KO]["checks"] + ["Her death is not yet fixed: Catherine Ahern, 46, in 1885 and Kate Ahern, 46, in 1892 are both possible. The death entry that gives a ship carpenter's or shopkeeper's wife would settle it."]
+R[BA]["bio"] = R[BA]["bio"].replace("was born in Youghal, Co. Cork, in 1882", "was born on 24 April 1882 in Strand Street, Youghal, Co. Cork")
+R[BA]["checks"] = [c.replace(" The exact birth day is in the register image.", "") for c in R[BA]["checks"]]
+
+# Kate's death entry, 17 Aug 1892 (read by John McCarthy)
+D1892K = {"label": "Civil death: Kate Ahern, 17 Aug 1892, Market Square, Youghal, married, 46, shopkeeper; informant Michael Ahern, husband (register entry read by John McCarthy)",
+          "url": "https://www.irishgenealogy.ie/view/?record_id=cide-3738717"}
+R[KO]["bio"] = R[KO]["bio"].replace(
+  "Kate probably died in the 1880s, leaving Michael a widower with young daughters. Two deaths in the Youghal index could be hers: Catherine Ahern, aged 46, in 1885, and Kate Ahern, aged 46, in 1892.",
+  "By 1892 Kate was herself a shopkeeper, living with Michael at Market Square, Youghal. She died there on 17 August 1892, aged 46, of apoplexy (a stroke) after only a few hours' illness; her husband Michael was with her and registered the death. Her age makes her born about 1846, so she was about 22 when she married. Bridget was ten, and Michael married again fourteen months later.")
+R[KO]["records"] = [x for x in R[KO]["records"] if x not in (D1885A, D1892A)] + [D1892K]
+R[KO]["checks"] = [c for c in R[KO]["checks"] if not c.startswith("Her death is not yet fixed")]
+R[BA]["bio"] = R[BA]["bio"].replace("who seems to have died while Bridget was small.", "who died suddenly at their home on Market Square in August 1892, when Bridget was ten.")
+R[MA]["bio"] = R[MA]["bio"].replace(
+  "Kate probably died in the 1880s; a Catherine Ahern aged 46 died in Youghal in 1885, and a Kate Ahern aged 46 in 1892.",
+  "Kate, by then a shopkeeper herself, died suddenly of apoplexy at their home on Market Square on 17 August 1892, with Michael present.").replace(
+  "The shop may well have been Helena's before it was his.",
+  "Both his wives were shopkeepers: Kate had been a shop assistant when they married and kept the shop by 1892, so the business was probably hers and Michael's before Helena joined it.")
+R[MA]["records"] = [x for x in R[MA]["records"] if x not in (D1885A, D1892A)] + [D1892K]
+R["IAHERNELEANOR"]["bio"] = R["IAHERNELEANOR"]["bio"].replace("Michael was a widower.\n", "Michael was a widower: his first wife, Kate O'Neill, had died suddenly at their Market Square home in August 1892.\n")
+
+# The twins: Mary's birth entry is on the same register page as Bridget's
+B1882M = {"label": "Civil birth: Mary Ahern, 1882, Youghal (Bridget's twin, same register page; father a ship carpenter of Strand Street)",
+          "url": "https://www.irishgenealogy.ie/view/?record_id=cibi-11584897"}
+R["IAHERNMARY1883"]["bio"] = R["IAHERNMARY1883"]["bio"].replace(
+  "In the 1901 census she and her sister Bridget were both 18, so they were very probably twins, born about 1883.",
+  "She and her sister Bridget were twins, born on 24 April 1882 at Strand Street, Youghal, when their father was a ship carpenter; both births are entered on the same page of the civil register. Their mother died suddenly in August 1892, when the twins were ten. Mary was a witness at Bridget's wedding in 1910.")
+R["IAHERNMARY1883"]["records"] = [B1882M] + R["IAHERNMARY1883"].get("records", [])
+R[MA]["bio"] = R[MA]["bio"].replace("who were very probably twins.", "who were twins, born at Strand Street on 24 April 1882.")
+R[BA]["bio"] = R[BA]["bio"].replace("was born on 24 April 1882 in Strand Street, Youghal, Co. Cork,", "was born on 24 April 1882 in Strand Street, Youghal, Co. Cork, a twin with her sister Mary,")
+R[KO]["bio"] = R[KO]["bio"].replace("after Bridget and her sister Mary were born about 1882-83", "after the twins Bridget and Mary were born in 1882")
+R["IAHERNMARY1883"]["bio"] = R["IAHERNMARY1883"]["bio"].replace(
+  "The 'Eleanor' then keeping house was probably their stepmother.",
+  "In the 1901 census, aged 18, the twins were living at Market Quay with their father and their stepmother Helena ('Eleanor'), both drapers.")
+R[MA]["bio"] = R[MA]["bio"].replace("Bridget and Mary, born about 1882-83, ten years before", "The twins Bridget and Mary, born in 1882, eleven years before")
+R[BA]["bio"] = R[BA]["bio"].replace(
+  "Co. Cork, a twin with her sister Mary, the daughter of Michael Ahern and his first wife, Kate O'Neill,",
+  "Co. Cork. She and her twin sister Mary were the daughters of Michael Ahern and his first wife, Kate O'Neill,")
+R[KO]["checks"] = R[KO]["checks"] + [
+  "No older children found. The civil birth index before 1900 leaves the mother's maiden name blank, so it can't be searched by mother. Ancestry's index of the Youghal Catholic baptism registers (to 1880) has about 80 Ahern baptisms for 1868-80, and none is for a Michael with a Kate or Catherine. Older children may have been baptised elsewhere, or under a spelling such as Hearn, or there may simply have been none that survived."]
+
+# John Kickham and Mary Walsh: civil marriage 1866 (cima-3114735), register read by John McCarthy
+M1866K = {"label": "Civil marriage: John Kickham and Mary Walsh, 24 Sep 1866, RC chapel, Ballyneale (Carrick-on-Suir district; register entry read by John McCarthy)",
+          "url": "https://www.irishgenealogy.ie/view/?record_id=cima-3114735"}
+B1842W = {"label": "Possible baptism: Maria Walsh, 28 Sep 1842, Ballyneale, daughter of Michael Walsh and Mary (Ancestry index of the NLI registers)",
+          "url": "https://www.ancestry.com.au/search/collections/61039/records/2678542"}
+JK, MW = "I262552579584", "I262552579585"
+R[JK]["bio"] = R[JK]["bio"].replace(
+  "He married Mary Walsh at Ballyneale on 24 September 1866,",
+  "He married Mary Walsh in the Catholic chapel at Ballyneale on 24 September 1866. The civil register gives him as 28, a slate master living at Castlejohn, and her as 25, a servant at Mullennaglogh; both their fathers were dead, and the witnesses were Patrick Phelan and Mary Sheehan. They")
+R[JK]["records"] = R[JK].get("records", []) + [M1866K]
+R[MW]["bio"] = R[MW]["bio"].replace(
+  "Mary Walsh married John Kickham at Ballyneale, Co. Tipperary, in September 1866",
+  "Mary Walsh married John Kickham in the Catholic chapel at Ballyneale, Co. Tipperary, on 24 September 1866. The civil register calls her 25, a servant living at Mullennaglogh, whose father was already dead; it names neither father, and the witnesses were Patrick Phelan and Mary Sheehan. She and John")
+R[MW]["records"] = R[MW].get("records", []) + [M1866K, B1842W]
+R[MW]["checks"] = R[MW].get("checks", []) + [
+  "Her parents are not yet known. The 1866 marriage register leaves both fathers' names blank. The Ballyneale baptism registers (from 1839) have only one Mary Walsh for 1839-43: Maria, baptised 28 September 1842, daughter of Michael Walsh and Mary. That fits her age of 58 in 1901, but not the Co. Kilkenny birthplace the census gives; the register page (mother's maiden name, townland, sponsors) would test it."]
+R[MW]["bio"] = R[MW]["bio"].replace("She and John and raised", "She and John raised")
+R[JK]["bio"] = R[JK]["bio"].replace("Mary Sheehan. They and they had", "Mary Sheehan. They had")
+# The 1842 "Maria Walsh" baptism was misindexed: the register (read by John McCarthy) shows Mary, daughter of William Vaughan(?) and Catherine Scully, with Michael Walsh and Margaret Scully as sponsors
+R[MW]["records"] = [x for x in R[MW]["records"] if x is not B1842W]
+R[MW]["checks"] = [c for c in R[MW]["checks"] if not c.startswith("Her parents are not yet known.")] + [
+  "Her parents are not yet known. The 1866 marriage register leaves both fathers' names blank. Ancestry's index lists a 'Maria Walsh, daughter of Michael Walsh', baptised at Ballyneale in 1842, but the register itself shows Mary, daughter of William Vaughan (?) and Catherine Scully; Michael Walsh was the godfather. No other Mary Walsh is indexed at Ballyneale for 1839-43, so she was probably baptised in a neighbouring parish, which would fit the Co. Kilkenny birthplace in the 1901 census.",
+  "Naming pattern: the eldest Kickham daughter was Margaret and a son was Michael, so her parents may have been a Michael and a Margaret Walsh. This is only a hint."]
+# Correction: the entry read was 16 Oct 1842 (Mary, dau. of William Vaughan? and Catherine Scully; sponsors Michael Walsh and Margaret Scully), not the indexed 28 Sep 1842 Maria Walsh entry
+R[MW]["records"] = R[MW]["records"] + [B1842W]
+R[MW]["checks"] = [c for c in R[MW]["checks"] if not c.startswith("Her parents are not yet known.")] + [
+  "Her parents are not yet known. The 1866 marriage register leaves both fathers' names blank. The Ballyneale baptism registers (from 1839) index only one Mary Walsh for 1839-43: Maria, baptised 28 September 1842, daughter of Michael Walsh and Mary. That fits her age of 58 in 1901, but not the Co. Kilkenny birthplace the census gives. The register entry, just before the October 1842 heading, should give the mother's maiden name and sponsors. (A Michael Walsh was also godfather at Ballyneale on 16 October 1842, with a Margaret Scully.)"]
+
+# 28 Sep 1842 entry read from the register (John McCarthy): Mary, dau. of Michael Walsh and Margaret Mara; sponsors Thomas Walsh and Mary Quinn
+B1842W = {"label": "Baptism: Mary Walsh, 28 Sep 1842, Ballyneale, daughter of Michael Walsh and Margaret Mara; sponsors Thomas Walsh and Mary Quinn (register read by John McCarthy; Ancestry index wrongly gives the mother as 'Maria Walsh')",
+          "url": "https://www.ancestry.com.au/search/collections/61039/records/2678542"}
+R[MW]["records"] = [x for x in R[MW]["records"] if "Maria Walsh, 28 Sep 1842" not in x["label"]] + [B1842W]
+R[MW]["bio"] = R[MW]["bio"].replace(
+  "Mary Walsh married John Kickham",
+  "Mary Walsh was very probably the Mary baptised at Ballyneale, Co. Tipperary, on 28 September 1842, daughter of Michael Walsh and Margaret Mara (O'Meara); her godparents were Thomas Walsh and Mary Quinn. That date fits her age in the 1901 census, and her own children's names fit it too: her eldest daughter was Margaret and one of her sons Michael, following the usual Irish custom of naming children after their grandparents.\n\nMary married John Kickham", 1)
+R[MW]["checks"] = [c for c in R[MW]["checks"] if not c.startswith("Her parents are not yet known.") and not c.startswith("Naming pattern")] + [
+  "Her parents (Michael Walsh and Margaret Mara) rest on a single baptism: the only Mary Walsh in the Ballyneale registers for 1839-43, matching her age and her children's names. The entry gives no townland, and the 1901 census says she was born in Co. Kilkenny, so it is probable, not proven. Brothers or sisters baptised at Ballyneale to Michael Walsh and Margaret Mara, or Walsh godparents at her children's baptisms, would strengthen it."]
+for pid, bio in [("IWALSHMICHAEL", "Michael Walsh was very probably the father of Mary Walsh, who married John Kickham in 1866. A Mary, daughter of Michael Walsh and Margaret Mara, was baptised at Ballyneale, Co. Tipperary, on 28 September 1842, with Thomas Walsh and Mary Quinn as godparents. He had died by September 1866, when his daughter's marriage register records her father as deceased. A Michael Walsh was also godfather at Ballyneale in October 1842."),
+                 ("IMARAMARGARET", "Margaret Mara (O'Meara) was very probably the mother of Mary Walsh, who married John Kickham in 1866. She and her husband Michael Walsh had a daughter Mary baptised at Ballyneale, Co. Tipperary, on 28 September 1842. Mary's eldest daughter was named Margaret, probably after her.")]:
+    addk(pid, bio, [B1842W], ["Identification as Mary Walsh Kickham's parent is probable, not proven: it rests on one baptism entry."], [])
+
+# Another child of Michael Walsh and Margaret Mara at Ballyneale (index read by John McCarthy)
+B1840W = {"label": "Baptism: [first name not indexed] Walsh, 14 Nov 1840, Ballyneale, child of Michael Walsh and Margaret Mara (Ancestry index of the NLI registers)",
+          "url": "https://www.ancestry.com.au/search/collections/61039/records/2678224"}
+for pid in ("IWALSHMICHAEL", "IMARAMARGARET"):
+    R[pid]["bio"] = R[pid]["bio"].rstrip() + " An earlier child of Michael Walsh and Margaret Mara was baptised at Ballyneale on 14 November 1840, so the couple were living in the parish from at least 1840."
+    R[pid]["records"] = R[pid]["records"] + [B1840W]
+R[MW]["records"] = R[MW]["records"] + [B1840W]
+R[MW]["checks"] = [c.replace("Brothers or sisters baptised at Ballyneale to Michael Walsh and Margaret Mara, or Walsh godparents at her children's baptisms, would strengthen it.",
+  "A Michael Walsh and Margaret Mara also had a child baptised at Ballyneale on 14 November 1840, which shows the couple lived in the parish. A Bridget, daughter of Michael and Margaret Walsh, was baptised there on 4 February 1845; her entry should confirm whether the mother was a Mara.") for c in R[MW]["checks"]]
+
+B1845W = {"label": "Baptism: Bridget Walsh, 4 Feb 1845, Ballyneale, daughter of Michael Walsh and Margaret 'Mane' (= Mara) (Ancestry index of the NLI registers)",
+          "url": "https://www.ancestry.com.au/search/collections/61039/records/2678912"}
+addk("IWALSHBRIDGET1845", "Bridget Walsh was baptised at Ballyneale, Co. Tipperary, on 4 February 1845, the daughter of Michael Walsh and Margaret Mara (indexed as 'Mane', a misreading of the same name). She was very probably a younger sister of Mary Walsh, who married John Kickham in 1866. Nothing more is yet known of her.", [B1845W], ["The mother's surname is indexed as 'Mane'; the register image would confirm 'Mara'."], [])
+for pid in ("IWALSHMICHAEL", "IMARAMARGARET", MW):
+    R[pid]["records"] = R[pid]["records"] + [B1845W]
+for pid in ("IWALSHMICHAEL", "IMARAMARGARET"):
+    R[pid]["bio"] = R[pid]["bio"].replace("so the couple were living in the parish from at least 1840.", "and a daughter Bridget on 4 February 1845, so the couple were living in the parish from at least 1840 to 1845.")
+R[MW]["checks"] = [c.replace("A Bridget, daughter of Michael and Margaret Walsh, was baptised there on 4 February 1845; her entry should confirm whether the mother was a Mara.",
+  "Their daughter Bridget was baptised there on 4 February 1845 (mother indexed as 'Mane', surely Mara). Three children of the couple in the parish, two years apart, with Mary between them, make the identification strong, though still short of proof.") for c in R[MW]["checks"]]
+# Register images read (John McCarthy): 1845 mother is "Mara"; 1840 entry leaves the child's name blank, sponsors appear to be Maras (second: Mary Mara)
+R["IWALSHBRIDGET1845"]["bio"] = R["IWALSHBRIDGET1845"]["bio"].replace("Margaret Mara (indexed as 'Mane', a misreading of the same name)", "Margaret Mara (the register plainly reads 'Mara'; the index's 'Mane' is a misreading)")
+R["IWALSHBRIDGET1845"]["checks"] = []
+for pid in ("IWALSHMICHAEL", "IMARAMARGARET"):
+    R[pid]["bio"] = R[pid]["bio"].replace("An earlier child of Michael Walsh and Margaret Mara was baptised at Ballyneale on 14 November 1840,",
+      "An earlier child of theirs was baptised at Ballyneale on 14 November 1840 (the priest left the child's name blank), with godparents who seem both to have been Maras, one of them Mary Mara,")
+R[MW]["checks"] = [c.replace("(mother indexed as 'Mane', surely Mara)", "(the register reads 'Mara')").replace("Three children of the couple", "Three children of the couple, the 1840 one with Mara godparents,") for c in R[MW]["checks"]]
