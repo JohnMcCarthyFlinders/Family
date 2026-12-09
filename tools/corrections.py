@@ -516,6 +516,13 @@ def apply(d):
         addev("I262552054140", {"type": "OCCU", "label": "Occupation", "value": "Accountant", "date": "6 Sep 1910", "sort": [1910, 9, 6], "place": "Youghal, Cork, Ireland"})
         note("I262552054140", "Marriage added from the civil register (Youghal, 1910, no. 242): married Bridget Ahern in the Catholic church of Youghal on 6 September 1910. Both of full age and living in Youghal; he an accountant, bachelor, son of John Kickham, shopkeeper; she a spinster, daughter of Michael Ahern, shopkeeper. Witnesses Michael Hennessy and Mary Ahern; officiant D. Keller, P.P.")
 
+    # Bridget's civil birth entry, Youghal 1882 (cibi-11905252)
+    if "I262552054143" in d["people"] and not any(e.get("date") == "1882" for e in d["people"]["I262552054143"]["events"]):
+        for e in d["people"]["I262552054143"]["events"]:
+            if e["type"] == "BIRT": e.update(date="1882", sort=[1882, 0, 0], place="Youghal, Cork, Ireland")
+        addev("I262553312930", {"type": "OCCU", "label": "Occupation", "value": "Ship carpenter", "date": "1882", "sort": [1882, 0, 0], "place": "Strand Street, Youghal, Cork, Ireland"})
+        note("I262552054143", "Birth and mother proven by her civil birth entry (Youghal, 1882, cibi-11905252): father Michael Aherne, ship carpenter, Strand Street; mother Kate Ahern formerly O'Neill. Birth moved from 'about 1883, Co. Cork' to 1882, Youghal.")
+
     # Kate McCarthy was Catherine Dillon (Kilfinane Catholic registers)
     if "I262552335905" in d["people"] and "IMCCMARIA1857" not in d["people"]:
         k = d["people"]["I262552335905"]
