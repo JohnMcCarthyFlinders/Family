@@ -217,6 +217,17 @@ E += [
   "https://griffiths.librariesireland.ie/page/54033?record=334069", 1853, GVL),
 ]
 
+E += [
+ (U + "d0553f4a-image.png", "oneill-james-baptism-1850", ["IONEILLJAMES1850", "IONEILLEDMUND", "IMCCARTHYMARY_ON"],
+  "James O'Neill: Catholic baptism, Killeagh, December 1850",
+  "Second line from the bottom: James, son of Edmund O'Neile and Mary McCarthy; sponsors Michael [surname unclear] and Julia Neile; baptised by Mr Power. The day is cut off at the page edge (the entries above run from 3 to about 10 December). Ancestry's index misreads the child as 'Geo?' and the father as 'Edward'.",
+  ANC + "6045055", 1850, JM + " (Catholic parish register, NLI microfilm, via Ancestry)"),
+ (U + "fccaac81-image.png", "oneill-philip-death-1911", ["IONEILLPHILIP", "IONEILLJOHN1880", "IONEILLELLEN_PH"],
+  "Philip O'Neill: civil death register, Ballycarnane, 14 Aug 1911",
+  "Entry 218, Youghal district. Widower, 72, farmer; morbus cordis and cardiac failure, one month, certified; informant John O'Neill, son, present at death, Ballycarnane. Registered 26 Aug 1911. 'Widower' shows that his wife Ellen had died before him.",
+  "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Philip&lastname=O%27Neill&location=Youghal&yearStart=1911&yearEnd=1911&event-death=1", 1911, JM + " (civil register, irishgenealogy.ie)"),
+]
+
 
 def main(repo):
     out = os.path.join(repo, "media/evidence"); os.makedirs(out + "/thumb", exist_ok=True)

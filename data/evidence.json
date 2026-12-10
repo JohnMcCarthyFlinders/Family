@@ -952,6 +952,48 @@
   "via": "Griffith's Valuation, printed 1853 (page image, Libraries Ireland)"
  },
  {
+  "id": "ev-oneill-james-baptism-1850",
+  "file": "media/evidence/oneill-james-baptism-1850.jpg",
+  "thumb": "media/evidence/thumb/oneill-james-baptism-1850.jpg",
+  "title": "James O'Neill: Catholic baptism, Killeagh, December 1850",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Second line from the bottom: James, son of Edmund O'Neile and Mary McCarthy; sponsors Michael [surname unclear] and Julia Neile; baptised by Mr Power. The day is cut off at the page edge (the entries above run from 3 to about 10 December). Ancestry's index misreads the child as 'Geo?' and the father as 'Edward'.",
+  "year": 1850,
+  "people": [
+   "IONEILLJAMES1850",
+   "IONEILLEDMUND",
+   "IMCCARTHYMARY_ON"
+  ],
+  "prim": [],
+  "w": 1846,
+  "h": 1015,
+  "url": "https://www.ancestry.com.au/search/collections/61039/records/6045055",
+  "via": "Register entry read and captured by John McCarthy (Catholic parish register, NLI microfilm, via Ancestry)"
+ },
+ {
+  "id": "ev-oneill-philip-death-1911",
+  "file": "media/evidence/oneill-philip-death-1911.jpg",
+  "thumb": "media/evidence/thumb/oneill-philip-death-1911.jpg",
+  "title": "Philip O'Neill: civil death register, Ballycarnane, 14 Aug 1911",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 218, Youghal district. Widower, 72, farmer; morbus cordis and cardiac failure, one month, certified; informant John O'Neill, son, present at death, Ballycarnane. Registered 26 Aug 1911. 'Widower' shows that his wife Ellen had died before him.",
+  "year": 1911,
+  "people": [
+   "IONEILLPHILIP",
+   "IONEILLJOHN1880",
+   "IONEILLELLEN_PH"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 234,
+  "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Philip&lastname=O%27Neill&location=Youghal&yearStart=1911&yearEnd=1911&event-death=1",
+  "via": "Register entry read and captured by John McCarthy (civil register, irishgenealogy.ie)"
+ },
+ {
   "id": "ev-kickham-ahern-marriage-1910",
   "file": "media/evidence/kickham-ahern-marriage-1910.jpg",
   "thumb": "media/evidence/thumb/kickham-ahern-marriage-1910.jpg",
