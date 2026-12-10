@@ -58,7 +58,9 @@ Found and written up (end of `research_mysteries.py`):
 - Civil death indexes for Maurice Fitzgerald (1878), Maria Fitzgerald (1874), Eugene Byrne (1879), Katherine Fitzgerald (1924), Bridget Byrne (1928, probable).
 - James Gubbins Fitzgerald of Dudley House, Beddington, died 1926; estate £5,771.
 
-Not yet applied to the Ancestry tree. Not done: Gamble/Acheson, early Kilfinane McCarthys, 20th-century relatives (van Hengel, Tom McCarthy in New York).
+Applied to Ancestry (10 Dec, later): Bridget Byrne and her siblings John, Alice, David and Margaret, and mother Bridget Callaghan, added to Eugene Byrne's family; residences 1852/1901/1911 and death-register details added. Hints still to review: Edmund O'Neill (b. 1810 Ferry, Aghada; d. 7 Aug 1889 Ballymacoda; Find a Grave; tithe 1833), Edward Loughlin (Catholic bookseller 1864; wife Norry Scannell), Mary T McCarthy d. 1892 Tipperary (index shows a Mary McCarthy aged 66, so probably wrong), Michael Ahern US censuses (wrong man: ours stayed in Youghal). Dr David Barry of Killally East, Kilworth (b. c1866) is Bridget Byrne's nephew: his mother was a Byrne sister.
+
+Not done: Gamble/Acheson, early Kilfinane McCarthys, 20th-century relatives (van Hengel, Tom McCarthy in New York).
 
 Browser notes: irishgenealogy.ie search and view pages work in John's Chrome (`/search/?church-or-civil=civil&...`); its register PDFs are CCITT-fax images that neither the Chrome viewer nor screenshots show, so John still reads them. The NAI census search takes hash parameters, e.g. `#census_year=1901&townland__icontains=Mortlestown&county=Limerick&limit=100`.
 
