@@ -254,6 +254,13 @@ E += [
   IGV + "cide-7701388", 1876, JM + " (civil register, irishgenealogy.ie)"),
 ]
 
+E += [
+ ("/home/claude/pdfin/page-1.png", "lynde-ellen-death-1879-ruled-out", ["ILYNDONELLEN"],
+  "Ruled out: Ellen Lynde, death register, Waterford District Lunatic Asylum, 21 Sep 1879",
+  "Register page 544, Waterford No. 1. Entries 156 and 162 both record Ellen Lynde, spinster, 61, no occupation, erysipelas, certified; informants Ringrose Atkins MD, resident medical superintendent of the asylum (registered 1 Nov), and W. Connolly, medical attendant, Lady Lane (12 Nov). A spinster, so not Ellen, John Lyndon's wife.",
+  IGV + "cide-6395447", 1879, JM + " (civil register, irishgenealogy.ie)"),
+]
+
 
 def main(repo):
     out = os.path.join(repo, "media/evidence"); os.makedirs(out + "/thumb", exist_ok=True)

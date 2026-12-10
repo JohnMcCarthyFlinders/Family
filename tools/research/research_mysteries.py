@@ -598,7 +598,7 @@ The family were Church of Ireland. His daughter Sarah married John Henry William
   "His parents are not known. The older Lindens of Gortrush were Robert, whose daughter Ellen (29) married William Norwood in Fiddown Church in 1847 with John and Charles Lynden as witnesses, and Richard, whose daughter Catherine married another William Norwood there in 1846. John was probably a son of one of them; Ancestry suggests Richard.",
   "Another probable child: Eliza (Mrs Joseph Doherty, whose son Joseph was John junior's nephew; her children went to Ontario and the United States). 'Annie Keeffe' in 1901 may be Ann under a wrong surname.",
   "Probably a cousin, not a daughter: Sarah Anne Lyndon, born at Gortrush about 1848, single, Church of Ireland, living on dividends, a visitor in 1901 at 36 Newtown Road Lower, Waterford, in the house of Francis C. Cobbe, a brewery accountant, whose wife Elizabeth Mary was born at Piltown. John already had a daughter Sarah (Mrs Williams), so Sarah Anne probably belonged to one of the other Linden households at Gortrush.",
-  "Ellen's death is not in the Carrick-on-Suir index between 1878 and 1901. The best candidate is Ellen Lynde, who died in Waterford district in 1879, aged 61 (irishgenealogy.ie cide-6395447); the register entry would show whether she was a widow from Gortrush.",
+  "Ellen's death is not in the Carrick-on-Suir index between 1878 and 1901. Ruled out: Ellen Lynde, who died in the District Lunatic Asylum, Waterford, on 21 Sep 1879, aged 61; the register (page 544, entries 156 and 162, read by John McCarthy) calls her a spinster.",
   "Not the same family: John Lyndon, customs pensioner of Piltown (died 1918), was a Roman Catholic, very probably the son of William Lyndon and Mary Reilly baptised at Templeorum in 1843."], [])
 
 R["I262557103916"]["bio"] = """
@@ -619,7 +619,7 @@ D1878JL_ = D1878JL
 addk("ILYNDONELLEN", """
 Ellen Lyndon was the wife of John Lyndon, a farmer at Gortrush, Fiddown, Co. Kilkenny. She was with him when he died of pneumonia on 28 May 1878 and registered the death, signing with her mark, so she could not write. She is very probably the mother of his children, from Margaret (born about 1839) to John (born about 1857), and the "Ellen" that AncestryDNA's ThruLines suggests as Margaret's mother.
 """, [D1878JL], [
-  "Her maiden name, birth and death are not yet found. She does not appear in the Carrick-on-Suir death index under Lyndon, Lynden or Linden between 1878 and 1901 (she was not in her son John's house in 1901). The best candidate is Ellen Lynde, died 1879 in Waterford district, aged 61 (cide-6395447), which would put her birth about 1818.",
+  "Her maiden name, birth and death are not yet found. She does not appear in the Carrick-on-Suir death index under Lyndon, Lynden or Linden between 1878 and 1901 (she was not in her son John's house in 1901). An Ellen Lynde who died in Waterford in 1879 aged 61 is ruled out: she was a spinster, in the district asylum.",
   "That she was the mother of all John's children is an assumption: no baptism or birth record yet names the mother."], [])
 
 M1877SL = ig("Marriage: John Henry Williams (gardener, Knocktopher, son of John Williams, farmer) and Sarah Lyndon (Gortrush, daughter of John Lyndon, farmer), Piltown Church, 19 Dec 1877; witnesses Alexander McKinley and Anne Lyndon (register read by John McCarthy)", "cima-2914185")
