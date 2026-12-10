@@ -68,3 +68,5 @@ Still open:
 - The senior Maurice Fitzgerald of Mortlestown in 1852 (a Maurice Fitzgerald died in the Kilmallock district in 1872 aged 80).
 - The mothers of Anne Boyle and James Daniel.
 - The godparents of the Kickham children (1867-80), which might name Walsh or Mara relatives and so prove Mary Walsh's parents.
+
+Applied to Ancestry (10 Dec, after John's register screenshots): Hannah Byrne now has spouse Timothy Barry and son David Barry (b. 23 Aug 1866, Ballylegan, Kilworth). Edmund O'Neill now has his death (7 Aug 1889, Ballycrenane, Ballymacoda; register details in the description), wife Mary McCarthy (from Philip's baptism; Kate kept as their child) and son Philip O'Neill. The "Potential father/mother" DNA suggestions on Edmund were not accepted. Ellen Drake (Dalton Family Tree, Clonakilty) rejected as a mother suggestion: John to click "No". Kate's 1845 baptism stays probable (the register gives the father as "Ed." Byrne).
