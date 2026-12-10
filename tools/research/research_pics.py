@@ -133,6 +133,7 @@ ASSIGN = {
  "IONEILLKATE": ["A21.0", "C12.5"],
  "IAHERNMICHSR": ["A21.0"],
  "IONEILLEDMUND": ["D1.0", "C12.5"],
+ "I262557480178": ["C8.1"],                                         # John Lyndon of Gortrush (Bessborough estate)
  "IONEILLPHILIP": ["D1.0"],
  "IONEILLMARYANNE": ["C12.5"],
  "ILOUGHLINEDW": ["A21.0"],                                # Kate O'Neill

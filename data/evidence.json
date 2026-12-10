@@ -949,7 +949,7 @@
   "w": 1523,
   "h": 380,
   "url": "https://griffiths.librariesireland.ie/page/54033?record=334069",
-  "via": "Griffith's Valuation, printed 1853 (page image, Libraries Ireland)"
+  "via": "Griffith's Valuation (printed page image, Libraries Ireland)"
  },
  {
   "id": "ev-oneill-james-baptism-1850",
@@ -992,6 +992,26 @@
   "h": 234,
   "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Philip&lastname=O%27Neill&location=Youghal&yearStart=1911&yearEnd=1911&event-death=1",
   "via": "Register entry read and captured by John McCarthy (civil register, irishgenealogy.ie)"
+ },
+ {
+  "id": "ev-lyndon-griffith-gortrush-1850",
+  "file": "media/evidence/lyndon-griffith-gortrush-1850.jpg",
+  "thumb": "media/evidence/thumb/lyndon-griffith-gortrush-1850.jpg",
+  "title": "John Linden and his neighbours: Griffith's Valuation, Gortrush, Fiddown, 1850",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Four Linden holdings, all leased from the Earl of Bessborough: William 31a 2r 38p (£31 10s), Charles 28a 2r 33p (£29), John 24a 3r 28p (£27 5s) and George 26a 2r 31p (£25 15s), each with a house and offices. Mary Norwood held the next farm.",
+  "year": 1850,
+  "people": [
+   "I262557480178",
+   "I262557103916"
+  ],
+  "prim": [],
+  "w": 1568,
+  "h": 265,
+  "url": "https://griffiths.librariesireland.ie/page/147023?record=716931",
+  "via": "Griffith's Valuation (printed page image, Libraries Ireland)"
  },
  {
   "id": "ev-kickham-ahern-marriage-1910",

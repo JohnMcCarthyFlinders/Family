@@ -209,7 +209,7 @@ E += [
   ANC + "6043067", 1839, JM + " (Catholic parish register, NLI microfilm, via Ancestry)"),
 ]
 
-GVL = "Griffith's Valuation, printed 1853 (page image, Libraries Ireland)"
+GVL = "Griffith's Valuation (printed page image, Libraries Ireland)"
 E += [
  ("/home/claude/griffith_ballycarnane.png", "oneill-griffith-ballycarnane-1853", ["IONEILLEDMUND", "IONEILLPHILIP"],
   "Edward [Edmund] O'Neill: Griffith's Valuation, Ballycarnane, Killeagh, 1853",
@@ -226,6 +226,13 @@ E += [
   "Philip O'Neill: civil death register, Ballycarnane, 14 Aug 1911",
   "Entry 218, Youghal district. Widower, 72, farmer; morbus cordis and cardiac failure, one month, certified; informant John O'Neill, son, present at death, Ballycarnane. Registered 26 Aug 1911. 'Widower' shows that his wife Ellen had died before him.",
   "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Philip&lastname=O%27Neill&location=Youghal&yearStart=1911&yearEnd=1911&event-death=1", 1911, JM + " (civil register, irishgenealogy.ie)"),
+]
+
+E += [
+ ("/home/claude/griffith_gortrush.png", "lyndon-griffith-gortrush-1850", ["I262557480178", "I262557103916"],
+  "John Linden and his neighbours: Griffith's Valuation, Gortrush, Fiddown, 1850",
+  "Four Linden holdings, all leased from the Earl of Bessborough: William 31a 2r 38p (£31 10s), Charles 28a 2r 33p (£29), John 24a 3r 28p (£27 5s) and George 26a 2r 31p (£25 15s), each with a house and offices. Mary Norwood held the next farm.",
+  "https://griffiths.librariesireland.ie/page/147023?record=716931", 1850, GVL),
 ]
 
 

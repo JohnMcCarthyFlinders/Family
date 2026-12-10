@@ -683,6 +683,21 @@ def apply(d):
         note("IONEILLKATE", "Her 1868 Catholic marriage entry at Youghal names her parents as Edmond O'Neil and Mary McCarthy and her residence as Grattan Street (Ancestry index 9271952). Find a Grave lists Kate O'Neill Ahern, died 17 Aug 1891 [the civil register says 1892], at The Hill Cemetery, Ballymacoda, the same burial ground as her father (memorial 282268824).")
         addev("IONEILLKATE", ev("BURI", "Burial", "1892", [1892, 8, 0], "The Hill Cemetery, Ballymacoda, Cork, Ireland"))
 
+    # ---- The Lyndons of Gortrush, Fiddown (Griffith's, civil and census records, FamilySearch; 10 Dec 2026) ----
+    if "I262557480178" in d["people"] and "ILYNDONMARY1845" not in d["people"]:
+        addev("I262557480178", ev("RESI", "Residence", "1850", [1850, 0, 0], "Gortrush, Fiddown, Kilkenny, Ireland"))
+        addev("I262557480178", {"type": "OCCU", "label": "Occupation", "value": "Farmer", "date": "1850", "sort": [1850, 0, 0], "place": "Gortrush, Fiddown, Kilkenny, Ireland"})
+        addev("I262557480178", ev("BIRT", "Birth", "abt 1814", [1814, 0, 0], "Co Kilkenny, Ireland"))
+        addev("I262557480178", ev("DEAT", "Death", "1878", [1878, 4, 0], "Carrick-on-Suir district, Ireland"))
+        note("I262557480178", "Griffith's Valuation (Fiddown, printed 1850): John Linden held house, offices and land at Gortrush, 24a 3r 28p, from the Earl of Bessborough (land £22 10s, buildings £4 15s, total £27 5s), one of four Linden holdings there (William, Charles, John, George). Named as father, a farmer of Gortrush, at the marriages of his daughters Margaret (1860) and Mary (1868) in Fiddown Church. Probable death: John Lynden, Carrick-on-Suir district, April-June quarter 1878, aged 64 (civil index, irishgenealogy.ie cide-6757992); the register entry has not been read.")
+        addp("ILYNDONMARY1845", "Mary", "Lyndon", "F", [ev("BIRT", "Birth", "abt 1845", [1845, 0, 0], "Fiddown, Kilkenny, Ireland"),
+            ev("RESI", "Residence", "1911", [1911, 4, 2], "Ballytobin, Kilkenny, Ireland")])
+        addp("IPROCTORWILLIAM", "William", "Proctor", "M", [ev("BIRT", "Birth", "abt 1839", [1839, 0, 0], None)])
+        addfam("FPROCTOR1868", "IPROCTORWILLIAM", "ILYNDONMARY1845", "19 Feb 1868", [1868, 2, 19], "Fiddown, Kilkenny, Ireland", [])
+        d["families"]["F74"]["chil"].append("ILYNDONMARY1845"); d["people"]["ILYNDONMARY1845"]["famc"].append("F74")
+        note("ILYNDONMARY1845", "Married William Proctor, 29, son of John Proctor, in Fiddown Church on 19 Feb 1868; she was 23, daughter of John Lynden (civil marriage, Carrick-on-Suir district; FamilySearch transcription QGV8-RBJK). Their children, from civil births and the FamilySearch shared tree: John (1868), Robert (1870), Sarah Agnes (1873), Simon (1873), Richard (1875), Frances (1877) and Margaret (1880). Robert and Sarah later married in Ontario. She was living at Ballytobin, Co. Kilkenny, in 1911 (FamilySearch tree GC3W-QYT).")
+        addev("I262557103916", ev("RESI", "Residence", "1860", [1860, 3, 29], "Gortrush, Fiddown, Kilkenny, Ireland"))
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
