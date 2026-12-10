@@ -103,10 +103,17 @@ Thomas Kickham of Kilvemnon, near Mullinahone, is the earliest Kickham now shown
 
 John Kickham of St Johnstown and John Kirkham of Mortlestown were both in the circle of the Jacobs, a Cromwellian-settler family of the Fethard district. They were very probably the same man, which would show the Kirkham and Kickham spellings used for one person within three years. That fits the tradition of a Kirkham settler in Middlethird, though it does not name him or connect John to the Mullinahone Kickhams.
 
+**Hearth money rolls, 1665–67.** These lists of householders, transcribed by Laffan in 1911, have **no Kirkham or Kickham** in any spelling. The search covered the whole county, including St Johnstown, Cooleagh and Mortlestown, Fethard, Cashel and Kilvemnon. (John McCarthy supplied the book; it was searched by OCR, with near-misses checked by eye.) So the settler, if he existed, was not a householder there in the 1660s: he may have been a soldier in a garrison, someone else's lodger, or a later arrival. The rolls do show who held these places at the time:
+- Matthew Jacob held **Knockkelly** (4 hearths), and a Thomas Headin lived there. Knockelly Castle was later the home of James Kickham, who died in 1823, and an Edmund Headen witnessed with John Kickham in 1717.
+- A Sergeant Jacob appears in Templetuohy parish.
+- The St Johns held Mortlestown.
+
+This points to a Kickham family growing up in the Jacobs' circle between the 1660s and 1717, not to a named settler.
+
 The tree used to carry the line back to the Kirkhams of Poulton-le-Fylde, Lancashire, through a 'Charles Kirkham Kickham' born 1694. That pedigree has been rejected. Kirkham is a common Lancashire name, and nothing connects that particular family to the settler, so those people are no longer shown here.
 """, [],
  ["Unproven generation: from other members' trees; no record names Thomas and Mary Elliot as the parents of Laurence or Thomas.",
-  "To identify the settler: search Laffan's Hearth Money Records (1665-67) for Kirkham or Kickham in Middlethird and Slievardagh; Cashel corporation records for the 1672 town clerk; the full memorial images for 1717 (vol. 26, p. 298, no. 15523; image 499 of the memorial book) and 1720 (vol. 101, p. 120, no. 70143; image 66), which may give more than the index abstracts; and the Jacob family's deeds, where John Kickham may appear again.",
+  "To identify the settler: Laffan's Hearth Money Records (1665-67) have been searched, with no Kirkham or Kickham found. Next: the Jacob family's deeds and wills (Knockelly, St Johnstown, Mobarnane); Cashel corporation records for the 1672 town clerk; the full memorial images for 1717 (vol. 26, p. 298, no. 15523; image 499 of the memorial book) and 1720 (vol. 101, p. 120, no. 70143; image 66), which may give more than the index abstracts; and the Jacob family's deeds, where John Kickham may appear again.",
   "A Lancashire link would need the settler named in an Irish record and then found in a Lancashire parish register; family tradition alone cannot choose among the many Lancashire Kirkham families."],
  [HUMI, RODI, HMR, HUM])
 
