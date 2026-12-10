@@ -810,6 +810,31 @@ def apply(d):
                 d["families"][fam]["events"].append(ev("MARR", "Marriage licence (probable): 'Eleanor James and John Lynden', Diocese of Ossory", "1834", [1834], None))
             note("ILYNDONELLEN", "Probably born Eleanor James: the Diocese of Ossory marriage licence index lists 'Eleanor James and John Lynden' in 1834. Probable, not proven: the bond itself, which would give her residence, was destroyed in 1922.")
 
+    # ---- Lyndons of Gurtrush: 1811 marriage articles (memorial 439963) and Catherine's 1846 marriage ----
+    if "I262557480178" in d["people"] and "ILYNDONRICHARD1811" not in d["people"]:
+        addp("ILYNDONTHOMAS1811", "Thomas", "Lyndon", "M", [
+            ev("RESI", "Farmer of Gurtrush; with Richard Lyndon senior, made over the family's Bessborough lease of the farm to his son Richard (marriage articles, 15 May 1811)", "15 May 1811", [1811, 5, 15], "Gortrush, Fiddown, Kilkenny, Ireland")])
+        addp("ILYNDONRICHARD1811", "Richard", "Lyndon", "M", [
+            ev("BIRT", "Birth", "abt 1785", [1785, 0, 0], None),
+            ev("OCCU", "Cabinet maker, of the City of Waterford (marriage articles, 15 May 1811)", "15 May 1811", [1811, 5, 15], "Waterford City, Waterford, Ireland"),
+            ev("RESI", "Cabinet maker, of Gurtrush (his daughter Catherine's marriage)", "14 Feb 1846", [1846, 2, 14], "Gortrush, Fiddown, Kilkenny, Ireland")])
+        addp("ITAYLORSARAH1811", "Sarah", "Taylor", "F", [
+            ev("RESI", "Of Silverspring, Co. Kilkenny, sister of John Taylor, farmer (marriage articles, 15 May 1811)", "15 May 1811", [1811, 5, 15], None)])
+        addp("ILYNDONCATHERINE1820", "Catherine", "Lynden", "F", [
+            ev("BIRT", "Birth", "abt 1820", [1820, 0, 0], None)])
+        addp("INORWOODWILLIAM1820", "William", "Norwood", "M", [
+            ev("BIRT", "Birth", "abt 1820", [1820, 0, 0], None),
+            ev("OCCU", "Farmer, of Gurtrush; son of John Norwood, farmer", "14 Feb 1846", [1846, 2, 14], "Gortrush, Fiddown, Kilkenny, Ireland")])
+        addfam("FLYNDONTHOMAS1811", "ILYNDONTHOMAS1811", None, None, None, None, ["ILYNDONRICHARD1811"])
+        addfam("FLYNDON1811", "ILYNDONRICHARD1811", "ITAYLORSARAH1811", "1811", [1811, 5, 0], None, ["ILYNDONCATHERINE1820", "I262557480178"])
+        d["families"]["FLYNDON1811"]["events"][0]["label"] = "Marriage articles, 15 May 1811 (marriage shortly after intended); her portion £91"
+        addfam("FNORWOOD1846", "INORWOODWILLIAM1820", "ILYNDONCATHERINE1820", "14 Feb 1846", [1846, 2, 14], "Fiddown, Kilkenny, Ireland", [])
+        note("ILYNDONTHOMAS1811", "Thomas Lyndon and Richard Lyndon senior, farmers of Gurtrush, made marriage articles on 15 May 1811 for Thomas's son Richard, cabinet maker of Waterford, and Sarah Taylor of Silverspring. They assigned to Richard their interest in about 20 acres of Gurtrush, which they held by lease from the Earl of Bessborough, with their houses, furniture, stock and farming tools (Registry of Deeds, vol. 636, p. 535, memorial 439963). How Richard senior was related to Thomas, father or brother, is not stated.")
+        note("ILYNDONRICHARD1811", "Cabinet maker. In 1811 he was 'of the City of Waterford, Cabinet maker, son of the said Thomas Lyndon' when his father and Richard Lyndon senior made the Gurtrush farm over to him on his intended marriage to Sarah Taylor (memorial 439963). In 1846 his daughter Catherine of Gurtrush married William Norwood; the register gives her father as Richard Lynden, cabinet maker.")
+        note("ITAYLORSARAH1811", "Sister of John Taylor of Silverspring, Co. Kilkenny, farmer; her marriage portion was £91. The index abstract of the 1811 articles reads her name as 'Aphra', but the register reads 'a Sarah Taylor spinster' (read by Claude from John McCarthy's image). Probable mother of Catherine and of John Lyndon of Gortrush: the marriage itself has not been found.")
+        note("ILYNDONCATHERINE1820", "Married William Norwood, 26, bachelor, farmer of Gurtrush, son of John Norwood, farmer, by licence in Fiddown Church on 14 Feb 1846. She was 26, of Gurtrush, daughter of Richard Lynden, cabinet maker. Witnesses John Norwood and George Lynden (register read by Claude from John McCarthy's download).")
+        note("I262557480178", "Probable parents: Richard Lyndon, cabinet maker, and Sarah Taylor, who made marriage articles in 1811 when Richard's father Thomas handed over the Gurtrush farm. Not proven: no record names John's parents. For: he was born about 1814 at or near Gurtrush and farmed there; Richard's daughter Catherine (born about 1820) lived at Gurtrush; the four Linden holdings of 1850 (William, Charles, John, George) look like a farm divided among brothers, and George witnessed Catherine's wedding; John named a daughter Sarah.")
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]

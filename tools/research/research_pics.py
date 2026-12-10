@@ -66,6 +66,7 @@ CAP = {
  "A43.6": "Roscrea Castle in 1834",
  "A44.4": "The West Gate, Clonmel",
  "D1.0": "Pigs driven to market along Friar Street, Youghal, about 1900",
+ "D2.0": "Tybroughney (Tibberaghny) Castle, a 15th-century tower house near Piltown. A John Lyndon held the townland around it before 1737",
 }
 def P_(k):
     f, lic, a = RAW[k]
@@ -133,7 +134,9 @@ ASSIGN = {
  "IONEILLKATE": ["A21.0", "C12.5"],
  "IAHERNMICHSR": ["A21.0"],
  "IONEILLEDMUND": ["D1.0", "C12.5"],
- "I262557480178": ["C8.1"],                                         # John Lyndon of Gortrush (Bessborough estate)
+ "I262557480178": ["D2.0", "C8.1"],
+ "ILYNDONTHOMAS1811": ["D2.0", "C8.1"],
+ "ILYNDONRICHARD1811": ["C8.1"],                                         # John Lyndon of Gortrush (Bessborough estate)
  "IONEILLPHILIP": ["D1.0"],
  "IONEILLMARYANNE": ["C12.5"],
  "ILOUGHLINEDW": ["A21.0"],                                # Kate O'Neill

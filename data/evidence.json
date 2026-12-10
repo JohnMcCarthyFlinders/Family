@@ -161,6 +161,69 @@
   "via": "Diocese of Ossory marriage licence index (FamilySearch)"
  },
  {
+  "id": "ev-lyndon-articles-1811",
+  "file": "media/evidence/lyndon-articles-1811.jpg",
+  "thumb": "media/evidence/thumb/lyndon-articles-1811.jpg",
+  "title": "Lyndon–Taylor marriage articles, 15 May 1811 (Registry of Deeds memorial 439963)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "'Richd Lyndon Senr and Thos Lyndon of Gurtrush in the County of Kilkenny farmers and Richard Lyndon of the City of Waterford Cabinet maker son of the said Thomas Lyndon' and John Taylor of Silverspring: on the intended marriage of Richard junior and 'Sarah Taylor spinster sister of the said John Taylor' (portion £91), the elder Lyndons made over their interest in about 20 acres of Gurtrush held by lease from the Earl of Bessborough, with their houses, furniture, beds, stock and farming utensils. Vol. 636, p. 535; image supplied by John McCarthy.",
+  "year": 1811,
+  "people": [
+   "ILYNDONTHOMAS1811",
+   "ILYNDONRICHARD1811",
+   "ITAYLORSARAH1811",
+   "I262557480178"
+  ],
+  "prim": [],
+  "w": 1250,
+  "h": 512,
+  "url": "https://irishdeedsindex.net/mem.php?memorial=439963",
+  "via": "Registry of Deeds memorial books (FamilySearch)"
+ },
+ {
+  "id": "ev-lynden-norwood-marriage-1846",
+  "file": "media/evidence/lynden-norwood-marriage-1846.jpg",
+  "thumb": "media/evidence/thumb/lynden-norwood-marriage-1846.jpg",
+  "title": "Marriage of William Norwood and Catherine Lynden, Fiddown Church, 14 Feb 1846",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Both 26, both of Gurtrush; he a farmer, son of John Norwood, farmer; she the daughter of Richard Lynden, cabinet maker. By licence; witnesses John Norwood and George Lynden. Civil register, Carrick-on-Suir district (page 293); PDF downloaded by John McCarthy.",
+  "year": 1846,
+  "people": [
+   "ILYNDONCATHERINE1820",
+   "INORWOODWILLIAM1820",
+   "ILYNDONRICHARD1811"
+  ],
+  "prim": [],
+  "w": 1720,
+  "h": 2371,
+  "url": "https://www.irishgenealogy.ie/view?record_id=cima-3169585",
+  "via": "Civil marriage register, irishgenealogy.ie"
+ },
+ {
+  "id": "ev-lyndon-tibberaghny-1737",
+  "file": "media/evidence/lyndon-tibberaghny-1737.jpg",
+  "thumb": "media/evidence/thumb/lyndon-tibberaghny-1737.jpg",
+  "title": "Tibberaghny (Tybroughney), lately held by Richard Furness and John Lyndon: lease of 11 Oct 1737 (Registry of Deeds memorial 62809)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Brabazon, Lord Viscount Duncannon (later Earl of Bessborough), let to Robert Elliott of Clonmore 'the Town and Lands of Tibrid in as large and ample manner as Richard Furness and John Lyndon lately held the same', 210 acres in the barony of Iverk, the townland of Tybroughney Castle. The earliest Lyndon found on the estate; his link to the Gurtrush family is not proven. Vol. 87, p. 500; image supplied by John McCarthy.",
+  "year": 1737,
+  "people": [
+   "ILYNDONTHOMAS1811",
+   "I262557480178"
+  ],
+  "prim": [],
+  "w": 1237,
+  "h": 788,
+  "url": "https://irishdeedsindex.net/mem.php?memorial=62809",
+  "via": "Registry of Deeds memorial books (FamilySearch)"
+ },
+ {
   "id": "ev-kickham-john-1814-sponsors",
   "file": "media/evidence/kickham-john-1814-sponsors.jpg",
   "thumb": "media/evidence/thumb/kickham-john-1814-sponsors.jpg",

@@ -594,6 +594,16 @@ He was the father of Margaret, who married Ralph Kennington in Fiddown Church on
 
 The family were Church of Ireland. His daughter Sarah married John Henry Williams, a gardener of Knocktopher, in Piltown Church in December 1877, with her sister Anne as a witness; the register names her father as John Lyndon, farmer, of Gortrush. Sarah's brother John, born about 1857, kept the farm: in 1901 and 1911 he was a bachelor farmer at Gortrush with his sister Ann, and in 1901 Sarah (then Mrs Williams), a sister recorded as Annie Keeffe and a nephew, Joseph Doherty, were also in the house. A separate, Roman Catholic Lyndon family, headed by William Lyndon (1819-1903), lived at Gortrush too.
 
+**Probable parents.** John was very probably a son of **Richard Lyndon, cabinet maker**, and **Sarah Taylor**:
+- **1811.** Richard's father **Thomas Lyndon** and **Richard Lyndon senior**, farmers of Gurtrush, made marriage articles for Richard, then a cabinet maker in Waterford, and Sarah Taylor of Silverspring. On the marriage they made over their interest in about 20 acres of Gurtrush, held by lease from the Earl of Bessborough, together with the houses, stock and farming tools.
+- **1846.** Richard's daughter **Catherine**, of Gurtrush, married William Norwood. Her father was entered as "Richard Lynden, cabinet maker", and **George Lynden** was a witness.
+- **1850.** Griffith's Valuation shows four Linden farms at Gortrush, held by William, Charles, John and George. They look like the shares of one family's farm.
+- **John's own family.** John was born about 1814 and farmed there, and he named a daughter Sarah.
+
+No record names his parents outright, so this is probable, not proven.
+
+**Tybroughney.** The earliest Lyndon found on the estate was a **John Lyndon** who, with Richard Furness, held the whole townland of **Tibberaghny (Tybroughney)**, 210 acres in Iverk, before Lord Duncannon re-let it in October 1737. The townland is the one around Tybroughney Castle, about 5 km west of Gortrush. He is probably an earlier member of the same family, but nothing yet links him to Thomas and Richard.
+
 **Marriage, probably 1834.** The surviving index of marriage licence bonds for the Diocese of Ossory, which includes Fiddown, lists **John Lynden and Eleanor James, 1834**. Ellen is a common form of Eleanor, and his wife in 1878 was Ellen, so this is very probably his marriage. That would make Ellen's maiden name James. The bonds themselves were burnt in 1922; only the index survives, and it gives no place. Another John Lyndon took out a licence to marry Sarah Daniel in 1838. Since Ellen was John's widow, that is probably a different John, though the Daniels of Raheenarran were neighbours of the Kenningtons.
 
 **The Lyndons of Gortrush before him.** The family were long-standing tenants of the Ponsonbys (Viscounts Duncannon, later Earls of Bessborough):
@@ -611,7 +621,7 @@ The Ossory licence index also lists these Lyndon marriages:
 None of these records names John's parents. A John Lyndon who married in 1807 would fit as his father, since John was born about 1814 and carried the same name. That is only a possibility.
 """, [GV_GORTRUSH, GV_GORTRUSH_P, M1860ML, M1868ML, D1878JL, C1901JL, C1911JL, M1846CL, M1847EL, C1901WL], [
   "His wife was Ellen (from his death register, 1878). Probably Eleanor James: Ossory marriage licence index, 'Eleanor James and John Lynden, 1834' (FamilySearch, Diocese of Ossory Marriage License Indexes 1691-1845, image 373). Probable, not proven: the bond, which would give residence, is lost. AncestryDNA ThruLines also suggests an 'Ellen' as the mother of Margaret's line. Ruled out: the Mary Lyndon who died at Piltown in 1876, aged 60, a farmer's wife (register read by John McCarthy).",
-  "His parents are not known. Candidates: Thomas Lyndon or Richard Lyndon senior, farmers of Gurtrush in 1811 (Registry of Deeds memorial 439963); or the John Lyndon who married Mary Cosgrave by Ossory licence in 1807. Next: the 1811 memorial image (vol. 636, p. 535) and the earlier Bessborough lease it recites; Ossory wills index; Bessborough estate rentals. The older Lindens of Gortrush also included Robert, whose daughter Ellen (29) married William Norwood in Fiddown Church in 1847 with John and Charles Lynden as witnesses, and Richard, whose daughter Catherine married another William Norwood there in 1846. John was probably a son of one of them; Ancestry suggests Richard.",
+  "Parents probable, not proven: Richard Lyndon, cabinet maker, and Sarah Taylor (marriage articles 1811, memorial 439963; Catherine's marriage 1846). Proof would be a baptism (Fiddown registers before 1877 are lost) or a deed or will naming John as Richard's son. Check Ossory wills index and post-1858 will calendars for Richard Lyndon/Lynden of Gurtrush, and the tithe book for Gortrush. Another, weaker candidate: the John Lyndon who married Mary Cosgrave by Ossory licence in 1807. Next: the 1811 memorial image (vol. 636, p. 535) and the earlier Bessborough lease it recites; Ossory wills index; Bessborough estate rentals. The older Lindens of Gortrush also included Robert, whose daughter Ellen (29) married William Norwood in Fiddown Church in 1847 with John and Charles Lynden as witnesses, and Richard, whose daughter Catherine married another William Norwood there in 1846. John was probably a son of one of them; Ancestry suggests Richard.",
   "Another probable child: Eliza (Mrs Joseph Doherty, whose son Joseph was John junior's nephew; her children went to Ontario and the United States). 'Annie Keeffe' in 1901 may be Ann under a wrong surname.",
   "Probably a cousin, not a daughter: Sarah Anne Lyndon, born at Gortrush about 1848, single, Church of Ireland, living on dividends, a visitor in 1901 at 36 Newtown Road Lower, Waterford, in the house of Francis C. Cobbe, a brewery accountant, whose wife Elizabeth Mary was born at Piltown. John already had a daughter Sarah (Mrs Williams), so Sarah Anne probably belonged to one of the other Linden households at Gortrush.",
   "Ellen's death is not in the Carrick-on-Suir index between 1878 and 1901. Possible but unproven: Ellen Lynde, who died in the District Lunatic Asylum, Waterford, on 21 Sep 1879, aged 61 (born about 1818), sixteen months after John. The register (page 544, entries 156 and 162, read by John McCarthy) calls her a spinster, but both informants were officials and condition is often wrong in asylum entries. Against it: Fiddown is in Co. Kilkenny, whose district asylum was in Kilkenny city. The Waterford asylum's admission register (residence, marital status, next of kin) would settle it; ask Waterford City and County Archives. No Ellen Lyndon is in the petty sessions index for 1878-79.",
@@ -643,3 +653,26 @@ addk("ILYNDONSARAH", """
 Sarah Lyndon, a daughter of John Lyndon of Gortrush and a younger sister of Margaret Kennington, married John Henry Williams, a gardener from Knocktopher, in Piltown Church on 19 December 1877. Her sister Anne was a witness. In 1901 she was 48, married, and back at Gortrush in her brother John's house.
 """, [M1877SL, C1901JL], ["Her husband's later life, and whether they had children, is not yet traced."], [])
 R["I262557480178"]["records"] = R["I262557480178"]["records"] + [M1877SL]
+
+addk("ILYNDONTHOMAS1811", """
+Thomas Lyndon was a farmer at Gurtrush (Gortrush), Fiddown, on the Earl of Bessborough's estate. On 15 May 1811 he and Richard Lyndon senior, also a farmer of Gurtrush, made marriage articles for Thomas's son **Richard**, a cabinet maker in Waterford, who was about to marry Sarah Taylor of Silverspring. On the marriage they made over to Richard their right in the farm of about 20 acres, held by lease from the Earl of Bessborough, "with their houses, household furniture, beds and bedding, stock, farming utensils".
+
+The deed does not say how Richard senior was related to Thomas. He may have been his father or his brother.
+
+The Lyndons had been tenants of the Ponsonbys, Viscounts Duncannon and later Earls of Bessborough, for a long time. In 1737 Lord Duncannon re-let the townland of Tibberaghny (Tybroughney), the land around Tybroughney Castle, "as Richard Furness and John Lyndon lately held the same". That John Lyndon is probably an ancestor or kinsman of Thomas, though no record yet joins them.
+""", [], ["Thomas's own parents, wife and dates are unknown. A 'John Lyndon and Alice Clifford' took out an Ossory marriage licence in 1765; they could be Thomas's parents (unproven)."], [])
+
+addk("ILYNDONRICHARD1811", """
+Richard Lyndon (Lynden) was a cabinet maker, the son of Thomas Lyndon, farmer of Gurtrush. In May 1811 he was living in the City of Waterford when his father and Richard Lyndon senior made the Gurtrush farm over to him on his intended marriage to Sarah Taylor of Silverspring, Co. Kilkenny, whose portion was £91.
+
+He went back to Gurtrush. In 1846 his daughter Catherine, of Gurtrush, married William Norwood in Fiddown Church, and the register calls him "Richard Lynden, cabinet maker". He was very probably the father of John Lyndon of Gortrush (born about 1814) and of the other Lindens who shared Gortrush in 1850: William, Charles and George.
+""", [], ["When he died is unknown; he is not in Griffith's Valuation of 1850, so he had probably died or handed the farm on by then.",
+  "Children other than Catherine are inferred, not proven."], [])
+
+addk("ITAYLORSARAH1811", """
+Sarah Taylor of Silverspring, Co. Kilkenny, was the sister of John Taylor, a farmer there. Marriage articles of 15 May 1811 settled her marriage to Richard Lyndon, cabinet maker of Waterford, with a portion of £91. The volunteer index reads her name as "Aphra", but the register clearly says "a Sarah Taylor spinster". The clerk writes the capital S as he does in "Spinster" on the same line.
+""", [], ["The marriage itself is not found, and her children are inferred: Catherine (born about 1820), and probably John Lyndon of Gortrush, who named a daughter Sarah."], [])
+
+addk("ILYNDONCATHERINE1820", """
+Catherine Lynden, of Gurtrush, daughter of Richard Lynden, cabinet maker, married William Norwood, a farmer of Gurtrush and son of John Norwood, in Fiddown Church on 14 February 1846. The marriage was by licence, and both were 26. The witnesses were John Norwood and George Lynden, probably her brother. The Norwoods had held part of Gurtrush since at least the 1780s.
+""", [], ["Her children and later life are not yet traced."], [])
