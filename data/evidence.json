@@ -224,6 +224,45 @@
   "via": "Registry of Deeds memorial books (FamilySearch)"
  },
  {
+  "id": "ev-census-1659-iverk",
+  "file": "media/evidence/census-1659-iverk.jpg",
+  "thumb": "media/evidence/thumb/census-1659-iverk.jpg",
+  "title": "1659 'census', barony of Iverk, Co. Kilkenny (Pender ed., p. 419)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Tibraghny (Tybroughney): 37 people, 0 English, 37 Irish, no titulado. Killmodaly (Kildalton, later Bessborough): Coll John Ponsonby Esq. Fiddowne: Robert Frispe gent. No Lyndon in the county, so the family came between 1659 and the 1730s.",
+  "year": 1659,
+  "people": [
+   "ILYNDONTHOMAS1811",
+   "I262557480178"
+  ],
+  "prim": [],
+  "w": 902,
+  "h": 909,
+  "url": "https://www.irishmanuscripts.ie/digital/censusofireland1659/Census%20Of%20Ireland%201659.pdf",
+  "via": "Pender, A Census of Ireland c.1659 (Irish Manuscripts Commission)"
+ },
+ {
+  "id": "ev-census-1659-kickham-dublin",
+  "file": "media/evidence/census-1659-kickham-dublin.jpg",
+  "thumb": "media/evidence/thumb/census-1659-kickham-dublin.jpg",
+  "title": "Thomas Kickham, gent., Skinner Row, Dublin, 1659 'census' (Pender ed., p. 363)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Among the tituladoes of Skinner Row, St Nicholas's parish within the walls: '... Thomas Kickham, John Pitts, Nicholas Wilcox ... gentlemen'. The earliest Kickham found; not yet linked to the Tipperary family.",
+  "year": 1659,
+  "people": [
+   "I262557482003"
+  ],
+  "prim": [],
+  "w": 1034,
+  "h": 386,
+  "url": "https://www.irishmanuscripts.ie/digital/censusofireland1659/Census%20Of%20Ireland%201659.pdf",
+  "via": "Pender, A Census of Ireland c.1659 (Irish Manuscripts Commission)"
+ },
+ {
   "id": "ev-kickham-john-1814-sponsors",
   "file": "media/evidence/kickham-john-1814-sponsors.jpg",
   "thumb": "media/evidence/thumb/kickham-john-1814-sponsors.jpg",
