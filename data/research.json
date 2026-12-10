@@ -111,14 +111,14 @@
     "url": "https://www.irishgenealogy.ie/view/?record_id=cide-1649777"
    },
    {
-    "label": "Baptism: Catharina Byrne, 12 Feb 1845, Glanworth and Ballindangan, of Gortnahown; father 'Ed', mother Bridget Callaghan (Ancestry index)",
+    "label": "Baptism: Catharine, 12 Feb 1845, Glanworth and Ballindangan, of Gortnahowne; father 'Ed.' Byrne, mother Bridget Callaghan; sponsors probably Thomas Ryan and Kate Rice (register read by John McCarthy)",
     "url": "https://www.ancestry.com.au/search/collections/61039/records/6126788"
    }
   ],
   "checks": [
    "The day of the marriage is given as 18, 23 and 28 February 1870 in different sources; the register image on irishgenealogy.ie would settle it.",
    "The 1911 return lists the mother-in-law as Kate McCarthy, 64, born in Co. Cork. Thomas McCarthy's own mother was born in Co. Limerick (1901 census), so this is Kate Fitzgerald née Byrne entered under the household's surname. Resolved.",
-   "Her baptism is matched by name, parents and age only: the 1845 entry gives the father as 'Ed' rather than Eugene. Her mother, Bridget Callaghan, is named in her sister Bridget's 1850 baptism."
+   "Her baptism is matched by mother's name, place and age: the 1845 register itself gives the father as 'Ed.' Byrne (read by John McCarthy), an abbreviation not usual for Eugene. Mother Bridget Callaghan and the townland Gortnahowne fit Eugene's family, and no other Byrne–Callaghan couple appears in the parish, so it is kept as probable."
   ]
  },
  "I262552054140": {
@@ -2228,14 +2228,22 @@
   "refs": []
  },
  "IONEILLEDMUND": {
-  "bio": "Edmund O'Neill is named as the father of Kate O'Neill in her marriage to Michael Ahern at Youghal in January 1868. His occupation in the register is hard to read (possibly labourer).",
+  "bio": "\nEdmund O'Neill is named as the father of Kate O'Neill when she married Michael Ahern at Youghal in January 1868.\n\nHe was very probably the Edmond O'Neill, farmer, who died at Ballycrenane, in the parish of Ballymacoda about eight miles west of Youghal, on 7 August 1889, aged 80, after four weeks' illness with apoplexy (a stroke). He was still married, so his wife outlived him. His son Philip O'Neill of Mount Belle, who was with him when he died, registered the death.\n\nA Catholic baptism records a son Philip born to Edmund Neile and Mary McCarthy, with Philip Neile and Margaret McCarthy as sponsors; the clerk first wrote the names the wrong way round and corrected them. That makes Mary McCarthy very probably his wife, and Kate's mother.\n",
   "records": [
    {
     "label": "Youghal Catholic chapel marriage register, 1868, p. 1141 no. 50 (register image read by John McCarthy; civil index cima-2985035)",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2985035"
+   },
+   {
+    "label": "Death: Edmond O'Neill, 7 Aug 1889, Ballycrenane; married, 80, farmer; informant Philip O'Neill, son (register read by John McCarthy; irishgenealogy.ie, Youghal district)",
+    "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Edmond&lastname=O%27Neill&location=Youghal&yearStart=1889&yearEnd=1889&event-death=1"
    }
   ],
-  "checks": [],
+  "checks": [
+   "The link between Kate's father and the Ballycrenane farmer rests on the name, the district and Ancestry hints, not on a record naming both. Kate's own baptism (about 1846, probably in the Ballymacoda or Youghal Catholic registers) would settle it.",
+   "In the 1868 marriage register his occupation was read as possibly 'labourer'; in 1889 he was a farmer.",
+   "The parish and date of Philip's baptism are not yet recorded here."
+  ],
   "refs": []
  },
  "ILOUGHLINEDW": {
@@ -2320,7 +2328,8 @@
   ],
   "checks": [
    "His own parents are unknown. The tree names his birthplace as Knockainey ('Knockany and Patrickswell') without a source.",
-   "The senior Maurice Fitzgerald of 1852 is not yet identified. The Maurice Fitzgerald who died in the Kilmallock district in 1872 aged 80 is ruled out: he was a labourer at Killacolla, Rockhill, not a farmer at Mortlestown. The senior Maurice may have died before civil registration began in 1864."
+   "The senior Maurice Fitzgerald of 1852 is not yet identified. The Maurice Fitzgerald who died in the Kilmallock district in 1872 aged 80 is ruled out: he was a labourer at Killacolla, Rockhill, not a farmer at Mortlestown. The senior Maurice may have died before civil registration began in 1864.",
+   "Ancestry suggests an 'Ellen Drake' (born about 1792, died 1872 at Clonakilty, wife of a Thomas Fitzgerald) as his mother, from one member's tree. It does not fit: Clonakilty is in west Cork, and the 1852 valuation points to a father named Maurice. Rejected unless new evidence appears."
   ],
   "refs": []
  },
@@ -2364,7 +2373,7 @@
   "refs": []
  },
  "I262553311260": {
-  "bio": "Eugene Byrne was born about 1806 and farmed at Graigue, just outside Kilworth, Co. Cork. The tithe applotment of 1828 lists him with 123 acres, the second largest holding in the townland (tithe acres were usually the larger Irish acre).\n\nGriffith's Valuation (1852) shows him holding a house, offices and 43 acres at Graigue from Messrs Aylmer and Twiste, valued at £54 5s, with good land valued at more than £1 an acre. Five cottages on his holding were let to David Finn, Margaret McNamara, James Hanlon, John Gearan and Daniel Fenton, probably labourers who worked his farm.\n\nEugene's wife was Bridget Callaghan. Their children were baptised in the neighbouring Catholic parish of Glanworth and Ballindangan: John (1838), Alice (1839), David (1841), Catherine (1845), Margaret (1849) and Bridget (1850). In 1845 the family was living at Gortnahown, a townland in Glanworth parish, a few miles west of Kilworth; by 1852 they were farming at Graigue.\n\nHis daughter Kate married Maurice Fitzgerald of Mortlestown in 1870, and his daughter Bridget, who never married, later lived with Kate at Mortlestown. Eugene died at Kilworth on 25 August 1879, aged 73, after three months' illness with an ulcerated stomach. He was still married, so his wife outlived him. The death was registered by John Byrne, who was with him when he died, his eldest son, baptised in 1838.",
+  "bio": "Eugene Byrne was born about 1806 and farmed at Graigue, just outside Kilworth, Co. Cork. The tithe applotment of 1828 lists him with 123 acres, the second largest holding in the townland (tithe acres were usually the larger Irish acre).\n\nGriffith's Valuation (1852) shows him holding a house, offices and 43 acres at Graigue from Messrs Aylmer and Twiste, valued at £54 5s, with good land valued at more than £1 an acre. Five cottages on his holding were let to David Finn, Margaret McNamara, James Hanlon, John Gearan and Daniel Fenton, probably labourers who worked his farm.\n\nEugene's wife was Bridget Callaghan. His daughter Hannah, probably the eldest, married Timothy Barry, a farmer at Ballylegan near Kilworth; their son David, born there on 23 August 1866, became a physician and surgeon. The younger children were baptised in the neighbouring Catholic parish of Glanworth and Ballindangan: John (1838), Alice (1839), David (1841), Catherine (1845), Margaret (1849) and Bridget (1850). In 1845 the family was living at Gortnahown, a townland in Glanworth parish, a few miles west of Kilworth; by 1852 they were farming at Graigue.\n\nHis daughter Kate married Maurice Fitzgerald of Mortlestown in 1870, and his daughter Bridget, who never married, later lived with Kate at Mortlestown. Eugene died at Kilworth on 25 August 1879, aged 73, after three months' illness with an ulcerated stomach. He was still married, so his wife outlived him. The death was registered by John Byrne, who was with him when he died, his eldest son, baptised in 1838.",
   "records": [
    {
     "label": "Griffith's Valuation, Graigue, parish of Kilworth, 1852: Eugene Byrne (Libraries Ireland)",
@@ -2391,7 +2400,7 @@
     "url": "https://www.ancestry.com.au/search/collections/61039/records/6125771"
    },
    {
-    "label": "Baptism: Catharina Byrne, 12 Feb 1845, Glanworth and Ballindangan, of Gortnahown; father 'Ed', mother Bridget Callaghan (Ancestry index)",
+    "label": "Baptism: Catharine, 12 Feb 1845, Glanworth and Ballindangan, of Gortnahowne; father 'Ed.' Byrne, mother Bridget Callaghan; sponsors probably Thomas Ryan and Kate Rice (register read by John McCarthy)",
     "url": "https://www.ancestry.com.au/search/collections/61039/records/6126788"
    },
    {
@@ -2481,6 +2490,33 @@
   "checks": [
    "The 'Thomas P.' who registered Bridget Byrne's death could in principle be another McCarthy grandson of Kate, but Tom is the only Thomas in the family; the middle initial (P) is not yet confirmed for him.",
    "His emigration, his marriage to Christine, and his US records (passenger list, naturalisation, 1940 and 1950 censuses) are not yet researched."
+  ],
+  "refs": []
+ },
+ "I262553311262": {
+  "bio": "Hannah Byrne was a daughter of Eugene Byrne, a farmer of Graigue, Kilworth, Co. Cork, and a sister of Kate Byrne (Mrs Maurice Fitzgerald of Mortlestown). She married Timothy Barry, a farmer at Ballylegan, near Kilworth. Their son David was born at Ballylegan on 23 August 1866, his birth registered by his father a week later, with the mother entered as \"Hanna Barry, formerly Byrne\".\n\nDavid became a doctor: in 1911 he was a 45-year-old physician and surgeon, unmarried, living at Killally East, Kilworth, with his aunt Bridget Byrne keeping house for him.",
+  "records": [
+   {
+    "label": "1911 census return, Killally East, Kilworth, house 3 (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai001933369"
+   }
+  ],
+  "checks": [
+   "Her baptism is not among the Glanworth entries for Eugene and Bridget Byrne (1838-50), so she may have been born before 1838, or baptised in Kilworth; her mother is therefore not confirmed as Bridget Callaghan.",
+   "The Barry-Byrne marriage (probably early 1860s, Kilworth or Fermoy) and the rest of the Barry children are not yet traced."
+  ],
+  "refs": []
+ },
+ "IBARRYDAVID1866": {
+  "bio": "David Barry was born on 23 August 1866 at Ballylegan, near Kilworth, Co. Cork, the son of Timothy Barry, a farmer, and Hannah Byrne. His mother's sister Kate was the great-great-grandmother of John McCarthy, so David was a first cousin of Norah Fitzgerald.\n\nHe qualified in medicine through the Royal College of Physicians and Surgeons. In 1911 he was 45, single, and practising from Killally East, Kilworth, where his aunt Bridget Byrne, then 61, kept house for him.",
+  "records": [
+   {
+    "label": "1911 census return, Killally East, Kilworth, house 3 (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai001933369"
+   }
+  ],
+  "checks": [
+   "His medical career (qualification year, appointments, death) is not yet researched; the Medical Directory and Irish newspapers would give it."
   ],
   "refs": []
  }

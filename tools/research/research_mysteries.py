@@ -454,3 +454,46 @@ R[BB]["checks"] = [
   "Dr David Barry of Killally East (born about 1866) is not yet placed: his mother was one of Bridget's sisters, probably Alice (1839) or Margaret (1849). A Barry–Byrne marriage in the Fermoy or Mitchelstown area in the early 1860s would settle it."]
 R[KB]["bio"] = R[KB]["bio"].replace("of Gortnahown (her age at death, 79, fits 1845), a daughter of Eugene Byrne of Kilworth. She married",
   "of Gortnahown, who later farmed at Graigue, Kilworth (her age at death, 79, fits 1845). She married")
+
+# ---- Registers read by John McCarthy, 10 Dec 2026 (evening) ----
+B1845["label"] = "Baptism: Catharine, 12 Feb 1845, Glanworth and Ballindangan, of Gortnahowne; father 'Ed.' Byrne, mother Bridget Callaghan; sponsors probably Thomas Ryan and Kate Rice (register read by John McCarthy)"
+R[KB]["checks"] = [c for c in R[KB]["checks"] if not c.startswith("Her baptism is matched by name")] + [
+  "Her baptism is matched by mother's name, place and age: the 1845 register itself gives the father as 'Ed.' Byrne (read by John McCarthy), an abbreviation not usual for Eugene. Mother Bridget Callaghan and the townland Gortnahowne fit Eugene's family, and no other Byrne–Callaghan couple appears in the parish, so it is kept as probable."]
+
+R[EB]["bio"] = R[EB]["bio"].replace(
+  "Their children were baptised",
+  "Their eldest known daughter, Hannah, married Timothy Barry, a farmer at Ballylegan near Kilworth; their son David, born there on 23 August 1866, became a physician and surgeon. The younger children were baptised")
+R[EB]["bio"] = R[EB]["bio"].replace("John (1838), Alice (1839)", "John (1838), Alice (1839)")
+
+addk("I262553311262", """
+Hannah Byrne was a daughter of Eugene Byrne, a farmer of Graigue, Kilworth, Co. Cork, and a sister of Kate Byrne (Mrs Maurice Fitzgerald of Mortlestown). She married Timothy Barry, a farmer at Ballylegan, near Kilworth. Their son David was born at Ballylegan on 23 August 1866, his birth registered by his father a week later, with the mother entered as "Hanna Barry, formerly Byrne".
+
+David became a doctor: in 1911 he was a 45-year-old physician and surgeon, unmarried, living at Killally East, Kilworth, with his aunt Bridget Byrne keeping house for him.
+""", [rec("1911 census return, Killally East, Kilworth, house 3 (Form A)", "nai001933369")], [
+  "Her baptism is not among the Glanworth entries for Eugene and Bridget Byrne (1838-50), so she may have been born before 1838, or baptised in Kilworth; her mother is therefore not confirmed as Bridget Callaghan.",
+  "The Barry-Byrne marriage (probably early 1860s, Kilworth or Fermoy) and the rest of the Barry children are not yet traced."], [])
+
+addk("IBARRYDAVID1866", """
+David Barry was born on 23 August 1866 at Ballylegan, near Kilworth, Co. Cork, the son of Timothy Barry, a farmer, and Hannah Byrne. His mother's sister Kate was the great-great-grandmother of John McCarthy, so David was a first cousin of Norah Fitzgerald.
+
+He qualified in medicine through the Royal College of Physicians and Surgeons. In 1911 he was 45, single, and practising from Killally East, Kilworth, where his aunt Bridget Byrne, then 61, kept house for him.
+""", [rec("1911 census return, Killally East, Kilworth, house 3 (Form A)", "nai001933369")], [
+  "His medical career (qualification year, appointments, death) is not yet researched; the Medical Directory and Irish newspapers would give it."], [])
+
+R["IONEILLEDMUND"]["bio"] = """
+Edmund O'Neill is named as the father of Kate O'Neill when she married Michael Ahern at Youghal in January 1868.
+
+He was very probably the Edmond O'Neill, farmer, who died at Ballycrenane, in the parish of Ballymacoda about eight miles west of Youghal, on 7 August 1889, aged 80, after four weeks' illness with apoplexy (a stroke). He was still married, so his wife outlived him. His son Philip O'Neill of Mount Belle, who was with him when he died, registered the death.
+
+A Catholic baptism records a son Philip born to Edmund Neile and Mary McCarthy, with Philip Neile and Margaret McCarthy as sponsors; the clerk first wrote the names the wrong way round and corrected them. That makes Mary McCarthy very probably his wife, and Kate's mother.
+"""
+R["IONEILLEDMUND"]["checks"] = [
+  "The link between Kate's father and the Ballycrenane farmer rests on the name, the district and Ancestry hints, not on a record naming both. Kate's own baptism (about 1846, probably in the Ballymacoda or Youghal Catholic registers) would settle it.",
+  "In the 1868 marriage register his occupation was read as possibly 'labourer'; in 1889 he was a farmer.",
+  "The parish and date of Philip's baptism are not yet recorded here."]
+R["IONEILLEDMUND"]["records"] = R["IONEILLEDMUND"].get("records", []) + [
+  {"label": "Death: Edmond O'Neill, 7 Aug 1889, Ballycrenane; married, 80, farmer; informant Philip O'Neill, son (register read by John McCarthy; irishgenealogy.ie, Youghal district)", "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Edmond&lastname=O%27Neill&location=Youghal&yearStart=1889&yearEnd=1889&event-death=1"}]
+
+R[MF]["checks"] = R[MF]["checks"] + [
+  "Ancestry suggests an 'Ellen Drake' (born about 1792, died 1872 at Clonakilty, wife of a Thomas Fitzgerald) as his mother, from one member's tree. It does not fit: Clonakilty is in west Cork, and the 1852 valuation points to a father named Maurice. Rejected unless new evidence appears."]
+R[EB]["bio"] = R[EB]["bio"].replace("Their eldest known daughter, Hannah, married", "His daughter Hannah, probably the eldest, married")

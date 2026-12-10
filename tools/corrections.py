@@ -634,6 +634,25 @@ def apply(d):
         addev("I262553311260", ev("RESI", "Residence", "1845", [1845, 2, 12], "Gortnahown, Glanworth, Cork, Ireland"))
         note("ICALLAGHANBRIDGET", "Named as the mother in the baptisms of Bridget (1850) and Catharina (1845) Byrne, Glanworth and Ballindangan Catholic registers (Ancestry index).")
 
+    # ---- Registers read by John McCarthy, 10 Dec 2026 (evening): Hannah Byrne Barry, Edmund O'Neill ----
+    if "I262553311262" in d["people"] and "IBARRYTIMOTHY" not in d["people"]:
+        addp("IBARRYTIMOTHY", "Timothy", "Barry", "M", [ev("OCCU", "Occupation", "1866", [1866, 8, 23], "Ballylegan, Kilworth, Cork, Ireland")])
+        addp("IBARRYDAVID1866", "David", "Barry", "M", [
+            ev("BIRT", "Birth", "23 Aug 1866", [1866, 8, 23], "Ballylegan, Kilworth, Cork, Ireland"),
+            ev("OCCU", "Occupation", "2 Apr 1911", [1911, 4, 2], "Killally East, Kilworth, Cork, Ireland")])
+        addfam("FBARRYBYRNE", "IBARRYTIMOTHY", "I262553311262", None, None, None, ["IBARRYDAVID1866"])
+        note("IBARRYDAVID1866", "Civil birth register, Kilworth district, 1866 (read by John McCarthy): David, born 23 Aug 1866 at Ballylegan; father Timothy Barry, farmer, Ballylegan; mother Hanna Barry formerly Byrne. Physician and surgeon, living at Killally East with his aunt Bridget Byrne in 1911.")
+    if "IONEILLEDMUND" in d["people"] and "IONEILLPHILIP" not in d["people"]:
+        addev("IONEILLEDMUND", ev("DEAT", "Death", "7 Aug 1889", [1889, 8, 7], "Ballycrenane, Ballymacoda, Cork, Ireland"))
+        addev("IONEILLEDMUND", ev("BIRT", "Birth", "abt 1809", [1809, 0, 0], "Co Cork, Ireland"))
+        addp("IMCCARTHYMARY_ON", "Mary", "McCarthy", "F", [])
+        f = d["families"]["FONEILLED"]
+        if not f.get("wife"):
+            f["wife"] = "IMCCARTHYMARY_ON"; d["people"]["IMCCARTHYMARY_ON"]["fams"].append("FONEILLED")
+        addp("IONEILLPHILIP", "Philip", "O'Neill", "M", [ev("RESI", "Residence", "1889", [1889, 8, 7], "Mount Belle, Ballymacoda, Cork, Ireland")])
+        f["chil"].append("IONEILLPHILIP"); d["people"]["IONEILLPHILIP"]["famc"].append("FONEILLED")
+        note("IONEILLEDMUND", "Probable identification: Edmond O'Neill, farmer, married, died 7 Aug 1889 at Ballycrenane aged 80 (Youghal district; informant his son Philip O'Neill of Mount Belle, present at death; register read by John McCarthy). Wife Mary McCarthy and son Philip from a Catholic baptism of Philip, son of Edmund Neile and Mary McCarthy (sponsors Philip Neile and Margaret McCarthy).")
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
