@@ -776,7 +776,7 @@ function mediaCard(k){
     <div class="cbody"><a href="${esc(m.file)}" target="_blank" rel="noopener" title="Open full size"><img class="full" src="${esc(m.file)}" alt="${esc(m.title)}"></a>
       ${m.desc?`<p>${esc(m.desc)}</p>`:""}
       <div class="tags">${m.people.filter(p=>P[p]).map(p=>`<button class="tag ${P[p].sex}" data-card="p:${p}" onclick="toggleCard('p','${p}')">${esc(name(P[p]))} <small>${esc(years(P[p]))}</small></button>`).join("")}</div>
-      ${m.url?`<p class="note">Captured from: ${esc(m.via||"")}. <a href="${esc(m.url)}" target="_blank" rel="noopener">Open the record ↗</a></p>`:`<p class="note">From the family's Ancestry gallery.</p>`}
+      ${m.url?`<p class="note">Captured from: ${esc(m.via||"")}. <a href="${esc(m.url)}" target="_blank" rel="noopener">Open the record ↗</a></p>`:m.via?`<p class="note">From the ${esc(m.via)}.</p>`:`<p class="note">From the family's Ancestry gallery.</p>`}
     </div></article>`;
 }
 
@@ -1158,7 +1158,7 @@ Promise.all([DD+"tree.json",DD+"research.json","data/places.json","data/geo.json
     $("#sidePop").onclick = e => { e.stopPropagation(); const b = e.target.closest("button[data-l]"); if (b) { navigator.clipboard?.writeText(b.dataset.l).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy link", 1500); }).catch(() => prompt("Copy this link:", b.dataset.l)); } };
     document.addEventListener("click", () => { const p = $("#sidePop"); if (p) p.hidden = true; });
   }
-  $("#foot").innerHTML = `Compiled by John McCarthy from family papers, archives and record indexes; tree data updated ${esc(D.exported)}. Census returns: National Archives of Ireland. Place photos: Wikimedia Commons (credited). Family photos: the family's Ancestry gallery. Record captures: FamilySearch and irishgenealogy.ie indexes, each linked to the original. Map © OpenStreetMap contributors.`;
+  $("#foot").innerHTML = `Compiled by John McCarthy from family papers, archives and record indexes; tree data updated ${esc(D.exported)}. Census returns: National Archives of Ireland. Place photos: Wikimedia Commons (credited). Family photos: the family's Ancestry gallery and the Kennington family album. Record captures: FamilySearch and irishgenealogy.ie indexes, each linked to the original. Map © OpenStreetMap contributors.`;
   buildSidebar(); setupSearch();
   $("#menuBtn").onclick = () => $("#side").classList.toggle("open");
   setupDesk();
