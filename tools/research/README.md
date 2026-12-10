@@ -42,7 +42,8 @@ Commit as John McCarthy (`git -c user.name="John McCarthy" ...`) and push; GitHu
 - Mark anything not proven as "probable" in both places, and say what would prove it.
 - Apply each finding to the Ancestry tree (tree 195534832, ancestry.com.au) and to this site.
 - Never sign in or enter passwords for him. Don't bypass CAPTCHAs or bot checks. Work on Ancestry at human pace; no bulk scraping. Don't publish DNA match names.
-- irishgenealogy.ie register PDFs and Ancestry register images don't render for Claude, so John reads them and sends the transcription.
+- irishgenealogy.ie register PDFs don't render in Claude's browser, but if John downloads one and uploads it, Claude can read it in the workspace (`pdftoppm -r 110 -png file.pdf page`, then view the PNG). That is easier for him than screenshots. Ancestry register images still need his screenshots.
+- irishgenealogy sometimes links the wrong image: files ending in 'a' (e.g. 4869906a.pdf) are late single-entry copies, and the full register page is usually the same name without the 'a'.
 - The section 61 declaration on irishgenealogy.ie is approved in the name John McCarthy.
 - Pictures (John's request, 10 Dec 2026): when adding images for a person or place, prefer ones contemporary to the person's lifetime (period engravings, Lawrence Collection photographs, early maps and the like). Modern photographs are fine when nothing contemporary exists. Apply this to new additions; existing pictures don't need a review.
 - Register screenshots John sends are primary sources: add each to the person's page as a record capture (`evidence.py`, or straight into `data/evidence.json`), with a caption giving the transcription.
