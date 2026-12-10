@@ -688,8 +688,8 @@ def apply(d):
         addev("I262557480178", ev("RESI", "Residence", "1850", [1850, 0, 0], "Gortrush, Fiddown, Kilkenny, Ireland"))
         addev("I262557480178", {"type": "OCCU", "label": "Occupation", "value": "Farmer", "date": "1850", "sort": [1850, 0, 0], "place": "Gortrush, Fiddown, Kilkenny, Ireland"})
         addev("I262557480178", ev("BIRT", "Birth", "abt 1814", [1814, 0, 0], "Co Kilkenny, Ireland"))
-        addev("I262557480178", ev("DEAT", "Death", "1878", [1878, 4, 0], "Carrick-on-Suir district, Ireland"))
-        note("I262557480178", "Griffith's Valuation (Fiddown, printed 1850): John Linden held house, offices and land at Gortrush, 24a 3r 28p, from the Earl of Bessborough (land £22 10s, buildings £4 15s, total £27 5s), one of four Linden holdings there (William, Charles, John, George). Named as father, a farmer of Gortrush, at the marriages of his daughters Margaret (1860) and Mary (1868) in Fiddown Church. Probable death: John Lynden, Carrick-on-Suir district, April-June quarter 1878, aged 64 (civil index, irishgenealogy.ie cide-6757992); the register entry has not been read.")
+        addev("I262557480178", ev("DEAT", "Death", "28 May 1878", [1878, 5, 28], "Gortrush, Fiddown, Kilkenny, Ireland"))
+        note("I262557480178", "Griffith's Valuation (Fiddown, printed 1850): John Linden held house, offices and land at Gortrush, 24a 3r 28p, from the Earl of Bessborough (land £22 10s, buildings £4 15s, total £27 5s), one of four Linden holdings there (William, Charles, John, George). Named as father, a farmer of Gortrush, at the marriages of his daughters Margaret (1860) and Mary (1868) in Fiddown Church. Death from the civil register (Piltown, Carrick-on-Suir district, 1878, no. 430; read by John McCarthy): John Lynden died at Gortrush on 28 May 1878, married, 64, farmer; pneumonia seven days, certified; informant Ellen Lynden, her mark, present at death, Gortrush; registered 10 June 1878.")
         addp("ILYNDONMARY1845", "Mary", "Lyndon", "F", [ev("BIRT", "Birth", "abt 1845", [1845, 0, 0], "Fiddown, Kilkenny, Ireland"),
             ev("RESI", "Residence", "1911", [1911, 4, 2], "Ballytobin, Kilkenny, Ireland")])
         addp("IPROCTORWILLIAM", "William", "Proctor", "M", [ev("BIRT", "Birth", "abt 1839", [1839, 0, 0], None)])
@@ -697,6 +697,24 @@ def apply(d):
         d["families"]["F74"]["chil"].append("ILYNDONMARY1845"); d["people"]["ILYNDONMARY1845"]["famc"].append("F74")
         note("ILYNDONMARY1845", "Married William Proctor, 29, son of John Proctor, in Fiddown Church on 19 Feb 1868; she was 23, daughter of John Lynden (civil marriage, Carrick-on-Suir district; FamilySearch transcription QGV8-RBJK). Their children, from civil births and the FamilySearch shared tree: John (1868), Robert (1870), Sarah Agnes (1873), Simon (1873), Richard (1875), Frances (1877) and Margaret (1880). Robert and Sarah later married in Ontario. She was living at Ballytobin, Co. Kilkenny, in 1911 (FamilySearch tree GC3W-QYT).")
         addev("I262557103916", ev("RESI", "Residence", "1860", [1860, 3, 29], "Gortrush, Fiddown, Kilkenny, Ireland"))
+
+    # ---- Lyndon registers read by John McCarthy, 10 Dec 2026 (night) ----
+    if "I262557480178" in d["people"] and "ILYNDONELLEN" not in d["people"]:
+        addp("ILYNDONELLEN", "Ellen", "", "F", [])
+        f74 = d["families"]["F74"]; f74["wife"] = "ILYNDONELLEN"; d["people"]["ILYNDONELLEN"]["fams"].append("F74")
+        note("ILYNDONELLEN", "Wife of John Lyndon of Gortrush: she registered his death in 1878 as 'Ellen Lynden', present at death, signing with her mark; he was then married. Her maiden name is not known, and she is taken to be the mother of his children (Margaret about 1839 to John about 1857) though no record yet says so.")
+        addp("ILYNDONSARAH", "Sarah", "Lyndon", "F", [ev("BIRT", "Birth", "abt 1853", [1853, 0, 0], "Gortrush, Fiddown, Kilkenny, Ireland"),
+            ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "Gortrush, Fiddown, Kilkenny, Ireland")])
+        addp("IWILLIAMSJOHNHENRY", "John Henry", "Williams", "M", [{"type": "OCCU", "label": "Occupation", "value": "Gardener", "date": "1877", "sort": [1877, 12, 19], "place": "Knocktopher, Kilkenny, Ireland"}])
+        addfam("FWILLIAMS1877", "IWILLIAMSJOHNHENRY", "ILYNDONSARAH", "19 Dec 1877", [1877, 12, 19], "Piltown, Kilkenny, Ireland", [])
+        note("ILYNDONSARAH", "Married John Henry Williams in Piltown Church (parish of Fiddown) by licence on 19 Dec 1877 (civil register, Carrick-on-Suir district, no. 86; read by John McCarthy): both of full age; he a bachelor and gardener of Knocktopher, son of John Williams, farmer; she a spinster of Gortrush, daughter of John Lyndon, farmer. Witnesses Alexander McKinley and Anne Lyndon. In 1901 she was 48, married, living at Gortrush with her brother John.")
+        addp("ILYNDONJOHN1857", "John", "Lyndon", "M", [ev("BIRT", "Birth", "abt 1857", [1857, 0, 0], "Gortrush, Fiddown, Kilkenny, Ireland"),
+            ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "Gortrush, Fiddown, Kilkenny, Ireland"), ev("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], "Gortrush, Fiddown, Kilkenny, Ireland")])
+        note("ILYNDONJOHN1857", "Farmer at Gortrush, single, Church of Ireland: head of the house in 1901 (44, with his sisters Sarah Williams and Annie Keeffe and his nephew Joseph Doherty) and in 1911 (54, with his sister Ann). Very probably the John Lyndon who witnessed the Kennington weddings of 1904.")
+        addp("ILYNDONANN", "Ann (Anne)", "Lyndon", "F", [ev("BIRT", "Birth", "abt 1855", [1855, 0, 0], "Gortrush, Fiddown, Kilkenny, Ireland"), ev("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], "Gortrush, Fiddown, Kilkenny, Ireland")])
+        note("ILYNDONANN", "Witness, as Anne Lyndon, to her sister Sarah's marriage in 1877; living with her brother John at Gortrush in 1911, aged 56, single. The 'Annie Keeffe', 46, married, listed as John's sister in 1901 may be her under a mistaken surname, or another sister.")
+        for k in ("ILYNDONSARAH", "ILYNDONJOHN1857", "ILYNDONANN"):
+            d["families"]["F74"]["chil"].append(k); d["people"][k]["famc"].append("F74")
 
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:

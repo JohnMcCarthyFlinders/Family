@@ -1014,6 +1014,86 @@
   "via": "Griffith's Valuation (printed page image, Libraries Ireland)"
  },
  {
+  "id": "ev-lyndon-john-death-1878",
+  "file": "media/evidence/lyndon-john-death-1878.jpg",
+  "thumb": "media/evidence/thumb/lyndon-john-death-1878.jpg",
+  "title": "John Lynden: civil death register, Gortrush, 28 May 1878",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 430, Piltown registrar's district (Carrick-on-Suir union). Married, 64, farmer; pneumonia seven days, certified; informant Ellen Lynden, her mark, present at death, Gortrush. Registered 10 June 1878.",
+  "year": 1878,
+  "people": [
+   "I262557480178",
+   "ILYNDONELLEN"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 697,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-6757992",
+  "via": "Register entry read and captured by John McCarthy (civil register, irishgenealogy.ie)"
+ },
+ {
+  "id": "ev-lyndon-sarah-williams-1877",
+  "file": "media/evidence/lyndon-sarah-williams-1877.jpg",
+  "thumb": "media/evidence/thumb/lyndon-sarah-williams-1877.jpg",
+  "title": "Sarah Lyndon and John Henry Williams: marriage, Piltown Church, 19 Dec 1877",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 86, Carrick-on-Suir district; Church of Ireland, by licence. He a bachelor and gardener of Knocktopher, son of John Williams, farmer; she a spinster of Gortrush, daughter of John Lyndon, farmer. Witnesses Alexander McKinley and Anne Lyndon.",
+  "year": 1877,
+  "people": [
+   "ILYNDONSARAH",
+   "IWILLIAMSJOHNHENRY",
+   "I262557480178",
+   "ILYNDONANN"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 883,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2914185",
+  "via": "Register entry read and captured by John McCarthy (civil register, irishgenealogy.ie)"
+ },
+ {
+  "id": "ev-linden-ellen-norwood-1847",
+  "file": "media/evidence/linden-ellen-norwood-1847.jpg",
+  "thumb": "media/evidence/thumb/linden-ellen-norwood-1847.jpg",
+  "title": "Ellen Linden and William Norwood: marriage, Fiddown Church, 16 Feb 1847",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 6. William Norwood, 26, bachelor, farmer, of Gurtrush, son of William Norwood, farmer; Ellen Linden, 29, spinster, of Gurtrush, daughter of Robert Linden, farmer. By licence. Witnesses John Lynden and Charles Lynden, probably her brothers or cousins.",
+  "year": 1847,
+  "people": [
+   "I262557480178"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 911,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cima-3177028",
+  "via": "Register entry read and captured by John McCarthy (civil register, irishgenealogy.ie)"
+ },
+ {
+  "id": "ev-lyndon-mary-death-1876-ruled-out",
+  "file": "media/evidence/lyndon-mary-death-1876-ruled-out.jpg",
+  "thumb": "media/evidence/thumb/lyndon-mary-death-1876-ruled-out.jpg",
+  "title": "Ruled out: Mary Lyndon, death register, Piltown, March 1876",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 177. Married, 60, farmer's wife; cancer one year; informant Mary Conners, present at death, Piltown. Not John Lyndon's wife: his wife Ellen was alive when he died in 1878.",
+  "year": 1876,
+  "people": [
+   "I262557480178"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 709,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-7701388",
+  "via": "Register entry read and captured by John McCarthy (civil register, irishgenealogy.ie)"
+ },
+ {
   "id": "ev-kickham-ahern-marriage-1910",
   "file": "media/evidence/kickham-ahern-marriage-1910.jpg",
   "thumb": "media/evidence/thumb/kickham-ahern-marriage-1910.jpg",

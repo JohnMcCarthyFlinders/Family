@@ -579,8 +579,8 @@ GV_GORTRUSH_P = {"label": "Griffith's Valuation, printed page for Gortrush (hold
 M1860ML = ig("Civil marriage: Ralph Kennington and Margaret Lynden, Fiddown, 29 Mar 1860; her father John Lyndon", "cima-3298951")
 M1868ML = {"label": "Civil marriage: William Proctor (29, son of John Proctor) and Mary Lynden (23, daughter of John Lynden), Fiddown, 19 Feb 1868 (FamilySearch transcription)", "url": "https://www.familysearch.org/ark:/61903/1:1:QGV8-RBJK"}
 M1846CL = {"label": "Civil marriage: William Norwood and Catherine Lynden (daughter of Richard Lynden), Fiddown, 11 Feb 1846 (irishgenealogy.ie index; father from FamilySearch)", "url": IG + "cima-3169585"}
-M1847EL = ig("Civil marriage: William Norwood and Ellen Linden, 16 Feb 1847, Carrick-on-Suir district", "cima-3177028")
-D1878JL = ig("Civil death index: John Lynden, Apr-Jun 1878, Carrick-on-Suir district, aged 64", "cide-6757992")
+M1847EL = ig("Marriage: William Norwood (26, farmer, son of William Norwood) and Ellen Linden (29, daughter of Robert Linden, farmer), both of Gortrush, Fiddown Church, 16 Feb 1847; witnesses John and Charles Lynden (register read by John McCarthy)", "cima-3177028")
+D1878JL = ig("Death: John Lynden, 28 May 1878, Gortrush; married, 64, farmer; informant Ellen Lynden, present at death (register read by John McCarthy)", "cide-6757992")
 C1901JL = {"label": "1901 census, Gortrush house 6, Fiddown: John Lyndon, 44, farmer, Church of Ireland, with his sisters Sarah Williams and Annie Keeffe and nephew Joseph Doherty", "url": NAIC + "1901&id=6860354"}
 C1911JL = {"label": "1911 census, Gurtrush house 10, Fiddown: John Lyndon, 54, farmer, single, Church of Ireland, with his sister Ann, 56", "url": NAIC + "1911&id=3395011"}
 C1901WL = {"label": "1901 census, Gortrush house 12: William Lyndon, 80, widowed farmer, Roman Catholic, with Edmond, Ellen and Stasia (a separate, Catholic family)", "url": NAIC + "1901&id=6860381"}
@@ -590,20 +590,19 @@ John Lyndon (also written Linden and Lynden) farmed at Gortrush, a townland in F
 
 When Griffith's Valuation of the parish was printed in 1850, four Linden households held about 110 acres of Gortrush between them: William (31 acres), Charles (28), John (24) and George (26), each with a house and farm buildings, in holdings so alike that they look like a family farm divided among brothers. John's holding was valued at £27 5s a year.
 
-He was the father of Margaret, who married Ralph Kennington in Fiddown Church on 29 March 1860, and of Mary, who married William Proctor there on 19 February 1868. Both registers describe him as a farmer of Gortrush. He very probably died in the spring of 1878, aged 64: the civil index has a John Lynden of that age in Carrick-on-Suir district, which covered Fiddown.
+He was the father of Margaret, who married Ralph Kennington in Fiddown Church on 29 March 1860, and of Mary, who married William Proctor there on 19 February 1868. Both registers describe him as a farmer of Gortrush. He died at Gortrush on 28 May 1878, aged 64, after a week's pneumonia. His wife Ellen, who could not write and signed with her mark, was with him and registered the death.
 
-The family were Church of Ireland. The Lyndons who stayed at Gortrush were still there in the 20th century: in 1901 and 1911 John Lyndon, a bachelor farmer born about 1857, worked a farm in the townland with his unmarried sister Ann, and in 1901 his married sisters Sarah Williams and Annie Keeffe and his nephew Joseph Doherty were also in the house. They were very probably John's younger children. A separate, Roman Catholic Lyndon family, headed by William Lyndon (1819-1903), lived at Gortrush too.
+The family were Church of Ireland. His daughter Sarah married John Henry Williams, a gardener of Knocktopher, in Piltown Church in December 1877, with her sister Anne as a witness; the register names her father as John Lyndon, farmer, of Gortrush. Sarah's brother John, born about 1857, kept the farm: in 1901 and 1911 he was a bachelor farmer at Gortrush with his sister Ann, and in 1901 Sarah (then Mrs Williams), a sister recorded as Annie Keeffe and a nephew, Joseph Doherty, were also in the house. A separate, Roman Catholic Lyndon family, headed by William Lyndon (1819-1903), lived at Gortrush too.
 """, [GV_GORTRUSH, GV_GORTRUSH_P, M1860ML, M1868ML, D1878JL, C1901JL, C1911JL, M1846CL, M1847EL, C1901WL], [
-  "His wife is not known. AncestryDNA ThruLines suggests an 'Ellen', from other members' trees. A Mary Lyndon who died in Carrick-on-Suir district in 1876, aged 60, is another candidate; her register entry (irishgenealogy.ie cide-7701388) would say where she died and who reported it.",
-  "Ancestry suggests a Richard Lynden as his father. A Catherine Lynden, daughter of Richard Lynden, married William Norwood in Fiddown Church in 1846, and an Ellen Linden married another William Norwood there in 1847; they may be his sisters.",
-  "The 1878 death is matched on name, district and age only; the register entry would confirm it is the Gortrush farmer and name the informant.",
-  "The later Gortrush Lyndons (John, b. about 1857; Ann; Sarah, Mrs John Williams, married 1877; Annie, Mrs Keeffe; Eliza, Mrs Joseph Doherty, whose children went to Ontario and the United States; and a Sarah Anne Lyndon, born at Gortrush about 1848, living in King's County in 1901) are probably his younger children, but no record yet names their father.",
+  "His wife was Ellen (from his death register, 1878); her maiden name is unknown. AncestryDNA ThruLines also suggests an 'Ellen' as the mother of Margaret's line. Ruled out: the Mary Lyndon who died at Piltown in 1876, aged 60, a farmer's wife (register read by John McCarthy).",
+  "His parents are not known. The older Lindens of Gortrush were Robert, whose daughter Ellen (29) married William Norwood in Fiddown Church in 1847 with John and Charles Lynden as witnesses, and Richard, whose daughter Catherine married another William Norwood there in 1846. John was probably a son of one of them; Ancestry suggests Richard.",
+  "Other probable children: Eliza (Mrs Joseph Doherty, whose son Joseph was John junior's nephew; her children went to Ontario and the United States) and a Sarah Anne Lyndon born at Gortrush about 1848, living in King's County in 1901. 'Annie Keeffe' in 1901 may be Ann under a wrong surname.",
   "Not the same family: John Lyndon, customs pensioner of Piltown (died 1918), was a Roman Catholic, very probably the son of William Lyndon and Mary Reilly baptised at Templeorum in 1843."], [])
 
 R["I262557103916"]["bio"] = """
 Margaret Lyndon was born about 1839, the daughter of John Lyndon, a farmer at Gortrush, a townland on the Bessborough estate just north-east of Fiddown village. She married Ralph Kennington of Corloughan in Fiddown Church on 29 March 1860, and over twenty years had eleven children, including the twins Ellen and Margaret, born and baptised on 3 March 1877. In 1901 she was 60, the farmer's wife at Corloughan, and could read and write. She was buried on 17 March 1905, aged 66.
 
-Her sister Mary married William Proctor in Fiddown Church in 1868 and had seven children, two of whom later settled in Ontario. A John Lyndon, probably her younger brother, still farmed at Gortrush in 1911, and witnessed the family's weddings in 1904.
+Her sister Mary married William Proctor in Fiddown Church in 1868 and had seven children, two of whom later settled in Ontario. Her sister Sarah married John Henry Williams in 1877. Her brother John, about eighteen years younger, still farmed at Gortrush in 1911 with their sister Ann, and was very probably the John Lyndon who witnessed the Kennington weddings in 1904. Her father died at Gortrush in 1878 with his wife Ellen, very probably Margaret's mother, beside him.
 """
 R["I262557103916"]["records"] = R["I262557103916"]["records"] + [M1860ML, GV_GORTRUSH]
 
@@ -613,3 +612,16 @@ Mary Lyndon (Lynden, sometimes Maria), a daughter of John Lyndon of Gortrush and
 They had at least seven children between 1868 and 1880: John, Robert, Sarah Agnes, Simon, Richard, Frances and Margaret. Robert and Sarah later married in Ontario, Canada. In 1911 Mary was living at Ballytobin, near Callan, Co. Kilkenny.
 """, [M1868ML, {"label": "FamilySearch shared tree: Mary Lynden (GC3W-QYT), with her husband and children", "url": "https://www.familysearch.org/tree/person/details/GC3W-QYT"}], [
   "The children and the 1911 residence come from FamilySearch indexes and its shared tree, not yet checked against the registers."], [])
+
+D1878JL_ = D1878JL
+addk("ILYNDONELLEN", """
+Ellen Lyndon was the wife of John Lyndon, a farmer at Gortrush, Fiddown, Co. Kilkenny. She was with him when he died of pneumonia on 28 May 1878 and registered the death, signing with her mark, so she could not write. She is very probably the mother of his children, from Margaret (born about 1839) to John (born about 1857), and the "Ellen" that AncestryDNA's ThruLines suggests as Margaret's mother.
+""", [D1878JL], [
+  "Her maiden name, birth and death are not yet found. As a Church of Ireland wife she may appear as Ellen Lyndon or Lynden in Carrick-on-Suir district deaths after 1878.",
+  "That she was the mother of all John's children is an assumption: no baptism or birth record yet names the mother."], [])
+
+M1877SL = ig("Marriage: John Henry Williams (gardener, Knocktopher, son of John Williams, farmer) and Sarah Lyndon (Gortrush, daughter of John Lyndon, farmer), Piltown Church, 19 Dec 1877; witnesses Alexander McKinley and Anne Lyndon (register read by John McCarthy)", "cima-2914185")
+addk("ILYNDONSARAH", """
+Sarah Lyndon, a daughter of John Lyndon of Gortrush and a younger sister of Margaret Kennington, married John Henry Williams, a gardener from Knocktopher, in Piltown Church on 19 December 1877. Her sister Anne was a witness. In 1901 she was 48, married, and back at Gortrush in her brother John's house.
+""", [M1877SL, C1901JL], ["Her husband's later life, and whether they had children, is not yet traced."], [])
+R["I262557480178"]["records"] = R["I262557480178"]["records"] + [M1877SL]

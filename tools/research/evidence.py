@@ -235,6 +235,25 @@ E += [
   "https://griffiths.librariesireland.ie/page/147023?record=716931", 1850, GVL),
 ]
 
+E += [
+ (U + "5fc995b1-image.png", "lyndon-john-death-1878", ["I262557480178", "ILYNDONELLEN"],
+  "John Lynden: civil death register, Gortrush, 28 May 1878",
+  "Entry 430, Piltown registrar's district (Carrick-on-Suir union). Married, 64, farmer; pneumonia seven days, certified; informant Ellen Lynden, her mark, present at death, Gortrush. Registered 10 June 1878.",
+  IGV + "cide-6757992", 1878, JM + " (civil register, irishgenealogy.ie)"),
+ (U + "746b66e8-image.png", "lyndon-sarah-williams-1877", ["ILYNDONSARAH", "IWILLIAMSJOHNHENRY", "I262557480178", "ILYNDONANN"],
+  "Sarah Lyndon and John Henry Williams: marriage, Piltown Church, 19 Dec 1877",
+  "Entry 86, Carrick-on-Suir district; Church of Ireland, by licence. He a bachelor and gardener of Knocktopher, son of John Williams, farmer; she a spinster of Gortrush, daughter of John Lyndon, farmer. Witnesses Alexander McKinley and Anne Lyndon.",
+  IGV + "cima-2914185", 1877, JM + " (civil register, irishgenealogy.ie)"),
+ (U + "cc5fb045-image.png", "linden-ellen-norwood-1847", ["I262557480178"],
+  "Ellen Linden and William Norwood: marriage, Fiddown Church, 16 Feb 1847",
+  "Entry 6. William Norwood, 26, bachelor, farmer, of Gurtrush, son of William Norwood, farmer; Ellen Linden, 29, spinster, of Gurtrush, daughter of Robert Linden, farmer. By licence. Witnesses John Lynden and Charles Lynden, probably her brothers or cousins.",
+  IGV + "cima-3177028", 1847, JM + " (civil register, irishgenealogy.ie)"),
+ (U + "acab2669-image.png", "lyndon-mary-death-1876-ruled-out", ["I262557480178"],
+  "Ruled out: Mary Lyndon, death register, Piltown, March 1876",
+  "Entry 177. Married, 60, farmer's wife; cancer one year; informant Mary Conners, present at death, Piltown. Not John Lyndon's wife: his wife Ellen was alive when he died in 1878.",
+  IGV + "cide-7701388", 1876, JM + " (civil register, irishgenealogy.ie)"),
+]
+
 
 def main(repo):
     out = os.path.join(repo, "media/evidence"); os.makedirs(out + "/thumb", exist_ok=True)
