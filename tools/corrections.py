@@ -799,6 +799,17 @@ def apply(d):
             d["people"]["I262557482026"]["aka"].append("Mary Coffee")
             note("I262557482026", "Charles Kickham's lease of 24 Apr 1790 names his wife as 'Mary Kickham otherwise Coffee'. Her gravestone inscription for Charles and a baptism of 1810 call her Clancey or Clancy. Which is her maiden name, or whether Charles married twice, is unresolved.")
 
+    # ---- Ellen Lyndon: probably Eleanor James (Ossory marriage licence index, 1834) ----
+    if "ILYNDONELLEN" in d["people"]:
+        pe = d["people"]["ILYNDONELLEN"]
+        pe.setdefault("aka", [])
+        if "Eleanor James" not in pe["aka"]:
+            pe["aka"].append("Eleanor James")
+            fam = famof("I262557480178", "ILYNDONELLEN")
+            if fam and not d["families"][fam]["events"]:
+                d["families"][fam]["events"].append(ev("MARR", "Marriage licence (probable): 'Eleanor James and John Lynden', Diocese of Ossory", "1834", [1834], None))
+            note("ILYNDONELLEN", "Probably born Eleanor James: the Diocese of Ossory marriage licence index lists 'Eleanor James and John Lynden' in 1834. Probable, not proven: the bond itself, which would give her residence, was destroyed in 1922.")
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
