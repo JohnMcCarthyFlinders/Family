@@ -16,16 +16,22 @@ Thomas Kickham is the earliest Kickham on this line who is proved by record. Wit
 - Mary, 14 April 1819
 A daughter Ellen, born about 1825, is also given to them in the tree, without a record. If Martin was the first child, Thomas and Ellen probably married about 1811, and Thomas was born about 1780–90.
 
-**What changed.** The tree used to make Thomas a son of Charles Joseph Kickham of Kilvemnon (born 1752) and, at the same time, of Thomas Kickham and Mary Elliot. It also gave him a birth in 1745 and a death in 1841 at 96. None of that fits a man whose children were born in 1812–19, and the two sets of parents contradicted each other, so they have been removed. The 1841 death belongs to Laurence Kickham of Kilvemnon, who died on 19 March 1841 aged 71.
+**His family: probably the Kickhams of Kilvemnon.** The tree now makes Thomas a son of Thomas Kickham and Mary Elliot of Kilvemnon, and a brother of Laurence Kickham of Kilvemnon (1770–1841). This is **probable, not proven**. The case for it comes from the Mullinahone register itself:
+- At the baptism of Thomas's son John on 5 May 1814 the sponsors were **Michael Kickham and Margaret Kickham**. Sponsors were usually close kin, and the trees give Laurence of Kilvemnon a brother Michael and a sister Margaret.
+- The same Michael Kickham stood sponsor in 1811 for Charles, son of Laurence of Kilvemnon, so one man served both families.
+- On 8 May 1816 Thomas's son Laurence was baptised immediately after Thomas, son of Laurence of Kilvemnon and Joan Cleary, whose sponsors were Pat Magrath and an Ellen Kickham. Two Kickham families bringing children to the font together suggests close kin; the boys were each named after the other father.
 
-**Where the confusion came from.** On 8 May 1816 two Kickham boys were baptised at Mullinahone: Laurence, son of Thomas Kickham and Ellen Neill (this line), and Thomas, son of Laurence Kickham of Kilvemnon and Johanna Cleary. Online trees seem to have crossed the two entries, so Thomas ended up with Laurence of Kilvemnon's dates and with Johanna (Joan) Cleary as a second wife.
+What it does not prove is who Thomas's parents were. The Kilvemnon generation above Laurence (Thomas Kickham, died about 1800, and Mary Elliot) comes only from other members' trees; Mark Humphrys, who has studied these registers, calls it possible but unproven.
 
-**The famous Kickhams.** Mullinahone was home to the Kickham family of Charles Joseph Kickham (1828–1882), the Fenian and author of Knocknagow, whose father John kept a draper's shop in the village. Kickham is an uncommon surname and the family names (Thomas, John, Laurence, Charles) recur in both groups, so a relationship is likely. But no record yet joins Thomas to them, and the tree no longer claims one.
+**What changed earlier.** The tree used to make Thomas a son of Charles Joseph Kickham (born 1752) and of Thomas Kickham and Mary Elliot at once, with a birth in 1745 and a death in 1841 at 96. Those dates belong to Laurence of Kilvemnon, who died on 19 March 1841 aged 71. Above Kilvemnon, online trees had also joined the family to the Kirkhams of Poulton-le-Fylde, Lancashire, through an invented 'Charles Kirkham Kickham' born 1694. Kickham and Kirkham are different surnames and nothing supports the link, so it has been rejected and those people are no longer shown.
+
+**The famous Kickhams.** If the Kilvemnon link holds, Charles Joseph Kickham (1828–1882), the Fenian and author of Knocknagow, belongs to the same family: the trees make his grandfather Charles Joseph Kickham (born 1752) another son of Kilvemnon. That step is also unproven.
 """, [fs("Baptism of Martin Kickham, Mullinahone, 28 Oct 1812", "X39P-RDX4"),
       fs("Baptism of John Kickham, Mullinahone, 5 May 1814", "X392-H78R"),
       fs("Baptism of Laurence Kickham, Mullinahone, 8 May 1816", "X39K-PC85"),
       fs("Baptism of Mary Kickham, Mullinahone, 14 Apr 1819", "X39N-JG2L")],
- [UNPROVEN, "The marriage of Thomas and Ellen has not been found; it may predate the Mullinahone registers or have taken place in Ellen's parish."],
+ [UNPROVEN, "To test the Kilvemnon link: check the sponsors at the 1819 baptism of Mary, and at Laurence of Kilvemnon's children's baptisms (1809–1820s) for Thomas or Ellen Kickham; look for Thomas in the 1820s–30s tithe book for Mullinahone parish, and in Griffith's Valuation (1850).",
+  "The marriage of Thomas and Ellen has not been found; it may predate the Mullinahone registers or have taken place in Ellen's parish."],
  [NLI, HUM, HUMC, KNOCK])
 
 addk("I262557481467", """

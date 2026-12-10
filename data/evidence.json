@@ -28,7 +28,7 @@
   "cat": "record",
   "date": "",
   "place": "",
-  "desc": "Parents Thomas Kickham and Ellen Neill.",
+  "desc": "Parents Thomas Kickham and Ellen Neill; sponsors Michael Kickham and Margaret Kickham, probably Thomas's brother and sister (Kickhams of Kilvemnon).",
   "year": 1814,
   "people": [
    "I262557481470",
@@ -40,6 +40,49 @@
   "h": 426,
   "url": "https://www.familysearch.org/ark:/61903/1:1:X392-H78R",
   "via": "FamilySearch index of the Catholic parish registers (National Library of Ireland microfilms)"
+ },
+ {
+  "id": "ev-kickham-john-1814-sponsors",
+  "file": "media/evidence/kickham-john-1814-sponsors.jpg",
+  "thumb": "media/evidence/thumb/kickham-john-1814-sponsors.jpg",
+  "title": "John Kickham: baptism entry with sponsors, Mullinahone, 5 May 1814 (register page)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "'John Kickham for Thos & Ellen Neill. Sprs Ml Kickham & Margt Do' – the sponsors Michael and Margaret Kickham are the evidence linking Thomas to the Kickhams of Kilvemnon.",
+  "year": 1814,
+  "people": [
+   "I262557481470",
+   "I262557480968",
+   "I262557482012",
+   "I262557482018"
+  ],
+  "prim": [],
+  "w": 1158,
+  "h": 150,
+  "url": "https://registers.nli.ie/pages/vtls000632754_035",
+  "via": "Catholic parish registers, National Library of Ireland"
+ },
+ {
+  "id": "ev-kickham-1816-same-day",
+  "file": "media/evidence/kickham-1816-same-day.jpg",
+  "thumb": "media/evidence/thumb/kickham-1816-same-day.jpg",
+  "title": "Two Kickham baptisms, Mullinahone, 8 May 1816 (register page)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Thomas, son of Laurence Kickham (of Kilvemnon) and Joan Cleary, sponsors Pat Magrath and Ellen Kickham; then Laurence, son of Thomas Kickham and Ellenor Neill, sponsors James Neill and Honor Neill.",
+  "year": 1816,
+  "people": [
+   "I262556942324",
+   "I262557480968",
+   "I262557481717"
+  ],
+  "prim": [],
+  "w": 1135,
+  "h": 203,
+  "url": "https://registers.nli.ie/pages/vtls000632754_049",
+  "via": "Catholic parish registers, National Library of Ireland"
  },
  {
   "id": "ev-kickham-martin-1812",

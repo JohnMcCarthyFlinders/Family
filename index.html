@@ -809,15 +809,24 @@ function mainPlace(id){
 }
 const relGroup = id => REL_GROUP[relOf(id)?.r] || "unk";
 const relShort = id => { const r = relOf(id); return r ? ({rc:"Catholic", coi:"C. of Ireland", coe:"C. of England", mixed:"C. of I. & Catholic"})[r.r] + (r.b==="recorded" ? "" : "?") : ""; };
+// Blood relatives: the home person, their ancestors, and every descendant of those ancestors.
+// People related only by marriage are left off the map.
+function bloodSet(){
+  if (bloodSet.home === HOME) return bloodSet.s;
+  const anc = ancestorsMap(HOME), s = new Set(anc.keys()), q = [...anc.keys()];
+  while (q.length) for (const c of childrenOf(q.pop())) if (!s.has(c)){ s.add(c); q.push(c); }
+  bloodSet.home = HOME; return bloodSet.s = s;
+}
 function mapEvents(){
-  const anc = ancestorsMap(HOME), out = [];
-  const keep = id => mapState.who === "all" || anc.has(id);
+  const anc = ancestorsMap(HOME), blood = bloodSet(), out = [];
+  const keep = id => mapState.who === "all" ? blood.has(id) : anc.has(id);
   Object.values(P).forEach(p => {
     if (!keep(p.id)) return;
     p.events.forEach(e => { const g = geoOf(e.place); if (g && mapState.types[e.type]) out.push({pid:p.id, e, g}); });
   });
   Object.values(F).forEach(f => f.events.forEach(e => {
-    const g = geoOf(e.place), who = [f.husb, f.wife].filter(x => x && P[x] && keep(x));
+    const g = geoOf(e.place), who = [f.husb, f.wife].filter(x => x && P[x]).sort((a,b) => keep(b) - keep(a));
+    if (!who.length || !keep(who[0])) return;
     if (g && who.length && mapState.types[e.type]) out.push({pid:who[0], with:who[1], e, g});
   }));
   return out.filter(x => { const y = x.e.sort?.[0]; return y == null ? mapState.y0 <= 1700 : y >= mapState.y0 && y <= mapState.y1; });
@@ -828,7 +837,7 @@ function viewMap(){
   $("#main").innerHTML = `<div id="mapwrap"><div id="map"></div>
     <div class="ctl mapctl">
       <b>Map</b>
-      <label><select id="mWho"><option value="all">Everyone in the tree</option><option value="anc">Direct ancestors of ${esc(P[HOME].given)}</option></select></label>
+      <label><select id="mWho"><option value="all">All blood relatives of ${esc(P[HOME].given)}</option><option value="anc">Direct ancestors of ${esc(P[HOME].given)}</option></select></label>
       <label>Colour by <select id="mCol"><option value="rel">Religion</option><option value="sur">Surname</option></select></label>
       <span class="ty">${[["BIRT","Births"],["BAPM","Baptisms"],["MARR","Marriages"],["RESI","Homes & census"],["DEAT","Deaths"],["BURI","Burials"]].map(([t,l])=>`<label><input type="checkbox" data-t="${t}" ${ts[t]?"checked":""}> ${l}</label>`).join("")}</span>
       <span class="yr">Years <input type="number" id="y0" value="${mapState.y0}" min="1400" max="2030" step="10"> – <input type="number" id="y1" value="${mapState.y1}" min="1400" max="2030" step="10"></span>

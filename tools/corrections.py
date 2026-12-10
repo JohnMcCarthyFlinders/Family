@@ -158,6 +158,45 @@ def drop_event(d, pid, etype, date, why):
             LOG.append(f"{P[pid]['given']} {P[pid]['surname']}: {why}")
 
 
+def drop_unconnected(d):
+    """Leave out anyone with no chain of parents, children or spouses joining them to the home person.
+    Such islands are left over when an unproven link is cut; they stay in the GEDCOM but are not shown."""
+    P, F = d["people"], d["families"]
+    adj = {i: set() for i in P}
+    for f in F.values():
+        mem = [x for x in [f["husb"], f["wife"]] + f["chil"] if x and x in P]
+        for a in mem:
+            adj[a].update(m for m in mem if m != a)
+    home = d.get("home")
+    if home not in P:
+        return
+    seen, st = {home}, [home]
+    while st:
+        for j in adj[st.pop()]:
+            if j not in seen:
+                seen.add(j); st.append(j)
+    gone = sorted(i for i in P if i not in seen)
+    if not gone:
+        return
+    names = sorted({f"{P[i].get('given','')} {P[i].get('surname','')}".strip() for i in gone})
+    for i in gone:
+        del P[i]
+        NOTES.pop(i, None)
+    for k in list(F):
+        f = F[k]
+        if f["husb"] not in P: f["husb"] = None
+        if f["wife"] not in P: f["wife"] = None
+        f["chil"] = [c for c in f["chil"] if c in P]
+        if not f["husb"] and not f["wife"] and not f["chil"]:
+            del F[k]
+    for p in P.values():
+        p["famc"] = [x for x in p["famc"] if x in F]
+        p["fams"] = [x for x in p["fams"] if x in F]
+    LOG.append(f"{len(gone)} people with no known link to the rest of the family are left out of this viewer (they remain in the Ancestry export): "
+               "the Kirkhams of Lancashire and the generations invented to join them to the Kickhams, and a few others whose link was cut as an error. "
+               "Names: " + ", ".join(names) + ".")
+
+
 def tidy(d):
     P, F = d["people"], d["families"]
     for p in P.values():
@@ -722,6 +761,26 @@ def apply(d):
         pm["given"] = "Maurice"
         pm["aka"] = [n for n in pm.get("aka", []) if n != "Maurice Fitzgerald"] + ["Mauritius Fitzgerald"]
 
+    # ---- Kickham kin reconnected; Lancashire Kirkhams rejected (Mullinahone registers read on NLI, 10 Dec 2026) ----
+    fk = famof("I262557482003", "I262557482005")      # Thomas Kickham and Mary Elliot of Kilvemnon
+    if fk and "I262557480968" not in d["families"][fk]["chil"]:
+        d["families"][fk]["chil"].append("I262557480968")
+        d["people"]["I262557480968"]["famc"].append(fk)
+        note("I262557480968", "Probable, not proven: reconnected as a son of Thomas Kickham and Mary Elliot of Kilvemnon, and so a brother of Laurence, Michael and Margaret Kickham. "
+             "At the baptism of his son John (Mullinahone, 5 May 1814) the sponsors were Michael Kickham and Margaret Kickham; and on 8 May 1816 his son Laurence was baptised "
+             "straight after Thomas, son of Laurence Kickham of Kilvemnon and Joan Cleary, whose sponsors included an Ellen Kickham. Sponsors are usually close kin. "
+             "No record names Thomas's parents; the Kilvemnon generation itself rests on other members' trees.")
+        LOG.append("Thomas Kickham (husband of Ellen Neill) reconnected, as probable, to the Kickhams of Kilvemnon: Michael and Margaret Kickham stood sponsor for his son John in 1814.")
+    fj = famof("I262594648509", "I262594648861")      # 'Charles Kirkham Kickham' (1694) and Judith McDaniel
+    if fj:
+        detach_child(d, "I262557482003", fj,
+                     "Thomas Kickham of Kilvemnon (born about 1735) was detached from 'Charles Kirkham Kickham' (born 1694) and Judith McDaniel. That generation, and the "
+                     "Kirkhams of Poulton-le-Fylde, Lancashire, above it, come only from online trees that join two different surnames; nothing supports them, so they have been rejected.")
+    f80 = famof("I262557481718", None)
+    if f80:
+        detach_child(d, "I262557481717", f80,
+                     "Laurence Kickham of Kilvemnon was also listed as a son of Charles Joseph Kickham, who appears elsewhere in the tree as his brother; that link was removed.")
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
@@ -739,6 +798,7 @@ def apply(d):
             d["people"]["I262552053401"]["given"] = "William Warren"
 
     merge_duplicate_families(d)
+    drop_unconnected(d)
     # Nobody can be their own parent.
     for fid, f in d["families"].items():
         f["chil"] = [c for c in f["chil"] if c not in (f["husb"], f["wife"])]

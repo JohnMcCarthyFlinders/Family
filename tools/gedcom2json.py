@@ -230,6 +230,7 @@ def main(src, dst):
         "people": people,
         "families": families,
         "sources": sources,
+        "home": home,
     }
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import corrections

@@ -50,6 +50,8 @@ Commit as John McCarthy (`git -c user.name="John McCarthy" ...`) and push; GitHu
 - Names (John's request): use the vernacular form (Maurice, not Mauritius) as the main name, and keep the Latin register form as an alternate ('aka' on the site; an Also Known As fact on Ancestry).
 - Map places are set by hand in `data/geo.json` (no geocoding script). Check each new key on the map: 'Knockany' had been placed in Co. Down; Knockainy, Co. Limerick, is 52.4746, -8.4892 (logainm.ie).
 - Only one chat should push to the repo at a time. Always `git pull --rebase` before pushing.
+- The map shows blood relatives only (John's rule, 10 Dec 2026): the home person, their ancestors and every descendant of those ancestors. People related only by marriage are left off it, though they keep their pages.
+- People with no chain of family links to the home person are left out of the site altogether (`drop_unconnected` in corrections.py; listed in the "Tidied" log). They stay in the Ancestry tree until John decides about deleting them there. If a link is unproven but has some evidence, reconnect it and mark it "probable" rather than leave an island.
 
 ## State at the end of the 9 December 2026 session
 
@@ -97,3 +99,17 @@ Applied to Ancestry (10 Dec, after John's register screenshots): Hannah Byrne no
 - Leads: Catherine Lynden (daughter of Richard) married William Norwood in 1846, and Ellen Linden married William Norwood in 1847. Ancestry suggests a Richard Lynden as John's father.
 - FamilySearch is useful here: its transcriptions of pre-1864 Protestant civil marriages give the fathers' names. John signs in himself.
 - On Ancestry, Mary shows as Margaret's "half-sister" because each was added to John with a separate unknown mother. Merge the two families once the mother is known.
+
+### Kickhams and Kirkhams (10 Dec 2026, night)
+
+- Thomas Kickham (husband of Ellen Neill) is reconnected, as **probable**, to Thomas Kickham and Mary Elliot of Kilvemnon, making him a brother of Laurence of Kilvemnon (1770-1841). Evidence: sponsors at his son John's baptism (5 May 1814, NLI Mullinahone microfilm 02488/01, page 35) were Michael Kickham and Margaret Kickham; Michael also sponsored Laurence's son Charles in 1811 (Humphrys); on 8 May 1816 the two families' sons were baptised one after the other (page 49). Martin's 1812 sponsors were John Dillon and Ellen Shea (page 25); 1816 sponsors James and Honor Neill.
+- The Lancashire Kirkhams (Poulton-le-Fylde) and the invented 'Charles Kirkham Kickham' (b. 1694), Judith McDaniel and 'James Kirkham Kickham' (b. 1626) are rejected and no longer shown. Still in the Ancestry tree; ask John before deleting there.
+- To strengthen the Kilvemnon link: sponsors at Mary's baptism (14 Apr 1819) and at Laurence of Kilvemnon's children's baptisms; tithe book for Mullinahone (Thomas as an occupier); Griffith's 1850.
+
+### John Lyndon of Gortrush: pushing further back (10 Dec 2026, night; paused)
+
+- Fiddown Church of Ireland registers before 1877 were destroyed in 1922 (RCB/NAI list: baptisms and burials from 1877, marriages from 1845). John's baptism (about 1814) and his parents' marriage are gone. Rathkieran transcripts survive in the Kilmacow vestry book (held by the Dean of Waterford), with some Fiddown entries for 1698-1723 only.
+- irishgenealogy civil marriages, Carrick-on-Suir district, 1845-1900: the only Lynden/Lyndon/Linden marriages are daughters (Catherine 1846, father Richard; Ellen 1847, father Robert; Margaret 1860; Mary 1868; Sarah 1877; and a Mary Lyndon who married John Butler, 20 Feb 1882, not yet checked). No marriage for William, Charles or George Linden of Gortrush, so none names their father: they probably married before 1845.
+- The Catholic Lyndons of Templeorum (William and Mary Reilly; John and Catherine McNamara) are a separate family.
+- Next steps: the tithe applotment book for Fiddown, Gortrush (NAI site was down, 10 Dec); the Ossory diocesan wills index (pre-1858) and the will calendars after 1858 for Lyndens of Gortrush; Bessborough estate rentals; the 1846 Norwood-Lynden marriage register (cima-3169585) for Richard Lynden's residence and the witnesses (Ancestry suggests Richard as John's father; Catherine was born about 1820).
+- Ellen Lyndon, John's widow: still not found after 1878. The Waterford District Lunatic Asylum death of an Ellen Lynde, spinster, 61, on 21 Sep 1879 is recorded as a *possible* match. The asylum's admission register (Waterford City and County Archives or the HSE) would settle it: it gives residence, marital status and next of kin. The petty sessions index on FamilySearch has no Ellen Lyndon in 1878-79.
