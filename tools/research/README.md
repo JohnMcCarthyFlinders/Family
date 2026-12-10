@@ -46,6 +46,8 @@ Commit as John McCarthy (`git -c user.name="John McCarthy" ...`) and push; GitHu
 - The section 61 declaration on irishgenealogy.ie is approved in the name John McCarthy.
 - Pictures (John's request, 10 Dec 2026): when adding images for a person or place, prefer ones contemporary to the person's lifetime (period engravings, Lawrence Collection photographs, early maps and the like). Modern photographs are fine when nothing contemporary exists. Apply this to new additions; existing pictures don't need a review.
 - Register screenshots John sends are primary sources: add each to the person's page as a record capture (`evidence.py`, or straight into `data/evidence.json`), with a caption giving the transcription.
+- Names (John's request): use the vernacular form (Maurice, not Mauritius) as the main name, and keep the Latin register form as an alternate ('aka' on the site; an Also Known As fact on Ancestry).
+- Map places are set by hand in `data/geo.json` (no geocoding script). Check each new key on the map: 'Knockany' had been placed in Co. Down; Knockainy, Co. Limerick, is 52.4746, -8.4892 (logainm.ie).
 - Only one chat should push to the repo at a time. Always `git pull --rebase` before pushing.
 
 ## State at the end of the 9 December 2026 session

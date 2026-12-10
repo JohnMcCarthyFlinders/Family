@@ -716,6 +716,12 @@ def apply(d):
         for k in ("ILYNDONSARAH", "ILYNDONJOHN1857", "ILYNDONANN"):
             d["families"]["F74"]["chil"].append(k); d["people"][k]["famc"].append("F74")
 
+    # ---- Prefer the vernacular form of names; keep the Latin register form as an alternate (John McCarthy, 10 Dec 2026) ----
+    if "I262553311972" in d["people"] and d["people"]["I262553311972"]["given"] == "Mauritius":
+        pm = d["people"]["I262553311972"]
+        pm["given"] = "Maurice"
+        pm["aka"] = [n for n in pm.get("aka", []) if n != "Maurice Fitzgerald"] + ["Mauritius Fitzgerald"]
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
