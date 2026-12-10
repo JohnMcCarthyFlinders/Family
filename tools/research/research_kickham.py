@@ -110,6 +110,8 @@ John Kickham of St Johnstown and John Kirkham of Mortlestown were both in the ci
 
 This points to a Kickham family growing up in the Jacobs' circle between the 1660s and 1717, not to a named settler.
 
+**Later 18th-century records fit the tradition.** In 1777 **Henry Kickham of Grove, Gent.** witnessed a lease of land beside Grove to Thomas Barton of Bordeaux. He signed for William Barton, Thomas's son and agent, and swore to the deed in Dublin in February 1778. Grove was the Bartons' seat, and Heffernan says the early Kickhams worked under Barton patronage. In 1790 Charles Kickham of Mullinahone was a **blacksmith**, which fits the farrier-sergeant story of the family's start.
+
 The tree used to carry the line back to the Kirkhams of Poulton-le-Fylde, Lancashire, through a 'Charles Kirkham Kickham' born 1694. That pedigree has been rejected. Kirkham is a common Lancashire name, and nothing connects that particular family to the settler, so those people are no longer shown here.
 """, [],
  ["Unproven generation: from other members' trees; no record names Thomas and Mary Elliot as the parents of Laurence or Thomas.",
@@ -118,9 +120,19 @@ The tree used to carry the line back to the Kirkhams of Poulton-le-Fylde, Lancas
  [HUMI, RODI, HMR, HUM])
 
 addk("I262557481718", """
+**Blacksmith of Mullinahone, 1790.** On 24 April 1790 William Despard of Killaghy leased two holdings to "Chas. Kickham of Mullinahone ... Blacksmith":
+- **A house and land on Killaghy.** The "slated house lately built by the said Chas. Kickham", with its garden, six perches beside the high road to Fethard, and 1a 1r 15p in the next field. It was let for the lives of "Chas. Kickham & Mary Kickham otherwise Coffee his wife, Edwd. Kickham his son, Mary Kickham & Elizh. Kickham his daughters", and of any children still to be born to Charles "on the body of his present wife".
+- **Sixteen acres at Clashaheany,** between the Fethard–Mullinahone road and the road to Drangan, for 99 years.
+
+Both leases were witnessed by Charles and David Oldis of Mullinahone. The first was registered in 1791 and the second in 1796. The register images were read on FamilySearch on 10 Dec 2026.
+
+The first lease is the only record found that names his wife's maiden name, and it says **Coffee**. Mark Humphrys gives her as **Mary Clancey**, from Charles's gravestone and a daughter's baptism in 1810. The two may be one woman whose surname was garbled, or Charles may have married two Marys. The lease also shows that Edward, Mary and Elizabeth were all born by April 1790.
+
 Charles Kickham, farmer, of Mullinahone, appears in a deed of 3 January 1795. He took over a house on 3 acres at Banacrana (Bawnavrona), Slievardagh, for the rest of a 31-year lease made in 1791 by William Lannigan of Lugh, Co. Kilkenny. The Rev. Patrick Fox, parish priest of Kilvemnon, was a witness. Mark Humphrys identifies this Charles as the grandfather of the Fenian Charles J. Kickham. He is said to have been a Protestant who married a Catholic and raised Catholic children.
 
 His place in this tree, as a son of Thomas Kickham and Mary Elliot of Kilvemnon, comes from other members' trees and is not proven. Humphrys thinks Laurence of Kilvemnon was probably his brother.
 """, [],
- ["Unproven: parents. The tree's birth year (1752) and death (30 Dec 1815) come from other members' trees."],
+ ["Unproven: parents. The tree's birth year (1752) and death (30 Dec 1815) come from other members' trees.",
+  "Conflict to resolve: wife Mary 'otherwise Coffee' (lease of 1790) or Mary Clancey (gravestone; 1810 baptism)? Check Mullinahone baptisms after 1809 for the mother's surname, and read the gravestone at Mullinahone.",
+  "Elizabeth was alive by April 1790, so the birth year of 1800 given in the tree is wrong."],
  [HUMI, RODI, HUM])

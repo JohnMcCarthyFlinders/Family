@@ -785,6 +785,20 @@ def apply(d):
     if "I262557481718" in d["people"] and not any(e.get("label","").startswith("Farmer at Mullinahone") for e in d["people"]["I262557481718"]["events"]):
         addev("I262557481718", ev("RESI", "Farmer at Mullinahone; took over a house on 3 acres at Banacrana (deed of 3 Jan 1795)", "3 Jan 1795", [1795,1,3], "Mullinahone, Tipperary, Ireland"))
 
+    # ---- Charles Kickham, blacksmith, 1790 leases (memorials 1791 and no. 324939, 1796) ----
+    if "I262557481718" in d["people"] and not any("Blacksmith" in (e.get("label") or "") for e in d["people"]["I262557481718"]["events"]):
+        addev("I262557481718", ev("OCCU", "Blacksmith of Mullinahone; leased a slated house he had built on Killaghy, and 16 acres at Clashaheany, from William Despard", "24 Apr 1790", [1790,4,24], "Mullinahone, Tipperary, Ireland"))
+    if "I262557482036" in d["people"]:
+        for e in d["people"]["I262557482036"]["events"]:
+            if e["type"] == "BIRT" and e.get("date") == "1800":
+                e["date"] = "before Apr 1790"; e["sort"] = [1789]
+                note("I262557482036", "Born before April 1790: she is named as a daughter of Charles Kickham in his lease of 24 Apr 1790. The tree's earlier date (1800) did not fit.")
+    if "I262557482026" in d["people"]:
+        d["people"]["I262557482026"].setdefault("aka", [])
+        if "Mary Coffee" not in d["people"]["I262557482026"]["aka"]:
+            d["people"]["I262557482026"]["aka"].append("Mary Coffee")
+            note("I262557482026", "Charles Kickham's lease of 24 Apr 1790 names his wife as 'Mary Kickham otherwise Coffee'. Her gravestone inscription for Charles and a baptism of 1810 call her Clancey or Clancy. Which is her maiden name, or whether Charles married twice, is unresolved.")
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
