@@ -42,6 +42,63 @@
   "via": "FamilySearch index of the Catholic parish registers (National Library of Ireland microfilms)"
  },
  {
+  "id": "ev-kickham-john-deed-1717",
+  "file": "media/evidence/kickham-john-deed-1717.jpg",
+  "thumb": "media/evidence/thumb/kickham-john-deed-1717.jpg",
+  "title": "John Kickham of St Johnstown, yeoman: witness to a deed, 17 Feb 1717 (Registry of Deeds index extract)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Memorial 15523 (vol. 26, p. 298), registered 5 May 1720: Bacon mortgage of 126a at Garranquoile, Middlethird; witnesses Matthew and John Jacob, Edmund Headen and John Kickham, all yeomen of St Johnstown. The earliest Kickham found in a Tipperary record.",
+  "year": 1717,
+  "people": [
+   "I262557482003"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 1202,
+  "url": "https://irishdeedsindex.net/search/index.php",
+  "via": "Registry of Deeds Index Project"
+ },
+ {
+  "id": "ev-kirkham-john-deed-1720",
+  "file": "media/evidence/kirkham-john-deed-1720.jpg",
+  "thumb": "media/evidence/thumb/kirkham-john-deed-1720.jpg",
+  "title": "John Kirkham of Mortlestown: witness to an earlier deed, recited in a lease of 30 May 1720 (Registry of Deeds index extract)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Memorial 70143 (vol. 101, p. 120), registered 24 Nov 1740: Everard of Fethard to John Jacob of Coolmore. Probably the same man as John Kickham of St Johnstown (1717), both being in the Jacob family's circle.",
+  "year": 1720,
+  "people": [
+   "I262557482003"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 1390,
+  "url": "https://irishdeedsindex.net/search/index.php",
+  "via": "Registry of Deeds Index Project"
+ },
+ {
+  "id": "ev-kickham-charles-deed-1795",
+  "file": "media/evidence/kickham-charles-deed-1795.jpg",
+  "thumb": "media/evidence/thumb/kickham-charles-deed-1795.jpg",
+  "title": "Charles Kickham, farmer, of Mullinahone: assignment of a house on 3 acres at Banacrana, 3 Jan 1795 (Registry of Deeds index extract)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Memorial 312096 (vol. 487, p. 106): Patrick and Grace Kelly (widow of David Oldis) assigned to Charles the rest of a 31-year lease of 1791 from William Lannigan of Lugh; witness the Rev. Patrick Fox, PP of Kilvemnon.",
+  "year": 1795,
+  "people": [
+   "I262557481718"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 1104,
+  "url": "https://irishdeedsindex.net/search/index.php",
+  "via": "Registry of Deeds Index Project"
+ },
+ {
   "id": "ev-kickham-john-1814-sponsors",
   "file": "media/evidence/kickham-john-1814-sponsors.jpg",
   "thumb": "media/evidence/thumb/kickham-john-1814-sponsors.jpg",

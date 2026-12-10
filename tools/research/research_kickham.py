@@ -96,14 +96,24 @@ Thomas Kickham of Kilvemnon, near Mullinahone, is the earliest Kickham now shown
 
 **The Cromwellian tradition.** Family historians (Maher 1955, Heffernan 1958, Comerford 1979) say the Kickhams descend from a Protestant settler of the 1650s named Kirkham, born in Lancashire. He was a farrier-sergeant in Cromwell's army who was given land in Tipperary. Heffernan adds that a Kickham was town clerk of Cashel in 1672. No record has yet named the settler. The burnt Act of Settlement rolls once listed a Thomas Kirkham among the certificates for adventurers and soldiers, and a Robert Kirkam, a London bowyer, among the adventurers. Nothing ties either man to Mullinahone.
 
-**Early deeds.** The Registry of Deeds index has three early entries:
-- John Kickham, yeoman, of St Johnstown (near Fethard), in a deed of 1717.
-- John Kirkham of Mortlestown, Co. Tipperary, in a lease of 1720. If this is the same man, the Kickham and Kirkham spellings were used for one family in the 1700s.
-- Charles Kickham, farmer, of Mullinahone, who took a house on 3 acres at Banacrana (Bawnavrona) in 1795.
+**Early deeds.** The Registry of Deeds Index Project has only three Kickham or Kirkham entries for Tipperary (extracts read by John McCarthy):
+- **17 Feb 1717.** John Kickham, yeoman, of St Johnstown near Fethard, witnessed a mortgage of 126 acres at Garranquoile, Middlethird. The Bacons were the borrowers and Samuel Jacob of Ballinagarry the lender. His fellow witnesses were Matthew and John Jacob and Edmund Headen, all yeomen of St Johnstown (memorial 15523).
+- **30 May 1720.** John Kirkham of Mortlestown witnessed an earlier deed recited in a lease. In that lease the Everards of Fethard let land to John Jacob of Coolmore, gent; Matthew Jacob of Mobarnane was his executor (memorial 70143, registered 1740). This is probably the Mortlestown in Cooleagh parish, Middlethird, a few miles from Fethard.
+- **3 Jan 1795.** Charles Kickham, farmer, of Mullinahone, took over a house on 3 acres at Banacrana (Bawnavrona), Slievardagh. It came from Patrick and Grace Kelly, widow of David Oldis, for the rest of a 31-year lease made in 1791 by William Lannigan of Lugh. The witnesses included the Rev. Patrick Fox, parish priest of Kilvemnon (memorial 312096).
+
+John Kickham of St Johnstown and John Kirkham of Mortlestown were both in the circle of the Jacobs, a Cromwellian-settler family of the Fethard district. They were very probably the same man, which would show the Kirkham and Kickham spellings used for one person within three years. That fits the tradition of a Kirkham settler in Middlethird, though it does not name him or connect John to the Mullinahone Kickhams.
 
 The tree used to carry the line back to the Kirkhams of Poulton-le-Fylde, Lancashire, through a 'Charles Kirkham Kickham' born 1694. That pedigree has been rejected. Kirkham is a common Lancashire name, and nothing connects that particular family to the settler, so those people are no longer shown here.
 """, [],
  ["Unproven generation: from other members' trees; no record names Thomas and Mary Elliot as the parents of Laurence or Thomas.",
-  "To identify the settler: search Laffan's Hearth Money Records (1665-67) for Kirkham or Kickham in Middlethird and Slievardagh; Cashel corporation records for the 1672 town clerk; the Registry of Deeds memorials of 1717 (vol. 26, p. 298, no. 15523) and 1720 (vol. 101, p. 120, no. 70143), whose images are on FamilySearch.",
+  "To identify the settler: search Laffan's Hearth Money Records (1665-67) for Kirkham or Kickham in Middlethird and Slievardagh; Cashel corporation records for the 1672 town clerk; the full memorial images for 1717 (vol. 26, p. 298, no. 15523; image 499 of the memorial book) and 1720 (vol. 101, p. 120, no. 70143; image 66), which may give more than the index abstracts; and the Jacob family's deeds, where John Kickham may appear again.",
   "A Lancashire link would need the settler named in an Irish record and then found in a Lancashire parish register; family tradition alone cannot choose among the many Lancashire Kirkham families."],
  [HUMI, RODI, HMR, HUM])
+
+addk("I262557481718", """
+Charles Kickham, farmer, of Mullinahone, appears in a deed of 3 January 1795. He took over a house on 3 acres at Banacrana (Bawnavrona), Slievardagh, for the rest of a 31-year lease made in 1791 by William Lannigan of Lugh, Co. Kilkenny. The Rev. Patrick Fox, parish priest of Kilvemnon, was a witness. Mark Humphrys identifies this Charles as the grandfather of the Fenian Charles J. Kickham. He is said to have been a Protestant who married a Catholic and raised Catholic children.
+
+His place in this tree, as a son of Thomas Kickham and Mary Elliot of Kilvemnon, comes from other members' trees and is not proven. Humphrys thinks Laurence of Kilvemnon was probably his brother.
+""", [],
+ ["Unproven: parents. The tree's birth year (1752) and death (30 Dec 1815) come from other members' trees."],
+ [HUMI, RODI, HUM])

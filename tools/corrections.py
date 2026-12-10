@@ -781,6 +781,10 @@ def apply(d):
         detach_child(d, "I262557481717", f80,
                      "Laurence Kickham of Kilvemnon was also listed as a son of Charles Joseph Kickham, who appears elsewhere in the tree as his brother; that link was removed.")
 
+    # ---- Charles Kickham, Mullinahone, 1795 deed (Registry of Deeds memorial 312096) ----
+    if "I262557481718" in d["people"] and not any(e.get("label","").startswith("Farmer at Mullinahone") for e in d["people"]["I262557481718"]["events"]):
+        addev("I262557481718", ev("RESI", "Farmer at Mullinahone; took over a house on 3 acres at Banacrana (deed of 3 Jan 1795)", "3 Jan 1795", [1795,1,3], "Mullinahone, Tipperary, Ireland"))
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
