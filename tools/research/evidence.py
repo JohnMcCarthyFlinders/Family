@@ -56,8 +56,8 @@ E = [
   "https://www.irishgenealogy.ie/view/?record_id=cide-4003396", 1894, IG),
  ("1796703213978-nmjsca-28990470.png", "kennington-moses-gamble-1862", ["I262553184620", "I262553185316"],
   "Moses Kennington ('Kensington') and Jane Gamble: civil marriage, 1 Oct 1862",
-  "Registered in Waterford district (the ceremony was at Kilmeaden). The register gives Moses as 30, a bachelor and farmer of Bessborough, and leaves his father's name blank.",
-  "https://www.irishgenealogy.ie/view/?record_id=cima-3314790", 1862, IG),
+  "Registered in Waterford district; married by licence in the parish church of Kilmeaden. The register gives Moses ('Kensington') as 30, a bachelor and farmer of Bessborough, and leaves his father's name blank. Jane Gamble, of full age, spinster, was the daughter of Richard Gamble, farmer.",
+  "https://www.irishgenealogy.ie/view/?record_id=cima-3314790", 1862, "Register image captured by John McCarthy (civil records, irishgenealogy.ie)"),
 ]
 
 CC = "Clergy of the Church of England Database (CCEd)"
@@ -228,8 +228,16 @@ def main(repo):
         w, h = Image.open(os.path.join(repo, f)).size
         js.append({"id": "ev-" + slug, "file": f, "thumb": th, "title": title, "cat": "record", "date": "", "place": "",
                    "desc": desc, "year": year, "people": people, "prim": [], "w": w, "h": h, "url": url, "via": via})
-    json.dump(js, open(os.path.join(repo, "data/evidence.json"), "w"), ensure_ascii=False, indent=1)
-    print(len(js), "evidence captures")
+    # Keep captures added straight to data/evidence.json (e.g. by another session) that this list doesn't build.
+    path = os.path.join(repo, "data/evidence.json")
+    ours = {x["id"] for x in js}
+    try:
+        kept = [x for x in json.load(open(path)) if x["id"] not in ours]
+    except (OSError, ValueError):
+        kept = []
+    js += kept
+    json.dump(js, open(path, "w"), ensure_ascii=False, indent=1)
+    print(len(js), "evidence captures,", len(kept), "kept from data/evidence.json")
 
 
 if __name__ == "__main__":
