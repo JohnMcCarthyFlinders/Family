@@ -414,3 +414,43 @@ The family's photographs include a hurling team and a marriage licence for Tom a
 """, [rec("1911 census return, Mortlestown (Form A, p.1)", "nai002734412"), D1928BB], [
   "The 'Thomas P.' who registered Bridget Byrne's death could in principle be another McCarthy grandson of Kate, but Tom is the only Thomas in the family; the middle initial (P) is not yet confirmed for him.",
   "His emigration, his marriage to Christine, and his US records (passenger list, naturalisation, 1940 and 1950 censuses) are not yet researched."], [])
+
+# ---- Eugene Byrne's family: Glanworth & Ballindangan baptisms and the 1911 census (Ancestry hints, 10 Dec 2026) ----
+def anc(label, rid): return {"label": label + " (Ancestry index)", "url": "https://www.ancestry.com.au/search/collections/61039/records/" + rid}
+B1850 = anc("Baptism: Bridget Byrnes, 14 Sep 1850, Glanworth and Ballindangan; father Eugene, mother Bridget Callaghan", "6127752")
+B1845 = anc("Baptism: Catharina Byrne, 12 Feb 1845, Glanworth and Ballindangan, of Gortnahown; father 'Ed', mother Bridget Callaghan", "6126788")
+B1838 = anc("Baptism: John Byrne, 11 Jan 1838, Glanworth and Ballindangan; father Eugene", "6124858")
+B1839 = anc("Baptism: Alicia Burn, 4 Nov 1839, Glanworth and Ballindangan; father Eugene", "6125319")
+B1841 = anc("Baptism: David Burn, 30 Jun 1841, Glanworth and Ballindangan; father Eugene", "6125771")
+B1849 = anc("Baptism: Margaret Byrne, 4 Apr 1849, Glanworth and Ballindangan; father Eugene", "6127569")
+C1911_KILLALLY = rec("1911 census return, Killally East, Kilworth, house 3: David Barry, physician, and his aunt Bridget Byrne (Form A)", "nai001933369")
+
+R[EB]["bio"] = R[EB]["bio"].replace(
+  "His daughter Kate married",
+  "Eugene's wife was Bridget Callaghan. Their children were baptised in the neighbouring Catholic parish of Glanworth and Ballindangan: John (1838), Alice (1839), David (1841), Catherine (1845), Margaret (1849) and Bridget (1850). In 1845 the family was living at Gortnahown, a townland in Glanworth parish, a few miles west of Kilworth; by 1852 they were farming at Graigue.\n\nHis daughter Kate married")
+R[EB]["bio"] = R[EB]["bio"].replace("very probably a son.", "his eldest son, baptised in 1838.")
+R[EB]["records"] = R[EB]["records"] + [B1838, B1839, B1841, B1845, B1849, B1850]
+R[EB]["checks"] = [c for c in R[EB]["checks"] if not c.startswith("His wife is not known") and not c.startswith("John Byrne, the informant")] + [
+  "The 1828 tithe entry at Graigue may be a different Eugene Byrne, since the family was living at Gortnahown in Glanworth parish in 1845. Griffith's for Glanworth parish (about 1851) would show whether he still held land there.",
+  "John Byrne, the 1879 informant, is taken to be the son baptised in 1838; the death register does not state the relationship."]
+
+R[KB]["bio"] = R[KB]["bio"].replace("was born at Kilworth, Co. Cork, about 1847,",
+  "was very probably the Catharina Byrne baptised at Glanworth, Co. Cork, on 12 February 1845, a daughter of Eugene Byrne and Bridget Callaghan of Gortnahown (her age at death, 79, fits 1845),") if "was born at Kilworth, Co. Cork, about 1847," in R[KB]["bio"] else R[KB]["bio"]
+R[KB]["records"] = R[KB]["records"] + [B1845]
+R[KB]["checks"] = [c for c in R[KB]["checks"] if not c.startswith("Her mother is not yet known")] + [
+  "Her baptism is matched by name, parents and age only: the 1845 entry gives the father as 'Ed' rather than Eugene. Her mother, Bridget Callaghan, is named in her sister Bridget's 1850 baptism."]
+
+BB = "IBYRNEBRIDGET"
+R[BB]["bio"] = """
+Bridget Byrne was baptised at Glanworth, Co. Cork, on 14 September 1850, the youngest known child of Eugene Byrne and Bridget Callaghan, who later farmed at Graigue, Kilworth. She was the younger sister of Kate Byrne, who married Maurice Fitzgerald of Mortlestown, and very probably the Bridget Byrne who witnessed Kate's wedding at Mallow in 1870.
+
+She never married. In 1901 she was living with her widowed sister at Mortlestown, Ardpatrick, both described as annuitants, with incomes of their own. By 1911 she was back near Kilworth, keeping house at Killally East for her nephew Dr David Barry, 45 and unmarried, a physician and surgeon. He was the son of one of her sisters, so Alice or Margaret Byrne married a Barry.
+
+She later lived at Kilfinane with Kate's McCarthy grandchildren, and died there on 2 November 1927, aged 76, of a cerebral haemorrhage. Her death register calls her a spinster and a farmer's daughter; the informant was her grand-nephew Thomas P. McCarthy, who was with her when she died.
+"""
+R[BB]["records"] = [B1850, C1901_MORT17, C1911_KILLALLY, D1928BB]
+R[BB]["checks"] = [
+  "Her age in 1901 (42) is about eight years too young; her baptism (1850), the 1911 census (61) and her death (76) agree.",
+  "Dr David Barry of Killally East (born about 1866) is not yet placed: his mother was one of Bridget's sisters, probably Alice (1839) or Margaret (1849). A Barry–Byrne marriage in the Fermoy or Mitchelstown area in the early 1860s would settle it."]
+R[KB]["bio"] = R[KB]["bio"].replace("of Gortnahown (her age at death, 79, fits 1845), a daughter of Eugene Byrne of Kilworth. She married",
+  "of Gortnahown, who later farmed at Graigue, Kilworth (her age at death, 79, fits 1845). She married")

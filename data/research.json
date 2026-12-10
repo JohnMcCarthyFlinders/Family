@@ -88,7 +88,7 @@
   "checks": []
  },
  "I262552326857": {
-  "bio": "Kate Byrane (also written Byrne) was born at Kilworth, Co. Cork, about 1847, a daughter of Eugene Byrne of Kilworth. She married Maurice Fitzgerald in the Catholic church at Mallow in February 1870. The civil register describes him as a bachelor and farmer of Mortlestown, Co. Limerick, son of Maurice Fitzgerald, farmer, and her as a spinster of Kilworth, daughter of Eugene Byrne, farmer. The witnesses were J. G. Fitzgerald, probably one of Maurice's brothers, and Bridget Byrne, probably Kate's sister or another relative. She was widowed in 1895. The 1911 census return for her daughter Norah's household at Mortlestown includes a 64-year-old widowed \"mother-in-law\" named Kate, which the tree takes to be her. She died at Ardpatrick on 5 August 1924.\n\nOn census night 1901, six years a widow, she was living in her own house at Mortlestown as \"Catherine Fitzgerald\", 50, an annuitant, born in Co. Cork, who could read and write and spoke Irish and English. With her were her unmarried sister Bridget Byrne, also an annuitant, and her three-year-old granddaughter Catherine McCarthy (Kathleen, Norah's eldest daughter). Kathleen was also entered on her parents' return in Kilfinane that night, so she was counted twice. Her brother-in-law William Fitzgerald was farming in the same townland. Her death in 1924 was registered at Kilmallock as Katherine Fitzgerald, aged 79. Her sister Bridget outlived her: she died at Kilfinane on 2 November 1927, aged 76, and her death was registered by her grand-nephew Thomas P. McCarthy, Kate's grandson, who was with her when she died.",
+  "bio": "Kate Byrane (also written Byrne) was very probably the Catharina Byrne baptised at Glanworth, Co. Cork, on 12 February 1845, a daughter of Eugene Byrne and Bridget Callaghan of Gortnahown, who later farmed at Graigue, Kilworth (her age at death, 79, fits 1845). She married Maurice Fitzgerald in the Catholic church at Mallow in February 1870. The civil register describes him as a bachelor and farmer of Mortlestown, Co. Limerick, son of Maurice Fitzgerald, farmer, and her as a spinster of Kilworth, daughter of Eugene Byrne, farmer. The witnesses were J. G. Fitzgerald, probably one of Maurice's brothers, and Bridget Byrne, probably Kate's sister or another relative. She was widowed in 1895. The 1911 census return for her daughter Norah's household at Mortlestown includes a 64-year-old widowed \"mother-in-law\" named Kate, which the tree takes to be her. She died at Ardpatrick on 5 August 1924.\n\nOn census night 1901, six years a widow, she was living in her own house at Mortlestown as \"Catherine Fitzgerald\", 50, an annuitant, born in Co. Cork, who could read and write and spoke Irish and English. With her were her unmarried sister Bridget Byrne, also an annuitant, and her three-year-old granddaughter Catherine McCarthy (Kathleen, Norah's eldest daughter). Kathleen was also entered on her parents' return in Kilfinane that night, so she was counted twice. Her brother-in-law William Fitzgerald was farming in the same townland. Her death in 1924 was registered at Kilmallock as Katherine Fitzgerald, aged 79. Her sister Bridget outlived her: she died at Kilfinane on 2 November 1927, aged 76, and her death was registered by her grand-nephew Thomas P. McCarthy, Kate's grandson, who was with her when she died.",
   "records": [
    {
     "label": "1911 census return, Mortlestown (Form A, p.1)",
@@ -109,12 +109,16 @@
    {
     "label": "Death: Bridget Byrne, 2 Nov 1927 (registered Feb 1928), Kilfinane; spinster, 76, daughter of a farmer; informant Thomas P. McCarthy, grand-nephew (register read by John McCarthy) (irishgenealogy.ie index)",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cide-1649777"
+   },
+   {
+    "label": "Baptism: Catharina Byrne, 12 Feb 1845, Glanworth and Ballindangan, of Gortnahown; father 'Ed', mother Bridget Callaghan (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6126788"
    }
   ],
   "checks": [
    "The day of the marriage is given as 18, 23 and 28 February 1870 in different sources; the register image on irishgenealogy.ie would settle it.",
    "The 1911 return lists the mother-in-law as Kate McCarthy, 64, born in Co. Cork. Thomas McCarthy's own mother was born in Co. Limerick (1901 census), so this is Kate Fitzgerald née Byrne entered under the household's surname. Resolved.",
-   "Her mother is not yet known. The Kilworth Catholic baptism registers (from 1829) should name her."
+   "Her baptism is matched by name, parents and age only: the 1845 entry gives the father as 'Ed' rather than Eugene. Her mother, Bridget Callaghan, is named in her sister Bridget's 1850 baptism."
   ]
  },
  "I262552054140": {
@@ -2360,7 +2364,7 @@
   "refs": []
  },
  "I262553311260": {
-  "bio": "Eugene Byrne was born about 1806 and farmed at Graigue, just outside Kilworth, Co. Cork. The tithe applotment of 1828 lists him with 123 acres, the second largest holding in the townland (tithe acres were usually the larger Irish acre).\n\nGriffith's Valuation (1852) shows him holding a house, offices and 43 acres at Graigue from Messrs Aylmer and Twiste, valued at £54 5s, with good land valued at more than £1 an acre. Five cottages on his holding were let to David Finn, Margaret McNamara, James Hanlon, John Gearan and Daniel Fenton, probably labourers who worked his farm.\n\nHis daughter Kate married Maurice Fitzgerald of Mortlestown in 1870, and his daughter Bridget, who never married, later lived with Kate at Mortlestown. Eugene died at Kilworth on 25 August 1879, aged 73, after three months' illness with an ulcerated stomach. He was still married, so his wife outlived him. The death was registered by John Byrne, who was with him when he died, very probably a son.",
+  "bio": "Eugene Byrne was born about 1806 and farmed at Graigue, just outside Kilworth, Co. Cork. The tithe applotment of 1828 lists him with 123 acres, the second largest holding in the townland (tithe acres were usually the larger Irish acre).\n\nGriffith's Valuation (1852) shows him holding a house, offices and 43 acres at Graigue from Messrs Aylmer and Twiste, valued at £54 5s, with good land valued at more than £1 an acre. Five cottages on his holding were let to David Finn, Margaret McNamara, James Hanlon, John Gearan and Daniel Fenton, probably labourers who worked his farm.\n\nEugene's wife was Bridget Callaghan. Their children were baptised in the neighbouring Catholic parish of Glanworth and Ballindangan: John (1838), Alice (1839), David (1841), Catherine (1845), Margaret (1849) and Bridget (1850). In 1845 the family was living at Gortnahown, a townland in Glanworth parish, a few miles west of Kilworth; by 1852 they were farming at Graigue.\n\nHis daughter Kate married Maurice Fitzgerald of Mortlestown in 1870, and his daughter Bridget, who never married, later lived with Kate at Mortlestown. Eugene died at Kilworth on 25 August 1879, aged 73, after three months' illness with an ulcerated stomach. He was still married, so his wife outlived him. The death was registered by John Byrne, who was with him when he died, his eldest son, baptised in 1838.",
   "records": [
    {
     "label": "Griffith's Valuation, Graigue, parish of Kilworth, 1852: Eugene Byrne (Libraries Ireland)",
@@ -2373,12 +2377,36 @@
    {
     "label": "1901 census return, Mortlestown house 17: Catherine Fitzgerald, Bridget Byrne, Catherine McCarthy (Form A)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000986992"
+   },
+   {
+    "label": "Baptism: John Byrne, 11 Jan 1838, Glanworth and Ballindangan; father Eugene (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6124858"
+   },
+   {
+    "label": "Baptism: Alicia Burn, 4 Nov 1839, Glanworth and Ballindangan; father Eugene (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6125319"
+   },
+   {
+    "label": "Baptism: David Burn, 30 Jun 1841, Glanworth and Ballindangan; father Eugene (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6125771"
+   },
+   {
+    "label": "Baptism: Catharina Byrne, 12 Feb 1845, Glanworth and Ballindangan, of Gortnahown; father 'Ed', mother Bridget Callaghan (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6126788"
+   },
+   {
+    "label": "Baptism: Margaret Byrne, 4 Apr 1849, Glanworth and Ballindangan; father Eugene (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6127569"
+   },
+   {
+    "label": "Baptism: Bridget Byrnes, 14 Sep 1850, Glanworth and Ballindangan; father Eugene, mother Bridget Callaghan (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6127752"
    }
   ],
   "checks": [
    "The fall from 123 acres in 1828 to 43 in 1852 may partly reflect different acres (Irish acres in the tithe, statute acres in Griffith's), but he may also have given up land during the Famine years.",
-   "His wife is not known. The Kilworth Catholic registers, which begin in 1829, should show the baptisms of Kate (about 1847) and Bridget (about 1852-59) with their mother's name.",
-   "John Byrne, the informant at his death in 1879, is probably a son; nothing yet confirms it."
+   "The 1828 tithe entry at Graigue may be a different Eugene Byrne, since the family was living at Gortnahown in Glanworth parish in 1845. Griffith's for Glanworth parish (about 1851) would show whether he still held land there.",
+   "John Byrne, the 1879 informant, is taken to be the son baptised in 1838; the death register does not state the relationship."
   ],
   "refs": []
  },
@@ -2413,11 +2441,19 @@
   "refs": []
  },
  "IBYRNEBRIDGET": {
-  "bio": "Bridget Byrne was a daughter of Eugene Byrne, a farmer at Graigue, Kilworth, Co. Cork, and the younger sister of Kate Byrne, who married Maurice Fitzgerald of Mortlestown. She was very probably the Bridget Byrne who witnessed Kate's wedding at Mallow in 1870.\n\nShe never married. In 1901 she was living with her widowed sister at Mortlestown, Ardpatrick, both of them described as annuitants, so both had an income of their own. She later lived at Kilfinane with Kate's McCarthy grandchildren, and died there on 2 November 1927, aged 76, of a cerebral haemorrhage. Her death register calls her a spinster and a farmer's daughter; the informant was her grand-nephew Thomas P. McCarthy, who was with her when she died.",
+  "bio": "\nBridget Byrne was baptised at Glanworth, Co. Cork, on 14 September 1850, the youngest known child of Eugene Byrne and Bridget Callaghan, who later farmed at Graigue, Kilworth. She was the younger sister of Kate Byrne, who married Maurice Fitzgerald of Mortlestown, and very probably the Bridget Byrne who witnessed Kate's wedding at Mallow in 1870.\n\nShe never married. In 1901 she was living with her widowed sister at Mortlestown, Ardpatrick, both described as annuitants, with incomes of their own. By 1911 she was back near Kilworth, keeping house at Killally East for her nephew Dr David Barry, 45 and unmarried, a physician and surgeon. He was the son of one of her sisters, so Alice or Margaret Byrne married a Barry.\n\nShe later lived at Kilfinane with Kate's McCarthy grandchildren, and died there on 2 November 1927, aged 76, of a cerebral haemorrhage. Her death register calls her a spinster and a farmer's daughter; the informant was her grand-nephew Thomas P. McCarthy, who was with her when she died.\n",
   "records": [
+   {
+    "label": "Baptism: Bridget Byrnes, 14 Sep 1850, Glanworth and Ballindangan; father Eugene, mother Bridget Callaghan (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6127752"
+   },
    {
     "label": "1901 census return, Mortlestown house 17: Catherine Fitzgerald, Bridget Byrne, Catherine McCarthy (Form A)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000986992"
+   },
+   {
+    "label": "1911 census return, Killally East, Kilworth, house 3: David Barry, physician, and his aunt Bridget Byrne (Form A)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai001933369"
    },
    {
     "label": "Death: Bridget Byrne, 2 Nov 1927 (registered Feb 1928), Kilfinane; spinster, 76, daughter of a farmer; informant Thomas P. McCarthy, grand-nephew (register read by John McCarthy) (irishgenealogy.ie index)",
@@ -2425,7 +2461,8 @@
    }
   ],
   "checks": [
-   "Her age is inconsistent: 42 in 1901 (born about 1859) but 76 at her death in 1927 (born about 1851). The Kilworth Catholic baptism register would settle it."
+   "Her age in 1901 (42) is about eight years too young; her baptism (1850), the 1911 census (61) and her death (76) agree.",
+   "Dr David Barry of Killally East (born about 1866) is not yet placed: his mother was one of Bridget's sisters, probably Alice (1839) or Margaret (1849). A Barry–Byrne marriage in the Fermoy or Mitchelstown area in the early 1860s would settle it."
   ],
   "refs": []
  },

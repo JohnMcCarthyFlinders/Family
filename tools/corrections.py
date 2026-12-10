@@ -613,6 +613,27 @@ def apply(d):
         addev("I262553311260", ev("RESI", "Residence", "1852", [1852, 0, 0], "Graigue, Kilworth, Cork, Ireland"))
         addev("I262552326857", ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "Mortlestown, Ardpatrick, Limerick, Ireland"))
 
+    # ---- Eugene Byrne's family from the Glanworth & Ballindangan Catholic registers (Ancestry index), 10 Dec 2026 ----
+    if "I262553311260" in d["people"] and "ICALLAGHANBRIDGET" not in d["people"]:
+        fam = d["people"]["I262553311260"]["fams"][0]
+        addp("ICALLAGHANBRIDGET", "Bridget", "Callaghan", "F", [])
+        d["families"][fam]["wife"] = "ICALLAGHANBRIDGET"; d["people"]["ICALLAGHANBRIDGET"]["fams"].append(fam)
+        G = "Glanworth and Ballindangan, Cork, Ireland"
+        for pid, given, date, sort in [("IBYRNEJOHN1838", "John", "11 Jan 1838", [1838, 1, 11]),
+                                       ("IBYRNEALICE1839", "Alice", "4 Nov 1839", [1839, 11, 4]),
+                                       ("IBYRNEDAVID1841", "David", "30 Jun 1841", [1841, 6, 30]),
+                                       ("IBYRNEMARGARET1849", "Margaret", "4 Apr 1849", [1849, 4, 4])]:
+            addp(pid, given, "Byrne", "M" if given in ("John", "David") else "F", [ev("BAPM", "Baptism", date, sort, G)])
+            d["families"][fam]["chil"].append(pid); d["people"][pid]["famc"].append(fam)
+        b = d["people"]["IBYRNEBRIDGET"]
+        b["events"] = [e for e in b["events"] if e["type"] != "BIRT"] + [
+            ev("BAPM", "Baptism", "14 Sep 1850", [1850, 9, 14], G),
+            ev("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], "Killally East, Kilworth, Cork, Ireland")]
+        addev("I262552326857", {"type": "BAPM", "label": "Baptism", "date": "12 Feb 1845", "sort": [1845, 2, 12], "place": G,
+              "note": "Probable: Catharina, daughter of 'Ed' [Eugene] Byrne and Bridget Callaghan, of Gortnahown"})
+        addev("I262553311260", ev("RESI", "Residence", "1845", [1845, 2, 12], "Gortnahown, Glanworth, Cork, Ireland"))
+        note("ICALLAGHANBRIDGET", "Named as the mother in the baptisms of Bridget (1850) and Catharina (1845) Byrne, Glanworth and Ballindangan Catholic registers (Ancestry index).")
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
