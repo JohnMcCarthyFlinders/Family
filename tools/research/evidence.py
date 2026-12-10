@@ -200,13 +200,21 @@ E += [
   "Entry 436, Kilworth district, Fermoy union. Father Timothy Barry, farmer, of Ballylegan; mother Hanna Barry, formerly Byrne. Registered by the father on 31 Aug 1866. This is what ties Dr David Barry to the Byrnes.",
   "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=David&lastname=Barry&location=Fermoy&yearStart=1866&yearEnd=1866&event-birth=1", 1866, JM + " (civil register, irishgenealogy.ie)"),
  (U + "8e86efdc-image.png", "oneill-edmond-death-1889", ["IONEILLEDMUND", "IONEILLPHILIP"],
-  "Edmond O'Neill: civil death register, Ballycrenane, 7 Aug 1889",
-  "Entry 24, Youghal district. Married, 80, farmer; apoplexy four weeks; informant Philip O'Neill, son, present at death, of Mount Belle. Registered 2 Sep 1889.",
+  "Edmond O'Neill: civil death register, Ballycarnane, Killeagh, 7 Aug 1889",
+  "Entry 24, Youghal district. Died at Ballycarnane; married, 80, farmer; apoplexy four weeks; informant Philip O'Neill, son, present at death, of Mount Belle (Mountbell, the next townland). Registered 2 Sep 1889.",
   "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Edmond&lastname=O%27Neill&location=Youghal&yearStart=1889&yearEnd=1889&event-death=1", 1889, JM + " (civil register, irishgenealogy.ie)"),
  (U + "2a4626b0-image.png", "oneill-philip-baptism", ["IONEILLPHILIP", "IONEILLEDMUND", "IMCCARTHYMARY_ON"],
-  "Philip O'Neill: Catholic baptism, son of Edmund Neile and Mary McCarthy",
+  "Philip O'Neill: Catholic baptism, Killeagh, 8 Aug 1839",
   "Line 8: Philip, father Edmund Neile, mother Mary McCarthy, sponsors Philip Neile and Margaret McCarthy. The clerk first wrote the child as Edmund and the father as Philip, then struck both through and swapped them.",
-  "https://www.ancestry.com.au/search/collections/61039/?name=Philip_Neile&father=Edmund&mother=Mary_McCarthy", None, JM + " (Catholic parish register, NLI microfilm, via Ancestry)"),
+  ANC + "6043067", 1839, JM + " (Catholic parish register, NLI microfilm, via Ancestry)"),
+]
+
+GVL = "Griffith's Valuation, printed 1853 (page image, Libraries Ireland)"
+E += [
+ ("/home/claude/griffith_ballycarnane.png", "oneill-griffith-ballycarnane-1853", ["IONEILLEDMUND", "IONEILLPHILIP"],
+  "Edward [Edmund] O'Neill: Griffith's Valuation, Ballycarnane, Killeagh, 1853",
+  "Last line of the townland: Edward O'Neill held house, offices and land from John Courtney, 41a 2r 9p; land £38 5s, buildings £1 15s, total £40. Denis Ahern farmed in the same townland. Edmund died here in 1889, and his son Philip had the farm in 1901.",
+  "https://griffiths.librariesireland.ie/page/54033?record=334069", 1853, GVL),
 ]
 
 

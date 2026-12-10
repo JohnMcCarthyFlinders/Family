@@ -2186,11 +2186,21 @@
    {
     "label": "Civil death: Kate Ahern, 17 Aug 1892, Market Square, Youghal, married, 46, shopkeeper; informant Michael Ahern, husband (register entry read by John McCarthy)",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cide-3738717"
+   },
+   {
+    "label": "Marriage: Kate O'Neil and Michael Ahern, 26 Jan 1868, Youghal; her parents Edmond O'Neil and Mary McCarthy (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/9271952"
+   },
+   {
+    "label": "Find a Grave memorial 282268824: Kate O'Neill Ahern, d. 17 Aug 1891 [1892], The Hill Cemetery, Ballymacoda (no photograph)",
+    "url": "https://www.findagrave.com/memorial/282268824"
    }
   ],
   "checks": [
    "The other tree calls her 'Kate the Fenian', a nickname with no source yet found.",
-   "No older children found. The civil birth index before 1900 leaves the mother's maiden name blank, so it can't be searched by mother. Ancestry's index of the Youghal Catholic baptism registers (to 1880) has about 80 Ahern baptisms for 1868-80, and none is for a Michael with a Kate or Catherine. Older children may have been baptised elsewhere, or under a spelling such as Hearn, or there may simply have been none that survived."
+   "No older children found. The civil birth index before 1900 leaves the mother's maiden name blank, so it can't be searched by mother. Ancestry's index of the Youghal Catholic baptism registers (to 1880) has about 80 Ahern baptisms for 1868-80, and none is for a Michael with a Kate or Catherine. Older children may have been baptised elsewhere, or under a spelling such as Hearn, or there may simply have been none that survived.",
+   "Her parents are confirmed by the Catholic index of her 1868 marriage: Edmond O'Neil and Mary McCarthy. Her family farmed at Ballycarnane, Killeagh; her brother Philip was baptised there in 1839 and her sister Mary in 1846, but her own baptism is not yet found.",
+   "Find a Grave lists Kate O'Neill Ahern, died 17 August 1891, at The Hill Cemetery, Ballymacoda, where her father is buried. The day and month match her civil death (17 Aug 1892), so the year is probably a transcription slip."
   ],
   "refs": []
  },
@@ -2228,21 +2238,61 @@
   "refs": []
  },
  "IONEILLEDMUND": {
-  "bio": "\nEdmund O'Neill is named as the father of Kate O'Neill when she married Michael Ahern at Youghal in January 1868.\n\nHe was very probably the Edmond O'Neill, farmer, who died at Ballycrenane, in the parish of Ballymacoda about eight miles west of Youghal, on 7 August 1889, aged 80, after four weeks' illness with apoplexy (a stroke). He was still married, so his wife outlived him. His son Philip O'Neill of Mount Belle, who was with him when he died, registered the death.\n\nA Catholic baptism records a son Philip born to Edmund Neile and Mary McCarthy, with Philip Neile and Margaret McCarthy as sponsors; the clerk first wrote the names the wrong way round and corrected them. That makes Mary McCarthy very probably his wife, and Kate's mother.\n",
+  "bio": "\nEdmund O'Neill, also written Edmond, Neile and sometimes Edward, farmed at Ballycarnane, a townland of about 160 acres just east of Killeagh village in east Cork, some eight miles west of Youghal. He was born about 1809.\n\nHe married Mary McCarthy, and their children were baptised in the Catholic parish of Killeagh: Philip in August 1839, Mary in February 1846 and, very probably, James in December 1850. Kate, the ancestor, was born about 1846. When she married Michael Ahern at Youghal in 1868 the register named her parents as Edmond O'Neil and Mary McCarthy, and her sister Mary Anne married William Moane there in 1874 with the same parents named.\n\nGriffith's Valuation, printed in 1853, lists him as \"Edward O'Neill\" holding a house, offices and 41 acres at Ballycarnane from John Courtney, valued at £40 a year. That was one of the larger farms in the townland, and a comfortable holding by the standards of post-Famine Imokilly. A Denis Ahern farmed next door.\n\nHe died at Ballycarnane on 7 August 1889, aged 80, after four weeks' illness with apoplexy (a stroke). He was still married, so Mary outlived him. His son Philip, who was with him when he died, registered the death. Find a Grave records his burial in The Hill Cemetery at Ballymacoda. Philip was still farming Ballycarnane in 1901.\n",
   "records": [
    {
     "label": "Youghal Catholic chapel marriage register, 1868, p. 1141 no. 50 (register image read by John McCarthy; civil index cima-2985035)",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2985035"
    },
    {
-    "label": "Death: Edmond O'Neill, 7 Aug 1889, Ballycrenane; married, 80, farmer; informant Philip O'Neill, son (register read by John McCarthy; irishgenealogy.ie, Youghal district)",
+    "label": "Death: Edmond O'Neill, 7 Aug 1889, Ballycarnane; married, 80, farmer; informant Philip O'Neill, son, of Mount Belle (register read by John McCarthy; irishgenealogy.ie, Youghal district)",
     "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Edmond&lastname=O%27Neill&location=Youghal&yearStart=1889&yearEnd=1889&event-death=1"
+   },
+   {
+    "label": "Griffith's Valuation, Ballycarnane, parish of Killeagh, printed 1853: Edward O'Neill, 41a 2r 9p from John Courtney (Libraries Ireland)",
+    "url": "https://griffiths.librariesireland.ie/record/334069"
+   },
+   {
+    "label": "Griffith's Valuation, printed page for Ballycarnane (holding 5a)",
+    "url": "https://griffiths.librariesireland.ie/page/54033?record=334069"
+   },
+   {
+    "label": "Marriage: Kate O'Neil and Michael Ahern, 26 Jan 1868, Youghal; her parents Edmond O'Neil and Mary McCarthy (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/9271952"
+   },
+   {
+    "label": "Baptism: Philip Neile, 8 Aug 1839, Killeagh; father Edmund Neile, mother Mary McCarthy (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6043067"
+   },
+   {
+    "label": "Baptism: Mary Neile, 20 Feb 1846, Killeagh; father Edmund Neile, mother Mary McCarthy (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6044400"
+   },
+   {
+    "label": "Baptism: [Jas?] O'Neil, Dec 1850, Killeagh; father Edward O'Neil, mother Mary McCarthy (child's name indexed as 'Geo?') (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6045055"
+   },
+   {
+    "label": "Marriage: Mary Anne O'Neill and William Moane, 25 Apr 1874, Youghal; her parents Edmond O'Neill and Mary McCarthy (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/9272564"
+   },
+   {
+    "label": "1901 census, Ballycarnane house 3, Killeagh: Philip O'Neill, 61, farmer, with wife Ellen and sons Michael and John (National Archives of Ireland)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/census-record/#census_year=1901&id=6016793"
+   },
+   {
+    "label": "Find a Grave memorial 282268823: Edmond O'Neill, d. 7 Aug 1889, The Hill Cemetery, Ballymacoda (no photograph)",
+    "url": "https://www.findagrave.com/memorial/282268823"
    }
   ],
   "checks": [
-   "The link between Kate's father and the Ballycrenane farmer rests on the name, the district and Ancestry hints, not on a record naming both. Kate's own baptism (about 1846, probably in the Ballymacoda or Youghal Catholic registers) would settle it.",
-   "In the 1868 marriage register his occupation was read as possibly 'labourer'; in 1889 he was a farmer.",
-   "The parish and date of Philip's baptism are not yet recorded here."
+   "Proven: Kate's 1868 marriage entry names her parents as Edmond O'Neil and Mary McCarthy, and the 1889 death, the 1853 valuation and the 1901 census all place this family at Ballycarnane.",
+   "The 1889 register's place, read at first as 'Ballycrenane' near Ballymacoda, is Ballycarnane in Killeagh parish (the tithe books spell it Ballycrenane). 'Mount Belle', Philip's address, is Mountbell, the next townland west.",
+   "Not him: the Edmond O'Neill of Kilcraheen and Barnfield, Ightermurragh (Griffith's 1853; tithe 1833 'Kilcurriheen', an Ancestry hint), who was probably the Edmund Neile whose wife was Mary Halloran (a daughter Ellen baptised at Ballymacoda in 1837). A Mary Halloran was his neighbour at Barnfield.",
+   "Another Ancestry tree gives his birth as 30 Sep 1810 at Ferry, Aghada, son of Philip O'Neill and Catherine Henebry. No baptism has been found to support it. Naming his eldest son Philip, and a Philip Neile standing sponsor in 1839, would fit a father named Philip.",
+   "Kate's own baptism (about 1846) has not been found in the Killeagh index; it may be unindexed or under another spelling.",
+   "Find a Grave's memorials for him and Kate were added together, with no photograph. A headstone photograph would show who else is named on the stone.",
+   "When Mary McCarthy died (after 1889, before 1901) is not yet found."
   ],
   "refs": []
  },
@@ -2517,6 +2567,90 @@
   ],
   "checks": [
    "His medical career (qualification year, appointments, death) is not yet researched; the Medical Directory and Irish newspapers would give it."
+  ],
+  "refs": []
+ },
+ "IMCCARTHYMARY_ON": {
+  "bio": "Mary McCarthy was the wife of Edmund O'Neill, a farmer at Ballycarnane near Killeagh, Co. Cork, and the mother of Kate O'Neill (Mrs Michael Ahern of Youghal). Her name is given in the baptisms of her children at Killeagh (Philip 1839, Mary 1846 and probably James 1850) and in the marriages of her daughters Kate (1868) and Mary Anne (1874) at Youghal.\n\nShe was still living when Edmund died in August 1889, but she was not in Philip's household at Ballycarnane in 1901.",
+  "records": [
+   {
+    "label": "Marriage: Kate O'Neil and Michael Ahern, 26 Jan 1868, Youghal; her parents Edmond O'Neil and Mary McCarthy (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/9271952"
+   },
+   {
+    "label": "Baptism: Philip Neile, 8 Aug 1839, Killeagh; father Edmund Neile, mother Mary McCarthy (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6043067"
+   },
+   {
+    "label": "Baptism: Mary Neile, 20 Feb 1846, Killeagh; father Edmund Neile, mother Mary McCarthy (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6044400"
+   },
+   {
+    "label": "Baptism: [Jas?] O'Neil, Dec 1850, Killeagh; father Edward O'Neil, mother Mary McCarthy (child's name indexed as 'Geo?') (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6045055"
+   },
+   {
+    "label": "Marriage: Mary Anne O'Neill and William Moane, 25 Apr 1874, Youghal; her parents Edmond O'Neill and Mary McCarthy (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/9272564"
+   }
+  ],
+  "checks": [
+   "Her own baptism and parents are unknown. A Margaret McCarthy, godmother to Philip in 1839, may have been her sister or mother.",
+   "Her death between 1889 and 1901 (Youghal registration district) is not yet found under O'Neill or Neill."
+  ],
+  "refs": []
+ },
+ "IONEILLPHILIP": {
+  "bio": "Philip O'Neill, the son of Edmund O'Neill and Mary McCarthy, was baptised at Killeagh on 8 August 1839. His godparents were Philip Neile and Margaret McCarthy, probably a grandfather and an aunt or grandmother. In the register the clerk first wrote the child's and father's names the wrong way round, then struck them through and swapped them.\n\nIn 1889 he was living at Mountbell (then written Mount Belle), next to his father's farm, and he was with Edmund when he died. By 1901 he had the farm at Ballycarnane himself: a 61-year-old farmer who spoke Irish and English, with his wife Ellen, 55, and their sons Michael (23) and John (21), both working the farm. He was Kate O'Neill's brother.",
+  "records": [
+   {
+    "label": "Baptism: Philip Neile, 8 Aug 1839, Killeagh; father Edmund Neile, mother Mary McCarthy (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6043067"
+   },
+   {
+    "label": "Death: Edmond O'Neill, 7 Aug 1889, Ballycarnane; married, 80, farmer; informant Philip O'Neill, son, of Mount Belle (register read by John McCarthy; irishgenealogy.ie, Youghal district)",
+    "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Edmond&lastname=O%27Neill&location=Youghal&yearStart=1889&yearEnd=1889&event-death=1"
+   },
+   {
+    "label": "1901 census, Ballycarnane house 3, Killeagh: Philip O'Neill, 61, farmer, with wife Ellen and sons Michael and John (National Archives of Ireland)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/census-record/#census_year=1901&id=6016793"
+   }
+  ],
+  "checks": [
+   "His marriage to Ellen (probably 1870s, Killeagh or Youghal) and her maiden name are not yet traced.",
+   "The 1911 census would show whether he was still alive and who then held the farm."
+  ],
+  "refs": []
+ },
+ "IONEILLMARYANNE": {
+  "bio": "Mary Anne O'Neill, daughter of Edmond O'Neill and Mary McCarthy, married William Moane in the Catholic church at Youghal on 25 April 1874. She was a younger sister of Kate O'Neill. She was probably the Mary baptised at Killeagh on 20 February 1846, daughter of Edmund Neile and Mary McCarthy.",
+  "records": [
+   {
+    "label": "Marriage: Mary Anne O'Neill and William Moane, 25 Apr 1874, Youghal; her parents Edmond O'Neill and Mary McCarthy (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/9272564"
+   },
+   {
+    "label": "Baptism: Mary Neile, 20 Feb 1846, Killeagh; father Edmund Neile, mother Mary McCarthy (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6044400"
+   }
+  ],
+  "checks": [
+   "The 1846 Killeagh baptism is only probably hers: the record gives Mary, not Mary Anne.",
+   "Kate's 1868 marriage was witnessed by a Mary Jane O'Neill. She may be this Mary Anne under a different second name, or a cousin.",
+   "'Moane' may be the indexer's reading of Mohan or Moan; the civil marriage entry (Youghal, 1874) would confirm the spelling."
+  ],
+  "refs": []
+ },
+ "IONEILLJAMES1850": {
+  "bio": "A child of Edward [Edmund] O'Neil and Mary McCarthy was baptised at Killeagh in December 1850. Ancestry's index reads the name as \"Geo?\", but it is probably \"Jas\", for James. Another researcher's tree gives Edmund and Mary McCarthy a son James, born in 1850 and died in 1922.",
+  "records": [
+   {
+    "label": "Baptism: [Jas?] O'Neil, Dec 1850, Killeagh; father Edward O'Neil, mother Mary McCarthy (child's name indexed as 'Geo?') (Ancestry index)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6045055"
+   }
+  ],
+  "checks": [
+   "Probable only: the register image would confirm the child's name and the father's."
   ],
   "refs": []
  }

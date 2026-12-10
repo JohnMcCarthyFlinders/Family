@@ -643,15 +643,42 @@ def apply(d):
         addfam("FBARRYBYRNE", "IBARRYTIMOTHY", "I262553311262", None, None, None, ["IBARRYDAVID1866"])
         note("IBARRYDAVID1866", "Civil birth register, Kilworth district, 1866 (read by John McCarthy): David, born 23 Aug 1866 at Ballylegan; father Timothy Barry, farmer, Ballylegan; mother Hanna Barry formerly Byrne. Physician and surgeon, living at Killally East with his aunt Bridget Byrne in 1911.")
     if "IONEILLEDMUND" in d["people"] and "IONEILLPHILIP" not in d["people"]:
-        addev("IONEILLEDMUND", ev("DEAT", "Death", "7 Aug 1889", [1889, 8, 7], "Ballycrenane, Ballymacoda, Cork, Ireland"))
+        addev("IONEILLEDMUND", ev("DEAT", "Death", "7 Aug 1889", [1889, 8, 7], "Ballycarnane, Killeagh, Cork, Ireland"))
         addev("IONEILLEDMUND", ev("BIRT", "Birth", "abt 1809", [1809, 0, 0], "Co Cork, Ireland"))
         addp("IMCCARTHYMARY_ON", "Mary", "McCarthy", "F", [])
         f = d["families"]["FONEILLED"]
         if not f.get("wife"):
             f["wife"] = "IMCCARTHYMARY_ON"; d["people"]["IMCCARTHYMARY_ON"]["fams"].append("FONEILLED")
-        addp("IONEILLPHILIP", "Philip", "O'Neill", "M", [ev("RESI", "Residence", "1889", [1889, 8, 7], "Mount Belle, Ballymacoda, Cork, Ireland")])
+        addp("IONEILLPHILIP", "Philip", "O'Neill", "M", [ev("RESI", "Residence", "1889", [1889, 8, 7], "Mountbell, Killeagh, Cork, Ireland")])
         f["chil"].append("IONEILLPHILIP"); d["people"]["IONEILLPHILIP"]["famc"].append("FONEILLED")
-        note("IONEILLEDMUND", "Probable identification: Edmond O'Neill, farmer, married, died 7 Aug 1889 at Ballycrenane aged 80 (Youghal district; informant his son Philip O'Neill of Mount Belle, present at death; register read by John McCarthy). Wife Mary McCarthy and son Philip from a Catholic baptism of Philip, son of Edmund Neile and Mary McCarthy (sponsors Philip Neile and Margaret McCarthy).")
+        note("IONEILLEDMUND", "Probable identification: Edmond O'Neill, farmer, married, died 7 Aug 1889 at Ballycarnane, Killeagh, aged 80 (Youghal district; informant his son Philip O'Neill of Mount Belle (Mountbell, the next townland), present at death; register read by John McCarthy). Wife Mary McCarthy and son Philip from a Catholic baptism of Philip, son of Edmund Neile and Mary McCarthy (sponsors Philip Neile and Margaret McCarthy).")
+
+    # ---- Edmund O'Neill's family, Killeagh (Ancestry Catholic index, Griffith's, tithe, 1901 census; 10 Dec 2026) ----
+    if "IONEILLEDMUND" in d["people"] and "IONEILLELLEN_PH" not in d["people"]:
+        addev("IONEILLEDMUND", ev("RESI", "Residence", "1853", [1853, 0, 0], "Ballycarnane, Killeagh, Cork, Ireland"))
+        addev("IONEILLEDMUND", {"type": "OCCU", "label": "Occupation", "value": "Farmer", "date": "1853", "sort": [1853, 0, 0], "place": "Ballycarnane, Killeagh, Cork, Ireland"})
+        addev("IONEILLEDMUND", ev("BURI", "Burial", "Aug 1889", [1889, 8, 8], "The Hill Cemetery, Ballymacoda, Cork, Ireland"))
+        note("IONEILLEDMUND", "Griffith's Valuation (parish of Killeagh, printed 1853): 'Edward O'Neill' held house, offices and land at Ballycarnane, 41a 2r 9p, from John Courtney (land £38 5s, buildings £1 15s, total £40). Edmund and Edward are used interchangeably for him: his son's 1850 baptism also calls him Edward. He died on the same farm in 1889, and his son Philip had it in 1901. Burial at The Hill Cemetery, Ballymacoda, from Find a Grave memorial 282268823 (no photograph or inscription). Not him: the Edmond O'Neill of Kilcraheen and Barnfield, Ightermurragh (Griffith's 1853; tithe 1833 'Kilcurriheen'), who was probably the Edmund Neile married to Mary Halloran in Ballymacoda parish. Another Ancestry tree gives his birth as 30 Sep 1810 at Ferry, Aghada, son of Philip O'Neill and Catherine Henebry; no record has been found to support it.")
+        addev("IONEILLPHILIP", ev("BAPM", "Baptism", "8 Aug 1839", [1839, 8, 8], "Killeagh, Cork, Ireland"))
+        addev("IONEILLPHILIP", ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "Ballycarnane, Killeagh, Cork, Ireland"))
+        addev("IONEILLPHILIP", {"type": "OCCU", "label": "Occupation", "value": "Farmer", "date": "31 Mar 1901", "sort": [1901, 3, 31], "place": "Ballycarnane, Killeagh, Cork, Ireland"})
+        note("IONEILLPHILIP", "Baptised at Killeagh on 8 Aug 1839, son of Edmund Neile and Mary McCarthy; sponsors Philip Neile and Margaret McCarthy (Ancestry index 6043067; register read by John McCarthy). In 1901 he was 61, a farmer at Ballycarnane, Killeagh, married, Roman Catholic, speaking Irish and English, with his wife Ellen (55) and sons Michael (23) and John (21).")
+        addp("IONEILLELLEN_PH", "Ellen", "", "F", [ev("BIRT", "Birth", "abt 1846", [1846, 0, 0], "Co Cork, Ireland")])
+        addp("IONEILLMICHAEL1878", "Michael", "O'Neill", "M", [ev("BIRT", "Birth", "abt 1878", [1878, 0, 0], "Co Cork, Ireland"), ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "Ballycarnane, Killeagh, Cork, Ireland")])
+        addp("IONEILLJOHN1880", "John", "O'Neill", "M", [ev("BIRT", "Birth", "abt 1880", [1880, 0, 0], "Co Cork, Ireland"), ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "Ballycarnane, Killeagh, Cork, Ireland")])
+        addfam("FONEILLPHILIP", "IONEILLPHILIP", "IONEILLELLEN_PH", None, None, None, ["IONEILLMICHAEL1878", "IONEILLJOHN1880"])
+        note("IONEILLELLEN_PH", "Wife of Philip O'Neill of Ballycarnane, Killeagh; 55 in the 1901 census. Her maiden name is not yet known.")
+        f = d["families"]["FONEILLED"]
+        addp("IONEILLMARYANNE", "Mary Anne", "O'Neill", "F", [ev("BAPM", "Baptism", "20 Feb 1846", [1846, 2, 20], "Killeagh, Cork, Ireland")])
+        addp("IMOANEWILLIAM", "William", "Moane", "M", [])
+        addfam("FMOANE1874", "IMOANEWILLIAM", "IONEILLMARYANNE", "25 Apr 1874", [1874, 4, 25], "Youghal, Cork, Ireland", [])
+        note("IONEILLMARYANNE", "Married William Moane at Youghal (Catholic register) on 25 Apr 1874, daughter of Edmond O'Neill and Mary McCarthy (Ancestry index 9272564). Probably the Mary baptised at Killeagh on 20 Feb 1846, daughter of Edmund Neile and Mary McCarthy (Ancestry index 6044400); not proven to be the same girl.")
+        addp("IONEILLJAMES1850", "James", "O'Neill", "M", [ev("BAPM", "Baptism", "Dec 1850", [1850, 12, 0], "Killeagh, Cork, Ireland")])
+        note("IONEILLJAMES1850", "Probable: a child baptised at Killeagh in December 1850, son of Edward [= Edmund?] O'Neil and Mary McCarthy, indexed by Ancestry as 'Geo?' (record 6045055); the name is probably 'Jas'. Another Ancestry tree gives Edmund and Mary a son James, 1850-1922. The register image would confirm both the name and the father.")
+        for k in ("IONEILLMARYANNE", "IONEILLJAMES1850"):
+            f["chil"].append(k); d["people"][k]["famc"].append("FONEILLED")
+        note("IONEILLKATE", "Her 1868 Catholic marriage entry at Youghal names her parents as Edmond O'Neil and Mary McCarthy and her residence as Grattan Street (Ancestry index 9271952). Find a Grave lists Kate O'Neill Ahern, died 17 Aug 1891 [the civil register says 1892], at The Hill Cemetery, Ballymacoda, the same burial ground as her father (memorial 282268824).")
+        addev("IONEILLKATE", ev("BURI", "Burial", "1892", [1892, 8, 0], "The Hill Cemetery, Ballymacoda, Cork, Ireland"))
 
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:

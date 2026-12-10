@@ -65,6 +65,7 @@ CAP = {
  "A42.2": "Christ Church Cathedral, Waterford",
  "A43.6": "Roscrea Castle in 1834",
  "A44.4": "The West Gate, Clonmel",
+ "D1.0": "Pigs driven to market along Friar Street, Youghal, about 1900",
 }
 def P_(k):
     f, lic, a = RAW[k]
@@ -131,7 +132,9 @@ ASSIGN = {
  "I262553312930": ["C12.5", "A21.0"],                              # Michael Ahern
  "IONEILLKATE": ["A21.0", "C12.5"],
  "IAHERNMICHSR": ["A21.0"],
- "IONEILLEDMUND": ["A21.0"],
+ "IONEILLEDMUND": ["D1.0", "C12.5"],
+ "IONEILLPHILIP": ["D1.0"],
+ "IONEILLMARYANNE": ["C12.5"],
  "ILOUGHLINEDW": ["A21.0"],                                # Kate O'Neill
  "IAHERNELEANOR": ["C12.5", "A21.0"],                              # Helena (Eleanor) Loughlin
  "I262552053080": ["A21.0", "A23.3"],                              # Catherine Kickham

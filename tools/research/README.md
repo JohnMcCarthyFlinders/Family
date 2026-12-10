@@ -44,6 +44,9 @@ Commit as John McCarthy (`git -c user.name="John McCarthy" ...`) and push; GitHu
 - Never sign in or enter passwords for him. Don't bypass CAPTCHAs or bot checks. Work on Ancestry at human pace; no bulk scraping. Don't publish DNA match names.
 - irishgenealogy.ie register PDFs and Ancestry register images don't render for Claude, so John reads them and sends the transcription.
 - The section 61 declaration on irishgenealogy.ie is approved in the name John McCarthy.
+- Pictures (John's request, 10 Dec 2026): when adding images for a person or place, prefer ones contemporary to the person's lifetime (period engravings, Lawrence Collection photographs, early maps and the like). Modern photographs are fine when nothing contemporary exists. Apply this to new additions; existing pictures don't need a review.
+- Register screenshots John sends are primary sources: add each to the person's page as a record capture (`evidence.py`, or straight into `data/evidence.json`), with a caption giving the transcription.
+- Only one chat should push to the repo at a time. Always `git pull --rebase` before pushing.
 
 ## State at the end of the 9 December 2026 session
 
@@ -71,3 +74,13 @@ Still open:
 - The godparents of the Kickham children (1867-80), which might name Walsh or Mara relatives and so prove Mary Walsh's parents.
 
 Applied to Ancestry (10 Dec, after John's register screenshots): Hannah Byrne now has spouse Timothy Barry and son David Barry (b. 23 Aug 1866, Ballylegan, Kilworth). Edmund O'Neill now has his death (7 Aug 1889, Ballycrenane, Ballymacoda; register details in the description), wife Mary McCarthy (from Philip's baptism; Kate kept as their child) and son Philip O'Neill. The "Potential father/mother" DNA suggestions on Edmund were not accepted. Ellen Drake (Dalton Family Tree, Clonakilty) rejected as a mother suggestion: John to click "No". Kate's 1845 baptism stays probable (the register gives the father as "Ed." Byrne).
+
+### Edmund O'Neill (10 Dec 2026, late)
+
+- Kate O'Neill's parents are confirmed by the Ancestry Catholic index of her 1868 marriage (record 9271952): Edmond O'Neil and Mary McCarthy.
+- The family farmed at **Ballycarnane, Killeagh** (not "Ballycrenane, Ballymacoda", as first read). The tithe books spell it Ballycrenane, and "Mount Belle" is Mountbell, the next townland. Griffith's (printed 1853) gives "Edward O'Neill", 41a 2r 9p from John Courtney, £40. Philip, 61, had the farm in the 1901 census (NAI id 6016793), with wife Ellen and sons Michael and John.
+- Children baptised at Killeagh: Philip on 8 Aug 1839 (6043067), Mary on 20 Feb 1846 (6044400), and probably James in Dec 1850 (6045055, indexed "Geo?", father "Edward"). Mary Anne married William Moane at Youghal on 25 Apr 1874 (9272564).
+- Not ours: the Edmond O'Neill of Kilcraheen/Barnfield, Ightermurragh (Griffith's; the 1833 tithe hint "Kilcurriheen"). He was probably the Edmund Neile married to Mary Halloran (Ballymacoda, 1837).
+- Find a Grave places Edmond (282268823) and Kate O'Neill Ahern (282268824, "1891") in The Hill Cemetery, Ballymacoda, with no photographs.
+- Unproven: the other tree's birth (30 Sep 1810, Ferry, Aghada; parents Philip O'Neill and Catherine Henebry). Mary McCarthy's death (1889-1901) and Kate's baptism are not found.
+- Picture added: Friar Street, Youghal, about 1900 (NLI Lawrence Collection), as `D1.0` in `pics_raw.txt`.

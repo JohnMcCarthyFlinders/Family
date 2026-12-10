@@ -894,11 +894,11 @@
   "id": "ev-oneill-edmond-death-1889",
   "file": "media/evidence/oneill-edmond-death-1889.jpg",
   "thumb": "media/evidence/thumb/oneill-edmond-death-1889.jpg",
-  "title": "Edmond O'Neill: civil death register, Ballycrenane, 7 Aug 1889",
+  "title": "Edmond O'Neill: civil death register, Ballycarnane, Killeagh, 7 Aug 1889",
   "cat": "record",
   "date": "",
   "place": "",
-  "desc": "Entry 24, Youghal district. Married, 80, farmer; apoplexy four weeks; informant Philip O'Neill, son, present at death, of Mount Belle. Registered 2 Sep 1889.",
+  "desc": "Entry 24, Youghal district. Died at Ballycarnane; married, 80, farmer; apoplexy four weeks; informant Philip O'Neill, son, present at death, of Mount Belle (Mountbell, the next townland). Registered 2 Sep 1889.",
   "year": 1889,
   "people": [
    "IONEILLEDMUND",
@@ -914,12 +914,12 @@
   "id": "ev-oneill-philip-baptism",
   "file": "media/evidence/oneill-philip-baptism.jpg",
   "thumb": "media/evidence/thumb/oneill-philip-baptism.jpg",
-  "title": "Philip O'Neill: Catholic baptism, son of Edmund Neile and Mary McCarthy",
+  "title": "Philip O'Neill: Catholic baptism, Killeagh, 8 Aug 1839",
   "cat": "record",
   "date": "",
   "place": "",
   "desc": "Line 8: Philip, father Edmund Neile, mother Mary McCarthy, sponsors Philip Neile and Margaret McCarthy. The clerk first wrote the child as Edmund and the father as Philip, then struck both through and swapped them.",
-  "year": null,
+  "year": 1839,
   "people": [
    "IONEILLPHILIP",
    "IONEILLEDMUND",
@@ -928,8 +928,28 @@
   "prim": [],
   "w": 1805,
   "h": 378,
-  "url": "https://www.ancestry.com.au/search/collections/61039/?name=Philip_Neile&father=Edmund&mother=Mary_McCarthy",
+  "url": "https://www.ancestry.com.au/search/collections/61039/records/6043067",
   "via": "Register entry read and captured by John McCarthy (Catholic parish register, NLI microfilm, via Ancestry)"
+ },
+ {
+  "id": "ev-oneill-griffith-ballycarnane-1853",
+  "file": "media/evidence/oneill-griffith-ballycarnane-1853.jpg",
+  "thumb": "media/evidence/thumb/oneill-griffith-ballycarnane-1853.jpg",
+  "title": "Edward [Edmund] O'Neill: Griffith's Valuation, Ballycarnane, Killeagh, 1853",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Last line of the townland: Edward O'Neill held house, offices and land from John Courtney, 41a 2r 9p; land £38 5s, buildings £1 15s, total £40. Denis Ahern farmed in the same townland. Edmund died here in 1889, and his son Philip had the farm in 1901.",
+  "year": 1853,
+  "people": [
+   "IONEILLEDMUND",
+   "IONEILLPHILIP"
+  ],
+  "prim": [],
+  "w": 1523,
+  "h": 380,
+  "url": "https://griffiths.librariesireland.ie/page/54033?record=334069",
+  "via": "Griffith's Valuation, printed 1853 (page image, Libraries Ireland)"
  },
  {
   "id": "ev-kickham-ahern-marriage-1910",
