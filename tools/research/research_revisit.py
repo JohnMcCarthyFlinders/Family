@@ -1,0 +1,80 @@
+# ---- Archive suggestions for a future visit (Dec 2026) ----
+# John asked for suggestions to be left in each person's entry for later. These are leads, not findings.
+# Exec'd by research.py after research_album.py (uses chk() from there).
+
+V = "To revisit: "
+GV = "Griffith's Valuation (askaboutireland.ie) and the Valuation Office revision ('cancelled') books, which track a holding year by year and often give the year of death by a change of occupier"
+TAB = "the Tithe Applotment Books (1823–37, National Archives of Ireland, titheapplotmentbooks.nationalarchives.ie)"
+WILLS = "the National Archives will calendars (from 1858; also on FamilySearch)"
+ML = "the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866)"
+RCB = "Church of Ireland registers (Representative Church Body Library, Dublin; check the RCB list of surviving registers first)"
+
+REVISIT = {
+ "I262552053082": [  # Robert Gerald McCarthy
+  "his civil marriage entry on irishgenealogy.ie (marriages are online to about 1950), which would give both fathers' names and occupations",
+  "death notices in the Limerick Leader or the Irish Independent (Irish Newspaper Archives, NLI reading room free access)"],
+ "I262552053966": [  # Thomas Patrick McCarthy
+  "his civil marriage to Norah Fitzgerald (Kilmallock district, about 1890s) on irishgenealogy.ie, for both fathers and the witnesses",
+  GV + ", for the Kilfinane house or holding",
+  "his civil death entry on irishgenealogy.ie, and " + WILLS],
+ "I262552335782": [  # Norah Fitzgerald
+  "her civil birth registration (Kilmallock district, Oct–Dec 1872) on irishgenealogy.ie, to set beside the January 1873 baptism",
+  "her civil death entry and any headstone at Kilfinane or Ardpatrick (historicgraves.com, findagrave)"],
+ "I262552727468": [  # Maggie Kennington
+  "the Piltown/Fiddown " + RCB + " for her children's baptisms and her 1930 burial",
+  "her headstone (Piltown or Graigavine) for names and dates of the children who died young"],
+ "I262552326856": [  # Maurice Fitzgerald
+  GV + ", for Ardpatrick (Limerick was valued in 1851–52)",
+  WILLS + ", 1895–96",
+  "his marriage in the Ardpatrick/Kilfinane Catholic registers (NLI, registers.nli.ie)"],
+ "I262552579584": [  # John Kickham 1839–1907
+  WILLS + ", 1907–08",
+  GV + ", for Coolgeric and Newtown",
+  "the Land Commission or Encumbered Estates rentals (findlandireland.com) if the family holding was sold to them"],
+ "I262553185316": [  # Jane Gamble
+  "the Kilmeaden " + RCB + " for her baptism (1845) and burial (1884)",
+  "a headstone at Kilmeaden"],
+ "I262553836810": [  # Anne Boyle
+  "her civil death entry (Roscrea district, Sept 1904) on irishgenealogy.ie, for the informant and why she died at Mount Oliver",
+  "the Fiddown " + RCB + " for her burial on 14 Sep 1904"],
+ "I262557081310": [  # Ralph Kennington
+  WILLS + ", 1905–06",
+  GV + ", for Corloughan; the revision books should show the farm passing from his father's generation to him",
+  "the Bessborough estate rentals at the NLI (MS 29,791 (1)–(17), 1826–42), if Corloughan was on that estate as Gurtrush was"],
+ "I262552510714": [  # Patrick McCarthy c.1780–c.1856
+  TAB + ", Kilfinane parish",
+  GV + ", Kilfinane, about 1852: was he still the occupier?",
+  "the source of the '1821' residence: almost none of the 1821 census survives for Limerick, so check where the tree got it"],
+ "I262552667961": [  # Mary Frazer
+  "Frazer is unusual in Kilfinane and may point to a Protestant family: check the Kilfinane " + RCB,
+  ML + ", Limerick diocese, for a McCarthy–Frazer licence about 1800–15",
+  "the source for her death on 20 March 1851"],
+ "I262557103200": [  # Richard Gamble
+  WILLS + ", 1907", GV + ", Cullinagh, Kilmeaden"],
+ "I262557103201": [  # Catherine Gamble (Acheson)
+  WILLS + ", 1896", "her marriage to Richard Gamble in " + ML + " (Waterford and Lismore) or the Kilrossanty/Kilmeaden church registers"],
+ "I262553183735": [  # Henry Patrick McCarthy c.1740
+  "the Registry of Deeds name index (irishdeedsindex.net) for McCarthys in Kilfinane and the barony of Coshlea, 1740–1800; the dates in the tree are estimates"],
+ "I262558570915": [  # Robert Acheson
+  "his civil death entry (May 1864) on irishgenealogy.ie", GV + ", Briska, Kilrossanty (Waterford, 1848–51)", WILLS + ", 1864–65"],
+ "I262558570917": [  # Sarah Gaines
+  "her civil death entry (May 1871) on irishgenealogy.ie",
+  ML + ", Waterford and Lismore, for an Acheson–Gaines licence about 1815–20"],
+ "I262558740398": [  # George Gamble
+  "the indexes of Waterford and Lismore diocesan wills (FamilySearch collection 3498611, Phillimore indexes) for a Gamble will about 1813–14",
+  ML + ", for a Gamble–Power licence about 1810"],
+ "I262558740401": [  # Ann Power
+  "her civil death entry (Dublin South, 1868) on irishgenealogy.ie, which may give her age and address"],
+ "I262557482005": [  # Mary Elliot
+  "the source of her death date (15 May 1819)",
+  "the Registry of Deeds index for Elliots in Slievardagh and Mullinahone"],
+ "I262558571991": [  # John Acheson
+  TAB + ", Shanrahan parish, Co. Tipperary (he died in 1827, so he may be listed)"],
+ "I262558571998": [  # Mary Rainsberry
+  ML + " (Cashel or Lismore) for an Acheson–Rainsberry licence about 1775–85"],
+ "I262557481467": [  # Ellenor Neill
+  "the marriage of Thomas Kickham and Ellen Neill in the Mullinahone Catholic registers (NLI, from 1809), about 1810–11, for witnesses and townland"],
+}
+
+for pid, items in REVISIT.items():
+    chk(pid, V + "; ".join(items) + ".")

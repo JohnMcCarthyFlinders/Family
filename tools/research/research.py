@@ -316,6 +316,7 @@ exec(open('/home/claude/scripts/research_carr.py').read())
 exec(open('/home/claude/scripts/research_ancestors.py').read())
 exec(open('/home/claude/scripts/research_mysteries.py').read())
 exec(open('/home/claude/scripts/research_album.py').read())
+exec(open('/home/claude/scripts/research_revisit.py').read())
 exec(open('/home/claude/scripts/research_pics.py').read())
 
 json.dump(R, open("/home/claude/family/data/research.json", "w"), ensure_ascii=False, indent=1)

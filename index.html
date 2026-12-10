@@ -984,7 +984,7 @@ function autoBio(id){
 function bioHtml(id, {short=false}={}){
   const r = R[id];
   let h = "";
-  if (r){
+  if (r && r.bio.trim()){
     const paras = r.bio.split(/\n\s*\n/).filter(t => !NOTE_PARA.test(t.trim()));
     const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
     const para = t => { const ls = t.trim().split("\n"); const items = ls.filter(l=>/^- /.test(l));
