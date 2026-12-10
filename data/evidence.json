@@ -291,17 +291,17 @@
   "cat": "record",
   "date": "",
   "place": "",
-  "desc": "Registered in Waterford district (the ceremony was at Kilmeaden). The register gives Moses as 30, a bachelor and farmer of Bessborough, and leaves his father's name blank.",
+  "desc": "Registered in Waterford district; married by licence in the parish church of Kilmeaden. The register gives Moses ('Kensington') as 30, a bachelor and farmer of Bessborough, and leaves his father's name blank. Jane Gamble, of full age, spinster, was the daughter of Richard Gamble, farmer.",
   "year": 1862,
   "people": [
    "I262553184620",
    "I262553185316"
   ],
   "prim": [],
-  "w": 1098,
-  "h": 533,
+  "w": 2400,
+  "h": 1145,
   "url": "https://www.irishgenealogy.ie/view/?record_id=cima-3314790",
-  "via": "Civil records index, irishgenealogy.ie (Department of Culture)"
+  "via": "Register image captured by John McCarthy (civil records, irishgenealogy.ie)"
  },
  {
   "id": "ev-cced-thomas-kenington-1638",
@@ -929,6 +929,91 @@
   "w": 1805,
   "h": 378,
   "url": "https://www.ancestry.com.au/search/collections/61039/?name=Philip_Neile&father=Edmund&mother=Mary_McCarthy",
+  "via": "Register entry read and captured by John McCarthy (Catholic parish register, NLI microfilm, via Ancestry)"
+ },
+ {
+  "id": "ev-kickham-ahern-marriage-1910",
+  "file": "media/evidence/kickham-ahern-marriage-1910.jpg",
+  "thumb": "media/evidence/thumb/kickham-ahern-marriage-1910.jpg",
+  "title": "Patrick Kickham and Bridget Ahern: civil marriage, Youghal, 6 Sep 1910",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 242: Patrick Kickham, of full age, bachelor, accountant, son of John Kickham, shopkeeper; Bridget Ahern, of full age, spinster, daughter of Michael Ahern, shopkeeper; both of Youghal. Married in the Catholic church at Youghal by D. Keller, P.P.; witnesses Michael Hennessy and Mary Ahern, Bridget's twin sister.",
+  "year": 1910,
+  "people": [
+   "I262552054140",
+   "I262552054143",
+   "I262553312930",
+   "IAHERNMARY1883"
+  ],
+  "prim": [],
+  "w": 2157,
+  "h": 677,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cima-1881742",
+  "via": "Register image read and captured by John McCarthy (civil records, irishgenealogy.ie)"
+ },
+ {
+  "id": "ev-walsh-mary-baptism-1842",
+  "file": "media/evidence/walsh-mary-baptism-1842.jpg",
+  "thumb": "media/evidence/thumb/walsh-mary-baptism-1842.jpg",
+  "title": "Mary Walsh: baptism, Ballyneale, 28 Sep 1842",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "The entry squeezed in above the October heading: 'Bap. Mariam f.l. Michaelis Walsh & Margaritae Mara', with godparents Thomas Walsh and Mary Quinn. Ancestry's index wrongly gives the mother as 'Maria Walsh'. Very probably Mary Walsh who married John Kickham in 1866.",
+  "year": 1842,
+  "people": [
+   "I262552579585",
+   "IWALSHMICHAEL",
+   "IMARAMARGARET"
+  ],
+  "prim": [],
+  "w": 2364,
+  "h": 905,
+  "url": "https://www.ancestry.com.au/search/collections/61039/records/2678542",
+  "via": "Register entry read and captured by John McCarthy (Catholic parish register, NLI microfilm, via Ancestry)"
+ },
+ {
+  "id": "ev-walsh-child-baptism-1840",
+  "file": "media/evidence/walsh-child-baptism-1840.jpg",
+  "thumb": "media/evidence/thumb/walsh-child-baptism-1840.jpg",
+  "title": "Child of Michael Walsh and Margaret Mara: baptism, Ballyneale, 14 Nov 1840",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "The entry on the 14th: '[blank] f.l. Michaelis Walsh et Margaritae Mara'. The priest left the child's name blank. The godparents both seem to be Maras, the second Mary Mara. In the entry above, a Michael Walsh stands godfather to a Meagher child.",
+  "year": 1840,
+  "people": [
+   "IWALSHMICHAEL",
+   "IMARAMARGARET",
+   "I262552579585"
+  ],
+  "prim": [],
+  "w": 2056,
+  "h": 588,
+  "url": "https://www.ancestry.com.au/search/collections/61039/records/2678224",
+  "via": "Register entry read and captured by John McCarthy (Catholic parish register, NLI microfilm, via Ancestry)"
+ },
+ {
+  "id": "ev-walsh-bridget-baptism-1845",
+  "file": "media/evidence/walsh-bridget-baptism-1845.jpg",
+  "thumb": "media/evidence/thumb/walsh-bridget-baptism-1845.jpg",
+  "title": "Bridget Walsh: baptism, Ballyneale, 4 Feb 1845",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "'Bap. Brigidam f. Michl. Walsh et Margaritae Mara'. The mother's surname runs onto the next line and reads Mara; Ancestry's index has 'Mane'.",
+  "year": 1845,
+  "people": [
+   "IWALSHBRIDGET1845",
+   "IWALSHMICHAEL",
+   "IMARAMARGARET"
+  ],
+  "prim": [],
+  "w": 2400,
+  "h": 517,
+  "url": "https://www.ancestry.com.au/search/collections/61039/records/2678912",
   "via": "Register entry read and captured by John McCarthy (Catholic parish register, NLI microfilm, via Ancestry)"
  }
 ]

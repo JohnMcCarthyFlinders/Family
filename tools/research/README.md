@@ -24,7 +24,8 @@ Run from `/home/claude/family`:
 ```
 python3 -I tools/gedcom2json.py "/home/claude/gedin/McCarthy Family Tree.ged" data/tree.json   # applies corrections.py and religion.py
 python3 /home/claude/scripts/research.py        # runs research_piltown, kickham, cromwell, carr, ancestors, mysteries, pics
-python3 /home/claude/scripts/evidence.py .      # reuses media/evidence/*.jpg when the raw captures are absent
+# Do NOT rerun evidence.py: it rebuilds data/evidence.json from its own list and would drop the
+# register captures added by hand since 10 Dec 2026 (append new ones straight to data/evidence.json).
 python3 tools/sides.py                          # paternal / maternal side files
 ```
 
