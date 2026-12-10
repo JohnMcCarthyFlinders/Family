@@ -86,3 +86,24 @@ Laurence Kickham of Kilvemnon was a Catholic farmer at Kilvemnon, south of Mulli
 
 He is not a direct ancestor. He matters to this tree because his family was mixed up with that of Thomas Kickham and Ellen Neill. His son Thomas was baptised on the same day as their son Laurence, and the tree had given Laurence of Kilvemnon's death to Thomas, and his wife to Thomas as well.
 """, [], ["Online trees make him a son of Thomas Kickham (died about 1800) and a grandson of Charles Kickham (died 1767). Mark Humphrys, who has worked through the Mullinahone records, calls this possible but unproved."], [HUM])
+
+HUMI = {"label": "Mark Humphrys, Kickham of Mullinahone: origins, the Cromwellian settler tradition and DNA", "url": "https://humphrysfamilytree.com/Kickham/index.html"}
+RODI = {"label": "Registry of Deeds Index Project (search Kickham and Kirkham)", "url": "https://irishdeedsindex.net/search/index.php"}
+HMR = {"label": "Laffan, Tipperary's Families: the Hearth Money Records for 1665-6-7 (1911), PDF at Ask About Ireland", "url": "https://askaboutireland.ie/reading-room/digital-book-collection/digital-books-by-county/tipperary/laffan-tipperarys-familie"}
+
+addk("I262557482003", """
+Thomas Kickham of Kilvemnon, near Mullinahone, is the earliest Kickham now shown on this line. He is said to have died about 1800, and his wife is given as Mary Elliot. Laurence Kickham of Kilvemnon (1770–1841) and, probably, Thomas Kickham who married Ellen Neill were his sons. **None of this generation is proven by record**: it comes from other members' trees, though it agrees with Mark Humphrys's reading that Laurence and Thomas were brothers and close kin of Charles Kickham (born 1752), grandfather of the Fenian Charles J. Kickham. Humphrys also reports DNA matches tying the Kilvemnon Kickhams closely to the Fenian's family.
+
+**The Cromwellian tradition.** Family historians (Maher 1955, Heffernan 1958, Comerford 1979) say the Kickhams descend from a Protestant settler of the 1650s named Kirkham, born in Lancashire. He was a farrier-sergeant in Cromwell's army who was given land in Tipperary. Heffernan adds that a Kickham was town clerk of Cashel in 1672. No record has yet named the settler. The burnt Act of Settlement rolls once listed a Thomas Kirkham among the certificates for adventurers and soldiers, and a Robert Kirkam, a London bowyer, among the adventurers. Nothing ties either man to Mullinahone.
+
+**Early deeds.** The Registry of Deeds index has three early entries:
+- John Kickham, yeoman, of St Johnstown (near Fethard), in a deed of 1717.
+- John Kirkham of Mortlestown, Co. Tipperary, in a lease of 1720. If this is the same man, the Kickham and Kirkham spellings were used for one family in the 1700s.
+- Charles Kickham, farmer, of Mullinahone, who took a house on 3 acres at Banacrana (Bawnavrona) in 1795.
+
+The tree used to carry the line back to the Kirkhams of Poulton-le-Fylde, Lancashire, through a 'Charles Kirkham Kickham' born 1694. That pedigree has been rejected. Kirkham is a common Lancashire name, and nothing connects that particular family to the settler, so those people are no longer shown here.
+""", [],
+ ["Unproven generation: from other members' trees; no record names Thomas and Mary Elliot as the parents of Laurence or Thomas.",
+  "To identify the settler: search Laffan's Hearth Money Records (1665-67) for Kirkham or Kickham in Middlethird and Slievardagh; Cashel corporation records for the 1672 town clerk; the Registry of Deeds memorials of 1717 (vol. 26, p. 298, no. 15523) and 1720 (vol. 101, p. 120, no. 70143), whose images are on FamilySearch.",
+  "A Lancashire link would need the settler named in an Irish record and then found in a Lancashire parish register; family tradition alone cannot choose among the many Lancashire Kirkham families."],
+ [HUMI, RODI, HMR, HUM])
