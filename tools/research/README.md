@@ -84,3 +84,13 @@ Applied to Ancestry (10 Dec, after John's register screenshots): Hannah Byrne no
 - Find a Grave places Edmond (282268823) and Kate O'Neill Ahern (282268824, "1891") in The Hill Cemetery, Ballymacoda, with no photographs.
 - Unproven: the other tree's birth (30 Sep 1810, Ferry, Aghada; parents Philip O'Neill and Catherine Henebry). Mary McCarthy's death (1889-1901) and Kate's baptism are not found.
 - Picture added: Friar Street, Youghal, about 1900 (NLI Lawrence Collection), as `D1.0` in `pics_raw.txt`.
+
+### The Lyndons of Gortrush (10 Dec 2026, evening)
+
+- Margaret Lyndon's father John (Linden/Lynden) farmed 24a 3r 28p at **Gortrush**, Fiddown, from the Earl of Bessborough (Griffith's 1850, record 716931). Three other Linden holdings sat beside his: William, Charles and George. Probable death in Carrick-on-Suir district, Apr-Jun 1878, aged 64 (cide-6757992; image not read).
+- Margaret's sister Mary (b. about 1845) married William Proctor at Fiddown on 19 Feb 1868. FamilySearch's transcription (QGV8-RBJK) names her father as John Lynden. Seven children; she was at Ballytobin in 1911.
+- The Church of Ireland Lyndons stayed at Gortrush: John (b. about 1857), single, and his sister Ann were there in 1901 and 1911. In 1901 his married sisters Sarah Williams and Annie Keeffe and his nephew Joseph Doherty lived with him; Eliza Lyndon had married Joseph Doherty. These are probably John's younger children, but no record yet names their father.
+- A separate Catholic family lived at Gortrush: William Lyndon (1819-1903) and Mary Reilly. Their son John (bapt. 1843), the Piltown customs pensioner who died in 1918, is not ours.
+- Leads: Catherine Lynden (daughter of Richard) married William Norwood in 1846, and Ellen Linden married William Norwood in 1847. Ancestry suggests a Richard Lynden as John's father.
+- FamilySearch is useful here: its transcriptions of pre-1864 Protestant civil marriages give the fathers' names. John signs in himself.
+- On Ancestry, Mary shows as Margaret's "half-sister" because each was added to John with a separate unknown mother. Merge the two families once the mother is known.
