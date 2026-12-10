@@ -660,7 +660,16 @@ Thomas Lyndon was a farmer at Gurtrush (Gortrush), Fiddown, on the Earl of Bessb
 The deed does not say how Richard senior was related to Thomas. He may have been his father or his brother.
 
 The Lyndons had been tenants of the Ponsonbys, Viscounts Duncannon and later Earls of Bessborough, for a long time. In 1737 Lord Duncannon re-let the townland of Tibberaghny (Tybroughney), the land around Tybroughney Castle, "as Richard Furness and John Lyndon lately held the same". That John Lyndon is probably an ancestor or kinsman of Thomas, though no record yet joins them.
-""", [], ["Thomas's own parents, wife and dates are unknown. A 'John Lyndon and Alice Clifford' took out an Ossory marriage licence in 1765; they could be Thomas's parents (unproven)."], [])
+
+**What the 1737 lease tells us about Tybroughney.**
+- **The holding.** "Richard Furness and John Lyndon lately held" the whole townland of Tibrid (Tibberaghny), 210 plantation acres in the barony of Iverk.
+- **The timing.** The new lease to Robert Elliott of Clonmore ran from 1 May 1737, so the Lyndon–Furness tenancy had ended by then. It was let for the lives of Edward Elliott "of said Tibrid", his son Richard, and John Elliott of Garrangibbon, at £42 a year.
+- **The standing.** A joint tenancy of a whole townland at that rent was a substantial holding. John Lyndon was a large tenant farmer, or a middleman who sublet, not a cottier.
+- **The likely end of the tenancy.** "Lately held" usually means a lease had expired or a tenant had died.
+""", [], ["Thomas's own parents, wife and dates are unknown. A 'John Lyndon and Alice Clifford' took out an Ossory marriage licence in 1765; they could be Thomas's parents (unproven).",
+  "Searched without result (11 Dec 2026): Registry of Deeds index (only memorial 62809 names a Lyndon at Tibrid); FamilySearch full text of the deed books for Tibrid, Tibberaghny, Furness and Lyndon in the 1700s (the machine reading of the early volumes is patchy); Phillimore's Ossory wills index to 1800 (no Lyndon wills in Ossory).",
+  "To find the earlier Lyndon tenancy of Tybroughney: (1) a Ponsonby lease to Furness and Lyndon, probably 1700s-1720s, may be in the Registry of Deeds under Ponsonby/Duncannon as grantor (Grantors index on irishdeedsindex.net); (2) the 1659 'census' (Pender), Co. Kilkenny, barony of Iverk, Tibberaghny: free PDF from the Irish Manuscripts Commission (the online text copy stops before Kilkenny); (3) eighteenth-century Bessborough estate papers, privately held (enquiries via West Sussex Record Office).",
+  "To prove Thomas > Richard > John: the Bessborough estate rentals 1826-1842 at the National Library of Ireland (MS 29,791 (1)-(17)) list the Kilkenny tenants year by year; the 1831 census extracts for the barony of Iverk (FamilySearch film 100158 item 63, DGS 7246482, selected surnames, images viewable only at a FamilySearch centre or affiliate library); the National Archives will calendars after 1858 for Richard (died 1864?) and John (died 1878)."], [])
 
 addk("ILYNDONRICHARD1811", """
 Richard Lyndon (Lynden) was a cabinet maker, the son of Thomas Lyndon, farmer of Gurtrush. In May 1811 he was living in the City of Waterford when his father and Richard Lyndon senior made the Gurtrush farm over to him on his intended marriage to Sarah Taylor of Silverspring, Co. Kilkenny, whose portion was £91.
