@@ -544,10 +544,13 @@ She was still living when Edmund died in August 1889, but she was not in Philip'
 addk("IONEILLPHILIP", """
 Philip O'Neill, the son of Edmund O'Neill and Mary McCarthy, was baptised at Killeagh on 8 August 1839. His godparents were Philip Neile and Margaret McCarthy, probably a grandfather and an aunt or grandmother. In the register the clerk first wrote the child's and father's names the wrong way round, then struck them through and swapped them.
 
-In 1889 he was living at Mountbell (then written Mount Belle), next to his father's farm, and he was with Edmund when he died. By 1901 he had the farm at Ballycarnane himself: a 61-year-old farmer who spoke Irish and English, with his wife Ellen, 55, and their sons Michael (23) and John (21), both working the farm. He was Kate O'Neill's brother.
+In 1889 he was living at Mountbell (then written Mount Belle), next to his father's farm, and he was with Edmund when he died. He probably married Ellen Kelleher in 1873; the civil index has a Philip O'Neill marrying in Youghal district that year. By 1901 he had the farm at Ballycarnane himself: a 61-year-old farmer who spoke Irish and English, with his wife Ellen, 55, and their sons Michael (23) and John (21), both working the farm. He was Kate O'Neill's brother.
+
+He died in 1911, probably on 14 August at Ballycarnane, and was buried at Killeagh.
 """, [B1839PH, D1889EO, C1901_BALLYCARNANE], [
-  "His marriage to Ellen (probably 1870s, Killeagh or Youghal) and her maiden name are not yet traced.",
-  "The 1911 census would show whether he was still alive and who then held the farm."], [])
+  "Ellen's maiden name, Kelleher, and the 1873 marriage come from Ancestry index hints (Catholic baptisms of their children; civil marriage index) not yet read in full.",
+  "His death (Youghal district, Sep quarter 1911, about 72) is from the civil index; the day, 14 August, is from other researchers' trees. The register entry would confirm it and name the informant.",
+  "The 1911 census (2 April) would show the household a few months before his death."], [])
 
 addk("IONEILLMARYANNE", """
 Mary Anne O'Neill, daughter of Edmond O'Neill and Mary McCarthy, married William Moane in the Catholic church at Youghal on 25 April 1874. She was a younger sister of Kate O'Neill. She was probably the Mary baptised at Killeagh on 20 February 1846, daughter of Edmund Neile and Mary McCarthy.
@@ -557,8 +560,9 @@ Mary Anne O'Neill, daughter of Edmond O'Neill and Mary McCarthy, married William
   "'Moane' may be the indexer's reading of Mohan or Moan; the civil marriage entry (Youghal, 1874) would confirm the spelling."], [])
 
 addk("IONEILLJAMES1850", """
-A child of Edward [Edmund] O'Neil and Mary McCarthy was baptised at Killeagh in December 1850. Ancestry's index reads the name as "Geo?", but it is probably "Jas", for James. Another researcher's tree gives Edmund and Mary McCarthy a son James, born in 1850 and died in 1922.
-""", [B1850JO], ["Probable only: the register image would confirm the child's name and the father's."], [])
+A child of Edward [Edmund] O'Neil and Mary McCarthy was baptised at Killeagh in December 1850. Ancestry's index reads the name as "Geo?", but it is probably "Jas", for James. Another researcher's tree gives Edmund and Mary McCarthy a son James, born at Killeagh on 1 December 1850 and died at Kinsale on 1 October 1922.
+""", [B1850JO], ["Probable only: the register image would confirm the child's name and the father's.",
+  "Leads from Ancestry hints, not yet checked: a James O'Neil who married Bridget Gleeson, and a James O'Neill of Kinsale whose son sailed to New York."], [])
 
 R["IONEILLKATE"]["records"] = R["IONEILLKATE"]["records"] + [M1868KO, FAG_KA]
 R["IONEILLKATE"]["checks"] = R["IONEILLKATE"]["checks"] + [
