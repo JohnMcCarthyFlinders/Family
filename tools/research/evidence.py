@@ -165,14 +165,60 @@ E += [
 ]
 
 
+# ---- Register entries photographed by John McCarthy, 10 Dec 2026 ----
+U = "/mnt/user-data/uploads/"
+JM = "Register entry read and captured by John McCarthy"
+IGV = "https://www.irishgenealogy.ie/view/?record_id="
+ANC = "https://www.ancestry.com.au/search/collections/61039/records/"
+E += [
+ (U + "3d6f86fc-image.png", "fitzgerald-maurice-death-1878", ["I262553311972", "I262552326856"],
+  "Maurice Fitzgerald: civil death register, Mortlestown, 17 May 1878",
+  "Entry 289, Kilmallock district. Widower, 74, farmer; general debility three months; informant William Fitzgerald, present at death, Mortlestown, Ardpatrick. Registered 25 May 1878.",
+  IGV + "cide-6235750", 1878, JM + " (civil register, irishgenealogy.ie)"),
+ (U + "bf006f9e-image.png", "fitzgerald-maurice-death-1872-killacolla", ["I262553311972"],
+  "Ruled out: Maurice Fitzgerald, death register, Killacolla, Rockhill, 20 Oct 1872",
+  "Entry 496, Kilmallock district. Widower, 80, a labourer at Killacolla; informant a younger Maurice Fitzgerald, who made his mark. Not the Maurice of Mortlestown, who was a farmer and lived until 1878.",
+  IGV + "cide-7335197", 1872, JM + " (civil register, irishgenealogy.ie)"),
+ (U + "13a43890-image.png", "byrne-eugene-death-1879", ["I262553311260", "I262552326857", "IBYRNEBRIDGET"],
+  "Eugene Byrne: civil death register, Kilworth, 25 Aug 1879",
+  "Entry 130, Kilworth (Fermoy union). Married, 73, farmer; ulceration and glandular degeneration of the stomach, three months; informant John Byrne, present at death, Kilworth. Registered 5 Sep 1879.",
+  IGV + "cide-6204801", 1879, JM + " (civil register, irishgenealogy.ie)"),
+ (U + "55bf1dd0-image.png", "byrne-bridget-death-1927", ["IBYRNEBRIDGET", "I262552337659"],
+  "Bridget Byrne: civil death register, Kilfinane, 2 Nov 1927",
+  "Entry 260, Kilmallock district. Spinster, 76, daughter of a farmer; cerebral haemorrhage six hours; informant Thomas P. McCarthy, grand-nephew, present at death, Kilfinane. Registered 13 Feb 1928.",
+  IGV + "cide-1649777", 1927, JM + " (civil register, irishgenealogy.ie)"),
+ (U + "e448a37f-image.png", "gubbins-william-death-1864-dromin", ["I262553312164"],
+  "Probably not ours: William Gubbins, death register, parish of Dromin, 20 Sep 1864",
+  "Entry 76, Kilmallock district. Married, 50, a farmer; scrofula two years; informant his brother James Gubbins, who made his mark. The tree's William died in April 1864 and was older, so this is probably a different man.",
+  IGV + "cide-8661408", 1864, JM + " (civil register, irishgenealogy.ie)"),
+ (U + "e3978556-image.png", "byrne-catharine-baptism-1845", ["I262552326857", "I262553311260", "ICALLAGHANBRIDGET"],
+  "Catharine Byrne: baptism, Glanworth, 12 Feb 1845",
+  "Line 12: Catharine, father 'Ed.' Byrne, mother Bridget Callaghan, sponsors probably Thomas Ryan and Kate Rice, of Gortnahowne. The mother and townland fit Eugene Byrne's family; 'Ed.' is the one doubt.",
+  ANC + "6126788", 1845, JM + " (Catholic parish register, NLI microfilm, via Ancestry)"),
+ (U + "a8c162ab-image.png", "barry-david-birth-1866", ["IBARRYDAVID1866", "IBARRYTIMOTHY", "I262553311262"],
+  "David Barry: civil birth register, Ballylegan, 23 Aug 1866",
+  "Entry 436, Kilworth district, Fermoy union. Father Timothy Barry, farmer, of Ballylegan; mother Hanna Barry, formerly Byrne. Registered by the father on 31 Aug 1866. This is what ties Dr David Barry to the Byrnes.",
+  "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=David&lastname=Barry&location=Fermoy&yearStart=1866&yearEnd=1866&event-birth=1", 1866, JM + " (civil register, irishgenealogy.ie)"),
+ (U + "8e86efdc-image.png", "oneill-edmond-death-1889", ["IONEILLEDMUND", "IONEILLPHILIP"],
+  "Edmond O'Neill: civil death register, Ballycrenane, 7 Aug 1889",
+  "Entry 24, Youghal district. Married, 80, farmer; apoplexy four weeks; informant Philip O'Neill, son, present at death, of Mount Belle. Registered 2 Sep 1889.",
+  "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Edmond&lastname=O%27Neill&location=Youghal&yearStart=1889&yearEnd=1889&event-death=1", 1889, JM + " (civil register, irishgenealogy.ie)"),
+ (U + "2a4626b0-image.png", "oneill-philip-baptism", ["IONEILLPHILIP", "IONEILLEDMUND", "IMCCARTHYMARY_ON"],
+  "Philip O'Neill: Catholic baptism, son of Edmund Neile and Mary McCarthy",
+  "Line 8: Philip, father Edmund Neile, mother Mary McCarthy, sponsors Philip Neile and Margaret McCarthy. The clerk first wrote the child as Edmund and the father as Philip, then struck both through and swapped them.",
+  "https://www.ancestry.com.au/search/collections/61039/?name=Philip_Neile&father=Edmund&mother=Mary_McCarthy", None, JM + " (Catholic parish register, NLI microfilm, via Ancestry)"),
+]
+
+
 def main(repo):
     out = os.path.join(repo, "media/evidence"); os.makedirs(out + "/thumb", exist_ok=True)
     js = []
     for src, slug, people, title, desc, url, year, via in E:
-        p = T + src
+        p = src if src.startswith("/") else T + src
         f, th = f"media/evidence/{slug}.jpg", f"media/evidence/thumb/{slug}.jpg"
         if os.path.exists(p):
             im = Image.open(p).convert("RGB")
+            if im.width > 2200: im.thumbnail((2200, 2200))
             im.save(os.path.join(repo, f), quality=82, optimize=True)
             W, H = im.size
             box = (int(W * .25), int(H * .28), int(W * .75), int(H * .82)) if "familysearch" in url and 2 <= W / H <= 3 else (0, 0, W, H) if H < W * .45 else (0, 0, W, int(H * .75))

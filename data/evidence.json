@@ -748,5 +748,187 @@
   "h": 762,
   "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Warren&firstname=William&countyname=QUEEN%27S",
   "via": "Griffith's Valuation, askaboutireland.ie"
+ },
+ {
+  "id": "ev-fitzgerald-maurice-death-1878",
+  "file": "media/evidence/fitzgerald-maurice-death-1878.jpg",
+  "thumb": "media/evidence/thumb/fitzgerald-maurice-death-1878.jpg",
+  "title": "Maurice Fitzgerald: civil death register, Mortlestown, 17 May 1878",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 289, Kilmallock district. Widower, 74, farmer; general debility three months; informant William Fitzgerald, present at death, Mortlestown, Ardpatrick. Registered 25 May 1878.",
+  "year": 1878,
+  "people": [
+   "I262553311972",
+   "I262552326856"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 407,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-6235750",
+  "via": "Register entry read and captured by John McCarthy (civil register, irishgenealogy.ie)"
+ },
+ {
+  "id": "ev-fitzgerald-maurice-death-1872-killacolla",
+  "file": "media/evidence/fitzgerald-maurice-death-1872-killacolla.jpg",
+  "thumb": "media/evidence/thumb/fitzgerald-maurice-death-1872-killacolla.jpg",
+  "title": "Ruled out: Maurice Fitzgerald, death register, Killacolla, Rockhill, 20 Oct 1872",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 496, Kilmallock district. Widower, 80, a labourer at Killacolla; informant a younger Maurice Fitzgerald, who made his mark. Not the Maurice of Mortlestown, who was a farmer and lived until 1878.",
+  "year": 1872,
+  "people": [
+   "I262553311972"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 527,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-7335197",
+  "via": "Register entry read and captured by John McCarthy (civil register, irishgenealogy.ie)"
+ },
+ {
+  "id": "ev-byrne-eugene-death-1879",
+  "file": "media/evidence/byrne-eugene-death-1879.jpg",
+  "thumb": "media/evidence/thumb/byrne-eugene-death-1879.jpg",
+  "title": "Eugene Byrne: civil death register, Kilworth, 25 Aug 1879",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 130, Kilworth (Fermoy union). Married, 73, farmer; ulceration and glandular degeneration of the stomach, three months; informant John Byrne, present at death, Kilworth. Registered 5 Sep 1879.",
+  "year": 1879,
+  "people": [
+   "I262553311260",
+   "I262552326857",
+   "IBYRNEBRIDGET"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 469,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-6204801",
+  "via": "Register entry read and captured by John McCarthy (civil register, irishgenealogy.ie)"
+ },
+ {
+  "id": "ev-byrne-bridget-death-1927",
+  "file": "media/evidence/byrne-bridget-death-1927.jpg",
+  "thumb": "media/evidence/thumb/byrne-bridget-death-1927.jpg",
+  "title": "Bridget Byrne: civil death register, Kilfinane, 2 Nov 1927",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 260, Kilmallock district. Spinster, 76, daughter of a farmer; cerebral haemorrhage six hours; informant Thomas P. McCarthy, grand-nephew, present at death, Kilfinane. Registered 13 Feb 1928.",
+  "year": 1927,
+  "people": [
+   "IBYRNEBRIDGET",
+   "I262552337659"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 331,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-1649777",
+  "via": "Register entry read and captured by John McCarthy (civil register, irishgenealogy.ie)"
+ },
+ {
+  "id": "ev-gubbins-william-death-1864-dromin",
+  "file": "media/evidence/gubbins-william-death-1864-dromin.jpg",
+  "thumb": "media/evidence/thumb/gubbins-william-death-1864-dromin.jpg",
+  "title": "Probably not ours: William Gubbins, death register, parish of Dromin, 20 Sep 1864",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 76, Kilmallock district. Married, 50, a farmer; scrofula two years; informant his brother James Gubbins, who made his mark. The tree's William died in April 1864 and was older, so this is probably a different man.",
+  "year": 1864,
+  "people": [
+   "I262553312164"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 427,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8661408",
+  "via": "Register entry read and captured by John McCarthy (civil register, irishgenealogy.ie)"
+ },
+ {
+  "id": "ev-byrne-catharine-baptism-1845",
+  "file": "media/evidence/byrne-catharine-baptism-1845.jpg",
+  "thumb": "media/evidence/thumb/byrne-catharine-baptism-1845.jpg",
+  "title": "Catharine Byrne: baptism, Glanworth, 12 Feb 1845",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Line 12: Catharine, father 'Ed.' Byrne, mother Bridget Callaghan, sponsors probably Thomas Ryan and Kate Rice, of Gortnahowne. The mother and townland fit Eugene Byrne's family; 'Ed.' is the one doubt.",
+  "year": 1845,
+  "people": [
+   "I262552326857",
+   "I262553311260",
+   "ICALLAGHANBRIDGET"
+  ],
+  "prim": [],
+  "w": 2076,
+  "h": 560,
+  "url": "https://www.ancestry.com.au/search/collections/61039/records/6126788",
+  "via": "Register entry read and captured by John McCarthy (Catholic parish register, NLI microfilm, via Ancestry)"
+ },
+ {
+  "id": "ev-barry-david-birth-1866",
+  "file": "media/evidence/barry-david-birth-1866.jpg",
+  "thumb": "media/evidence/thumb/barry-david-birth-1866.jpg",
+  "title": "David Barry: civil birth register, Ballylegan, 23 Aug 1866",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 436, Kilworth district, Fermoy union. Father Timothy Barry, farmer, of Ballylegan; mother Hanna Barry, formerly Byrne. Registered by the father on 31 Aug 1866. This is what ties Dr David Barry to the Byrnes.",
+  "year": 1866,
+  "people": [
+   "IBARRYDAVID1866",
+   "IBARRYTIMOTHY",
+   "I262553311262"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 823,
+  "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=David&lastname=Barry&location=Fermoy&yearStart=1866&yearEnd=1866&event-birth=1",
+  "via": "Register entry read and captured by John McCarthy (civil register, irishgenealogy.ie)"
+ },
+ {
+  "id": "ev-oneill-edmond-death-1889",
+  "file": "media/evidence/oneill-edmond-death-1889.jpg",
+  "thumb": "media/evidence/thumb/oneill-edmond-death-1889.jpg",
+  "title": "Edmond O'Neill: civil death register, Ballycrenane, 7 Aug 1889",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 24, Youghal district. Married, 80, farmer; apoplexy four weeks; informant Philip O'Neill, son, present at death, of Mount Belle. Registered 2 Sep 1889.",
+  "year": 1889,
+  "people": [
+   "IONEILLEDMUND",
+   "IONEILLPHILIP"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 343,
+  "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Edmond&lastname=O%27Neill&location=Youghal&yearStart=1889&yearEnd=1889&event-death=1",
+  "via": "Register entry read and captured by John McCarthy (civil register, irishgenealogy.ie)"
+ },
+ {
+  "id": "ev-oneill-philip-baptism",
+  "file": "media/evidence/oneill-philip-baptism.jpg",
+  "thumb": "media/evidence/thumb/oneill-philip-baptism.jpg",
+  "title": "Philip O'Neill: Catholic baptism, son of Edmund Neile and Mary McCarthy",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Line 8: Philip, father Edmund Neile, mother Mary McCarthy, sponsors Philip Neile and Margaret McCarthy. The clerk first wrote the child as Edmund and the father as Philip, then struck both through and swapped them.",
+  "year": null,
+  "people": [
+   "IONEILLPHILIP",
+   "IONEILLEDMUND",
+   "IMCCARTHYMARY_ON"
+  ],
+  "prim": [],
+  "w": 1805,
+  "h": 378,
+  "url": "https://www.ancestry.com.au/search/collections/61039/?name=Philip_Neile&father=Edmund&mother=Mary_McCarthy",
+  "via": "Register entry read and captured by John McCarthy (Catholic parish register, NLI microfilm, via Ancestry)"
  }
 ]
