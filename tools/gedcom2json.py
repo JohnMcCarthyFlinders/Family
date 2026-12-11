@@ -133,6 +133,48 @@ def event(node):
     return ev
 
 
+LIVING_CUTOFF = 1926  # born after this, with no death or burial recorded: treated as possibly living
+
+
+def _year(p, types):
+    for e in p["events"]:
+        if e["type"] in types and e.get("sort") and e["sort"][0]:
+            return e["sort"][0]
+
+
+def redact_living(data):
+    """Public-site privacy (John McCarthy's rule, Dec 2026): anyone who may still be living keeps
+    only their name and family links. Dates, places, notes and sources are removed from the published
+    data, and marriages involving them lose their date and place."""
+    P, F = data["people"], data["families"]
+    dead = {i for i, p in P.items() if any(e["type"] in ("DEAT", "BURI", "PROB") for e in p["events"])}
+    born = {i: _year(p, ("BIRT", "BAPM", "CHR")) for i, p in P.items()}
+    living = set()
+    for _ in range(4):  # people with no dates: judge by parents, spouses and children
+        for i, p in P.items():
+            if i in dead or i in living:
+                continue
+            b = born[i]
+            if b is not None:
+                if b > LIVING_CUTOFF: living.add(i)
+                continue
+            par = [x for f in p["famc"] for x in (F[f]["husb"], F[f]["wife"]) if x]
+            sp = [x for f in p["fams"] for x in (F[f]["husb"], F[f]["wife"]) if x and x != i]
+            ch = [c for f in p["fams"] for c in F[f]["chil"]]
+            if any((born.get(x) or 0) > 1901 or x in living for x in par) or any((born.get(x) or 0) > LIVING_CUTOFF for x in sp + ch) \
+               or any(x in living for x in ch):
+                living.add(i)
+    for i in living:
+        p = P[i]
+        p.update(events=[], aka=[], cites=[], media=[], living=True)
+        data["notes"].pop(i, None)
+    for f in F.values():
+        if f["husb"] in living or f["wife"] in living:
+            f["events"] = []
+    data["living"] = sorted(living)
+    print(len(living), "possibly living: dates and places withheld")
+
+
 def main(src, dst):
     records = parse_lines(src)
     tree_name = "Family Tree"
@@ -235,6 +277,7 @@ def main(src, dst):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import corrections
     corrections.apply(data)
+    redact_living(data)
     people, families = data["people"], data["families"]
     data = {
         "name": tree_name,
@@ -246,6 +289,7 @@ def main(src, dst):
         "notes": data["notes"],
         "corrections": data["corrections"],
         "merged": data.get("merged", {}),
+        "living": data.get("living", []),
     }
     with open(dst, "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))

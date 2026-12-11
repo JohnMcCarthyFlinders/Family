@@ -319,5 +319,8 @@ exec(open('/home/claude/scripts/research_album.py').read())
 exec(open('/home/claude/scripts/research_revisit.py').read())
 exec(open('/home/claude/scripts/research_pics.py').read())
 
+# Possibly-living people (see gedcom2json.redact_living): no biography, records or notes are published.
+for _pid in json.load(open("/home/claude/family/data/tree.json")).get("living", []):
+    R.pop(_pid, None)
 json.dump(R, open("/home/claude/family/data/research.json", "w"), ensure_ascii=False, indent=1)
 print(len(R), "entries")

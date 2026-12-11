@@ -360,6 +360,7 @@ const deathEv = p => ev(p,"DEAT") || ev(p,"BURI");
 const yr = e => e && e.sort ? e.sort[0] : null;
 const yl = e => { const m = /^(bef|aft)\.?\s*(?:\S+\s+)*?(\d{4})/i.exec(e?.date || ""); return m && e.sort ? `${m[1].toLowerCase()} ${m[2]}` : yr(e); };
 function years(p){
+  if (p.living) return "living";
   const b = yl(birthEv(p)), d = yl(deathEv(p));
   const dead = deathEv(p);
   if (b == null && d == null) return dead ? "deceased" : "";
@@ -961,12 +962,12 @@ function sourcing(id){
   if (titles.length) return {k:"weak", label: b && b < 1700 ? "From other members' trees only. Early lines like this are often copied between trees and should be treated with caution." : "From other members' trees only. Not yet checked against records."};
   return {k:"none", label:"No sources attached"};
 }
-const mayBeLiving = p => !deathEv(p) && (yr(birthEv(p)) ?? 0) > 1925;
+const mayBeLiving = p => p.living || (!deathEv(p) && (yr(birthEv(p)) ?? 0) > 1925);
 
 /* A plain narrative built from the tree when no researched biography exists */
 function autoBio(id){
   const p = P[id], he = p.sex==="F"?"She":p.sex==="M"?"He":"They", his = p.sex==="F"?"her":p.sex==="M"?"his":"their";
-  if (mayBeLiving(p)) return `<p class="empty">No biography is written for people who may still be living. The facts shown come from the tree.</p>`;
+  if (mayBeLiving(p)) return `<p class="empty">This person may still be living, so only their name and family links are shown here.</p>`;
   const out = [], b = birthEv(p), par = parentsOf(id);
   const fa = par.find(x=>P[x].sex==="M"), mo = par.find(x=>P[x].sex==="F");
   const at = e => e.place ? ` at ${esc(e.place)}` : "";

@@ -918,6 +918,11 @@ def apply(d):
         if not any(e["type"] == "DEAT" for e in pr["events"]):
             pr["events"].append({"type": "DEAT", "label": "Death", "date": "", "sort": None})
             note("I262552052830", "Recorded as deceased (date not yet entered), as confirmed by his son John.")
+    if "I262552053461" in d["people"] and not any(e["type"] == "DEAT" for e in d["people"]["I262552053461"]["events"]):
+        d["people"]["I262552053461"]["events"].append({"type": "DEAT", "label": "Death", "date": "", "sort": None})
+        note("I262552053461", "Recorded as deceased (date not yet entered), as stated by his nephew John McCarthy, 2026.")
+    if "I262552052830" in d["people"]:
+        pr = d["people"]["I262552052830"]
         for e in pr["events"]:
             if e["type"] == "RESI" and e.get("place") == "Westmeath, Ireland":
                 e["place"] = "Coralstown, Westmeath, Ireland"
