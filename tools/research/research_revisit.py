@@ -78,3 +78,11 @@ REVISIT = {
 
 for pid, items in REVISIT.items():
     chk(pid, V + "; ".join(items) + ".")
+
+# ---- Leads from Jim Kennington's notes that don't yet fit the tree (Dec 2026) ----
+chk("I262557289516", "Jim Kennington's notes have Mary Kennington of Ballynametagh, 'daughter of John Kennington, blacksmith', marrying Joseph Doherty, widower and wood ranger of Ballyglassoon, at Fiddown Church on 24 December 1848 (witnesses Henry Kennington and John Corjacques). Is this John (born 1785) the blacksmith? A Richard Kennington, blacksmith of Ballyglassoon, was father of the Ralph who married Maria Power in 1915, so there was a blacksmith line at Ballyglassoon.")
+chk("I262553184620", "Burials at The Avenue in Jim Kennington's notes that are not yet placed: Henry (7 months, June 1878), Mary Anne (July 1885), Jane (18, January 1894), Kate (1902), Ralph (7 months, 1908) and George (8 months, 1912). The first four are probably his and Jane Gamble's children; the 1908 and 1912 infants are of the next generation. Also a baptism of Susan, 29 Mar 1880, The Avenue, to 'Richard ? and Eliza ?' (Jim's queries).")
+chk("I262557654412", "The 1957 burial of 'Baby Kennington (infant)' from Ballyglassoon in Jim Kennington's notes is probably a child of Moses and Dodie, who were farming there.")
+chk("I262557103918", "Jim Kennington's notes list a baptism in 1927 for a child of Eileen Kennington of Corlohan, and the burial of Eleanor Violet Kennington (19) in 1939: both probably of James and Hannah's family at Corlohan. Not added; check with the family.")
+chk("I262557103933", "Ballyglassoon also had the blacksmith branch: Ralph Kennington, farmer and blacksmith, son of Richard Kennington, blacksmith, married Maria Power of Tobernabrone in 1915; their son John, engineer, married Monica Mary Phoebe Lloyd in 1948. Burials: Ralph (78) in 1947, Maria (82) in 1974, William (58) in 1975, all at The Avenue. How Richard the blacksmith fits is still open.")
+chk("IKENHANNAH1901", "Jim Kennington's notes list a baptism on 17 Feb 1923 (born 1 Feb) for a child of Hannah Kennington of Ballygowan, probably this Hannah. Not added; check with the family.")

@@ -835,6 +835,83 @@ def apply(d):
         note("ILYNDONCATHERINE1820", "Married William Norwood, 26, bachelor, farmer of Gurtrush, son of John Norwood, farmer, by licence in Fiddown Church on 14 Feb 1846. She was 26, of Gurtrush, daughter of Richard Lynden, cabinet maker. Witnesses John Norwood and George Lynden (register read by Claude from John McCarthy's download).")
         note("I262557480178", "Probable parents: Richard Lyndon, cabinet maker, and Sarah Taylor, who made marriage articles in 1811 when Richard's father Thomas handed over the Gurtrush farm. Not proven: no record names John's parents. For: he was born about 1814 at or near Gurtrush and farmed there; Richard's daughter Catherine (born about 1820) lived at Gurtrush; the four Linden holdings of 1850 (William, Charles, John, George) look like a farm divided among brothers, and George witnessed Catherine's wedding; John named a daughter Sarah.")
 
+    # ---- Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers (scans from John McCarthy, Dec 2026) ----
+    JIM = "Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers"
+    PC, FCH = "Piltown Church, Piltown, Kilkenny, Ireland", "Fiddown Church, Fiddown, Kilkenny, Ireland"
+    BGW, DWL, BLB = "Ballygowan, Fiddown, Kilkenny, Ireland", "Dowling, Fiddown, Kilkenny, Ireland", "Blackbog, Kilkenny, Ireland"
+    if "I262553185319" in d["people"] and "FCUMMING1897" not in d["families"]:
+        addp("ICUMMINGROBJ1863", "Robert James", "Cumming", "M", [ev("BIRT", "Birth", "abt 1863", [1863, 0, 0]),
+            ev("OCCU", "Occupation", "10 Aug 1897", [1897, 8, 10], "Annstown, Tramore, Waterford, Ireland")])
+        addfam("FCUMMING1897", "ICUMMINGROBJ1863", "I262553185319", "10 Aug 1897", [1897, 8, 10], PC)
+        note("I262553185319", f"Married Robert James Cumming (34), farmer of Annstown, Tramore, son of Robert Cumming, under-agent and farmer, at Piltown Church on 10 August 1897; she was 21, of The Avenue. Witnesses Edward Cumming and Lizzie Kennington ({JIM}).")
+    ft = famof("I262557480568", "I262557103923")
+    if ft and not d["families"][ft]["events"]:
+        d["families"][ft]["events"].append(ev("MARR", "Marriage", "12 Apr 1888", [1888, 4, 12], PC))
+        note("I262557103923", f"Married Henry Taylor, farmer of Clonora, son of John Taylor, at Piltown Church on 12 April 1888; witnesses Ralph Kennington and John Smyth ({JIM}).")
+    if "I262557103933" in d["people"] and "FKENJOHN1897" not in d["families"]:
+        addp("IPOWERANNEHANNAH", "Anne Hannah", "Power", "F", [ev("BIRT", "Birth", "abt 1868", [1868, 0, 0]),
+            ev("BURI", "Burial", "29 Oct 1948", [1948, 10, 29], BGW)])
+        K = [("IKENMARGARETG1898", "Margaret Gertrude", "F", "23 Aug 1898", [1898, 8, 23], "29 Aug 1898", [1898, 8, 29]),
+             ("IKENRALPH1900", "Ralph", "M", "28 Jan 1900", [1900, 1, 28], "18 Mar 1900", [1900, 3, 18]),
+             ("IKENHANNAH1901", "Hannah", "F", "1 Feb 1901", [1901, 2, 1], "21 Feb 1901", [1901, 2, 21]),
+             ("IKENMICHAEL1902", "Michael", "M", "30 Mar 1902", [1902, 3, 30], "11 May 1902", [1902, 5, 11]),
+             ("IKENROSANNA1903", "Rosanna", "F", "31 Aug 1903", [1903, 8, 31], "1 Nov 1903", [1903, 11, 1]),
+             ("IKENJOHN1904", "John", "M", "21 Dec 1904", [1904, 12, 21], "9 Feb 1905", [1905, 2, 9]),
+             ("IKENROBERT1906", "Robert", "M", "1 Aug 1906", [1906, 8, 1], "29 Sep 1906", [1906, 9, 29]),
+             ("IKENRICHARD1908", "Richard", "M", "8 Feb 1908", [1908, 2, 8], "3 Apr 1908", [1908, 4, 3])]
+        for pid, g, sx, bd, bs, pd, ps in K:
+            addp(pid, g, "Kennington", sx, [ev("BIRT", "Birth", bd, bs, BGW), ev("BAPM", "Baptism", pd, ps)])
+        addev("IKENROSANNA1903", ev("BURI", "Burial", "13 Jun 1919", [1919, 6, 13], DWL))
+        addev("IKENROBERT1906", ev("BURI", "Burial", "16 Jun 1970", [1970, 6, 16], BGW))
+        addev("IKENJOHN1904", ev("DEAT", "Death", "1905", [1905, 0, 0], BGW))
+        addfam("FKENJOHN1897", "I262557103933", "IPOWERANNEHANNAH", "25 Nov 1897", [1897, 11, 25], PC, [k[0] for k in K])
+        note("I262557103933", f"Married Anne Hannah Power of Ballygowan, daughter of Michael Power, farmer, at Piltown Church on 25 November 1897 (witnesses James Kennington and Sarah Power), and had eight children baptised 1898–1908 while living at Ballygowan. He was buried in February 1959, aged 86, from Dowling ({JIM}).")
+        note("IPOWERANNEHANNAH", f"Buried 29 October 1948, aged 80, from Ballygowan ({JIM}).")
+        note("IKENROSANNA1903", f"Buried 13 June 1919 aged 16; she was then living at Dowling, the home of her aunt Lizzie (Eliza) Daniel ({JIM}).")
+        note("IKENROBERT1906", f"Probably the Robert Kennington buried 16 June 1970, aged 65, from Ballygowan ({JIM}).")
+    if "I262557103919" in d["people"] and "FDANIEL1904" not in d["families"]:
+        addp("IDANIELRICHARD1904", "Richard", "Daniel", "M", [ev("RESI", "Residence", "6 Oct 1904", [1904, 10, 6], DWL)])
+        addfam("FDANIEL1904", "IDANIELRICHARD1904", "I262557103919", "6 Oct 1904", [1904, 10, 6], PC)
+        note("I262557103919", f"Married (as Eliza Kennington of Corlohan) Richard Daniel, farmer of Dowling, son of Richard Daniel, farmer, at Piltown Church on 6 October 1904; witnesses James and Maggie Kennington ({JIM}).")
+    if "I262557103920" in d["people"] and "FDANIEL1919" not in d["families"]:
+        addp("IDANIELROBERT1919", "Robert", "Daniel", "M", [ev("RESI", "Residence", "27 Nov 1919", [1919, 11, 27], BLB)])
+        addfam("FDANIEL1919", "IDANIELROBERT1919", "I262557103920", "27 Nov 1919", [1919, 11, 27], PC)
+        note("I262557103920", f"Married Robert Daniel, farmer of Blackbog, Kilmoganny, son of Thomas Daniel, farmer, at Piltown on 27 November 1919; she was of The Avenue. Witnesses Henry A. Daniels and M. E. Kennington ({JIM}).")
+    if "I262553185315" in d["people"] and "FNEWMAN1854" not in d["families"]:
+        addp("INEWMANJOHN1854", "John", "Newman", "M", [])
+        addfam("FNEWMAN1854", "INEWMANJOHN1854", "I262553185315", "4 Mar 1854", [1854, 3, 4], FCH)
+        note("I262553185315", f"Married John Newman, farmer of Rogerstown, son of Daniel Newman, veterinary surgeon, at Fiddown Church on 4 March 1854; she was of The Avenue, daughter of Moses Kennington, shoemaker. Witnesses Dan Newman and Moses Kennington ({JIM}).")
+    if "I262557654412" in d["people"] and "FKENMOSES1949" not in d["families"]:
+        addp("IJONESDOREEN", "Doreen Elsie (Dodie)", "Jones", "F", [])
+        addfam("FKENMOSES1949", "I262557654412", "IJONESDOREEN", "25 Feb 1949", [1949, 2, 25], PC)
+        addev("I262557654412", ev("BURI", "Burial", "20 May 1975", [1975, 5, 20], "The Avenue, Piltown, Kilkenny, Ireland"))
+        note("I262557654412", f"Married Doreen Elsie ('Dodie') Jones of 14 John's Hill, Eden Terrace, Waterford, daughter of Thomas Benjamin Jones, quay supervisor with the Clyde Shipping Co., at Piltown on 25 February 1949; he was a farmer at Ballyglassoon. Witnesses Jean Kennington, Richard Kennington and Thomas Ben Jones. Buried 20 May 1975, aged 68 ({JIM}).")
+    fjm = famof("I262552727415", "I262552727468")
+    if fjm and "IKENMARGARETNEWMAN" not in d["people"]:
+        addp("IKENMARGARETNEWMAN", "Margaret", "Kennington", "F", [])
+        d["families"][fjm]["chil"].append("IKENMARGARETNEWMAN"); d["people"]["IKENMARGARETNEWMAN"]["famc"].append(fjm)
+        addp("INEWMANROBERTE", "Robert Edward", "Newman", "M", [])
+        addfam("FNEWMAN1954", "INEWMANROBERTE", "IKENMARGARETNEWMAN", "28 Apr 1954", [1954, 4, 28], PC)
+        note("IKENMARGARETNEWMAN", f"PROBABLE daughter of James and Maggie Kennington: 'Margaret Kennington, Ballyglassoon, Piltown, daughter of James Kennington' married Robert Edward Newman, sexton of Abbey Church Lodge, Waterford, son of Edward Newman, sexton, at Piltown on 28 April 1954; witnesses Abby Holmes and Jennie Kennington ({JIM}). James 'the Ripper' was the James Kennington of Ballyglassoon then. To confirm: her birth registration (Carrick-on-Suir district, after 1912) or family knowledge.")
+    fjh = famof("I262557103918", "I262567801132")
+    if fjh and "IKENELIZESTHER1913" not in d["people"]:
+        addp("IKENELIZESTHER1913", "Elizabeth Esther", "Kennington", "F", [ev("BIRT", "Birth", "abt Apr 1913", [1913, 4, 0]),
+            ev("BURI", "Burial", "3 May 1914", [1914, 5, 3], "Corloughan, Fiddown, Kilkenny, Ireland")])
+        d["families"][fjh]["chil"].append("IKENELIZESTHER1913"); d["people"]["IKENELIZESTHER1913"]["famc"].append(fjh)
+        note("IKENELIZESTHER1913", f"Daughter of James Kennington and Hannah Power of Corlohan, the youngest of their six children; buried 3 May 1914 aged 13 months, from Corlohan ({JIM}).")
+    for pid, e, txt in [
+        ("I262552727415", ev("BURI", "Burial", "26 Jul 1961", [1961, 7, 26]), "Buried 26 July 1961, aged 88, from Ballyglassoon"),
+        ("I262552727468", ev("BURI", "Burial", "2 May 1930", [1930, 5, 2]), "Buried 2 May 1930, aged 52"),
+        ("I262567801132", ev("BURI", "Burial", "8 Jul 1939", [1939, 7, 8]), "Buried 8 July 1939, aged 54, from Corlohan"),
+        ("I262557081310", ev("BURI", "Burial", "23 Sep 1905", [1905, 9, 23]), "Buried 23 September 1905, aged 68, from Corlohan"),
+        ("I262557103916", ev("BURI", "Burial", "17 Mar 1905", [1905, 3, 17]), "Buried 17 March 1905, aged 66, from Corlohan")]:
+        if pid in d["people"] and not any(x["type"] == "BURI" for x in d["people"][pid]["events"]):
+            d["people"][pid]["events"].append(e); note(pid, f"{txt} ({JIM}).")
+    if "I262553184620" in d["people"]:
+        note("I262553184620", f"Buried 12 March 1906 from The Avenue, aged 79 (so born about 1827, not 1832) ({JIM}).")
+    if "I262552053008" in d["people"]:
+        note("I262552053008", f"The burial list gives her age as 62 at her burial on 10 July 1970, from Blackbog, which would put her birth about 1908, two years later than the 26 June 1906 in Valerie Daniels' notes; her civil birth registration would settle it ({JIM}).")
+
     # ---- John's parents: both deceased (stated by John McCarthy, 2026) ----
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]

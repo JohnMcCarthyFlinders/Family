@@ -337,7 +337,8 @@
   ],
   "checks": [
    "The tree had his death as 12 September 1906. The burial register (12 March 1906) and James's July 1906 marriage entry both show he was dead by the spring.",
-   "No record yet names his father, because the 1862 register leaves the name blank. That he was Ralph of Corloughan's brother, and so that James and Maggie were first cousins, rests on the family historian's research, the Bessborough link and the matching names. It is very probably right but not proved. His baptism in the Fiddown register (about 1830) would settle it."
+   "No record yet names his father, because the 1862 register leaves the name blank. That he was Ralph of Corloughan's brother, and so that James and Maggie were first cousins, rests on the family historian's research, the Bessborough link and the matching names. It is very probably right but not proved. His baptism in the Fiddown register (about 1830) would settle it.",
+   "Burials at The Avenue in Jim Kennington's notes that are not yet placed: Henry (7 months, June 1878), Mary Anne (July 1885), Jane (18, January 1894), Kate (1902), Ralph (7 months, 1908) and George (8 months, 1912). The first four are probably his and Jane Gamble's children; the 1908 and 1912 infants are of the next generation. Also a baptism of Susan, 29 Mar 1880, The Avenue, to 'Richard ? and Eliza ?' (Jim's queries)."
   ],
   "refs": [
    {
@@ -1046,7 +1047,9 @@
  "I262557103933": {
   "bio": "John Kennington, a son of Ralph and Margaret Kennington, was born at Corloughan about 1872–73 and farmed there. On 25 November 1897, in Piltown Church, he married Anne Hannah Power, the daughter of Michael Power, a farmer of Ballygowan. His brother James and Sarah Power were the witnesses. John moved to his wife's home at Ballygowan at or soon after the marriage.\n\nBetween 1898 and 1908 they had nine children. Rosanna died at 15 in 1919 and John at three months in 1905. Ralph and Michael emigrated to Canada in 1924–25, while Margaret Gertrude and Robert stayed at Ballygowan and never married. Anne Hannah died in October 1948, aged 80. John died on 14 February 1959 and was buried at Piltown, aged 86.",
   "records": [],
-  "checks": [],
+  "checks": [
+   "Ballyglassoon also had the blacksmith branch: Ralph Kennington, farmer and blacksmith, son of Richard Kennington, blacksmith, married Maria Power of Tobernabrone in 1915; their son John, engineer, married Monica Mary Phoebe Lloyd in 1948. Burials: Ralph (78) in 1947, Maria (82) in 1974, William (58) in 1975, all at The Avenue. How Richard the blacksmith fits is still open."
+  ],
   "refs": [
    {
     "label": "Fiddown, Piltown and Clonmore parish register extracts for Kennington baptisms, marriages and burials, transcribed by a family historian (family copy)"
@@ -1059,7 +1062,9 @@
  "I262557103918": {
   "bio": "James Kennington, a son of Ralph and Margaret Kennington, was born at Corloughan on 10 April 1875 and farmed there. On 27 October 1904, in Piltown Church, he married Hannah Power, aged 20, of Tobernabrone, the daughter of John Power, a farmer. The witnesses were John Lyndon and James's sister Ellie.\n\nThey had six children between 1904 and 1913. Ralph, the eldest, emigrated to Canada about 1924–25. Margaret and Mary went to the United States. John (Jack) settled in Yorkshire. Elizabeth Esther died in 1914, aged 13 months. James himself died at Corloughan on 6 November 1916, aged 41, leaving Hannah with five young children. She died in July 1939.\n\nOne of their grandsons, Tony (P. A.) Kennington, later became the family's historian.",
   "records": [],
-  "checks": [],
+  "checks": [
+   "Jim Kennington's notes list a baptism in 1927 for a child of Eileen Kennington of Corlohan, and the burial of Eleanor Violet Kennington (19) in 1939: both probably of James and Hannah's family at Corlohan. Not added; check with the family."
+  ],
   "refs": [
    {
     "label": "Fiddown, Piltown and Clonmore parish register extracts for Kennington baptisms, marriages and burials, transcribed by a family historian (family copy)"
@@ -1132,7 +1137,8 @@
    }
   ],
   "checks": [
-   "The Kennington family album has photos of his family at The Avenue, Piltown: 'Dodie' (his wife Doreen Jones) with 'Granny Jones' (her mother), the Rev. Warren Jones (Dodie's brother) and his wife Hannah, and their children. One 1980s photo shows Percy with his niece Jane Kennington of the Avenue outside Piltown church. Not used on the site: the children may be living."
+   "The Kennington family album has photos of his family at The Avenue, Piltown: 'Dodie' (his wife Doreen Jones) with 'Granny Jones' (her mother), the Rev. Warren Jones (Dodie's brother) and his wife Hannah, and their children. One 1980s photo shows Percy with his niece Jane Kennington of the Avenue outside Piltown church. Not used on the site: the children may be living.",
+   "The 1957 burial of 'Baby Kennington (infant)' from Ballyglassoon in Jim Kennington's notes is probably a child of Moses and Dodie, who were farming there."
   ],
   "refs": [
    {
@@ -1223,7 +1229,8 @@
   ],
   "checks": [
    "This early line rests partly on other members' trees. Details confirmed by a printed register, a clergy list or a professional researcher's report are named in the text; treat everything else as a working reconstruction.",
-   "The tree gives his death as 29 September 1863; the chronology, citing the Fiddown gravestone, has 20 September 1865 at 78. One of the two needs checking against the stone itself."
+   "The tree gives his death as 29 September 1863; the chronology, citing the Fiddown gravestone, has 20 September 1865 at 78. One of the two needs checking against the stone itself.",
+   "Jim Kennington's notes have Mary Kennington of Ballynametagh, 'daughter of John Kennington, blacksmith', marrying Joseph Doherty, widower and wood ranger of Ballyglassoon, at Fiddown Church on 24 December 1848 (witnesses Henry Kennington and John Corjacques). Is this John (born 1785) the blacksmith? A Richard Kennington, blacksmith of Ballyglassoon, was father of the Ralph who married Maria Power in 1915, so there was a blacksmith line at Ballyglassoon."
   ],
   "refs": [
    {
@@ -2990,6 +2997,13 @@
   "records": [],
   "checks": [
    "To revisit: the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866) (Cashel or Lismore) for an Acheson–Rainsberry licence about 1775–85."
+  ]
+ },
+ "IKENHANNAH1901": {
+  "bio": "",
+  "records": [],
+  "checks": [
+   "Jim Kennington's notes list a baptism on 17 Feb 1923 (born 1 Feb) for a child of Hannah Kennington of Ballygowan, probably this Hannah. Not added; check with the family."
   ]
  }
 }

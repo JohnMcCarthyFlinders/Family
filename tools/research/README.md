@@ -133,3 +133,14 @@ Applied to Ancestry (10 Dec, after John's register screenshots): Hannah Byrne no
 - Places naming only a country or state (France, USA, Ohio, Victoria…) have `"level":"country"`. They're left off the map, with a count in the legend.
 - When you add a new place that is only a county, give it the same tags. Ancestry's "X, Ireland" and "X, X, Ireland" usually mean the county, not the town.
 - Fixed: Ballylooby (it had fallen back to the diocese); Ballinvrana is probably Ballinvreena, Coshlea (approximate). Coolgeric (John Kickham, b. 1839) is still unlocated.
+
+## 11 Dec 2026: Jim Kennington's notes
+- `sources/jim_kennington_notes/` holds Jim Kennington's (The Avenue, Piltown) handwritten extracts from the Fiddown and Piltown Church of Ireland registers: 5 pages, rotated upright, with a full `transcript.md`. They're on person pages as captures (`jim-kennington-*` in evidence.py).
+- Added to the tree in corrections.py:
+  - spouses: Sarah and Robert James Cumming (1897); Mary and John Newman (1854); Lizzie and Richard Daniel (1904); Ellie and Robert Daniel (1919); Moses and Doreen 'Dodie' Jones (1949)
+  - Rosanna and Henry Taylor: the 1888 marriage date
+  - John and Anne Hannah Power with their eight baptised children
+  - Elizabeth Esther, daughter of James and Hannah Power
+  - Margaret, *probable* daughter of James and Maggie (married Robert Edward Newman in 1954)
+  - several burial dates
+- Not added (leads in research_revisit.py): the blacksmith branch of Ballyglassoon; unplaced infant burials at The Avenue; the 1923 and 1927 baptisms (the children could be living).
