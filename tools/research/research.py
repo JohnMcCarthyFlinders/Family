@@ -156,7 +156,7 @@ Olivia Carr was born in 1907, the youngest child of William Warren Carr and Sara
 """, [rec("1911 census return, Raheenarran (Form A, p.1)", "nai002626910")])
 
 add("I262552053010", """
-Richard Percival ("Percy") Kennington was born in Co. Kilkenny in 1912, the second son of James and Maggie Kennington of Ballyglassoon, Fiddown, who were first cousins. He was born the year after the 1911 census recorded the family with one surviving child, Moses. He married Olivia Carr of Raheenarran in 1935, and they had three children, James, Margaret and William. Percy died on 8 October 1993 and is buried at Piltown, Co. Kilkenny.
+Richard Percival ("Percy") Kennington was born in Co. Kilkenny in 1912, the second son of James and Maggie Kennington of Ballyglassoon, Fiddown. He was born the year after the 1911 census recorded the family with one surviving child, Moses. He married Olivia Carr of Raheenarran in 1935, and they had three children, James, Margaret and William. Percy died on 8 October 1993 and is buried at Piltown, Co. Kilkenny.
 """, [], [])
 
 json.dump(R, open("/home/claude/family/data/research.json", "w"), ensure_ascii=False, indent=1)

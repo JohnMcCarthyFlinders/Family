@@ -121,7 +121,7 @@ Moses Kennington, the eldest son of James and Maggie Kennington, was born at Bal
 """, [rec("1911 census return, Ballyglassoon (Form A, p.1)", "nai002627195")], [], [REG, KCH])
 
 addk("I262552053010", """
-Richard Percival ("Percy") Kennington was born at Ballyglassoon, Fiddown, on 1 May 1912 and baptised on 16 June. He was a son of James and Maggie Kennington, who were first cousins. Two of his brothers had died as babies.
+Richard Percival ("Percy") Kennington was born at Ballyglassoon, Fiddown, on 1 May 1912 and baptised on 16 June. He was a son of James and Maggie Kennington. Two of his brothers had died as babies.
 
 He married Olivia Carr of Raheenarran in 1935. They lived at Blackbog, near Kilmoganny, not far from Olivia's family, and had three children, James, Margaret and William. Olivia died in July 1970. Percy died on 8 October 1993, aged 81, and was buried at Piltown on 11 October.
 """, [], [], [REG, KCH])
