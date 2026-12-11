@@ -1624,6 +1624,27 @@
   "via": "Kennington family pics album (John McCarthy's Facebook), scanned at Blackbog"
  },
  {
+  "id": "al-percy-piltown",
+  "file": "media/album/percy-piltown.jpg",
+  "thumb": "media/album/thumb/percy-piltown.jpg",
+  "title": "Percy Kennington outside Piltown church, 1980s",
+  "cat": "photo",
+  "date": "1980s",
+  "place": "Piltown, Co. Kilkenny",
+  "desc": "Cropped from the album photo 'Percy of Blackbog and his niece Jane Kennington of the Avenue (1980s)', taken outside the church in Piltown.",
+  "year": 1984,
+  "people": [
+   "I262552053010"
+  ],
+  "prim": [
+   "I262552053010"
+  ],
+  "w": 312,
+  "h": 610,
+  "url": "",
+  "via": "Kennington family pics album (John McCarthy's Facebook), scanned at Blackbog"
+ },
+ {
   "id": "al-percy-1980s",
   "file": "media/album/percy-1980s.jpg",
   "thumb": "media/album/thumb/percy-1980s.jpg",
@@ -1636,9 +1657,7 @@
   "people": [
    "I262552053010"
   ],
-  "prim": [
-   "I262552053010"
-  ],
+  "prim": [],
   "w": 662,
   "h": 553,
   "url": "",
