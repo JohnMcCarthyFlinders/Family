@@ -841,6 +841,10 @@ def apply(d):
         if not any(e["type"] == "DEAT" for e in pr["events"]):
             pr["events"].append({"type": "DEAT", "label": "Death", "date": "", "sort": None})
             note("I262552052830", "Recorded as deceased (date not yet entered), as confirmed by his son John.")
+        for e in pr["events"]:
+            if e["type"] == "RESI" and e.get("place") == "Westmeath, Ireland":
+                e["place"] = "Coralstown, Westmeath, Ireland"
+                note("I262552052830", "Residence narrowed from 'Westmeath' to Coralstown, Co. Westmeath (stated by his son John, 2026).")
 
     merge_person(d, "I262553185131", "I262552053401",
                  "Two entries for William Warren Carr junior (born 1903 and about 1904) were the same boy, born 25 Feb 1904; merged.")
