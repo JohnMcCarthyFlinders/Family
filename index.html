@@ -221,6 +221,7 @@ details .body a{display:inline-block;margin:2px 10px 2px 0;font-size:14.5px}
 #mLegend{z-index:500;display:flex;flex-wrap:wrap;gap:4px 12px;max-width:calc(100% - 340px)}
 #mLegend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:4px;vertical-align:-1px}
 #mLegend i.ap{border:1.5px dashed #777;background:transparent}
+#mLegend i.cty{border:1.5px dashed #777;background:rgba(120,120,120,.12);width:16px;height:16px}
 .mpop{font:14px/1.4 var(--sans)}
 .mpop ul{list-style:none;padding:0;margin:6px 0;max-height:220px;overflow:auto}
 .mpop li{padding:2px 0;border-bottom:1px solid #eee}
@@ -783,7 +784,10 @@ function mediaCard(k){
 /* ---------- map ---------- */
 let GEO = {}, theMap = null, pathLayer = null;
 const mapState = {who:"all", types:{BIRT:1,BAPM:1,MARR:1,RESI:1,DEAT:1,BURI:1,OCCU:1,PROB:0}, y0:1400, y1:2030};
-const geoOf = place => place ? GEO[place.trim()] : null;
+const geoOfAny = place => place ? GEO[place.trim()] : null;
+/* Places recorded only to a county are drawn as an area; only to a country or state, not at all. */
+const geoOf = place => { const g = geoOfAny(place); return g && g.level === "country" ? null : g; };
+const geoPrecise = place => { const g = geoOfAny(place); return g && !g.level ? g : null; };
 const SURN_COL = ["#3d5f7a","#8a4a52","#a87c2f","#476b55","#6b4f8a","#2f7f84","#9a5b2e","#5e6b2f"];
 let REL = {};
 mapState.colour = "rel";
@@ -801,8 +805,8 @@ function mainPlace(id){
   const evs = [...p.events, ...(p.fams||[]).flatMap(f => (F[f]?.events||[]))];
   const tally = new Map();
   evs.forEach(e => { const g = geoOf(e.place); let w = LIVE_W[e.type] || 0; if (!g || !w) return;
-    if (VAGUE.test(e.place.split(",")[0].trim())) w *= 0.3;
-    const k = g.lat.toFixed(2)+","+g.lon.toFixed(2), t = tally.get(k) || {g, w:0, place:e.place, approx:g.approx};
+    if (g.level) w *= 0.05; else if (VAGUE.test(e.place.split(",")[0].trim())) w *= 0.3;
+    const k = g.lat.toFixed(2)+","+g.lon.toFixed(2), t = tally.get(k) || {g, w:0, place:e.place, approx:g.approx || !!g.level};
     t.w += w; tally.set(k, t); });
   const best = [...tally.values()].sort((a,b) => b.w - a.w)[0];
   return best ? {lat:best.g.lat, lon:best.g.lon, label:best.place.split(",")[0].trim(), approx:best.approx} : null;
@@ -819,6 +823,8 @@ function bloodSet(){
 }
 function mapEvents(){
   const anc = ancestorsMap(HOME), blood = bloodSet(), out = [];
+  mapEvents.vague = 0;
+  const geoOf = place => { const g = geoOfAny(place); if (g?.level === "country"){ mapEvents.vague++; return null; } return g; };
   const keep = id => mapState.who === "all" ? blood.has(id) : anc.has(id);
   Object.values(P).forEach(p => {
     if (!keep(p.id)) return;
@@ -874,20 +880,22 @@ function viewMap(){
         colour = col(Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0][0]);
       }
       const op = g.approx ? 0.15 : faint ? 0.28 : 0.6;
-      const mk = L.circleMarker([g.lat, g.lon], {radius: 5 + Math.sqrt(ppl)*2.6, color: colour, weight: g.approx?1.5:2, dashArray: g.approx?"3 3":null, fillColor: colour, fillOpacity: op}).addTo(layer);
+      const mk = g.level === "county"
+        ? L.circle([g.lat, g.lon], {radius: 22000, color: colour, weight: 1.5, dashArray: "6 5", fillColor: colour, fillOpacity: 0.07}).addTo(layer)
+        : L.circleMarker([g.lat, g.lon], {radius: 5 + Math.sqrt(ppl)*2.6, color: colour, weight: g.approx?1.5:2, dashArray: g.approx?"3 3":null, fillColor: colour, fillOpacity: op}).addTo(layer);
       items.sort((a,b)=>(a.e.sort?.[0]??9999)-(b.e.sort?.[0]??9999));
       const pl = placeFor(items[0].e.place);
       const places = [...new Set(items.map(x=>x.e.place))];
       mk.bindPopup(() => `<div class="mpop"><b>${esc(places[0])}</b>${places.length>1?`<small> and ${places.length-1} spelling${places.length>2?"s":""}</small>`:""}
-        ${g.approx?`<div class="note">Approximate position: only ${esc(g.q.split(",")[0])} could be found on the map.</div>`:""}
+        ${g.level==="county"?`<div class="note">Recorded only as ${esc(g.area)}, with no town or townland, so this is shown as an area around the middle of the county, not a point.</div>`:g.approx?`<div class="note">Approximate position: only ${esc(g.q.split(",")[0])} could be found on the map.</div>`:""}
         <ul>${items.slice(0,60).map(x=>`<li><span class="y">${x.e.sort?.[0]??"?"}</span> ${esc(x.e.label)} · <a href="#" onclick="toggleCard('p','${x.pid}');return false">${esc(name(P[x.pid]))}</a>${byRel&&relShort(x.pid)?` <span class="rt ${relGroup(x.pid)}">${esc(relShort(x.pid))}</span>`:""}${x.with?` &amp; <a href="#" onclick="toggleCard('p','${x.with}');return false">${esc(name(P[x.with]))}</a>${byRel&&relShort(x.with)?` <span class="rt ${relGroup(x.with)}">${esc(relShort(x.with))}</span>`:""}`:""}</li>`).join("")}</ul>
         ${pl?`<button class="btn" onclick="toggleCard('pl','${pl.key}')">📍 Pin card for ${esc(pl.name)}</button>`:""}</div>`, {maxWidth: 340});
-      mk.bindTooltip(`${esc(places[0].split(",")[0])} · ${ppl} ${ppl===1?"person":"people"}${relTip?` (${esc(relTip)})`:""}`);
+      mk.bindTooltip(`${esc(g.level==="county" ? g.area+" (county only)" : places[0].split(",")[0])} · ${ppl} ${ppl===1?"person":"people"}${relTip?` (${esc(relTip)})`:""}`);
       pts.push([g.lat, g.lon]);
     });
     $("#mLegend").innerHTML = (byRel
       ? REL_LEG.map(([k,l])=>`<span><i style="background:${REL_COL[k]}"></i>${esc(l)}</span>`).join("") + `<span><i class="faint"></i>paler: no one there has a recorded religion (inferred from family or period)</span>`
-      : top.map(s=>`<span><i style="background:${col(s)}"></i>${esc(s)}</span>`).join("")) + `<span><i class="ap"></i>approximate</span><span>Pinned people's life paths are drawn as lines.</span>`;
+      : top.map(s=>`<span><i style="background:${col(s)}"></i>${esc(s)}</span>`).join("")) + `<span><i class="ap"></i>approximate</span><span><i class="cty"></i>county only (no town recorded)</span>${mapEvents.vague?`<span>${mapEvents.vague} record${mapEvents.vague>1?"s":""} naming only a country or state ${mapEvents.vague>1?"are":"is"} not shown.</span>`:""}<span>Pinned people's life paths are drawn as lines.</span>`;
     if (fit && pts.length) theMap.fitBounds(pts, {padding:[40,40], maxZoom:9});
     drawPaths();
   };
@@ -906,9 +914,9 @@ function drawPaths(){
   pathLayer.clearLayers();
   openCards.filter(c => c.t === "p").forEach((c, i) => {
     const p = P[c.k]; if (!p) return;
-    const evs = [...p.events, ...p.fams.flatMap(f => F[f]?.events || [])].filter(e => geoOf(e.place))
+    const evs = [...p.events, ...p.fams.flatMap(f => F[f]?.events || [])].filter(e => geoPrecise(e.place))
       .sort((a,b)=>(a.sort?a.sort[0]*1e4+a.sort[1]*100+a.sort[2]:1e9)-(b.sort?b.sort[0]*1e4+b.sort[1]*100+b.sort[2]:1e9));
-    const pts = []; evs.forEach(e => { const g = geoOf(e.place), ll = [g.lat, g.lon]; if (!pts.length || pts[pts.length-1][0] !== ll[0] || pts[pts.length-1][1] !== ll[1]) pts.push(ll); });
+    const pts = []; evs.forEach(e => { const g = geoPrecise(e.place), ll = [g.lat, g.lon]; if (!pts.length || pts[pts.length-1][0] !== ll[0] || pts[pts.length-1][1] !== ll[1]) pts.push(ll); });
     const colr = {M:"#3d5f7a",F:"#8a4a52"}[p.sex] || "#7a7466";
     if (pts.length > 1) L.polyline(pts, {color: colr, weight: 3, opacity: .85, dashArray: "8 6"}).addTo(pathLayer).bindTooltip(name(p));
     pts.forEach((ll, j) => L.marker(ll, {icon: L.divIcon({className:"pnum", html:`<span style="background:${colr}">${j+1}</span>`, iconSize:[18,18]})}).addTo(pathLayer).bindTooltip(`${name(p)}: stop ${j+1}`));

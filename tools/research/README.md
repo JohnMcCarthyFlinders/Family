@@ -127,3 +127,9 @@ Applied to Ancestry (10 Dec, after John's register screenshots): Hannah Byrne no
 - What the comments add is in `research_album.py`, as checks (Percy and Olivia's son "Al"; the Carrs in Wales: Albert/Tilley Quigley, Olive, Wicky Cheshire; the Avenue Joneses).
 - `research_revisit.py` has "To revisit" archive suggestions for 22 direct ancestors.
 - Pipeline: research.py → evidence.py → album.py → sides.py.
+
+## 11 Dec 2026: county-only places on the map
+- In `data/geo.json`, places given only as a county (e.g. "Kilkenny, Ireland", "Co Limerick", "Tipperary, Tipperary, Ireland", or a townland that couldn't be found) now carry `"level":"county"` and an `"area"` label, and sit at the county's centroid, not the county town. The map draws them as a dashed area and says "county only". They don't count towards life paths, and barely count towards a person's main place.
+- Places naming only a country or state (France, USA, Ohio, Victoria…) have `"level":"country"`. They're left off the map, with a count in the legend.
+- When you add a new place that is only a county, give it the same tags. Ancestry's "X, Ireland" and "X, X, Ireland" usually mean the county, not the town.
+- Fixed: Ballylooby (it had fallen back to the diocese); Ballinvrana is probably Ballinvreena, Coshlea (approximate). Coolgeric (John Kickham, b. 1839) is still unlocated.
