@@ -1664,6 +1664,27 @@
   "via": "Kennington family pics album (John McCarthy's Facebook), scanned at Blackbog"
  },
  {
+  "id": "al-margaret-portrait",
+  "file": "media/album/margaret-portrait.jpg",
+  "thumb": "media/album/thumb/margaret-portrait.jpg",
+  "title": "Margaret Kennington",
+  "cat": "photo",
+  "date": "",
+  "place": "",
+  "desc": "Portrait of Margaret in later life, supplied by her son John McCarthy.",
+  "year": 2015,
+  "people": [
+   "I262552052814"
+  ],
+  "prim": [
+   "I262552052814"
+  ],
+  "w": 1600,
+  "h": 1578,
+  "url": "",
+  "via": "family's own photographs (supplied by John McCarthy)"
+ },
+ {
   "id": "al-margaret-1960s",
   "file": "media/album/margaret-1960s.jpg",
   "thumb": "media/album/thumb/margaret-1960s.jpg",
@@ -1676,9 +1697,7 @@
   "people": [
    "I262552052814"
   ],
-  "prim": [
-   "I262552052814"
-  ],
+  "prim": [],
   "w": 539,
   "h": 668,
   "url": "",

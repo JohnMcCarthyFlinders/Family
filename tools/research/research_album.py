@@ -13,7 +13,7 @@ ALB = "Kennington family album (Facebook, 2022)"
 
 chk("I262552052814", f"Photographs: the {ALB} has her at the Flood Memorial School (possibly 1948), at Stoneyford School with her brothers, a 1960s studio portrait, a graduation photo (about 1958 by the album, though the clothes look 1960s; only a MyHeritage-enhanced copy survives) and several 1960s snapshots, including one with Tilley Quigley, wife of Albert Carr. Where and what she studied, and the year, are still to be recorded.",
     """
-Margaret Kennington, the only daughter of Percy Kennington and Olivia Carr, was born on 2 January 1940 and registered at Thomastown, Co. Kilkenny. She grew up at Blackbog, near Kilmoganny, with her brothers, and went to school at the Flood Memorial School and at Stoneyford. She married Rory McCarthy and was the mother of John McCarthy. She later lived at Kilcullen, Co. Kildare, where she died on Christmas Day 2023.
+Margaret Kennington, the only daughter of Percy Kennington and Olivia Carr, was born on 2 January 1940 and registered at Thomastown, Co. Kilkenny. She grew up at Blackbog, near Kilmoganny, with her brothers, and went to school at the Flood Memorial School and at Stoneyford. She married in Piltown Church, and had four children, Sonja, Thomas, John and Sarah. Margaret taught English and Irish at primary and secondary schools over a long career. She passed on December 25th 2023.
 """)
 
 chk("I262552053461", f"The {ALB} calls him Jimmy and has him at Stoneyford School with his brothers and sister, in a 1945 snapshot with Bobby and Al, and in a 1960s portrait. His later life (marriage, death) is not yet in the tree.",

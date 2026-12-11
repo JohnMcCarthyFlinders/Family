@@ -38,7 +38,9 @@ A = [
   "Album caption: 'Percy (1980s)'. Percy late in life; he died in 1993."),
  ("bobby-jane-wedding", "Wedding of Bobby and Jane Kennington, with both fathers", "1960s", 1965, "", [PERCY], [],
   "Album caption: 'Bobby and Jane Wedding with fathers'. The bride and groom outside the church, flanked by their fathers, Percy Kennington and Jane's father. Relatives remarked that Bobby stands just like his father."),
- ("margaret-1960s", "Margaret Kennington, 1960s", "1960s", 1962, "", [MARGARET], [MARGARET],
+ ("margaret-portrait", "Margaret Kennington", "", 2015, "", [MARGARET], [MARGARET],
+  "Portrait of Margaret in later life, supplied by her son John McCarthy.", "family's own photographs (supplied by John McCarthy)"),
+ ("margaret-1960s", "Margaret Kennington, 1960s", "1960s", 1962, "", [MARGARET], [],
   "Album caption: 'Margaret 1960s'. Studio portrait of Margaret, Percy and Olivia's daughter and John McCarthy's mother."),
  ("jimmy-1960s", "Jimmy Kennington, 1960s", "1960s", 1962, "", [JIMMY], [JIMMY],
   "Album caption: 'Jimmy Kennington (1960s)'. James, Percy and Olivia's eldest son."),
@@ -50,10 +52,11 @@ A = [
 def main(repo):
     out = os.path.join(repo, "media/album"); os.makedirs(out + "/thumb", exist_ok=True)
     js = []
-    for slug, title, date, year, place, people, prim, desc in A:
+    for slug, title, date, year, place, people, prim, desc, *via in A:
         src, f, th = f"{SRC}/{slug}.png", f"media/album/{slug}.jpg", f"media/album/thumb/{slug}.jpg"
         if os.path.exists(src):
             im = Image.open(src).convert("RGB")
+            if im.width > 1600: im.thumbnail((1600, 1600))
             im.save(os.path.join(repo, f), quality=86)
             t = im.copy(); W, H = t.size
             if H > W * 1.2: t = t.crop((0, 0, W, int(W * 1.1)))
@@ -62,7 +65,7 @@ def main(repo):
             print("missing", slug); continue
         w, h = Image.open(os.path.join(repo, f)).size
         js.append({"id": "al-" + slug, "file": f, "thumb": th, "title": title, "cat": "photo", "date": date, "place": place,
-                   "desc": desc, "year": year, "people": people, "prim": prim, "w": w, "h": h, "url": "", "via": VIA})
+                   "desc": desc, "year": year, "people": people, "prim": prim, "w": w, "h": h, "url": "", "via": via[0] if via else VIA})
     path = os.path.join(repo, "data/evidence.json")
     rest = [x for x in json.load(open(path)) if not x["id"].startswith("al-")]
     json.dump(rest + js, open(path, "w"), ensure_ascii=False, indent=1)
