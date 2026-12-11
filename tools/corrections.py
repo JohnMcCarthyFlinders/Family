@@ -921,6 +921,14 @@ def apply(d):
     if "I262552053461" in d["people"] and not any(e["type"] == "DEAT" for e in d["people"]["I262552053461"]["events"]):
         d["people"]["I262552053461"]["events"].append({"type": "DEAT", "label": "Death", "date": "", "sort": None})
         note("I262552053461", "Recorded as deceased (date not yet entered), as stated by his nephew John McCarthy, 2026.")
+    # ---- Percy and Olivia's other sons (stated by John McCarthy, Dec 2026: of that generation only Bobby is living) ----
+    fpo = famof("I262552053010", "I262552053008")
+    if fpo and "IKENAL" not in d["people"]:
+        addp("IKENAL", "Al", "Kennington", "M", [{"type": "DEAT", "label": "Death", "date": "", "sort": None}])
+        addp("IKENBOBBY", "Bobby", "Kennington", "M", [])
+        for k in ("IKENAL", "IKENBOBBY"):
+            d["families"][fpo]["chil"].append(k); d["people"][k]["famc"].append(fpo)
+        note("IKENAL", "Son of Percy Kennington and Olivia Carr, named 'Al' in the Kennington family album (Stoneyford School with Bobby, Jimmy and Margaret; and a 1945 snapshot). Recorded as deceased, as stated by his nephew John McCarthy, 2026; full name and dates still to be added.")
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
         for e in pr["events"]:

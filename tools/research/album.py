@@ -16,21 +16,22 @@ VIA = "Kennington family pics album (John McCarthy's Facebook), scanned at Black
 
 OLIVIA, PERCY, MARGARET, JIMMY = "I262552053008", "I262552053010", "I262552052814", "I262552053461"
 ELLIE, LIZZIE, ARTHUR = "I262557103920", "I262557103919", "I262552053399"
+AL, BOBBY = "IKENAL", "IKENBOBBY"
 
 A = [
  ("lizzie", "Lizzie Kennington, about 1900", "about 1900", 1900, "", [LIZZIE], [LIZZIE],
   "Studio portrait with 'Lizzie Kennington' written in ink across the top. Relatives looking at the album were not sure where she fitted; one suggested she was a sister of 'Granny Kennington'. The only Lizzie Kennington of the right age in the tree is Elizabeth of Corloughan (born about 1880), sister of the twins Maggie and Ellie, who married Richard Daniel of Dowling in 1904. The inscription uses her maiden name, so the portrait was probably taken before that marriage. The identification is probable."),
- ("olivia-ellie-bobby", "Olivia Kennington (née Carr) and Aunt Ellie with baby Bobby", "about 1940", 1940, "probably Blackbog, Kilmoganny", [OLIVIA, ELLIE], [ELLIE],
+ ("olivia-ellie-bobby", "Olivia Kennington (née Carr) and Aunt Ellie with baby Bobby", "about 1940", 1940, "probably Blackbog, Kilmoganny", [OLIVIA, ELLIE, BOBBY], [ELLIE],
   "Album caption: 'Olivia Kennington nee Carr and Aunt Ellie with baby Bobby Kennington'. Olivia is on the left, steadying her son Bobby on a stool; on the right is Ellie (Ellen) Daniel, née Kennington, Percy's aunt and his mother Maggie's twin. Ellie had married Robert Daniel of Blackbog in 1919, so the photo was probably taken there."),
  ("arthur-carr", "Arthur Carr (right) with an older man", "about 1920", 1920, "", [ARTHUR], [ARTHUR],
   "Album caption: 'Arthur Carr (right) and neighbour'. Relatives commenting on the photo thought the older man might be 'old Bill Carr', Olivia's father (William Warren Carr, 1857–1922), though one was unsure it looked like him. Arthur, born 1898, looks about twenty, which would date the photo to about 1920, within his father's lifetime. The older man is not confirmed."),
- ("stoneyford-school", "Stoneyford School: Al, Bobby, Jimmy and Margaret Kennington with their schoolmates", "1940s", 1946, "Stoneyford, Co. Kilkenny", [MARGARET, JIMMY], [],
+ ("stoneyford-school", "Stoneyford School: Al, Bobby, Jimmy and Margaret Kennington with their schoolmates", "1940s", 1946, "Stoneyford, Co. Kilkenny", [MARGARET, JIMMY, AL, BOBBY], [],
   "Album caption: 'Al Bobby Jimmy Margaret Stoneyford School'. The four Kennington children of Blackbog are among the pupils, but the album does not say which child is which. A second, blurrier print of the same group is also in the album."),
- ("bobby-jimmy-al-1945", "Bobby, Jimmy and Al Kennington, 1945", "1945", 1945, "", [JIMMY], [],
+ ("bobby-jimmy-al-1945", "Bobby, Jimmy and Al Kennington, 1945", "1945", 1945, "", [JIMMY, AL, BOBBY], [],
   "Album caption: 'Bobby Kennington, Jimmy Kennington and Al Kennington ... (1945)'. A badly damaged print of three of Percy and Olivia's sons as small children. The date is the album's; Jimmy was born in 1938, so it may be a year or two earlier."),
  ("margaret-power-olivia", "Margaret Power of Tullahought with Olivia Carr, 1920s", "1920s", 1920, "", [OLIVIA], [],
   "Detail from a group photograph. Album caption: 'Margaret Power of Powers Tullahought (centre), Olivia Kennington (R) 1920s'. Olivia, born in 1906, would have been in her teens."),
- ("bobby-olivia-blackbog", "Bobby and Olivia Kennington outside Blackbog, 1950s", "1950s", 1955, "Blackbog, Kilmoganny, Co. Kilkenny", [OLIVIA], [],
+ ("bobby-olivia-blackbog", "Bobby and Olivia Kennington outside Blackbog, 1950s", "1950s", 1955, "Blackbog, Kilmoganny, Co. Kilkenny", [OLIVIA, BOBBY], [],
   "Album caption: 'Bobby and Olivia Kennington outside Blackbog (1950s)'. Olivia stands by a car registered KI 3139 (a Kilkenny number) in front of the stone farmhouse; her son Bobby is beside her."),
  ("olivia-wales", "Olivia Kennington in Wales, about 1968–70", "about 1968–70", 1969, "Pembrokeshire, Wales (probably)", [OLIVIA], [OLIVIA],
   "Album caption: 'Olivia Kennington, 1968–70s-ish, in Wales, outside Olive's house'. Her brothers William and Cecil had settled in Pembrokeshire, so this was probably a visit to her brother William's family. Olivia died in July 1970."),
@@ -38,7 +39,7 @@ A = [
   "Cropped from the album photo 'Percy of Blackbog and his niece Jane Kennington of the Avenue (1980s)', taken outside the church in Piltown."),
  ("percy-1980s", "Percy Kennington, 1980s", "1980s", 1985, "", [PERCY], [],
   "Album caption: 'Percy (1980s)'. Percy late in life; he died in 1993."),
- ("bobby-jane-wedding", "Wedding of Bobby and Jane Kennington, with both fathers", "1960s", 1965, "", [PERCY], [],
+ ("bobby-jane-wedding", "Wedding of Bobby and Jane Kennington, with both fathers", "1960s", 1965, "", [PERCY, BOBBY], [],
   "Album caption: 'Bobby and Jane Wedding with fathers'. The bride and groom outside the church, flanked by their fathers, Percy Kennington and Jane's father. Relatives remarked that Bobby stands just like his father."),
  ("margaret-portrait", "Margaret Kennington", "", 2015, "", [MARGARET], [MARGARET],
   "Portrait of Margaret in later life, supplied by her son John McCarthy.", "family's own photographs (supplied by John McCarthy)"),

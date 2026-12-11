@@ -21,11 +21,11 @@ chk("I262552053461", f"The {ALB} calls him Jimmy and has him at Stoneyford Schoo
 James ("Jimmy") Kennington, the eldest child of Percy Kennington and Olivia Carr, was born in 1938 and registered at Thomastown, Co. Kilkenny. He grew up at Blackbog, near Kilmoganny, and went to Stoneyford School with his brothers and his sister Margaret.
 """)
 
-KIDS = (f"The {ALB} names four children going to Stoneyford School together: Al, Bobby, Jimmy and Margaret, with Al, Bobby and Jimmy also photographed together in 1945. "
-        "The tree has James, Margaret and William. Bobby is living and is deliberately left out; 'Al' may be another son not yet in the tree, or a family name for William. Ask the family, and check the Thomastown birth registrations 1936–1950 for Kennington.")
+KIDS = (f"The {ALB} shows Al, Bobby, Jimmy and Margaret going to Stoneyford School together, and Al, Bobby and Jimmy photographed together in 1945. "
+        "Percy and Olivia's children in the tree are now James (Jimmy), Margaret, William, Al and Bobby. Of these only Bobby is living (John McCarthy, 2026). Al's full name and dates are still to be added; check the Thomastown birth registrations 1936–1950 for Kennington.")
 chk("I262552053010", KIDS)
 chk("I262552053008", KIDS)
-chk("I262552053539", "Is he the 'Al' of the Kennington family album (seen with Bobby, Jimmy and Margaret at Stoneyford School, and in a 1945 photo)? A William Kennington is also shown milking in the yard, but the album does not say which William.")
+chk("I262552053539", "A William Kennington is shown milking in the yard in the Kennington family album, but the album does not say which William.")
 chk("I262552053008", f"The {ALB} shows her as a girl in the 1920s with Margaret Power 'of Powers, Tullahought'. Whether the Powers of Tullahought were kin is not known; Maggie Kennington's brother James married Hannah Power in 1904.")
 chk("I262552053008", "A photo of about 1968–70 shows her 'in Wales, outside Olive's house', probably on a visit to her brother William's family in Pembrokeshire.")
 
