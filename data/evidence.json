@@ -2081,5 +2081,107 @@
   "h": 301,
   "url": "https://www.irishgenealogy.ie/view?record_id=cide-3839851",
   "via": "General Register Office civil registers, irishgenealogy.ie (image supplied by John McCarthy)"
+ },
+ {
+  "id": "ev-mccarthy-dillon-1856-marriage",
+  "file": "media/evidence/mccarthy-dillon-1856-marriage.jpg",
+  "thumb": "media/evidence/thumb/mccarthy-dillon-1856-marriage.jpg",
+  "title": "John McCarthy and Catherine Dillon: marriage, Kilfinane, 26 January 1856",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Kilfinane Catholic marriage register, January 1856, entry 121 (dated as entry 120, the 26th): 'a Rev. M. Fitzgibbon Joannem McCarthy et Cath. Dillon. Testibus Gulielmo FitzGerald et [?]'. Ancestry's index gives 'Feb. 1855'; the page heading is Januarii 1856.",
+  "year": 1856,
+  "people": [
+   "I262552336254",
+   "I262552335905"
+  ],
+  "prim": [],
+  "w": 1262,
+  "h": 454,
+  "url": "https://www.ancestry.com.au/imageviewer/collections/61039/images/02429_03_0138",
+  "via": "Kilfinane Catholic parish registers (National Library of Ireland microfilm 02429/03), image via Ancestry"
+ },
+ {
+  "id": "ev-dillon-catherine-1836-baptism",
+  "file": "media/evidence/dillon-catherine-1836-baptism.jpg",
+  "thumb": "media/evidence/thumb/dillon-catherine-1836-baptism.jpg",
+  "title": "Catherine Dillane [Dillon]: baptism, Kilfinane, 18 March 1836",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Second entry for the 18th: 'Bap. a G. O'Sullivan Catherina filia legitima Joannis Dillane et Ell[enae Q?]uarde [blotted] de Kilfinane. Sp. Gulielmo Brien et Johanna Dillon.' Probably Kate Dillon, Mrs John McCarthy.",
+  "year": 1836,
+  "people": [
+   "I262552335905",
+   "IDILLONJOHN1834",
+   "IQUAIDELLEN"
+  ],
+  "prim": [],
+  "w": 844,
+  "h": 302,
+  "url": "https://www.ancestry.com.au/imageviewer/collections/61039/images/02429_03_0032",
+  "via": "Kilfinane Catholic parish registers (National Library of Ireland microfilm 02429/03), image via Ancestry"
+ },
+ {
+  "id": "ev-dillon-ellen-1834-baptism",
+  "file": "media/evidence/dillon-ellen-1834-baptism.jpg",
+  "thumb": "media/evidence/thumb/dillon-ellen-1834-baptism.jpg",
+  "title": "Ellen Dillon: baptism, Kilfinane, 18 September 1834",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "'18th. Bap. a Rev. J. Burke Ellena filia legitima Joannis Dillon et Ellenae [struck out; 'Quaid' written above] de Kilf[ina]ne. Sp. Edmundo Wal[sh?] et Ellena Carroll.' The clearest statement of the mother's surname.",
+  "year": 1834,
+  "people": [
+   "IDILLONELLEN1834",
+   "IDILLONJOHN1834",
+   "IQUAIDELLEN"
+  ],
+  "prim": [],
+  "w": 833,
+  "h": 139,
+  "url": "https://www.ancestry.com.au/imageviewer/collections/61039/images/02429_03_0019",
+  "via": "Kilfinane Catholic parish registers (National Library of Ireland microfilm 02429/03), image via Ancestry"
+ },
+ {
+  "id": "ev-dillon-patrick-1840-baptism",
+  "file": "media/evidence/dillon-patrick-1840-baptism.jpg",
+  "thumb": "media/evidence/thumb/dillon-patrick-1840-baptism.jpg",
+  "title": "Patrick Dillon: baptism, Kilfinane, 20 April 1840",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 1750: 'Bap. a Rev. Burke Patritius fil. leg. Joannis Dillon et Elenae Quaid de Kilf[inane]. Sp. Michaele Carroll et Ellena F[?].'",
+  "year": 1840,
+  "people": [
+   "IDILLONPATRICK1840",
+   "IDILLONJOHN1834",
+   "IQUAIDELLEN"
+  ],
+  "prim": [],
+  "w": 846,
+  "h": 150,
+  "url": "https://www.ancestry.com.au/imageviewer/collections/61039/images/02429_03_0053",
+  "via": "Kilfinane Catholic parish registers (National Library of Ireland microfilm 02429/03), image via Ancestry"
+ },
+ {
+  "id": "ev-riordan-dillon-1854-marriage",
+  "file": "media/evidence/riordan-dillon-1854-marriage.jpg",
+  "thumb": "media/evidence/thumb/riordan-dillon-1854-marriage.jpg",
+  "title": "William Riordan and Maria Dillon: marriage, Kilfinane, 11 November 1854",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 97: 'Nov. 11th ab eodem Gulielmus Riordan et Maria Dillon. Testibus Joanne Dillon et Davide Riordan, cum aliis.' Maria may be an elder daughter of John Dillon and Ellen Quaid (unproven).",
+  "year": 1854,
+  "people": [
+   "IDILLONJOHN1834"
+  ],
+  "prim": [],
+  "w": 1211,
+  "h": 339,
+  "url": "https://www.ancestry.com.au/imageviewer/collections/61039/images/02429_03_0138",
+  "via": "Kilfinane Catholic parish registers (National Library of Ireland microfilm 02429/03), image via Ancestry"
  }
 ]

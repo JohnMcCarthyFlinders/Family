@@ -1,0 +1,150 @@
+"""John McCarthy's 3x great-grandparent row (generation 5), from 12 Dec 2026.
+
+Biographies, records, open questions and a log of searches already made ("searched") for the people in
+that row, including the placeholders for unknown mothers (ids IUNK_*, made in corrections.py).
+Each "searched" entry: {"date", "where", "what", "found", "url"?}. Add to it every time a search is made,
+including ones that find nothing, so that later sessions do not repeat them.
+
+Run by research.py after research_mysteries.py (exec, with R in scope), or standalone:
+    python3 tools/research/research_gen5.py      (updates data/research.json in place)
+"""
+
+ANC = "https://www.ancestry.com.au/search/collections/61039/"   # Ireland, Catholic Parish Registers (index + NLI images)
+IGS = "https://www.irishgenealogy.ie/search/?church-or-civil=civil"
+D = "12 Dec 2026"
+
+
+def _anc_img(n):
+    return "https://www.ancestry.com.au/imageviewer/collections/61039/images/02429_03_%04d" % n
+
+
+GEN5 = {
+    # ---- Kate Dillon (Mrs John McCarthy) and her probable parents ----
+    "I262552335905": {
+        "bio_add": "\n\n**Her family: probably the Dillons of Kilfinane.** A Catherine, daughter of John Dillane [Dillon] and Ellen [Quaid] of Kilfinane, was baptised there on 18 March 1836, with William Brien and Johanna Dillon as sponsors. She is the only Catherine Dillon in the Kilfinane registers of the 1830s, and the same John Dillon and Ellen Quaid had Ellen baptised in 1834, John in 1837 and Patrick in 1840. Kate later named a daughter Ellen. If this is Kate, she was about 20 when she married in 1856 and about 65 in 1901, not 55 as the census says.",
+        "records": [
+            {"label": "Kilfinane Catholic register: marriage of John McCarthy and Catherine Dillon, 26 Jan 1856, no. 121 (register image; witnesses William Fitzgerald and [?])", "url": _anc_img(138)},
+            {"label": "Kilfinane Catholic register: baptism of Catherine, daughter of John Dillane and Ellen [Quaid], 18 Mar 1836 (register image)", "url": _anc_img(32)},
+        ],
+        "checks": [
+            "The link to John Dillon and Ellen Quaid is probable, not proven: no record names Kate's parents. Her death register (it gives her age; the informant may be a relative) would test the 1836 birth. Candidates in Kilmallock district: Kate McCarthy, 1920, aged 83 (irishgenealogy cide-5771080); Kate McCarthy, 1922, aged 80 (cide-3343910); Catherine McCarthy, 1911, aged 90 (cide-5166019). She was a widow living with Thomas's family in Kilfinane in 1901 and is not in the household in 1911.",
+            "Ancestry's index dates the 1856 marriage 'Feb. 1855'; the register image shows it under January 1856 (entry 121, same day as entry 120, the 26th).",
+        ],
+        "searched": [
+            {"date": D, "where": "Ancestry, Ireland Catholic Parish Registers (index)", "what": "Catherine Dillon, born 1829-39, Kilfinane and all Ireland", "found": "Catherine Dillane bapt. 18 Mar 1836 Kilfinane (John & Ellen); Catherine Dillon bapt. 8 Oct 1834 Bulgaden (Maurice & Catherine); the 1856 marriage, indexed as Feb 1855", "url": ANC + "?name=Catherine_Dillon&event=_kilfinane-limerick-ireland&birth=1834-5"},
+            {"date": D, "where": "Ancestry, Ireland Catholic Parish Registers (index)", "what": "every Dillon and Dillane event in Kilfinane parish, exact spelling", "found": "John & Ellen Dillon: Ellen 1834, Catherine 1836 (as Dillane), John 1837, Patrick 1840. Edmund & Johanna Dillon: Honora 1847, Bridget 1849. James & Honoria: James 1869. No other Catherine.", "url": ANC + "?name=_Dillon&name_x=_1&event=_kilfinane-limerick-ireland_&eventx=1"},
+            {"date": D, "where": "Kilfinane register images (NLI, via Ancestry)", "what": "1856 marriage entry; baptisms of Catherine 1836, Ellen 1834, Patrick 1840", "found": "Marriage witnesses William Fitzgerald and [?]; mother's surname Quaid (clear in 1834 and 1840, blotted in 1836)"},
+            {"date": D, "where": "irishgenealogy.ie, civil deaths", "what": "Catherine/Kate McCarthy, Kilmallock district, 1901-1924", "found": "9 entries; plausible ages: 83 in 1920, 80 in 1922, 90 in 1911. Register images not yet read.", "url": IGS + "&firstname=Catherine&lastname=McCarthy&yearStart=1901&yearEnd=1924&event-death=on&location=Kilmallock"},
+            {"date": D, "where": "FamilySearch (not signed in)", "what": "Catherine Dillon, born 1822-42, Kilfinane", "found": "No results shown without signing in: John to repeat when signed in."},
+        ],
+    },
+    "IDILLONJOHN1834": {
+        "bio": "John Dillon (the register also spells it Dillane) lived in Kilfinane, Co. Limerick, in the 1830s. With his wife Ellen Quaid he had children baptised in the Catholic church there: Ellen on 18 September 1834, Catherine on 18 March 1836, John in November 1837 and Patrick on 20 April 1840. The Catherine of 1836 is very probably Kate Dillon, who married John McCarthy of Kilfinane in 1856.\n\nA John Dillon was a witness when William Riordan married Maria Dillon in Kilfinane on 11 November 1854. Maria may have been an elder daughter, born before the parish registers begin in 1832.",
+        "records": [
+            {"label": "Kilfinane Catholic register: baptism of Ellen, daughter of John Dillon and Ellen Quaid, 18 Sep 1834 (register image)", "url": _anc_img(19)},
+            {"label": "Kilfinane Catholic register: baptism of Catherine, 18 Mar 1836 (register image)", "url": _anc_img(32)},
+            {"label": "Kilfinane Catholic register: baptism of Patrick, son of John Dillon and Ellen Quaid, 20 Apr 1840 (register image)", "url": _anc_img(53)},
+            {"label": "Kilfinane Catholic register: marriage of William Riordan and Maria Dillon, 11 Nov 1854; witnesses John Dillon and David Riordan (register image)", "url": _anc_img(138)},
+        ],
+        "checks": [
+            "His occupation, townland and death are unknown. Griffith's Valuation (Kilfinane and Particles parishes, 1852) may list a John Dillon.",
+            "Children born before 1832 (the start of the Kilfinane baptism register) can only come from marriages: Maria Dillon, who married William Riordan in 1854, is a candidate.",
+            "An Ellen Dillon married a Henry [?] at Kilfinane in July 1848 (Ancestry index): too early for the daughter born in 1834; could it be the mother, widowed? Not yet looked at.",
+            "His marriage to Ellen Quaid (about 1830-34) is not found; it may be in a neighbouring parish (Ardpatrick, Ballylanders, Glenroe, Kilbehenny).",
+        ],
+        "searched": [
+            {"date": D, "where": "Ancestry, Ireland Catholic Parish Registers (index)", "what": "Dillon/Dillane events in Kilfinane, all years", "found": "Four children 1834-1840 (see Kate Dillon's page); a Maria Dillon married 1854; an Ellen Dillon married 1848"},
+        ],
+    },
+    "IQUAIDELLEN": {
+        "bio": "Ellen Quaid was the wife of John Dillon of Kilfinane and very probably the mother of Kate Dillon (Mrs John McCarthy). Her maiden name is given in the baptisms of her children Ellen (1834; 'Quaid' written above a struck-out word) and Patrick (1840), and partly hidden by an ink blot in Catherine's (1836). Quaid is an old Co. Limerick name.",
+        "records": [
+            {"label": "Kilfinane Catholic register: baptism of Ellen, daughter of John Dillon and Ellen Quaid, 18 Sep 1834 (register image)", "url": _anc_img(19)},
+        ],
+        "checks": ["Her parents and her own baptism are unknown; her marriage to John Dillon (about 1830-34) would name the parish she came from."],
+        "searched": [],
+    },
+    "IDILLONELLEN1834": {"bio": "Ellen Dillon was baptised at Kilfinane on 18 September 1834, the daughter of John Dillon and Ellen Quaid, with Edmund Wal[sh?] and Ellen Carroll as sponsors. She was very probably an elder sister of Kate Dillon (Mrs John McCarthy).", "records": [{"label": "Kilfinane Catholic register: baptism, 18 Sep 1834 (register image)", "url": _anc_img(19)}], "checks": ["Her later life is not traced."], "searched": []},
+    "IDILLONJOHN1837": {"bio": "John Dillon was baptised at Kilfinane in November 1837, a son of John and Ellen Dillon (Ancestry index of the Catholic register).", "records": [], "checks": ["Read the register image for the exact date and sponsors.", "His later life is not traced."], "searched": []},
+    "IDILLONPATRICK1840": {"bio": "Patrick Dillon was baptised at Kilfinane on 20 April 1840, a son of John Dillon and Elena Quaid, with Michael Carroll and Ellen F[?] as sponsors.", "records": [{"label": "Kilfinane Catholic register: baptism, 20 Apr 1840 (register image)", "url": _anc_img(53)}], "checks": ["His later life is not traced."], "searched": []},
+
+    # ---- Placeholders for unknown mothers ----
+    "IUNK_AHERN_M": {
+        "bio": "This placeholder stands for the unknown mother of Michael Ahern (about 1837-after 1911), shipwright and later draper of Youghal, Co. Cork. His father was Michael Ahern, a farmer, named in both of his marriage registers (1868 and 1893). Nothing else is known of the family he came from.",
+        "records": [],
+        "checks": [
+            "His baptism, about 1835-1839, should be in the Youghal Catholic registers (diocese of Cloyne; NLI images, indexed on Ancestry and FamilySearch). Look for Michael, son of Michael Ahern and [mother]. Youghal had many Aherns, so the townland and sponsors will matter.",
+            "His age varies in the records (shipwright of full age in 1868; 74 in 1911, so born about 1837).",
+        ],
+        "searched": [],
+    },
+    "IUNK_CARR_M": {
+        "bio": "This placeholder stands for the unknown mother of Henry Carr (born about 1828), who married Mary Warren at Abbeyleix in 1855 and was the father of William Warren Carr. Henry's father was Henry Carr; the family was Protestant and lived around Ballinakill and Abbeyleix, Queen's County (Co. Laois).",
+        "records": [],
+        "checks": [
+            "The Church of Ireland registers of Ballinakill and Abbeyleix would hold Henry's baptism (about 1828), naming his mother. They are not online: check the RCB Library list of surviving registers, and RootsIreland (Laois).",
+            "A Henry Carr held a house on Main Street, Ballyroan, in Griffith's Valuation (1850).",
+        ],
+        "searched": [],
+    },
+    "IUNK_WARREN_M": {
+        "bio": "This placeholder stands for the unknown mother of Mary Warren, who married Henry Carr at Abbeyleix, Queen's County, on 6 December 1855. Mary's father was William Warren, very probably the tenant of Viscount de Vesci at Curraghacronacon, Abbeyleix, in 1850. Mary's son William Warren Carr carried his grandfather's full name.",
+        "records": [],
+        "checks": [
+            "Mary's baptism (about 1830-1835) would be in the Abbeyleix Church of Ireland register, if it survives; check the RCB Library list and RootsIreland (Laois).",
+            "A William Warren marriage of about 1825-1835 in the Ossory or Leighlin marriage licence indexes (FamilySearch full text) would give the bride's name.",
+        ],
+        "searched": [],
+    },
+    "IUNK_DANIEL_M": {
+        "bio": "This placeholder stands for the unknown wife of John Daniel of Raheen, Fiddown, Co. Kilkenny, and mother of James Daniel (born about 1824) and his brothers. The family was Church of Ireland. John's sons married at Kilmoganny and Fiddown; the Fiddown Church of Ireland baptisms before 1877 were destroyed in 1922.",
+        "records": [],
+        "checks": [
+            "Kilmoganny Church of Ireland baptisms are transcribed on RootsIreland (Kilkenny, Rothe House): the sons' baptisms there would name their mother.",
+            "The Ossory marriage licence index (FamilySearch full text, collection M9VM-9DP) may have John Daniel's marriage, about 1815-1823.",
+            "John's own death (1860s) and the informant are leads on his page.",
+        ],
+        "searched": [],
+    },
+    "IUNK_BOYLE_M": {
+        "bio": "This placeholder stands for the unknown mother of Anne Boyle (born about 1827), who married James Daniel at Kilmoganny in 1853. Anne's father was Edward Boyle, a policeman, very probably the sub-constable killed at Carrickshock on 14 December 1831, so her mother was probably left a widow with young children.",
+        "records": [],
+        "checks": [
+            "Widows of the constables killed at Carrickshock were reported in the newspapers and may have received compensation or a pension: the Kilkenny Moderator and Kilkenny Journal (Dec 1831-1832) and the parliamentary papers on the Carrickshock affair may name 'the widow Boyle'.",
+            "Edward Boyle's constabulary register entry (HO 184, Findmypast) gives his age and county of birth, and sometimes when he married.",
+            "Anne's sister Mary Boyle (Mrs Jaques) may lead to their mother in later records.",
+        ],
+        "searched": [],
+    },
+}
+
+
+DROP_CHECKS = {"I262552335905": ("Her parents are not yet known.",)}   # answered by this work
+
+
+def apply(R):
+    for pid, starts in DROP_CHECKS.items():
+        if pid in R: R[pid]["checks"] = [c for c in R[pid].get("checks", []) if not c.startswith(starts)]
+    for pid, v in GEN5.items():
+        r = R.setdefault(pid, {"bio": "", "records": [], "checks": [], "refs": []})
+        if "bio" in v and not r.get("bio"): r["bio"] = v["bio"]
+        if "bio_add" in v and v["bio_add"].strip() not in r.get("bio", ""): r["bio"] = r.get("bio", "") + v["bio_add"]
+        r.setdefault("records", []); r.setdefault("checks", []); r.setdefault("refs", [])
+        for x in v.get("records", []):
+            if x["label"] not in [y["label"] for y in r["records"]]: r["records"].append(x)
+        for c in v.get("checks", []):
+            if c not in r["checks"]: r["checks"].append(c)
+        s = r.setdefault("searched", [])
+        for x in v.get("searched", []):
+            if x not in s: s.append(x)
+
+
+if "R" in globals():
+    apply(R)
+elif __name__ == "__main__":
+    import json, os
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "research.json")
+    R = json.load(open(p))
+    apply(R)
+    json.dump(R, open(p, "w"), ensure_ascii=False, indent=1)
+    print("research_gen5: applied")

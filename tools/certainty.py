@@ -31,6 +31,10 @@ OVERRIDES = {
     "IMCCMARIA1857>*": ("probable", "Kilfinane Catholic baptism, 23 Mar 1857 (FamilySearch index): Maria, daughter of John McCarthy and Catherine Dillon."),
     "IMCCMARYTERESA1861>I262552336254": ("proven", "Her marriage register (Kilfinane, 12 Jan 1887) names her father as John McCarthy, merchant, of Kilfinane, and his widow's headstone at Kilfinane names her as 'her daughter'."),
     "IMCCMARYTERESA1861>I262552335905": ("proven", "Kate McCarthy's headstone at Kilfinane, put up for her husband John, names her as 'her daughter Mary S. Coman'; her marriage register names her father John McCarthy, merchant, Kilfinane."),
+    "I262552335905>*": ("probable", "Kilfinane Catholic baptism, 18 Mar 1836: Catherine, daughter of John Dillane [Dillon] and Ellen [Quaid?]; the only Catherine Dillon baptised in the parish in the 1830s, and her sister Ellen (1834) and brother Patrick (1840) were baptised to John Dillon and Ellen Quaid. No record names Kate's parents directly."),
+    "IDILLONELLEN1834>*": ("proven", "Kilfinane Catholic baptism, 18 Sep 1834 (register image read): Ellena, daughter of John Dillon and Ellen Quaid."),
+    "IDILLONPATRICK1840>*": ("proven", "Kilfinane Catholic baptism, 20 Apr 1840 (register image read): Patritius, son of John Dillon and Elena Quaid."),
+    "IDILLONJOHN1837>*": ("probable", "Kilfinane Catholic baptism, Nov 1837 (Ancestry index): Joannes, son of John and Ellen Dillon; image not yet read."),
     "IONEILLKATE>IMCCARTHYMARY_ON": ("probable", "The index of Kate's 1868 Youghal marriage (Ancestry record 9271952) names her parents as Edmond O'Neil and Mary McCarthy; the register image hasn't been checked."),
 }
 
@@ -181,6 +185,7 @@ def main():
         for c in f["chil"]:
             for p in (f.get("husb"), f.get("wife")):
                 if not (p and p in P and c in P): continue
+                if P[p].get("placeholder"): continue   # an unknown ancestor: nothing to rate
                 ov = OVERRIDES.get(f"{c}>{p}") or OVERRIDES.get(f"{c}>*")
                 lv, why = ov if ov else classify(c, p)
                 out[f"{c}>{p}"] = [lv, why]

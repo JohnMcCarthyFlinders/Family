@@ -221,6 +221,11 @@ details .body a{display:inline-block;margin:2px 10px 2px 0;font-size:14.5px}
 .checks{font-size:13.5px;background:#fbf6ea;border:1px solid #ecdcb6;border-radius:5px;padding:8px 10px;margin:8px 0}
 .checks ul{margin:4px 0 0;padding-left:18px}
 .checks li{margin-bottom:4px}
+.searched{font-size:13px;background:#f3f1ea;border:1px solid var(--rule);border-radius:5px;padding:8px 10px;margin:8px 0;overflow-x:auto}
+.searched table{border-collapse:collapse;width:100%;margin-top:4px}
+.searched th,.searched td{text-align:left;vertical-align:top;padding:3px 6px;border-top:1px solid var(--rule)}
+.searched th{font-weight:600;color:var(--muted);border-top:none}
+.searched td:first-child{white-space:nowrap}
 .bio ul.bl{margin:0 0 10px;padding-left:20px}
 .bio ul.bl li{margin-bottom:4px;font-size:15.5px}
 .recs span{color:var(--muted)}
@@ -308,6 +313,9 @@ details .body a{display:inline-block;margin:2px 10px 2px 0;font-size:14.5px}
 .tag:hover,.tag.on{background:#efe3c4}
 .node.open rect.box{stroke:var(--gold);stroke-width:2.5;stroke-dasharray:5 3}
 .node .ctr{cursor:pointer}
+.node.ph rect.box{fill:#f7f3ea;stroke:#b9ab8c;stroke-dasharray:4 3}
+.node.ph .nm{fill:var(--muted);font-style:italic;font-weight:500}
+.phnote{font-size:14px;background:#f7f3ea;border:1px dashed #b9ab8c;border-radius:5px;padding:8px 12px;margin:10px 0;color:var(--muted)}
 .node .ctr circle{fill:var(--paper-2);stroke:var(--rule)}
 .node .ctr:hover circle{fill:var(--green);stroke:var(--green)}
 .node .ctr:hover text{fill:#fff}
@@ -536,6 +544,7 @@ function viewPerson(id){
         ${years(p)?`<div class="years">${esc(years(p))}</div>`:""}
         ${p.aka?.length?`<div class="aka">Also recorded as ${p.aka.map(esc).join("; ")}</div>`:""}
         ${relOf(id)?`<div class="aka relg"><span class="rt ${relGroup(id)}">${esc(REL_NAME[relOf(id).r])}</span> ${esc(REL_BASIS[relOf(id).b])}${relOf(id).b==="family"?" ":": "}${esc(relOf(id).why)}</div>`:""}
+        ${p.placeholder?`<div class="phnote">A placeholder for an ancestor whose name is not yet known. It keeps the research done so far: see the research notes and the searches already made, below.</div>`:""}
         <span class="rel" title="Relationship to ${esc(name(P[HOME]))}">${esc(cap(relation(id)))}${id!==HOME?` of ${esc(name(P[HOME]))}`:""}</span>
       </div>
       <div class="actions">
@@ -680,7 +689,7 @@ function viewChart(id){
   cb.append("title").text(l => `${CERT_LV[l.cert.lv].name}: ${name(P[l.child])} as ${P[l.child].sex==="F"?"daughter":P[l.child].sex==="M"?"son":"child"} of ${name(P[l.parent])}.\n${l.cert.why}`);
   host.classList.toggle("cert", showCert);
   const col = {M:getVar("--m"), F:getVar("--f"), U:getVar("--u")};
-  const ng = g.selectAll("g.node").data(nodes).join("g").attr("class", d=>"node"+(d.root?" root":"")).attr("transform", d=>`translate(${d.x-W/2},${d.y-H/2})`)
+  const ng = g.selectAll("g.node").data(nodes).join("g").attr("class", d=>"node"+(d.root?" root":"")+(P[d.id].placeholder?" ph":"")).attr("transform", d=>`translate(${d.x-W/2},${d.y-H/2})`)
     .attr("data-id", d => d.id)
     .on("click", (e,d) => { toggleCard("p", d.id); flashPlace(d.id); })
     .on("mouseenter", (e,d) => flashPlace(d.id)).on("mouseleave", hidePlace);
@@ -1084,10 +1093,18 @@ function notesHtml(id){
   let h = `<div class="srcq ${src.k}">${esc(src.label)}</div>`;
   if (extra.length) h += extra.map(t => `<p>${fmt(t.trim())}</p>`).join("");
   if (r?.checks?.length) h += `<div class="checks"><b>Open questions and leads</b><ul>${r.checks.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>`;
+  h += searchedHtml(r);
   if (fx.length) h += `<div class="fixed"><b>Changes from the original Ancestry tree</b><ul>${fx.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>`;
   if (p.media?.length) h += `<div class="recs"><b>Items in the Ancestry gallery</b>${p.media.map(m=>`<span>${esc(m)}</span>`).join("")}</div>`;
-  const n = (r?.checks?.length||0) + fx.length + extra.length;
+  const n = (r?.checks?.length||0) + (r?.searched?.length||0) + fx.length + extra.length;
   return `<details class="rnotes"><summary>Research notes${n?` <small>(${n})</small>`:""}</summary><div>${h}</div></details>`;
+}
+/* Searches already made for a person (research.json "searched": [{date, where, what, found, url?}]), so later work doesn't repeat them. */
+function searchedHtml(r){
+  if (!r?.searched?.length) return "";
+  const rows = [...r.searched].sort((a,b) => (b.date||"").localeCompare(a.date||""));
+  return `<div class="searched"><b>Searches already made</b><table><thead><tr><th>Date</th><th>Where</th><th>What was searched</th><th>Result</th></tr></thead><tbody>${rows.map(x =>
+    `<tr><td>${esc(x.date||"")}</td><td>${x.url?`<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.where||"")} ↗</a>`:esc(x.where||"")}</td><td>${esc(x.what||"")}</td><td>${esc(x.found||"")}</td></tr>`).join("")}</tbody></table></div>`;
 }
 function checksHtml(id){
   const r = R[id], src = sourcing(id);
@@ -1095,6 +1112,7 @@ function checksHtml(id){
   const fx = D.notes?.[id];
   if (fx?.length) h += `<div class="fixed"><b>Tidied in this viewer</b><ul>${fx.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>`;
   if (r?.checks?.length) h += `<div class="checks"><b>Worth checking</b><ul>${r.checks.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>`;
+  h += searchedHtml(r);
   const link = x => x.url ? `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.label)} ↗</a>` : `<span>${esc(x.label)}</span>`;
   if (r?.records?.length) h += `<div class="recs"><b>Records</b>${r.records.map(link).join("")}</div>`;
   if (r?.refs?.length) h += `<div class="recs"><b>Research &amp; further reading</b>${r.refs.map(link).join("")}</div>`;

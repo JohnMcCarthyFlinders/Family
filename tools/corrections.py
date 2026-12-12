@@ -1039,6 +1039,7 @@ def apply(d):
 
     registers_12dec2026(d)
     graves_12dec2026(d)
+    gen5_12dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1134,3 +1135,54 @@ def graves_12dec2026(d):
         P["I262552053082"]["events"].append(e("OCCU", "Bank manager", "1 May 1967", [1967, 5, 1], "66 Main Street, Cashel, Tipperary, Ireland"))
         note("I262552053082", "His civil birth register (Kilfinane, 13 February 1909) names his parents as Thomas McCarthy, merchant, and Nora McCarthy formerly Fitzgerald. So 'John McCarthy, banker' in his 1941 marriage register was a slip: John was his grandfather. He died at 66 Main Street, Cashel (not Clonmel, as the tree had), on 1 May 1967, a bank manager.")
     LOG.append("Kilfinane headstone and civil registers (12 Dec 2026): Robert G. McCarthy's birth register names Thomas McCarthy and Nora Fitzgerald (the 1941 'John McCarthy, banker' was a slip); he died at 66 Main Street, Cashel, a bank manager. New: Mary Teresa McCarthy (about 1861-1892), daughter of John and Kate, who married William Coman of Tipperary in 1887.")
+
+
+# Placeholders for empty places in John McCarthy's 3x great-grandparent row (John's request, 12 Dec 2026):
+# a page to hold the research notes and the searches already made. Shown dashed on the tree; no certainty level.
+PLACEHOLDERS = {
+    # family id: (placeholder id, line surname, child it explains)
+    "FAHERNSR": ("IUNK_AHERN_M", "Ahern", "mother of Michael Ahern (born about 1837), shipwright of Youghal"),
+    "FCARRSR": ("IUNK_CARR_M", "Carr", "mother of Henry Carr (born about 1828) of Lisbigney, Ballinakill"),
+    "FWARRENW": ("IUNK_WARREN_M", "Warren", "mother of Mary Warren, who married Henry Carr at Abbeyleix in 1855"),
+    "F76": ("IUNK_DANIEL_M", "Daniel", "mother of James Daniel (born about 1824) of Raheenarran"),
+    "F70": ("IUNK_BOYLE_M", "Boyle", "mother of Anne Boyle (born about 1827), who married James Daniel in 1853"),
+}
+
+
+def gen5_12dec2026(d):
+    """3x great-grandparents, 12 Dec 2026: placeholders for the unknown mothers, and Kate Dillon's probable
+    parents John Dillon and Ellen Quaid of Kilfinane, with her siblings, from the Kilfinane Catholic registers. Runs once."""
+    P, F = d["people"], d["families"]
+    for fid, (pid, line, why) in PLACEHOLDERS.items():
+        if fid in F and not F[fid].get("wife") and pid not in P:
+            P[pid] = {"id": pid, "given": "Unknown", "surname": f"({line})", "sex": "F", "famc": [], "fams": [fid],
+                      "events": [], "media": [], "cites": [], "placeholder": True}
+            F[fid]["wife"] = pid
+            note(pid, f"Placeholder for an unknown ancestor: the {why}. Her name is not yet known. This page keeps the research done so far, so that it is not repeated.")
+    if "I262552335905" in P and "IDILLONJOHN1834" not in P:
+        def e(t, label, date, sort, place=None, note_=None):
+            x = {"type": t, "label": label, "date": date, "sort": sort}
+            if place: x["place"] = place
+            if note_: x["note"] = note_
+            return x
+        K = "Kilfinane, Limerick, Ireland"
+        def person(pid, given, surname, sex, events):
+            P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": [], "fams": [], "events": events, "media": [], "cites": []}
+        person("IDILLONJOHN1834", "John", "Dillon", "M", [e("BIRT", "Birth", "bef 1814", [1813, 0, 0], None, "Estimated: his first known child was baptised in 1834")])
+        person("IQUAIDELLEN", "Ellen", "Quaid", "F", [e("BIRT", "Birth", "bef 1816", [1815, 0, 0], None, "Estimated from her children's baptisms, 1834-1840")])
+        person("IDILLONELLEN1834", "Ellen", "Dillon", "F", [e("BAPM", "Baptism", "18 Sep 1834", [1834, 9, 18], K, "Ellena, daughter of John Dillon and Ellen Quaid of Kilfinane; sponsors Edmund Wal[sh?] and Ellen Carroll (register image read)")])
+        person("IDILLONJOHN1837", "John", "Dillon", "M", [e("BAPM", "Baptism", "Nov 1837", [1837, 11, 0], K, "Joannes, son of John and Ellen Dillon (Ancestry index; image not yet read)")])
+        person("IDILLONPATRICK1840", "Patrick", "Dillon", "M", [e("BAPM", "Baptism", "20 Apr 1840", [1840, 4, 20], K, "Patritius, son of John Dillon and Elena Quaid of Kilfinane; sponsors Michael Carroll and Ellen F[?] (register image read)")])
+        F["FDILLON1834"] = {"id": "FDILLON1834", "husb": "IDILLONJOHN1834", "wife": "IQUAIDELLEN",
+                            "chil": ["IDILLONELLEN1834", "I262552335905", "IDILLONJOHN1837", "IDILLONPATRICK1840"], "events": []}
+        for x in ("IDILLONJOHN1834", "IQUAIDELLEN"): P[x]["fams"].append("FDILLON1834")
+        for x in F["FDILLON1834"]["chil"]: P[x]["famc"].append("FDILLON1834")
+        k = P["I262552335905"]
+        for x in k["events"]:
+            if x["type"] == "BIRT": x.update({"date": "abt 1836", "sort": [1836, 3, 0], "place": K})
+        k["events"].append(e("BAPM", "Baptism", "18 Mar 1836", [1836, 3, 18], K,
+            "Probable: Catherina, daughter of John Dillane [Dillon] and Ellen [Q]uaid [?, under an ink blot] of Kilfinane; sponsors William Brien and Johanna Dillon (register image read)"))
+        note("I262552335905", "PROBABLE parents added: John Dillon and Ellen Quaid of Kilfinane. Catherine, daughter of John Dillane and Ellen [Quaid?], was baptised at Kilfinane on 18 March 1836 (sponsors William Brien and Johanna Dillon). She is the only Catherine Dillon baptised in the Kilfinane registers in the 1830s, and her sister Ellen (1834) and brother Patrick (1840) were baptised to John Dillon and Ellen Quaid. Kate named a daughter Ellen. Not proven: no record names Kate's parents.")
+        note("IDILLONJOHN1834", "Added as the probable father of Kate Dillon (Mrs John McCarthy) from the Kilfinane Catholic baptisms of 1834-1840. A John Dillon witnessed the marriage of William Riordan and Maria Dillon at Kilfinane on 11 November 1854: possibly this John, or his son, and Maria possibly an elder daughter.")
+        note("IQUAIDELLEN", "Added as the probable mother of Kate Dillon. Her surname is clear in the 1834 and 1840 baptisms ('Quaid', written above a struck-out word in 1834) and partly blotted in 1836.")
+    LOG.append("3x great-grandparents (12 Dec 2026): placeholders added for five unknown mothers; Kate Dillon's probable parents John Dillon and Ellen Quaid of Kilfinane added with her siblings Ellen (1834), John (1837) and Patrick (1840).")
