@@ -3304,7 +3304,10 @@
    "The other Killeagh couple with a son Michael, Michael Ahern and Mary Long (Michael bapt. 29 Sep 1833), fits his census ages less well (he would have been 67 in 1901 and 77 in 1911, not 63 and 74).",
    "His age varies in the records (shipwright of full age in 1868; 63 in 1901; 74 in 1911, so born about 1837).",
    "What would decide it: Michael's own baptism with a named sponsor or townland; a link between the Youghal shipwright and Andrew Ahern of Monatrea (for example, Andrew or his children as sponsors or witnesses, or Michael working as a boat builder at Ferrypoint); a burial or headstone for Michael (1914) or for the boat builder (1867) naming family; or a Flynn or Long connection in Killeagh.",
-   "Mary Ahern, who reported the boat builder's death in 1867, could be a daughter or daughter-in-law: look for her in Kinsalebeg or Youghal."
+   "Mary Ahern, who reported the boat builder's death in 1867, could be a daughter or daughter-in-law: look for her in Kinsalebeg or Youghal.",
+   "Census Search Forms 1841/1851 (FamilySearch collection 2346275, sign-in needed; or Findmypast): search Michael Ahern/Ahearn/Aherne of Youghal, about 1909-11; a pension age claim could name his parents and 1841 townland.",
+   "Daniel Ahern, carpenter, 13 Strand Street (69 in 1901, born about 1832): a possible brother. His marriage or death record, or his household's 1911 return, might name a shared parent or place.",
+   "'Michael Ahern and Son', boat builders, Strand Street (Slater 1881, 1895), and 'Michael Ahern sr' (1871): check whether our Michael had a son (civil births 1880 no. 8809673; 1881 'Aher' no. 10721430; death 1885 aged 7), or whether the firm was his father and himself."
   ],
   "refs": [],
   "searched": [
@@ -3400,6 +3403,26 @@
     "where": "Ancestry, Ireland Catholic Parish Registers (index and image)",
     "what": "Clashmore and Kinsalebeg baptisms with father Michael Ahern, 1815-1845; children of Michael Ahern and Catherine Roche anywhere",
     "found": "Only Maurice, 18 Jun 1834, son of Michael Ahern and Catherine Roche (sponsors Thomas Keefe and Jenny Walsh; no townland). Andrew Ahern married there in 1840 (Alicia) and 1843 (Margaret)"
+   },
+   {
+    "date": "13 Dec 2026",
+    "where": "Irish Historic Towns Atlas no. 27, Youghal (RIA 2015), text checked directly",
+    "what": "Ahern entries (lead from ChatGPT research shared by John)",
+    "found": "Confirmed: boat builders Stephen Ahern, Cross Lane 1881; Maurice Ahern 1881, 1895 (location unknown); Michael Ahern and Son, Strand St 1881, 1895; Daniel Ahern 1895 (all Slater). Corn stores Strand St E: Michael Ahern sr 1871. Forges: Michael Ahern, Strand St W 1889; Patrick Ahern, Water St 1876. Also Maurice Ahern store and coal yard, North Main St 1853-64, Widow Ahern 1869; Daniel Ahern Turkish baths, Strand St W 1886. No Ahern among Youghal ship or boat builders 1846-1870",
+    "url": "https://s3.eu-west-1.amazonaws.com/assets.ria.ie/ihta/ihta-digital/anglo-norman-towns/youghal/IHTA_27_Youghal_Text.pdf"
+   },
+   {
+    "date": "13 Dec 2026",
+    "where": "National Archives of Ireland, 1901 and 1911 census index (Youghal DEDs)",
+    "what": "all Ahern/Aherne aged 50+",
+    "found": "1911: only Michael 74 (ours), Edward 71 and Mary 72 (Haymans Hill). Maurice of Cork Lane (ship carpenter) was 46 and Maurice of Williamstown 53, so neither is the Clashmore Maurice of 1834. 1901: Daniel Ahern, 69, carpenter, 13 Strand Street, born Co. Cork, Irish and English, married (wife Mary 67): same street and trade as our Michael, kinship unproven; William 70, Strand Street Mall; two John Aherns, Tallow Street (one born Co. Waterford)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/"
+   },
+   {
+    "date": "13 Dec 2026",
+    "where": "irishgenealogy.ie, civil births, Youghal district",
+    "what": "Michael Ahern born 1868-1882 (a son for 'Michael Ahern and Son')",
+    "found": "Two: 1880 (8809673) and 1881 (Aher, 10721430); parents not in the index. A Michael Ahern died in the district in 1885 aged 7. Not yet linked to our Michael"
    }
   ]
  },
