@@ -39,7 +39,7 @@ A = [
   "Cropped from the album photo 'Percy of Blackbog and his niece Jane Kennington of the Avenue (1980s)', taken outside the church in Piltown."),
  ("percy-1980s", "Percy Kennington, 1980s", "1980s", 1985, "", [PERCY], [],
   "Album caption: 'Percy (1980s)'. Percy late in life; he died in 1993."),
- ("bobby-jane-wedding", "Wedding of Bobby and Jane Kennington, with both fathers", "1960s", 1965, "", [PERCY, BOBBY], [],
+ ("bobby-jane-wedding", "Wedding of Bobby and Jane Kennington, with both fathers", "1960s", 1965, "", [PERCY, BOBBY, "IKENJANEBOBBY"], [],
   "Album caption: 'Bobby and Jane Wedding with fathers'. The bride and groom outside the church, flanked by their fathers, Percy Kennington and Jane's father. Relatives remarked that Bobby stands just like his father."),
  ("margaret-portrait", "Margaret Kennington", "", 2015, "", [MARGARET], [MARGARET],
   "Portrait of Margaret in later life, supplied by her son John McCarthy.", "family's own photographs (supplied by John McCarthy)"),

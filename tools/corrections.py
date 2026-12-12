@@ -944,9 +944,14 @@ def apply(d):
     if fpo and "IKENAL" not in d["people"]:
         addp("IKENAL", "Albert (Al)", "Kennington", "M", [{"type": "DEAT", "label": "Death", "date": "", "sort": None}])
         addp("IKENBOBBY", "Bobby", "Kennington", "M", [])
-        addp("IKENJANEBOBBY", "Jane", "", "F", [])
-        d["people"]["IKENJANEBOBBY"]["living_hint"] = True
+        RIPJ = "Death notice, rip.ie, published 14 December 2013 (https://rip.ie/death-notice/jane-kennington-kilkenny-201448)"
+        addp("IKENJANEBOBBY", "Jane", "Griffith", "F", [
+            ev("RESI", "Residence", "", None, "Kellymount, Paulstown, Kilkenny, Ireland"),
+            ev("DEAT", "Death", "13 Dec 2013", [2013, 12, 13], "St Luke's Hospital, Kilkenny, Ireland"),
+            ev("BURI", "Burial", "16 Dec 2013", [2013, 12, 16], "St Paul's Church, Piltown, Kilkenny, Ireland")])
+        d["people"]["IKENJANEBOBBY"]["aka"] = ["Jane Kennington"]
         addfam("FKENBOBBY", "IKENBOBBY", "IKENJANEBOBBY", None, None, None)
+        note("IKENJANEBOBBY", f"Jane Kennington (née Griffith), of Blackbog, Kilmoganny, formerly of Kellymount, Paulstown, died peacefully at St Luke's Hospital, Kilkenny, on Friday 13 December 2013. She was survived by her husband Bobby, their sons Robert, George and John and daughter Olivia, and her sister Harriet. After a service at St Matthew's Church, Kilmoganny, on Monday 16 December she was buried at St Paul's Church, Piltown ({RIPJ}). Her sister Harriet and Harriet's husband Arthur Gould are in the Kennington family album photos of Bobby and Jane at Blackbog.")
 
         for k in ("IKENAL", "IKENBOBBY"):
             d["families"][fpo]["chil"].append(k); d["people"][k]["famc"].append(fpo)
@@ -965,7 +970,8 @@ def apply(d):
                                                      ev("DEAT", "Death", "2024", [2024, 0, 0])])
         kid(fpo2, "IKENSARA")
         note("IKENSARA", "Daughter of Percy Kennington and Olivia Carr. She lived at Pembroke Dock, Wales, with her husband Jimmy, and died in 2024 (John McCarthy, 2026). Married surname Breen, from the family album; to confirm.")
-        living("IBREENJIMMY", "Jimmy", "Breen", "M")
+        addp("IBREENJIMMY", "Jimmy", "Breen", "M", [{"type": "DEAT", "label": "Death", "date": "", "sort": None}])
+        note("IBREENJIMMY", "Husband of Sara Kennington; they lived at Pembroke Dock, Wales. Recorded as deceased, year not known (John McCarthy, 2026).")
         addfam("FBREEN", "IBREENJIMMY", "IKENSARA", None, None, None)
         for pid, g in [("IBREENCAROLINE", "Caroline"), ("IBREENAIDEN", "Aiden"), ("IBREENJACKIE", "Jackie")]:
             living(pid, g, "Breen", "M" if g == "Aiden" else "F"); kid("FBREEN", pid)
