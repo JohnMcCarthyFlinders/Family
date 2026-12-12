@@ -1007,7 +1007,16 @@ def apply(d):
             "IKENMIRIAM": "Dunmore Upper, Kilkenny, Ireland", "IKENNEIL": "Portlaoise, Laois, Ireland",
             "IBRISCOESHAYLEE": "Pembroke Dock, Pembrokeshire, Wales", "IBREENCAROLINE": "Pembroke Dock, Pembrokeshire, Wales",
             "IBREENAIDEN": "Pembroke Dock, Pembrokeshire, Wales", "IBREENJACKIE": "Wexford Town, Wexford, Ireland",
-            "IKILGANNONMICHAEL": "Wexford Town, Wexford, Ireland"}
+            "IKILGANNONMICHAEL": "Wexford Town, Wexford, Ireland",
+            "IKENRUTH": "Dublin, Ireland", "IKENALAN": "Dublin, Ireland",
+            "IKENROSE": "Pembroke Dock, Pembrokeshire, Wales", "IKENCLIVE": "Pembroke Dock, Pembrokeshire, Wales",
+            "IMCCSONJA1977": "Skien, Telemark, Norway", "ISTRANDSKJALG": "Skien, Telemark, Norway",
+            "IMCCTHOMAS1980": "Grangemore, Kildare, Ireland", "I262552052739": "Adelaide, South Australia, Australia"}
+    if "IMCCSONJA1977" in d["people"] and "ISTRANDSKJALG" not in d["people"]:
+        addp("ISTRANDSKJALG", "Skjalg", "Strand", "M", [])
+        d["people"]["ISTRANDSKJALG"]["living_hint"] = True
+        addfam("FSTRAND", "ISTRANDSKJALG", "IMCCSONJA1977", None, None, None)
+        d["people"]["IMCCSONJA1977"].setdefault("aka", []).append("Sonja Strand-McCarthy")
     for pid, town in TOWN.items():
         if pid in d["people"] and not any(e["type"] == "RESI" for e in d["people"][pid]["events"]):
             d["people"][pid]["events"].append(ev("RESI", "Residence", "", None, town))

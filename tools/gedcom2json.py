@@ -170,7 +170,7 @@ def redact_living(data):
         p = P[i]
         towns = [{"type": "RESI", "label": "Residence", "date": "", "sort": None, "place": e["place"]}
                  for e in p["events"] if e["type"] == "RESI" and e.get("place")][-1:]  # town-level place only, undated
-        p.update(events=towns, aka=[], cites=[], media=[], living=True)
+        p.update(events=towns, cites=[], media=[], living=True)  # names (incl. married names) are kept
         p.pop("living_hint", None)
         data["notes"].pop(i, None)
     for f in F.values():
