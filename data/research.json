@@ -13,6 +13,10 @@
    {
     "label": "1911 census return, Mortlestown (Form A, p.2)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002734413"
+   },
+   {
+    "label": "McCarthy headstone, Kilfinane Old graveyard: John (d. 1887), Mary S. Coman (d. 1892), Thomas P. (d. 1913), Nora née Fitzgerald (d. 1945) (Historic Graves LI-KLFN-0078)",
+    "url": "https://historicgraves.com/kilfinnane-old/li-klfn-0078/grave"
    }
   ],
   "checks": [
@@ -29,6 +33,10 @@
    {
     "label": "1911 census return, Mortlestown (Form A, p.1)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002734412"
+   },
+   {
+    "label": "McCarthy headstone, Kilfinane Old graveyard: John (d. 1887), Mary S. Coman (d. 1892), Thomas P. (d. 1913), Nora née Fitzgerald (d. 1945) (Historic Graves LI-KLFN-0078)",
+    "url": "https://historicgraves.com/kilfinnane-old/li-klfn-0078/grave"
    }
   ],
   "checks": [
@@ -49,16 +57,26 @@
    {
     "label": "Civil marriage: Catherine Kickham and Robert McCarthy, 2 Sep 1941, Clogheen district (irishgenealogy.ie index)",
     "url": "https://www.irishgenealogy.ie/view?record_id=cima-1377760"
+   },
+   {
+    "label": "Death: Robert Mc Carthy, 1 May 1967, aged 58, Cashel district (irishgenealogy.ie index)",
+    "url": "https://www.irishgenealogy.ie/view?record_id=cide-554148"
    }
   ],
   "checks": [
-   "Conflict to resolve: the 1941 marriage register names Robert's father as 'John McCarthy, banker', but the 1911 census has Robert, 2, in the household of Thomas Patrick McCarthy and Norah at Mortlestown, and his civil birth index entry (13 Feb 1909, Kilmallock district, mother's birth surname Fitzgerald) fits Norah, who married Thomas Patrick in 1896. The 1941 entry is probably a slip, but the birth register entry names the father: read it (image: https://www.irishgenealogy.ie/files/civil/birth_returns/births_1909/01618/1648743.pdf).",
-   "To revisit: his civil marriage entry on irishgenealogy.ie (marriages are online to about 1950), which would give both fathers' names and occupations; death notices in the Limerick Leader or the Irish Independent (Irish Newspaper Archives, NLI reading room free access)."
+   "Conflict to resolve: the 1941 marriage register names Robert's father as 'John McCarthy, banker', but the 1911 census has Robert, 2, in the household of Thomas Patrick McCarthy and Norah at Mortlestown, and his civil birth index entry (13 Feb 1909, Kilmallock district, mother's birth surname Fitzgerald) fits Norah, who married Thomas Patrick in 1896. The family headstone at Kilfinane confirms Thomas P. McCarthy (d. 1913) and 'his beloved wife Nora (nee Fitzgerald)', and in the same plot his father John McCarthy (d. 1887); a 'John McCarthy' was Robert's grandfather, not his father. The 1941 entry is probably a slip, but the birth register entry names the father: read it (image: https://www.irishgenealogy.ie/files/civil/birth_returns/births_1909/01618/1648743.pdf).",
+   "To revisit: his civil marriage entry on irishgenealogy.ie (marriages are online to about 1950), which would give both fathers' names and occupations; death notices in the Limerick Leader or the Irish Independent (Irish Newspaper Archives, NLI reading room free access).",
+   "His death register entry, 1 May 1967, Cashel district (image: https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1967/04206/4075231.pdf), gives the place of death and the informant. The tree has Clonmel."
   ]
  },
  "I262552336254": {
   "bio": "John McCarthy was born in Kilfinane around 1826 and died there on 4 September 1887. He was the father of Thomas Patrick McCarthy, born in 1867. By 1901 his widow Kate was living with Thomas and working in the family business in Kilfinane Town. The family's trade as merchants in the town may well go back to John's time, but no record in the tree yet shows his occupation.",
-  "records": [],
+  "records": [
+   {
+    "label": "McCarthy headstone, Kilfinane Old graveyard: John (d. 1887), Mary S. Coman (d. 1892), Thomas P. (d. 1913), Nora née Fitzgerald (d. 1945) (Historic Graves LI-KLFN-0078)",
+    "url": "https://historicgraves.com/kilfinnane-old/li-klfn-0078/grave"
+   }
+  ],
   "checks": [
    "The tree records his birth year (1826) without a source; a Kilfinane parish entry would confirm it."
   ]
@@ -81,6 +99,10 @@
    {
     "label": "Irish civil birth: Thomas McCarty, 20 Oct 1867, parents John McCarty and Catherine Dillon (FamilySearch index)",
     "url": "https://www.familysearch.org/ark:/61903/1:1:QPRD-5VYC"
+   },
+   {
+    "label": "McCarthy headstone, Kilfinane Old graveyard: John (d. 1887), Mary S. Coman (d. 1892), Thomas P. (d. 1913), Nora née Fitzgerald (d. 1945) (Historic Graves LI-KLFN-0078)",
+    "url": "https://historicgraves.com/kilfinnane-old/li-klfn-0078/grave"
    }
   ],
   "checks": [
@@ -2338,9 +2360,23 @@
    {
     "label": "Kilfinane Catholic register: baptism of Maria McCarthy, Mar 1857, parents John McCarthy and Catherine Dillon (FamilySearch index)",
     "url": "https://www.familysearch.org/ark:/61903/1:1:6PW9-WPXH"
+   },
+   {
+    "label": "McCarthy headstone, Kilfinane Old graveyard: John (d. 1887), Mary S. Coman (d. 1892), Thomas P. (d. 1913), Nora née Fitzgerald (d. 1945) (Historic Graves LI-KLFN-0078)",
+    "url": "https://historicgraves.com/kilfinnane-old/li-klfn-0078/grave"
+   },
+   {
+    "label": "Marriage: William Coman and Mary McCarthy, 12 Jan 1887, Kilmallock district (irishgenealogy.ie index)",
+    "url": "https://www.irishgenealogy.ie/view?record_id=cima-2397230"
+   },
+   {
+    "label": "Death: Mary Coman, 1892, aged 31, Tipperary district (irishgenealogy.ie index)",
+    "url": "https://www.irishgenealogy.ie/view?record_id=cide-3839851"
    }
   ],
-  "checks": [],
+  "checks": [
+   "Probably the 'Mary S. Coman', daughter of Kate McCarthy, who died on 21 October 1892 aged 32 (family headstone, Kilfinane). Indexes found: William Coman married Mary McCarthy in Kilmallock district on 12 January 1887, and a Mary Coman died in Tipperary district in 1892 aged 31. Read both register images to confirm: marriage https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1887/10798/5937901.pdf ; death https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1892/06018/4713467.pdf"
+  ],
   "refs": []
  },
  "IMCCELLEN1871": {

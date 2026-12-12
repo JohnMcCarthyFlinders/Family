@@ -1976,5 +1976,47 @@
   "h": 732,
   "url": "https://www.irishgenealogy.ie/view?record_id=cima-1377760",
   "via": "General Register Office civil registers, irishgenealogy.ie (image supplied by John McCarthy)"
+ },
+ {
+  "id": "ev-mccarthy-grave-kilfinane",
+  "file": "media/evidence/mccarthy-grave-kilfinane.jpg",
+  "thumb": "media/evidence/thumb/mccarthy-grave-kilfinane.jpg",
+  "title": "McCarthy headstone, Kilfinane Old graveyard (LI-KLFN-0078)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "'Erected by Mrs Kate McCarthy Kilfinane in loving remembrance of her beloved husband John McCarthy who departed this life on the 4th Sept 1887 aged 61 years. Also her daughter Mary S. Coman who departed this life on the 21st Oct 1892 aged 32 years. On whose souls may Jesus have mercy. And Thomas P. McCarthy who died on the 9th Oct 1913. On his soul sweet Jesus have mercy. His beloved wife Nora (nee Fitzgerald) died March 29 1945. RIP.' Photograph by Historic Graves (recorded 16 May 2012); left, the stone; right, the inscription.",
+  "year": 1887,
+  "people": [
+   "I262552336254",
+   "I262552335905",
+   "IMCCMARIA1857",
+   "I262552053966",
+   "I262552335782"
+  ],
+  "prim": [],
+  "url": "https://historicgraves.com/kilfinnane-old/li-klfn-0078/grave",
+  "via": "Historic Graves (historicgraves.com), community graveyard survey",
+  "w": 1329,
+  "h": 784
+ },
+ {
+  "id": "ev-mccarthy-robert-1967-death",
+  "file": "media/evidence/mccarthy-robert-1967-death.jpg",
+  "thumb": "media/evidence/thumb/mccarthy-robert-1967-death.jpg",
+  "title": "Robert McCarthy: civil death index, 1 May 1967, Cashel district, aged 58",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Robert Mc Carthy, died 1 May 1967, aged 58 (so born 1908-09), registered in Cashel superintendent registrar's district. The register entry (image not yet read) gives the place and cause of death and the informant.",
+  "year": 1967,
+  "people": [
+   "I262552053082"
+  ],
+  "prim": [],
+  "url": "https://www.irishgenealogy.ie/view?record_id=cide-554148",
+  "via": "General Register Office civil registers, irishgenealogy.ie index",
+  "w": 980,
+  "h": 320
  }
 ]

@@ -697,3 +697,18 @@ R["I262552053010"]["records"] = R["I262552053010"].get("records", []) + [B1912RP
 R["I262552053080"]["records"] = R["I262552053080"].get("records", []) + [B1911CK, M1941CK]
 R["I262552053082"]["checks"] = ["Conflict to resolve: the 1941 marriage register names Robert's father as 'John McCarthy, banker', but the 1911 census has Robert, 2, in the household of Thomas Patrick McCarthy and Norah at Mortlestown, and his civil birth index entry (13 Feb 1909, Kilmallock district, mother's birth surname Fitzgerald) fits Norah, who married Thomas Patrick in 1896. The 1941 entry is probably a slip, but the birth register entry names the father: read it (image: https://www.irishgenealogy.ie/files/civil/birth_returns/births_1909/01618/1648743.pdf)."] + R["I262552053082"].get("checks", [])
 R["I262552053082"]["records"] = [B1909RGM] + R["I262552053082"].get("records", []) + [M1941CK]
+
+# ---- 12 Dec 2026 (later): Kilfinane headstone, Robert's 1967 death, Mary S. Coman ----
+GR_KLFN78 = {"label": "McCarthy headstone, Kilfinane Old graveyard: John (d. 1887), Mary S. Coman (d. 1892), Thomas P. (d. 1913), Nora née Fitzgerald (d. 1945) (Historic Graves LI-KLFN-0078)", "url": "https://historicgraves.com/kilfinnane-old/li-klfn-0078/grave"}
+D1967RGM = ig("Death: Robert Mc Carthy, 1 May 1967, aged 58, Cashel district", "cide-554148")
+M1887COMAN = ig("Marriage: William Coman and Mary McCarthy, 12 Jan 1887, Kilmallock district", "cima-2397230")
+D1892COMAN = ig("Death: Mary Coman, 1892, aged 31, Tipperary district", "cide-3839851")
+for _pid in ["I262552336254", "I262552335905", "I262552053966", "I262552335782"]:
+    if _pid in R: R[_pid]["records"] = R[_pid].get("records", []) + [GR_KLFN78]
+if True:
+    R.setdefault("IMCCMARIA1857", {"bio": "", "records": [], "checks": [], "refs": []})
+    R["IMCCMARIA1857"]["records"] = R["IMCCMARIA1857"].get("records", []) + [GR_KLFN78, M1887COMAN, D1892COMAN]
+    R["IMCCMARIA1857"]["checks"] = R["IMCCMARIA1857"].get("checks", []) + ["Probably the 'Mary S. Coman', daughter of Kate McCarthy, who died on 21 October 1892 aged 32 (family headstone, Kilfinane). Indexes found: William Coman married Mary McCarthy in Kilmallock district on 12 January 1887, and a Mary Coman died in Tipperary district in 1892 aged 31. Read both register images to confirm: marriage https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1887/10798/5937901.pdf ; death https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1892/06018/4713467.pdf"]
+R["I262552053082"]["records"] = R["I262552053082"].get("records", []) + [D1967RGM]
+R["I262552053082"]["checks"] = [c.replace("The 1941 entry is probably a slip,", "The family headstone at Kilfinane confirms Thomas P. McCarthy (d. 1913) and 'his beloved wife Nora (nee Fitzgerald)', and in the same plot his father John McCarthy (d. 1887); a 'John McCarthy' was Robert's grandfather, not his father. The 1941 entry is probably a slip,") for c in R["I262552053082"]["checks"]] + [
+    "His death register entry, 1 May 1967, Cashel district (image: https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1967/04206/4075231.pdf), gives the place of death and the informant. The tree has Clonmel."]

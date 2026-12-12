@@ -1038,6 +1038,7 @@ def apply(d):
             d["people"]["I262552053401"]["given"] = "William Warren"
 
     registers_12dec2026(d)
+    graves_12dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1089,3 +1090,22 @@ def registers_12dec2026(d):
                                          e("RESI", "Residence", "2 Sep 1941", [1941, 9, 2], "Turner's Cross, Cork, Ireland")]
         note("I262552053082", "Married Catherine Mary Kickham at St Mary's, Cahir, on 2 September 1941 (civil register). NOTE: the register names his father as 'John McCarthy, banker', not Thomas Patrick McCarthy, farmer and shopkeeper, who had died in 1913. The 1911 census puts Robert, aged 2, in Thomas Patrick's household at Mortlestown, so this is probably a slip (Thomas Patrick's own father was a John McCarthy), but it needs checking: Robert's civil birth entry (Kilmallock district, 1909) names his parents.")
     LOG.append("Civil registers read (12 Dec 2026): Percy Kennington born at the Avenue, Piltown; Catherine Kickham born 11 July 1911, not 11 August; Robert G. McCarthy and Catherine Mary Kickham married at Cahir on 2 September 1941.")
+
+
+def graves_12dec2026(d):
+    """Kilfinane headstone (Historic Graves LI-KLFN-0078) and Robert McCarthy's 1967 death index, 12 Dec 2026. Runs once."""
+    P = d["people"]
+    if "IMCCMARIA1857" in P and "Mary S. Coman" not in P["IMCCMARIA1857"].get("aka", []):
+        P["IMCCMARIA1857"].setdefault("aka", []).append("Mary S. Coman")
+        P["IMCCMARIA1857"]["events"].append({"type": "DEAT", "label": "Death", "date": "21 Oct 1892", "sort": [1892, 10, 21],
+            "place": "Tipperary, Ireland", "note": "Probable: 'her daughter Mary S. Coman', aged 32, on the headstone Kate McCarthy put up at Kilfinane; a Mary Coman, 31, died in Tipperary district in 1892 (index)"})
+        note("IMCCMARIA1857", "PROBABLE: the 'Mary S. Coman' named as Kate McCarthy's daughter on the family headstone in Kilfinane Old graveyard, who died on 21 October 1892 aged 32. William Coman married Mary McCarthy in Kilmallock district on 12 January 1887 (index), and a Mary Coman died in Tipperary district in 1892 aged 31 (index). Maria, baptised in 1857, is John and Kate's only known daughter of about that age. To prove it: the marriage register (it names her father) and the death register.")
+    for pid, txt in [("I262552336254", "Commemorated on the family headstone in Kilfinane Old graveyard, put up by his widow Kate: 'John McCarthy who departed this life on the 4th Sept 1887 aged 61 years' (Historic Graves LI-KLFN-0078)."),
+                     ("I262552053966", "Commemorated on his parents' headstone in Kilfinane Old graveyard: 'Thomas P. McCarthy who died on the 9th Oct 1913 ... his beloved wife Nora (nee Fitzgerald) died March 29 1945' (Historic Graves LI-KLFN-0078)."),
+                     ("I262552335782", "Commemorated with her husband Thomas P. McCarthy on the McCarthy headstone in Kilfinane Old graveyard: 'his beloved wife Nora (nee Fitzgerald) died March 29 1945'.")]:
+        if pid in P: note(pid, txt)
+    if "I262552053082" in P:
+        for e in P["I262552053082"]["events"]:
+            if e["type"] == "DEAT" and not e.get("note"):
+                e["note"] = "Civil death index: Robert Mc Carthy, 1 May 1967, aged 58, Cashel district (cide-554148)"
+    LOG.append("Kilfinane headstone read (Historic Graves LI-KLFN-0078): John McCarthy (d. 1887), his probable daughter Mary S. Coman (d. 1892), Thomas P. McCarthy (d. 1913) and Nora née Fitzgerald (d. 1945); Robert McCarthy's death indexed in Cashel district, 1 May 1967, aged 58.")
