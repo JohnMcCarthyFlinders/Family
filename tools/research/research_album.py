@@ -22,7 +22,7 @@ James ("Jimmy") Kennington, the eldest child of Percy Kennington and Olivia Carr
 """)
 
 KIDS = (f"The {ALB} shows Al, Bobby, Jimmy and Margaret going to Stoneyford School together, and Al, Bobby and Jimmy photographed together in 1945. "
-        "Percy and Olivia's children in the tree are now James (Jimmy), Margaret, William, Al and Bobby. Of these only Bobby is living (John McCarthy, 2026). Al's full name and dates are still to be added; check the Thomastown birth registrations 1936–1950 for Kennington.")
+        "Percy and Olivia's six children are now all in the tree: James (Jimmy), Margaret, William, Albert (Al), Bobby and Sara, with their families as given by John McCarthy in December 2026. Of the six only Bobby is living. Still missing: birth years for Albert, Bobby and Sara, and William's family, if he had one; check the Thomastown birth registrations 1936–1950 for Kennington.")
 chk("I262552053010", KIDS)
 chk("I262552053008", KIDS)
 chk("I262552053539", "A William Kennington is shown milking in the yard in the Kennington family album, but the album does not say which William.")

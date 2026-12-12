@@ -947,10 +947,52 @@ def apply(d):
         addp("IKENJANEBOBBY", "Jane", "", "F", [])
         d["people"]["IKENJANEBOBBY"]["living_hint"] = True
         addfam("FKENBOBBY", "IKENBOBBY", "IKENJANEBOBBY", None, None, None)
-        note("IKENJANEBOBBY", "Jane, wife of Bobby Kennington, was from Paulstown, Co. Kilkenny; maiden name not yet known (John McCarthy, 2026).")
+
         for k in ("IKENAL", "IKENBOBBY"):
             d["families"][fpo]["chil"].append(k); d["people"][k]["famc"].append(fpo)
         note("IKENAL", "Albert ('Al'), son of Percy Kennington and Olivia Carr, named 'Al' in the Kennington family album (Stoneyford School with Bobby, Jimmy and Margaret; and a 1945 snapshot). Recorded as deceased, as stated by his nephew John McCarthy, 2026; full name and dates still to be added.")
+    # ---- Percy and Olivia's descendants (stated by John McCarthy, 12 Dec 2026) ----
+    # Living people: names and family links only (no dates or places are stored here, as this file is public).
+    def living(pid, given, surname, sex):
+        addp(pid, given, surname, sex, [])
+        d["people"][pid]["living_hint"] = True
+    def kid(fid, pid):
+        if pid not in d["families"][fid]["chil"]:
+            d["families"][fid]["chil"].append(pid); d["people"][pid]["famc"].append(fid)
+    fpo2 = famof("I262552053010", "I262552053008")
+    if fpo2 and "IKENSARA" not in d["people"]:
+        addp("IKENSARA", "Sara", "Kennington", "F", [ev("RESI", "Residence", "", None, "Pembroke Dock, Pembrokeshire, Wales"),
+                                                     ev("DEAT", "Death", "2024", [2024, 0, 0])])
+        kid(fpo2, "IKENSARA")
+        note("IKENSARA", "Daughter of Percy Kennington and Olivia Carr. She lived at Pembroke Dock, Wales, with her husband Jimmy, and died in 2024 (John McCarthy, 2026). Married surname Breen, from the family album; to confirm.")
+        living("IBREENJIMMY", "Jimmy", "Breen", "M")
+        addfam("FBREEN", "IBREENJIMMY", "IKENSARA", None, None, None)
+        for pid, g in [("IBREENCAROLINE", "Caroline"), ("IBREENAIDEN", "Aiden"), ("IBREENJACKIE", "Jackie")]:
+            living(pid, g, "Breen", "M" if g == "Aiden" else "F"); kid("FBREEN", pid)
+        living("IKILGANNONMICHAEL", "Michael", "Kilgannon", "M")
+        addfam("FKILGANNON", "IKILGANNONMICHAEL", "IBREENJACKIE", None, None, None)
+    if "IKENAL" in d["people"] and "IBRISCOESHAYLEE" not in d["people"]:
+        living("IBRISCOESHAYLEE", "Shaylee", "Briscoe", "F")
+        addfam("FKENAL", "IKENAL", "IBRISCOESHAYLEE", None, None, None)
+        for pid, g, sx in [("IKENROSE", "Rose", "F"), ("IKENCLIVE", "Clive", "M")]:
+            living(pid, g, "Kennington", sx); kid("FKENAL", pid)
+    if "I262552053461" in d["people"] and "IKENMIRIAM" not in d["people"]:
+        living("IKENMIRIAM", "Miriam", "", "F")
+        addfam("FKENJIMMY", "I262552053461", "IKENMIRIAM", None, None, None)
+        for pid, g, sx in [("IKENNEIL", "Neil", "M"), ("IKENRUTH", "Ruth", "F"), ("IKENALAN", "Alan", "M")]:
+            living(pid, g, "Kennington", sx); kid("FKENJIMMY", pid)
+        note("I262552053461", "He lived at Dunmore, Kilkenny, with his wife Miriam and their children Neil, Ruth and Alan (John McCarthy, 2026).")
+    if "IKENBOBBY" in d["people"] and "IKENGEORGE" not in d["people"]:
+        fb = "FKENBOBBY"
+        for pid, g, sx in [("IKENGEORGE", "George", "M"), ("IKENROBERTB", "Robert", "M"), ("IKENOLIVIAB", "Olivia", "F"), ("IKENJOHNB", "John", "M")]:
+            living(pid, g, "Kennington", sx); kid(fb, pid)
+        for pid, g, sn, sx, sp, fid in [("IKENIRENE", "Irene", "", "F", "IKENGEORGE", "FKENGEORGE"),
+                                       ("ICOMERFORDGERRY", "Gerry", "Comerford", "M", "IKENOLIVIAB", "FCOMERFORD"),
+                                       ("IKENBRID", "Bríd", "", "F", "IKENJOHNB", "FKENJOHNB")]:
+            living(pid, g, sn, sx)
+            h, w = (sp, pid) if sx == "F" else (pid, sp)
+            addfam(fid, h, w, None, None, None)
+
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
         for e in pr["events"]:

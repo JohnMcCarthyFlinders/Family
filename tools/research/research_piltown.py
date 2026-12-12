@@ -123,7 +123,7 @@ Moses Kennington, the eldest son of James and Maggie Kennington, was born at Bal
 addk("I262552053010", """
 Richard Percival ("Percy") Kennington was born at Ballyglassoon, Fiddown, on 1 May 1912 and baptised on 16 June. He was a son of James and Maggie Kennington. Two of his brothers had died as babies.
 
-He married Olivia Carr of Raheenarran in 1935. They lived at Blackbog, near Kilmoganny, not far from Olivia's family, and had three children, James, Margaret and William. Olivia died in July 1970. Percy died on 8 October 1993, aged 81, and was buried at Piltown on 11 October.
+He married Olivia Carr of Raheenarran in 1935. They lived at Blackbog, near Kilmoganny, not far from Olivia's family, and had six children: James (Jimmy), Margaret, William, Albert (Al), Bobby and Sara. Olivia died in July 1970. Percy died on 8 October 1993, aged 81, and was buried at Piltown on 11 October.
 """, [], [], [REG, KCH])
 
 addk("I262553185319", """
@@ -264,7 +264,7 @@ William Warren Carr, the youngest son of William Warren Carr and Sarah Daniel, w
 """, [], [], [VD])
 
 addk("I262552053008", """
-Olivia Carr, the youngest child of William Warren Carr and Sarah Daniel, was born at Raheenarran on 26 June 1906. She appears as a four-year-old "scholar" in the family's 1911 return. She was with her mother when she died in 1931. In 1935 she married Richard Percival (Percy) Kennington of Ballyglassoon, Fiddown, and they lived at Blackbog, near Kilmoganny. They had three children, James, Margaret and William. Olivia died in July 1970 and was buried on 10 July, aged 62.
+Olivia Carr, the youngest child of William Warren Carr and Sarah Daniel, was born at Raheenarran on 26 June 1906. She appears as a four-year-old "scholar" in the family's 1911 return. She was with her mother when she died in 1931. In 1935 she married Richard Percival (Percy) Kennington of Ballyglassoon, Fiddown, and they lived at Blackbog, near Kilmoganny. They had six children: James (Jimmy), Margaret, William, Albert (Al), Bobby and Sara. Olivia died in July 1970 and was buried on 10 July, aged 62.
 """, [rec("1911 census return, Raheenarran (Form A, p.1)", "nai002626910")], [], [VD, REG])
 
 # ---- McCarthy family notes ----
