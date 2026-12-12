@@ -2183,5 +2183,422 @@
   "h": 339,
   "url": "https://www.ancestry.com.au/imageviewer/collections/61039/images/02429_03_0138",
   "via": "Kilfinane Catholic parish registers (National Library of Ireland microfilm 02429/03), image via Ancestry"
+ },
+ {
+  "id": "ev-oih-thomas-nora-mccarthy-1905",
+  "file": "media/evidence/oih-thomas-nora-mccarthy-1905.jpg",
+  "thumb": "media/evidence/thumb/oih-thomas-nora-mccarthy-1905.jpg",
+  "title": "Thomas and Nora McCarthy, about 1905",
+  "cat": "photo",
+  "date": "",
+  "place": "",
+  "desc": "Studio portrait of Thomas Patrick McCarthy, seated, and his wife Nora (Norah Fitzgerald), standing; captioned 'Thomas and Nora McCarthy, circa 1905' by the Kilfinane Coshlea Historical Society.",
+  "year": 1905,
+  "people": [
+   "I262552053966",
+   "I262552335782"
+  ],
+  "prim": [
+   "I262552053966",
+   "I262552335782"
+  ],
+  "w": 818,
+  "h": 1233,
+  "url": "https://www.ouririshheritage.org/content/archive/place/kilfinane-coshlea-historical-society/1911-census-project/mortlestown/mccarthy-occupants-house-no-2",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-thomas-p-mccarthy-bio-1",
+  "file": "media/evidence/oih-thomas-p-mccarthy-bio-1.jpg",
+  "thumb": "media/evidence/thumb/oih-thomas-p-mccarthy-bio-1.jpg",
+  "title": "Thomas P McCarthy: biography, part 1 (Kilfinane Coshlea Historical Society)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Biography of Thomas Patrick McCarthy (1867-1913): younger son of John McCarthy, general merchant, and Mary Katherine Dillon of Lower Main Street, Kilfinane; took over the shop and funeral business after his brother Patrick Joseph emigrated in 1888; Sycamore Lodge; marriage to Norah Fitzgerald, 5 Feb 1896; their children; gas plant and first telephone in Kilfinane; arson of 1911; death and probate.",
+  "year": 1913,
+  "people": [
+   "I262552053966",
+   "I262552335782",
+   "I262552336254",
+   "I262552335905",
+   "IMCCPATRICKJ",
+   "I262552326992",
+   "I262552337659",
+   "I262552335783",
+   "IBARRYDAVID",
+   "I262553183441"
+  ],
+  "prim": [],
+  "w": 1248,
+  "h": 703,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/thomas-mccarthy-mortalstownOne.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-thomas-p-mccarthy-bio-2",
+  "file": "media/evidence/oih-thomas-p-mccarthy-bio-2.jpg",
+  "thumb": "media/evidence/thumb/oih-thomas-p-mccarthy-bio-2.jpg",
+  "title": "Thomas P McCarthy: biography, part 2: the 1897 All-Ireland (Kilfinane Coshlea Historical Society)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Thomas P McCarthy as manager and treasurer of the Kilfinane hurling club that won Limerick's first All-Ireland title (1897; final played 20 Nov 1898 against Kilkenny); his speech at the presentation of medals, 26 Dec 1898, and the gold medal the captain Denis Grimes gave him.",
+  "year": 1898,
+  "people": [
+   "I262552053966"
+  ],
+  "prim": [],
+  "w": 1243,
+  "h": 676,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/thomas-mccarthy-mortalstownTwo.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-mccarthy-tp-1913-nora-1945",
+  "file": "media/evidence/oih-mccarthy-tp-1913-nora-1945.jpg",
+  "thumb": "media/evidence/thumb/oih-mccarthy-tp-1913-nora-1945.jpg",
+  "title": "Death notices: T. P. McCarthy (1913) and Mrs Nora MacCarthy (1945)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "1913: 'M'Carthy, October 9, 1913, after a brief illness, T. P. M'Carthy, at Sycamore Lodge, Kilfinane, aged 46 years', interment at Kilfinane from St Andrew's Church. 1945: funeral of Mrs Nora MacCarthy, widow of T. P. MacCarthy of Sycamore Lodge Stud; chief mourners Major J. M., Commdt. M. P., P. J. (solicitor) and R. G. MacCarthy (sons), Mrs D. Barry and Miss M. MacCarthy (daughters), Mr D. Barry, Sec. I.T.B. (son-in-law); died 29 March 1945; funeral from St Joseph's Church, Berkeley St, to Glasnevin.",
+  "year": 1945,
+  "people": [
+   "I262552053966",
+   "I262552335782",
+   "I262552326992",
+   "I262553183441",
+   "I262553183440",
+   "I262552053082",
+   "I262552335783",
+   "IBARRYDAVID",
+   "I262553183444"
+  ],
+  "prim": [],
+  "w": 1015,
+  "h": 719,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/thomas-nora-mccarthy-obits.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-kitty-barry-1963",
+  "file": "media/evidence/oih-kitty-barry-1963.jpg",
+  "thumb": "media/evidence/thumb/oih-kitty-barry-1963.jpg",
+  "title": "Death notice: Kathleen (Kitty) Barry, 6 March 1963",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Barry (Dublin and London), March 6, 1963, at her residence, 38 Stanhope Avenue, Finchley, London, Kathleen (Kitty), relict of David Barry, late of Mount Merrion, Co. Dublin; Mass at the Carmelite Church, Whitefriar St, and burial at Glasnevin.",
+  "year": 1963,
+  "people": [
+   "I262552335783",
+   "IBARRYDAVID"
+  ],
+  "prim": [],
+  "w": 947,
+  "h": 479,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/104-kmccarthy-1963.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-tom-mccarthy-1968",
+  "file": "media/evidence/oih-tom-mccarthy-1968.jpg",
+  "thumb": "media/evidence/thumb/oih-tom-mccarthy-1968.jpg",
+  "title": "'Death of Tom McCarthy: One of the Greatest', 22 June 1968",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Tribute on the unexpected death in America of Tom McCarthy of Kilfinane: All-Ireland medals 1934 and 1936, Munster medals 1933-36, five National Leagues 1934-38, four Railway Cups; reorganised the Limerick team in New York in 1951 and managed it to the 1962 New York championship; memorial Mass at Kilfinane, 29 June 1968.",
+  "year": 1968,
+  "people": [
+   "I262552337659"
+  ],
+  "prim": [],
+  "w": 1173,
+  "h": 784,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/102-thmccarthy-1968.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-pj-mccarthy-1930",
+  "file": "media/evidence/oih-pj-mccarthy-1930.jpg",
+  "thumb": "media/evidence/thumb/oih-pj-mccarthy-1930.jpg",
+  "title": "'New Solicitor Welcomed': P. J. McCarthy, 23 September 1930",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "At Bruff District Court the justice welcomed Mr P. J. McCarthy, solicitor, Kilfinane, recently qualified, on his first appearance.",
+  "year": 1930,
+  "people": [
+   "I262553183440"
+  ],
+  "prim": [],
+  "w": 1004,
+  "h": 517,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/pj-mccarthy-1930.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-pj-mccarthy-1938",
+  "file": "media/evidence/oih-pj-mccarthy-1938.jpg",
+  "thumb": "media/evidence/thumb/oih-pj-mccarthy-1938.jpg",
+  "title": "'Co. Limerick Solicitor's Post': P. J. McCarthy, 2 March 1938",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Mr P. J. McCarthy, solicitor, Kilfinane, appointed a legal assistant in the Central Office, Land Registry, Dublin; his practice taken over by Roger Fox and Co., Kilmallock.",
+  "year": 1938,
+  "people": [
+   "I262553183440"
+  ],
+  "prim": [],
+  "w": 1031,
+  "h": 488,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/42-pmccarthy-1938.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-pj-mccarthy-1997",
+  "file": "media/evidence/oih-pj-mccarthy-1997.jpg",
+  "thumb": "media/evidence/thumb/oih-pj-mccarthy-1997.jpg",
+  "title": "Death notice: Patrick J. McCarthy, 15 January 1997",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "McCarthy (Sycamore House, Ardpatrick, Kilmallock), January 15, 1997, at Glebe House Nursing Home, Fedamore, Patrick J., in his 90th year; sister Sr M. Brendan, Presentation Convent, Clane; removal from John McCarthy & Sons Funeral Home, Kilfinane, to St Patrick's Church, Ardpatrick; burial in Kilfinane Cemetery.",
+  "year": 1997,
+  "people": [
+   "I262553183440",
+   "I262552337662"
+  ],
+  "prim": [],
+  "w": 908,
+  "h": 630,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/42-pmccarthy-1997.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-robert-g-mccarthy-1967",
+  "file": "media/evidence/oih-robert-g-mccarthy-1967.jpg",
+  "thumb": "media/evidence/thumb/oih-robert-g-mccarthy-1967.jpg",
+  "title": "'Bank Manager's Fatal Collapse': Robert G. McCarthy, 3 May 1967",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Robert G. McCarthy (56 [sic]), manager at the Munster and Leinster Bank, Cashel, collapsed and died at the bank entrance on Monday night while saying goodnight to visiting bank officials from Dublin. A native of Kilfinane, he had served in Fethard, Enniscorthy, Cork and Tullamore before Cashel, and once played rugby with Dolphin. Death notice: Munster and Leinster Bank House, Cashel, beloved husband of Kit; funeral to Kilfinane.",
+  "year": 1967,
+  "people": [
+   "I262552053082",
+   "I262552053080"
+  ],
+  "prim": [],
+  "w": 976,
+  "h": 719,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/101-rbmccarthy-1967.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-norah-mccarthy-1930",
+  "file": "media/evidence/oih-norah-mccarthy-1930.jpg",
+  "thumb": "media/evidence/thumb/oih-norah-mccarthy-1930.jpg",
+  "title": "'Talented Girl Joins Nuns': Norah McCarthy, November 1930",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Miss Norah McCarthy, who matriculated this year, has entered the Presentation Order at Wicklow; second youngest daughter of the late Thomas and of Mrs McCarthy, Main Street.",
+  "year": 1930,
+  "people": [
+   "I262552337662",
+   "I262552335782"
+  ],
+  "prim": [],
+  "w": 997,
+  "h": 480,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/norah-mccarthy-1930.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-sr-brendan-2003",
+  "file": "media/evidence/oih-sr-brendan-2003.jpg",
+  "thumb": "media/evidence/thumb/oih-sr-brendan-2003.jpg",
+  "title": "Death notice: Sr Brendan (Nora) McCarthy, 3 October 2003",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "At the Presentation Convent, Kilcock, formerly of Presentation Convent, Clane; burial in Mainham Cemetery.",
+  "year": 2003,
+  "people": [
+   "I262552337662"
+  ],
+  "prim": [],
+  "w": 918,
+  "h": 484,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/110-nmccarthy-2003.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-jack-maccarthy-1920s",
+  "file": "media/evidence/oih-jack-maccarthy-1920s.jpg",
+  "thumb": "media/evidence/thumb/oih-jack-maccarthy-1920s.jpg",
+  "title": "John (Jack) MacCarthy in uniform, 1920s",
+  "cat": "photo",
+  "date": "",
+  "place": "",
+  "desc": "Studio portrait of John M. (Jack) MacCarthy, adjutant of the East Limerick Brigade in the War of Independence and later a Defence Forces officer.",
+  "year": 1925,
+  "people": [
+   "I262552326992"
+  ],
+  "prim": [
+   "I262552326992"
+  ],
+  "w": 1063,
+  "h": 784,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2020/12/jack-maccarthy-1920s-three.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-jack-maccarthy-wedding-1926",
+  "file": "media/evidence/oih-jack-maccarthy-wedding-1926.jpg",
+  "thumb": "media/evidence/thumb/oih-jack-maccarthy-wedding-1926.jpg",
+  "title": "Wedding of Jack MacCarthy and Ina Frost, 1926",
+  "cat": "photo",
+  "date": "",
+  "place": "",
+  "desc": "Wedding group, 1926: two officers in uniform, the bride, two bridesmaids and a priest. The others are not named.",
+  "year": 1926,
+  "people": [
+   "I262552326992",
+   "IFROSTINA"
+  ],
+  "prim": [],
+  "w": 1171,
+  "h": 784,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2020/12/jack-maccarthy-wedding-c26.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-col-jm-maccarthy-1976",
+  "file": "media/evidence/oih-col-jm-maccarthy-1976.jpg",
+  "thumb": "media/evidence/thumb/oih-col-jm-maccarthy-1976.jpg",
+  "title": "Obituary: Col. J. MacCarthy, 13 July 1976",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Colonel John M. MacCarthy (79), of Dunard, Cabra Road, Dublin, died in St Mary's Hospital; native of Kilfinane; in the War of Independence successively commandant of the Galtee Battalion, adjutant of the East Limerick Brigade, and divisional V.O.C. and adjutant of the 4th Southern Division; Defence Forces GHQ training and intelligence staff; associated with the Military History Bureau; author of 'Limerick's Fighting Story'. Survived by his wife Ina, his son and daughters, his brothers Col. Maurice MacCarthy and Patrick of Kilfinane, and his sister Sister Brendan. Buried at Glasnevin.",
+  "year": 1976,
+  "people": [
+   "I262552326992",
+   "IFROSTINA",
+   "I262553183441",
+   "I262553183440",
+   "I262552337662"
+  ],
+  "prim": [],
+  "w": 1088,
+  "h": 625,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2020/12/100-jkmccarthy-1976.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-mary-anne-fitzgerald-1922",
+  "file": "media/evidence/oih-mary-anne-fitzgerald-1922.jpg",
+  "thumb": "media/evidence/thumb/oih-mary-anne-fitzgerald-1922.jpg",
+  "title": "Mary Anne Fitzgerald: civil death register, Mortlestown, 22 February 1922",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "22 February 1922, Mortalstown: Mary Anne Fitzgerald, female, widow, 82 years, farmer; arteriosclerosis, influenza and pneumonia 6 days, certified; informant Maurice M. Fitzgerald, son, present at death, Mortalstown; registered 2 December 1922.",
+  "year": 1922,
+  "people": [
+   "IREARDONMARYANNE",
+   "IFITZMAURICEDR"
+  ],
+  "prim": [],
+  "w": 1314,
+  "h": 453,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/169-mranreardon-1922.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-dr-maurice-fitzgerald-1940a",
+  "file": "media/evidence/oih-dr-maurice-fitzgerald-1940a.jpg",
+  "thumb": "media/evidence/thumb/oih-dr-maurice-fitzgerald-1940a.jpg",
+  "title": "'Death of East Limerick Doctor': Dr Maurice Fitzgerald, 28 September 1940",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Dr Maurice Fitzgerald died at his residence, Ardpatrick, on Friday 20 September 1940. After the Knocklong Station rescue he attended Dan Breen, Sean Hogan, S. Robinson and Sean Treacy at David Clancy's in Cush; in 1920-21 he travelled at night during the curfew to the wounded and sick of the East Limerick Brigade. Buried at the Abbey; Colonel Liam Hayes, wounded at Dromkeen and long his patient, attended.",
+  "year": 1940,
+  "people": [
+   "IFITZMAURICEDR"
+  ],
+  "prim": [],
+  "w": 1224,
+  "h": 653,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/dr-mrcmfitzgerald-1940.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-dr-maurice-fitzgerald-1940b",
+  "file": "media/evidence/oih-dr-maurice-fitzgerald-1940b.jpg",
+  "thumb": "media/evidence/thumb/oih-dr-maurice-fitzgerald-1940b.jpg",
+  "title": "'\"Tan\" War Recalled': funeral of Dr M. Fitzgerald, 1940",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Funeral at The Abbey, Ballyorgan, of Dr M. Fitzgerald, Mortalstown, Kilfinane; doctor to the East Limerick Brigade; paid seventy visits to Col. Liam Hayes after Dromkeen; attended Mr D. Barry, Secretary of the Irish Tourist Association, Dan Breen, Sean Treacy and E. O'Brien; educated at Glasgow. Chief mourners Mrs M. Roche and Miss E. Fitzgerald (sisters), Mr M. Wallace and Miss M. Wallace (cousins).",
+  "year": 1940,
+  "people": [
+   "IFITZMAURICEDR",
+   "IFITZMARIATROCHE",
+   "IFITZELLENEILY",
+   "IBARRYDAVID"
+  ],
+  "prim": [],
+  "w": 982,
+  "h": 688,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/drmfitz40tw.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-eily-fitzgerald-1959",
+  "file": "media/evidence/oih-eily-fitzgerald-1959.jpg",
+  "thumb": "media/evidence/thumb/oih-eily-fitzgerald-1959.jpg",
+  "title": "Death notice: Eily Fitzgerald, 25 August 1959",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Fitzgerald (Kilfinane), August 25, 1959, at her residence, Mortalstown, Eily Fitzgerald, sister of the late Dr M. M. Fitzgerald; removal to Ardpatrick Church; funeral to Abbey.",
+  "year": 1959,
+  "people": [
+   "IFITZELLENEILY",
+   "IFITZMAURICEDR"
+  ],
+  "prim": [],
+  "w": 986,
+  "h": 493,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/eilyfitzgerald250859.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-oih-mary-t-roche-1966",
+  "file": "media/evidence/oih-mary-t-roche-1966.jpg",
+  "thumb": "media/evidence/thumb/oih-mary-t-roche-1966.jpg",
+  "title": "Death notice: Mary T. Roche (née Fitzgerald), 7 March 1966",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Roche (Mortlestown, Kilfinane), March 7, 1966, at her daughter's residence, Fairyfield, Kilmallock, Mary T. Roche (née Fitzgerald); survived by her husband, son and daughters; removal to Ardpatrick Church.",
+  "year": 1966,
+  "people": [
+   "IFITZMARIATROCHE"
+  ],
+  "prim": [],
+  "w": 969,
+  "h": 471,
+  "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/marytroche-1966.jpg",
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
  }
 ]

@@ -189,3 +189,9 @@ John's current target. Work is kept in `tools/research/research_gen5.py`: biogra
   - 56 Henry Carr sr: proven; 57 placeholder `IUNK_CARR_M`. 58 William Warren: proven; 59 placeholder `IUNK_WARREN_M`.
   - 60 John Daniel: proven; 61 placeholder `IUNK_DANIEL_M`. 62 Edward Boyle: proven; 63 placeholder `IUNK_BOYLE_M`.
 - Ancestry's Catholic parish register images (collection 61039) display in Claude in Chrome and can be zoomed and captured; search URL pattern: /search/collections/61039/?name=Given_Surname&name_x=1_1&event=_kilfinane-limerick-ireland_&eventx=1 (name_x=_1 = exact surname). FamilySearch search shows nothing unless John is signed in.
+
+## 12 Dec 2026: Kilfinane Coshlea Historical Society, Mortlestown 1911 (ouririshheritage.org)
+- John asked for the society's pages to be used (no copyright issue). Houses 2 (Thomas Patrick McCarthy) and 3 (William Fitzgerald) added: 21 images as `ev-oih-*` captures/photos (taken with Chrome screenshots, since the workspace can't reach the site), facts in `ourirish_12dec2026()` (corrections.py) and biographies in `tools/research/research_mortlestown.py` (runs after research_gen5.py).
+- New people: Patrick Joseph McCarthy (Thomas's elder brother, emigrated 1888; probable), Ina Frost, David Barry, Mary Anne Reardon, Dr Maurice M. Fitzgerald (1881-1940), Mary Teresa (Maria) Roche, Ellen (Eily) and Margaret M. Fitzgerald.
+- Houses 7 and 8 are other McCarthys (Daniel; Jeremiah and John 'of The Boreen'), no known link: noted on Thomas Patrick's page, not added.
+- Leads: the 'Catherine M[?]' informant at Robert's 1909 birth may be a Frost (Jack married Ina Frost, 1926). Kate Dillon is 'Mary Katherine Dillon' in the society's account. NOT YET ON ANCESTRY: all of the above.

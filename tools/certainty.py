@@ -35,6 +35,11 @@ OVERRIDES = {
     "IDILLONELLEN1834>*": ("proven", "Kilfinane Catholic baptism, 18 Sep 1834 (register image read): Ellena, daughter of John Dillon and Ellen Quaid."),
     "IDILLONPATRICK1840>*": ("proven", "Kilfinane Catholic baptism, 20 Apr 1840 (register image read): Patritius, son of John Dillon and Elena Quaid."),
     "IDILLONJOHN1837>*": ("probable", "Kilfinane Catholic baptism, Nov 1837 (Ancestry index): Joannes, son of John and Ellen Dillon; image not yet read."),
+    "IMCCPATRICKJ>*": ("probable", "The Kilfinane Coshlea Historical Society's biography of Thomas Patrick McCarthy names 'his elder brother Patrick Joseph', who emigrated in 1888; his baptism is not yet found."),
+    "IFITZMAURICEDR>*": ("proven", "1911 census, Mortlestown house no. 3: Morris, son, in the household of William and Mary Anne Fitzgerald; his mother's 1922 death register names him as her son."),
+    "IFITZMARIATROCHE>*": ("proven", "1911 census, Mortlestown house no. 3: Maria, daughter, in the household of William and Mary Anne Fitzgerald."),
+    "IFITZELLENEILY>*": ("proven", "1911 census, Mortlestown house no. 3: Ellen, daughter, in the household of William and Mary Anne Fitzgerald; her death notice calls her a sister of Dr M. M. Fitzgerald."),
+    "IFITZMARGARETM>*": ("proven", "1911 census, Mortlestown house no. 3: Margaret M., daughter, in the household of William and Mary Anne Fitzgerald."),
     "IONEILLKATE>IMCCARTHYMARY_ON": ("probable", "The index of Kate's 1868 Youghal marriage (Ancestry record 9271952) names her parents as Edmond O'Neil and Mary McCarthy; the register image hasn't been checked."),
 }
 

@@ -1040,6 +1040,7 @@ def apply(d):
     registers_12dec2026(d)
     graves_12dec2026(d)
     gen5_12dec2026(d)
+    ourirish_12dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1186,3 +1187,85 @@ def gen5_12dec2026(d):
         note("IDILLONJOHN1834", "Added as the probable father of Kate Dillon (Mrs John McCarthy) from the Kilfinane Catholic baptisms of 1834-1840. A John Dillon witnessed the marriage of William Riordan and Maria Dillon at Kilfinane on 11 November 1854: possibly this John, or his son, and Maria possibly an elder daughter.")
         note("IQUAIDELLEN", "Added as the probable mother of Kate Dillon. Her surname is clear in the 1834 and 1840 baptisms ('Quaid', written above a struck-out word in 1834) and partly blotted in 1836.")
     LOG.append("3x great-grandparents (12 Dec 2026): placeholders added for five unknown mothers; Kate Dillon's probable parents John Dillon and Ellen Quaid of Kilfinane added with her siblings Ellen (1834), John (1837) and Patrick (1840).")
+
+
+def ourirish_12dec2026(d):
+    """Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), Mortlestown houses 2 and 3,
+    with the notices and photographs on those pages (added at John McCarthy's request, 12 Dec 2026). Runs once."""
+    P, F = d["people"], d["families"]
+    if "IREARDONMARYANNE" in P: return
+    def e(t, label, date, sort, place=None, note_=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if note_: x["note"] = note_
+        return x
+    def person(pid, given, surname, sex, events, aka=None):
+        P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": [], "fams": [], "events": events, "media": [], "cites": []}
+        if aka: P[pid]["aka"] = aka
+    def fam(fid, h, w, kids=(), events=()):
+        F[fid] = {"id": fid, "husb": h, "wife": w, "chil": list(kids), "events": list(events)}
+        for x in (h, w):
+            if x: P[x]["fams"].append(fid)
+        for k in kids: P[k]["famc"].append(fid)
+    def add(pid, *evs):
+        if pid in P: P[pid]["events"].extend(evs)
+    SRC = "Kilfinane Coshlea Historical Society, 1911 Census Project, ouririshheritage.org"
+    GLAS = "Glasnevin Cemetery, Dublin, Ireland"
+    # ---- McCarthys, house 2 ----
+    add("I262552336254", e("OCCU", "General merchant", "", None, "Lower Main Street, Kilfinane, Limerick, Ireland", SRC))
+    if "I262552335905" in P:
+        aka = P["I262552335905"].setdefault("aka", [])
+        if "Mary Katherine Dillon" not in aka: aka.append("Mary Katherine Dillon")
+    fam7 = next((f for f in P.get("I262552336254", {}).get("fams", []) if F[f].get("wife") == "I262552335905"), None)
+    if fam7:
+        person("IMCCPATRICKJ", "Patrick Joseph", "McCarthy", "M", [e("EMIG", "Emigration", "1888", [1888, 0, 0], "United States", "Elder brother of Thomas Patrick; emigrated to the US the year after their father died (" + SRC + ")")])
+        F[fam7]["chil"].append("IMCCPATRICKJ"); P["IMCCPATRICKJ"]["famc"].append(fam7)
+        note("IMCCPATRICKJ", "Added from the Kilfinane Coshlea Historical Society's biography of his brother Thomas Patrick: 'his elder brother Patrick Joseph' emigrated to the US in 1888, leaving Thomas to run the shop and funeral business. His baptism (Kilfinane, about 1858-1866) is not yet found.")
+    TP = "I262552053966"
+    if TP in P:
+        add(TP, e("OCCU", "Merchant, undertaker and horse breeder", "", None, "Kilfinane, Limerick, Ireland", "Grocery and bar, bakery, oil and paint store, flour and meal, coffin-making and funerals; stallions and brood mares at Sycamore Lodge (" + SRC + ")"),
+                e("RESI", "Residence", "1911", [1911, 0, 0], "Sycamore Lodge, Mortlestown, Ardpatrick, Limerick, Ireland", "Mortlestown house no. 2 in the 1911 census"),
+                e("BURI", "Burial", "11 Oct 1913", [1913, 10, 11], "Kilfinane, Limerick, Ireland", "Kilfinane Old Cemetery, from St Andrew's Church (death notice)"),
+                e("PROB", "Probate", "Feb 1914", [1914, 2, 0], None, "Effects £2,960, granted to his widow Norah"))
+        for f in P[TP]["fams"]:
+            for x in F[f]["events"]:
+                if x["type"] == "MARR": x.update({"date": "5 Feb 1896", "sort": [1896, 2, 5]})
+        note(TP, "From the Kilfinane Coshlea Historical Society (1911 Census Project, Mortlestown house no. 2): married Norah Fitzgerald on 5 February 1896; manager and treasurer of the Kilfinane hurling club that won Limerick's first All-Ireland title (1897); buried in Kilfinane Old Cemetery; his effects (£2,960) went to his widow in February 1914.")
+    add("I262552335782", e("BURI", "Burial", "31 Mar 1945", [1945, 3, 31], GLAS, "Removed from St Joseph's Church, Berkeley Street; funeral private (death notice)"))
+    if "I262552335783" in P:
+        person("IBARRYDAVID", "David", "Barry", "M", [e("OCCU", "Secretary, Irish Tourist Association", "1945", [1945, 0, 0], None, "Chief executive of the Irish Tourist Association, later Bord Fáilte")])
+        fam("FBARRY", "IBARRYDAVID", "I262552335783")
+        add("I262552335783", e("DEAT", "Death", "6 Mar 1963", [1963, 3, 6], "38 Stanhope Avenue, Finchley, London, England", "At her residence; 'Kathleen (Kitty), relict of David Barry, late of Mount Merrion, Co. Dublin' (death notice)"),
+            e("BURI", "Burial", "Mar 1963", [1963, 3, 0], GLAS, "Mass at the Carmelite Church, Whitefriar Street"))
+        note("I262552335783", "Married David Barry, secretary and later chief executive of the Irish Tourist Association (later Bord Fáilte). Died at Finchley, London, on 6 March 1963, aged 64, and was buried at Glasnevin (Kilfinane Coshlea Historical Society, Mortlestown house no. 2).")
+    if "I262552326992" in P:
+        person("IFROSTINA", "Ina", "Frost", "F", [])
+        fam("FMACCARTHYJM", "I262552326992", "IFROSTINA", events=[e("MARR", "Marriage", "Sep 1926", [1926, 9, 0], "Limerick, Ireland")])
+        P["I262552326992"]["events"] = [x for x in P["I262552326992"]["events"] if x["type"] != "MARR"]
+        add("I262552326992", e("OCCU", "Army officer (Colonel)", "", None, None, "Commandant, Galtee Battalion; adjutant, East Limerick Brigade; divisional V.O.C. and adjutant, 4th Southern Division (War of Independence); later GHQ training and intelligence staff, Defence Forces"),
+            e("DEAT", "Death", "12 Jul 1976", [1976, 7, 12], "St Mary's Hospital, Dublin, Ireland", "Aged 79; of Dunard, 223 Cabra Road, Dublin (obituary)"),
+            e("BURI", "Burial", "14 Jul 1976", [1976, 7, 14], GLAS, "From the Church of the Most Precious Blood, Cabra West"))
+    add("I262553183440", e("OCCU", "Solicitor", "1930", [1930, 0, 0], "Kilfinane, Limerick, Ireland", "Qualified 1930; legal assistant, Central Office, Land Registry, Dublin, from 1938; later state solicitor"),
+        e("BURI", "Burial", "18 Jan 1997", [1997, 1, 18], "Kilfinane, Limerick, Ireland", "Kilfinane Cemetery, after Mass at St Patrick's, Ardpatrick; removal from John McCarthy & Sons Funeral Home, Kilfinane; of Sycamore House, Ardpatrick"))
+    add("I262552053082", e("BURI", "Burial", "3 May 1967", [1967, 5, 3], "Kilfinane, Limerick, Ireland", "After Requiem Mass at St John the Baptist, Cashel (death notice)"))
+    if "I262552337662" in P:
+        aka = P["I262552337662"].setdefault("aka", [])
+        if "Sister Brendan" not in aka: aka.append("Sister Brendan")
+        add("I262552337662", e("OCCU", "Presentation Sister (Sr Brendan)", "Nov 1930", [1930, 11, 0], "Wicklow, Ireland", "Entered the Presentation Order at Wicklow in 1930, after matriculating"),
+            e("BURI", "Burial", "5 Oct 2003", [2003, 10, 5], "Mainham Cemetery, Clane, Kildare, Ireland", "Died at the Presentation Convent, Kilcock (formerly Clane)"))
+    add("I262552337659", e("OCCU", "Hurler", "", None, None, "Limerick: All-Ireland medals 1934 and 1936; Munster 1933-36; five National Leagues 1934-38; four Railway Cups. In New York he reorganised the Limerick team in 1951 and managed it to the 1962 New York championship"))
+    # ---- Fitzgeralds, house 3 ----
+    W = "I262553312187"
+    if W in P:
+        M = "Mortlestown, Ardpatrick, Limerick, Ireland"
+        person("IREARDONMARYANNE", "Mary Anne", "Reardon", "F", [e("DEAT", "Death", "22 Feb 1922", [1922, 2, 22], M, "Register: Mary Anne Fitzgerald, widow, 82, farmer; arteriosclerosis, influenza and pneumonia 6 days; informant Maurice M. Fitzgerald, son, present at death; registered 2 Dec 1922")])
+        person("IFITZMARIATROCHE", "Mary Teresa (Maria)", "Fitzgerald", "F", [e("BIRT", "Birth", "abt 1880", [1880, 0, 0], M, "29 in 1911; 86 at death"), e("DEAT", "Death", "7 Mar 1966", [1966, 3, 7], "Fairyfield, Kilmallock, Limerick, Ireland", "Mary T. Roche (née Fitzgerald), of Mortlestown, at her daughter's residence (death notice)")], ["Mary T. Roche"])
+        person("IFITZMAURICEDR", "Maurice M.", "Fitzgerald", "M", [e("BIRT", "Birth", "23 Nov 1881", [1881, 11, 23], M), e("OCCU", "Doctor", "", None, "Ardpatrick, Limerick, Ireland", "Educated in Glasgow; doctor to the East Limerick Brigade, 1920-21"),
+            e("DEAT", "Death", "20 Sep 1940", [1940, 9, 20], "Ardpatrick, Limerick, Ireland", "At his residence"), e("BURI", "Burial", "22 Sep 1940", [1940, 9, 22], "The Abbey, Ballyorgan, Limerick, Ireland")], ["Dr Maurice Fitzgerald"])
+        person("IFITZELLENEILY", "Ellen (Eily)", "Fitzgerald", "F", [e("BIRT", "Birth", "abt 1880", [1880, 0, 0], M, "27 in 1911; 79 at death"), e("DEAT", "Death", "25 Aug 1959", [1959, 8, 25], M, "At her residence, Mortlestown (death notice)"), e("BURI", "Burial", "27 Aug 1959", [1959, 8, 27], "The Abbey, Ballyorgan, Limerick, Ireland")])
+        person("IFITZMARGARETM", "Margaret M.", "Fitzgerald", "F", [e("BIRT", "Birth", "abt 1885", [1885, 0, 0], M, "26 in the 1911 census")])
+        fam("FFITZWILLIAM", W, "IREARDONMARYANNE", ["IFITZMARIATROCHE", "IFITZMAURICEDR", "IFITZELLENEILY", "IFITZMARGARETM"])
+        add(W, e("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], M, "Head of Mortlestown house no. 3, aged 60, with his wife Mary Anne, children Maurice, Maria, Ellen and Margaret M., and a nephew, William Fitzgerald, 26"))
+        note(W, "His family at Mortlestown house no. 3 in 1911 (Kilfinane Coshlea Historical Society, 1911 Census Project): wife Mary Anne (Reardon), sons and daughters Maurice (Dr Maurice Fitzgerald, 1881-1940), Maria (Mary T. Roche), Ellen (Eily) and Margaret M., and a nephew William Fitzgerald, 26, whose parents are not known.")
+        note("IREARDONMARYANNE", "Wife of William Fitzgerald of Mortlestown; her maiden name Reardon is from the Kilfinane Coshlea Historical Society's page. Her age at death (82) does not fit her age in 1911 (60); one of the two is wrong.")
+    LOG.append("Kilfinane Coshlea Historical Society, Mortlestown 1911 (12 Dec 2026): Thomas Patrick McCarthy's family details, burials and spouses (Ina Frost, David Barry); his elder brother Patrick Joseph; William Fitzgerald's wife Mary Anne Reardon and children, including Dr Maurice Fitzgerald (1881-1940).")
