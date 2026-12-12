@@ -26,9 +26,11 @@ OVERRIDES = {
     "I262553312930>IAHERNMICHSR": ("proven", "Both of Michael's marriages at Youghal (1868 and 1893) name his father as Michael Ahern; the 1868 register calls him a farmer."),
     "I262552053010>*": ("proven", "Known first-hand to the family. Civil birth register, Piltown, 1 May 1912: Richard Percy, son of James Kennington, farmer, the Avenue, and Margaret Kennington formerly Kennington."),
     "I262552053080>*": ("proven", "Known first-hand to the family. Civil birth register, Youghal, 11 July 1911: Catherine Mary, daughter of Patrick Kickham, book-keeper, Market Quay, and Bridget Kickham formerly Ahern."),
-    "I262552053082>I262552335782": ("proven", "1911 census, Mortlestown: Robert, 2, son, in the household of Thomas Patrick and Norah McCarthy; civil birth, 13 Feb 1909, Kilmallock district, mother's birth surname Fitzgerald (cibi-923243)."),
-    "I262552053082>I262552053966": ("probable", "1911 census, Mortlestown: Robert, 2, son, in Thomas Patrick McCarthy's household. His 1909 birth index gives his mother as a Fitzgerald, and the Kilfinane headstone confirms Thomas P. McCarthy's wife was Nora née Fitzgerald. But Robert's 1941 marriage register names his father as 'John McCarthy, banker' (John was his grandfather's name). Probably a slip; his birth register entry would settle it."),
-    "IMCCMARIA1857>*": ("probable", "Kilfinane Catholic baptism, 23 Mar 1857 (FamilySearch index): Maria, daughter of John McCarthy and Catherine Dillon. Probably also the 'daughter Mary S. Coman' (d. 1892) on Kate McCarthy's headstone at Kilfinane."),
+    "I262552053082>I262552335782": ("proven", "Civil birth register, Kilfinane, 13 Feb 1909: mother Nora McCarthy formerly Fitzgerald; and the 1911 census (son)."),
+    "I262552053082>I262552053966": ("proven", "Civil birth register, Kilfinane, 13 Feb 1909: Robert Gerald, son of Thomas McCarthy, merchant, and Nora McCarthy formerly Fitzgerald; and the 1911 census (son). His 1941 marriage register's 'John McCarthy, banker' was a slip."),
+    "IMCCMARIA1857>*": ("probable", "Kilfinane Catholic baptism, 23 Mar 1857 (FamilySearch index): Maria, daughter of John McCarthy and Catherine Dillon."),
+    "IMCCMARYTERESA1861>I262552336254": ("proven", "Her marriage register (Kilfinane, 12 Jan 1887) names her father as John McCarthy, merchant, of Kilfinane, and his widow's headstone at Kilfinane names her as 'her daughter'."),
+    "IMCCMARYTERESA1861>I262552335905": ("proven", "Kate McCarthy's headstone at Kilfinane, put up for her husband John, names her as 'her daughter Mary S. Coman'; her marriage register names her father John McCarthy, merchant, Kilfinane."),
     "IONEILLKATE>IMCCARTHYMARY_ON": ("probable", "The index of Kate's 1868 Youghal marriage (Ancestry record 9271952) names her parents as Edmond O'Neil and Mary McCarthy; the register image hasn't been checked."),
 }
 

@@ -1093,19 +1093,44 @@ def registers_12dec2026(d):
 
 
 def graves_12dec2026(d):
-    """Kilfinane headstone (Historic Graves LI-KLFN-0078) and Robert McCarthy's 1967 death index, 12 Dec 2026. Runs once."""
-    P = d["people"]
-    if "IMCCMARIA1857" in P and "Mary S. Coman" not in P["IMCCMARIA1857"].get("aka", []):
-        P["IMCCMARIA1857"].setdefault("aka", []).append("Mary S. Coman")
-        P["IMCCMARIA1857"]["events"].append({"type": "DEAT", "label": "Death", "date": "21 Oct 1892", "sort": [1892, 10, 21],
-            "place": "Tipperary, Ireland", "note": "Probable: 'her daughter Mary S. Coman', aged 32, on the headstone Kate McCarthy put up at Kilfinane; a Mary Coman, 31, died in Tipperary district in 1892 (index)"})
-        note("IMCCMARIA1857", "PROBABLE: the 'Mary S. Coman' named as Kate McCarthy's daughter on the family headstone in Kilfinane Old graveyard, who died on 21 October 1892 aged 32. William Coman married Mary McCarthy in Kilmallock district on 12 January 1887 (index), and a Mary Coman died in Tipperary district in 1892 aged 31 (index). Maria, baptised in 1857, is John and Kate's only known daughter of about that age. To prove it: the marriage register (it names her father) and the death register.")
-    for pid, txt in [("I262552336254", "Commemorated on the family headstone in Kilfinane Old graveyard, put up by his widow Kate: 'John McCarthy who departed this life on the 4th Sept 1887 aged 61 years' (Historic Graves LI-KLFN-0078)."),
+    """Kilfinane headstone (Historic Graves LI-KLFN-0078) and civil registers read from John McCarthy's images,
+    12 Dec 2026: Robert G. McCarthy's birth (1909) and death (1967); Mary Teresa McCarthy's marriage to William
+    Coman (1887) and her death (1892). Runs once."""
+    P, F = d["people"], d["families"]
+    if "IMCCMARYTERESA1861" in P: return
+    def e(t, label, date, sort, place=None, note_=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if note_: x["note"] = note_
+        return x
+    fam = next((f for f in P.get("I262552336254", {}).get("fams", []) if F[f].get("wife") == "I262552335905"), None)
+    if fam:
+        P["IMCCMARYTERESA1861"] = {"id": "IMCCMARYTERESA1861", "given": "Mary Teresa", "surname": "McCarthy", "sex": "F",
+            "famc": [fam], "fams": [], "media": [], "cites": [], "aka": ["Mary Teresa Coman", "Mary S. Coman (headstone)"],
+            "events": [e("BIRT", "Birth", "abt 1861", [1861, 0, 0], "Kilfinane, Limerick, Ireland", "From her ages: 24 at marriage (Jan 1887), 31 at death (Oct 1892)"),
+                       e("DEAT", "Death", "1 Oct 1892", [1892, 10, 1], "Main Street, Tipperary, Tipperary, Ireland",
+                         "Register 1892 (Tipperary district): Mary Teresa Coman, married, 31, wife of William Coman, hardware merchant; Bright's disease 3 years, uraemic coma 10 hours, certified; informant William Coman, widower, present at death, Main Street; registered 4 Nov 1892. The family headstone gives 21 Oct 1892, aged 32")]}
+        F[fam]["chil"].append("IMCCMARYTERESA1861")
+        P["ICOMANWILLIAM1862"] = {"id": "ICOMANWILLIAM1862", "given": "William", "surname": "Coman", "sex": "M", "famc": [], "fams": [],
+            "media": [], "cites": [], "events": [e("BIRT", "Birth", "abt 1862", [1862, 0, 0]),
+                e("OCCU", "Hardware merchant", "1 Oct 1892", [1892, 10, 1], "Main Street, Tipperary, Tipperary, Ireland")]}
+        F["FCOMAN1887"] = {"id": "FCOMAN1887", "husb": "ICOMANWILLIAM1862", "wife": "IMCCMARYTERESA1861", "chil": [],
+            "events": [e("MARR", "Marriage", "12 Jan 1887", [1887, 1, 12], "Kilfinane, Limerick, Ireland",
+                "Register 1887 (Kilfinane district, Kilmallock union), Roman Catholic chapel of Kilfinane, no. 66: William Coman, 25, bachelor, merchant, of Tipperary, father Patrick Coman, merchant; Mary T. McCarthy, 24, spinster, of Kilfinane, father John McCarthy, merchant. Witnesses Patrick Coman and Mary McCarthy; priest Edmond Burke C.C.; registered 19 Jan 1887")]}
+        P["ICOMANWILLIAM1862"]["fams"].append("FCOMAN1887"); P["IMCCMARYTERESA1861"]["fams"].append("FCOMAN1887")
+        note("IMCCMARYTERESA1861", "Daughter of John McCarthy, merchant of Kilfinane, and his wife Kate: her marriage register names her father, and her mother's headstone at Kilfinane calls her 'her daughter Mary S. Coman' (the carver's or the recorder's 'S' for 'T'). Married William Coman, merchant of Tipperary, in Kilfinane chapel on 12 January 1887, and died at Main Street, Tipperary, on 1 October 1892, aged 31 (the stone says 21 October, aged 32). Not the same as her sister Maria, baptised in 1857.")
+        note("ICOMANWILLIAM1862", "William Coman, merchant of Tipperary, son of Patrick Coman, merchant, married Mary Teresa McCarthy at Kilfinane on 12 January 1887. In 1892 he was a hardware merchant on Main Street, Tipperary, where she died. Only his marriage to her is traced here.")
+    for pid, txt in [("I262552336254", "Commemorated on the family headstone in Kilfinane Old graveyard, put up by his widow Kate: 'John McCarthy who departed this life on the 4th Sept 1887 aged 61 years' (Historic Graves LI-KLFN-0078). The same stone names their daughter Mary Teresa Coman, their son Thomas P. and his wife Nora."),
                      ("I262552053966", "Commemorated on his parents' headstone in Kilfinane Old graveyard: 'Thomas P. McCarthy who died on the 9th Oct 1913 ... his beloved wife Nora (nee Fitzgerald) died March 29 1945' (Historic Graves LI-KLFN-0078)."),
                      ("I262552335782", "Commemorated with her husband Thomas P. McCarthy on the McCarthy headstone in Kilfinane Old graveyard: 'his beloved wife Nora (nee Fitzgerald) died March 29 1945'.")]:
         if pid in P: note(pid, txt)
     if "I262552053082" in P:
-        for e in P["I262552053082"]["events"]:
-            if e["type"] == "DEAT" and not e.get("note"):
-                e["note"] = "Civil death index: Robert Mc Carthy, 1 May 1967, aged 58, Cashel district (cide-554148)"
-    LOG.append("Kilfinane headstone read (Historic Graves LI-KLFN-0078): John McCarthy (d. 1887), his probable daughter Mary S. Coman (d. 1892), Thomas P. McCarthy (d. 1913) and Nora née Fitzgerald (d. 1945); Robert McCarthy's death indexed in Cashel district, 1 May 1967, aged 58.")
+        for x in P["I262552053082"]["events"]:
+            if x["type"] == "BIRT":
+                x["note"] = "Register 1909 (Kilmallock district), no. 162: Robert Gerald, born 13 Feb 1909 at Kilfinane, son of Thomas McCarthy, merchant, Kilfinane, and Nora McCarthy formerly Fitzgerald; informant Catherine M[?] (Frost?), present at birth, Kilfinane; registered 24 Feb 1909"
+            if x["type"] == "DEAT":
+                x["place"] = "66 Main Street, Cashel, Tipperary, Ireland"
+                x["note"] = "Register 1967 (Cashel district), no. 394: Robert Gerard McCarthy, married, 58, bank manager, died 1 May 1967 at 66 Main Street, Cashel; coronary thrombosis, arteriosclerosis, certified; informant Catherine McCarthy, widow, 66 Main Street, Cashel; registered 10 May 1967"
+        P["I262552053082"]["events"].append(e("OCCU", "Bank manager", "1 May 1967", [1967, 5, 1], "66 Main Street, Cashel, Tipperary, Ireland"))
+        note("I262552053082", "His civil birth register (Kilfinane, 13 February 1909) names his parents as Thomas McCarthy, merchant, and Nora McCarthy formerly Fitzgerald. So 'John McCarthy, banker' in his 1941 marriage register was a slip: John was his grandfather. He died at 66 Main Street, Cashel (not Clonmel, as the tree had), on 1 May 1967, a bank manager.")
+    LOG.append("Kilfinane headstone and civil registers (12 Dec 2026): Robert G. McCarthy's birth register names Thomas McCarthy and Nora Fitzgerald (the 1941 'John McCarthy, banker' was a slip); he died at 66 Main Street, Cashel, a bank manager. New: Mary Teresa McCarthy (about 1861-1892), daughter of John and Kate, who married William Coman of Tipperary in 1887.")

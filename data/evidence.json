@@ -1985,12 +1985,12 @@
   "cat": "record",
   "date": "",
   "place": "",
-  "desc": "'Erected by Mrs Kate McCarthy Kilfinane in loving remembrance of her beloved husband John McCarthy who departed this life on the 4th Sept 1887 aged 61 years. Also her daughter Mary S. Coman who departed this life on the 21st Oct 1892 aged 32 years. On whose souls may Jesus have mercy. And Thomas P. McCarthy who died on the 9th Oct 1913. On his soul sweet Jesus have mercy. His beloved wife Nora (nee Fitzgerald) died March 29 1945. RIP.' Photograph by Historic Graves (recorded 16 May 2012); left, the stone; right, the inscription.",
+  "desc": "'Erected by Mrs Kate McCarthy Kilfinane in loving remembrance of her beloved husband John McCarthy who departed this life on the 4th Sept 1887 aged 61 years. Also her daughter Mary S. Coman who departed this life on the 21st Oct 1892 aged 32 years. On whose souls may Jesus have mercy. And Thomas P. McCarthy who died on the 9th Oct 1913. On his soul sweet Jesus have mercy. His beloved wife Nora (nee Fitzgerald) died March 29 1945. RIP.' 'Mary S. Coman' is Mary Teresa (registers: Mary T. at marriage, Mary Teresa at death, 1 Oct 1892, aged 31). Photograph by Historic Graves (recorded 16 May 2012); left, the stone; right, the inscription.",
   "year": 1887,
   "people": [
    "I262552336254",
    "I262552335905",
-   "IMCCMARIA1857",
+   "IMCCMARYTERESA1861",
    "I262552053966",
    "I262552335782"
   ],
@@ -2001,22 +2001,85 @@
   "h": 784
  },
  {
-  "id": "ev-mccarthy-robert-1967-death",
-  "file": "media/evidence/mccarthy-robert-1967-death.jpg",
-  "thumb": "media/evidence/thumb/mccarthy-robert-1967-death.jpg",
-  "title": "Robert McCarthy: civil death index, 1 May 1967, Cashel district, aged 58",
+  "id": "ev-mccarthy-robert-1909-birth",
+  "file": "media/evidence/mccarthy-robert-1909-birth.jpg",
+  "thumb": "media/evidence/thumb/mccarthy-robert-1909-birth.jpg",
+  "title": "Robert Gerald McCarthy: civil birth register, Kilfinane, 13 February 1909",
   "cat": "record",
   "date": "",
   "place": "",
-  "desc": "Robert Mc Carthy, died 1 May 1967, aged 58 (so born 1908-09), registered in Cashel superintendent registrar's district. The register entry (image not yet read) gives the place and cause of death and the informant.",
-  "year": 1967,
+  "desc": "Kilmallock district, no. 162. Born thirteenth February 1909 at Kilfinane: Robert Gerald, male. Father Thomas McCarthy, Kilfinane, merchant. Mother Nora McCarthy, formerly Fitzgerald. Informant Catherine M[?] (Frost?), present at birth, Kilfinane. Registered twenty-fourth February 1909. This settles his father: the 1941 marriage register's 'John McCarthy, banker' was a slip.",
+  "year": 1909,
   "people": [
-   "I262552053082"
+   "I262552053082",
+   "I262552053966",
+   "I262552335782"
   ],
   "prim": [],
+  "w": 2200,
+  "h": 346,
+  "url": "https://www.irishgenealogy.ie/view?record_id=cibi-923243",
+  "via": "General Register Office civil registers, irishgenealogy.ie (image supplied by John McCarthy)"
+ },
+ {
+  "id": "ev-mccarthy-robert-1967-death-register",
+  "file": "media/evidence/mccarthy-robert-1967-death-register.jpg",
+  "thumb": "media/evidence/thumb/mccarthy-robert-1967-death-register.jpg",
+  "title": "Robert Gerard McCarthy: civil death register, Cashel, 1 May 1967",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Cashel district, no. 394. Died first May 1967 at 66 Main Street, Cashel U.D.: Robert Gerard McCarthy, male, married, 58 years, bank manager. Cause: coronary thrombosis, arteriosclerosis, certified. Informant Catherine McCarthy, widow, 66 Main Street, Cashel. Registered tenth May 1967.",
+  "year": 1967,
+  "people": [
+   "I262552053082",
+   "I262552053080"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 325,
   "url": "https://www.irishgenealogy.ie/view?record_id=cide-554148",
-  "via": "General Register Office civil registers, irishgenealogy.ie index",
-  "w": 980,
-  "h": 320
+  "via": "General Register Office civil registers, irishgenealogy.ie (image supplied by John McCarthy)"
+ },
+ {
+  "id": "ev-coman-mccarthy-1887-marriage",
+  "file": "media/evidence/coman-mccarthy-1887-marriage.jpg",
+  "thumb": "media/evidence/thumb/coman-mccarthy-1887-marriage.jpg",
+  "title": "William Coman and Mary T. McCarthy: marriage, Kilfinane chapel, 12 January 1887",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Roman Catholic chapel of Kilfinane, Kilfinane registrar's district, Kilmallock union, Co. Limerick, no. 66. 12 January 1887: William Coman, 25, bachelor, merchant, of Tipperary; father Patrick Coman, merchant. Mary T. McCarthy, 24, spinster, of Kilfinane; father John McCarthy, merchant. Witnesses Patrick Coman and Mary McCarthy. Priest Edmond Burke C.C. Registered 19 January 1887.",
+  "year": 1887,
+  "people": [
+   "IMCCMARYTERESA1861",
+   "ICOMANWILLIAM1862",
+   "I262552336254"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 799,
+  "url": "https://www.irishgenealogy.ie/view?record_id=cima-2397230",
+  "via": "General Register Office civil registers, irishgenealogy.ie (image supplied by John McCarthy)"
+ },
+ {
+  "id": "ev-coman-mary-teresa-1892-death",
+  "file": "media/evidence/coman-mary-teresa-1892-death.jpg",
+  "thumb": "media/evidence/thumb/coman-mary-teresa-1892-death.jpg",
+  "title": "Mary Teresa Coman: civil death register, Tipperary, 1 October 1892",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Tipperary district. Died first October 1892 at Main Street, Tipperary: Mary Teresa Coman, female, married, 31 years, wife of William Coman, hardware merchant. Cause: Bright's disease 3 years, uraemic coma 10 hours, certified. Informant William Coman, widower of deceased, present at death, Main Street. Registered fourth November 1892. (Her mother's headstone at Kilfinane gives 21 October, aged 32.)",
+  "year": 1892,
+  "people": [
+   "IMCCMARYTERESA1861",
+   "ICOMANWILLIAM1862"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 301,
+  "url": "https://www.irishgenealogy.ie/view?record_id=cide-3839851",
+  "via": "General Register Office civil registers, irishgenealogy.ie (image supplied by John McCarthy)"
  }
 ]
