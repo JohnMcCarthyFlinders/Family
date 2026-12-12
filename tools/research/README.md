@@ -26,6 +26,8 @@ python3 -I tools/gedcom2json.py "/home/claude/gedin/McCarthy Family Tree.ged" da
 python3 /home/claude/scripts/research.py        # runs research_piltown, kickham, cromwell, carr, ancestors, mysteries, pics
 python3 /home/claude/scripts/evidence.py .      # builds its own list, and keeps any capture already in data/evidence.json
                                                 # that it doesn't build (hand-added ones are safe); reuses media/evidence/*.jpg
+python3 /home/claude/scripts/album.py           # Kennington album photos (after evidence.py)
+python3 -I tools/certainty.py                   # how sure each child-parent link is -> data/certainty.json
 python3 tools/sides.py                          # paternal / maternal side files
 ```
 
@@ -156,3 +158,12 @@ Applied to Ancestry (10 Dec, after John's register screenshots): Hannah Byrne no
 - **After every change on main, republish:** `SITE_PASSWORD=<ask John> python3 tools/publish.py --push`. The password is never written into the repo.
 - The main branch holds the plain data and all research files, so the repo itself should be private. Photos in media/ are not encrypted, but nothing links to them without the password.
 - A local copy of main (no data/crypt.json) loads the plain JSON without asking, so the usual test commands still work.
+
+## 12 Dec 2026: how sure is each link (John's request)
+- Every child–parent link has one of three levels, shown on the tree chart by colour, line style and a symbol, and beside each parent on a person's page:
+  - **Proven ✓** (green, solid): an original record names this parent of this child (register entry, civil record, census return giving the relationship, a deed), or the family knows it first-hand.
+  - **Probable ≈** (amber, solid): a record index or transcription names them but the original hasn't been seen, or strong indirect evidence (sponsors, land, DNA, names) points this way.
+  - **Tentative ?** (red, dotted): from other people's trees, record hints or tradition, or a name-and-age match only. These are the research targets.
+- `tools/certainty.py` seeds the levels from the evidence (record captures in evidence.json, record links in research.json, census households, source types: "Ancestry Family Trees", Geneanet and GenealogieOnline count as other people's trees; "probable"/"possible" in the correction notes). Hand decisions go in its `OVERRIDES` table, keyed `child>parent` (or `child>*`), with the reason in plain words: the site shows it on hover.
+- When a finding proves or weakens a link, add an override (or the note/record that the seed reads) and rerun certainty.py.
+- First-hand family knowledge covers Percy and Olivia's descendants, John's parents and their parents.

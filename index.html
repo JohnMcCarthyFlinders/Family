@@ -157,6 +157,26 @@ sup a{font-size:11px;padding:0 1px}
 g.join circle{fill:#b9ab8c}
 g.join:hover .joinline{stroke:var(--green-2);stroke-width:2}
 .legend .jl{color:#a8987a;letter-spacing:1px}
+/* certainty of each child-parent link: colour, line style and symbol together, so it reads without colour too */
+:root{--c-proven:#2f7a4f; --c-probable:#b7791f; --c-tentative:#b23a2e}
+#chart.cert .link.c-proven{stroke:var(--c-proven);stroke-width:2.2}
+#chart.cert .link.c-probable{stroke:var(--c-probable);stroke-width:2}
+#chart.cert .link.c-tentative{stroke:var(--c-tentative);stroke-width:2;stroke-dasharray:1.5 4;stroke-linecap:round}
+.certb{display:none} #chart.cert .certb{display:inline}
+.certb circle{stroke:#fff;stroke-width:1.5}
+.certb text{font:700 10.5px var(--sans);fill:#fff;text-anchor:middle;pointer-events:none}
+.certb.c-probable text{font-size:14px}
+.certb.c-proven circle{fill:var(--c-proven)} .certb.c-probable circle{fill:var(--c-probable)} .certb.c-tentative circle{fill:var(--c-tentative)}
+.certb:hover circle{stroke:var(--ink);stroke-width:2}
+.cb{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;color:#fff;font:700 11px/1 var(--sans);flex:none;cursor:help}
+.cb-probable{font-size:14px}
+.cb-proven{background:var(--c-proven)} .cb-probable{background:var(--c-probable)} .cb-tentative{background:var(--c-tentative)}
+.certkey{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin-top:4px}
+.certkey span{display:inline-flex;align-items:center;gap:5px}
+.certkey svg{vertical-align:middle}
+.certkey label{cursor:pointer;display:inline-flex;align-items:center;gap:4px}
+.pcert{font-size:13.5px;color:var(--muted);margin:-2px 0 8px 2px;display:flex;gap:6px;align-items:flex-start}
+.pcert b{color:var(--ink);font-weight:600}
 
 /* Index pages */
 .lede{color:var(--muted);margin-top:-6px;margin-bottom:22px}
@@ -538,7 +558,10 @@ function viewPerson(id){
       <section><h3>Life events</h3>${timeline}</section>
       <section class="fam">
         <h3>Family</h3>
-        <h4>Parents</h4>${parents.length?parents.map(chip).join(""):`<p class="empty">Not recorded</p>`}
+        <h4>Parents</h4>${parents.length?parents.map((x,i) => { const c = certOf(id,x), nx = parents[i+1] && certOf(id,parents[i+1]);
+          if (!c || (nx && nx.lv === c.lv && nx.why === c.why)) return chip(x);   // same verdict for both parents: say it once
+          const same = i > 0 && (q => q && q.lv === c.lv && q.why === c.why)(certOf(id,parents[i-1]));
+          return chip(x) + `<div class="pcert">${certBadge(id,x)}<span><b>${esc(CERT_LV[c.lv].name)}${same ? " (both parents)" : ""}.</b> ${esc(c.why.replace(/^probable[,:.]?\s*(parents added:\s*)?/i, ""))}</span></div>`; }).join(""):`<p class="empty">Not recorded</p>`}
         <h4>Spouses &amp; children</h4>${unions || `<p class="empty">None recorded</p>`}
         <h4>Siblings</h4>${sibs.length?sibs.map(chip).join(""):`<p class="empty">None recorded</p>`}
       </section>
@@ -589,9 +612,10 @@ function viewChart(id){
   const A = layout(d3.hierarchy(up(id))), Dn = layout(d3.hierarchy(down(id)));
   const nodes = [], links = [];
   A.each(n => nodes.push({id:n.data.id, x:-n.y, y:n.x, root:!n.parent}));
-  A.links().forEach(l => links.push({sx:-l.source.y, sy:l.source.x, tx:-l.target.y, ty:l.target.x, dir:-1}));
+  A.links().forEach(l => links.push({sx:-l.source.y, sy:l.source.x, tx:-l.target.y, ty:l.target.x, dir:-1, child:l.source.data.id, parent:l.target.data.id}));
   Dn.each(n => { if (n.parent) nodes.push({id:n.data.id, x:n.y, y:n.x}); });
-  Dn.links().forEach(l => links.push({sx:l.source.y, sy:l.source.x, tx:l.target.y, ty:l.target.x, dir:1}));
+  Dn.links().forEach(l => links.push({sx:l.source.y, sy:l.source.x, tx:l.target.y, ty:l.target.x, dir:1, child:l.target.data.id, parent:l.source.data.id}));
+  links.forEach(l => l.cert = certOf(l.child, l.parent));
 
   const pos = new Map(nodes.map(n => [n.id, n]));
   const joinPaths = joins.map(j => {
@@ -637,12 +661,24 @@ function viewChart(id){
   const svg = d3.select(host).append("svg");
   const g = svg.append("g");
   const elbow = l => { const sx = l.sx + l.dir*W/2, tx = l.tx - l.dir*W/2, mx = (sx+tx)/2; return `M${sx},${l.sy}H${mx}V${l.ty}H${tx}`; };
-  g.selectAll("path.link").data(links).join("path").attr("class","link").attr("d", elbow);
+  // The stem from the child is shared by both parents, so it stays neutral; each parent's own branch carries its colour.
+  const stem = l => { const sx = l.sx + l.dir*W/2, mx = (sx + l.tx - l.dir*W/2)/2; return `M${sx},${l.sy}H${mx}`; };
+  const branch = l => { const sx = l.sx + l.dir*W/2, tx = l.tx - l.dir*W/2, mx = (sx+tx)/2; return `M${mx},${l.sy}V${l.ty}H${tx}`; };
+  g.selectAll("path.link").data(links).join("path").attr("class", l => "link" + (l.cert ? " c-"+l.cert.lv : "")).attr("d", l => l.cert && showCert ? branch(l) : elbow(l));
+  g.selectAll("path.stem").data(links.filter(l => l.cert)).join("path").attr("class","link stem").attr("d", stem);
   const jg = g.selectAll("g.join").data(joinPaths).join("g").attr("class","join");
   jg.append("path").attr("class","joinline").attr("d", d => d.d);
   jg.append("path").attr("class","joinhit").attr("d", d => d.d);
   jg.append("circle").attr("r",3.2).attr("cx", d => d.end[0]).attr("cy", d => d.end[1]);
   jg.append("title").text(d => d.tip);
+  // a symbol on each link, just outside the box at the parent's end (ancestors) or the child's end (descendants)
+  const cb = g.selectAll("g.certb").data(links.filter(l => l.cert)).join("g").attr("class", l => "certb c-"+l.cert.lv)
+    .attr("transform", l => `translate(${l.tx - l.dir*(W/2 + 12)},${l.ty})`)
+    .on("click", (e,l) => { e.stopPropagation(); toggleCard("p", l.child); });
+  cb.append("circle").attr("r", 7.5);
+  cb.append("text").attr("y", 3.8).text(l => CERT_LV[l.cert.lv].sym);
+  cb.append("title").text(l => `${CERT_LV[l.cert.lv].name}: ${name(P[l.child])} as ${P[l.child].sex==="F"?"daughter":P[l.child].sex==="M"?"son":"child"} of ${name(P[l.parent])}.\n${l.cert.why}`);
+  host.classList.toggle("cert", showCert);
   const col = {M:getVar("--m"), F:getVar("--f"), U:getVar("--u")};
   const ng = g.selectAll("g.node").data(nodes).join("g").attr("class", d=>"node"+(d.root?" root":"")).attr("transform", d=>`translate(${d.x-W/2},${d.y-H/2})`)
     .attr("data-id", d => d.id)
@@ -665,6 +701,15 @@ function viewChart(id){
   // Fit everything when it is legible; otherwise start with the focus person near the right edge, ancestors fanning out to the left.
   if (fit >= 0.55) svg.call(zoom.transform, d3.zoomIdentity.translate(w/2 - k*(bb.x+bb.width/2), h/2 - k*(bb.y+bb.height/2) + 20).scale(k));
   else svg.call(zoom.transform, d3.zoomIdentity.translate(w - k*(bb.x+bb.width) - 40, h/2 + 20).scale(k));
+  if (links.some(l => l.cert)) {
+    const n = {proven:0, probable:0, tentative:0}; links.forEach(l => l.cert && n[l.cert.lv]++);
+    const sw = lv => `<svg width="34" height="16"><line x1="1" y1="8" x2="16" y2="8" class="link c-${lv}" style="stroke:var(--c-${lv});stroke-width:2.2;${lv==="tentative"?"stroke-dasharray:1.5 4;stroke-linecap:round":""}"/><g class="certb c-${lv}" style="display:inline" transform="translate(25,8)"><circle r="7"/><text y="3.8">${CERT_LV[lv].sym}</text></g></svg>`;
+    $("#chart .legend").insertAdjacentHTML("beforeend", `<div class="certkey"><b>How sure is each link?</b>
+      ${["proven","probable","tentative"].map(lv => `<span title="${esc(CERT_LV[lv].tip)}">${sw(lv)}${CERT_LV[lv].name} (${n[lv]})</span>`).join("")}
+      <label><input type="checkbox" id="certTog" ${showCert?"checked":""}> show</label> · hover a symbol for the evidence</div>`);
+    $("#certTog").onchange = e => { showCert = e.target.checked; host.classList.toggle("cert", showCert);
+      g.selectAll("path.link:not(.stem)").attr("d", l => l.cert && showCert ? branch(l) : elbow(l)); try { localStorage.setItem("fv-cert", showCert ? "1" : "0"); } catch(err){} };
+  }
   if (joinPaths.length) $("#chart .legend").insertAdjacentHTML("beforeend", ` · <span class="jl">- - -</span> a dashed line means a family appears in two branches; it is drawn once (hover or tap the line for details)`);
   jg.on("click", (e,d) => { e.stopPropagation(); toggleCard("p", d.child); });
   renderDesk();
@@ -936,6 +981,16 @@ function drawPaths(){
 let R = {}, PL = [];
 const LIC = {"CC BY-SA 2.0":"https://creativecommons.org/licenses/by-sa/2.0/","CC BY-SA 3.0":"https://creativecommons.org/licenses/by-sa/3.0/","CC BY-SA 4.0":"https://creativecommons.org/licenses/by-sa/4.0/","CC BY 3.0":"https://creativecommons.org/licenses/by/3.0/","CC0":"https://creativecommons.org/publicdomain/zero/1.0/"};
 let PICS = {};
+/* How sure is each child-parent link? data/certainty.json, built by tools/certainty.py: {"child>parent": [level, reason]} */
+let CERT = {};
+const CERT_LV = {
+  proven:   {sym:"✓", name:"Proven",    tip:"An original record names this parent, or the family knows it first-hand."},
+  probable: {sym:"≈", name:"Probable",  tip:"A record index or strong indirect evidence points this way; not yet proved from the original."},
+  tentative:{sym:"?", name:"Tentative", tip:"From other people's trees, hints or tradition. Needs research before it is relied on."}};
+const certOf = (child, parent) => { const c = CERT[`${child}>${parent}`]; return c ? {lv:c[0], why:c[1]} : null; };
+let showCert = true; try { showCert = localStorage.getItem("fv-cert") !== "0"; } catch(e){}
+const certBadge = (child, parent) => { const c = certOf(child, parent); if (!c) return "";
+  return `<span class="cb cb-${c.lv}" title="${esc(CERT_LV[c.lv].name)}: ${esc(c.why)}">${CERT_LV[c.lv].sym}</span>`; };
 const picsOf = id => PICS[id] || [];
 const picCredit = q => `${esc(q.author)} · <a href="${fileUrl(q.file)}" target="_blank" rel="noopener">${esc(q.licence)}, Wikimedia Commons</a>`;
 const imgUrl = (f, w=640) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(f)}?width=${w}`;
@@ -1121,6 +1176,7 @@ function showHelp(){
       <li><b>Click any name</b> to open a short summary card. Click the name at the top of the card, or <b>“Read the full entry”</b>, for the full biography, records and family.</li>
       <li><b>Map</b> shows where everyone was born, married, lived and was buried, coloured by religion. Click a circle to see who was there.</li>
       <li><b>Search</b> (top right) finds anyone by name. The list on the left is everyone, grouped by surname.</li>
+      <li><b>How sure is each link?</b> On the tree, the line from each person to each parent is coloured and marked: <span class="cb cb-proven">✓</span> <b>proven</b> (an original record names the parent, or the family knows it first-hand), <span class="cb cb-probable">≈</span> <b>probable</b> (a record index or good indirect evidence) and <span class="cb cb-tentative">?</span> <b>tentative</b> (from other people's trees or tradition; needs research). A line of descent is only as strong as its weakest link.</li>
       <li>Each full entry ends with <b>Sources</b> and an optional <b>Research notes</b> panel for anyone who wants to check the evidence.</li>
     </ol>
     <button class="btn" onclick="document.getElementById('welcome').remove()">Start exploring</button></div>`;
@@ -1192,8 +1248,8 @@ const getJSON = async u => {
   if (SITE_KEY) { const r = await fetch(u + ".enc", {cache:"no-cache"}); if (!r.ok) throw 0; return JSON.parse(new TextDecoder().decode(await decryptBuf(await r.arrayBuffer()))); }
   const r = await fetch(u, {cache:"no-cache"}); if (!r.ok) throw 0; return r.json();
 };
-unlock().then(() => Promise.all([DD+"tree.json",DD+"research.json","data/places.json","data/geo.json",DD+"media.json",DD+"religion.json",DD+"evidence.json",DD+"pics.json"].map(u => getJSON(u).catch(() => (/media|evidence/.test(u) ? [] : {}))))).then(([data, research, places, geo, media, religion, evidence, pics]) => {
-  PICS = pics || {};
+unlock().then(() => Promise.all([DD+"tree.json",DD+"research.json","data/places.json","data/geo.json",DD+"media.json",DD+"religion.json",DD+"evidence.json",DD+"pics.json",DD+"certainty.json"].map(u => getJSON(u).catch(() => (/media|evidence/.test(u) ? [] : {}))))).then(([data, research, places, geo, media, religion, evidence, pics, certainty]) => {
+  PICS = pics || {}; CERT = certainty || {};
   R = research; PL = places; GEO = geo; REL = religion || {}; indexMedia([...(Array.isArray(media)?media:[]), ...(Array.isArray(evidence)?evidence:[])]);
   D = data; P = D.people; F = D.families; S = D.sources; HOME = D.home; focus = HOME;
   homeAnc = ancestorsMap(HOME);
