@@ -3338,6 +3338,44 @@
     "where": "Killeagh register image (NLI, via Ancestry)",
     "what": "the 9 Nov 1836 entry",
     "found": "Parents Michl Ahern and Mary Flyn; sponsors Patrick Murray and Bridget Tracy (surnames uncertain); no townland given in this register"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Griffith's Valuation (Libraries Ireland), Youghal union",
+    "what": "Michael Ahern occupiers; all Aherns in Killeagh and Kilmacdonogh parishes; Flynns in Killeagh",
+    "found": "No Michael Ahern in Killeagh parish (13 Ahern entries there; Flynns at Knocknaskagh). Michael Ahern farmers only at Ring (with Patrick Ahern, 32 acres; Mary Ahern a house from them) and Ballykinealy, both Kilmacdonogh (Ballymacoda), which has 43 Ahern entries",
+    "url": "https://griffiths.librariesireland.ie/search/name/results?surname=Ahern&firstname=Michael&union=Youghal&similar=1"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Ancestry, Ireland Catholic Parish Registers (index)",
+    "what": "Ballymacoda and Ladysbridge: any Michael, son of Michael, 1834-1838; Ahern/Hearn baptisms 1829-1839",
+    "found": "None (only Michael Savage, 1836). The register starts Nov 1835 and covers 1836-37 (Walsh entries every few months), but Ahern baptisms there are almost absent until 1838"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Ancestry, Ireland Catholic Parish Registers (index and image)",
+    "what": "Aghada, Aug 1836: Michael, son of [?] Ahern and Mary Murray, of Saleen (father's first name lost under a stain on the film)",
+    "found": "Ruled out: the same couple's other children (Jenny 1832, Pat 1839, Bess 1841) name the father Patrick"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Ancestry, Ireland Catholic Parish Registers (index)",
+    "what": "Youghal baptisms of children of Michael Ahern and Catherine O'Neill, 1868-1881",
+    "found": "None (the register runs through the 1870s); the 1882 twins appear to be their only children"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "irishgenealogy.ie, civil deaths, Youghal district",
+    "what": "Michael Ahern 1864-1893 (a father dead by 1893) and 1911-1935 (Michael himself)",
+    "found": "Only one old enough to be his father: 1867, aged 86 (cide-8192182). Michael himself: 1914, aged 77 (cide-5345804). Also 1866 aged 32 (cide-8120041), possibly the Killeagh Michael of 1833 (Long). Images are PDFs John must download",
+    "url": "https://www.irishgenealogy.ie/search/?firstname=Michael&lastname=Ahern&yearStart=1864&yearEnd=1893&event-death=on&location=Youghal"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Find a Grave, The Hill Cemetery, Ballymacoda",
+    "what": "Ahern memorials (Kate O'Neill Ahern is there, d. 1891)",
+    "found": "29 Ahern entries, none with inscriptions or family links; a Michael Aherne d. 21 Jun 1844 (too early to be the father)"
    }
   ]
  },

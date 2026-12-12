@@ -2620,5 +2620,24 @@
   "h": 470,
   "url": "https://www.ancestry.com.au/search/collections/61039/records/6042531",
   "via": "Killeagh Catholic parish registers (National Library of Ireland microfilm 04992/05, image 47), image via Ancestry"
+ },
+ {
+  "id": "ev-griffith-ahern-ring-1853",
+  "file": "media/evidence/griffith-ahern-ring-1853.jpg",
+  "thumb": "media/evidence/thumb/griffith-ahern-ring-1853.jpg",
+  "title": "Griffith's Valuation, Ring, parish of Kilmacdonogh (Ballymacoda), printed 1853",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Michael and Patrick Ahern jointly hold about 32 acres (house, offices and land) from the Marquis of Thomond; Mary Ahern holds a house and garden from 'Michael & Patk. Ahern'. These and a Michael Ahern at Ballykinealy are the only farmer Michael Aherns in Youghal Poor Law Union in 1853; there is none in Killeagh parish. Not yet linked to Michael Ahern of Youghal.",
+  "year": 1853,
+  "people": [
+   "IUNK_AHERN_M"
+  ],
+  "prim": [],
+  "w": 1275,
+  "h": 365,
+  "url": "https://griffiths.librariesireland.ie/record/335183",
+  "via": "Griffith's Valuation, Libraries Ireland (valuation page 54052)"
  }
 ]
