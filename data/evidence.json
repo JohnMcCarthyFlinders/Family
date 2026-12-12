@@ -2600,5 +2600,25 @@
   "h": 471,
   "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/marytroche-1966.jpg",
   "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+ },
+ {
+  "id": "ev-ahern-michael-1836-killeagh-baptism",
+  "file": "media/evidence/ahern-michael-1836-killeagh-baptism.jpg",
+  "thumb": "media/evidence/thumb/ahern-michael-1836-killeagh-baptism.jpg",
+  "title": "Killeagh baptisms, October-November 1836: a candidate baptism for Michael Ahern of Youghal",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Fifth entry under November: '9 Michael - Mich[ae]l Ahern - Mary Flyn - [sponsors] Patrick Murray, Bridget Tracy' (sponsors' surnames uncertain). No townland is given. This is the best match found for Michael Ahern (about 1837-after 1911) of Youghal, whose father was Michael Ahern, a farmer, but it is not proven to be him.",
+  "year": 1836,
+  "people": [
+   "IUNK_AHERN_M",
+   "I262553312930"
+  ],
+  "prim": [],
+  "w": 744,
+  "h": 470,
+  "url": "https://www.ancestry.com.au/search/collections/61039/records/6042531",
+  "via": "Killeagh Catholic parish registers (National Library of Ireland microfilm 04992/05, image 47), image via Ancestry"
  }
 ]

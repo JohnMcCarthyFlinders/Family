@@ -71,13 +71,28 @@ GEN5 = {
 
     # ---- Placeholders for unknown mothers ----
     "IUNK_AHERN_M": {
-        "bio": "This placeholder stands for the unknown mother of Michael Ahern (about 1837-after 1911), shipwright and later draper of Youghal, Co. Cork. His father was Michael Ahern, a farmer, named in both of his marriage registers (1868 and 1893). Nothing else is known of the family he came from.",
-        "records": [],
-        "checks": [
-            "His baptism, about 1835-1839, should be in the Youghal Catholic registers (diocese of Cloyne; NLI images, indexed on Ancestry and FamilySearch). Look for Michael, son of Michael Ahern and [mother]. Youghal had many Aherns, so the townland and sponsors will matter.",
-            "His age varies in the records (shipwright of full age in 1868; 74 in 1911, so born about 1837).",
+        "bio_force": True,
+        "bio": "This placeholder stands for the unknown mother of Michael Ahern (about 1837-after 1911), shipwright and later draper of Youghal, Co. Cork. His father was Michael Ahern, a farmer, named in both of his marriage registers (1868 and 1893). The best candidate so far for his mother is Mary Flyn: a Michael, son of Michael Ahern and Mary Flyn, was baptised at Killeagh, the rural parish just west of Youghal, on 9 November 1836. That date fits his ages in the censuses (63 in 1901, 74 in 1911), and no Michael son of Michael Ahern was baptised in Youghal itself in 1832-1842. But Killeagh had at least three couples called Michael and Mary Ahern in the 1830s, nothing yet ties the Killeagh child to the Youghal shipwright, and no marriage of the couple has been found, so she stays unnamed here until something links them.",
+        "records": [
+            {"label": "Candidate: Killeagh Catholic baptism, 9 Nov 1836: Michael, son of Michl Ahern and Mary Flyn; sponsors Patrick Murray and Bridget Tracy (surnames uncertain). NLI microfilm 04992/05, image 47 (via Ancestry)", "url": "https://www.ancestry.com.au/search/collections/61039/records/6042531"},
         ],
-        "searched": [],
+        "checks": [
+            "To test the Killeagh candidate: look for more children of Michael Ahern and Mary Flyn/Flynn in Killeagh (any spelling, 1825-1850, including Hearn); their marriage (Killeagh or Youghal, about 1825-1836); and a Flynn or a Killeagh sponsor or witness among Michael's own children (the twins of 1882) or at his marriages.",
+            "His death record (Youghal, after 1911) would give one more age; his burial place might link him to Killeagh (Aherns are buried at Killeagh and Clonpriest).",
+            "The other Killeagh couple with a son Michael, Michael Ahern and Mary Long (Michael bapt. 29 Sep 1833), fits his census ages less well (he would have been 67 in 1901 and 77 in 1911, not 63 and 74).",
+            "His age varies in the records (shipwright of full age in 1868; 63 in 1901; 74 in 1911, so born about 1837).",
+        ],
+        "searched": [
+            {"date": "12 Dec 2026", "where": "Ancestry, Ireland Catholic Parish Registers (index)", "what": "Michael Ahern, son of Michael, born 1834-1840, around Youghal, all spellings", "found": "No Youghal baptism. Nearest: Killeagh 9 Nov 1836 (Michl and Mary Flyn). Others far off: Ballincollig, Mallow, Castletownroche, Cork city."},
+            {"date": "12 Dec 2026", "where": "Ancestry, Ireland Catholic Parish Registers (index)", "what": "Youghal Ahern baptisms 1832-1842 (to check for a gap in the register)", "found": "Entries in every year 1832-1842 except none found for 1835 in the first 300 results; Michael Ahern fathers in Youghal had children John 1837 (with Peg), Johanna 1834 (with Bridget), Thomas 1841 (with Margaret), but no son Michael"},
+            {"date": "12 Dec 2026", "where": "Ancestry, Ireland Catholic Parish Registers (record pages)", "what": "mothers of every child of a Michael Ahern baptised at Killeagh, 1825-1845", "found": "Mary Neville (Maurice 1833, Thomas 1836, and another); Mary Long (Michael 1833, Margaret 1836, Thomas 1839, Mary 1843, and another); Mary Flyn (Michael 1836 only); Margaret Ahern (Ellen 1842 and another); Anne Linehan; Eliza Coleman; Catherine Cleary (John 1833)"},
+            {"date": "12 Dec 2026", "where": "Ancestry, Ireland Catholic Parish Registers (index)", "what": "Michael Ahern, son of Michael, born 1834-1840, Co. Waterford (Clashmore, Ardmore, Kinsalebeg, across the Blackwater)", "found": "Nothing"},
+            {"date": "12 Dec 2026", "where": "Ancestry, Ireland Catholic Parish Registers (index)", "what": "marriage of Michael Ahern and Mary Flynn/Flyn, any parish", "found": "Nothing near Youghal or Killeagh (only Cork city, Limerick and elsewhere)"},
+            {"date": "12 Dec 2026", "where": "Killeagh register image (NLI, via Ancestry)", "what": "the 9 Nov 1836 entry", "found": "Parents Michl Ahern and Mary Flyn; sponsors Patrick Murray and Bridget Tracy (surnames uncertain); no townland given in this register"},
+        ],
+    },
+    "I262553312930": {
+        "checks": ["His baptism: the best candidate is Killeagh, 9 Nov 1836, son of Michael Ahern and Mary Flyn (see the page for his unknown mother for what was searched and what would confirm it)."],
     },
     "IUNK_CARR_M": {
         "bio": "This placeholder stands for the unknown mother of Henry Carr (born about 1828), who married Mary Warren at Abbeyleix in 1855 and was the father of William Warren Carr. Henry's father was Henry Carr; the family was Protestant and lived around Ballinakill and Abbeyleix, Queen's County (Co. Laois).",
@@ -120,7 +135,8 @@ GEN5 = {
 }
 
 
-DROP_CHECKS = {"I262552335905": ("Her parents are not yet known.",)}   # answered by this work
+DROP_CHECKS = {"I262552335905": ("Her parents are not yet known.",),   # answered by this work
+               "IUNK_AHERN_M": ("His baptism, about 1835-1839, should be in the Youghal", "His age varies in the records (shipwright of full age in 1868; 74")}   # superseded 12 Dec 2026
 
 
 def apply(R):
@@ -128,7 +144,7 @@ def apply(R):
         if pid in R: R[pid]["checks"] = [c for c in R[pid].get("checks", []) if not c.startswith(starts)]
     for pid, v in GEN5.items():
         r = R.setdefault(pid, {"bio": "", "records": [], "checks": [], "refs": []})
-        if "bio" in v and not r.get("bio"): r["bio"] = v["bio"]
+        if "bio" in v and (not r.get("bio") or v.get("bio_force")): r["bio"] = v["bio"]
         if "bio_add" in v and v["bio_add"].strip() not in r.get("bio", ""): r["bio"] = r.get("bio", "") + v["bio_add"]
         r.setdefault("records", []); r.setdefault("checks", []); r.setdefault("refs", [])
         for x in v.get("records", []):

@@ -319,8 +319,11 @@
   ],
   "checks": [
    "The 1868 register names his father as Michael Ahern, farmer. Ancestry's suggestion of 'James Ahern and Ellen Keeffe' as his parents, from other members' trees, does not fit that.",
-   "In 1868 he was a shipwright of The Strand and in 1882 a ship carpenter of Strand Street, so the 1893 occupation read as 'Shepherd' is very probably 'Shipwright'."
-  ]
+   "In 1868 he was a shipwright of The Strand and in 1882 a ship carpenter of Strand Street, so the 1893 occupation read as 'Shepherd' is very probably 'Shipwright'.",
+   "His baptism: the best candidate is Killeagh, 9 Nov 1836, son of Michael Ahern and Mary Flyn (see the page for his unknown mother for what was searched and what would confirm it)."
+  ],
+  "refs": [],
+  "searched": []
  },
  "I262552579584": {
   "bio": "John Kickham was baptised at Ballingarry, Co. Tipperary, on 3 May 1839, the son of Laurence Kickham and Catherine Rice. The tree gives his birthplace as Coolgeric, presumably a townland in Ballingarry parish. He married Mary Walsh in the Catholic chapel at Ballyneale on 24 September 1866. The civil register gives him as 28, a slate master living at Castlejohn, and her as 25, a servant at Mullennaglogh; both their fathers were dead, and the witnesses were Patrick Phelan and Mary Sheehan. They had at least nine children, including twins Thomas and James in 1867 and Patrick Joseph in 1878.\n\nIn 1901 the family lived at Castlejohn in the Newtown district of south Tipperary. John, 63, and his son Michael were slate makers, and his daughter Mary kept house. John and his wife both spoke Irish and English, while their grown children were recorded as English-speaking only, a pattern typical of the period. John died at Carrick-on-Suir on 8 December 1907.",
@@ -3285,14 +3288,58 @@
   "searched": []
  },
  "IUNK_AHERN_M": {
-  "bio": "This placeholder stands for the unknown mother of Michael Ahern (about 1837-after 1911), shipwright and later draper of Youghal, Co. Cork. His father was Michael Ahern, a farmer, named in both of his marriage registers (1868 and 1893). Nothing else is known of the family he came from.",
-  "records": [],
+  "bio": "This placeholder stands for the unknown mother of Michael Ahern (about 1837-after 1911), shipwright and later draper of Youghal, Co. Cork. His father was Michael Ahern, a farmer, named in both of his marriage registers (1868 and 1893). The best candidate so far for his mother is Mary Flyn: a Michael, son of Michael Ahern and Mary Flyn, was baptised at Killeagh, the rural parish just west of Youghal, on 9 November 1836. That date fits his ages in the censuses (63 in 1901, 74 in 1911), and no Michael son of Michael Ahern was baptised in Youghal itself in 1832-1842. But Killeagh had at least three couples called Michael and Mary Ahern in the 1830s, nothing yet ties the Killeagh child to the Youghal shipwright, and no marriage of the couple has been found, so she stays unnamed here until something links them.",
+  "records": [
+   {
+    "label": "Candidate: Killeagh Catholic baptism, 9 Nov 1836: Michael, son of Michl Ahern and Mary Flyn; sponsors Patrick Murray and Bridget Tracy (surnames uncertain). NLI microfilm 04992/05, image 47 (via Ancestry)",
+    "url": "https://www.ancestry.com.au/search/collections/61039/records/6042531"
+   }
+  ],
   "checks": [
-   "His baptism, about 1835-1839, should be in the Youghal Catholic registers (diocese of Cloyne; NLI images, indexed on Ancestry and FamilySearch). Look for Michael, son of Michael Ahern and [mother]. Youghal had many Aherns, so the townland and sponsors will matter.",
-   "His age varies in the records (shipwright of full age in 1868; 74 in 1911, so born about 1837)."
+   "To test the Killeagh candidate: look for more children of Michael Ahern and Mary Flyn/Flynn in Killeagh (any spelling, 1825-1850, including Hearn); their marriage (Killeagh or Youghal, about 1825-1836); and a Flynn or a Killeagh sponsor or witness among Michael's own children (the twins of 1882) or at his marriages.",
+   "His death record (Youghal, after 1911) would give one more age; his burial place might link him to Killeagh (Aherns are buried at Killeagh and Clonpriest).",
+   "The other Killeagh couple with a son Michael, Michael Ahern and Mary Long (Michael bapt. 29 Sep 1833), fits his census ages less well (he would have been 67 in 1901 and 77 in 1911, not 63 and 74).",
+   "His age varies in the records (shipwright of full age in 1868; 63 in 1901; 74 in 1911, so born about 1837)."
   ],
   "refs": [],
-  "searched": []
+  "searched": [
+   {
+    "date": "12 Dec 2026",
+    "where": "Ancestry, Ireland Catholic Parish Registers (index)",
+    "what": "Michael Ahern, son of Michael, born 1834-1840, around Youghal, all spellings",
+    "found": "No Youghal baptism. Nearest: Killeagh 9 Nov 1836 (Michl and Mary Flyn). Others far off: Ballincollig, Mallow, Castletownroche, Cork city."
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Ancestry, Ireland Catholic Parish Registers (index)",
+    "what": "Youghal Ahern baptisms 1832-1842 (to check for a gap in the register)",
+    "found": "Entries in every year 1832-1842 except none found for 1835 in the first 300 results; Michael Ahern fathers in Youghal had children John 1837 (with Peg), Johanna 1834 (with Bridget), Thomas 1841 (with Margaret), but no son Michael"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Ancestry, Ireland Catholic Parish Registers (record pages)",
+    "what": "mothers of every child of a Michael Ahern baptised at Killeagh, 1825-1845",
+    "found": "Mary Neville (Maurice 1833, Thomas 1836, and another); Mary Long (Michael 1833, Margaret 1836, Thomas 1839, Mary 1843, and another); Mary Flyn (Michael 1836 only); Margaret Ahern (Ellen 1842 and another); Anne Linehan; Eliza Coleman; Catherine Cleary (John 1833)"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Ancestry, Ireland Catholic Parish Registers (index)",
+    "what": "Michael Ahern, son of Michael, born 1834-1840, Co. Waterford (Clashmore, Ardmore, Kinsalebeg, across the Blackwater)",
+    "found": "Nothing"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Ancestry, Ireland Catholic Parish Registers (index)",
+    "what": "marriage of Michael Ahern and Mary Flynn/Flyn, any parish",
+    "found": "Nothing near Youghal or Killeagh (only Cork city, Limerick and elsewhere)"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Killeagh register image (NLI, via Ancestry)",
+    "what": "the 9 Nov 1836 entry",
+    "found": "Parents Michl Ahern and Mary Flyn; sponsors Patrick Murray and Bridget Tracy (surnames uncertain); no townland given in this register"
+   }
+  ]
  },
  "IUNK_CARR_M": {
   "bio": "This placeholder stands for the unknown mother of Henry Carr (born about 1828), who married Mary Warren at Abbeyleix in 1855 and was the father of William Warren Carr. Henry's father was Henry Carr; the family was Protestant and lived around Ballinakill and Abbeyleix, Queen's County (Co. Laois).",

@@ -182,7 +182,7 @@ John's current target. Work is kept in `tools/research/research_gen5.py`: biogra
   - 34/35 **John Dillon and Ellen Quaid of Kilfinane: probable, found 12 Dec 2026** (on Ancestry: John 262821483902, Ellen 262821483916, children Ellen 262821483973, John 262821483987, Patrick 262821483994; Kate has the 1836 baptism fact marked PROBABLE) (Kilfinane baptisms 1834-40; Kate = Catherine bapt. 18 Mar 1836). Next: Kate's death register (candidates on her page), Griffith's, Maria Dillon (m. 1854).
   - 36/37 Maurice Fitzgerald and Mary Teresa Gubbins; 38/39 Eugene Byrne and Bridget Callaghan: probable.
   - 40/41 Laurence Kickham and Catherine Rice: proven. 42/43 Michael Walsh and Margaret Mara: probable.
-  - 44 Michael Ahern (farmer): proven; 45 placeholder `IUNK_AHERN_M`.
+  - 44 Michael Ahern (farmer): proven; 45 placeholder `IUNK_AHERN_M`. 12 Dec 2026: best candidate is Mary Flyn (Killeagh baptism of a Michael, son of Michl Ahern and Mary Flyn, 9 Nov 1836, Ancestry record 6042531; capture `ev-ahern-michael-1836-killeagh-baptism`). Not proven: Killeagh had three Michael-and-Mary Ahern couples (Neville, Long, Flyn), and nothing yet links the child to Youghal, so she is NOT named in the tree or on Ancestry. Searches logged on the placeholder page. Next: more Ahern/Flyn children and their marriage, Michael's death record, a Flynn among sponsors or witnesses.
   - 46/47 Edmund O'Neill and Mary McCarthy: probable.
   - 48/49 = 52/53 Moses Kennington and Rose (surname unknown): cousin marriage, same couple twice.
   - 50/51 Richard and Catherine Gamble: probable. 54/55 John Lyndon and Ellen (probably James): proven/probable.
