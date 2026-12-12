@@ -1041,6 +1041,7 @@ def apply(d):
     graves_12dec2026(d)
     gen5_12dec2026(d)
     ourirish_12dec2026(d)
+    ahern_12dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1269,3 +1270,14 @@ def ourirish_12dec2026(d):
         note(W, "His family at Mortlestown house no. 3 in 1911 (Kilfinane Coshlea Historical Society, 1911 Census Project): wife Mary Anne (Reardon), sons and daughters Maurice (Dr Maurice Fitzgerald, 1881-1940), Maria (Mary T. Roche), Ellen (Eily) and Margaret M., and a nephew William Fitzgerald, 26, whose parents are not known.")
         note("IREARDONMARYANNE", "Wife of William Fitzgerald of Mortlestown; her maiden name Reardon is from the Kilfinane Coshlea Historical Society's page. Her age at death (82) does not fit her age in 1911 (60); one of the two is wrong.")
     LOG.append("Kilfinane Coshlea Historical Society, Mortlestown 1911 (12 Dec 2026): Thomas Patrick McCarthy's family details, burials and spouses (Ina Frost, David Barry); his elder brother Patrick Joseph; William Fitzgerald's wife Mary Anne Reardon and children, including Dr Maurice Fitzgerald (1881-1940).")
+
+
+def ahern_12dec2026(d):
+    """Michael Ahern of Youghal: his civil death entry (Youghal 1914, no. 474), read from the register image John
+    McCarthy downloaded, 12 Dec 2026. Runs once."""
+    P = d["people"]; M = "I262553312930"
+    if M not in P or any(e["type"] == "DEAT" for e in P[M]["events"]): return
+    P[M]["events"].append({"type": "DEAT", "label": "Death", "date": "2 Jan 1914", "sort": [1914, 1, 2],
+        "place": "Market Place, Youghal, Cork, Ireland",
+        "note": "Civil register, Youghal 1914 no. 474: widower, 77, shopkeeper; cystitis, collapse (certified); informant Margaret Keeffe, present at death, Chapel Lane; registered 5 Jan 1914"})
+    LOG.append("Michael Ahern of Youghal: death 2 Jan 1914, Market Place, aged 77 (civil register image).")

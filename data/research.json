@@ -315,12 +315,16 @@
    {
     "label": "Civil death: Kate Ahern, 17 Aug 1892, Market Square, Youghal, married, 46, shopkeeper; informant Michael Ahern, husband (register entry read by John McCarthy)",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cide-3738717"
+   },
+   {
+    "label": "Civil death, Youghal 1914 no. 474: died 2 Jan 1914, Market Place, widower, 77, shopkeeper; informant Margaret Keeffe, Chapel Lane (register image downloaded by John McCarthy)",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-5345804"
    }
   ],
   "checks": [
    "The 1868 register names his father as Michael Ahern, farmer. Ancestry's suggestion of 'James Ahern and Ellen Keeffe' as his parents, from other members' trees, does not fit that.",
    "In 1868 he was a shipwright of The Strand and in 1882 a ship carpenter of Strand Street, so the 1893 occupation read as 'Shepherd' is very probably 'Shipwright'.",
-   "His baptism: the best candidate is Killeagh, 9 Nov 1836, son of Michael Ahern and Mary Flyn (see the page for his unknown mother for what was searched and what would confirm it)."
+   "His baptism and parents are not settled: the candidates (Killeagh 1836, Michael Ahern and Mary Flyn; the boat builder Michael Ahern of Monatrea, d. 1867; the Ahern farmers of Ring, Ballymacoda) are set out on the page for his unknown mother."
   ],
   "refs": [],
   "searched": []
@@ -3288,7 +3292,7 @@
   "searched": []
  },
  "IUNK_AHERN_M": {
-  "bio": "This placeholder stands for the unknown mother of Michael Ahern (about 1837-after 1911), shipwright and later draper of Youghal, Co. Cork. His father was Michael Ahern, a farmer, named in both of his marriage registers (1868 and 1893). The best candidate so far for his mother is Mary Flyn: a Michael, son of Michael Ahern and Mary Flyn, was baptised at Killeagh, the rural parish just west of Youghal, on 9 November 1836. That date fits his ages in the censuses (63 in 1901, 74 in 1911), and no Michael son of Michael Ahern was baptised in Youghal itself in 1832-1842. But Killeagh had at least three couples called Michael and Mary Ahern in the 1830s, nothing yet ties the Killeagh child to the Youghal shipwright, and no marriage of the couple has been found, so she stays unnamed here until something links them.",
+  "bio": "This placeholder stands for the unknown mother of Michael Ahern (about 1836-1914), shipwright and later draper of Youghal, Co. Cork, who died at Market Place, Youghal, on 2 January 1914 aged 77. His father was Michael Ahern, called a farmer in both of his marriage registers (1868 and 1893) and dead by 1893. Three families are in the running, and none is proven. (1) Killeagh: a Michael, son of Michael Ahern and Mary Flyn, was baptised there on 9 November 1836, which fits his age best; but no Michael Ahern held land in Killeagh parish in Griffith's Valuation (1853). The other Killeagh boy, son of Michael Ahern and Mary Long (1833), is very probably the bachelor farmer who died at Ballydahin in 1866. (2) Monatrea, Kinsalebeg, Co. Waterford, just across the river from Youghal: a Michael Ahern, boat builder and widower, died there on 6 August 1867 aged 86, the only Michael Ahern old enough to be the father who died in the Youghal district between 1864 and 1893. A shipwright son of a boat builder is a strong match, but the marriage registers call the father a farmer, he would have been about 55 when Michael was born, and the only child of a Michael Ahern in the Clashmore and Kinsalebeg registers is Maurice (1834, mother Catherine Roche). (3) Ring and Ballykinealy, Ballymacoda, where Michael Ahern farmed in 1853 and where Kate O'Neill's family lived; but no baptism of a Michael, son of Michael, has been found there.",
   "records": [
    {
     "label": "Candidate: Killeagh Catholic baptism, 9 Nov 1836: Michael, son of Michl Ahern and Mary Flyn; sponsors Patrick Murray and Bridget Tracy (surnames uncertain). NLI microfilm 04992/05, image 47 (via Ancestry)",
@@ -3296,10 +3300,11 @@
    }
   ],
   "checks": [
-   "To test the Killeagh candidate: look for more children of Michael Ahern and Mary Flyn/Flynn in Killeagh (any spelling, 1825-1850, including Hearn); their marriage (Killeagh or Youghal, about 1825-1836); and a Flynn or a Killeagh sponsor or witness among Michael's own children (the twins of 1882) or at his marriages.",
    "His death record (Youghal, after 1911) would give one more age; his burial place might link him to Killeagh (Aherns are buried at Killeagh and Clonpriest).",
    "The other Killeagh couple with a son Michael, Michael Ahern and Mary Long (Michael bapt. 29 Sep 1833), fits his census ages less well (he would have been 67 in 1901 and 77 in 1911, not 63 and 74).",
-   "His age varies in the records (shipwright of full age in 1868; 63 in 1901; 74 in 1911, so born about 1837)."
+   "His age varies in the records (shipwright of full age in 1868; 63 in 1901; 74 in 1911, so born about 1837).",
+   "What would decide it: Michael's own baptism with a named sponsor or townland; a link between the Youghal shipwright and Andrew Ahern of Monatrea (for example, Andrew or his children as sponsors or witnesses, or Michael working as a boat builder at Ferrypoint); a burial or headstone for Michael (1914) or for the boat builder (1867) naming family; or a Flynn or Long connection in Killeagh.",
+   "Mary Ahern, who reported the boat builder's death in 1867, could be a daughter or daughter-in-law: look for her in Kinsalebeg or Youghal."
   ],
   "refs": [],
   "searched": [
@@ -3376,6 +3381,25 @@
     "where": "Find a Grave, The Hill Cemetery, Ballymacoda",
     "what": "Ahern memorials (Kate O'Neill Ahern is there, d. 1891)",
     "found": "29 Ahern entries, none with inscriptions or family links; a Michael Aherne d. 21 Jun 1844 (too early to be the father)"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Civil death register images (irishgenealogy.ie, downloaded by John McCarthy)",
+    "what": "Michael Ahern deaths: 1867 aged 86; 1866 aged 32; 1914 aged 77",
+    "found": "1867: Monatrea, widower, 86, boat builder, informant Mary Ahern. 1866: Ballydahin (Killeagh district), bachelor farmer, 32, informant Denis Doyle. 1914: Market Place, Youghal, widower, 77, shopkeeper (our Michael)"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Griffith's Valuation (Libraries Ireland), Kinsalebeg",
+    "what": "occupiers of Monatray East, Middle and West",
+    "found": "Andrew Hearne and Michael Hearne share a house and garden at Monatray East (lessor Maurice Connolly); no other Aherns",
+    "url": "https://griffiths.librariesireland.ie/place/1323828"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Ancestry, Ireland Catholic Parish Registers (index and image)",
+    "what": "Clashmore and Kinsalebeg baptisms with father Michael Ahern, 1815-1845; children of Michael Ahern and Catherine Roche anywhere",
+    "found": "Only Maurice, 18 Jun 1834, son of Michael Ahern and Catherine Roche (sponsors Thomas Keefe and Jenny Walsh; no townland). Andrew Ahern married there in 1840 (Alicia) and 1843 (Margaret)"
    }
   ]
  },

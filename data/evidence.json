@@ -2639,5 +2639,81 @@
   "h": 365,
   "url": "https://griffiths.librariesireland.ie/record/335183",
   "via": "Griffith's Valuation, Libraries Ireland (valuation page 54052)"
+ },
+ {
+  "id": "ev-ahern-michael-1867-monatrea-death",
+  "file": "media/evidence/ahern-michael-1867-monatrea-death.jpg",
+  "thumb": "media/evidence/thumb/ahern-michael-1867-monatrea-death.jpg",
+  "title": "Michael Ahern, boat builder: civil death, Monatrea, 6 August 1867",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "No. 222: died 6 Aug 1867 at Monatrea; Michael Ahern, male, widower, 86, boat builder; senile decay, no medical attendance; informant Mary Ahern (her mark), present at the death, Monatrea. Monatrea (Monatray) is in Kinsalebeg parish, Co. Waterford, across the Blackwater from Youghal. The only Michael Ahern old enough to be the father of Michael Ahern of Youghal who died in the district between 1864 and 1893; not proven to be him.",
+  "year": 1867,
+  "people": [
+   "IUNK_AHERN_M"
+  ],
+  "prim": [],
+  "w": 1800,
+  "h": 363,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8192182",
+  "via": "Civil death register, Youghal district, 1867 (irishgenealogy.ie; image downloaded by John McCarthy)"
+ },
+ {
+  "id": "ev-ahern-michael-1866-ballydahin-death",
+  "file": "media/evidence/ahern-michael-1866-ballydahin-death.jpg",
+  "thumb": "media/evidence/thumb/ahern-michael-1866-ballydahin-death.jpg",
+  "title": "Michael Ahern, bachelor farmer: civil death, Ballydahin (Killeagh district), 13 January 1866",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "No. 114: died 13 Jan 1866 at Ballydahin; Michael Ahern, bachelor, 32, farmer; no medical attendance; informant Denis Doyle of Ballydahin, farmer's son, present at death. Probably the Michael baptised at Killeagh in 1833 to Michael Ahern and Mary Long, which would rule that baptism out for Michael Ahern of Youghal.",
+  "year": 1866,
+  "people": [
+   "IUNK_AHERN_M"
+  ],
+  "prim": [],
+  "w": 1800,
+  "h": 803,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8120041",
+  "via": "Civil death register, Killeagh registrar's district, Youghal union, 1866 (irishgenealogy.ie; image downloaded by John McCarthy)"
+ },
+ {
+  "id": "ev-ahern-michael-1914-youghal-death",
+  "file": "media/evidence/ahern-michael-1914-youghal-death.jpg",
+  "thumb": "media/evidence/thumb/ahern-michael-1914-youghal-death.jpg",
+  "title": "Michael Ahern: civil death, Market Place, Youghal, 2 January 1914",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "No. 474: died 2 Jan 1914 at Market Place, Youghal; Michael Ahern, widower, 77, shopkeeper; cystitis, collapse (certified); informant Margaret Keeffe, present at death, Chapel Lane; registered 5 Jan 1914.",
+  "year": 1914,
+  "people": [
+   "I262553312930"
+  ],
+  "prim": [],
+  "w": 1800,
+  "h": 278,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-5345804",
+  "via": "Civil death register, Youghal district, 1914 (irishgenealogy.ie; image downloaded by John McCarthy)"
+ },
+ {
+  "id": "ev-griffith-hearne-monatray-1851",
+  "file": "media/evidence/griffith-hearne-monatray-1851.jpg",
+  "thumb": "media/evidence/thumb/griffith-hearne-monatray-1851.jpg",
+  "title": "Griffith's Valuation, Monatray East, parish of Kinsalebeg, printed 1851",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Andrew Hearne and Michael Hearne share a house and garden (3 roods 31 perches) held from Maurice Connolly. Probably the Michael Ahern, boat builder, who died at Monatrea in 1867 aged 86. Andrew Ahern married at Clashmore and Kinsalebeg in 1840 and 1843.",
+  "year": 1851,
+  "people": [
+   "IUNK_AHERN_M"
+  ],
+  "prim": [],
+  "w": 1481,
+  "h": 812,
+  "url": "https://griffiths.librariesireland.ie/record/1323844",
+  "via": "Griffith's Valuation, Libraries Ireland (valuation page 301097)"
  }
 ]
