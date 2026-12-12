@@ -919,16 +919,38 @@ def apply(d):
             pr["events"].append({"type": "DEAT", "label": "Death", "date": "", "sort": None})
             note("I262552052830", "Recorded as deceased (date not yet entered), as confirmed by his son John.")
     if "I262552053461" in d["people"] and not any(e["type"] == "DEAT" for e in d["people"]["I262552053461"]["events"]):
-        d["people"]["I262552053461"]["events"].append({"type": "DEAT", "label": "Death", "date": "", "sort": None})
-        note("I262552053461", "Recorded as deceased (date not yet entered), as stated by his nephew John McCarthy, 2026.")
+        RIP = "Death notice, rip.ie, published 2 August 2009 (https://rip.ie/death-notice/jim-kennington-kilkenny-kilmoganny-78489)"
+        pj = d["people"]["I262552053461"]
+        pj["events"] += [ev("RESI", "Residence", "", None, "Blackbog, Kilkenny, Ireland"),
+                         ev("OCCU", "Occupation", "", None, None),
+                         ev("DEAT", "Death", "1 Aug 2009", [2009, 8, 1], "Dunmore Upper, Kilkenny, Ireland"),
+                         ev("BURI", "Burial", "3 Aug 2009", [2009, 8, 3], "St Paul's Church, Piltown, Kilkenny, Ireland")]
+        pj["events"][-3]["desc"] = "Formerly of the Ulster Bank"
+        pj.setdefault("aka", []).append("Jim Kennington")
+        note("I262552053461", f"Jim Kennington of Dunmore Upper, and late of Blackbog, Kilmoganny, formerly of the Ulster Bank, died on Saturday 1 August 2009. He reposed at his home, and after a funeral service at St Paul's Church, Piltown, on Monday 3 August he was buried in the adjoining churchyard ({RIP}). The notice names no relatives.")
+    # ---- Rory and Margaret's children (stated by John McCarthy, Dec 2026); all living, so the site shows names only ----
+    frm = famof("I262552052830", "I262552052814")
+    if frm and "IMCCSONJA1977" not in d["people"]:
+        for pid, g, sx, dt, so in [("IMCCSONJA1977", "Sonja", "F", "1977", [1977, 0, 0]), ("IMCCTHOMAS1980", "Thomas", "M", "1980", [1980, 0, 0]),
+                                   ("IMCCSARAH1984", "Sarah", "F", "Dec 1984", [1984, 12, 0])]:
+            addp(pid, g, "McCarthy", sx, [ev("BIRT", "Birth", dt, so)])
+        ch = d["families"][frm]["chil"]
+        for k in ("IMCCSONJA1977", "IMCCTHOMAS1980", "IMCCSARAH1984"):
+            d["people"][k]["famc"].append(frm)
+        d["families"][frm]["chil"] = ["IMCCSONJA1977", "IMCCTHOMAS1980"] + [c for c in ch if c not in ("IMCCSONJA1977", "IMCCTHOMAS1980", "IMCCSARAH1984")] + ["IMCCSARAH1984"]
+
     # ---- Percy and Olivia's other sons (stated by John McCarthy, Dec 2026: of that generation only Bobby is living) ----
     fpo = famof("I262552053010", "I262552053008")
     if fpo and "IKENAL" not in d["people"]:
-        addp("IKENAL", "Al", "Kennington", "M", [{"type": "DEAT", "label": "Death", "date": "", "sort": None}])
+        addp("IKENAL", "Albert (Al)", "Kennington", "M", [{"type": "DEAT", "label": "Death", "date": "", "sort": None}])
         addp("IKENBOBBY", "Bobby", "Kennington", "M", [])
+        addp("IKENJANEBOBBY", "Jane", "", "F", [])
+        d["people"]["IKENJANEBOBBY"]["living_hint"] = True
+        addfam("FKENBOBBY", "IKENBOBBY", "IKENJANEBOBBY", None, None, None)
+        note("IKENJANEBOBBY", "Jane, wife of Bobby Kennington, was from Paulstown, Co. Kilkenny; maiden name not yet known (John McCarthy, 2026).")
         for k in ("IKENAL", "IKENBOBBY"):
             d["families"][fpo]["chil"].append(k); d["people"][k]["famc"].append(fpo)
-        note("IKENAL", "Son of Percy Kennington and Olivia Carr, named 'Al' in the Kennington family album (Stoneyford School with Bobby, Jimmy and Margaret; and a 1945 snapshot). Recorded as deceased, as stated by his nephew John McCarthy, 2026; full name and dates still to be added.")
+        note("IKENAL", "Albert ('Al'), son of Percy Kennington and Olivia Carr, named 'Al' in the Kennington family album (Stoneyford School with Bobby, Jimmy and Margaret; and a 1945 snapshot). Recorded as deceased, as stated by his nephew John McCarthy, 2026; full name and dates still to be added.")
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]
         for e in pr["events"]:

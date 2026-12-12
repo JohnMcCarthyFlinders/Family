@@ -154,6 +154,8 @@ def redact_living(data):
         for i, p in P.items():
             if i in dead or i in living:
                 continue
+            if p.get("living_hint"):
+                living.add(i); continue
             b = born[i]
             if b is not None:
                 if b > LIVING_CUTOFF: living.add(i)
@@ -167,6 +169,7 @@ def redact_living(data):
     for i in living:
         p = P[i]
         p.update(events=[], aka=[], cites=[], media=[], living=True)
+        p.pop("living_hint", None)
         data["notes"].pop(i, None)
     for f in F.values():
         if f["husb"] in living or f["wife"] in living:
