@@ -161,9 +161,9 @@ Applied to Ancestry (10 Dec, after John's register screenshots): Hannah Byrne no
 
 ## 12 Dec 2026: how sure is each link (John's request)
 - Every child–parent link has one of three levels, shown on the tree chart by colour, line style and a symbol, and beside each parent on a person's page:
-  - **Proven ✓** (green, solid): an original record names this parent of this child (register entry, civil record, census return giving the relationship, a deed), or the family knows it first-hand.
-  - **Probable ≈** (amber, solid): a record index or transcription names them but the original hasn't been seen, or strong indirect evidence (sponsors, land, DNA, names) points this way.
-  - **Tentative ?** (red, dotted): from other people's trees, record hints or tradition, or a name-and-age match only. These are the research targets.
+  - **Proven ✓** (dark green, solid): an original record names this parent of this child (register entry, civil record, census return giving the relationship, a deed), or the family knows it first-hand.
+  - **Probable ≈** (bright green, solid): a record index or transcription names them but the original hasn't been seen, or strong indirect evidence (sponsors, land, DNA, names) points this way.
+  - **Tentative ?** (orange, dotted; John chose orange because red would suggest a known wrong link): from other people's trees, record hints or tradition, or a name-and-age match only. These are the research targets.
 - `tools/certainty.py` seeds the levels from the evidence (record captures in evidence.json, record links in research.json, census households, source types: "Ancestry Family Trees", Geneanet and GenealogieOnline count as other people's trees; "probable"/"possible" in the correction notes). Hand decisions go in its `OVERRIDES` table, keyed `child>parent` (or `child>*`), with the reason in plain words: the site shows it on hover.
 - When a finding proves or weakens a link, add an override (or the note/record that the seed reads) and rerun certainty.py.
-- First-hand family knowledge covers Percy and Olivia's descendants, John's parents and their parents.
+- First-hand family knowledge (proven, whatever the notes say) covers every descendant of Percy and Olivia (John knows them all; no records needed for the cousins), John's parents, and their parents. Percy's and Catherine Kickham's parentage is also family knowledge; their civil birth index entries are linked, and the register images are still to read.

@@ -687,3 +687,17 @@ Sarah Taylor of Silverspring, Co. Kilkenny, was the sister of John Taylor, a far
 addk("ILYNDONCATHERINE1820", """
 Catherine Lynden, of Gurtrush, daughter of Richard Lynden, cabinet maker, married William Norwood, a farmer of Gurtrush and son of John Norwood, in Fiddown Church on 14 February 1846. The marriage was by licence, and both were 26. The witnesses were John Norwood and George Lynden, probably her brother. The Norwoods had held part of Gurtrush since at least the 1780s.
 """, [], ["Her children and later life are not yet traced."], [])
+
+# ---- 12 Dec 2026: civil records for Percy Kennington and Catherine Kickham (parentage known to the family) ----
+B1912RPK = ig("Civil birth: Richard (Percy) Kennington, 1 May 1912, Carrick-on-Suir district; mother's birth surname Kennington", "cibi-962718")
+B1911CK = ig("Civil birth: Catherine Kickham, 11 Jul 1911, Youghal district; mother's birth surname Ahern", "cibi-1108527")
+M1941CK = ig("Civil marriage: Catherine Kickham and Robert McCarthy, 2 Sep 1941, Clogheen district", "cima-1377760")
+R["I262552053010"]["records"] = R["I262552053010"].get("records", []) + [B1912RPK]
+R["I262552053010"]["checks"] = R["I262552053010"].get("checks", []) + [
+    "Percy's civil birth register entry (image: https://www.irishgenealogy.ie/files/civil/birth_returns/births_1912/01489/1605654.pdf) should name James Kennington and Margaret Kennington (née Kennington) and the townland; read it and add a capture. His parentage is known to the family."]
+R["I262552053080"]["records"] = R["I262552053080"].get("records", []) + [B1911CK, M1941CK]
+R["I262552053080"]["checks"] = [
+    "The civil birth index gives 11 July 1911 (Youghal; mother Ahern), but the tree has 11 August 1911. Read the register entry (image: https://www.irishgenealogy.ie/files/civil/birth_returns/births_1911/01516/1615934.pdf), which names her parents, and correct the date. Her parentage is known to the family.",
+    "Her 1941 marriage register (image: https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1941/08827/5191862.pdf) gives both fathers' names and occupations, and the church.",
+] + R["I262552053080"].get("checks", [])[1:]
+R["I262552053082"]["records"] = R["I262552053082"].get("records", []) + [M1941CK]

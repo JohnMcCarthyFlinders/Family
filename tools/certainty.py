@@ -2,12 +2,12 @@
 
 Every link between a child and one parent gets one of three levels:
 
-  proven    ✓  An original record names this parent of this child (a register entry, a civil
+  proven    ✓ (dark green)  An original record names this parent of this child (a register entry, a civil
                record or a census return giving the relationship), or the family knows it
                first-hand. Nothing conflicts.
-  probable  ≈  A record index or transcription names them but the original hasn't been seen,
+  probable  ≈ (bright green)  A record index or transcription names them but the original hasn't been seen,
                or strong indirect evidence (sponsors, land, DNA, names, places) points this way.
-  tentative ?  Taken from other people's trees, record hints or family tradition, or resting on
+  tentative ? (orange)  Taken from other people's trees, record hints or family tradition, or resting on
                a name and age match alone. Needs research before it is relied on.
 
 The levels are seeded from the evidence held for the child (see classify()), and OVERRIDES
@@ -24,6 +24,8 @@ D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 OVERRIDES = {
     "ILYNDONRICHARD1811>ILYNDONTHOMAS1811": ("proven", "Registry of Deeds memorial 439963 (15 May 1811), read in full: Thomas Lyndon of Gurtrush made over his interest in the farm to his son Richard, cabinet maker of Waterford."),
     "I262553312930>IAHERNMICHSR": ("proven", "Both of Michael's marriages at Youghal (1868 and 1893) name his father as Michael Ahern; the 1868 register calls him a farmer."),
+    "I262552053010>*": ("proven", "Known first-hand to the family. Civil birth, 1 May 1912, Carrick-on-Suir district, mother's birth surname Kennington (irishgenealogy.ie cibi-962718)."),
+    "I262552053080>*": ("proven", "Known first-hand to the family. Civil birth, 11 Jul 1911, Youghal district, mother's birth surname Ahern (irishgenealogy.ie cibi-1108527)."),
     "IONEILLKATE>IMCCARTHYMARY_ON": ("probable", "The index of Kate's 1868 Youghal marriage (Ancestry record 9271952) names her parents as Edmond O'Neil and Mary McCarthy; the register image hasn't been checked."),
 }
 
@@ -111,6 +113,8 @@ def main():
 
     def classify(c, p):
         sexp = P[p].get("sex")
+        if c in known:
+            return "proven", "Known first-hand to the family."
         # Doubt is read only from text written about this person's own parentage: the correction notes
         # and the notes on their birth or baptism, not the biography (which talks about their children too).
         texts = list(N.get(c, [])) + [e.get("note", "") for e in P[c]["events"] if e["type"] in ("BIRT", "BAPM", "CHR")]
@@ -150,8 +154,6 @@ def main():
                 # child must be a child in that census, not the head with a parent living in
                 return "proven", f"{y} census: listed in the same household as {nm(p)}, with the relationship given."
 
-        if c in known and not doubt:
-            return "proven", "Known first-hand to the family."
 
         if weak:
             return "tentative", weak[0]
