@@ -144,7 +144,7 @@ def _year(p, types):
 
 def redact_living(data):
     """Public-site privacy (John McCarthy's rule, Dec 2026): anyone who may still be living keeps
-    only their name and family links. Dates, places, notes and sources are removed from the published
+    only their name, family links and one undated, town-level place of residence. Dates, places, notes and sources are removed from the published
     data, and marriages involving them lose their date and place."""
     P, F = data["people"], data["families"]
     dead = {i for i, p in P.items() if any(e["type"] in ("DEAT", "BURI", "PROB") for e in p["events"])}
@@ -168,14 +168,16 @@ def redact_living(data):
                 living.add(i)
     for i in living:
         p = P[i]
-        p.update(events=[], aka=[], cites=[], media=[], living=True)
+        towns = [{"type": "RESI", "label": "Residence", "date": "", "sort": None, "place": e["place"]}
+                 for e in p["events"] if e["type"] == "RESI" and e.get("place")][-1:]  # town-level place only, undated
+        p.update(events=towns, aka=[], cites=[], media=[], living=True)
         p.pop("living_hint", None)
         data["notes"].pop(i, None)
     for f in F.values():
         if f["husb"] in living or f["wife"] in living:
             f["events"] = []
     data["living"] = sorted(living)
-    print(len(living), "possibly living: dates and places withheld")
+    print(len(living), "possibly living: dates withheld, town only")
 
 
 def main(src, dst):

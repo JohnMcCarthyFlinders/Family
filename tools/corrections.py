@@ -957,7 +957,8 @@ def apply(d):
             d["families"][fpo]["chil"].append(k); d["people"][k]["famc"].append(fpo)
         note("IKENAL", "Albert ('Al'), son of Percy Kennington and Olivia Carr, named 'Al' in the Kennington family album (Stoneyford School with Bobby, Jimmy and Margaret; and a 1945 snapshot). Recorded as deceased, as stated by his nephew John McCarthy, 2026; full name and dates still to be added.")
     # ---- Percy and Olivia's descendants (stated by John McCarthy, 12 Dec 2026) ----
-    # Living people: names and family links only (no dates or places are stored here, as this file is public).
+    # Living people: names, family links and a town-level place of residence only (John's rule, Dec 2026).
+    # No dates, addresses or Eircodes go in this file: it is public.
     def living(pid, given, surname, sex):
         addp(pid, given, surname, sex, [])
         d["people"][pid]["living_hint"] = True
@@ -998,6 +999,18 @@ def apply(d):
             living(pid, g, sn, sx)
             h, w = (sp, pid) if sx == "F" else (pid, sp)
             addfam(fid, h, w, None, None, None)
+
+    # ---- Town-level residence for living relatives (stated by John McCarthy, 12 Dec 2026) ----
+    TOWN = {"IKENBOBBY": "Blackbog, Kilkenny, Ireland", "IKENGEORGE": "Dublin, Ireland", "IKENIRENE": "Dublin, Ireland",
+            "IKENROBERTB": "Blackbog, Kilkenny, Ireland", "IKENOLIVIAB": "Blackbog, Kilkenny, Ireland", "ICOMERFORDGERRY": "Blackbog, Kilkenny, Ireland",
+            "IKENJOHNB": "Kilkenny City, Kilkenny, Ireland", "IKENBRID": "Kilkenny City, Kilkenny, Ireland",
+            "IKENMIRIAM": "Dunmore Upper, Kilkenny, Ireland", "IKENNEIL": "Portlaoise, Laois, Ireland",
+            "IBRISCOESHAYLEE": "Pembroke Dock, Pembrokeshire, Wales", "IBREENCAROLINE": "Pembroke Dock, Pembrokeshire, Wales",
+            "IBREENAIDEN": "Pembroke Dock, Pembrokeshire, Wales", "IBREENJACKIE": "Wexford Town, Wexford, Ireland",
+            "IKILGANNONMICHAEL": "Wexford Town, Wexford, Ireland"}
+    for pid, town in TOWN.items():
+        if pid in d["people"] and not any(e["type"] == "RESI" for e in d["people"][pid]["events"]):
+            d["people"][pid]["events"].append(ev("RESI", "Residence", "", None, town))
 
     if "I262552052830" in d["people"]:
         pr = d["people"]["I262552052830"]

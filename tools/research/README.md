@@ -147,6 +147,6 @@ Applied to Ancestry (10 Dec, after John's register screenshots): Hannah Byrne no
 
 ## 11 Dec 2026: living people (John's choice: names and family links only)
 - `gedcom2json.redact_living()` runs after corrections. Anyone with no death or burial recorded who was born after 1926 is treated as possibly living. So is anyone with no dates whose parents were born after 1901, or whose spouse or child was born after 1926.
-- For those people, every event, alias, citation, note and media link is removed from the published data. Marriages involving them lose their date and place, `research.py` publishes no entry for them, and the site shows "living".
+- For those people, every event (except one undated, town-level residence), alias, citation, note and media link is removed from the published data. Marriages involving them lose their date and place, `research.py` publishes no entry for them, and the site shows "living".
 - To add a living descendant, give them a name and family links in corrections.py as normal. Their dates can go in too; the redaction removes them before publishing.
 - Someone who has died but has no death date needs a dateless DEAT event (as for Rory and Jimmy), or they'll be hidden.

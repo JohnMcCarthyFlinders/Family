@@ -967,7 +967,7 @@ const mayBeLiving = p => p.living || (!deathEv(p) && (yr(birthEv(p)) ?? 0) > 192
 /* A plain narrative built from the tree when no researched biography exists */
 function autoBio(id){
   const p = P[id], he = p.sex==="F"?"She":p.sex==="M"?"He":"They", his = p.sex==="F"?"her":p.sex==="M"?"his":"their";
-  if (mayBeLiving(p)) return `<p class="empty">This person may still be living, so only their name and family links are shown here.</p>`;
+  if (mayBeLiving(p)) return `<p class="empty">This person may still be living, so only their name, family links and the town they live in are shown here.</p>`;
   const out = [], b = birthEv(p), par = parentsOf(id);
   const fa = par.find(x=>P[x].sex==="M"), mo = par.find(x=>P[x].sex==="F");
   const at = e => e.place ? ` at ${esc(e.place)}` : "";
