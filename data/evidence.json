@@ -1911,5 +1911,70 @@
   "h": 571,
   "url": "",
   "via": "Kennington family pics album (John McCarthy's Facebook), scanned at Blackbog"
+ },
+ {
+  "id": "ev-kennington-percy-1912-birth",
+  "file": "media/evidence/kennington-percy-1912-birth.jpg",
+  "thumb": "media/evidence/thumb/kennington-percy-1912-birth.jpg",
+  "title": "Richard Percy (Percy) Kennington: civil birth register, Piltown, 1 May 1912",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Piltown registrar's district, Carrick-on-Suir union, Co. Kilkenny, entry 6. Born first May 1912 at the Avenue: Richard Percy, male. Father James Kennington, the Avenue, farmer. Mother Margaret Kennington, formerly Kennington. Informant Ellie Kennington, present at birth, the Avenue. Registered twenty-fifth June 1912.",
+  "year": 1912,
+  "people": [
+   "I262552053010",
+   "I262552727415",
+   "I262552727468",
+   "I262557103920"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 877,
+  "url": "https://www.irishgenealogy.ie/view?record_id=cibi-962718",
+  "via": "General Register Office civil registers, irishgenealogy.ie (image supplied by John McCarthy)"
+ },
+ {
+  "id": "ev-kickham-catherine-1911-birth",
+  "file": "media/evidence/kickham-catherine-1911-birth.jpg",
+  "thumb": "media/evidence/thumb/kickham-catherine-1911-birth.jpg",
+  "title": "Catherine Mary Kickham: civil birth register, Youghal, 11 July 1911",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Youghal district, entry 558. Born eleventh July 1911 at Market Quay: Catherine Mary, female. Father Patrick Kickham, Market Quay, book-keeper. Mother Bridget Kickham, formerly Ahern. Informant Patrick Kickham, father, Market Quay. Registered eleventh August 1911 (so 11 August, in the tree before, was the registration date).",
+  "year": 1911,
+  "people": [
+   "I262552053080",
+   "I262552054140",
+   "I262552054143"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 361,
+  "url": "https://www.irishgenealogy.ie/view?record_id=cibi-1108527",
+  "via": "General Register Office civil registers, irishgenealogy.ie (image supplied by John McCarthy)"
+ },
+ {
+  "id": "ev-mccarthy-kickham-1941-marriage",
+  "file": "media/evidence/mccarthy-kickham-1941-marriage.jpg",
+  "thumb": "media/evidence/thumb/mccarthy-kickham-1941-marriage.jpg",
+  "title": "Robert G. McCarthy and Catherine Mary Kickham: marriage, St Mary's, Cahir, 2 September 1941",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Clogheen superintendent registrar's district, Cahir registrar's district, Co. Tipperary, entry 18; Roman Catholic Church of Saint Mary. 2 September 1941: Robert G. McCarthy, full age, bachelor, bank clerk, Turner's Cross, Cork; father John McCarthy, banker. Catherine Mary Kickham, full age, spinster, Abbey House, Enniscorthy; father Patrick Kickham, merchant. Witnesses Dermot Barry and Rosemary Kickham. Priest Hugh O'Kene (?) C.P. Registered 11 September 1941. Note: the tree's father for Robert is Thomas Patrick McCarthy (died 1913), not John; see Robert's open questions.",
+  "year": 1941,
+  "people": [
+   "I262552053082",
+   "I262552053080",
+   "I262552054140",
+   "I262552054149"
+  ],
+  "prim": [],
+  "w": 2200,
+  "h": 732,
+  "url": "https://www.irishgenealogy.ie/view?record_id=cima-1377760",
+  "via": "General Register Office civil registers, irishgenealogy.ie (image supplied by John McCarthy)"
  }
 ]

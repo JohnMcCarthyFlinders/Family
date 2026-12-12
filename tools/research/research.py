@@ -86,9 +86,9 @@ Mary Walsh married John Kickham at Ballyneale, Co. Tipperary, in September 1866 
  ["The 1901 census gives her birthplace as Co. Kilkenny, while the tree has Mullennaglogh, Co. Tipperary. The two are close to the county boundary, but one of them is wrong."])
 
 add("I262552053080", """
-Catherine Kickham was born at Youghal, Co. Cork, on 11 August 1911, four months after the census found her parents, Patrick Kickham and Bridget Ahern, living above her grandfather Michael Ahern's shop on Market Quay. She grew up in Enniscorthy, Co. Wexford, with her younger sisters Rosemary and Ellen and brother John.
+Catherine Mary Kickham was born at Market Quay, Youghal, Co. Cork, on 11 July 1911, three months after the census found her parents, Patrick Kickham and Bridget Ahern, living above her grandfather Michael Ahern's shop on Market Quay. She grew up in Enniscorthy, Co. Wexford, with her younger sisters Rosemary and Ellen and brother John.
 
-She married Robert Gerald McCarthy, and their son Rory was born in Cork in 1944. She later lived at Foxrock, Dublin, and died at Leeson Park, Dublin, on 12 June 2001, aged 89.
+Her father, then a book-keeper, registered the birth a month later. On 2 September 1941, living at Abbey House, Enniscorthy, she married Robert G. McCarthy, a bank clerk of Turner's Cross, Cork, in the Catholic church of St Mary at Cahir, Co. Tipperary; her sister Rosemary was a witness. Their son Rory was born in Cork in 1944. She later lived at Foxrock, Dublin, and died at Leeson Park, Dublin, on 12 June 2001, aged 89.
 """, [], ["Her birth and death details rest on a family-tree source. A civil birth registration from Youghal in 1911 would confirm them."])
 
 # ---- Kennington / Gamble / Lyndon ----

@@ -691,13 +691,9 @@ Catherine Lynden, of Gurtrush, daughter of Richard Lynden, cabinet maker, marrie
 # ---- 12 Dec 2026: civil records for Percy Kennington and Catherine Kickham (parentage known to the family) ----
 B1912RPK = ig("Civil birth: Richard (Percy) Kennington, 1 May 1912, Carrick-on-Suir district; mother's birth surname Kennington", "cibi-962718")
 B1911CK = ig("Civil birth: Catherine Kickham, 11 Jul 1911, Youghal district; mother's birth surname Ahern", "cibi-1108527")
+B1909RGM = ig("Civil birth: Robert Mc Carthy, 13 Feb 1909, Kilmallock district; mother's birth surname Fitzgerald", "cibi-923243")
 M1941CK = ig("Civil marriage: Catherine Kickham and Robert McCarthy, 2 Sep 1941, Clogheen district", "cima-1377760")
 R["I262552053010"]["records"] = R["I262552053010"].get("records", []) + [B1912RPK]
-R["I262552053010"]["checks"] = R["I262552053010"].get("checks", []) + [
-    "Percy's civil birth register entry (image: https://www.irishgenealogy.ie/files/civil/birth_returns/births_1912/01489/1605654.pdf) should name James Kennington and Margaret Kennington (née Kennington) and the townland; read it and add a capture. His parentage is known to the family."]
 R["I262552053080"]["records"] = R["I262552053080"].get("records", []) + [B1911CK, M1941CK]
-R["I262552053080"]["checks"] = [
-    "The civil birth index gives 11 July 1911 (Youghal; mother Ahern), but the tree has 11 August 1911. Read the register entry (image: https://www.irishgenealogy.ie/files/civil/birth_returns/births_1911/01516/1615934.pdf), which names her parents, and correct the date. Her parentage is known to the family.",
-    "Her 1941 marriage register (image: https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1941/08827/5191862.pdf) gives both fathers' names and occupations, and the church.",
-] + R["I262552053080"].get("checks", [])[1:]
-R["I262552053082"]["records"] = R["I262552053082"].get("records", []) + [M1941CK]
+R["I262552053082"]["checks"] = ["Conflict to resolve: the 1941 marriage register names Robert's father as 'John McCarthy, banker', but the 1911 census has Robert, 2, in the household of Thomas Patrick McCarthy and Norah at Mortlestown, and his civil birth index entry (13 Feb 1909, Kilmallock district, mother's birth surname Fitzgerald) fits Norah, who married Thomas Patrick in 1896. The 1941 entry is probably a slip, but the birth register entry names the father: read it (image: https://www.irishgenealogy.ie/files/civil/birth_returns/births_1909/01618/1648743.pdf)."] + R["I262552053082"].get("checks", [])
+R["I262552053082"]["records"] = [B1909RGM] + R["I262552053082"].get("records", []) + [M1941CK]

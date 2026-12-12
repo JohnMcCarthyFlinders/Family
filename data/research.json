@@ -36,8 +36,12 @@
   ]
  },
  "I262552053082": {
-  "bio": "Robert Gerald McCarthy was born at Kilfinane, Co. Limerick, on 13 February 1909, the son of Thomas Patrick McCarthy, a shopkeeper and farmer, and Norah Fitzgerald. He appears as \"Robert, 2\" in the family's 1911 census return at Mortlestown, Ardpatrick, alongside his parents, his sister Kathleen, his brothers Tom and Patrick, the baby Nora and a grandmother.\n\nHis father died when Robert was four. He married Catherine Kickham, a Youghal-born woman whose family had moved to Enniscorthy, and their son Rory was born in Cork in 1944. Robert died at Clonmel, Co. Tipperary, on 1 May 1967, aged 58.\n\nFamily notes remember Robert as working in a bank, possibly the Royal Irish Bank.",
+  "bio": "Robert Gerald McCarthy was born at Kilfinane, Co. Limerick, on 13 February 1909, the son of Thomas Patrick McCarthy, a shopkeeper and farmer, and Norah Fitzgerald. He appears as \"Robert, 2\" in the family's 1911 census return at Mortlestown, Ardpatrick, alongside his parents, his sister Kathleen, his brothers Tom and Patrick, the baby Nora and a grandmother.\n\nHis father died when Robert was four. He married Catherine Kickham, a Youghal-born woman whose family had moved to Enniscorthy, and their son Rory was born in Cork in 1944. Robert died at Clonmel, Co. Tipperary, on 1 May 1967, aged 58.\n\nFamily notes remember Robert as working in a bank, possibly the Royal Irish Bank. When he married Catherine Mary Kickham at St Mary's, Cahir, on 2 September 1941, he was a bank clerk living at Turner's Cross, Cork. The marriage register names his father as \"John McCarthy, banker\", which does not match Thomas Patrick McCarthy, the farmer and shopkeeper who died in 1913; see the open questions below.",
   "records": [
+   {
+    "label": "Civil birth: Robert Mc Carthy, 13 Feb 1909, Kilmallock district; mother's birth surname Fitzgerald (irishgenealogy.ie index)",
+    "url": "https://www.irishgenealogy.ie/view?record_id=cibi-923243"
+   },
    {
     "label": "1911 census return, Mortlestown (Form A, p.1)",
     "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002734412"
@@ -48,6 +52,7 @@
    }
   ],
   "checks": [
+   "Conflict to resolve: the 1941 marriage register names Robert's father as 'John McCarthy, banker', but the 1911 census has Robert, 2, in the household of Thomas Patrick McCarthy and Norah at Mortlestown, and his civil birth index entry (13 Feb 1909, Kilmallock district, mother's birth surname Fitzgerald) fits Norah, who married Thomas Patrick in 1896. The 1941 entry is probably a slip, but the birth register entry names the father: read it (image: https://www.irishgenealogy.ie/files/civil/birth_returns/births_1909/01618/1648743.pdf).",
    "To revisit: his civil marriage entry on irishgenealogy.ie (marriages are online to about 1950), which would give both fathers' names and occupations; death notices in the Limerick Leader or the Irish Independent (Irish Newspaper Archives, NLI reading room free access)."
   ]
  },
@@ -268,7 +273,7 @@
   ]
  },
  "I262552053080": {
-  "bio": "Catherine Kickham was born at Youghal, Co. Cork, on 11 August 1911, four months after the census found her parents, Patrick Kickham and Bridget Ahern, living above her grandfather Michael Ahern's shop on Market Quay. She grew up in Enniscorthy, Co. Wexford, with her younger sisters Rosemary and Ellen and brother John.\n\nShe married Robert Gerald McCarthy, and their son Rory was born in Cork in 1944. She later lived at Foxrock, Dublin, and died at Leeson Park, Dublin, on 12 June 2001, aged 89.",
+  "bio": "Catherine Mary Kickham was born at Market Quay, Youghal, Co. Cork, on 11 July 1911, three months after the census found her parents, Patrick Kickham and Bridget Ahern, living above her grandfather Michael Ahern's shop on Market Quay. She grew up in Enniscorthy, Co. Wexford, with her younger sisters Rosemary and Ellen and brother John.\n\nHer father, then a book-keeper, registered the birth a month later. On 2 September 1941, living at Abbey House, Enniscorthy, she married Robert G. McCarthy, a bank clerk of Turner's Cross, Cork, in the Catholic church of St Mary at Cahir, Co. Tipperary; her sister Rosemary was a witness. Their son Rory was born in Cork in 1944. She later lived at Foxrock, Dublin, and died at Leeson Park, Dublin, on 12 June 2001, aged 89.",
   "records": [
    {
     "label": "Civil birth: Catherine Kickham, 11 Jul 1911, Youghal district; mother's birth surname Ahern (irishgenealogy.ie index)",
@@ -280,8 +285,6 @@
    }
   ],
   "checks": [
-   "The civil birth index gives 11 July 1911 (Youghal; mother Ahern), but the tree has 11 August 1911. Read the register entry (image: https://www.irishgenealogy.ie/files/civil/birth_returns/births_1911/01516/1615934.pdf), which names her parents, and correct the date. Her parentage is known to the family.",
-   "Her 1941 marriage register (image: https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1941/08827/5191862.pdf) gives both fathers' names and occupations, and the church.",
    "A family note calls her 'Catherine McCarthy née Kickham from Kilfinnan, Limerick'. Kilfinane was her husband's home town; her own family were in Youghal and Enniscorthy."
   ]
  },
@@ -557,7 +560,7 @@
   ]
  },
  "I262552053010": {
-  "bio": "Richard Percival (\"Percy\") Kennington was born at Ballyglassoon, Fiddown, on 1 May 1912 and baptised on 16 June. He was a son of James and Maggie Kennington. Two of his brothers had died as babies.\n\nHe married Olivia Carr of Raheenarran in 1935. They lived at Blackbog, near Kilmoganny, not far from Olivia's family, and had six children: James (Jimmy), Margaret, William, Albert (Al), Bobby and Sara. Olivia died in July 1970. Percy died on 8 October 1993, aged 81, and was buried at Piltown on 11 October.",
+  "bio": "Richard Percival (\"Percy\") Kennington was born at the Avenue, Piltown, on 1 May 1912 and baptised on 16 June. He was a son of James and Maggie Kennington; his father was then farming at the Avenue, and his aunt Ellie Kennington was present at the birth and registered it. Two of his brothers had died as babies.\n\nHe married Olivia Carr of Raheenarran in 1935. They lived at Blackbog, near Kilmoganny, not far from Olivia's family, and had six children: James (Jimmy), Margaret, William, Albert (Al), Bobby and Sara. Olivia died in July 1970. Percy died on 8 October 1993, aged 81, and was buried at Piltown on 11 October.",
   "records": [
    {
     "label": "Civil birth: Richard (Percy) Kennington, 1 May 1912, Carrick-on-Suir district; mother's birth surname Kennington (irishgenealogy.ie index)",
@@ -565,8 +568,7 @@
    }
   ],
   "checks": [
-   "The Kennington family album (Facebook, 2022) shows Al, Bobby, Jimmy and Margaret going to Stoneyford School together, and Al, Bobby and Jimmy photographed together in 1945. Percy and Olivia's six children are now all in the tree: James (Jimmy), Margaret, William, Albert (Al), Bobby and Sara, with their families as given by John McCarthy in December 2026. Of the six only Bobby is living. Still missing: birth years for Albert, Bobby and Sara, and William's family, if he had one; check the Thomastown birth registrations 1936–1950 for Kennington.",
-   "Percy's civil birth register entry (image: https://www.irishgenealogy.ie/files/civil/birth_returns/births_1912/01489/1605654.pdf) should name James Kennington and Margaret Kennington (née Kennington) and the townland; read it and add a capture. His parentage is known to the family."
+   "The Kennington family album (Facebook, 2022) shows Al, Bobby, Jimmy and Margaret going to Stoneyford School together, and Al, Bobby and Jimmy photographed together in 1945. Percy and Olivia's six children are now all in the tree: James (Jimmy), Margaret, William, Albert (Al), Bobby and Sara, with their families as given by John McCarthy in December 2026. Of the six only Bobby is living. Still missing: birth years for Albert, Bobby and Sara, and William's family, if he had one; check the Thomastown birth registrations 1936–1950 for Kennington."
   ],
   "refs": [
    {

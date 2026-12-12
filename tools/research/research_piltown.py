@@ -121,7 +121,7 @@ Moses Kennington, the eldest son of James and Maggie Kennington, was born at Bal
 """, [rec("1911 census return, Ballyglassoon (Form A, p.1)", "nai002627195")], [], [REG, KCH])
 
 addk("I262552053010", """
-Richard Percival ("Percy") Kennington was born at Ballyglassoon, Fiddown, on 1 May 1912 and baptised on 16 June. He was a son of James and Maggie Kennington. Two of his brothers had died as babies.
+Richard Percival ("Percy") Kennington was born at the Avenue, Piltown, on 1 May 1912 and baptised on 16 June. He was a son of James and Maggie Kennington; his father was then farming at the Avenue, and his aunt Ellie Kennington was present at the birth and registered it. Two of his brothers had died as babies.
 
 He married Olivia Carr of Raheenarran in 1935. They lived at Blackbog, near Kilmoganny, not far from Olivia's family, and had six children: James (Jimmy), Margaret, William, Albert (Al), Bobby and Sara. Olivia died in July 1970. Percy died on 8 October 1993, aged 81, and was buried at Piltown on 11 October.
 """, [], [], [REG, KCH])
@@ -268,7 +268,7 @@ Olivia Carr, the youngest child of William Warren Carr and Sarah Daniel, was bor
 """, [rec("1911 census return, Raheenarran (Form A, p.1)", "nai002626910")], [], [VD, REG])
 
 # ---- McCarthy family notes ----
-R["I262552053082"]["bio"] += "\n\nFamily notes remember Robert as working in a bank, possibly the Royal Irish Bank."
+R["I262552053082"]["bio"] += "\n\nFamily notes remember Robert as working in a bank, possibly the Royal Irish Bank. When he married Catherine Mary Kickham at St Mary's, Cahir, on 2 September 1941, he was a bank clerk living at Turner's Cross, Cork. The marriage register names his father as "John McCarthy, banker", which does not match Thomas Patrick McCarthy, the farmer and shopkeeper who died in 1913; see the open questions below."
 R["I262552053080"]["checks"].append("A family note calls her 'Catherine McCarthy née Kickham from Kilfinnan, Limerick'. Kilfinane was her husband's home town; her own family were in Youghal and Enniscorthy.")
 
 # ===================== Which Moses? (Dec 2026 research) =====================

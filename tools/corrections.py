@@ -1037,6 +1037,7 @@ def apply(d):
         if d["people"]["I262552053401"]["given"] == "William":
             d["people"]["I262552053401"]["given"] = "William Warren"
 
+    registers_12dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1048,3 +1049,43 @@ def apply(d):
     d["notes"] = NOTES
     d["corrections"] = LOG
     return d
+
+
+def registers_12dec2026(d):
+    """Civil registers read from John McCarthy's images, 12 Dec 2026: Percy Kennington's birth (1912),
+    Catherine Kickham's birth (1911) and her marriage to Robert G. McCarthy (1941). Runs once."""
+    P, F = d["people"], d["families"]
+    if any(e.get("note", "").startswith("Register 1941") for e in F.get("F18", {}).get("events", [])): return
+    def e(t, label, date, sort, place=None, note_=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if note_: x["note"] = note_
+        return x
+    def setev(pid, t, **kw):
+        for x in P[pid]["events"]:
+            if x["type"] == t: x.update({k: v for k, v in kw.items() if v is not None}); return
+    # Percy: born at the Avenue, Piltown
+    if "I262552053010" in P:
+        setev("I262552053010", "BIRT", place="The Avenue, Piltown, Kilkenny, Ireland",
+              note="Register 1912: Richard Percy, son of James Kennington, farmer, of the Avenue, and Margaret Kennington formerly Kennington; informant Ellie Kennington, present at birth, the Avenue; registered 25 Jun 1912, Piltown")
+        note("I262552053010", "Birthplace corrected to the Avenue, Piltown (civil birth register, Piltown district, entry 6, 1912: 'Richard Percy', father James Kennington, farmer, the Avenue; mother Margaret Kennington formerly Kennington; informant Ellie Kennington, present at birth). Ellie was probably Maggie's sister Ellen.")
+    # Catherine: born 11 July 1911 (11 August was the registration date)
+    if "I262552053080" in P:
+        setev("I262552053080", "BIRT", date="11 Jul 1911", sort=[1911, 7, 11], place="Market Quay, Youghal, Cork, Ireland",
+              note="Register 1911: Catherine Mary, daughter of Patrick Kickham, book-keeper, Market Quay, and Bridget Kickham formerly Ahern; informant her father; registered 11 Aug 1911")
+        aka = P["I262552053080"].setdefault("aka", [])
+        if "Catherine Mary Kickham" not in aka: aka.append("Catherine Mary Kickham")
+        P["I262552053080"]["events"].append(e("RESI", "Residence", "2 Sep 1941", [1941, 9, 2], "Abbey House, Enniscorthy, Wexford, Ireland"))
+        note("I262552053080", "Birth date corrected from 11 August to 11 July 1911: the civil register (Youghal, entry 558) gives 11 July at Market Quay; 11 August was the day her father registered it. Her full name was Catherine Mary.")
+    if "I262552054140" in P:
+        P["I262552054140"]["events"] += [e("OCCU", "Book-keeper", "11 Jul 1911", [1911, 7, 11], "Market Quay, Youghal, Cork, Ireland"),
+                                         e("OCCU", "Merchant", "2 Sep 1941", [1941, 9, 2], "Enniscorthy, Wexford, Ireland")]
+    # Robert and Catherine's marriage
+    if "F18" in F:
+        F["F18"]["events"].append(e("MARR", "Marriage", "2 Sep 1941", [1941, 9, 2], "St Mary's Church, Cahir, Tipperary, Ireland",
+            "Register 1941 (Clogheen district, Cahir, entry 18), Catholic Church of Saint Mary: Robert G. McCarthy, full age, bachelor, bank clerk, of Turner's Cross, Cork, father John McCarthy, banker; Catherine Mary Kickham, full age, spinster, of Abbey House, Enniscorthy, father Patrick Kickham, merchant. Witnesses Dermot Barry and Rosemary Kickham; priest Hugh O'Kene (?) C.P."))
+    if "I262552053082" in P:
+        P["I262552053082"]["events"] += [e("OCCU", "Bank clerk", "2 Sep 1941", [1941, 9, 2]),
+                                         e("RESI", "Residence", "2 Sep 1941", [1941, 9, 2], "Turner's Cross, Cork, Ireland")]
+        note("I262552053082", "Married Catherine Mary Kickham at St Mary's, Cahir, on 2 September 1941 (civil register). NOTE: the register names his father as 'John McCarthy, banker', not Thomas Patrick McCarthy, farmer and shopkeeper, who had died in 1913. The 1911 census puts Robert, aged 2, in Thomas Patrick's household at Mortlestown, so this is probably a slip (Thomas Patrick's own father was a John McCarthy), but it needs checking: Robert's civil birth entry (Kilmallock district, 1909) names his parents.")
+    LOG.append("Civil registers read (12 Dec 2026): Percy Kennington born at the Avenue, Piltown; Catherine Kickham born 11 July 1911, not 11 August; Robert G. McCarthy and Catherine Mary Kickham married at Cahir on 2 September 1941.")
