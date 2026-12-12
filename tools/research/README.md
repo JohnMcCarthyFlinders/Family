@@ -150,3 +150,9 @@ Applied to Ancestry (10 Dec, after John's register screenshots): Hannah Byrne no
 - For those people, every event (except one undated, town-level residence), alias, citation, note and media link is removed from the published data. Marriages involving them lose their date and place, `research.py` publishes no entry for them, and the site shows "living".
 - To add a living descendant, give them a name and family links in corrections.py as normal. Their dates can go in too; the redaction removes them before publishing.
 - Someone who has died but has no death date needs a dateless DEAT event (as for Rory and Jimmy), or they'll be hidden.
+
+## 12 Dec 2026: password protection (John's request)
+- The site is published from the **gh-pages** branch, not main. `tools/publish.py` rebuilds that branch from scratch with index.html, media/, robots.txt and every `data/**/*.json` encrypted (AES-256-GCM, key from the family password via PBKDF2). The page asks for the password and decrypts in the browser. "Remember on this device" keeps the key in localStorage.
+- **After every change on main, republish:** `SITE_PASSWORD=<ask John> python3 tools/publish.py --push`. The password is never written into the repo.
+- The main branch holds the plain data and all research files, so the repo itself should be private. Photos in media/ are not encrypted, but nothing links to them without the password.
+- A local copy of main (no data/crypt.json) loads the plain JSON without asking, so the usual test commands still work.

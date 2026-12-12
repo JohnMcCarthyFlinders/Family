@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>McCarthy Family Tree</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -305,6 +306,13 @@ body>footer{font-size:12.5px;color:var(--muted);padding:6px 20px;border-top:1px 
   .stats{grid-template-columns:repeat(2,1fr)}
   .ptitle{flex-wrap:wrap} .actions{margin-left:0}
 }
+#gate{position:fixed;inset:0;z-index:9999;background:var(--bg,#f3efe6);display:flex;align-items:center;justify-content:center}
+#gate form{background:#fffdf8;border:1px solid #d9cfbd;border-radius:10px;padding:28px 32px;max-width:360px;width:90%;box-shadow:0 6px 24px rgba(0,0,0,.08)}
+#gate h1{margin:0 0 6px;font-size:24px}#gate p{margin:0 0 14px;color:#555}
+#gate input[type=password]{width:100%;box-sizing:border-box;padding:10px;font-size:16px;border:1px solid #bbb;border-radius:6px;margin-bottom:10px}
+#gate label{display:block;font-size:14px;color:#555;margin-bottom:14px}
+#gate button{padding:9px 18px;font-size:15px;border-radius:6px;border:1px solid #2f4a3c;background:#2f4a3c;color:#fff;cursor:pointer}
+#gate .err{margin:12px 0 0;color:#a33;min-height:1em}
 </style>
 </head>
 <body>
@@ -1146,7 +1154,45 @@ function route(){
 const SIDE = (() => { const s = new URLSearchParams(location.search).get("side"); return s === "paternal" || s === "maternal" ? s : ""; })();
 const SIDE_NAME = {paternal: "Father's side", maternal: "Mother's side"};
 const DD = SIDE ? `data/${SIDE}/` : "data/";
-Promise.all([DD+"tree.json",DD+"research.json","data/places.json","data/geo.json",DD+"media.json",DD+"religion.json",DD+"evidence.json",DD+"pics.json"].map(u => fetch(u, {cache:"no-cache"}).then(r => r.ok ? r.json() : (/media|evidence/.test(u) ? [] : {})).catch(() => (/media|evidence/.test(u) ? [] : {})))).then(([data, research, places, geo, media, religion, evidence, pics]) => {
+/* ---- Password gate. The published copy of the site (gh-pages branch) holds only encrypted data
+   (AES-GCM, key from the family password via PBKDF2); data/crypt.json says how. Without crypt.json
+   (a local working copy) the plain JSON files are read directly. ---- */
+let SITE_KEY = null;
+const b64d = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const b64e = b => btoa(String.fromCharCode(...new Uint8Array(b)));
+async function keyFrom(pw, cfg){
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]);
+  return crypto.subtle.deriveKey({name:"PBKDF2", salt:b64d(cfg.salt), iterations:cfg.iter, hash:"SHA-256"}, base, {name:"AES-GCM", length:256}, true, ["decrypt"]);
+}
+async function decryptBuf(buf){
+  const u = new Uint8Array(buf);
+  return crypto.subtle.decrypt({name:"AES-GCM", iv:u.slice(0,12)}, SITE_KEY, u.slice(12));
+}
+async function unlock(){
+  let cfg; try { const r = await fetch("data/crypt.json", {cache:"no-cache"}); if (!r.ok) return; cfg = await r.json(); } catch(e){ return; }
+  const tryKey = async raw => { try { SITE_KEY = await crypto.subtle.importKey("raw", b64d(raw), {name:"AES-GCM"}, true, ["decrypt"]);
+      await decryptBuf(await (await fetch("data/check.enc", {cache:"no-cache"})).arrayBuffer()); return true; } catch(e){ SITE_KEY = null; return false; } };
+  let saved = null; try { saved = localStorage.getItem("ftKey") || sessionStorage.getItem("ftKey"); } catch(e){}
+  if (saved && await tryKey(saved)) return;
+  await new Promise(done => {
+    const g = document.createElement("div"); g.id = "gate";
+    g.innerHTML = `<form><h1>McCarthy Family Tree</h1><p>This site is for the family. Please enter the password.</p>
+      <input type="password" autocomplete="current-password" placeholder="Password" autofocus>
+      <label><input type="checkbox" checked> Remember on this device</label>
+      <button>Open</button><p class="err"></p></form>`;
+    document.body.appendChild(g);
+    const f = g.querySelector("form"), inp = f.querySelector("input[type=password]"), rem = f.querySelector("input[type=checkbox]"), err = f.querySelector(".err");
+    f.onsubmit = async ev => { ev.preventDefault(); err.textContent = "Checking…";
+      const k = await keyFrom(inp.value.trim(), cfg), raw = b64e(await crypto.subtle.exportKey("raw", k));
+      if (await tryKey(raw)) { try { (rem.checked ? localStorage : sessionStorage).setItem("ftKey", raw); } catch(e){} g.remove(); done(); }
+      else { err.textContent = "That password isn't right."; inp.select(); } };
+  });
+}
+const getJSON = async u => {
+  if (SITE_KEY) { const r = await fetch(u + ".enc", {cache:"no-cache"}); if (!r.ok) throw 0; return JSON.parse(new TextDecoder().decode(await decryptBuf(await r.arrayBuffer()))); }
+  const r = await fetch(u, {cache:"no-cache"}); if (!r.ok) throw 0; return r.json();
+};
+unlock().then(() => Promise.all([DD+"tree.json",DD+"research.json","data/places.json","data/geo.json",DD+"media.json",DD+"religion.json",DD+"evidence.json",DD+"pics.json"].map(u => getJSON(u).catch(() => (/media|evidence/.test(u) ? [] : {}))))).then(([data, research, places, geo, media, religion, evidence, pics]) => {
   PICS = pics || {};
   R = research; PL = places; GEO = geo; REL = religion || {}; indexMedia([...(Array.isArray(media)?media:[]), ...(Array.isArray(evidence)?evidence:[])]);
   D = data; P = D.people; F = D.families; S = D.sources; HOME = D.home; focus = HOME;

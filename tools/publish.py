@@ -1,0 +1,63 @@
+"""Publish the password-protected copy of the site to the gh-pages branch.
+
+The working repo (main) keeps the plain data and all research files. It is private.
+GitHub Pages serves only the gh-pages branch, which this script rebuilds from scratch:
+  index.html, media/, robots.txt, and every data/**/*.json encrypted as *.json.enc.
+Encryption: AES-256-GCM with a key from the family password (PBKDF2-SHA256), as the
+browser code in index.html expects. data/crypt.json holds the salt and iteration count;
+data/check.enc lets the page test a password.
+
+Usage (from the repo root):  SITE_PASSWORD=... python3 tools/publish.py [--push]
+The password is John McCarthy's choice; ask him for it. It is never written to the repo.
+"""
+import base64, json, os, shutil, subprocess, sys
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives import hashes
+
+ITER = 310000
+REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+OUT = os.path.join(REPO, ".site")
+
+
+def main():
+    pw = os.environ.get("SITE_PASSWORD", "").strip()
+    if not pw:
+        sys.exit("Set SITE_PASSWORD (ask John McCarthy).")
+    shutil.rmtree(OUT, ignore_errors=True)
+    os.makedirs(OUT + "/data")
+    salt = os.urandom(16)
+    key = PBKDF2HMAC(algorithm=hashes.SHA256(), length=32, salt=salt, iterations=ITER).derive(pw.encode())
+    aes = AESGCM(key)
+
+    def enc(data, dst):
+        iv = os.urandom(12)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        open(dst, "wb").write(iv + aes.encrypt(iv, data, None))
+
+    json.dump({"salt": base64.b64encode(salt).decode(), "iter": ITER}, open(OUT + "/data/crypt.json", "w"))
+    enc(b"ok", OUT + "/data/check.enc")
+    n = 0
+    for root, _, files in os.walk(os.path.join(REPO, "data")):
+        for f in files:
+            if f.endswith(".json"):
+                src = os.path.join(root, f)
+                rel = os.path.relpath(src, REPO)
+                enc(open(src, "rb").read(), os.path.join(OUT, rel + ".enc")); n += 1
+    shutil.copy(os.path.join(REPO, "index.html"), OUT)
+    shutil.copytree(os.path.join(REPO, "media"), OUT + "/media")
+    open(OUT + "/robots.txt", "w").write("User-agent: *\nDisallow: /\n")
+    open(OUT + "/.nojekyll", "w").write("")
+    print(f"{n} data files encrypted into {OUT}")
+    if "--push" in sys.argv:
+        g = lambda *a: subprocess.run(["git", "-C", OUT, *a], check=True, capture_output=True, text=True)
+        url = subprocess.run(["git", "-C", REPO, "remote", "get-url", "origin"], check=True, capture_output=True, text=True).stdout.strip()
+        email = subprocess.run(["git", "-C", REPO, "log", "-1", "--format=%ae"], capture_output=True, text=True).stdout.strip()
+        g("init", "-q", "-b", "gh-pages"); g("add", "-A")
+        g("-c", "user.name=John McCarthy", "-c", f"user.email={email}", "commit", "-q", "-m", "Publish encrypted site")
+        subprocess.run(["git", "-C", OUT, "-c", "push.negotiate=true", "push", "-q", "-f", url, "gh-pages"], check=True)
+        print("pushed gh-pages")
+
+
+if __name__ == "__main__":
+    main()
