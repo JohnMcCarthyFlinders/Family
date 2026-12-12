@@ -179,7 +179,7 @@ John's current target. Work is kept in `tools/research/research_gen5.py`: biogra
 - **Placeholders**: empty places in the row get an "Unknown (Surname)" person (ids `IUNK_*`, `PLACEHOLDERS` in corrections.py, flag `placeholder: true`): dashed on the tree, no certainty symbol, a page for notes. When the person is found, replace the placeholder with a real id (move the family's wife/husb), and carry its research entry across. Placeholders are site-only, not added to Ancestry.
 - Row status (Ahnentafel numbers from John = 1):
   - 32/33 Patrick McCarthy and Mary Frazer: probable (index).
-  - 34/35 **John Dillon and Ellen Quaid of Kilfinane: probable, found 12 Dec 2026** (Kilfinane baptisms 1834-40; Kate = Catherine bapt. 18 Mar 1836). Next: Kate's death register (candidates on her page), Griffith's, Maria Dillon (m. 1854).
+  - 34/35 **John Dillon and Ellen Quaid of Kilfinane: probable, found 12 Dec 2026** (on Ancestry: John 262821483902, Ellen 262821483916, children Ellen 262821483973, John 262821483987, Patrick 262821483994; Kate has the 1836 baptism fact marked PROBABLE) (Kilfinane baptisms 1834-40; Kate = Catherine bapt. 18 Mar 1836). Next: Kate's death register (candidates on her page), Griffith's, Maria Dillon (m. 1854).
   - 36/37 Maurice Fitzgerald and Mary Teresa Gubbins; 38/39 Eugene Byrne and Bridget Callaghan: probable.
   - 40/41 Laurence Kickham and Catherine Rice: proven. 42/43 Michael Walsh and Margaret Mara: probable.
   - 44 Michael Ahern (farmer): proven; 45 placeholder `IUNK_AHERN_M`.

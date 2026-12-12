@@ -54,6 +54,7 @@ GEN5 = {
         ],
         "searched": [
             {"date": D, "where": "Ancestry, Ireland Catholic Parish Registers (index)", "what": "Dillon/Dillane events in Kilfinane, all years", "found": "Four children 1834-1840 (see Kate Dillon's page); a Maria Dillon married 1854; an Ellen Dillon married 1848"},
+            {"date": D, "where": "Ancestry tree hints", "what": "hints on John Dillon after adding him (Ancestry person 262821483902)", "found": "One hint: Ellen's 1834 baptism, accepted as a source. Check again later for new hints."},
         ],
     },
     "IQUAIDELLEN": {
