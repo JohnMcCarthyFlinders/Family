@@ -23,6 +23,7 @@ D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 # ---- Hand decisions. Key "child>parent", or "child>*" for both parents. ----
 OVERRIDES = {
     "ILYNDONRICHARD1811>ILYNDONTHOMAS1811": ("proven", "Registry of Deeds memorial 439963 (15 May 1811), read in full: Thomas Lyndon of Gurtrush made over his interest in the farm to his son Richard, cabinet maker of Waterford."),
+    "I262553312930>IUNK_AHERN_M": ("tentative", "One baptism only: Killeagh, 9 Nov 1836, Michael son of Michael Ahern and Mary Flyn. It fits his age and the Killeagh/Ballykilty area (Michael Ahern, farmer, at Bally Kitty in 1831), but gives no townland and nothing yet links the child to the Youghal shipwright."),
     "I262553312930>IAHERNMICHSR": ("proven", "Both of Michael's marriages at Youghal (1868 and 1893) name his father as Michael Ahern; the 1868 register calls him a farmer."),
     "I262552053010>*": ("proven", "Known first-hand to the family. Civil birth register, Piltown, 1 May 1912: Richard Percy, son of James Kennington, farmer, the Avenue, and Margaret Kennington formerly Kennington."),
     "I262552053080>*": ("proven", "Known first-hand to the family. Civil birth register, Youghal, 11 July 1911: Catherine Mary, daughter of Patrick Kickham, book-keeper, Market Quay, and Bridget Kickham formerly Ahern."),

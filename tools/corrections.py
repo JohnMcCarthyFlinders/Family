@@ -1042,6 +1042,7 @@ def apply(d):
     gen5_12dec2026(d)
     ourirish_12dec2026(d)
     ahern_12dec2026(d)
+    flyn_14dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1281,3 +1282,16 @@ def ahern_12dec2026(d):
         "place": "Market Place, Youghal, Cork, Ireland",
         "note": "Civil register, Youghal 1914 no. 474: widower, 77, shopkeeper; cystitis, collapse (certified); informant Margaret Keeffe, present at death, Chapel Lane; registered 5 Jan 1914"})
     LOG.append("Michael Ahern of Youghal: death 2 Jan 1914, Market Place, aged 77 (civil register image).")
+
+
+def flyn_14dec2026(d):
+    """John's decision, 14 Dec 2026: name the Ahern mother as Mary Flyn, tentatively (Killeagh baptism, 9 Nov 1836)."""
+    P = d["people"]; m = P.get("IUNK_AHERN_M")
+    if not m or not m.get("placeholder"): return
+    m.update(given="Mary", surname="Flyn", placeholder=False, aka=["Mary Flynn"])
+    m["events"] = [{"type": "NOTE", "label": "Identification", "date": "", "place": "Killeagh, Cork, Ireland",
+        "note": "Tentative: named only as the mother at the baptism of Michael, son of Michael Ahern and Mary Flyn, Killeagh, 9 Nov 1836."}]
+    for f in ("FAHERNSR",):
+        F = d["families"].get(f)
+        if F: F.setdefault("events", [])
+    LOG.append("Mother of Michael Ahern of Youghal named tentatively as Mary Flyn (Killeagh baptism 1836).")
