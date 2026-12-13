@@ -2044,7 +2044,7 @@
   ]
  },
  "ICARRMARYW": {
-  "bio": "Mary Warren, daughter of William Warren, married Henry Carr at Abbeyleix, Queen's County, on 6 December 1855. Her sons John Thomas (1865) and George (1868) were registered with her as mother. She was very probably also the mother of William Warren Carr, who was named after her father. Warrens remained in the Abbeyleix district well into the twentieth century.\n\nIn 1850 a William Warren held land from Viscount de Vesci at Curraghacronacon, just outside Abbeyleix; he was probably her father.",
+  "bio": "Mary Warren, daughter of William Warren, married Henry Carr at Abbeyleix, Queen's County, on 6 December 1855. Her sons John Thomas (1865) and George (1868) were registered with her as mother. She was very probably also the mother of William Warren Carr, who was named after her father. Warrens remained in the Abbeyleix district well into the twentieth century.\n\nIn 1850 a William Warren held land from Viscount de Vesci at Curraghacronacon, just outside Abbeyleix; he was probably her father.\n\nHer son William Warren Carr was born about 1857 at Lisbigney, the old home and burial place of the Warrens of Lisbigny and Stewart's Grove, next to her father's farm at Curraghacronacon. She very probably belonged to that family (see her father's page).",
   "records": [
    {
     "label": "Civil marriage of Henry Carr and Mary Warren, Abbeyleix, 6 Dec 1855 (irishgenealogy.ie; register image)",
@@ -2063,7 +2063,8 @@
     "label": "Griffith's Valuation, Queen's County (1850): William Warren, Curraghacronacon, Abbeyleix (askaboutireland.ie)",
     "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Warren&firstname=William&countyname=QUEEN%27S"
    }
-  ]
+  ],
+  "searched": []
  },
  "ICARRJOHNT1865": {
   "bio": "John Thomas Carr was born on 3 June 1865 and registered in the Abbeyleix district, a son of Henry Carr and Mary Warren and a younger brother of William Warren Carr. A John Thomas Carr, born in Ireland about 1866 and son of Henry, married in New York County on 2 October 1889, which suggests that he emigrated.",
@@ -2254,7 +2255,7 @@
   ]
  },
  "IWARRENWILL": {
-  "bio": "William Warren is named as the father of the bride when his daughter Mary married Henry Carr at Abbeyleix on 6 December 1855. His grandson William Warren Carr carried his full name.\n\nGriffith's Valuation for Queen's County (1850) lists a William Warren as a tenant of Viscount de Vesci, the Abbeyleix landlord, in the townland of Curraghacronacon, Abbeyleix parish. He in turn let houses there to three sub-tenants. Another William Warren held land at Clondarrig in Clonenagh parish, near Mountrath. The Abbeyleix man is the more likely father, since the marriage took place there.",
+  "bio": "William Warren is named as the father of the bride when his daughter Mary married Henry Carr at Abbeyleix on 6 December 1855. His grandson William Warren Carr carried his full name.\n\n**His land.** He was a substantial Protestant farmer. In Griffith's Valuation (printed 1850) he held the whole townland of Curraghacronacon, 131 acres with house and offices, from Viscount de Vesci (valued at £80), and let three cottages there to Finton Keegan, Jeremiah Corrigan and John Fitzpatrick. The same valuation lists a 'William Waring' with 93 acres, house and offices at Stewartsgrove, about two miles to the west, held from Robert U. P. Fitzgerald. The Valuation Office books of 1842 index a William Warren in both townlands, so 'Waring' is very probably a misprint and both farms were his. Curraghacronacon borders Lisbigney, where Mary's son William Warren Carr was born about 1857.\n\n**His family: probably the Warrens of Lisbigny and Stewart's Grove.** Rev. Thomas Warren's *History and Genealogy of the Warren Family* (1902) has a short section on 'the Warrens of Lisbigny and Stewart's Grove'. Thomas Warren, the first known, was of Lisbigny; his son John is commemorated by a flat tombstone, now mostly illegible, in Clonking (Clonkeen) graveyard on the lands of Lisbigny, the family's burial place. John married twice, and by his second wife, Elizabeth Power (Le Poer), had Thomas and Eliza, who died before him, 'William of Lisbigny, who died unmarried', other daughters, and John Ralph Warren of Upper Baggot Street, Dublin, who died in 1862.\n\nWilliam is attached to John and Elizabeth here **tentatively**. For it: the name, the generation (John Ralph's wife was born about 1790), and William's land at both of the family's places, Stewart's Grove and the townland next to Lisbigny. Against it: the book says William of Lisbigny died unmarried. The book was compiled in 1902 from the Dublin branch, half a century after these events, and its compiler admits gaps; but a record naming Mary's grandparents, or giving William's age and burial, is needed before this can be called probable.",
   "records": [
    {
     "label": "Marriage of Henry Carr and Mary Warren, daughter of William Warren, Abbeyleix, 6 Dec 1855 (FamilySearch index)",
@@ -2263,16 +2264,98 @@
    {
     "label": "Civil marriage of Henry Carr and Mary Warren, Abbeyleix, 6 Dec 1855 (irishgenealogy.ie; register image)",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cima-3248037"
+   },
+   {
+    "label": "Griffith's Valuation, Curraghacronacon, Abbeyleix (printed 1850): William Warren, 131a 1r 33p from Viscount de Vesci (record 1066606)",
+    "url": "https://griffiths.librariesireland.ie/record/1066606"
+   },
+   {
+    "label": "Griffith's Valuation, Stewartsgrove, Abbeyleix (printed 1850): 'William Waring', 93a 1r 28p from Robt. U. P. Fitzgerald (record 1062907)",
+    "url": "https://griffiths.librariesireland.ie/record/1062907"
+   },
+   {
+    "label": "Valuation Office books, 1842: William Warren, Curraghacronacon, Abbeyleix (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QVMG-RQM2"
+   },
+   {
+    "label": "Valuation Office books, 1842: William Warren, Stewartsgrove, Abbeyleix (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QVMG-RW98"
+   },
+   {
+    "label": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), pp. 315-316: the Warrens of Lisbigny and Stewart's Grove (FamilySearch Books, images 330-331)",
+    "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=330&viewer=picture&o=search&n=0&q=Lisbigny"
    }
   ],
   "checks": [
    "Which of the two William Warrens in Griffith's was Mary's father is a likelihood, not a proof.",
-   "His wife's name and his dates are not known."
+   "His wife's name and his dates are not known.",
+   "The decisive record would be William's burial or headstone (Clonkeen/Clonking graveyard, Lisbigney, or Abbeyleix), or Mary Carr's death register (it gives her age) and burial. No William Warren of the right age died in or near the Abbeyleix district between 1864 and 1890, so he probably died before civil registration began in 1864.",
+   "The 1902 genealogy says William of Lisbigny 'died unmarried'. If Mary's father was a different William (for example a son of John's elder son Thomas, who died before his father), the Lisbigny family would still be hers, one generation further back.",
+   "The Abbeyleix Church of Ireland combined register 1781-1842 (RCB Library P.0450.01) should have William's marriage (about 1825-1835) and Mary's baptism; it is not online.",
+   "De Vesci estate rentals (NLI MS 39,239/1-7, summary rentals 1815-1875) and the Curraghacronacon lease bundle (NLI MS 38,759/2, leases of about 1820 and 1831) would show when William took Curraghacronacon and who held it after him.",
+   "Catherine Warren, who died in the Abbeyleix district in 1879 aged 82 (irishgenealogy cide-6499192), and William Warren, who died there in 1887 aged 60 (cide-6992863), are possible widow and son: their register images (address, informant) would show whether they belonged to Curraghacronacon."
   ],
   "refs": [
    {
     "label": "Griffith's Valuation, Queen's County (1850): William Warren, Curraghacronacon, Abbeyleix (askaboutireland.ie)",
     "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Warren&firstname=William&countyname=QUEEN%27S"
+   }
+  ],
+  "searched": [
+   {
+    "date": "14 Dec 2026",
+    "where": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), FamilySearch Books (full text and page images)",
+    "what": "every mention of Lisbigny (5 hits: contents, pp. 315, 316, addenda)",
+    "found": "The Warrens of Lisbigny and Stewart's Grove: Thomas; his son John (tombstone at Clonking) m. 2ndly Elizabeth Power; their children Thomas, Eliza, William of Lisbigny (d. unmarried), daughters, John Ralph (d. 1862). The addenda add nothing for this family",
+    "url": "https://www.familysearch.org/library/books/records/item/104809-history-of-the-warren-family"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "FamilySearch, all collections",
+    "what": "Warren in Queen's County, 1790-1845",
+    "found": "Valuation Office books 1842: William Warren at Curraghacronacon AND at Stewartsgrove, Abbeyleix; John Ralph Warren at Curraclone 1844. The tithe index has no Warren in Abbeyleix parish (only Killabban, Rosconnell, Lea, Rosenallis). The rest are Catholic Warren families (Durrow, Arles, Ballyroan) or the Mountmellick family",
+    "url": "https://www.familysearch.org/search/record/results?q.surname=Warren&q.surname.exact=on&q.anyPlace=Queen%27s%20County%2C%20Ireland&q.anyDate.from=1790&q.anyDate.to=1845"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "Griffith's Valuation (Libraries Ireland), place search",
+    "what": "Curraghacronacon, Stewartsgrove, Lisbigney",
+    "found": "Curraghacronacon: William Warren, 131a from Viscount de Vesci, and his three cottiers. Stewartsgrove (Abbeyleix parish): 'William Waring', 93a from Robt. U. P. Fitzgerald. Lisbigney: 27 entries, no Warren or Carr",
+    "url": "https://griffiths.librariesireland.ie/place/1066604"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "irishgenealogy.ie, civil deaths",
+    "what": "Warren, Abbeyleix district, 1864-1900; William Warren, all Ireland, 1864-1890",
+    "found": "Abbeyleix: James 1873 (75), Catherine 1879 (82), Margaret 1885 (50), William 1887 (60), John 1896 (80), and children. No William old enough to be Mary's father in Abbeyleix or any neighbouring district",
+    "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Warren&yearStart=1864&yearEnd=1900&event-death=on&location=Abbeyleix"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "irishgenealogy.ie, civil marriages",
+    "what": "Warren, Abbeyleix district, 1845-1890",
+    "found": "Richard Warren & Catherine Proctor 1871, Catherine Warren & Patt Ryan 1867 (father James), Patrick Doyle & Mary Warren 1883, John Phelan & Norah Warren 1883, Richard Warren & Catherine Dunne 1884, James Warren & Mary Larkin 1887. None yet shown to be Mary's siblings (images not read)",
+    "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Warren&yearStart=1845&yearEnd=1890&event-marriage=on&location=Abbeyleix"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "NAI census 1901, Queen's County",
+    "what": "all Warrens",
+    "found": "No Church of Ireland Warren near Abbeyleix or Ballinakill in 1901 (Protestant Warrens only at Jamestown and Garrendenny): the family had left the district",
+    "url": "https://nationalarchives.ie/collections/search-the-census/"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "FamilySearch full text (Registry of Deeds memorials)",
+    "what": "Curraghacronacon; Warren with Lisbigny",
+    "found": "20 hits for Curraghacronacon, mostly later de Vesci estate deeds (1848 land-improvement loan; 1865-1871; 1906-1914), not yet read for Warren. 1717-1723 deeds: George Stringer of Lisbigny, 'the Towns & Lands of Lisbigny, Clonkeen and Curragh...' (worth reading: Curraghacronacon may once have gone with Lisbigny)",
+    "url": "https://www.familysearch.org/search/full-text/results?count=100&q.text=Curraghacronacon"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "NAI calendars of wills; Tithe Applotment Books site",
+    "what": "William Warren",
+    "found": "Neither NAI site loaded; to retry"
    }
   ]
  },
@@ -3460,10 +3543,26 @@
   "records": [],
   "checks": [
    "Mary's baptism (about 1830-1835) would be in the Abbeyleix Church of Ireland register, if it survives; check the RCB Library list and RootsIreland (Laois).",
-   "A William Warren marriage of about 1825-1835 in the Ossory or Leighlin marriage licence indexes (FamilySearch full text) would give the bride's name."
+   "A William Warren marriage of about 1825-1835 in the Ossory or Leighlin marriage licence indexes (FamilySearch full text) would give the bride's name.",
+   "Candidate: Catherine Warren, who died in the Abbeyleix district in 1879 aged 82 (born about 1797; irishgenealogy cide-6499192). She is the right age to be William's widow. Her register image (address, informant, 'widow of a farmer'?) would test it.",
+   "William Warren's family was probably the Warrens of Lisbigny and Stewart's Grove (see his page). If so, her marriage to William would be a gentry-farmer marriage, likely by licence: search the Ossory and Leighlin licence bonds and the Registry of Deeds (marriage settlements) for William Warren, about 1820-1835."
   ],
   "refs": [],
-  "searched": []
+  "searched": [
+   {
+    "date": "14 Dec 2026",
+    "where": "irishgenealogy.ie, civil deaths, Abbeyleix district, 1864-1900",
+    "what": "Warren women old enough to be Mary's mother (born before about 1815)",
+    "found": "One: Catherine Warren, 1879, aged 82 (cide-6499192). Image not read",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-6499192"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "Rev. Thomas Warren, The Warren Family (1902), pp. 315-316",
+    "what": "wife of William of Lisbigny",
+    "found": "None named: the book says William of Lisbigny died unmarried"
+   }
+  ]
  },
  "IUNK_DANIEL_M": {
   "bio": "This placeholder stands for the unknown wife of John Daniel of Raheen, Fiddown, Co. Kilkenny, and mother of James Daniel (born about 1824) and his brothers. The family was Church of Ireland. John's sons married at Kilmoganny and Fiddown; the Fiddown Church of Ireland baptisms before 1877 were destroyed in 1922.",
@@ -3661,6 +3760,67 @@
   ],
   "checks": [
    "Her later life is not traced; she is not named in her brother's or sisters' notices of 1940-1966."
+  ],
+  "refs": [],
+  "searched": []
+ },
+ "IWARRENJOHN_LIS": {
+  "bio": "John Warren of Lisbigny, near Ballinakill in Queen's County, is known from Rev. Thomas Warren's family history of 1902. He was the only surviving child of Thomas Warren of Lisbigny. He married twice; his first wife, whose name is not known, had no children. By his second wife, Elizabeth Power (Le Poer), he had Thomas and Eliza, who died before him, William 'of Lisbigny', other daughters who married, and John Ralph Warren, who lived in Upper Baggot Street, Dublin, and died in 1862. The family's burial place was Clonking (Clonkeen) graveyard, on the lands of Lisbigny, where a flat tombstone 'to the memory of Mr. John Warren' was mostly illegible by 1902.\n\nHe is shown here as the **tentative** father of William Warren of Curraghacronacon, Mary Warren's father (see William's page for the reasons and the one conflict).",
+  "records": [
+   {
+    "label": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), p. 315 (FamilySearch Books, image 330)",
+    "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=330&viewer=picture&o=search&n=0&q=Lisbigny"
+   }
+  ],
+  "checks": [
+   "His tombstone at Clonkeen (Clonking), Lisbigney: Historic Graves lists the graveyard but has no burial register; a photograph of the flat stone might give his dates.",
+   "His dates are not known. His son John Ralph's wife was born about 1790, so John was probably born about 1740-1760."
+  ],
+  "refs": [],
+  "searched": []
+ },
+ "IWARRENTHOMAS_LIS": {
+  "bio": "Thomas Warren is 'the first of the family known' in Rev. Thomas Warren's account (1902) of the Warrens of Lisbigny and Stewart's Grove, Queen's County. He was of Lisbigny, was an only surviving child, married, and had a son John. The compiler guessed that a Rev. Ralph Warren, clerk, of Castlejordan in 1619 might have been an ancestor, because the name Ralph recurs in the family. Nothing else is known of him.",
+  "records": [
+   {
+    "label": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), p. 315 (FamilySearch Books, image 330)",
+    "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=330&viewer=picture&o=search&n=0&q=Lisbigny"
+   }
+  ],
+  "checks": [
+   "The Registry of Deeds (from 1708) may hold a lease of Lisbigny to a Thomas Warren; the 1717-1723 memorials show George Stringer of Lisbigny, so the Warrens probably came later."
+  ],
+  "refs": [],
+  "searched": []
+ },
+ "IPOWERELIZ_LIS": {
+  "bio": "Elizabeth Power (or Le Poer) was the second wife of John Warren of Lisbigny, according to Rev. Thomas Warren's family history (1902). Her children were Thomas and Eliza, who died young, William 'of Lisbigny', several daughters, and John Ralph Warren (died 1862). If William of Lisbigny was Mary Warren's father, she was Mary's grandmother; that link is tentative.",
+  "records": [
+   {
+    "label": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), p. 315 (FamilySearch Books, image 330)",
+    "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=330&viewer=picture&o=search&n=0&q=Lisbigny"
+   }
+  ],
+  "checks": [
+   "Her marriage (about 1780-1790) may be in the Ossory or Leighlin marriage licence bonds (FamilySearch full text) as Warren and Power."
+  ],
+  "refs": [],
+  "searched": []
+ },
+ "IWARRENJOHNRALPH": {
+  "bio": "John Ralph Warren continued the Warrens of Lisbigny, according to Rev. Thomas Warren's family history (1902). He lived in Upper Baggot Street, Dublin, and died in 1862. He married Caroline Turpin, who died in 1846 aged 56. Of their children only Rev. John Thomas Warren (1820-1897), rector of Ballymascanlon, Co. Louth, for 45 years, grew up; the compiler's information on the family probably came through his line. A John Ralph Warren still held land at Curraclone, Queen's County, in 1844 (Valuation Office books).\n\nHe is shown as a brother of William Warren of Curraghacronacon; that depends on the tentative link between William and this family.",
+  "records": [
+   {
+    "label": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), p. 316 (FamilySearch Books, image 331)",
+    "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=331&viewer=picture&o=search&n=0&q=Lisbigny"
+   },
+   {
+    "label": "Valuation Office books, 1844: John Ralph Warren, Curraclone, Queen's County (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QVMG-JN53"
+   }
+  ],
+  "checks": [
+   "His will or administration (1862) in the NAI calendars may name his brother William or his nieces, which would settle the link to Mary Warren."
   ],
   "refs": [],
   "searched": []

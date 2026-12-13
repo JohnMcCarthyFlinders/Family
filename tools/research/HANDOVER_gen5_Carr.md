@@ -11,7 +11,7 @@ Repo: JohnMcCarthyFlinders/Family (Ancestry tree 195534832, ancestry.com.au). Re
 ## Next targets (empty slots in the row)
 Work in this order, unless John says otherwise:
 1. **Carr: `IUNK_CARR_M`**, the mother of Henry Carr (born about 1828, Queen's County; died 1894, Abbeyleix district). Henry's father was **Henry Carr** (`ICARRHENRYSR`, probably born before 1805). Henry jr married **Mary Warren** at Abbeyleix on 6 Dec 1855. The family was **Protestant** and lived around Ballinakill, Abbeyleix and Lisbigney.
-2. **Warren: `IUNK_WARREN_M`**, the mother of Mary Warren. Her father was William Warren, very probably the de Vesci tenant at Curraghacronacon, Abbeyleix, in 1850.
+2. **Warren: `IUNK_WARREN_M`** (14 Dec 2026: William's land and a tentative Lisbigny pedigree added; see the README row tracker), the mother of Mary Warren. Her father was William Warren, very probably the de Vesci tenant at Curraghacronacon, Abbeyleix, in 1850.
 3. **Daniel: `IUNK_DANIEL_M`**, the wife of John Daniel of Raheen, Fiddown, Co. Kilkenny (Church of Ireland). The Fiddown CoI baptisms before 1877 are lost.
 4. **Boyle: `IUNK_BOYLE_M`**, the mother of Anne Boyle (born about 1827). Her father was Edward Boyle, probably the sub-constable killed at Carrickshock on 14 Dec 1831, which would leave a widow.
 

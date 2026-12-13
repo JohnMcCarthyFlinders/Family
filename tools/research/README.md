@@ -186,7 +186,7 @@ John's current target. Work is kept in `tools/research/research_gen5.py`: biogra
   - 46/47 Edmund O'Neill and Mary McCarthy: probable.
   - 48/49 = 52/53 Moses Kennington and Rose (surname unknown): cousin marriage, same couple twice.
   - 50/51 Richard and Catherine Gamble: probable. 54/55 John Lyndon and Ellen (probably James): proven/probable.
-  - 56 Henry Carr sr: proven; 57 placeholder `IUNK_CARR_M`. 58 William Warren: proven; 59 placeholder `IUNK_WARREN_M`.
+  - 56 Henry Carr sr: proven; 57 placeholder `IUNK_CARR_M`. 58 William Warren: proven; 59 placeholder `IUNK_WARREN_M`. **14 Dec 2026:** William held Curraghacronacon (131a, de Vesci) and Stewartsgrove (93a, printed 'William Waring') in 1842 and 1850; attached TENTATIVELY to John Warren of Lisbigny and Elizabeth Power (ids `IWARRENJOHN_LIS`, `IPOWERELIZ_LIS`; grandfather `IWARRENTHOMAS_LIS`; brother `IWARRENJOHNRALPH`) from Rev. Thomas Warren's *Warren Family* (1902), pp. 315-316 (FamilySearch Books item 104809, images 330-331; the archive.org and seekingmyroots copies don't open). Conflict: the book says William of Lisbigny died unmarried. `warren_14dec2026()` in corrections.py (applied to tree.json directly, as the GEDCOM wasn't attached). Candidate for 59: Catherine Warren d. Abbeyleix 1879 aged 82 (cide-6499192, image not read).
   - 60 John Daniel: proven; 61 placeholder `IUNK_DANIEL_M`. 62 Edward Boyle: proven; 63 placeholder `IUNK_BOYLE_M`.
 - Ancestry's Catholic parish register images (collection 61039) display in Claude in Chrome and can be zoomed and captured; search URL pattern: /search/collections/61039/?name=Given_Surname&name_x=1_1&event=_kilfinane-limerick-ireland_&eventx=1 (name_x=_1 = exact surname). FamilySearch search shows nothing unless John is signed in.
 

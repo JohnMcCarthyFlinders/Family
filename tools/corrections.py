@@ -1043,6 +1043,7 @@ def apply(d):
     ourirish_12dec2026(d)
     ahern_12dec2026(d)
     flyn_14dec2026(d)
+    warren_14dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1295,3 +1296,62 @@ def flyn_14dec2026(d):
         F = d["families"].get(f)
         if F: F.setdefault("events", [])
     LOG.append("Mother of Michael Ahern of Youghal named tentatively as Mary Flyn (Killeagh baptism 1836).")
+
+
+def warren_14dec2026(d):
+    """The Warrens of Lisbigny and Stewart's Grove (14 Dec 2026). William Warren, father of Mary (Mrs Henry Carr),
+    held Curraghacronacon (beside Lisbigney) and Stewartsgrove in 1842 and 1850. Rev. Thomas Warren's genealogy
+    (1902, pp. 315-316) gives the family of Lisbigny and Stewart's Grove: Thomas, his son John (tombstone at
+    Clonking) and John's sons by Elizabeth Power, including 'William of Lisbigny' and John Ralph Warren (d. 1862).
+    William is attached to John and Elizabeth TENTATIVELY: the book says William of Lisbigny died unmarried.
+    Runs once."""
+    P, F = d["people"], d["families"]
+    W = "IWARRENWILL"
+    if W not in P or "IWARRENJOHN_LIS" in P: return
+    def e(t, label, date, sort, place=None, note_=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if note_: x["note"] = note_
+        return x
+    def person(pid, given, surname, sex, events, aka=None):
+        P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": [], "fams": [],
+                  "events": events, "media": [], "aka": aka or [], "cites": []}
+    LIS = "Lisbigney, Ballinakill, Laois, Ireland"
+    BOOK = "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), pp. 315-316"
+    # William's own land, 1842 and 1850
+    w = P[W]
+    w["events"] += [
+        e("RESI", "Residence", "1842", [1842, 0, 0], "Curraghacronacon, Abbeyleix, Laois, Ireland",
+          "Valuation Office books, 1842 (FamilySearch index QVMG-RQM2): William Warren, Curraghacronacon, Abbeyleix, barony of Cullenagh"),
+        e("RESI", "Residence", "1842", [1842, 0, 1], "Stewartsgrove, Abbeyleix, Laois, Ireland",
+          "Valuation Office books, 1842 (FamilySearch index QVMG-RW98): William Warren, Stewartsgrove, Abbeyleix, barony of Clarmallagh. Probably the same man as at Curraghacronacon"),
+        e("PROP", "Land", "1850", [1850, 0, 0], "Curraghacronacon, Abbeyleix, Laois, Ireland",
+          "Griffith's Valuation (printed 1850): the whole townland, house, offices and land, 131a 1r 33p, held from Viscount de Vesci, valued at GBP 80; he sublet houses to Finton Keegan, Jeremiah Corrigan and John Fitzpatrick"),
+        e("PROP", "Land", "1850", [1850, 0, 1], "Stewartsgrove, Abbeyleix, Laois, Ireland",
+          "Griffith's Valuation (printed 1850): 'William Waring', house, offices and land, 93a 1r 28p, held from Robert U. P. Fitzgerald, valued at GBP 46 15s. Probably William Warren: the 1842 valuation books index him there as Warren"),
+    ]
+    note(W, "He farmed about 225 acres in 1850: the whole of Curraghacronacon (131 acres, from Viscount de Vesci), which borders Lisbigney, and 93 acres at Stewartsgrove (printed 'William Waring', from Robert U. P. Fitzgerald). The 1842 valuation books index a William Warren in both townlands.")
+    note(W, "Parents added TENTATIVELY (14 Dec 2026): John Warren of Lisbigny and Elizabeth Power. Rev. Thomas Warren's genealogy (1902) names a 'William of Lisbigny' among the sons of John Warren and Elizabeth Power, of 'the Warrens of Lisbigny and Stewart's Grove', and this William held land at Stewartsgrove and next to Lisbigney in 1842-1850. Against it: the book says that William 'died unmarried'. Mary Warren's son was born at Lisbigney about 1857.")
+    # the Lisbigny family
+    person("IWARRENTHOMAS_LIS", "Thomas", "Warren", "M",
+           [e("RESI", "Residence", "", None, LIS, "'Thomas Warren, the first of the family known, was of Lisbigny, and was an only-surviving child' (" + BOOK + ")")])
+    person("IWARRENJOHN_LIS", "John", "Warren", "M",
+           [e("RESI", "Residence", "", None, LIS, "Of Lisbigny (" + BOOK + ")"),
+            e("BURI", "Burial", "", None, "Clonkeen graveyard, Lisbigney, Laois, Ireland",
+              "'The burying-place of the family was in Clonking graveyard on the lands of Lisbigny, where there is a flat tombstone to the memory of Mr. John Warren, but the inscription is mostly obliterated' (" + BOOK + ")")])
+    person("IPOWERELIZ_LIS", "Elizabeth", "Power", "F",
+           [e("NOTE", "Marriage", "", None, None, "Second wife of John Warren of Lisbigny; 'Elizabeth Power (Le Poer)' (" + BOOK + ")")], aka=["Elizabeth Le Poer"])
+    person("IWARRENJOHNRALPH", "John Ralph", "Warren", "M",
+           [e("PROP", "Land", "1844", [1844, 0, 0], "Curraclone, Laois, Ireland", "Valuation Office books, 1844 (FamilySearch index QVMG-JN53): John Ralph Warren, Curraclone, Queen's County"),
+            e("RESI", "Residence", "", None, "Upper Baggot Street, Dublin, Ireland", BOOK),
+            e("DEAT", "Death", "1862", [1862, 0, 0], "Dublin, Ireland", "Died in 1862 (" + BOOK + "); married Caroline Turpin, who died in 1846 aged 56; father of Rev. John Thomas Warren (1820-1897), rector of Ballymascanlon")])
+    F["FWARRENLIS1"] = {"id": "FWARRENLIS1", "husb": "IWARRENTHOMAS_LIS", "wife": None, "chil": ["IWARRENJOHN_LIS"], "events": []}
+    F["FWARRENLIS2"] = {"id": "FWARRENLIS2", "husb": "IWARRENJOHN_LIS", "wife": "IPOWERELIZ_LIS", "chil": [W, "IWARRENJOHNRALPH"], "events": []}
+    P["IWARRENTHOMAS_LIS"]["fams"].append("FWARRENLIS1"); P["IWARRENJOHN_LIS"]["famc"].append("FWARRENLIS1")
+    for x in ("IWARRENJOHN_LIS", "IPOWERELIZ_LIS"): P[x]["fams"].append("FWARRENLIS2")
+    for x in F["FWARRENLIS2"]["chil"]: P[x]["famc"].append("FWARRENLIS2")
+    note("IWARRENTHOMAS_LIS", "Added 14 Dec 2026 from Rev. Thomas Warren's genealogy (1902, p. 315): the first known of the Warrens of Lisbigny and Stewart's Grove. His link to William Warren of Curraghacronacon is through John, and that step is tentative.")
+    note("IWARRENJOHN_LIS", "Added 14 Dec 2026 from Rev. Thomas Warren's genealogy (1902, pp. 315-316). He married twice; his first wife (name not known) had no children. By Elizabeth Power (Le Poer) he had Thomas and Eliza, who died before him, William 'of Lisbigny, who died unmarried', other daughters who married, and John Ralph Warren.")
+    note("IPOWERELIZ_LIS", "Added 14 Dec 2026 from Rev. Thomas Warren's genealogy (1902, p. 315): second wife of John Warren of Lisbigny.")
+    note("IWARRENJOHNRALPH", "Added 14 Dec 2026 from Rev. Thomas Warren's genealogy (1902, p. 316), as a brother of William of Lisbigny. A 1844 Valuation Office entry for him at Curraclone, Queen's County, shows he still held land in the county.")
+    LOG.append("Warrens of Lisbigny and Stewart's Grove (14 Dec 2026): William Warren's land in 1842 and 1850 (Curraghacronacon and Stewartsgrove); Thomas Warren, John Warren and Elizabeth Power, and John Ralph Warren added from Rev. Thomas Warren's genealogy (1902). William's link to John and Elizabeth is tentative.")

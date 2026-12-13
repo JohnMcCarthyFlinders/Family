@@ -2715,5 +2715,88 @@
   "h": 812,
   "url": "https://griffiths.librariesireland.ie/record/1323844",
   "via": "Griffith's Valuation, Libraries Ireland (valuation page 301097)"
+ },
+ {
+  "id": "ev-warren-1902-p315",
+  "file": "media/evidence/warren-1902-p315.jpg",
+  "thumb": "media/evidence/thumb/warren-1902-p315.jpg",
+  "title": "The Warrens of Lisbigny and Stewart's Grove: Rev. Thomas Warren, The Warren Family (1902), p. 315",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "'These places are situated on the borders of Queen's County and County Kilkenny, and the burying-place of the family was in Clonking graveyard on the lands of Lisbigny, where there is a flat tombstone to the memory of Mr. John Warren, but the inscription is mostly obliterated. Thomas Warren, the first of the family known, was of Lisbigny, and was an only-surviving child, who married and had a son John, named on the tombstone, who was also an only-surviving child. This John Warren married twice, but by his first wife, whose name is not known, he had no issue. He married secondly, Elizabeth Power (Le Poer), by whom he had—Thomas and Eliza, …' (continued on p. 316). A published family history, not an original record.",
+  "year": 1902,
+  "people": [
+   "IWARRENWILL",
+   "IWARRENTHOMAS_LIS",
+   "IWARRENJOHN_LIS",
+   "IPOWERELIZ_LIS",
+   "IUNK_WARREN_M"
+  ],
+  "prim": [],
+  "w": 776,
+  "h": 1350,
+  "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=330&viewer=picture&o=search&n=0&q=Lisbigny",
+  "via": "FamilySearch Books (Allen County Public Library copy), image 330"
+ },
+ {
+  "id": "ev-warren-1902-p316",
+  "file": "media/evidence/warren-1902-p316.jpg",
+  "thumb": "media/evidence/thumb/warren-1902-p316.jpg",
+  "title": "The Warrens of Lisbigny, continued: Rev. Thomas Warren, The Warren Family (1902), p. 316",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "'… who died during their father's lifetime; William of Lisbigny, who died unmarried; other daughters who married; and a son—John Ralph Warren, who continued the family. He was of Upper Bagot Street, Dublin, and died in 1862. He married Caroline Turpin, who predeceased him in 1846, aged 56 …' with the line of Rev. John Thomas Warren (1820-1897), rector of Ballymascanlon. The book's 'died unmarried' is the one point against William of Lisbigny being Mary Warren's father.",
+  "year": 1902,
+  "people": [
+   "IWARRENWILL",
+   "IWARRENJOHN_LIS",
+   "IPOWERELIZ_LIS",
+   "IWARRENJOHNRALPH"
+  ],
+  "prim": [],
+  "w": 776,
+  "h": 1350,
+  "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=331&viewer=picture&o=search&n=0&q=Lisbigny",
+  "via": "FamilySearch Books (Allen County Public Library copy), image 331"
+ },
+ {
+  "id": "ev-griffith-warren-curraghacronacon-1850",
+  "file": "media/evidence/griffith-warren-curraghacronacon-1850.jpg",
+  "thumb": "media/evidence/thumb/griffith-warren-curraghacronacon-1850.jpg",
+  "title": "Griffith's Valuation, Curraghacronacon, parish of Abbeyleix, printed 1850",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "William Warren holds house, offices and land, 131 acres 1 rood 33 perches, from Viscount De Vesci (land GBP 73 10s, buildings GBP 6 10s, total GBP 80), the whole townland; Finton Keegan (house and office), Jeremiah Corrigan and John Fitzpatrick (houses and gardens) hold from William Warren. Curraghacronacon borders Lisbigney.",
+  "year": 1850,
+  "people": [
+   "IWARRENWILL"
+  ],
+  "prim": [],
+  "w": 1034,
+  "h": 215,
+  "url": "https://griffiths.librariesireland.ie/record/1066606",
+  "via": "Griffith's Valuation, Libraries Ireland (valuation page 236015)"
+ },
+ {
+  "id": "ev-griffith-waring-stewartsgrove-1850",
+  "file": "media/evidence/griffith-waring-stewartsgrove-1850.jpg",
+  "thumb": "media/evidence/thumb/griffith-waring-stewartsgrove-1850.jpg",
+  "title": "Griffith's Valuation, Stewartsgrove, parish of Abbeyleix, printed 1850",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "'William Waring' holds house, offices and land, 93 acres 1 rood 28 perches, from Robt. U. P. Fitzgerald, Esq. (total GBP 46 15s). Very probably William Warren: the 1842 Valuation Office books index a William Warren at Stewartsgrove as well as at Curraghacronacon, and Rev. Thomas Warren's genealogy (1902) calls the family 'the Warrens of Lisbigny and Stewart's Grove'.",
+  "year": 1850,
+  "people": [
+   "IWARRENWILL"
+  ],
+  "prim": [],
+  "w": 1034,
+  "h": 150,
+  "url": "https://griffiths.librariesireland.ie/record/1062907",
+  "via": "Griffith's Valuation, Libraries Ireland (valuation page 235010)"
  }
 ]

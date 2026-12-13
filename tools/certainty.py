@@ -22,6 +22,10 @@ D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 
 # ---- Hand decisions. Key "child>parent", or "child>*" for both parents. ----
 OVERRIDES = {
+    "IWARRENWILL>IWARRENJOHN_LIS": ("tentative", "Rev. Thomas Warren's genealogy (1902) names a 'William of Lisbigny' among the sons of John Warren and Elizabeth Power, 'the Warrens of Lisbigny and Stewart's Grove'; Mary Warren's father William held Stewartsgrove and Curraghacronacon (next to Lisbigney) in 1842 and 1850, and her son was born at Lisbigney. But the book says William of Lisbigny died unmarried."),
+    "IWARRENWILL>IPOWERELIZ_LIS": ("tentative", "As for John Warren of Lisbigny: William of Lisbigny is named among Elizabeth Power's sons in the 1902 Warren genealogy, which also says he died unmarried."),
+    "IWARRENJOHN_LIS>IWARRENTHOMAS_LIS": ("probable", "Rev. Thomas Warren, The Warren Family (1902), p. 315: Thomas Warren of Lisbigny 'had a son John, named on the tombstone' at Clonking. A published family history, not an original record."),
+    "IWARRENJOHNRALPH>*": ("probable", "Rev. Thomas Warren, The Warren Family (1902), p. 316: John Ralph Warren, son of John Warren of Lisbigny and Elizabeth Power, 'continued the family'. A published family history, not an original record."),
     "ILYNDONRICHARD1811>ILYNDONTHOMAS1811": ("proven", "Registry of Deeds memorial 439963 (15 May 1811), read in full: Thomas Lyndon of Gurtrush made over his interest in the farm to his son Richard, cabinet maker of Waterford."),
     "I262553312930>IUNK_AHERN_M": ("tentative", "One baptism only: Killeagh, 9 Nov 1836, Michael son of Michael Ahern and Mary Flyn. It fits his age and the Killeagh/Ballykilty area (Michael Ahern, farmer, at Bally Kitty in 1831), but gives no townland and nothing yet links the child to the Youghal shipwright."),
     "I262553312930>IAHERNMICHSR": ("proven", "Both of Michael's marriages at Youghal (1868 and 1893) name his father as Michael Ahern; the 1868 register calls him a farmer."),
