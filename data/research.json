@@ -3305,7 +3305,6 @@
    "His age varies in the records (shipwright of full age in 1868; 63 in 1901; 74 in 1911, so born about 1837).",
    "What would decide it: Michael's own baptism with a named sponsor or townland; a link between the Youghal shipwright and Andrew Ahern of Monatrea (for example, Andrew or his children as sponsors or witnesses, or Michael working as a boat builder at Ferrypoint); a burial or headstone for Michael (1914) or for the boat builder (1867) naming family; or a Flynn or Long connection in Killeagh.",
    "Mary Ahern, who reported the boat builder's death in 1867, could be a daughter or daughter-in-law: look for her in Kinsalebeg or Youghal.",
-   "Census Search Forms 1841/1851 (FamilySearch collection 2346275, sign-in needed; or Findmypast): search Michael Ahern/Ahearn/Aherne of Youghal, about 1909-11; a pension age claim could name his parents and 1841 townland.",
    "Daniel Ahern, carpenter, 13 Strand Street (69 in 1901, born about 1832): a possible brother. His marriage or death record, or his household's 1911 return, might name a shared parent or place.",
    "'Michael Ahern and Son', boat builders, Strand Street (Slater 1881, 1895), and 'Michael Ahern sr' (1871): check whether our Michael had a son (civil births 1880 no. 8809673; 1881 'Aher' no. 10721430; death 1885 aged 7), or whether the firm was his father and himself."
   ],
@@ -3423,6 +3422,26 @@
     "where": "irishgenealogy.ie, civil births, Youghal district",
     "what": "Michael Ahern born 1868-1882 (a son for 'Michael Ahern and Son')",
     "found": "Two: 1880 (8809673) and 1881 (Aher, 10721430); parents not in the index. A Michael Ahern died in the district in 1885 aged 7. Not yet linked to our Michael"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "FamilySearch, Ireland Census Search Forms 1841 and 1851 (signed in)",
+    "what": "Michael Ahern and variants",
+    "found": "Four forms, none ours: Michael Ahearn (Temple Etney, Tipperary), Michael Aherne (attached in FamilySearch tree to a Michael Ahern 1834-1881), Michael Hearns and a Hearns of Kilmoremoy, Mayo. No pension age claim by our Michael",
+    "url": "https://www.familysearch.org/en/search/record/results?q.givenName=Michael&q.surname=Ahern&f.collectionId=2346275"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "Civil birth register images, Youghal (downloaded by John McCarthy)",
+    "what": "Michael Ahern 1880 (8809673) and Michael Aher 1881 (10721430)",
+    "found": "Neither is our Michael's son: 1880 is son of William Ahern, sailor, and Bridget Griffin, Windmill Lane; 1881 (Michael Patrick) is son of Thomas Aher, sailor, and Alice Dunne, Quay. So the 'Son' of 'Michael Ahern and Son' is still unidentified"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "1901 census Form A, 13 Strand Street, Youghal (image downloaded by John McCarthy)",
+    "what": "Daniel Ahern's household",
+    "found": "Daniel 69, carpenter, and Mary 67, both born Co. Cork, Irish and English; sons John 21 and Daniel 25, carpenters; daughters Margaret 30, Norah 28, Bridget 26, Ellie 23; granddaughter Mary Bridget 11. No link to our Michael stated",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000599975"
    }
   ]
  },
