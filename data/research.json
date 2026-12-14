@@ -3581,12 +3581,13 @@
   ]
  },
  "IUNK_DANIEL_M": {
-  "bio": "This placeholder stands for the unknown wife of John Daniel of Raheen, Fiddown, Co. Kilkenny, and mother of James Daniel (born about 1824) and his brothers Thomas, Samuel, Abraham and probably John. The family was Church of Ireland. John's sons married at Kilmoganny and Fiddown; the Fiddown Church of Ireland baptisms before 1877 were destroyed in 1922.\n\nShe was alive in February 1864: John's death register (Raheen, 14 February 1864, aged 82) calls him 'married'. If she was much younger than John, she was probably born about 1790-1805 and died after 1864, so her own death should be in the civil registers of the Carrick-on-Suir district. Of the Daniel women who died there between 1864 and 1900, the only candidate so far is **Rebecca Danniel**, who died at Dowling, in Fiddown parish, on 12 March 1874, aged 75, a 'farmer's wife'. She is the right age and Rebecca is a typically Protestant name; but the register calls her married, not widowed, ten years after John's death, and there was no Daniel holding at Dowling in 1850. She is a candidate, not a finding.",
+  "bio": "This placeholder stands for the unknown wife of John Daniel of Raheen, Fiddown, Co. Kilkenny, and mother of James Daniel (born about 1824) and his brothers Thomas, Samuel, Abraham and probably John. The family was Church of Ireland. John's sons married at Kilmoganny and Fiddown; the Fiddown Church of Ireland baptisms before 1877 were destroyed in 1922.\n\nShe was alive in February 1864: John's death register (Raheen, 14 February 1864, aged 82) calls him 'married'. If she was much younger than John, she was probably born about 1790-1805 and died after 1864, so her own death should be in the civil registers of the Carrick-on-Suir district. Of the Daniel women who died there between 1864 and 1900, the only candidate so far is **Rebecca Danniel**, who died at Dowling, in Fiddown parish, on 12 March 1874, aged 75, a 'farmer's wife'. She is the right age and Rebecca is a typically Protestant name; but the register calls her married, not widowed, ten years after John's death, and there was no Daniel holding at Dowling in 1850. She is a candidate, not a finding.\n\n**The leading candidate (found 14 Dec 2026): Mary Daniel, died at Ballycahane on 13 August 1864, aged 72, a widow, 'wife of John Daniel, farmer'; her son John Daniel, of Ballycahane, reported the death.** Six months earlier John Daniel of Raheen had died 'married', so his wife was then a new widow; John had a son John (married 1855); and Mary's birth about 1792 fits sons born between 1824 and 1832. Against it: Ballycahane is across the Suir in Guilcagh parish, Co. Waterford (Carrick-on-Suir union), about ten miles from Raheen, and John was called a labourer, not a farmer, in his own death register. She may have gone to live with her son John after her husband died; whether that John lived at Ballycahane is not yet shown (Griffith's has no surviving entries for that townland).",
   "records": [],
   "checks": [
    "Kilmoganny Church of Ireland baptisms are transcribed on RootsIreland (Kilkenny, Rothe House): the sons' baptisms there would name their mother.",
    "The Ossory marriage licence index (FamilySearch full text, collection M9VM-9DP) may have John Daniel's marriage, about 1815-1823.",
-   "John's own death (1860s) and the informant are leads on his page."
+   "John's own death (1860s) and the informant are leads on his page.",
+   "To test Mary Daniel of Ballycahane (d. 1864): find where John Daniel junior (married Mary Anne Welwood, Kilmanagh, 1855) lived in the 1860s - his children's births (1864+) in the Carrick-on-Suir or Callan districts, or his own death - and whether he was ever at Ballycahane. Also read the header of her register page for the registrar's district (Portlaw would confirm the Waterford Ballycahane)."
   ],
   "refs": [],
   "searched": [
@@ -3630,6 +3631,20 @@
     "where": "RootsIreland (Kilmoganny CoI baptisms)",
     "what": "John Daniel's sons' baptisms",
     "found": "Not searched: needs a paid login, which John doesn't have"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "Civil death registers, Carrick-on-Suir union (images downloaded by John McCarthy)",
+    "what": "Catherine Daniel 1867 (76), Mary Daniel 1864 (72), Margaret Daniel 1869 (67), Mary Daniel 1867 (65)",
+    "found": "Mary 1864: Ballycahane (Guilcagh, Co. Waterford), widow, 'wife of John Daniel farmer', informant her son John: LEADING CANDIDATE. Mary 1867: Avenue, widow, servant, informant Moses Kennington, occupier: possible. Catherine 1867: Castletown, horse breaker's wife, husband living: ruled out. Margaret 1869: workhouse widow: unlikely",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8321943"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "Griffith's Valuation (place search) and NAI census 1901 (Waterford)",
+    "what": "Daniels at Ballycahane, Guilcagh",
+    "found": "Griffith's lists the townland but no occupier entries survive; no Daniel in Co. Waterford in 1901 near Portlaw (all Catholic Daniels in the Comeragh and Waterford city areas)",
+    "url": "https://griffiths.librariesireland.ie/search/place/results?q=Ballycahane"
    }
   ]
  },

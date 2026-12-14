@@ -2934,5 +2934,83 @@
   "h": 448,
   "url": "https://www.irishgenealogy.ie/view/?record_id=cide-7414094",
   "via": "irishgenealogy.ie civil death register (image downloaded by John McCarthy)"
+ },
+ {
+  "id": "ev-daniel-mary-1864-death",
+  "file": "media/evidence/daniel-mary-1864-ballycahane-death.jpg",
+  "thumb": "media/evidence/thumb/daniel-mary-1864-ballycahane-death.jpg",
+  "title": "Mary Daniel: death, Ballycahane, 13 August 1864 (Carrick-on-Suir district, no. 85)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Died 13 August 1864 at Ballycahane; widow; 72; 'wife of John Daniel, farmer'; died after two months' illness, no medical attendant; informant John Daniel, son, of Ballycahane; registered 19 August 1864 by the deputy registrar. The leading candidate for John Daniel of Raheen's wife: she was widowed by August 1864 (John of Raheen died 'married' in February 1864), her husband was a John Daniel, farmer, she had a son John (John of Raheen's son John married in 1855), and her age (born about 1792) fits sons born 1824-1832. Against it: Ballycahane is in Guilcagh parish, Co. Waterford, about ten miles from Raheen, and John of Raheen was called a labourer at his death.",
+  "year": 1864,
+  "people": [
+   "IUNK_DANIEL_M",
+   "I262553837161"
+  ],
+  "prim": [],
+  "w": 1600,
+  "h": 190,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8321943",
+  "via": "irishgenealogy.ie civil death register (image downloaded by John McCarthy)"
+ },
+ {
+  "id": "ev-daniel-mary-1867-death",
+  "file": "media/evidence/daniel-mary-1867-avenue-death.jpg",
+  "thumb": "media/evidence/thumb/daniel-mary-1867-avenue-death.jpg",
+  "title": "Mary Daniel: death, Avenue, 20 March 1867 (Carrick-on-Suir union, no. 366)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Died 20 March 1867 at Avenue; widow; 65; servant; no cause, one week, no medical attendant; informant Moses Kennington, occupier, Avenue. A widowed servant in the household of Moses Kennington (John McCarthy's 3x great-grandfather). Born about 1802; a possible widow of John Daniel, but nothing names her husband.",
+  "year": 1867,
+  "people": [
+   "IUNK_DANIEL_M",
+   "I262553184620"
+  ],
+  "prim": [],
+  "w": 1600,
+  "h": 195,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8199313",
+  "via": "irishgenealogy.ie civil death register (image downloaded by John McCarthy)"
+ },
+ {
+  "id": "ev-daniel-catherine-1867-death",
+  "file": "media/evidence/daniel-catherine-1867-castletown-death.jpg",
+  "thumb": "media/evidence/thumb/daniel-catherine-1867-castletown-death.jpg",
+  "title": "Catherine Daniel: death, Castletown, 7 July 1867 (no. 398)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Died 7 July 1867 at Castletown; married; 76; horse breaker's wife; bronchitis, years; informant Mic Daniel (his mark), occupier, Castletown. Her husband was living: ruled out as John Daniel's widow.",
+  "year": 1867,
+  "people": [
+   "IUNK_DANIEL_M"
+  ],
+  "prim": [],
+  "w": 1600,
+  "h": 185,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8289150",
+  "via": "irishgenealogy.ie civil death register (image downloaded by John McCarthy)"
+ },
+ {
+  "id": "ev-daniel-margaret-1869-death",
+  "file": "media/evidence/daniel-margaret-1869-workhouse-death.jpg",
+  "thumb": "media/evidence/thumb/daniel-margaret-1869-workhouse-death.jpg",
+  "title": "Margaret Daniel: death, Carrick-on-Suir Workhouse, 25 May 1869 (no. 442)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Died 25 May 1869 in the Workhouse; widow; 67; occupation none; consumption; informant Thomas Dunne, workhouse officer. On the same page: Catherine Daniel, aged 4, child of a labourer, died in the Workhouse 15 April 1869. Nothing links Margaret to Raheen: unlikely.",
+  "year": 1869,
+  "people": [
+   "IUNK_DANIEL_M"
+  ],
+  "prim": [],
+  "w": 1600,
+  "h": 208,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8065538",
+  "via": "irishgenealogy.ie civil death register (image downloaded by John McCarthy)"
  }
 ]
