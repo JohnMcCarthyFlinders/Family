@@ -186,6 +186,7 @@ GEN5 = {
     "IUNK_BOYLE_M": {
         "checks": [
             "Kilmoganny Church of Ireland combined register (RCB Library P.0391.01), reported by ChatGPT to survive with baptisms 1819-1845, marriages 1826-1873, burials 1828-1845 and censuses of Protestant inhabitants for 1840 and 1843: Anne's baptism (about 1827), Mary's (about 1830), Edward's burial (Dec 1831), and the widow in the 1840/1843 parish censuses. The RCB handlist PDF did not open for checking on 14 Dec 2026.",
+            "Mary Boyle's marriage to Daniel Jaques, Fiddown, 20 Apr 1858: the FamilySearch index (QGVD-BW8F) confirms her father as Edward Boyle. The register image on irishgenealogy.ie would give his occupation (policeman? deceased?), her residence and the witnesses (an Anne Daniel would tie the sisters together).",
             "The 1821 census fragment for Fiddown survives (Kilkenny County Library local studies, surname-indexed): a young Edward Boyle there might be the later constable.",
         ],
         "searched": [
