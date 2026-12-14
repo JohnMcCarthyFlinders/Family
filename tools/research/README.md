@@ -179,6 +179,8 @@ Applied to Ancestry (10 Dec, after John's register screenshots): Hannah Byrne no
 
 **Ancestry hint sweep (14 Dec 2026):** 1,097 hints (770 records) on 39 pages; filtered to direct ancestors (62 people with record hints). Most repeat facts already held (e.g. the 'Births and Baptisms' hints on Henry Carr and the 'Marriages' hint on Edward Boyle are their children's records). Taken: Rose's surname Deacon (1825 Ossory/Ferns licence index; site + Ancestry) and Robert Gerald McCarthy's 1926 census at Mortlestown (accepted). Second pass (same day): the Catholic-register hints on Edmund O'Neill, Eugene Byrne, Maurice Fitzgerald (b. 1804), Catherine Rice, Ellen Quaid, Margaret Mara and Mary Flyn are all their children's baptisms or marriages already held. Only leads: member-tree parents for Edmund O'Neill (Philip O'Neill and Catherine Henebry; b. 30 Sep 1810 Ferry, Aghada) and Catherine Rice (Richard Rice and Bridget Healy), both unsourced; logged as checks on their pages. Ancestry ids: O'Neill 262820606033, Byrne 262553311260, Fitzgerald 262553311972, Rice 262557481475, Quaid 262821483916, Mara 262820610814, Flyn 262822010693.
 
+**AncestryDNA (14 Dec 2026):** 'By parent / grandparent' split still processing (requested about 7 Dec; Ancestry says about 7 days). Origins being re-processed with SideView. ThruLines shows 36 potential ancestors, incl. Philip O'Neill and Catherine Henebry O'Neill (4x) and Ellen Drake (4x) - to examine.
+
 **Saved for later:** `tools/research/TODO_later.md` lists the in-person archive work (for a trip to Ireland) and the websites that were down and need rechecking across all entries. Add to it rather than repeating dead ends.
 
 ## The 3x great-grandparent row (generation 5), from 12 Dec 2026
