@@ -2798,5 +2798,44 @@
   "h": 150,
   "url": "https://griffiths.librariesireland.ie/record/1062907",
   "via": "Griffith's Valuation, Libraries Ireland (valuation page 235010)"
+ },
+ {
+  "id": "ev-warren-catherine-1879-death",
+  "file": "media/evidence/warren-catherine-1879-derreen-death.jpg",
+  "thumb": "media/evidence/thumb/warren-catherine-1879-derreen-death.jpg",
+  "title": "Catherine Warren: death, Derreen, 1 March 1879 (Abbeyleix district, no. 131)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Died 1 March 1879 at Derreen; widow, 82, farmer's widow; old age, ill one week, no medical attendant; informant William Warren, his mark, present at death, Derreen; registrar Joseph Palmer. Checked as a candidate for Mary Warren's mother and RULED OUT: Derreen (Derreen and Carrowreagh, Aghmacart) was the home of a Catholic Warren family (Richard and James Warren there in 1901), and the informant could not sign his name, unlike the substantial Protestant farmer William Warren of Curraghacronacon.",
+  "year": 1879,
+  "people": [
+   "IUNK_WARREN_M",
+   "IWARRENWILL"
+  ],
+  "prim": [],
+  "w": 1600,
+  "h": 238,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-6499192",
+  "via": "irishgenealogy.ie civil death register (image downloaded by John McCarthy)"
+ },
+ {
+  "id": "ev-warren-william-1887-death",
+  "file": "media/evidence/warren-william-1887-ballyboodan-death.jpg",
+  "thumb": "media/evidence/thumb/warren-william-1887-ballyboodan-death.jpg",
+  "title": "William Warren: death, Ballyboodan, 26 March 1887 (Durrow registrar's district, Abbeyleix union, no. 155)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Died 26 March 1887 at Ballyboodan; bachelor, 60, farmer; probably bronchitis, months, no medical attendant; informant Catherine Ryan, her mark, sister, present at death, Ballyboodan; registered 1 April 1887 by Henry Dudley. Checked as a possible son of William Warren of Curraghacronacon and RULED OUT: he was a bachelor, and his sister Catherine Ryan is very probably the Catherine Warren, daughter of James Warren, who married Patt Ryan in the Durrow (Catholic) area in 1867.",
+  "year": 1887,
+  "people": [
+   "IWARRENWILL"
+  ],
+  "prim": [],
+  "w": 1600,
+  "h": 534,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-6992863",
+  "via": "irishgenealogy.ie civil death register (image downloaded by John McCarthy)"
  }
 ]

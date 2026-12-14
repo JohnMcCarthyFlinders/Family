@@ -128,11 +128,12 @@ GEN5 = {
         "checks": [
             "Mary's baptism (about 1830-1835) would be in the Abbeyleix Church of Ireland register, if it survives; check the RCB Library list and RootsIreland (Laois).",
             "A William Warren marriage of about 1825-1835 in the Ossory or Leighlin marriage licence indexes (FamilySearch full text) would give the bride's name.",
-            "Candidate: Catherine Warren, who died in the Abbeyleix district in 1879 aged 82 (born about 1797; irishgenealogy cide-6499192). She is the right age to be William's widow. Her register image (address, informant, 'widow of a farmer'?) would test it.",
+            "Ruled out: Catherine Warren, d. 1 Mar 1879 aged 82 at Derreen (Aghmacart), farmer's widow, informant William Warren (his mark). Derreen was the home of a Catholic Warren family, not William of Curraghacronacon's.",
+            "The NAI will calendars (John Ralph Warren 1862) were not loading on 14 Dec 2026, and the Abbeyleix Church of Ireland register is not online (RCB Library, Dublin: a search request by post or email, or a visit, is the only way).",
             "William Warren's family was probably the Warrens of Lisbigny and Stewart's Grove (see his page). If so, her marriage to William would be a gentry-farmer marriage, likely by licence: search the Ossory and Leighlin licence bonds and the Registry of Deeds (marriage settlements) for William Warren, about 1820-1835.",
         ],
         "searched": [
-            {"date": "14 Dec 2026", "where": "irishgenealogy.ie, civil deaths, Abbeyleix district, 1864-1900", "what": "Warren women old enough to be Mary's mother (born before about 1815)", "found": "One: Catherine Warren, 1879, aged 82 (cide-6499192). Image not read", "url": "https://www.irishgenealogy.ie/view/?record_id=cide-6499192"},
+            {"date": "14 Dec 2026", "where": "irishgenealogy.ie, civil deaths, Abbeyleix district, 1864-1900", "what": "Warren women old enough to be Mary's mother (born before about 1815)", "found": "One: Catherine Warren, 1879, aged 82 (cide-6499192). Register read 14 Dec 2026: died 1 March 1879 at Derreen, farmer's widow; informant William Warren, his mark. Ruled out (Catholic Warrens of Derreen, Aghmacart)", "url": "https://www.irishgenealogy.ie/view/?record_id=cide-6499192"},
             {"date": "14 Dec 2026", "where": "Rev. Thomas Warren, The Warren Family (1902), pp. 315-316", "what": "wife of William of Lisbigny", "found": "None named: the book says William of Lisbigny died unmarried"},
         ],
     },
@@ -173,7 +174,7 @@ GEN5 = {
             "The 1902 genealogy says William of Lisbigny 'died unmarried'. If Mary's father was a different William (for example a son of John's elder son Thomas, who died before his father), the Lisbigny family would still be hers, one generation further back.",
             "The Abbeyleix Church of Ireland combined register 1781-1842 (RCB Library P.0450.01) should have William's marriage (about 1825-1835) and Mary's baptism; it is not online.",
             "De Vesci estate rentals (NLI MS 39,239/1-7, summary rentals 1815-1875) and the Curraghacronacon lease bundle (NLI MS 38,759/2, leases of about 1820 and 1831) would show when William took Curraghacronacon and who held it after him.",
-            "Catherine Warren, who died in the Abbeyleix district in 1879 aged 82 (irishgenealogy cide-6499192), and William Warren, who died there in 1887 aged 60 (cide-6992863), are possible widow and son: their register images (address, informant) would show whether they belonged to Curraghacronacon.",
+            "Ruled out (registers read 14 Dec 2026): Catherine Warren, d. 1879 aged 82, was a farmer's widow at Derreen (Aghmacart), home of a Catholic Warren family, with an informant who signed by mark; William Warren, d. 1887 aged 60 at Ballyboodan, was a bachelor whose sister was Catherine Ryan (probably Catherine Warren, daughter of James, m. Patt Ryan 1867). Neither belongs to Curraghacronacon.",
         ],
         "searched": [
             {"date": "14 Dec 2026", "where": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), FamilySearch Books (full text and page images)", "what": "every mention of Lisbigny (5 hits: contents, pp. 315, 316, addenda)", "found": "The Warrens of Lisbigny and Stewart's Grove: Thomas; his son John (tombstone at Clonking) m. 2ndly Elizabeth Power; their children Thomas, Eliza, William of Lisbigny (d. unmarried), daughters, John Ralph (d. 1862). The addenda add nothing for this family", "url": "https://www.familysearch.org/library/books/records/item/104809-history-of-the-warren-family"},
@@ -184,6 +185,7 @@ GEN5 = {
             {"date": "14 Dec 2026", "where": "NAI census 1901, Queen's County", "what": "all Warrens", "found": "No Church of Ireland Warren near Abbeyleix or Ballinakill in 1901 (Protestant Warrens only at Jamestown and Garrendenny): the family had left the district", "url": "https://nationalarchives.ie/collections/search-the-census/"},
             {"date": "14 Dec 2026", "where": "FamilySearch full text (Registry of Deeds memorials)", "what": "Curraghacronacon; Warren with Lisbigny", "found": "20 hits for Curraghacronacon, mostly later de Vesci estate deeds (1848 land-improvement loan; 1865-1871; 1906-1914), not yet read for Warren. 1717-1723 deeds: George Stringer of Lisbigny, 'the Towns & Lands of Lisbigny, Clonkeen and Curragh...' (worth reading: Curraghacronacon may once have gone with Lisbigny)", "url": "https://www.familysearch.org/search/full-text/results?count=100&q.text=Curraghacronacon"},
             {"date": "14 Dec 2026", "where": "NAI calendars of wills; Tithe Applotment Books site", "what": "William Warren", "found": "Neither NAI site loaded; to retry"},
+            {"date": "14 Dec 2026", "where": "Civil death registers, Abbeyleix district (images downloaded by John McCarthy)", "what": "Catherine Warren 1879 (82) and William Warren 1887 (60)", "found": "Catherine: Derreen, farmer's widow, informant William Warren (mark). William: Ballyboodan, bachelor farmer, informant his sister Catherine Ryan (mark). Both belong to the Catholic Warrens of the Durrow/Aghmacart side, not to Curraghacronacon", "url": "https://www.irishgenealogy.ie/view/?record_id=cide-6992863"},
         ],
     },
     "IWARRENJOHN_LIS": {
@@ -219,7 +221,9 @@ GEN5 = {
 }
 
 
-DROP_CHECKS = {"I262552335905": ("Her parents are not yet known.",),   # answered by this work
+DROP_CHECKS = {"IWARRENWILL": ("Catherine Warren, who died in the Abbeyleix district in 1879",),   # registers read 14 Dec 2026
+               "IUNK_WARREN_M": ("Candidate: Catherine Warren, who died",),
+               "I262552335905": ("Her parents are not yet known.",),   # answered by this work
                "IUNK_AHERN_M": ("His baptism, about 1835-1839, should be in the Youghal", "His age varies in the records (shipwright of full age in 1868; 74")}   # superseded 12 Dec 2026
 
 
