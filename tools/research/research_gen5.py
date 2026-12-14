@@ -167,6 +167,22 @@ GEN5 = {
         "searched": [],
     },
 
+    # ---- Daniel line: John Daniel's death (14 Dec 2026) ----
+    "I262553837161": {
+        "checks": [
+            "His age at death (82 in February 1864, so born about 1782) clashes with Henry Daniel of Raheenarran as his father, if Henry was born about 1775 as other researchers' trees say (a date with no source). Either Henry was born about 1750-1760, or Henry was a brother or cousin, not the father. Ages of the very old were often overstated, but not usually by twenty years.",
+            "Born about 1782 but with sons born 1824-1832, John may have had an earlier family by a first wife. Henry Daniel junior (born about 1810, married Eliza Deacon 1832) could then be his son rather than his brother: the DNA matches through Henry junior would fit either way.",
+        ],
+        "searched": [
+            {"date": "14 Dec 2026", "where": "Civil death registers, Carrick-on-Suir union (images downloaded by John McCarthy)", "what": "John Daniel, 1864 (82) and 1866 (70)", "found": "1864: died 14 Feb at Raheen, married, 82, labourer, informant Samuel Daniel (his son), present: this is John of Raheen. 1866: widower in Carrick workhouse, 70: someone else", "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8652359"},
+        ],
+    },
+    "IDANHENRYSR": {
+        "checks": [
+            "Conflict found 14 Dec 2026: John Daniel of Raheen died in 1864 aged 82 (born about 1782). If Henry was born about 1775 (other researchers' trees, no source), he cannot be John's father. Look for Henry's real age: his burial or headstone (Fiddown or Kilmoganny), or a Registry of Deeds lease naming him with his sons.",
+        ],
+    },
+
     # ---- Warren line: the Warrens of Lisbigny and Stewart's Grove (14 Dec 2026) ----
     "IWARRENWILL": {
         "bio_force": True,

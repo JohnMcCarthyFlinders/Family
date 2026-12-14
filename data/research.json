@@ -1448,7 +1448,9 @@
   "checks": [
    "His wife's name is not known. The baptisms of his sons would be in the Church of Ireland registers of Fiddown or Kilmoganny. Kilmoganny's Church of Ireland baptisms are transcribed on RootsIreland (Kilkenny, Rothe House), which is where the family's copies of the 1854 and 1865 baptisms came from; a search there for Daniel baptisms of the 1820s and 1830s may name John's wife.",
    "Henry Daniel as John's father rests on land records and DNA, not a document. A Church of Ireland baptism (Fiddown or Kilmoganny, about 1795–1803) would confirm it.",
-   "A James Daniel held land beside John at Raheen in 1828. He may be an uncle or a brother; other researchers name a James Daniel as the elder Henry's father."
+   "A James Daniel held land beside John at Raheen in 1828. He may be an uncle or a brother; other researchers name a James Daniel as the elder Henry's father.",
+   "His age at death (82 in February 1864, so born about 1782) clashes with Henry Daniel of Raheenarran as his father, if Henry was born about 1775 as other researchers' trees say (a date with no source). Either Henry was born about 1750-1760, or Henry was a brother or cousin, not the father. Ages of the very old were often overstated, but not usually by twenty years.",
+   "Born about 1782 but with sons born 1824-1832, John may have had an earlier family by a first wife. Henry Daniel junior (born about 1810, married Eliza Deacon 1832) could then be his son rather than his brother: the DNA matches through Henry junior would fit either way."
   ],
   "refs": [
    {
@@ -1467,6 +1469,15 @@
    },
    {
     "label": "AncestryDNA ThruLines for John McCarthy, viewed December 2026 (private to the account holder)"
+   }
+  ],
+  "searched": [
+   {
+    "date": "14 Dec 2026",
+    "where": "Civil death registers, Carrick-on-Suir union (images downloaded by John McCarthy)",
+    "what": "John Daniel, 1864 (82) and 1866 (70)",
+    "found": "1864: died 14 Feb at Raheen, married, 82, labourer, informant Samuel Daniel (his son), present: this is John of Raheen. 1866: widower in Carrick workhouse, 70: someone else",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8652359"
    }
   ]
  },
@@ -2371,7 +2382,8 @@
   ],
   "checks": [
    "His wife is not known. Trees that name her Alice Deacon may be confusing her with Eliza Deacon, who married the younger Henry in 1832.",
-   "His death in 1833 is from other researchers' trees, not a record; the tithe book shows only that he was alive in 1830."
+   "His death in 1833 is from other researchers' trees, not a record; the tithe book shows only that he was alive in 1830.",
+   "Conflict found 14 Dec 2026: John Daniel of Raheen died in 1864 aged 82 (born about 1782). If Henry was born about 1775 (other researchers' trees, no source), he cannot be John's father. Look for Henry's real age: his burial or headstone (Fiddown or Kilmoganny), or a Registry of Deeds lease naming him with his sons."
   ],
   "refs": [
    {
@@ -2381,7 +2393,8 @@
    {
     "label": "AncestryDNA ThruLines for John McCarthy, viewed December 2026 (private to the account holder)"
    }
-  ]
+  ],
+  "searched": []
  },
  "IDANHENRYJR": {
   "bio": "Henry Daniel, born about 1810, is very probably a younger brother of John Daniel of Raheen. He married Eliza Deacon by licence of the Diocese of Ossory in 1832. In 1830 the tithe book for Kilmaganny lists him (as Henry Daniel junior) at Blackbog, next to the elder Henry at Raheenarran, and in Griffith's Valuation (1850) a Henry Daniel held two lots at Raheenarran beside James Daniel, John's son. He died in the Carrick-on-Suir registration district in 1896, aged 86.\n\nNine of John McCarthy's DNA matches descend from him, several of them in North America, which suggests that some of his children emigrated. Those matches are the main genetic evidence that he and John Daniel were close kin.",
