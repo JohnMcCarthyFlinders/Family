@@ -22,6 +22,7 @@ D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 
 # ---- Hand decisions. Key "child>parent", or "child>*" for both parents. ----
 OVERRIDES = {
+    "I262553837161>IUNK_DANIEL_M": ("tentative", "Mary Daniel, widow of John Daniel, farmer, died at Ballycahane (Portlaw district) in Aug 1864, six months after John of Raheen died married; her son John reported it. But Ballycahane is ten miles from Raheen and John was called a labourer."),
     "I262553837161>IDANHENRYSR": ("tentative", "Land at Raheenarran (1830 tithe book) and DNA through Henry Daniel junior suggest close kin, but John died in 1864 aged 82 (born about 1782), which does not fit Henry's supposed birth about 1775. Henry may be an older relative of another degree, or his birth date is wrong."),
     "IWARRENWILL>IWARRENJOHN_LIS": ("tentative", "Rev. Thomas Warren's genealogy (1902) names a 'William of Lisbigny' among the sons of John Warren and Elizabeth Power, 'the Warrens of Lisbigny and Stewart's Grove'; Mary Warren's father William held Stewartsgrove and Curraghacronacon (next to Lisbigney) in 1842 and 1850, and her son was born at Lisbigney. But the book says William of Lisbigny died unmarried."),
     "IWARRENWILL>IPOWERELIZ_LIS": ("tentative", "As for John Warren of Lisbigny: William of Lisbigny is named among Elizabeth Power's sons in the 1902 Warren genealogy, which also says he died unmarried."),

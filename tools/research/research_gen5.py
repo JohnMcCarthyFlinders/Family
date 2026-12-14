@@ -138,7 +138,7 @@ GEN5 = {
         ],
     },
     "IUNK_DANIEL_M": {
-        "bio": "This placeholder stands for the unknown wife of John Daniel of Raheen, Fiddown, Co. Kilkenny, and mother of James Daniel (born about 1824) and his brothers. The family was Church of Ireland. John's sons married at Kilmoganny and Fiddown; the Fiddown Church of Ireland baptisms before 1877 were destroyed in 1922.",
+        "bio": "Named tentatively as Mary on 14 Dec 2026 (maiden name unknown). This entry stands for the wife of John Daniel of Raheen, Fiddown, Co. Kilkenny, and mother of James Daniel (born about 1824) and his brothers. The family was Church of Ireland. John's sons married at Kilmoganny and Fiddown; the Fiddown Church of Ireland baptisms before 1877 were destroyed in 1922.",
         "records": [],
         "checks": [
             "To test Mary Daniel of Ballycahane (d. 1864): find where John Daniel junior (married Mary Anne Welwood, Kilmanagh, 1855) lived in the 1860s - his children's births (1864+) in the Carrick-on-Suir or Callan districts, or his own death - and whether he was ever at Ballycahane.",

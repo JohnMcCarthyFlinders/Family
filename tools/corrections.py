@@ -1045,6 +1045,7 @@ def apply(d):
     flyn_14dec2026(d)
     warren_14dec2026(d)
     daniel_14dec2026(d)
+    danielwife_14dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1373,3 +1374,16 @@ def daniel_14dec2026(d):
                      note="Civil death register, Whitechurch district, Carrick-on-Suir union, no. 20: John Daniel, Raheen, married, 82, labourer, bronchitis; informant Samuel Daniel (his mark), present at death, Raheen. PROBABLE: Samuel was his son")
     note(J, "Death found 14 Dec 2026: 14 February 1864 at Raheen, aged 82, 'married', a labourer; reported by his son Samuel. His wife was therefore alive in 1864.")
     LOG.append("John Daniel of Raheen (14 Dec 2026): death 14 Feb 1864 at Raheen, aged 82 (informant his son Samuel); birth now about 1782.")
+
+
+def danielwife_14dec2026(d):
+    """John's decision, 14 Dec 2026: name John Daniel's wife tentatively as Mary (maiden name unknown):
+    Mary Daniel, widow of John Daniel farmer, d. Ballycahane (Portlaw district, Co. Waterford) 13 Aug 1864 aged 72."""
+    P = d["people"]; m = P.get("IUNK_DANIEL_M")
+    if not m or not m.get("placeholder"): return
+    m.update(given="Mary", surname="", placeholder=False)
+    m["events"] = [
+        {"type": "BIRT", "label": "Birth", "date": "abt 1792", "sort": [1792, 0, 0], "note": "Aged 72 at death"},
+        {"type": "DEAT", "label": "Death", "date": "13 Aug 1864", "sort": [1864, 8, 13], "place": "Ballycahane, Guilcagh, Waterford, Ireland",
+         "note": "Civil death register, Portlaw district, Carrick-on-Suir union, no. 85: Mary Daniel, widow, 72, 'wife of John Daniel, farmer'; informant John Daniel, son, Ballycahane. TENTATIVE identification as the widow of John Daniel of Raheen (d. Feb 1864)."}]
+    LOG.append("Wife of John Daniel of Raheen named tentatively as Mary (d. Ballycahane, Portlaw district, 13 Aug 1864, aged 72).")
