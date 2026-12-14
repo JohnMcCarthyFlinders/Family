@@ -170,6 +170,29 @@ GEN5 = {
         "searched": [],
     },
 
+    # ---- Boyle line: ChatGPT first pass, checked 14 Dec 2026 ----
+    "I262553837179": {
+        "records": [
+            {"label": "Police Roll of Honour: Sub-Constable Edward Boyle, Leinster Constabulary, killed on duty at Carrickshock, 14 Dec 1831", "url": "https://policememorial.org.uk/roll-of-honour/edward-boyle/"},
+            {"label": "Kilmoganny Church of Ireland graveyard survey (names Edward Boyle among the 11 sub-constables killed; constables thought buried in an unmarked plot)", "url": "https://kilkennygraveyards.blogspot.com/2016/10/kilmoganny-church-of-ireland-graveyard.html"},
+            {"label": "NAI Chief Secretary's Office papers, CSO/RP/OR/1831/1328: Sub-Inspector Tuckey's report from Kilmaganny, 15 Dec 1831 (Gibbons and eleven sub-constables dead; names not in the catalogue)", "url": "https://csorp.nationalarchives.ie/search/index.php?browse=true&browseresults=true&category=27&offset=1320&subcategory=202"},
+        ],
+        "checks": [
+            "His service record (HO 184; the registers include county constabulary from the 1820s) would give his age, native county, date of joining and whether he was married, and his wife's native county. The PSNI Police Museum searches the microfilms for a fee (about GBP 25): https://www.psni.police.uk/about-us/our-history/genealogy",
+            "Contemporary newspapers name the dead and sometimes their families: Kilkenny Journal 17 Dec 1831; Kilkenny Moderator 17 and 21 Dec 1831; Dublin Evening Post 22 Dec 1831; Waterford Chronicle 17 Dec 1831 and 24 Mar 1832 (cited by Richard Lahert, Decies 49, 1994). Irish Newspaper Archives or the British Newspaper Archive.",
+            "Widows of murdered police petitioned the Chief Secretary for compensation (for example CSO/RP/1832/6218, Honora Farrel, widow of Edward Farrel of Durrow; CSO/RP/1833/546, the father of John McGlennon, killed at Carrickshock). Search the CSO registered papers 1832-1835 for 'Boyle' and 'Carrickshock'.",
+        ],
+    },
+    "IUNK_BOYLE_M": {
+        "checks": [
+            "Kilmoganny Church of Ireland combined register (RCB Library P.0391.01), reported by ChatGPT to survive with baptisms 1819-1845, marriages 1826-1873, burials 1828-1845 and censuses of Protestant inhabitants for 1840 and 1843: Anne's baptism (about 1827), Mary's (about 1830), Edward's burial (Dec 1831), and the widow in the 1840/1843 parish censuses. The RCB handlist PDF did not open for checking on 14 Dec 2026.",
+            "The 1821 census fragment for Fiddown survives (Kilkenny County Library local studies, surname-indexed): a young Edward Boyle there might be the later constable.",
+        ],
+        "searched": [
+            {"date": "14 Dec 2026", "where": "ChatGPT first pass (dossier pasted by John), checked by Claude", "what": "Edward Boyle's wife; Edward as the Carrickshock victim", "found": "No wife's name found. Confirmed online: the Police Roll of Honour lists Sub-Constable Edward Boyle, Leinster Constabulary, killed at Carrickshock 14 Dec 1831; the Kilmoganny graveyard survey names him among the 11 sub-constables. No Boyle stone at Kilmoganny. Identification of Anne's father with him stays PROBABLE (name, occupation, place, date), with no record joining them yet", "url": "https://policememorial.org.uk/roll-of-honour/edward-boyle/"},
+        ],
+    },
+
     # ---- Daniel line: John Daniel's death (14 Dec 2026) ----
     "I262553837161": {
         "checks": [

@@ -17,6 +17,7 @@ First check which registers survive: RCB "List of Parish Registers", https://www
   - William Warren's marriage, about 1825–1835 (`IWARRENWILL`, `IUNK_WARREN_M`).
   - Mary Warren's baptism, about 1830–1835 (`ICARRMARYW`).
   - Note any Carr or Warren entries in the surrounding years (siblings).
+- **Kilmoganny combined register (P.0391.01): baptisms 1819-1845, marriages 1826-1873, burials 1828-1845, Protestant censuses 1840 and 1843** (as reported by ChatGPT; confirm on the RCB list). Boyle: Anne's baptism about 1827, Mary's about 1830, Edward Boyle's burial (Dec 1831), the widow Boyle in the 1840/1843 censuses (`IUNK_BOYLE_M`). Daniel: the baptisms of James (about 1824), Thomas (about 1826) and Abraham (about 1832), sons of John Daniel of Raheen, naming their mother (`IUNK_DANIEL_M`).
 - **Abbeyleix "Tithe Book" to 1826 (P.0450.22):** Carr and Warren holdings.
 - **Ballinakill (Laois):** check what survives before 1847. Henry Carr junior's baptism might be there instead.
 - **Piltown/Fiddown:** Maggie Kennington's children (`I262552727468`); Anne Boyle (`I262553836810`). John Daniel's sons, about 1795–1803 (`I262553837161`), are in Fiddown or Kilmoganny.
@@ -36,6 +37,11 @@ First check which registers survive: RCB "List of Parish Registers", https://www
   Look for William Warren and Henry Carr senior (`IWARRENWILL`, `ICARRHENRYSR`).
 - **Earl of Stanhope's Ballinakill estate papers:** if Henry Carr senior's farm was in Ballinakill rather than on de Vesci land.
 - **Newspapers (free in the NLI reading room):** the Leinster Express, for Warren and Carr death notices around Abbeyleix; the Limerick Leader / Nationalist, May 1967, for Robert Gerald McCarthy (`I262552053082`).
+
+### Paid searches by email (could be done from Australia)
+- **PSNI Police Museum** (about GBP 25): service record of Sub-Constable Edward Boyle, Kilkenny / Leinster Constabulary, killed at Carrickshock 14 Dec 1831. Ask them to include the pre-1836 county constabulary records. https://www.psni.police.uk/about-us/our-history/genealogy
+- **Kilkenny County Library Local Studies** (info@kilkennylibrary.ie): Boyle in the 1821 census of Fiddown.
+- **Newspapers on Carrickshock:** Kilkenny Journal 17 Dec 1831; Kilkenny Moderator 17 and 21 Dec 1831; Dublin Evening Post 22 Dec 1831; Waterford Chronicle 17 Dec 1831 and 24 Mar 1832.
 
 ### Registry of Deeds, Henrietta Street, Dublin (memorial books; many are also on FamilySearch full text)
 - **Warren of Lisbigny / Stewart's Grove / Curraghacronacon** (`IWARRENTHOMAS_LIS`, `IWARRENJOHN_LIS`, `IWARRENWILL`). Read the 1717–1723 George Stringer of Lisbigny deeds, which convey "Lisbigny, Clonkeen and Curragh…". Also read the 1848 and 1865–1871 Curraghacronacon memorials for Warren.
