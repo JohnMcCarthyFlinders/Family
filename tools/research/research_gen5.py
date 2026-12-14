@@ -170,6 +170,16 @@ GEN5 = {
         "searched": [],
     },
 
+    # ---- Ancestry hint sweep, 3x great-grandparents (14 Dec 2026) ----
+    "IONEILLEDMUND": {
+        "checks": ["Lead from another member's Ancestry tree (no source shown): born 30 Sep 1810 at Ferry, Aghada, Co. Cork, son of Philip O'Neill and Catherine Henebry. Ancestry also offers these two as 'potential parents' from shared DNA origins. Unverified: look for the baptism in the Aghada (Cloyne) Catholic registers on registers.nli.ie, about 1809-1811. The naming fits (his son was Philip). Note also an Edmund Neill at Ightermurragh (Imokilly, near Ballymacoda) in the 1847 Valuation Office books (FamilySearch QVML-35T2)."],
+        "searched": [{"date": "14 Dec 2026", "where": "Ancestry hints (4) and FamilySearch", "what": "Edmund O'Neill's parents", "found": "Hints: his 1889 death index, Find a Grave, the baptism of his son Philip (already held), and a member tree giving parents Philip O'Neill and Catherine Henebry, birth 30 Sep 1810 Ferry, Aghada (unsourced). FamilySearch: no indexed baptism of an Edmund, son of Philip Neill, in Co. Cork 1805-1815"}],
+    },
+    "I262557481475": {
+        "checks": ["Lead from another member's Ancestry tree (no source shown): parents Richard Rice and Bridget Healy, of Tullamaine, Callan. Unverified: look for her baptism, about 1806, in the Callan Catholic registers (registers.nli.ie)."],
+        "searched": [{"date": "14 Dec 2026", "where": "Ancestry hints (4)", "what": "Catherine Rice's parents", "found": "Hints: her marriage to Laurence Kickham, Callan, Feb 1835 (already held; register gives residence Tullamaine, no parents); a 1916 Callan marriage (another Catherine Kickham, not her); a member tree naming parents Richard Rice and Bridget Healy (unsourced)"}],
+    },
+
     # ---- Boyle line: ChatGPT first pass, checked 14 Dec 2026 ----
     "I262553837179": {
         "records": [

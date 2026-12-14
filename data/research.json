@@ -1903,12 +1903,21 @@
    }
   ],
   "checks": [
-   "The 1806 birth at Tullamaine comes from the tree and has not been checked against the Callan registers."
+   "The 1806 birth at Tullamaine comes from the tree and has not been checked against the Callan registers.",
+   "Lead from another member's Ancestry tree (no source shown): parents Richard Rice and Bridget Healy, of Tullamaine, Callan. Unverified: look for her baptism, about 1806, in the Callan Catholic registers (registers.nli.ie)."
   ],
   "refs": [
    {
     "label": "National Library of Ireland: Catholic parish registers (browse Mullinahone, Callan and Ballingarry)",
     "url": "https://registers.nli.ie/"
+   }
+  ],
+  "searched": [
+   {
+    "date": "14 Dec 2026",
+    "where": "Ancestry hints (4)",
+    "what": "Catherine Rice's parents",
+    "found": "Hints: her marriage to Laurence Kickham, Callan, Feb 1835 (already held; register gives residence Tullamaine, no parents); a 1916 Callan marriage (another Catherine Kickham, not her); a member tree naming parents Richard Rice and Bridget Healy (unsourced)"
    }
   ]
  },
@@ -2650,9 +2659,18 @@
    "Another Ancestry tree gives his birth as 30 Sep 1810 at Ferry, Aghada, son of Philip O'Neill and Catherine Henebry. No baptism has been found to support it. Naming his eldest son Philip, and a Philip Neile standing sponsor in 1839, would fit a father named Philip.",
    "Kate's own baptism (about 1846) has not been found in the Killeagh index; it may be unindexed or under another spelling.",
    "Find a Grave's memorials for him and Kate were added together, with no photograph. A headstone photograph would show who else is named on the stone.",
-   "When Mary McCarthy died (after 1889, before 1901) is not yet found."
+   "When Mary McCarthy died (after 1889, before 1901) is not yet found.",
+   "Lead from another member's Ancestry tree (no source shown): born 30 Sep 1810 at Ferry, Aghada, Co. Cork, son of Philip O'Neill and Catherine Henebry. Ancestry also offers these two as 'potential parents' from shared DNA origins. Unverified: look for the baptism in the Aghada (Cloyne) Catholic registers on registers.nli.ie, about 1809-1811. The naming fits (his son was Philip). Note also an Edmund Neill at Ightermurragh (Imokilly, near Ballymacoda) in the 1847 Valuation Office books (FamilySearch QVML-35T2)."
   ],
-  "refs": []
+  "refs": [],
+  "searched": [
+   {
+    "date": "14 Dec 2026",
+    "where": "Ancestry hints (4) and FamilySearch",
+    "what": "Edmund O'Neill's parents",
+    "found": "Hints: his 1889 death index, Find a Grave, the baptism of his son Philip (already held), and a member tree giving parents Philip O'Neill and Catherine Henebry, birth 30 Sep 1810 Ferry, Aghada (unsourced). FamilySearch: no indexed baptism of an Edmund, son of Philip Neill, in Co. Cork 1805-1815"
+   }
+  ]
  },
  "ILOUGHLINEDW": {
   "bio": "Edward Loughlin is named, as deceased, as the father of Helena Bracken alias Loughlin in her marriage to Michael Ahern at Youghal on 26 October 1893.",
