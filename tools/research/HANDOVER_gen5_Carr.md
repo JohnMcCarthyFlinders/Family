@@ -15,7 +15,7 @@ Work in this order, unless John says otherwise:
 3. **Daniel: `IUNK_DANIEL_M`**, the wife of John Daniel of Raheen, Fiddown, Co. Kilkenny (Church of Ireland). The Fiddown CoI baptisms before 1877 are lost.
 4. **Boyle: `IUNK_BOYLE_M`**, the mother of Anne Boyle (born about 1827). Her father was Edward Boyle, probably the sub-constable killed at Carrickshock on 14 Dec 1831, which would leave a widow.
 
-Done: Ahern, with **Mary Flyn** named tentatively (see below). Carr and Warren (14 Dec 2026) are blocked on the Abbeyleix Church of Ireland register, which is not online; their remaining work is in `TODO_later.md`.
+Done: Ahern, with **Mary Flyn** named tentatively (see below). Carr and Warren (14 Dec 2026) are blocked on the Abbeyleix Church of Ireland register, which is not online; their remaining work is in `TODO_later.md`. Daniel (wife named tentatively as Mary, d. 1864) and Boyle (wife unknown; leads in `TODO_later.md`) done to a dead end on 14 Dec 2026.
 
 ## Workflow that worked
 1. **Read the slot's page first.** `data/research.json` holds the bio, records, checks and the "searched" log. Don't repeat a logged search.
