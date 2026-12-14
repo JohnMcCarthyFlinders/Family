@@ -1046,6 +1046,7 @@ def apply(d):
     warren_14dec2026(d)
     daniel_14dec2026(d)
     danielwife_14dec2026(d)
+    deacon_14dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1387,3 +1388,17 @@ def danielwife_14dec2026(d):
         {"type": "DEAT", "label": "Death", "date": "13 Aug 1864", "sort": [1864, 8, 13], "place": "Ballycahane, Guilcagh, Waterford, Ireland",
          "note": "Civil death register, Portlaw district, Carrick-on-Suir union, no. 85: Mary Daniel, widow, 72, 'wife of John Daniel, farmer'; informant John Daniel, son, Ballycahane. TENTATIVE identification as the widow of John Daniel of Raheen (d. Feb 1864)."}]
     LOG.append("Wife of John Daniel of Raheen named tentatively as Mary (d. Ballycahane, Portlaw district, 13 Aug 1864, aged 72).")
+
+
+def deacon_14dec2026(d):
+    """Hint sweep, 14 Dec 2026: Moses Kennington (b. 1787) married Rose Deacon by licence, 1825 (Ossory and Ferns bond indexes)."""
+    P, F = d["people"], d["families"]; r = P.get("I262553185313")
+    if not r or r.get("surname"): return
+    r["surname"] = "Deacon"
+    fam = next((f for f in r["fams"] if F[f]["husb"] == "I262553185312"), None)
+    if fam:
+        F[fam].setdefault("events", []).append({"type": "MARR", "label": "Marriage licence", "date": "1825", "sort": [1825, 0, 0],
+            "place": "Diocese of Ossory, Kilkenny, Ireland",
+            "note": "Ireland, Diocesan and Prerogative Marriage Licence Bonds Indexes: Moses Kennington and Rose Deacon, 1825, indexed under both Ossory and Ferns (FamilySearch WG49-RJN2, WG49-NC6Z). PROBABLE: name, date and diocese fit; Rose is shown as born about 1800."})
+    note("I262553185313", "Maiden name Deacon added 14 Dec 2026 from the 1825 marriage licence index (Moses Kennington and Rose Deacon). A different Moses Kenington married Susanna Deacon in Co. Waterford in 1838: the Deacons and Kenningtons intermarried more than once.")
+    LOG.append("Rose, wife of Moses Kennington (b. 1787): surname Deacon from the 1825 Ossory/Ferns marriage licence index.")
