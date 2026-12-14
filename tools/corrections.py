@@ -1047,6 +1047,7 @@ def apply(d):
     daniel_14dec2026(d)
     danielwife_14dec2026(d)
     deacon_14dec2026(d)
+    census1926_14dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1402,3 +1403,13 @@ def deacon_14dec2026(d):
             "note": "Ireland, Diocesan and Prerogative Marriage Licence Bonds Indexes: Moses Kennington and Rose Deacon, 1825, indexed under both Ossory and Ferns (FamilySearch WG49-RJN2, WG49-NC6Z). PROBABLE: name, date and diocese fit; Rose is shown as born about 1800."})
     note("I262553185313", "Maiden name Deacon added 14 Dec 2026 from the 1825 marriage licence index (Moses Kennington and Rose Deacon). A different Moses Kenington married Susanna Deacon in Co. Waterford in 1838: the Deacons and Kenningtons intermarried more than once.")
     LOG.append("Rose, wife of Moses Kennington (b. 1787): surname Deacon from the 1825 Ossory/Ferns marriage licence index.")
+
+
+def census1926_14dec2026(d):
+    """Hint sweep, 14 Dec 2026: Robert Gerald McCarthy in the 1926 census at Mortlestown."""
+    P = d["people"]; r = P.get("I262552053082")
+    if not r or any(e.get("date") == "1926" for e in r["events"]): return
+    r["events"].append({"type": "RESI", "label": "Residence", "date": "1926", "sort": [1926, 4, 18],
+        "place": "Mortlestown, Ardpatrick, Limerick, Ireland",
+        "note": "Ireland, 1926 Census of the Irish Free State (Ancestry): Robert G McCarthy, 17, single, born Limerick, brother of the head of household, Mortlestown, Ardpatrick electoral division; Roman Catholic; speaks English."})
+    LOG.append("Robert Gerald McCarthy: 1926 census residence at Mortlestown (Ancestry hint accepted).")
