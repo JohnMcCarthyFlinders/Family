@@ -3581,7 +3581,29 @@
    "John's own death (1860s) and the informant are leads on his page."
   ],
   "refs": [],
-  "searched": []
+  "searched": [
+   {
+    "date": "14 Dec 2026",
+    "where": "FamilySearch, Ireland Diocesan and Prerogative Marriage Licence Bonds Indexes (Ossory index page with all Daniels, film 007246537 image 180)",
+    "what": "John Daniel, about 1805-1832",
+    "found": "No John Daniel. Daniels in the Ossory index: Henry Daniell & Sarah Mitchel 1816; Mary Anne Daniel & Frederick Browne Sandwith 1820; Pierce Hughes Daniel & Louisa Sandwith 1820; Maria Daniel & Richard Barry 1831; Elizabeth Daniel & John Sloan 1831; Henry Daniel & Eliza Deacon 1832; William Daniel & Margaret Morris 1838; Sarah Daniel & John Lyndon 1838. So John probably married by banns, in a register now lost",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94X-1DTB"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "irishgenealogy.ie, civil deaths, Carrick-on-Suir district, 1864-1900 (159 Daniel entries, Catholic and Protestant together)",
+    "what": "Daniel women born about 1785-1812 (old enough to be the mother of James, b. 1824, and Abraham, b. 1832)",
+    "found": "Candidates to read: Rebecca Danniel 1874 aged 75 (cide-7501383; Rebecca is a typically Protestant name); Mary 1864 aged 72 (b. ~1792); Catherine 1867 aged 76; Mary 1867 aged 65; Margaret 1869 aged 67; Mary 1872 aged 73 (cide-7326081); Bridget 1873 aged 70 (cide-7414094); Catherine 1876 aged 69; Catherine 1881 aged 78; Margaret 1882 aged 85; Catherine 1887 aged 98; Catherine 1890 aged 92; Catherine 1891 aged 96. Eliza 1895 aged 85 is probably Henry's wife Eliza Deacon. Images are PDFs that only John can download",
+    "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Daniel&yearStart=1864&yearEnd=1900&event-death=on&location=Carrick-on-Suir"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "FamilySearch, all collections",
+    "what": "marriage of a John Daniel in Ireland, 1805-1832",
+    "found": "Only Catholic marriages (Killenaule, Fethard, Bansha, Skull): none fits a Church of Ireland farmer of Raheen",
+    "url": "https://www.familysearch.org/search/record/results?q.givenName=John&q.surname=Daniel&q.marriageLikeDate.from=1805&q.marriageLikeDate.to=1832&q.anyPlace=Ireland"
+   }
+  ]
  },
  "IUNK_BOYLE_M": {
   "bio": "This placeholder stands for the unknown mother of Anne Boyle (born about 1827), who married James Daniel at Kilmoganny in 1853. Anne's father was Edward Boyle, a policeman, very probably the sub-constable killed at Carrickshock on 14 December 1831, so her mother was probably left a widow with young children.",
