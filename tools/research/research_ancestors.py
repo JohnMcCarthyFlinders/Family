@@ -26,15 +26,13 @@ John Daniel farmed at Raheen, in Fiddown parish between Piltown and the Suir, in
 
 The register of James's wedding, in Kilmoganny parish church, gives more: James was a farmer living at Raheenarran, his father John Daniel was a farmer, and one of the two witnesses was Abraham Daniel, very probably a younger brother. Fiddown and Kilmoganny are the family's own parishes, so James, Thomas and Samuel are very probably brothers. The John who married at Kilmanagh, further north, is less certain. Abraham (born about 1832), the wedding witness of 1853, makes a fifth.
 
-**Dates.** John's sons were born from about 1824, so he was probably born in the 1790s. He was alive when the Griffith's survey was made. When he died is not known; two John Daniels died in the Carrick-on-Suir registration district in the 1860s, one in 1864 aged 82 and one in 1866 aged 70, and either could be him.
+**Dates.** He died at Raheen on 14 February 1864, aged 82, of bronchitis. His son Samuel was with him and reported the death. The register calls him a labourer, and 'married', so his wife was still living. That puts his birth about 1782, and his sons were born when he was in his forties and fifties. The other John Daniel who died in the district, in 1866, was a 70-year-old widower in the Carrick-on-Suir workhouse, and is someone else.
 """, [fsa("Marriage of James Daniel, son of John, and Anne Boyle, 14 Nov 1853", "QGV8-YYTL"), M1853,
       fsa("Marriage of Thomas Daniel, son of John, and Maria Power, Kilmoganny, 2 Aug 1858", "QGVD-M41M"), M1858,
       fsa("Marriage of Samuel Daniel, son of John, and Mary Flynn, Fiddown, 21 Jan 1863", "QGVD-5BDY"), M1863,
       fsa("Marriage of John Daniel, son of John, and Mary Anne Welwood, 20 Feb 1855", "QGVD-W1ZF"), M1855,
-      igr("Death of John Daniel, Carrick-on-Suir district, 1864, aged 82", "cide-8652359"),
-      igr("Death of John Daniel, Carrick-on-Suir district, 1866, aged 70", "cide-8703783")],
- ["Read the two 1860s death registers (1864, aged 82; 1866, aged 70). The townland and informant would show whether either is John of Raheen; a son as informant would settle it.",
-  "His wife's name is not known. The baptisms of his sons would be in the Church of Ireland registers of Fiddown or Kilmoganny. Kilmoganny's Church of Ireland baptisms are transcribed on RootsIreland (Kilkenny, Rothe House), which is where the family's copies of the 1854 and 1865 baptisms came from; a search there for Daniel baptisms of the 1820s and 1830s may name John's wife.",
+      igr("Death of John Daniel, Raheen, 14 Feb 1864, aged 82, married, labourer; informant his son Samuel", "cide-8652359")],
+ [""His wife's name is not known. The baptisms of his sons would be in the Church of Ireland registers of Fiddown or Kilmoganny. Kilmoganny's Church of Ireland baptisms are transcribed on RootsIreland (Kilkenny, Rothe House), which is where the family's copies of the 1854 and 1865 baptisms came from; a search there for Daniel baptisms of the 1820s and 1830s may name John's wife.",
   "Henry Daniel of Raheenarran was the father of Michael Daniel, who married Sarah Richardson at Fiddown in 1860. Henry may be John's brother; nothing yet shows it."],
  [VDA, GVD])
 

@@ -1044,6 +1044,7 @@ def apply(d):
     ahern_12dec2026(d)
     flyn_14dec2026(d)
     warren_14dec2026(d)
+    daniel_14dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1355,3 +1356,20 @@ def warren_14dec2026(d):
     note("IPOWERELIZ_LIS", "Added 14 Dec 2026 from Rev. Thomas Warren's genealogy (1902, p. 315): second wife of John Warren of Lisbigny.")
     note("IWARRENJOHNRALPH", "Added 14 Dec 2026 from Rev. Thomas Warren's genealogy (1902, p. 316), as a brother of William of Lisbigny. A 1844 Valuation Office entry for him at Curraclone, Queen's County, shows he still held land in the county.")
     LOG.append("Warrens of Lisbigny and Stewart's Grove (14 Dec 2026): William Warren's land in 1842 and 1850 (Curraghacronacon and Stewartsgrove); Thomas Warren, John Warren and Elizabeth Power, and John Ralph Warren added from Rev. Thomas Warren's genealogy (1902). William's link to John and Elizabeth is tentative.")
+
+
+def daniel_14dec2026(d):
+    """John Daniel of Raheen: his death register found (14 Dec 2026). Died 14 Feb 1864 at Raheen, married,
+    aged 82, labourer; informant his son Samuel. Runs once."""
+    P = d["people"]; J = "I262553837161"
+    if J not in P: return
+    ev = P[J]["events"]
+    if any(e.get("date") == "14 Feb 1864" for e in ev): return
+    for e in ev:
+        if e["type"] == "BIRT":
+            e.update(date="abt 1782", sort=[1782, 0, 0], note="Aged 82 at his death in February 1864")
+        if e["type"] == "DEAT":
+            e.update(date="14 Feb 1864", sort=[1864, 2, 14], place="Raheen, Fiddown, Kilkenny, Ireland",
+                     note="Civil death register, Whitechurch district, Carrick-on-Suir union, no. 20: John Daniel, Raheen, married, 82, labourer, bronchitis; informant Samuel Daniel (his mark), present at death, Raheen. PROBABLE: Samuel was his son")
+    note(J, "Death found 14 Dec 2026: 14 February 1864 at Raheen, aged 82, 'married', a labourer; reported by his son Samuel. His wife was therefore alive in 1864.")
+    LOG.append("John Daniel of Raheen (14 Dec 2026): death 14 Feb 1864 at Raheen, aged 82 (informant his son Samuel); birth now about 1782.")

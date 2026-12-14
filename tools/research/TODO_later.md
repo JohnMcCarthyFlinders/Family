@@ -23,6 +23,9 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 - **Kilmeaden:** Jane Gamble's baptism, 1845 (`I262553185316`).
 - **Kilfinane:** a possible Frazer family (`I262552667961`).
 
+### Kilkenny (Rothe House) / RootsIreland
+- **Kilmoganny Church of Ireland baptisms, 1820s-1830s:** transcribed by the Kilkenny centre (RootsIreland, paid login, or ask Rothe House directly). They should give the mother of James (about 1824), Thomas (about 1826), Samuel, Abraham (about 1832) and John Daniel, sons of John Daniel of Raheen (`IUNK_DANIEL_M`). Also Henry Daniel senior's family (`IDANHENSR`).
+
 ### National Library of Ireland, Kildare Street (manuscripts)
 - **De Vesci (Abbeyleix) estate papers:**
   - MS 39,239/1–7 (summary rentals, 1815–1875), especially /2 (1820s);

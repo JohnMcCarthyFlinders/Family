@@ -2837,5 +2837,102 @@
   "h": 534,
   "url": "https://www.irishgenealogy.ie/view/?record_id=cide-6992863",
   "via": "irishgenealogy.ie civil death register (image downloaded by John McCarthy)"
+ },
+ {
+  "id": "ev-daniel-john-1864-death",
+  "file": "media/evidence/daniel-john-1864-raheen-death.jpg",
+  "thumb": "media/evidence/thumb/daniel-john-1864-raheen-death.jpg",
+  "title": "John Daniel: death, Raheen, 14 February 1864 (Whitechurch registrar's district, Carrick-on-Suir union, no. 20)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Died 14 February 1864 at Raheen; married; 82; labourer; bronchitis, years; informant Samuel Daniel, his mark, present at death, Raheen; registered 26 February 1864. Very probably John Daniel of Raheen: Samuel, who married at Fiddown in 1863 as a son of John Daniel, reported the death. He was 'married', so his wife was still living in February 1864.",
+  "year": 1864,
+  "people": [
+   "I262553837161",
+   "IUNK_DANIEL_M",
+   "IDANSAMUEL"
+  ],
+  "prim": [],
+  "w": 1600,
+  "h": 529,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8652359",
+  "via": "irishgenealogy.ie civil death register (image downloaded by John McCarthy)"
+ },
+ {
+  "id": "ev-daniel-rebecca-1874-death",
+  "file": "media/evidence/daniel-rebecca-1874-dowling-death.jpg",
+  "thumb": "media/evidence/thumb/daniel-rebecca-1874-dowling-death.jpg",
+  "title": "Rebecca Danniel: death, Dowling, 12 March 1874 (Piltown registrar's district, Carrick-on-Suir union, no. 494)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Died 12 March 1874 at Dowling (Fiddown parish); married; 75; farmer's wife; no cause or informant entered (registered late by the registrar). Born about 1799, the right age to be John Daniel's wife, and a typically Protestant name, but she is called 'married', not widow, ten years after John died, and no Daniel held land at Dowling in Griffith's Valuation (1850). A candidate only.",
+  "year": 1874,
+  "people": [
+   "IUNK_DANIEL_M"
+  ],
+  "prim": [],
+  "w": 1600,
+  "h": 560,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-7501383",
+  "via": "irishgenealogy.ie civil death register (image downloaded by John McCarthy)"
+ },
+ {
+  "id": "ev-daniel-john-1866-death",
+  "file": "media/evidence/daniel-john-1866-workhouse-death.jpg",
+  "thumb": "media/evidence/thumb/daniel-john-1866-workhouse-death.jpg",
+  "title": "John Daniel: death, Carrick-on-Suir Workhouse, 18 December 1866 (no. 68)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Died 18 December 1866 in the Workhouse; widower; 70; labourer; old age; informant Jeremiah Kelly, workhouse officer. Ruled out as John Daniel of Raheen, who died in 1864 (see that register).",
+  "year": 1866,
+  "people": [
+   "I262553837161"
+  ],
+  "prim": [],
+  "w": 1600,
+  "h": 438,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8703783",
+  "via": "irishgenealogy.ie civil death register (image downloaded by John McCarthy)"
+ },
+ {
+  "id": "ev-daniel-mary-1872-death",
+  "file": "media/evidence/daniel-mary-1872-carrick-death.jpg",
+  "thumb": "media/evidence/thumb/daniel-mary-1872-carrick-death.jpg",
+  "title": "Mary Daniel: death, Cregg Road, Carrick-on-Suir, 3 January 1872 (no. 210)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Died 3 January 1872 at Cregg Road, Carrick-on-Suir; married; 73; wife of a labourer; bronchitis, six months; informant Michael Daniel, his mark, present at death. A labourer's wife in Carrick town with a living husband: ruled out as John Daniel's widow.",
+  "year": 1872,
+  "people": [
+   "IUNK_DANIEL_M"
+  ],
+  "prim": [],
+  "w": 1600,
+  "h": 535,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-7326081",
+  "via": "irishgenealogy.ie civil death register (image downloaded by John McCarthy)"
+ },
+ {
+  "id": "ev-daniel-bridget-1873-death",
+  "file": "media/evidence/daniel-bridget-1873-workhouse-death.jpg",
+  "thumb": "media/evidence/thumb/daniel-bridget-1873-workhouse-death.jpg",
+  "title": "Bridget Daniel: death, Carrick-on-Suir Workhouse, 30 November 1873 (no. 307)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Died 30 November 1873 in the Workhouse; widow; 70; occupation 'none'; old age; informant Thomas Dunne, workhouse officer. A widow of the right age, but nothing links her to Raheen; unlikely, given that John's sons were farmers in the district.",
+  "year": 1873,
+  "people": [
+   "IUNK_DANIEL_M"
+  ],
+  "prim": [],
+  "w": 1600,
+  "h": 448,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-7414094",
+  "via": "irishgenealogy.ie civil death register (image downloaded by John McCarthy)"
  }
 ]
