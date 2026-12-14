@@ -1,0 +1,58 @@
+# Saved for later
+
+Two running lists, kept separate from the per-person research notes on the site:
+
+1. **Ireland trip**: record work that can only be done in person, or by paying an archive to do it.
+2. **Websites to recheck**: sites that were down when a search was tried. A later session should retry them all across the tree.
+
+Each item names the person (with the tree id), what to look for and where. Add to these lists as research goes on. When an item is done, delete it here and log it in that person's entry (`searched`).
+
+## 1. Ireland trip (in-person archive work)
+
+### RCB Library, Braemor Park, Churchtown, Dublin 14 (Church of Ireland registers)
+First check which registers survive: RCB "List of Parish Registers", https://www.ireland.anglican.org/about/rcb-library/list-of-parish-registers
+- **Abbeyleix, combined register 1781–1842 (P.0450.01).**
+  - Henry Carr junior's baptism, about 1826–1830: his mother's name (`ICARRHENRYSR`, `IUNK_CARR_M`).
+  - Henry Carr senior's marriage, about 1815–1828.
+  - William Warren's marriage, about 1825–1835 (`IWARRENWILL`, `IUNK_WARREN_M`).
+  - Mary Warren's baptism, about 1830–1835 (`ICARRMARYW`).
+  - Note any Carr or Warren entries in the surrounding years (siblings).
+- **Abbeyleix "Tithe Book" to 1826 (P.0450.22):** Carr and Warren holdings.
+- **Ballinakill (Laois):** check what survives before 1847. Henry Carr junior's baptism might be there instead.
+- **Piltown/Fiddown:** Maggie Kennington's children (`I262552727468`); Anne Boyle (`I262553836810`). John Daniel's sons, about 1795–1803 (`I262553837161`), are in Fiddown or Kilmoganny.
+- **Kilmeaden:** Jane Gamble's baptism, 1845 (`I262553185316`).
+- **Kilfinane:** a possible Frazer family (`I262552667961`).
+
+### National Library of Ireland, Kildare Street (manuscripts)
+- **De Vesci (Abbeyleix) estate papers:**
+  - MS 39,239/1–7 (summary rentals, 1815–1875), especially /2 (1820s);
+  - MS 39,238/1–2 (receiving rentals, 1819–1824);
+  - MS 38,759/2 (Curraghacronacon leases, about 1820 and 1831);
+  - MS 39,020/2–3 (agent's letters, 1850–1855).
+  
+  Look for William Warren and Henry Carr senior (`IWARRENWILL`, `ICARRHENRYSR`).
+- **Earl of Stanhope's Ballinakill estate papers:** if Henry Carr senior's farm was in Ballinakill rather than on de Vesci land.
+- **Newspapers (free in the NLI reading room):** the Leinster Express, for Warren and Carr death notices around Abbeyleix; the Limerick Leader / Nationalist, May 1967, for Robert Gerald McCarthy (`I262552053082`).
+
+### Registry of Deeds, Henrietta Street, Dublin (memorial books; many are also on FamilySearch full text)
+- **Warren of Lisbigny / Stewart's Grove / Curraghacronacon** (`IWARRENTHOMAS_LIS`, `IWARRENJOHN_LIS`, `IWARRENWILL`). Read the 1717–1723 George Stringer of Lisbigny deeds, which convey "Lisbigny, Clonkeen and Curragh…". Also read the 1848 and 1865–1871 Curraghacronacon memorials for Warren.
+- **Lyndon tenancy of Tybroughney:** Ponsonby / Furness / Lyndon (`ILYNDONTHOMAS1811`).
+- **McCarthys of Kilfinane / Coshlea, 1740–1800** (`I262553183735`). **Elliots** of Slievardagh / Mullinahone (`I262557482005`).
+
+### Valuation Office / Tailte Éireann, Irish Life Centre, Dublin (cancelled books)
+- **Curraghacronacon and Stewartsgrove (Abbeyleix), 1850s onward:** when William Warren's name was crossed out (about the year he died) and who followed him.
+- **The same check for the Kickham, Kennington, Gamble, Fitzgerald and Acheson holdings:** see the "To revisit" checks on their pages.
+
+### Graveyards
+- **Clonkeen (Clonking), Lisbigney, Co. Laois:** flat tombstone of "Mr. John Warren" (`IWARRENJOHN_LIS`). Photograph it in raking light. Also look for Carr and Warren stones.
+- **Abbeyleix and Ballinakill Church of Ireland graveyards:** Carr and Warren stones.
+- **Fiddown:** John Kennington's stone, to settle 1863 vs 1865 (`I262557289516`).
+
+## 2. Websites to recheck (were down)
+
+| Site | Down on | For whom / what |
+|---|---|---|
+| NAI calendars of wills and administrations, https://willcalendars.nationalarchives.ie | 14 Dec 2026 | John Ralph Warren (d. 1862, Dublin) (`IWARRENJOHNRALPH`); any William Warren, Queen's County, 1858–1880 (`IWARRENWILL`); Henry Carr (`ICARRHENRYSR`). Also the "To revisit" will checks for John Kickham, Ralph Kennington, Richard and Catherine Gamble |
+| NAI Tithe Applotment Books, https://titheapplotmentbooks.nationalarchives.ie | 14 Dec 2026 | Carr and Warren in Abbeyleix, Dysartgallen and Ballinakill parishes, 1823–37. Also the Kilfinane McCarthys (`I262552510714`) and John Acheson, Shanrahan (`I262558571991`) |
+| seekingmyroots.com PDF of *The Warren Family* (1902) | 14 Dec 2026 | Not needed: read on FamilySearch Books instead (item 104809) |
+| HathiTrust (bot check) | 14 Dec 2026 | Not needed |
