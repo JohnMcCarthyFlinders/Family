@@ -165,9 +165,12 @@ Applied to Ancestry (10 Dec, after John's register screenshots): Hannah Byrne no
 
 ## 12 Dec 2026: password protection (John's request)
 - The site is published from the **gh-pages** branch, not main. `tools/publish.py` rebuilds that branch from scratch with index.html, media/, robots.txt and every `data/**/*.json` encrypted (AES-256-GCM, key from the family password via PBKDF2). The page asks for the password and decrypts in the browser. "Remember on this device" keeps the key in localStorage.
-- **After every change on main, republish:** `SITE_PASSWORD=<ask John> python3 tools/publish.py --push`. The password is never written into the repo.
+- **After every change on main, republish:** `python3 tools/publish.py --push` (it asks for the password twice, hidden; `SITE_PASSWORD=...` still works but lands in the shell history). It warns under 12 characters, and refuses to publish if any unencrypted data file ends up in the output. The password is never written into the repo.
 - The main branch holds the plain data and all research files, so the repo itself should be private. Photos in media/ are not encrypted, but nothing links to them without the password.
 - A local copy of main (no data/crypt.json) loads the plain JSON without asking, so the usual test commands still work.
+- **15 Dec 2026 check:** GitHub Pages was still deploying from **main** (every push to main since at least 9 Dec), so the live site served the plain data and never asked for a password; the encrypted gh-pages branch (last built 12 Dec) was not being served. The repo was also still public. Fix is John's, in Settings > Pages: source = branch `gh-pages`, folder `/ (root)`, after a fresh `publish.py --push`.
+- **Private repo and Pages:** GitHub's docs say Pages from a private repo needs Pro, Team or Enterprise; the Education faculty benefit is a free **Team plan for an organization**, while a personal account stays on Free. So making this repo private on John's personal account would take the site down unless that account shows Pro. On Pro or Team, a Pages site from a private repo is still **public on the internet**; only Enterprise Cloud can restrict who sees it. The encryption is what protects the site; making the repo private protects main (plain data, research files, git history).
+- What the gate does not cover: photos in media/ are not encrypted (random file names, no listing on Pages, so unguessable but readable by anyone holding a link); anyone with the password can copy everything; a weak password can be guessed offline against data/check.enc.
 
 ## 12 Dec 2026: how sure is each link (John's request)
 - Every child–parent link has one of three levels, shown on the tree chart by colour, line style and a symbol, and beside each parent on a person's page:

@@ -7,10 +7,12 @@ Encryption: AES-256-GCM with a key from the family password (PBKDF2-SHA256), as 
 browser code in index.html expects. data/crypt.json holds the salt and iteration count;
 data/check.enc lets the page test a password.
 
-Usage (from the repo root):  SITE_PASSWORD=... python3 tools/publish.py [--push]
+Usage (from the repo root):  python3 tools/publish.py [--push]
+The script asks for the family password (typed twice, hidden). SITE_PASSWORD=... still works
+for scripted runs, but typing it at the prompt keeps it out of the shell history.
 The password is John McCarthy's choice; ask him for it. It is never written to the repo.
 """
-import base64, json, os, shutil, subprocess, sys
+import base64, getpass, json, os, shutil, subprocess, sys
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.hazmat.primitives import hashes
@@ -23,7 +25,16 @@ OUT = os.path.join(REPO, ".site")
 def main():
     pw = os.environ.get("SITE_PASSWORD", "").strip()
     if not pw:
-        sys.exit("Set SITE_PASSWORD (ask John McCarthy).")
+        if not sys.stdin.isatty():
+            sys.exit("Set SITE_PASSWORD or run this in a terminal (ask John McCarthy for the password).")
+        pw = getpass.getpass("Family password: ").strip()
+        if pw != getpass.getpass("Same again: ").strip():
+            sys.exit("The two passwords differ; nothing was published.")
+    if not pw:
+        sys.exit("No password given; nothing was published.")
+    if len(pw) < 12:
+        print("Warning: the published files can be tested against password guesses offline, so a password "
+              "of 12 or more characters (or four unrelated words) is much safer.", file=sys.stderr)
     shutil.rmtree(OUT, ignore_errors=True)
     os.makedirs(OUT + "/data")
     salt = os.urandom(16)
@@ -48,6 +59,14 @@ def main():
     shutil.copytree(os.path.join(REPO, "media"), OUT + "/media")
     open(OUT + "/robots.txt", "w").write("User-agent: *\nDisallow: /\n")
     open(OUT + "/.nojekyll", "w").write("")
+    # Nothing readable may leave: the only plain JSON allowed is crypt.json (salt and iteration count).
+    plain = [os.path.relpath(os.path.join(r, f), OUT) for r, _, fs in os.walk(OUT + "/data") for f in fs
+             if not f.endswith(".enc") and f != "crypt.json"]
+    if plain:
+        sys.exit(f"Refusing to publish: unencrypted files in the output: {plain}")
+    chk = open(OUT + "/data/check.enc", "rb").read()
+    if aes.decrypt(chk[:12], chk[12:], None) != b"ok":
+        sys.exit("Refusing to publish: the check file does not decrypt.")
     print(f"{n} data files encrypted into {OUT}")
     if "--push" in sys.argv:
         g = lambda *a: subprocess.run(["git", "-C", OUT, *a], check=True, capture_output=True, text=True)
