@@ -145,6 +145,7 @@ Applied to Ancestry (10 Dec, after John's register screenshots): Hannah Byrne no
 - In `data/geo.json`, places given only as a county (e.g. "Kilkenny, Ireland", "Co Limerick", "Tipperary, Tipperary, Ireland", or a townland that couldn't be found) now carry `"level":"county"` and an `"area"` label, and sit at the county's centroid, not the county town. The map draws them as a dashed area and says "county only". They don't count towards life paths, and barely count towards a person's main place.
 - Places naming only a country or state (France, USA, Ohio, Victoria…) have `"level":"country"`. They're left off the map, with a count in the legend.
 - When you add a new place that is only a county, give it the same tags. Ancestry's "X, Ireland" and "X, X, Ireland" usually mean the county, not the town.
+- 15 Dec 2026 (John chose this): the large dashed county areas are replaced by a small dotted ring, and a county-only record is drawn only for a person with no town or townland recorded anywhere. On the main tree that leaves 18 people (six of them direct ancestors) on 6 county rings instead of 10 large areas; dropping county places altogether would take those 18 off the map.
 - Fixed: Ballylooby (it had fallen back to the diocese); Ballinvrana is probably Ballinvreena, Coshlea (approximate). Coolgeric (John Kickham, b. 1839) is still unlocated.
 
 ## 11 Dec 2026: Jim Kennington's notes
