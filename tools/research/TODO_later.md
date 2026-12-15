@@ -24,6 +24,9 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 - **Kilmeaden:** Jane Gamble's baptism, 1845 (`I262553185316`).
 - **Kilfinane:** a possible Frazer family (`I262552667961`).
 
+### National Library of Ireland parish register images (can be read online, but page by page)
+- **Killeagh (Cloyne) marriages, microfilm 04992/04, 11 Nov 1822 to 1 Mar 1881, 62 images:** Edmund O'Neill's marriage to Mary McCarthy, about 1835 to 1845 (`IONEILLEDMUND`). Ancestry's index does not have it. The witnesses may name a brother or brother-in-law, which would test whether Honora O'Neill (married a Terry) and Mary O'Neill (married an O'Connell) were really his sisters, and so whether Philip O'Neill was his father. https://registers.nli.ie/parishes/0066
+
 ### Kilkenny (Rothe House) / RootsIreland
 - **Kilmoganny Church of Ireland baptisms, 1820s-1830s:** transcribed by the Kilkenny centre (RootsIreland, paid login, or ask Rothe House directly). They should give the mother of James (about 1824), Thomas (about 1826), Samuel, Abraham (about 1832) and John Daniel, sons of John Daniel of Raheen (`IUNK_DANIEL_M`). Also Henry Daniel senior's family (`IDANHENSR`).
 

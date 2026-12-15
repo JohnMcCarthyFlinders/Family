@@ -283,6 +283,53 @@ GEN5 = {
 }
 
 
+# ---- AncestryDNA ThruLines check (15 Dec 2026) ----
+# ThruLines "potential ancestors" come from other members' trees. They are worth something only when
+# DNA matches descend through a child OTHER than John's own ancestor; where the only path runs through
+# John's own line, the suggestion is a tree guess with no DNA behind it at all.
+TL = {
+    "IONEILLEDMUND": {
+        "checks": [
+            "ThruLines, looked at again on 15 December 2026, still offers Philip O'Neill and Catherine Henebry as his parents, and this time there is some DNA behind it: five of John's matches, sharing 10 to 18 centimorgans, descend through two women whom other members' trees make Edmund's sisters, Honora O'Neill (married a Terry) and Mary O'Neill (married an O'Connell). Two separate sibling lines is better than one, but segments that small at fifth-cousin range prove nothing on their own, and every step of each path comes from a member's tree. The parents stay a lead.",
+            "The birth claimed in that tree, 30 September 1810 at Ferry, Aghada, cannot be checked against the parish register, because none survives for the date: the National Library's Aghada (Cloyne) baptisms begin on 1 January 1815, and Killeagh, where Edmund later farmed and had his own children baptised, begins on 29 March 1829. So the 1810 date rests on something other than a Catholic register. Treat it as unsourced.",
+            "Worth doing: read the Killeagh marriage register image by image (National Library microfilm 04992/04, 11 November 1822 to 1 March 1881, 62 images) for Edmund's marriage to Mary McCarthy, about 1835 to 1845. Ancestry's index does not have it. The witnesses could name a brother or a brother-in-law and so test the Honora and Mary connection.",
+        ],
+        "searched": [
+            {"date": "15 Dec 2026", "where": "registers.nli.ie (parish register date ranges)", "what": "how far back the Aghada and Killeagh Catholic registers go", "found": "Aghada baptisms from 1 Jan 1815 (marriages from 1838); Killeagh baptisms from 29 Mar 1829, marriages from 1 Nov 1822. Neither covers a birth about 1810.", "url": "https://registers.nli.ie/parishes/0003"},
+            {"date": "15 Dec 2026", "where": "Ancestry, Ireland Catholic Parish Registers (index)", "what": "baptism of an Edmund O'Neill, 1805-1815, Co. Cork", "found": "Nothing in or near Aghada or Killeagh. The ten indexed Edmund O'Neill baptisms of those years are in Tipperary, Kilkenny and Dublin.", "url": ANC},
+            {"date": "15 Dec 2026", "where": "Ancestry, Ireland Catholic Parish Registers (index)", "what": "marriage of an Edmund O'Neill to a Mary McCarthy, about 1830-1850", "found": "Not in the index; the Killeagh register would have to be read image by image"},
+            {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "whether the Philip O'Neill suggestion has DNA behind it", "found": "Yes, weakly: five matches of 10 to 18 cM through two putative sisters of Edmund (a Terry line and an O'Connell line). No match names recorded."},
+        ],
+    },
+    "I262557481475": {
+        "checks": [
+            "ThruLines still offers Richard Rice and Bridget Healy as her parents. The DNA behind it is a single match sharing 12 centimorgans, descending through a woman another member's tree makes her sister (married a Murray). One small segment is not evidence, so this stays a lead.",
+            "Her baptism, about 1806, cannot be found at all: the National Library's Callan (Ossory) registers begin on 27 January 1821, for baptisms and marriages alike, and nothing earlier survives for the parish. Her parents will have to come from another kind of record, such as her 1835 marriage entry, a will or the Tullamaine land records.",
+        ],
+        "searched": [
+            {"date": "15 Dec 2026", "where": "registers.nli.ie (parish register date ranges)", "what": "how far back the Callan Catholic registers go", "found": "Baptisms and marriages both begin in January 1821, so a baptism about 1806 cannot be there", "url": "https://registers.nli.ie/parishes/0973"},
+            {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "whether the Richard Rice suggestion has DNA behind it", "found": "One match of 12 cM, through a putative sister. No match name recorded."},
+        ],
+    },
+    "I262552667961": {
+        "checks": [
+            "ThruLines offers Michael O'Brien (1775-1830) and Johanna 'Mammy Jug' Purcell (1777-1841) as her parents. Rejected on 15 December 2026 on the dates alone: they are only eleven and nine years older than Mary, and a daughter of theirs would not be surnamed Frazer. The DNA drawn on that path (three matches, 8 to 24 cM, every step a half-relationship) belongs to some other connection, if it means anything at all.",
+        ],
+        "searched": [
+            {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "the parents suggested for Mary Frazer", "found": "Michael O'Brien and Johanna Purcell, both born after 1774 and so far too young; rejected. No match names recorded."},
+        ],
+    },
+    "I262553311972": {
+        "checks": [
+            "ThruLines offers Thomas Fitzgerald (1789-1845) and Ellen Drake (1793-1872) as his parents. Rejected on 15 December 2026: Thomas would have been fifteen when Maurice was born and Ellen eleven, and no DNA supports the pair either, because the only path ThruLines draws runs through Maurice himself, with no match descending from any other child of theirs. An Ellen Drake had already been turned down on 10 December 2026 as a suggested mother for Edmund O'Neill, from a Clonakilty tree.",
+        ],
+        "searched": [
+            {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "the parents suggested for Maurice Fitzgerald of Mortlestown, and whether any DNA match supports them", "found": "Thomas Fitzgerald and Ellen Drake, both too young; no match descends through any other child, so the suggestion rests on one member's tree. No match names recorded."},
+        ],
+    },
+}
+
+
 DROP_CHECKS = {"IWARRENWILL": ("Catherine Warren, who died in the Abbeyleix district in 1879",),   # registers read 14 Dec 2026
                "IUNK_WARREN_M": ("Candidate: Catherine Warren, who died",),
                "I262552335905": ("Her parents are not yet known.",),   # answered by this work
@@ -292,7 +339,7 @@ DROP_CHECKS = {"IWARRENWILL": ("Catherine Warren, who died in the Abbeyleix dist
 def apply(R):
     for pid, starts in DROP_CHECKS.items():
         if pid in R: R[pid]["checks"] = [c for c in R[pid].get("checks", []) if not c.startswith(starts)]
-    for pid, v in GEN5.items():
+    for pid, v in list(GEN5.items()) + list(TL.items()):
         r = R.setdefault(pid, {"bio": "", "records": [], "checks": [], "refs": []})
         if "bio" in v and (not r.get("bio") or v.get("bio_force")): r["bio"] = v["bio"]
         if "bio_add" in v and v["bio_add"].strip() not in r.get("bio", ""): r["bio"] = r.get("bio", "") + v["bio_add"]
