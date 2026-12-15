@@ -48,7 +48,8 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 
 ### Registry of Deeds, Henrietta Street, Dublin (memorial books; many are also on FamilySearch full text)
 - **Warren of Lisbigny / Stewart's Grove / Curraghacronacon** (`IWARRENTHOMAS_LIS`, `IWARRENJOHN_LIS`, `IWARRENWILL`). Read the 1717–1723 George Stringer of Lisbigny deeds, which convey "Lisbigny, Clonkeen and Curragh…". Also read the 1848 and 1865–1871 Curraghacronacon memorials for Warren.
-- **Lyndon tenancy of Tybroughney:** Ponsonby / Furness / Lyndon (`ILYNDONTHOMAS1811`).
+- **Lyndon tenancy of Tybroughney** (`ILYNDONTHOMAS1811`). The online index is done (15 Dec 2026). What is left is reading memorial books. Memorial 30009 (Lord Duncannon to "Lawden", vol 45 p 456, 1720s): is it Lyndon, and which land? Memorial 32136 (Duncannon to Elliott, vol 48 p 432): is it Tibrid, and who held it before? Both are also on FamilySearch, signed in. Also Eustace's abstracts of wills, vols I-III, for Lyndon and Furness.
+- **Kilmacow vestry book** (held by the Dean of Waterford; has some Fiddown entries 1698-1723): Lyndon or Furness.
 - **McCarthys of Kilfinane / Coshlea, 1740–1800** (`I262553183735`). **Elliots** of Slievardagh / Mullinahone (`I262557482005`).
 
 ### Valuation Office / Tailte Éireann, Irish Life Centre, Dublin (cancelled books)
@@ -65,6 +66,6 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 | Site | Down on | For whom / what |
 |---|---|---|
 | NAI calendars of wills and administrations, https://willcalendars.nationalarchives.ie | 14 Dec 2026 | John Ralph Warren (d. 1862, Dublin) (`IWARRENJOHNRALPH`); any William Warren, Queen's County, 1858–1880 (`IWARRENWILL`); Henry Carr (`ICARRHENRYSR`). Also the "To revisit" will checks for John Kickham, Ralph Kennington, Richard and Catherine Gamble |
-| NAI Tithe Applotment Books, https://titheapplotmentbooks.nationalarchives.ie | 14 Dec 2026 | Carr and Warren in Abbeyleix, Dysartgallen and Ballinakill parishes, 1823–37. Also the Kilfinane McCarthys (`I262552510714`) and John Acheson, Shanrahan (`I262558571991`) |
+| NAI Tithe Applotment Books, https://titheapplotmentbooks.nationalarchives.ie | 14 Dec 2026 | Carr and Warren in Abbeyleix, Dysartgallen and Ballinakill parishes, 1823–37. Also the Kilfinane McCarthys (`I262552510714`), John Acheson, Shanrahan (`I262558571991`), and Lyndons in Fiddown (Gortrush) and Tibberaghny parishes (`ILYNDONTHOMAS1811`) |
 | seekingmyroots.com PDF of *The Warren Family* (1902) | 14 Dec 2026 | Not needed: read on FamilySearch Books instead (item 104809) |
 | HathiTrust (bot check) | 14 Dec 2026 | Not needed |

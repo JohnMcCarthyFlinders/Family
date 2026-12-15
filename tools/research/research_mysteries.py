@@ -659,7 +659,7 @@ Thomas Lyndon was a farmer at Gurtrush (Gortrush), Fiddown, on the Earl of Bessb
 
 The deed does not say how Richard senior was related to Thomas. He may have been his father or his brother.
 
-The Lyndons had been tenants of the Ponsonbys, Viscounts Duncannon and later Earls of Bessborough, for a long time. In 1737 Lord Duncannon re-let the townland of Tibberaghny (Tybroughney), the land around Tybroughney Castle, "as Richard Furness and John Lyndon lately held the same". That John Lyndon is probably an ancestor or kinsman of Thomas, though no record yet joins them.
+The Lyndons had been tenants of the Ponsonbys, Viscounts Duncannon and later Earls of Bessborough, for a long time. In 1737 Lord Duncannon re-let the townland of Tibberaghny (Tybroughney), the land around Tybroughney Castle, "as Richard Furness and John Lyndon lately held the same". That John Lyndon may well have been a kinsman of Thomas, perhaps an ancestor, but no record joins them (see the 15 December 2026 search below).
 
 **What the 1737 lease tells us about Tybroughney.**
 - **The holding.** "Richard Furness and John Lyndon lately held" the whole townland of Tibrid (Tibberaghny), 210 plantation acres in the barony of Iverk.
