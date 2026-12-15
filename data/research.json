@@ -1450,7 +1450,9 @@
    "Henry Daniel as John's father rests on land records and DNA, not a document. A Church of Ireland baptism (Fiddown or Kilmoganny, about 1795–1803) would confirm it.",
    "A James Daniel held land beside John at Raheen in 1828. He may be an uncle or a brother; other researchers name a James Daniel as the elder Henry's father.",
    "His age at death (82 in February 1864, so born about 1782) clashes with Henry Daniel of Raheenarran as his father, if Henry was born about 1775 as other researchers' trees say (a date with no source). Either Henry was born about 1750-1760, or Henry was a brother or cousin, not the father. Ages of the very old were often overstated, but not usually by twenty years.",
-   "Born about 1782 but with sons born 1824-1832, John may have had an earlier family by a first wife. Henry Daniel junior (born about 1810, married Eliza Deacon 1832) could then be his son rather than his brother: the DNA matches through Henry junior would fit either way."
+   "Born about 1782 but with sons born 1824-1832, John may have had an earlier family by a first wife. Henry Daniel junior (born about 1810, married Eliza Deacon 1832) could then be his son rather than his brother: the DNA matches through Henry junior would fit either way.",
+   "ThruLines, on 15 December 2026, offers ALICE DANIEL (Deacon), 1778-1873, as his mother, with Henry Daniel (1810-1896) and a Patrick Daniel (1810-1894) as her other sons. Rejected as his mother on the dates: she would have been four years old when he was born about 1782. She is the Alice that the elder Henry's page already warns about, a tree's muddle of Eliza Deacon, who married the younger Henry in 1832. What the suggestion does show is that other members' trees squash this family by a generation, putting John, born 1782, in the same sibship as men born about 1810.",
+   "New lead from the same page: Patrick Daniel, 1810-1894, whom those trees make a brother of John. Three of John McCarthy's matches, sharing 9, 23 and 26 centimorgans, descend from him through two of his own children, Richard Daniel (1841-1908) and Rebecca Daniel (1845-1920). That is the strongest DNA anywhere in this ThruLines set, and it is independent of the nine matches already recorded through Henry Daniel junior. Patrick belongs to the 1810 cohort, so he is more likely another son of the elder Henry, and so a brother of Henry junior, than a brother of John; he could also be one of John's own seven sons. Worth doing: his death in 1894 and the marriages of Richard and Rebecca should be in the civil registers of the Carrick-on-Suir or Callan districts, and would give his townland and his father's name."
   ],
   "refs": [
    {
@@ -1478,6 +1480,12 @@
     "what": "John Daniel, 1864 (82) and 1866 (70)",
     "found": "1864: died 14 Feb at Raheen, married, 82, labourer, informant Samuel Daniel (his son), present: this is John of Raheen. 1866: widower in Carrick workhouse, 70: someone else",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8652359"
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "AncestryDNA ThruLines",
+    "what": "the parents suggested for John Daniel of Raheen, and whether any DNA supports them",
+    "found": "Alice (Deacon) Daniel, born 1778, four years before him; rejected, and nothing descends from her except through John himself. The same page adds a Patrick Daniel (1810-1894) as a putative brother, with three matches of 9, 23 and 26 cM through two of his children. No match names recorded."
    }
   ]
  },
@@ -2423,7 +2431,10 @@
   "checks": [
    "His wife is not known. Trees that name her Alice Deacon may be confusing her with Eliza Deacon, who married the younger Henry in 1832.",
    "His death in 1833 is from other researchers' trees, not a record; the tithe book shows only that he was alive in 1830.",
-   "Conflict found 14 Dec 2026: John Daniel of Raheen died in 1864 aged 82 (born about 1782). If Henry was born about 1775 (other researchers' trees, no source), he cannot be John's father. Look for Henry's real age: his burial or headstone (Fiddown or Kilmoganny), or a Registry of Deeds lease naming him with his sons."
+   "Conflict found 14 Dec 2026: John Daniel of Raheen died in 1864 aged 82 (born about 1782). If Henry was born about 1775 (other researchers' trees, no source), he cannot be John's father. Look for Henry's real age: his burial or headstone (Fiddown or Kilmoganny), or a Registry of Deeds lease naming him with his sons.",
+   "The Alice Deacon warning on this page is borne out. ThruLines, on 15 December 2026, offers ALICE DANIEL (Deacon), 1778-1873, as the mother of John Daniel of Raheen, which the dates rule out, and both the name and the generation point to a tree confusing her with Eliza Deacon, who married the younger Henry in 1832. No DNA stands behind Alice herself.",
+   "A third man for this generation: the same ThruLines page puts a Patrick Daniel, 1810-1894, beside Henry junior, with three matches of 9 to 26 centimorgans descending through two of Patrick's children. If Henry senior is right as the father of the 1810 cohort, Patrick is probably another of his sons, which would make three brothers at Raheenarran and Blackbog rather than two. Patrick's death in 1894 and his children's marriages in the civil registers would place him.",
+   "ThruLines also offers James Daniel, 1750-1805, as this Henry's father. That is the same unsourced claim this page already records from other researchers' trees, and nothing new stands behind it: no other child, and no DNA path except straight down John's own line. Leave it as a tree claim."
   ],
   "refs": [
    {
@@ -2434,7 +2445,14 @@
     "label": "AncestryDNA ThruLines for John McCarthy, viewed December 2026 (private to the account holder)"
    }
   ],
-  "searched": []
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "AncestryDNA ThruLines",
+    "what": "whether the Alice Deacon of other trees is this Henry's wife",
+    "found": "No: she is offered as the mother of John Daniel of Raheen, born four years after her, so the suggestion fails on dates. No match names recorded."
+   }
+  ]
  },
  "IDANHENRYJR": {
   "bio": "Henry Daniel, born about 1810, is very probably a younger brother of John Daniel of Raheen. He married Eliza Deacon by licence of the Diocese of Ossory in 1832. In 1830 the tithe book for Kilmaganny lists him (as Henry Daniel junior) at Blackbog, next to the elder Henry at Raheenarran, and in Griffith's Valuation (1850) a Henry Daniel held two lots at Raheenarran beside James Daniel, John's son. He died in the Carrick-on-Suir registration district in 1896, aged 86.\n\nNine of John McCarthy's DNA matches descend from him, several of them in North America, which suggests that some of his children emigrated. Those matches are the main genetic evidence that he and John Daniel were close kin.",
@@ -2679,7 +2697,8 @@
    "Lead from another member's Ancestry tree (no source shown): born 30 Sep 1810 at Ferry, Aghada, Co. Cork, son of Philip O'Neill and Catherine Henebry. Ancestry also offers these two as 'potential parents' from shared DNA origins. Unverified: look for the baptism in the Aghada (Cloyne) Catholic registers on registers.nli.ie, about 1809-1811. The naming fits (his son was Philip). AncestryDNA ThruLines (checked 14 Dec 2026) lists Philip O'Neill and Catherine Henebry O'Neill as John's potential 4x great-grandparents, i.e. DNA matches descend from people others have placed as their children; ThruLines rests on members' trees, so it supports but does not prove the link. Note also an Edmund Neill at Ightermurragh (Imokilly, near Ballymacoda) in the 1847 Valuation Office books (FamilySearch QVML-35T2).",
    "ThruLines, looked at again on 15 December 2026, still offers Philip O'Neill and Catherine Henebry as his parents, and this time there is some DNA behind it: five of John's matches, sharing 10 to 18 centimorgans, descend through two women whom other members' trees make Edmund's sisters, Honora O'Neill (married a Terry) and Mary O'Neill (married an O'Connell). Two separate sibling lines is better than one, but segments that small at fifth-cousin range prove nothing on their own, and every step of each path comes from a member's tree. The parents stay a lead.",
    "The birth claimed in that tree, 30 September 1810 at Ferry, Aghada, cannot be checked against the parish register, because none survives for the date: the National Library's Aghada (Cloyne) baptisms begin on 1 January 1815, and Killeagh, where Edmund later farmed and had his own children baptised, begins on 29 March 1829. So the 1810 date rests on something other than a Catholic register. Treat it as unsourced.",
-   "Worth doing: read the Killeagh marriage register image by image (National Library microfilm 04992/04, 11 November 1822 to 1 March 1881, 62 images) for Edmund's marriage to Mary McCarthy, about 1835 to 1845. Ancestry's index does not have it. The witnesses could name a brother or a brother-in-law and so test the Honora and Mary connection."
+   "Worth doing: read the Killeagh marriage register image by image (National Library microfilm 04992/04, 11 November 1822 to 1 March 1881, 62 images) for Edmund's marriage to Mary McCarthy, about 1835 to 1845. Ancestry's index does not have it. The witnesses could name a brother or a brother-in-law and so test the Honora and Mary connection.",
+   "A caution on that tree, found 15 December 2026: at the generation above, it offers Catherine Henebry's father as a man called 'Linking Jniberry', with no dates, no other children and no DNA path of any kind. That is somebody's working placeholder left in a public tree, and 'Jniberry' looks like a mangling of Henebry itself. It does not disprove the O'Neill suggestion, which rests on the matches and not on this tree's tidiness, but it is a reason to lean on the Killeagh register rather than on the tree."
   ],
   "refs": [],
   "searched": [
@@ -2840,17 +2859,35 @@
   ],
   "checks": [
    "His death is not yet found. Only two William Gubbins deaths were registered in Ireland in 1864: an infant at Tipperary, and a farmer of the parish of Dromin, near Bruff, who died on 20 September 1864 aged 50 (the figure may read 60), his brother James Gubbins registering it. Even at 60 that man was born about 1804, too young to be the father of Mary Teresa (born about 1810), so the tree's date of 27 April 1864 at Emly is unsupported. He may have died before civil registration began in 1864.",
-   "The Dromin farmer is still worth keeping in mind: a William with a brother James fits the family's names, and the Gubbinses of Dromin and Bulgaden may be one family."
+   "The Dromin farmer is still worth keeping in mind: a William with a brother James fits the family's names, and the Gubbinses of Dromin and Bulgaden may be one family.",
+   "ThruLines, on 15 December 2026, offers Thomas B Gubbins, 1772-1855, and an 'Annsville Mother', 1770-1813, as his parents, with a half-brother, Patrick H Gubbins, 1795-1866. Only one match supports it, sharing 9 centimorgans, and it is the same single match that is also offered as evidence for the Madden suggestion on Margaret Madden's page: the same woman, Mary M G Dooley (1824-1883), is made a daughter of Patrick Gubbins in the one tree and a daughter of a Bridget Maddin in the other. She cannot be both, so the one small segment proves neither, and no weight should be put on either suggestion. 'Annsville Mother' is a placeholder rather than a name."
   ],
-  "refs": []
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "AncestryDNA ThruLines",
+    "what": "parents suggested for William Gubbins, and whether any DNA supports them",
+    "found": "Thomas B Gubbins and an unnamed 'Annsville Mother'; a single 9 cM match, and the same match is recycled under the Madden suggestion with a different parentage for the woman it runs through. No match names recorded."
+   }
+  ]
  },
  "I262553312166": {
   "bio": "Margaret Madden was the wife of William Gubbins and the mother of Mary Teresa Gubbins (born about 1810). Two of her sons, Joseph and James, carried Madden as a middle name. The tree records her death in 1868 at Ballinacurra, in the parish of Kilbreedy, near Kilmallock.",
   "records": [],
   "checks": [
-   "No death of a Margaret Gubbins is indexed on irishgenealogy.ie for 1864-72, so the 1868 date and place need a source."
+   "No death of a Margaret Gubbins is indexed on irishgenealogy.ie for 1864-72, so the 1868 date and place need a source.",
+   "ThruLines, on 15 December 2026, offers Thomas (Thomae) Madden, 1777-1800, and Maria 'Mary Ann' Gallerger, 1765-1800, as her parents. Rejected on the dates: Thomas would have been eight years old when Margaret was born about 1785, and the sister the suggestion gives her, Bridget Maddin, is dated 1795, five years before his own death date. The single 9 centimorgan match drawn on that path is the same match used for the Gubbins suggestion on William Gubbins's page, routed through the same woman under a different mother, so it supports neither."
   ],
-  "refs": []
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "AncestryDNA ThruLines",
+    "what": "parents suggested for Margaret Madden, and whether any DNA supports them",
+    "found": "Thomas Madden (1777-1800) and Maria Gallerger; impossible on dates, and the one 9 cM match is shared with the Gubbins suggestion and contradicts it. No match names recorded."
+   }
+  ]
  },
  "I262553311260": {
   "bio": "Eugene Byrne was born about 1806 and farmed at Graigue, just outside Kilworth, Co. Cork. The tithe applotment of 1828 lists him with 123 acres, the second largest holding in the townland (tithe acres were usually the larger Irish acre).\n\nGriffith's Valuation (1852) shows him holding a house, offices and 43 acres at Graigue from Messrs Aylmer and Twiste, valued at £54 5s, with good land valued at more than £1 an acre. Five cottages on his holding were let to David Finn, Margaret McNamara, James Hanlon, John Gearan and Daniel Fenton, probably labourers who worked his farm.\n\nEugene's wife was Bridget Callaghan. His daughter Hannah, probably the eldest, married Timothy Barry, a farmer at Ballylegan near Kilworth; their son David, born there on 23 August 1866, became a physician and surgeon. The younger children were baptised in the neighbouring Catholic parish of Glanworth and Ballindangan: John (1838), Alice (1839), David (1841), Catherine (1845), Margaret (1849) and Bridget (1850). In 1845 the family was living at Gortnahown, a townland in Glanworth parish, a few miles west of Kilworth; by 1852 they were farming at Graigue.\n\nHis daughter Kate married Maurice Fitzgerald of Mortlestown in 1870, and his daughter Bridget, who never married, later lived with Kate at Mortlestown. Eugene died at Kilworth on 25 August 1879, aged 73, after three months' illness with an ulcerated stomach. He was still married, so his wife outlived him. The death was registered by John Byrne, who was with him when he died, his eldest son, baptised in 1838.",
@@ -2895,9 +2932,18 @@
   "checks": [
    "The fall from 123 acres in 1828 to 43 in 1852 may partly reflect different acres (Irish acres in the tithe, statute acres in Griffith's), but he may also have given up land during the Famine years.",
    "The 1828 tithe entry at Graigue may be a different Eugene Byrne, since the family was living at Gortnahown in Glanworth parish in 1845. Griffith's for Glanworth parish (about 1851) would show whether he still held land there.",
-   "John Byrne, the 1879 informant, is taken to be the son baptised in 1838; the death register does not state the relationship."
+   "John Byrne, the 1879 informant, is taken to be the son baptised in 1838; the death register does not state the relationship.",
+   "ThruLines, on 15 December 2026, offers Patrick Byrne (1783-1870) and Catherine 'Kate' Hughes (Kelly) (1786-1870) as parents, but hangs them on Eugene's wife, Bridget Callaghan, rather than on Eugene himself. That cannot be right: a daughter of Patrick Byrne would have been a Byrne, and Bridget was a Byrne only by marriage. Turned round, a Patrick Byrne of that age is a fair candidate for Eugene's own father, which is the first parent lead this line has had. There is no DNA behind it: ThruLines draws no path except straight down through John's own line, with no match descending from any other child, so the suggestion is one member's tree and nothing more. The 'Hughes (Kelly)' double surname suggests the same tree is unsure of its women's names."
   ],
-  "refs": []
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "AncestryDNA ThruLines",
+    "what": "parents suggested for Eugene Byrne of Graigue, Kilworth",
+    "found": "Patrick Byrne (1783-1870) and Catherine Hughes (Kelly), offered as parents of his wife Bridget Callaghan rather than of him; no match descends through any other child, so there is no DNA behind the pair. No match names recorded."
+   }
+  ]
  },
  "I262553312188": {
   "bio": "James Gubbins Fitzgerald was born at Mortlestown, Ardpatrick, in December 1850, one of the youngest sons of Maurice Fitzgerald and Mary Teresa Gubbins, and carried his mother's surname as his middle name. He was very probably the \"J. G. Fitzgerald\" who witnessed his brother Maurice's marriage at Mallow in 1870.\n\nHe later settled in England. When he died on 7 May 1926 he was living at Dudley House, Beddington, Surrey, south of Croydon. Probate was granted in London on 8 June 1926 to the National Bank Limited, and his estate came to £5,771 8s 11d, a considerable sum. A bank acting as executor suggests he had no wife or children to act for him.",
@@ -3040,9 +3086,18 @@
   ],
   "checks": [
    "Her own baptism and parents are unknown. A Margaret McCarthy, godmother to Philip in 1839, may have been her sister or mother.",
-   "Her death between 1889 and 1901 (Youghal registration district) is not yet found under O'Neill or Neill."
+   "Her death between 1889 and 1901 (Youghal registration district) is not yet found under O'Neill or Neill.",
+   "ThruLines, on 15 December 2026, offers John McCarthy (1790-1847) and Mary O'Connor as her parents, with one other child, Ellen McCarthy (1816-1889), who married a Curtin. One match descends that way, sharing 29 centimorgans, the largest single figure anywhere in this ThruLines set. One match is still one match, and McCarthy is the commonest surname in Cork, so this is a lead rather than a finding; but it is the only lead her parents have. Worth doing: look for Ellen McCarthy's baptism and her Curtin marriage in the Killeagh and Youghal registers, which would at least show whether an Ellen of that family existed."
   ],
-  "refs": []
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "AncestryDNA ThruLines",
+    "what": "parents suggested for Mary McCarthy, wife of Edmund O'Neill, and whether any DNA supports them",
+    "found": "John McCarthy (1790-1847) and Mary O'Connor, with one match of 29 cM through a putative sister who married a Curtin. No match names recorded."
+   }
+  ]
  },
  "IONEILLPHILIP": {
   "bio": "Philip O'Neill, the son of Edmund O'Neill and Mary McCarthy, was baptised at Killeagh on 8 August 1839. His godparents were Philip Neile and Margaret McCarthy, probably a grandfather and an aunt or grandmother. In the register the clerk first wrote the child's and father's names the wrong way round, then struck them through and swapped them.\n\nIn 1889 he was living at Mountbell (then written Mount Belle), next to his father's farm, and he was with Edmund when he died. He probably married Ellen Kelleher in 1873; the civil index has a Philip O'Neill marrying in Youghal district that year. By 1901 he had the farm at Ballycarnane himself: a 61-year-old farmer who spoke Irish and English, with his wife Ellen, 55, and their sons Michael (23) and John (21), both working the farm. He was Kate O'Neill's brother.\n\nHe died at Ballycarnane on 14 August 1911, aged 72, after a month's heart failure. He was by then a widower, so Ellen had died in the previous ten years. His son John, who was with him, registered the death. He was buried at Killeagh.",
@@ -3316,7 +3371,17 @@
   "bio": "",
   "records": [],
   "checks": [
-   "To revisit: the indexes of Waterford and Lismore diocesan wills (FamilySearch collection 3498611, Phillimore indexes) for a Gamble will about 1813–14; the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866), for a Gamble–Power licence about 1810."
+   "To revisit: the indexes of Waterford and Lismore diocesan wills (FamilySearch collection 3498611, Phillimore indexes) for a Gamble will about 1813–14; the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866), for a Gamble–Power licence about 1810.",
+   "ThruLines, on 15 December 2026, offers Richard (or Robert) Gamble, 1744-1797, and Jane Cronyn, 1765-1818, as his parents, and gives him a brother, Dr T C Gamble, 1788-1872. One of John's matches, sharing 13 centimorgans, descends that way, through the doctor's son Thomas W Gamble (1822-1868) and grandson John F Gamble (1864-1939). Thirteen centimorgans at that distance is slight, but the path runs through another child and not through George himself, which is more than almost any other suggestion in this set manages, and it is the only parent lead George has. A doctor is also the kind of man who leaves records: finding Dr T C Gamble, and whether he was a brother of the George who died in 1813 aged twenty-six, would test the whole thing."
+  ],
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "AncestryDNA ThruLines",
+    "what": "parents suggested for George Gamble, and whether any DNA supports them",
+    "found": "Richard (Robert) Gamble and Jane Cronyn, with one match of 13 cM descending through a putative brother, Dr T C Gamble (1788-1872). No match names recorded."
+   }
   ]
  },
  "I262558740401": {
@@ -4006,5 +4071,21 @@
   ],
   "refs": [],
   "searched": []
+ },
+ "ICALLAGHANBRIDGET": {
+  "bio": "Bridget Callaghan married Eugene Byrne, a farmer at Gortnahown and later at Graigue, just outside Kilworth, Co. Cork. She is named as the mother in her children's baptisms at Glanworth, among them Catharina (Kate), baptised 12 February 1845, who married Maurice Fitzgerald of Mortlestown, and Bridget, baptised 14 September 1850. Nothing is yet known of her own parents or of her dates.",
+  "records": [],
+  "checks": [
+   "ThruLines, on 15 December 2026, offers Patrick Byrne (1783-1870) and Catherine 'Kate' Hughes (Kelly) as her parents. Rejected: a daughter of Patrick Byrne would have been a Byrne, and Bridget was a Byrne only by her marriage to Eugene. The likelier reading is that the tree behind the suggestion attached Eugene's father to Eugene's wife; that note is on Eugene's page. No DNA supports the pair in any case."
+  ],
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "AncestryDNA ThruLines",
+    "what": "parents suggested for Bridget Callaghan",
+    "found": "Patrick Byrne and Catherine Hughes (Kelly), which the surname rules out; no match descends through any other child of theirs. No match names recorded."
+   }
+  ]
  }
 }

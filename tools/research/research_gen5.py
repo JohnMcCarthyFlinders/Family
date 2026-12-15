@@ -292,6 +292,7 @@ TL = {
         "checks": [
             "ThruLines, looked at again on 15 December 2026, still offers Philip O'Neill and Catherine Henebry as his parents, and this time there is some DNA behind it: five of John's matches, sharing 10 to 18 centimorgans, descend through two women whom other members' trees make Edmund's sisters, Honora O'Neill (married a Terry) and Mary O'Neill (married an O'Connell). Two separate sibling lines is better than one, but segments that small at fifth-cousin range prove nothing on their own, and every step of each path comes from a member's tree. The parents stay a lead.",
             "The birth claimed in that tree, 30 September 1810 at Ferry, Aghada, cannot be checked against the parish register, because none survives for the date: the National Library's Aghada (Cloyne) baptisms begin on 1 January 1815, and Killeagh, where Edmund later farmed and had his own children baptised, begins on 29 March 1829. So the 1810 date rests on something other than a Catholic register. Treat it as unsourced.",
+            "A caution on that tree, found 15 December 2026: at the generation above, it offers Catherine Henebry's father as a man called 'Linking Jniberry', with no dates, no other children and no DNA path of any kind. That is somebody's working placeholder left in a public tree, and 'Jniberry' looks like a mangling of Henebry itself. It does not disprove the O'Neill suggestion, which rests on the matches and not on this tree's tidiness, but it is a reason to lean on the Killeagh register rather than on the tree.",
             "Worth doing: read the Killeagh marriage register image by image (National Library microfilm 04992/04, 11 November 1822 to 1 March 1881, 62 images) for Edmund's marriage to Mary McCarthy, about 1835 to 1845. Ancestry's index does not have it. The witnesses could name a brother or a brother-in-law and so test the Honora and Mary connection.",
         ],
         "searched": [
@@ -325,6 +326,74 @@ TL = {
         ],
         "searched": [
             {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "the parents suggested for Maurice Fitzgerald of Mortlestown, and whether any DNA match supports them", "found": "Thomas Fitzgerald and Ellen Drake, both too young; no match descends through any other child, so the suggestion rests on one member's tree. No match names recorded."},
+        ],
+    },
+    "I262553837161": {
+        "checks": [
+            "ThruLines, on 15 December 2026, offers ALICE DANIEL (Deacon), 1778-1873, as his mother, with Henry Daniel (1810-1896) and a Patrick Daniel (1810-1894) as her other sons. Rejected as his mother on the dates: she would have been four years old when he was born about 1782. She is the Alice that the elder Henry's page already warns about, a tree's muddle of Eliza Deacon, who married the younger Henry in 1832. What the suggestion does show is that other members' trees squash this family by a generation, putting John, born 1782, in the same sibship as men born about 1810.",
+            "New lead from the same page: Patrick Daniel, 1810-1894, whom those trees make a brother of John. Three of John McCarthy's matches, sharing 9, 23 and 26 centimorgans, descend from him through two of his own children, Richard Daniel (1841-1908) and Rebecca Daniel (1845-1920). That is the strongest DNA anywhere in this ThruLines set, and it is independent of the nine matches already recorded through Henry Daniel junior. Patrick belongs to the 1810 cohort, so he is more likely another son of the elder Henry, and so a brother of Henry junior, than a brother of John; he could also be one of John's own seven sons. Worth doing: his death in 1894 and the marriages of Richard and Rebecca should be in the civil registers of the Carrick-on-Suir or Callan districts, and would give his townland and his father's name.",
+        ],
+        "searched": [
+            {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "the parents suggested for John Daniel of Raheen, and whether any DNA supports them", "found": "Alice (Deacon) Daniel, born 1778, four years before him; rejected, and nothing descends from her except through John himself. The same page adds a Patrick Daniel (1810-1894) as a putative brother, with three matches of 9, 23 and 26 cM through two of his children. No match names recorded."},
+        ],
+    },
+    "IDANHENRYSR": {
+        "checks": [
+            "The Alice Deacon warning on this page is borne out. ThruLines, on 15 December 2026, offers ALICE DANIEL (Deacon), 1778-1873, as the mother of John Daniel of Raheen, which the dates rule out, and both the name and the generation point to a tree confusing her with Eliza Deacon, who married the younger Henry in 1832. No DNA stands behind Alice herself.",
+            "ThruLines also offers James Daniel, 1750-1805, as this Henry's father. That is the same unsourced claim this page already records from other researchers' trees, and nothing new stands behind it: no other child, and no DNA path except straight down John's own line. Leave it as a tree claim.",
+            "A third man for this generation: the same ThruLines page puts a Patrick Daniel, 1810-1894, beside Henry junior, with three matches of 9 to 26 centimorgans descending through two of Patrick's children. If Henry senior is right as the father of the 1810 cohort, Patrick is probably another of his sons, which would make three brothers at Raheenarran and Blackbog rather than two. Patrick's death in 1894 and his children's marriages in the civil registers would place him.",
+        ],
+        "searched": [
+            {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "whether the Alice Deacon of other trees is this Henry's wife", "found": "No: she is offered as the mother of John Daniel of Raheen, born four years after her, so the suggestion fails on dates. No match names recorded."},
+        ],
+    },
+    "I262553311260": {
+        "checks": [
+            "ThruLines, on 15 December 2026, offers Patrick Byrne (1783-1870) and Catherine 'Kate' Hughes (Kelly) (1786-1870) as parents, but hangs them on Eugene's wife, Bridget Callaghan, rather than on Eugene himself. That cannot be right: a daughter of Patrick Byrne would have been a Byrne, and Bridget was a Byrne only by marriage. Turned round, a Patrick Byrne of that age is a fair candidate for Eugene's own father, which is the first parent lead this line has had. There is no DNA behind it: ThruLines draws no path except straight down through John's own line, with no match descending from any other child, so the suggestion is one member's tree and nothing more. The 'Hughes (Kelly)' double surname suggests the same tree is unsure of its women's names.",
+        ],
+        "searched": [
+            {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "parents suggested for Eugene Byrne of Graigue, Kilworth", "found": "Patrick Byrne (1783-1870) and Catherine Hughes (Kelly), offered as parents of his wife Bridget Callaghan rather than of him; no match descends through any other child, so there is no DNA behind the pair. No match names recorded."},
+        ],
+    },
+    "ICALLAGHANBRIDGET": {
+        "bio": "Bridget Callaghan married Eugene Byrne, a farmer at Gortnahown and later at Graigue, just outside Kilworth, Co. Cork. She is named as the mother in her children's baptisms at Glanworth, among them Catharina (Kate), baptised 12 February 1845, who married Maurice Fitzgerald of Mortlestown, and Bridget, baptised 14 September 1850. Nothing is yet known of her own parents or of her dates.",
+        "checks": [
+            "ThruLines, on 15 December 2026, offers Patrick Byrne (1783-1870) and Catherine 'Kate' Hughes (Kelly) as her parents. Rejected: a daughter of Patrick Byrne would have been a Byrne, and Bridget was a Byrne only by her marriage to Eugene. The likelier reading is that the tree behind the suggestion attached Eugene's father to Eugene's wife; that note is on Eugene's page. No DNA supports the pair in any case.",
+        ],
+        "searched": [
+            {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "parents suggested for Bridget Callaghan", "found": "Patrick Byrne and Catherine Hughes (Kelly), which the surname rules out; no match descends through any other child of theirs. No match names recorded."},
+        ],
+    },
+    "IMCCARTHYMARY_ON": {
+        "checks": [
+            "ThruLines, on 15 December 2026, offers John McCarthy (1790-1847) and Mary O'Connor as her parents, with one other child, Ellen McCarthy (1816-1889), who married a Curtin. One match descends that way, sharing 29 centimorgans, the largest single figure anywhere in this ThruLines set. One match is still one match, and McCarthy is the commonest surname in Cork, so this is a lead rather than a finding; but it is the only lead her parents have. Worth doing: look for Ellen McCarthy's baptism and her Curtin marriage in the Killeagh and Youghal registers, which would at least show whether an Ellen of that family existed.",
+        ],
+        "searched": [
+            {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "parents suggested for Mary McCarthy, wife of Edmund O'Neill, and whether any DNA supports them", "found": "John McCarthy (1790-1847) and Mary O'Connor, with one match of 29 cM through a putative sister who married a Curtin. No match names recorded."},
+        ],
+    },
+    "I262558740398": {
+        "checks": [
+            "ThruLines, on 15 December 2026, offers Richard (or Robert) Gamble, 1744-1797, and Jane Cronyn, 1765-1818, as his parents, and gives him a brother, Dr T C Gamble, 1788-1872. One of John's matches, sharing 13 centimorgans, descends that way, through the doctor's son Thomas W Gamble (1822-1868) and grandson John F Gamble (1864-1939). Thirteen centimorgans at that distance is slight, but the path runs through another child and not through George himself, which is more than almost any other suggestion in this set manages, and it is the only parent lead George has. A doctor is also the kind of man who leaves records: finding Dr T C Gamble, and whether he was a brother of the George who died in 1813 aged twenty-six, would test the whole thing.",
+        ],
+        "searched": [
+            {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "parents suggested for George Gamble, and whether any DNA supports them", "found": "Richard (Robert) Gamble and Jane Cronyn, with one match of 13 cM descending through a putative brother, Dr T C Gamble (1788-1872). No match names recorded."},
+        ],
+    },
+    "I262553312164": {
+        "checks": [
+            "ThruLines, on 15 December 2026, offers Thomas B Gubbins, 1772-1855, and an 'Annsville Mother', 1770-1813, as his parents, with a half-brother, Patrick H Gubbins, 1795-1866. Only one match supports it, sharing 9 centimorgans, and it is the same single match that is also offered as evidence for the Madden suggestion on Margaret Madden's page: the same woman, Mary M G Dooley (1824-1883), is made a daughter of Patrick Gubbins in the one tree and a daughter of a Bridget Maddin in the other. She cannot be both, so the one small segment proves neither, and no weight should be put on either suggestion. 'Annsville Mother' is a placeholder rather than a name.",
+        ],
+        "searched": [
+            {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "parents suggested for William Gubbins, and whether any DNA supports them", "found": "Thomas B Gubbins and an unnamed 'Annsville Mother'; a single 9 cM match, and the same match is recycled under the Madden suggestion with a different parentage for the woman it runs through. No match names recorded."},
+        ],
+    },
+    "I262553312166": {
+        "checks": [
+            "ThruLines, on 15 December 2026, offers Thomas (Thomae) Madden, 1777-1800, and Maria 'Mary Ann' Gallerger, 1765-1800, as her parents. Rejected on the dates: Thomas would have been eight years old when Margaret was born about 1785, and the sister the suggestion gives her, Bridget Maddin, is dated 1795, five years before his own death date. The single 9 centimorgan match drawn on that path is the same match used for the Gubbins suggestion on William Gubbins's page, routed through the same woman under a different mother, so it supports neither.",
+        ],
+        "searched": [
+            {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "parents suggested for Margaret Madden, and whether any DNA supports them", "found": "Thomas Madden (1777-1800) and Maria Gallerger; impossible on dates, and the one 9 cM match is shared with the Gubbins suggestion and contradicts it. No match names recorded."},
         ],
     },
 }
