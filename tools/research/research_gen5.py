@@ -378,6 +378,11 @@ TL = {
             {"date": "15 Dec 2026", "where": "the repository's own notes", "what": "whether this line had been worked", "found": "Yes, to a dead end on 14 December 2026. That work was written up in HANDOVER_gen5_Carr.md and in the README, but not in this list, so the page read as untouched. Logged here so it does not look open again."},
         ],
     },
+    "I262557480178": {
+        "searched": [
+            {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "whether any DNA match sits on the Lyndon line and could help past the dead end", "found": "None. John had at least five children with descendants, and ThruLines shows no tested descendant of any of them: the line runs straight down to John McCarthy with no match anywhere on it. The same at Richard Lynden's level, and no Lyndon appears among the 36 potential ancestors. So the Lyndon line cannot be moved by DNA as things stand; it needs the Bessborough rentals and the Registry of Deeds."},
+        ],
+    },
     "I262558740398": {
         "checks": [
             "ThruLines, on 15 December 2026, offers Richard (or Robert) Gamble, 1744-1797, and Jane Cronyn, 1765-1818, as his parents, and gives him a brother, Dr T C Gamble, 1788-1872. One of John's matches, sharing 13 centimorgans, descends that way, through the doctor's son Thomas W Gamble (1822-1868) and grandson John F Gamble (1864-1939). Thirteen centimorgans at that distance is slight, but the path runs through another child and not through George himself, which is more than almost any other suggestion in this set manages, and it is the only parent lead George has. A doctor is also the kind of man who leaves records: finding Dr T C Gamble, and whether he was a brother of the George who died in 1813 aged twenty-six, would test the whole thing.",
