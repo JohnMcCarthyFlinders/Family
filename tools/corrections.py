@@ -1048,6 +1048,7 @@ def apply(d):
     danielwife_14dec2026(d)
     deacon_14dec2026(d)
     census1926_14dec2026(d)
+    gamble_15dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1413,3 +1414,119 @@ def census1926_14dec2026(d):
         "place": "Mortlestown, Ardpatrick, Limerick, Ireland",
         "note": "Ireland, 1926 Census of the Irish Free State (Ancestry): Robert G McCarthy, 17, single, born Limerick, brother of the head of household, Mortlestown, Ardpatrick electoral division; Roman Catholic; speaks English."})
     LOG.append("Robert Gerald McCarthy: 1926 census residence at Mortlestown (Ancestry hint accepted).")
+
+
+def gamble_15dec2026(d):
+    """The Cullinagh Cottage bible, 15 Dec 2026. Richard Gamble's own statement of 1889, transcribed from
+    the family bible in 1936 and attached to his Ancestry page, lists his parents, his wife's father and
+    twelve children, and carries the family back to Thomas Gamble, who leased Cullinagh in 1695.
+    Seven of the twelve children were not in the tree. Runs once."""
+    P, F = d["people"], d["families"]
+    R, C = "I262557103200", "I262557103201"
+    if R not in P or "IGAMBLEGEORGE1839" in P:
+        return
+    K = "Cullinagh, Kilmeaden, Waterford, Ireland"
+    BIBLE = ("the Cullinagh Cottage bible, transcribed in 1936 and shared on Ancestry in 2019 "
+             "('Transcribed From Cullinagh Cottage Bible in 1936 Plus Notes')")
+
+    def e(t, label, date, sort, place=None, note_=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if note_: x["note"] = note_
+        return x
+
+    def person(pid, given, surname, sex, events):
+        P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": [], "fams": [],
+                  "events": events, "media": [], "cites": []}
+
+    def child(pid, given, sex, events):
+        person(pid, given, "Gamble", sex, events)
+        F["F60"]["chil"].append(pid)
+        P[pid]["famc"].append("F60")
+
+    # ---- The seven children the tree did not have ----
+    child("IGAMBLEANN1838", "Ann", "F", [e("BIRT", "Birth", "8 Mar 1838", [1838, 3, 8], K)])
+    child("IGAMBLEGEORGE1839", "George", "M", [
+        e("BIRT", "Birth", "30 Dec 1839", [1839, 12, 30], K),
+        e("DEAT", "Death", "15 Feb 1912", [1912, 2, 15], "Kilmeadan, Waterford, Ireland",
+          "Civil death register, Waterford district, 1912: George Gamble, aged 72, which fits the bible's birth date exactly (irishgenealogy.ie cide-5223132). Register image not yet read.")])
+    child("IGAMBLEROBERT1841", "Robert", "M", [
+        e("BIRT", "Birth", "7 Nov 1841", [1841, 11, 7], K),
+        e("OCCU", "Occupation", "1882", [1882, 0, 0], "Dublin, Ireland"),
+        e("DEAT", "Death", "1882", [1882, 11, 14], "Dublin, Ireland",
+          "His father wrote that Robert 'was a large merchant tailor in Dublin and doing a flourishing business when he died of heart disease'. The transcription reads 'died in Dublin No. 14, 1882', probably Nov. 14."),
+        e("BURI", "Burial", "1882", [1882, 11, 0], "Mount Jerome Cemetery, Dublin, Ireland")])
+    child("IGAMBLETHOMAS1844", "Thomas", "M", [
+        e("BIRT", "Birth", "6 Feb 1844", [1844, 2, 6], K),
+        e("DEAT", "Death", "17 Aug 1923", [1923, 8, 17], None,
+          "From a later hand in the 1936 transcription: 'DIED AUG 17, 1923'.")])
+    child("IGAMBLESUSAN1847", "Susan", "F", [
+        e("BIRT", "Birth", "21 Mar 1847", [1847, 3, 21], K),
+        e("DEAT", "Death", "27 Jun 1927", [1927, 6, 27], None,
+          "From a later hand in the 1936 transcription: 'DIED JUNE 27, 1927'.")])
+    child("IGAMBLEMARIA1850", "Maria", "F", [
+        e("BIRT", "Birth", "15 Mar 1850", [1850, 3, 15], K),
+        e("DEAT", "Death", "11 Oct 1851", [1851, 10, 11], K)])
+    child("IGAMBLECATHE1860", "Catherine Elizabeth", "F", [
+        e("BIRT", "Birth", "19 Jul 1860", [1860, 7, 19], K,
+          "Twin of her brother Richard"),
+        e("DEAT", "Death", "26 Jun 1945", [1945, 6, 26], None,
+          "From a later hand in the 1936 transcription: 'DIED June 26th 1945'.")])
+
+    # ---- Two of their marriages, found in the civil indexes ----
+    person("ITHOMPSONJOSEPH", "Joseph", "Thompson", "M", [])
+    F["FTHOMPSON1863"] = {"id": "FTHOMPSON1863", "husb": "ITHOMPSONJOSEPH", "wife": "I262558570926", "chil": [],
+                          "events": [e("MARR", "Marriage", "25 Jul 1863", [1863, 7, 25], "Waterford, Ireland",
+                                       "Civil marriage index, Waterford district, 25 July 1863 (irishgenealogy.ie cima-3323147). Register image not yet read.")]}
+    P["ITHOMPSONJOSEPH"]["fams"].append("FTHOMPSON1863")
+    P["I262558570926"]["fams"].append("FTHOMPSON1863")
+    person("IJOHNSTONEDWARD", "Edward", "Johnston", "M", [])
+    F["FJOHNSTON1874"] = {"id": "FJOHNSTON1874", "husb": "IJOHNSTONEDWARD", "wife": "IGAMBLESUSAN1847", "chil": [],
+                          "events": [e("MARR", "Marriage", "7 Jan 1874", [1874, 1, 7], "Waterford, Ireland",
+                                       "Civil marriage index, Waterford district, 7 January 1874 (irishgenealogy.ie cima-2832703). Register image not yet read.")]}
+    P["IJOHNSTONEDWARD"]["fams"].append("FJOHNSTON1874")
+    P["IGAMBLESUSAN1847"]["fams"].append("FJOHNSTON1874")
+
+    # ---- Dates the bible corrects ----
+    for x in P["I262553185316"]["events"]:
+        if x["type"] == "BIRT":
+            x.update(date="19 May 1845", sort=[1845, 5, 19], place=K,
+                     note="Corrected 15 Dec 2026. The bible gives 19 May 1845; the tree had 13 January 1845. Her civil death entry (Waterford, 1884) gives her age as 38, which fits 19 May 1845 and not January.")
+    for x in P["I262558740405"]["events"]:
+        if x["type"] == "BIRT":
+            x.update(date="19 Jul 1860", sort=[1860, 7, 19], place=K,
+                     note="Corrected 15 Dec 2026 from 'about 1861'. The bible gives 19 July 1860, twin with his sister Catherine Elizabeth; his civil death entry (Waterford, 1946) gives his age as 86, which fits.")
+    P["I262557103200"]["events"].append(
+        e("BAPM", "Baptism", "17 Jun 1812", [1812, 6, 17], "Kilmeaden, Waterford, Ireland",
+          "'I was baptized in Kilmeaden church on the 17th of June, 1812, by Rev. Henry Archdale.' The date the tree carries as his birth is in fact his baptism."))
+    P["I262557103200"]["events"].append(
+        e("PROB", "Probate", "1907", [1907, 0, 0], "Ireland",
+          "Calendar of Wills and Administrations, 1907 (Ancestry index of the National Archives of Ireland calendars): Richard Gamble, died 31 Mar 1907, Waterford; primary beneficiary Richard Gamble, which will be his youngest son. The calendar page itself, with the value of the effects, has not been read."))
+
+    # ---- The male line above George, as Richard Gamble wrote it in 1889 ----
+    gens = [("IGAMBLERICHARD1744", "Richard", "abt 1744", [1744, 0, 0], "Father of George. ThruLines offers a Richard (or Robert) Gamble, 1744-1797, married to Jane Cronyn, in this place; the forename agrees with the bible, but the dates and the wife come from other people's trees and are not proven."),
+            ("IGAMBLERICHARD_C2", "Richard", None, [1710, 0, 0], "Grandfather of George. Named only in the 1889 statement."),
+            ("IGAMBLETHOMAS_C3", "Thomas", None, [1680, 0, 0], "Richard Gamble's great-great-grandfather, who 'made another division of his part' of Cullinagh about 1819; the land was held in common before that. The only son of his father."),
+            ("IGAMBLERICHARD_C4", "Richard", None, [1650, 0, 0], "Eldest son of Thomas of Cullinagh, and the branch from which Richard Gamble of 1812 descended."),
+            ("IGAMBLETHOMAS_1695", "Thomas", None, [1620, 0, 0], "Thomas Gamble of Cullinagh, who took a lease of Cullinagh from John Otterington in 1695, 'and that forever'. He left the townland between his sons Richard and William.")]
+    below = "I262558740398"   # George Gamble, 1787-1813
+    for i, (pid, given, date, sort, why) in enumerate(gens):
+        person(pid, given, "Gamble", "M", [e("BIRT", "Birth", date, sort, None, "Estimated from the generations below him")] if date else [])
+        fid = "FGAMBLE_C%d" % i
+        F[fid] = {"id": fid, "husb": pid, "wife": "", "chil": [below], "events": []}
+        P[pid]["fams"].append(fid)
+        P[below]["famc"].append(fid)
+        note(pid, "Added 15 Dec 2026 from " + BIBLE + ". TENTATIVE: the pedigree rests on one family statement, written in 1889 and copied in 1936. " + why)
+        below = pid
+    person("IGAMBLEWILLIAM_C", "William", "Gamble", "M", [])
+    F["FGAMBLE_C4"]["chil"].append("IGAMBLEWILLIAM_C")
+    P["IGAMBLEWILLIAM_C"]["famc"].append("FGAMBLE_C4")
+    note("IGAMBLEWILLIAM_C", "Added 15 Dec 2026: the second son of Thomas Gamble of Cullinagh, named in Richard Gamble's 1889 statement as the one 'from whom Thomas and Stephen are descended'. A Stephen Gamble offered his interest in Cullenagh for sale in the Encumbered Estates Court in 1855 and again in the Landed Estates Court in 1864 (landedestates.ie), which fits.")
+
+    note(R, "The Cullinagh Cottage bible, read 15 Dec 2026. Richard Gamble wrote on 1 May 1889: 'I, Richard Gamble of Cullinagh, Kilmeaden, Co. Waterford, am the only son of my father George and his wife Anne Power. I was baptized in Kilmeaden church on the 17th of June, 1812, by Rev. Henry Archdale. I was married on January 28, 1834, to Catherine, second daughter of Robert Acheson of Comragh. She was born Sept. 19, 1817.' He then listed twelve children: Anne (died young), Sarah (16 Sep 1836), Ann (8 Mar 1838), George (30 Dec 1839), Robert (7 Nov 1841), Thomas (6 Feb 1844), Jane (19 May 1845), Susan (21 Mar 1847), Maria (15 Mar 1850, died 11 Oct 1851), John (18 Aug 1853), and the twins Catherine Elizabeth and Richard (19 Jul 1860). In November 1889 he added that he held five and a half acres he had bought, that his eldest son George had the forty plantation acres he had given him, and that he had since bought 'Dillon field' of an acre and a quarter for seventy pounds; both places were rent free for ever. After Catherine died on 3 June 1896 he wrote that they had been married sixty-two and a half years and that she was buried in their tomb in Kilmeaden graveyard, 'where when I die I hope to be with her'.")
+    note(R, "His 1889 statement also gives the male line: he was the only son of George, who was the eldest son of Richard, who was the eldest son of Richard, who was the only son of Thomas, who was the eldest son of Richard, who was the eldest son of Thomas of Cullinagh, 'having got a lease of Cullinagh from John Otterington, dated 1695, and that forever'. The 1695 lease is confirmed independently: the Landed Estates database (NUI Galway, estate 3429) records that 'the 1695 original lease was between John Otterington and Thomas Gamble'. Five generations above George were added on that statement alone, as tentative.")
+    note(C, "Named in her husband's 1889 bible entry as 'Catherine, second daughter of Robert Acheson of Comragh', born 19 September 1817, and again in his 1896 note as 'my dearly beloved wife Catherine, daughter of Robert Acheson of Comragh', who 'died on June 3, 1896, at 11 A.M., aged seventy-eight years'. Her civil death entry (Waterford district, 1896) gives her age as 78, which agrees (irishgenealogy.ie cide-4110857).")
+    note("I262558570915", "Robert Acheson's civil death entry was found on 15 Dec 2026: Kilmacthomas district, 1864, aged 75, which fits a birth about 1789 (irishgenealogy.ie cide-8534824). His wife Sarah died at the same house, Briska, in 1871 aged 76 (cide-7226839). Note for searching: Kilrossanty and Briska are in the KILMACTHOMAS registration district, not Waterford, and irishgenealogy's location filter is by district.")
+    note("I262558570926", "The bible gives her birth as 16 September 1836, a day later than the date in the tree; the tree's source for 15 September is not recorded. She married Joseph Thompson in the Waterford district on 25 July 1863 (civil index), which fits her death at Kealfoun in 1925 as Sarah Thompson, aged 88.")
+    note("IGAMBLESUSAN1847", "The 1936 transcription has 'Grandmother Johnston' pencilled against her name, and the copy was described as coming 'from the Johnstons on Harstone'. She married Edward Johnston in the Waterford district on 7 January 1874 (civil index), so the bible came down through her family.")
+    LOG.append("The Cullinagh Cottage bible (15 Dec 2026): Richard Gamble's 1889 statement added seven children (Ann 1838, George 1839, Robert 1841, Thomas 1844, Susan 1847, Maria 1850, Catherine Elizabeth 1860), two marriages (Sarah to Joseph Thompson 1863, Susan to Edward Johnston 1874), corrected Jane's birth to 19 May 1845 and Richard junior's to 19 July 1860, and carried the male line back five generations to Thomas Gamble, who leased Cullinagh in 1695 (tentative).")

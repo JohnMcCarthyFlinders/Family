@@ -22,6 +22,26 @@ D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 
 # ---- Hand decisions. Key "child>parent", or "child>*" for both parents. ----
 OVERRIDES = {
+    # ---- The Gambles of Cullinagh and the Achesons of Comeragh (Cullinagh Cottage bible, 15 Dec 2026) ----
+    "I262557103200>I262558740398": ("probable", "Richard Gamble wrote in the family bible on 1 May 1889: 'I, Richard Gamble of Cullinagh, Kilmeaden, Co. Waterford, am the only son of my father George and his wife Anne Power.' A man's own statement about his parents, but it survives only in a transcription made in 1936; the original bible has not been seen."),
+    "I262557103200>I262558740401": ("probable", "The same 1889 statement names his mother as Anne Power. Known from the 1936 transcription only."),
+    "I262557103201>I262558570915": ("probable", "Her husband's 1889 bible entry calls her 'Catherine, second daughter of Robert Acheson of Comragh', and his 1896 note repeats it. DNA agrees: matches descend from five of Robert Acheson's other children as well as from Catherine."),
+    "I262557103201>I262558570917": ("probable", "The bible names only her father. Sarah Gaines was Robert Acheson's wife from their marriage in 1814 until his death in 1864, and died at the same house, Briska, in 1871 aged 76, so Catherine was almost certainly hers; no record says so outright."),
+    "IGAMBLEANN1838>*": ("probable", "Listed among the twelve children in Richard Gamble's 1889 bible entry, with her birth date."),
+    "IGAMBLEGEORGE1839>*": ("probable", "Listed in the 1889 bible entry, born 30 Dec 1839; his civil death entry of 1912 gives his age as 72, which fits exactly."),
+    "IGAMBLEROBERT1841>*": ("probable", "Listed in the 1889 bible entry, with his father's account of his death in Dublin in 1882."),
+    "IGAMBLETHOMAS1844>*": ("probable", "Listed in the 1889 bible entry, born 6 Feb 1844."),
+    "IGAMBLESUSAN1847>*": ("probable", "Listed in the 1889 bible entry, born 21 Mar 1847, and marked 'Grandmother Johnston' by the family that kept the bible."),
+    "IGAMBLEMARIA1850>*": ("probable", "Listed in the 1889 bible entry, born 15 Mar 1850 and died 11 Oct 1851."),
+    "IGAMBLECATHE1860>*": ("probable", "Listed in the 1889 bible entry as the twin born with Richard on 19 Jul 1860."),
+    "I262558740398>IGAMBLERICHARD1744": ("tentative", "Richard Gamble's 1889 male-line pedigree makes George 'the oldest son of his father Richard'. ThruLines offers a Richard Gamble of 1744-1797 in the same place and one match of 13 cM descending through a supposed brother, Dr T C Gamble. One family statement and one small segment."),
+    "IGAMBLERICHARD1744>*": ("tentative", "From the 1889 pedigree alone, as copied in 1936. No record has been found for these generations."),
+    "IGAMBLERICHARD_C2>*": ("tentative", "From the 1889 pedigree alone."),
+    "IGAMBLETHOMAS_C3>*": ("tentative", "From the 1889 pedigree alone."),
+    "IGAMBLERICHARD_C4>*": ("tentative", "From the 1889 pedigree alone. The 1695 lease from John Otterington to Thomas Gamble at the head of it is confirmed by the Landed Estates database, but nothing yet joins the later generations to him by record."),
+    "IGAMBLEWILLIAM_C>*": ("tentative", "Named in the 1889 pedigree as the second son of Thomas of Cullinagh. A Stephen Gamble sold his interest in Cullenagh in 1855 and 1864, which fits the branch the statement describes."),
+    "I262558570915>I262558571991": ("tentative", "No record and no DNA. All 24 of John Acheson's ThruLines matches run down through Robert himself, so they say nothing about Robert's own parents (checked 15 Dec 2026)."),
+    "I262558570915>I262558571998": ("tentative", "As for John Acheson: nothing independent places Robert in this family."),
     "I262553837161>IUNK_DANIEL_M": ("tentative", "Mary Daniel, widow of John Daniel, farmer, died at Ballycahane (Portlaw district) in Aug 1864, six months after John of Raheen died married; her son John reported it. But Ballycahane is ten miles from Raheen and John was called a labourer."),
     "I262553837161>IDANHENRYSR": ("tentative", "Land at Raheenarran (1830 tithe book) and DNA through Henry Daniel junior suggest close kin, but John died in 1864 aged 82 (born about 1782), which does not fit Henry's supposed birth about 1775. Henry may be an older relative of another degree, or his birth date is wrong."),
     "IWARRENWILL>IWARRENJOHN_LIS": ("tentative", "Rev. Thomas Warren's genealogy (1902) names a 'William of Lisbigny' among the sons of John Warren and Elizabeth Power, 'the Warrens of Lisbigny and Stewart's Grove'; Mary Warren's father William held Stewartsgrove and Curraghacronacon (next to Lisbigney) in 1842 and 1850, and her son was born at Lisbigney. But the book says William of Lisbigny died unmarried."),

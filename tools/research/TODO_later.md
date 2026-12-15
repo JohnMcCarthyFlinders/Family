@@ -21,7 +21,7 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 - **Abbeyleix "Tithe Book" to 1826 (P.0450.22):** Carr and Warren holdings.
 - **Ballinakill (Laois):** check what survives before 1847. Henry Carr junior's baptism might be there instead.
 - **Piltown/Fiddown:** Maggie Kennington's children (`I262552727468`); Anne Boyle (`I262553836810`). John Daniel's sons, about 1795–1803 (`I262553837161`), are in Fiddown or Kilmoganny.
-- **Kilmeaden:** Jane Gamble's baptism, 1845 (`I262553185316`).
+- **Kilmeaden:** Jane Gamble's baptism, 19 May 1845 (`I262553185316`), and her father Richard's, 17 June 1812 by the Rev. Henry Archdale (`I262557103200`), both named in the Cullinagh Cottage bible. The register would turn the bible's dates into record.
 - **Kilfinane:** a possible Frazer family (`I262552667961`).
 
 ### National Library of Ireland parish register images (can be read online, but page by page)
@@ -56,6 +56,13 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 - **Curraghacronacon and Stewartsgrove (Abbeyleix), 1850s onward:** when William Warren's name was crossed out (about the year he died) and who followed him.
 - **The same check for the Kickham, Kennington, Gamble, Fitzgerald and Acheson holdings:** see the "To revisit" checks on their pages.
 
+### Gambles of Cullinagh (added 15 Dec 2026)
+- **The Cullinagh Cottage bible itself.** Only a 1936 transcription is known, shared on Ancestry in 2019 and described as coming "from the Johnstons on Harstone". Susan Gamble married Edward Johnston in 1874, so the bible came down her line. Finding the original, or a fuller copy, would turn the whole Gamble pedigree from tentative into something far better.
+- **Kilmeaden graveyard:** the tomb of Richard and Catherine Gamble, where he asked to be buried with her. The 1979 photograph in the Ancestry gallery is unreadable under lichen; a fresh photograph in raking light would give the inscription.
+- **Registry of Deeds, Dublin:** the 1695 lease of Cullinagh from John Otterington to Thomas Gamble, and later Gamble memorials in the barony of Middlethird. This is the record that would test the five generations added on the bible's word alone.
+- **NAI / NUI Galway:** the Encumbered Estates Court rental for Stephen Gamble, 11 May 1855 (Vol. 34, MRGS 39/016) and the Landed Estates Court rental of 30 June 1864 (Vol. 73, MRGS 39/036); the sale was reported in the Freeman's Journal of 12 May 1855, p. 4. These cover the other branch of the townland, from Thomas's son William.
+- **Waterford and Lismore diocesan wills (Phillimore indexes, FamilySearch 3498611):** a Gamble will about 1813-14 for George, who died that December.
+
 ### Graveyards
 - **Clonkeen (Clonking), Lisbigney, Co. Laois:** flat tombstone of "Mr. John Warren" (`IWARRENJOHN_LIS`). Photograph it in raking light. Also look for Carr and Warren stones.
 - **Abbeyleix and Ballinakill Church of Ireland graveyards:** Carr and Warren stones.
@@ -65,7 +72,8 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 
 | Site | Down on | For whom / what |
 |---|---|---|
-| NAI calendars of wills and administrations, https://willcalendars.nationalarchives.ie | 14 Dec 2026 | John Ralph Warren (d. 1862, Dublin) (`IWARRENJOHNRALPH`); any William Warren, Queen's County, 1858–1880 (`IWARRENWILL`); Henry Carr (`ICARRHENRYSR`). Also the "To revisit" will checks for John Kickham, Ralph Kennington, Richard and Catherine Gamble |
-| NAI Tithe Applotment Books, https://titheapplotmentbooks.nationalarchives.ie | 14 Dec 2026 | Carr and Warren in Abbeyleix, Dysartgallen and Ballinakill parishes, 1823–37. Also the Kilfinane McCarthys (`I262552510714`), John Acheson, Shanrahan (`I262558571991`), and Lyndons in Fiddown (Gortrush) and Tibberaghny parishes (`ILYNDONTHOMAS1811`) |
+| NAI calendars of wills and administrations, https://willcalendars.nationalarchives.ie | 14 Dec 2026 | John Ralph Warren (d. 1862, Dublin) (`IWARRENJOHNRALPH`); any William Warren, Queen's County, 1858–1880 (`IWARRENWILL`); Henry Carr (`ICARRHENRYSR`). Also the "To revisit" will checks for John Kickham, Ralph Kennington, Richard and Catherine Gamble. For Richard Gamble (d. 31 Mar 1907) Ancestry indexes the entry but reproduces no page: the calendar itself would give the value of the effects and how the executor, another Richard Gamble, is described |
+| NAI Tithe Applotment Books, https://titheapplotmentbooks.nationalarchives.ie | 14 Dec 2026; still down 15 Dec 2026 (robots.txt unreadable over http and https) | Carr and Warren in Abbeyleix, Dysartgallen and Ballinakill parishes, 1823–37. Also the Kilfinane McCarthys (`I262552510714`), John Acheson, Shanrahan (`I262558571991`), and Lyndons in Fiddown (Gortrush) and Tibberaghny parishes (`ILYNDONTHOMAS1811`) |
 | seekingmyroots.com PDF of *The Warren Family* (1902) | 14 Dec 2026 | Not needed: read on FamilySearch Books instead (item 104809) |
 | HathiTrust (bot check) | 14 Dec 2026 | Not needed |
+| irishgenealogy.ie register PDFs, from this workspace | 15 Dec 2026 | Not a site outage: the workspace's network settings refuse the host, so the PDFs cannot be downloaded or converted here. Its search and view pages read fine. John reads the register pages himself. |

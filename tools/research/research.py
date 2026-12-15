@@ -114,8 +114,11 @@ Moses Kennington, a Church of Ireland farmer at Ballyglassoon, Fiddown, Co. Kilk
 """, [rec("1901 census return, Ballyglassoon (Form A)", "nai000918173")])
 
 add("I262553185316", """
-Jane Gamble was born at Cullenagh (Cullinagh), Kilmeaden, Co. Waterford, on 13 January 1845, a daughter of Richard Gamble and Catherine Acheson. She married Moses Kennington of Fiddown, Co. Kilkenny, on 1 October 1862 and bore at least seven children before her death at Cullenagh on 19 February 1884, aged 39.
-""", [], [])
+Jane Gamble was born at Cullinagh (Cullenagh), Kilmeaden, Co. Waterford, on 19 May 1845, the seventh of the twelve children of Richard Gamble and Catherine Acheson. She married Moses Kennington of Fiddown, Co. Kilkenny, on 1 October 1862 and bore at least seven children before her death at Cullenagh on 19 February 1884, aged 38.
+""", [], [
+ "Her birth date was corrected on 15 December 2026. The tree had 13 January 1845; her father's own list of his children, written in the family bible in 1889, gives 19 May 1845, and her civil death entry of 1884 gives her age as 38, which fits May and not January.",
+ "Her death register has not been read. Waterford district, 1884, Jane Kennington, aged 38: irishgenealogy.ie record cide-6298106, register page files/civil/deaths_returns/deaths_1884/06333/4816265.pdf. It should name the informant and the cause.",
+])
 
 add("I262557081310", """
 Ralph Kennington was born at Corloughan, Fiddown, Co. Kilkenny, between 1837 and 1839. He married Margaret Lyndon at Fiddown on 29 March 1860 and farmed at Corloughan, where they raised eleven children. On census night 1901 he was 62, with Margaret and five grown children still at home. The family was Church of Ireland. Ralph died on 23 September 1905, six months after Margaret.
@@ -129,12 +132,30 @@ add("I262557103200", """
 Richard Gamble was born at Cullinagh House, Kilmeaden, Co. Waterford, on 17 June 1812, and married Catherine Acheson at Comeragh in January 1834. They farmed at Cullenagh for more than sixty years, raising children including Anne (1835), Sarah (1836), Jane (1845), John (1853) and Richard (about 1861).
 
 In the 1901 census he was 88, a widower, described as "farmer and householder", living with his unmarried son Richard. Other Gamble households, headed by William and George, lived on either side. Unusually for a Church of Ireland farmer, he gave his language as Irish and English. He died at Cullenagh on 31 March 1907, aged 94.
+
+**His own account of the family.** In May and November 1889, and again after his wife died in 1896, Richard Gamble wrote in the family bible at Cullinagh Cottage. The bible itself has not been found, but the entries were transcribed in 1936 and the transcription was shared on Ancestry in 2019. It is the best record the family has, and almost everything now known about the Gambles above him comes from it.
+
+He names his parents (George Gamble and Anne Power), his baptism at Kilmeaden church on 17 June 1812 by the Rev. Henry Archdale, his marriage on 28 January 1834 to "Catherine, second daughter of Robert Acheson of Comragh", and all twelve of their children with their birth dates. He also sets out the land: his eldest son George had the forty plantation acres he had given him, he had bought five and a half acres for himself and Catherine, and later "Dillon field" of an acre and a quarter for seventy pounds, "both places for ever rent free". His son Robert, he wrote, "was a large merchant tailor in Dublin and doing a flourishing business when he died of heart disease", and was buried at Mount Jerome.
+
+Last, he gives the male line: he was the only son of George, who was the eldest son of Richard, the eldest son of Richard, the only son of Thomas, the eldest son of Richard, the eldest son of Thomas of Cullinagh, "having got a lease of Cullinagh from John Otterington, dated 1695, and that forever". Thomas left the townland between his sons Richard and William, and from William came the Thomas and Stephen of Richard's own day.
 """, [rec("1901 census return, Cullenagh (Form A)", "nai001229920")],
- [])
+ [
+ "The 1695 lease checks out independently. The Landed Estates database (NUI Galway, estate 3429) records that 'the 1695 original lease was between John Otterington and Thomas Gamble', and that a Stephen Gamble offered his interest for sale in the Encumbered Estates Court in 1855 and in the Landed Estates Court in 1864, which matches the second branch the bible describes. The statement is also internally consistent: the 'great great grandfather Thomas' who divided the land is exactly the Thomas four steps up the pedigree.",
+ "The five generations above George were added as tentative. They rest on one family statement, written in 1889 and copied in 1936, with no register, deed or will yet joining any of them to the next. The Registry of Deeds name index (irishdeedsindex.net) for Gambles in the barony of Middlethird, and the 1695 lease itself, are the way to test it.",
+ "His 1907 will-calendar entry is indexed but not read. Ancestry's index of the National Archives calendars gives only: Richard Gamble, died 31 Mar 1907, Waterford, primary beneficiary Richard Gamble. The calendar page, with the value of the effects and the executor's description, needs willcalendars.nationalarchives.ie, which is not reachable at present.",
+ "Griffith's Valuation for Cullenagh, Kilmeaden (printed 1850) lists the occupier as Mrs Margaret Gamble, holding from the Doneraile estate at a valuation of \u00a311 15s (landedestates.ie property 4298). Richard was 38 and married in 1850, so either he was not yet the tenant of record or Margaret held a different part of the townland. Worth settling from the Valuation Office cancelled books.",
+ "The 1936 transcription also copies four Wilson baptisms from the Kilmeaden church register (1683-1695) and the 1705 Waterford tomb inscription of Captain Henry Nicoll of Penrose, Cornwall. Neither has any known connection to the Gambles; they were probably copied because they stood on the same bible page.",
+ ])
 
 add("I262557103201", """
-Catherine Acheson was born at Comeragh, Co. Waterford, on 19 September 1817, the daughter of Robert Acheson and Sarah Gaines. She married Richard Gamble in January 1834, aged 16, and spent her married life at Cullenagh, Kilmeaden. She died at Kilmeaden on 3 June 1896.
-""", [], [])
+Catherine Acheson was born at Comeragh, Co. Waterford, on 19 September 1817, the second daughter of Robert Acheson and Sarah Gaines. She married Richard Gamble on 28 January 1834, aged 16, and spent her married life at Cullenagh, Kilmeaden, where she bore twelve children over twenty-six years, the last a pair of twins when she was forty-two. She died at Cullinagh on 3 June 1896, aged 78.
+
+Her husband wrote in the family bible: "My dearly beloved wife Catherine, daughter of Robert Acheson of Comragh died on June 3, 1896, at 11 A.M., aged seventy-eight years. We were married sixty-two and a half years and lived a very happy life. Reared a large and respectable family. She was as good and charitable a woman as ever lived. She left me broken-hearted. She is buried in our tomb in Kilmeaden graveyard where when I die I hope to be with her."
+""", [], [
+ "Both her birth date and her age at death come from her husband's bible entries, and her civil death entry of 1896 agrees on the age (Waterford district, aged 78: irishgenealogy.ie cide-4110857, register page files/civil/deaths_returns/deaths_1896/05897/4673041.pdf, not yet read).",
+ "Her parents are now probable rather than tentative: the bible names her father twice, and AncestryDNA matches descend from five of Robert Acheson's other children as well as from her. Sarah Gaines is probable by inference only, as Robert's wife throughout the marriage; no record names Catherine's mother.",
+ "The tomb of Richard and Catherine Gamble at Kilmeaden church is photographed in the Ancestry gallery (a colour photograph of September 1979), but the inscription is covered in lichen and unreadable, and a living person stands in the picture, so it cannot go on the site. A fresh photograph of that tomb would be worth having.",
+])
 
 # ---- Carr / Daniel ----
 add("I262552053402", """

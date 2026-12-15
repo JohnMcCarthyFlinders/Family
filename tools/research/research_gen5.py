@@ -439,10 +439,108 @@ DROP_CHECKS = {"IWARRENWILL": ("Catherine Warren, who died in the Abbeyleix dist
                "IUNK_AHERN_M": ("His baptism, about 1835-1839, should be in the Youghal", "His age varies in the records (shipwright of full age in 1868; 74")}   # superseded 12 Dec 2026
 
 
+# ---- The Gambles of Cullinagh and the Achesons of Comeragh (15 Dec 2026) ----
+# The block opened up when the Cullinagh Cottage bible, already sitting unread in Richard Gamble's
+# Ancestry gallery, turned out to be his own signed account of the family, written in 1889.
+G = "15 Dec 2026"
+BIB = "Ancestry gallery of Richard Gamble (I262557103200)"
+
+GAMBLE15 = {
+    "I262558740398": {   # George Gamble, 1787-1813
+        "bio_add": "\n\n**What the bible adds.** His son Richard, writing in 1889, calls himself 'the only son of my father George and his wife Anne Power', and says George 'was the oldest son of his father Richard'. George died in December 1813 at Cullinagh, aged twenty-six, when Richard was eighteen months old, so the farm must have been carried by others until Richard came of age. The forename of George's own father, Richard, agrees with what AncestryDNA's ThruLines proposes from other people's trees, which were put together without the bible.",
+        "checks": [
+            "George's parents are tentative, not probable. Two independent things point the same way (a family statement of 1889 and a 13 cM match descending through a supposed brother), but 13 centimorgans at that distance is slight, and the bible gives no dates or wife for the elder Richard. The test is Dr T C Gamble (1788-1872): a doctor leaves records, and a record making him a son of Richard Gamble of Cullinagh, or a brother of the George who died in 1813, would settle the step.",
+            "No will has been found for him. He died in December 1813, before the civil calendars begin, so it would be a Waterford and Lismore diocesan will; the Phillimore indexes (FamilySearch collection 3498611) have not been searched.",
+        ],
+        "searched": [
+            {"date": G, "where": BIB, "what": "the two pages of the 1936 transcription of the Cullinagh Cottage bible", "found": "Richard Gamble's statements of May and November 1889 and of 1896, naming George Gamble and Anne Power as his parents and carrying the male line back five further generations to Thomas of Cullinagh, who leased the place from John Otterington in 1695."},
+            {"date": G, "where": "landedestates.ie (NUI Galway)", "what": "the Gamble holding at Cullenagh, Kilmeadan, and the 1695 lease", "found": "Estate 3429 states that 'the 1695 original lease was between John Otterington and Thomas Gamble', and records Stephen Gamble selling his interest in the Encumbered Estates Court in 1855 and the Landed Estates Court in 1864. Property 4298: the 1850 occupier of Cullenagh was Mrs Margaret Gamble, valuation \u00a311 15s, under the Viscount Doneraile estate.", "url": "https://landedestates.ie/estate/3429"},
+        ],
+    },
+    "I262557103200": {   # Richard Gamble, 1812-1907
+        "searched": [
+            {"date": G, "where": BIB, "what": "every item in his Ancestry gallery, to see what had not been read", "found": "Two pages headed 'Transcribed From Cullinagh Cottage Bible in 1936 Plus Notes', shared by another member in 2019 and never worked through: his own statements of 1889 and 1896. Also a September 1979 colour photograph of his and Catherine's tomb at Kilmeaden, with the inscription hidden by lichen."},
+            {"date": G, "where": "Ancestry, his source list", "what": "the Calendar of Wills and Administrations entry attached to him", "found": "Indexed only: Richard Gamble, died 31 Mar 1907, Waterford, primary beneficiary Richard Gamble. The citation points at willcalendars.nationalarchives.ie, which is not reachable; the calendar page itself has not been read."},
+            {"date": G, "where": "irishgenealogy.ie, civil deaths", "what": "Richard Gamble, Waterford district, 1900-1910", "found": "Richard Gamble, 1907, aged 95 (cide-4905075). The tree says 94; the register page (files/civil/deaths_returns/deaths_1907/05528/4549699.pdf) would settle it.", "url": IGS + "&firstname=Richard&lastname=Gamble&yearStart=1900&yearEnd=1910&event-death=on&location=Waterford"},
+            {"date": G, "where": "irishgenealogy.ie, civil deaths", "what": "all Gamble deaths around Cullinagh, 1900-1950, to place the other Gamble households", "found": "William 1932 (82), Anne 1911 (58), Mary 1942 (63), Francis 1946 (70), George 1946 (59), Richard 1947 (70), besides his own children. The neighbouring William and George of the 1901 census belong to the other branches of the townland and have not been tied in."},
+        ],
+    },
+    "I262557103201": {   # Catherine Acheson
+        "searched": [
+            {"date": G, "where": "irishgenealogy.ie, civil deaths", "what": "Catherine Gamble, Waterford district, 1890-1900", "found": "Catherine Gamble, 1896, aged 78 (cide-4110857), which matches the bible exactly. Register page files/civil/deaths_returns/deaths_1896/05897/4673041.pdf, not yet read.", "url": IGS + "&firstname=Catherine&lastname=Gamble&yearStart=1890&yearEnd=1900&event-death=on&location=Waterford"},
+        ],
+    },
+    "I262553185316": {   # Jane Gamble
+        "searched": [
+            {"date": G, "where": "irishgenealogy.ie, civil deaths", "what": "Jane Kennington, 1880-1890", "found": "Jane Kennington, 1884, Waterford district, aged 38 (cide-6298106). The age fits the bible's 19 May 1845 and rules out the 13 January 1845 the tree carried.", "url": IGS + "&firstname=Jane&lastname=Kennington&yearStart=1880&yearEnd=1890&event-death=on&location=Waterford"},
+            {"date": G, "where": "irishgenealogy.ie, civil deaths", "what": "Kennington deaths in the Waterford and Carrick-on-Suir districts, 1881-1890, for her children", "found": "Richard 1881 (12, which matches the Graigavine burial already in the tree), Mary 1881 (2), Catherine 1883 (16), Moses 1886 (23), Rosanna 1888 (24), Richard 1889 (22). Probably all children of Moses and Jane; none of the register pages has been read, so none has been added."},
+        ],
+    },
+    "I262558570926": {   # Sarah (Sally) Gamble
+        "searched": [
+            {"date": G, "where": "irishgenealogy.ie, civil marriages", "what": "Gamble marriages in the Waterford district, 1860-1890, for Richard and Catherine's daughters", "found": "Fifteen results. Two are theirs: Joseph Thompson and Sarah Gamble, 25 Jul 1863 (cima-3323147; the same entry is indexed again under John Thompson), and Edward Johnston and Susan Gamble, 7 Jan 1874 (cima-2832703). Others not yet placed: Richard Kennington and Eliza Gamble 1867, Richard Power and Anne Gamble 1862, William Batchelor and Alice Gamble 1862, Robert Scollon and Jane Gamble 1866, John Crampton and Susan Gamble 1878, William Kelly and Kate Gamble 1888. Five more on a second page, unseen.", "url": IGS + "&lastname=Gamble&yearStart=1860&yearEnd=1890&event-marriage=on&location=Waterford"},
+            {"date": G, "where": "irishgenealogy.ie, civil deaths", "what": "Sarah Thompson, Kilmacthomas district", "found": "Sarah Thompson, 1925, aged 88 (cide-2705376), which fits the bible's birth of 16 Sep 1836 and the Kealfoun death already in the tree."},
+        ],
+    },
+    "I262558740401": {   # Ann Power
+        "bio_add": "\n\n**What the bible adds.** Richard Gamble's 1889 entry names his mother as Anne Power, and him as her only son. She outlived George by fifty-five years and is recorded as dying in Dublin South in 1868.",
+        "checks": [
+            "Nothing new was found for her on 15 December 2026. Her Dublin South death entry of 1868 is still the next step: it should give her age and address, and whether she had remarried after George died in 1813.",
+        ],
+        "searched": [
+            {"date": G, "where": BIB, "what": "whether the bible names her family or says anything of her after 1813", "found": "Only her name, as George's wife and Richard's mother. Nothing about her people or her widowhood."},
+        ],
+    },
+    "I262558570915": {   # Robert Acheson, abt 1789-1864
+        "bio_add": "\n\n**His death found.** Robert Acheson died at Briska, Kilrossanty, on 28 May 1864, and the civil register gives his age as 75, which fits a birth about 1789. His wife Sarah died at the same house in May 1871, aged 76. His daughter Catherine's husband called him 'Robert Acheson of Comragh' in 1889.",
+        "checks": [
+            "His link to Catherine Gamble is now probable rather than tentative. Her husband names him twice in the family bible, and AncestryDNA shows matches descending from five of Robert's other children besides Catherine: Anne (1834-1901), Elizabeth (1826-1891), Mary (1815-1862), Sarah (1832-1912) and Susan (1821-1850). That is a strong pattern for a man of this date.",
+            "One caution on the DNA. The line through Mary Acheson runs on through a Gamble-Kennington marriage, so those matches may be sharing Kennington ancestry with John rather than Acheson. The Armstrong line from Anne and the two lines from Elizabeth do not have that problem, and they are what the case rests on.",
+            "His own parents stay tentative. On 15 December 2026 every one of the 24 ThruLines matches offered for John Acheson (1750-1827) was found to descend through Robert himself, so they say nothing about whose son Robert was. Nothing but the family arrangement of the tree now links Robert to John Acheson and Mary Rainsberry of Rehill.",
+            "Searching note: Kilrossanty, Briska and Comeragh are in the KILMACTHOMAS registration district, not Waterford. irishgenealogy.ie filters by district, not county, so an Acheson search under 'Waterford' returns nothing for this family.",
+        ],
+        "searched": [
+            {"date": G, "where": "irishgenealogy.ie, civil deaths", "what": "Robert Acheson, Co. Waterford, 1860-1870", "found": "Nothing under Waterford. Under Kilmacthomas: Robert Acheson, 1864, aged 75 (cide-8534824), which is him. Register page files/civil/deaths_returns/deaths_1864/21016/7373212.pdf, not yet read.", "url": IGS + "&firstname=Robert&lastname=Acheson&yearStart=1860&yearEnd=1870&event-death=on&location=Kilmacthomas"},
+            {"date": G, "where": "irishgenealogy.ie, civil marriages", "what": "any Acheson marriage in Kilmacthomas district, 1845-1885, for his children", "found": "None at all. The only Acheson or Aitchison marriage in the Waterford district between 1845 and 1895 is George Aitchison and Isabella Palmer, 25 Apr 1849 (cima-3187988). His daughters married under their husbands' names and his sons seem to have married elsewhere or before civil registration."},
+            {"date": G, "where": "AncestryDNA ThruLines", "what": "which of Robert Acheson's children carry DNA matches", "found": "Matches descend through Anne (two lines, 15 and 22 cM, plus a private match), Elizabeth (two lines, 27/29 cM and 29 cM), Mary (16 cM, but through a Kennington marriage), Sarah (seven matches) and Susan (four), as well as Catherine's own line. No match names recorded."},
+        ],
+    },
+    "I262558570917": {   # Sarah Gaines
+        "bio_add": "\n\n**Her death found.** Sarah Acheson died at Briska, Kilrossanty, on 10 May 1871; the civil register gives her age as 76, so she was born about 1795, which agrees with the Maudemount birth of 1796 already in the tree.",
+        "checks": [
+            "She is Catherine Gamble's mother by inference, not by record. She was Robert Acheson's wife from their marriage in 1814 until his death in 1864 and died at the same house seven years later, so Catherine, born 1817, was almost certainly hers; but the bible names only the father, and no register has been read.",
+            "The Acheson-Gaines marriage licence of about 1814-15 (Cashel and Emly, or Waterford and Lismore) is still the record that would prove her maiden name and her own father.",
+        ],
+        "searched": [
+            {"date": G, "where": "irishgenealogy.ie, civil deaths", "what": "Sarah Acheson, 1865-1880", "found": "Sarah Acheson, 1871, Kilmacthomas district, aged 76 (cide-7226839; the same entry is indexed again as cidenc-671371). Register page files/civil/deaths_returns/deaths_1871/20771/7286765.pdf, not yet read.", "url": IGS + "&firstname=Sarah&lastname=Acheson&yearStart=1865&yearEnd=1880&event-death=on&location=Kilmacthomas"},
+        ],
+    },
+    "I262558571991": {   # John Acheson, abt 1750-1827
+        "checks": [
+            "Checked by DNA on 15 December 2026 and not supported. All 24 of his ThruLines matches run down through his supposed son Robert, which is John McCarthy's own line, so none of them is evidence that Robert belonged to this family. The link stays tentative until a record is found.",
+            "There is also a conflict to settle in the next generation down. A John Acheson died in the Kilmacthomas district in 1894 aged 60 (cide-3939648), while the tree has Robert's son John dying at Lemybrien in 1893 aged about 65, with two different days recorded for it (10 July and 18 July 1893). One of the three is wrong; the register images would show which.",
+        ],
+        "searched": [
+            {"date": G, "where": "AncestryDNA ThruLines", "what": "whether any DNA match supports John Acheson and Mary Rainsberry as Robert Acheson's parents", "found": "No. All 24 matches descend through Robert himself, so they test nothing above him. No match names recorded."},
+            {"date": G, "where": "irishgenealogy.ie, civil deaths", "what": "Acheson deaths in the Kilmacthomas district, 1885-1915, for the family's later generation", "found": "John 1894 (aged 60), Charles 1890 (18), Sarah 1897 (0), William 1910 (53), Ellen 1914 (83). The 1894 John conflicts with the 1893 death already in the tree."},
+            {"date": G, "where": "titheapplotmentbooks.nationalarchives.ie", "what": "John Acheson at Shanrahan, Co. Tipperary, as the 'to revisit' note asks", "found": "The site is still unreachable, as on 14 December: robots.txt cannot be read, over both http and https. Stays on the recheck list."},
+        ],
+    },
+    "I262558571998": {   # Mary Rainsberry
+        "checks": [
+            "Nothing new on 15 December 2026, and the DNA does not reach her: every match offered for her husband descends through Robert Acheson, so none of them tests this generation. The Cashel or Lismore marriage licence bond index, for an Acheson-Rainsberry licence about 1775-85, is still the only lead.",
+        ],
+        "searched": [
+            {"date": G, "where": "AncestryDNA ThruLines", "what": "whether any DNA match sits above Robert Acheson on the Rainsberry side", "found": "None. The Rainsberrys carry no matches of their own; the whole 24 belong to Robert's line."},
+        ],
+    },
+}
+
+
 def apply(R):
     for pid, starts in DROP_CHECKS.items():
         if pid in R: R[pid]["checks"] = [c for c in R[pid].get("checks", []) if not c.startswith(starts)]
-    for pid, v in list(GEN5.items()) + list(TL.items()):
+    for pid, v in list(GEN5.items()) + list(TL.items()) + list(GAMBLE15.items()):
         r = R.setdefault(pid, {"bio": "", "records": [], "checks": [], "refs": []})
         if "bio" in v and (not r.get("bio") or v.get("bio_force")): r["bio"] = v["bio"]
         if "bio_add" in v and v["bio_add"].strip() not in r.get("bio", ""): r["bio"] = r.get("bio", "") + v["bio_add"]

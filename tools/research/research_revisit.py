@@ -49,17 +49,25 @@ REVISIT = {
   "Frazer is unusual in Kilfinane and may point to a Protestant family: check the Kilfinane " + RCB,
   ML + ", Limerick diocese, for a McCarthy–Frazer licence about 1800–15",
   "the source for her death on 20 March 1851"],
+ "I262553185316": [  # Jane Gamble
+  "her 1884 death register page (Waterford district, irishgenealogy.ie cide-6298106), for the informant and the cause",
+  RCB + ": the Kilmeaden Church of Ireland register, for her baptism in 1845 and her father's in 1812"],
  "I262557103200": [  # Richard Gamble
-  WILLS + ", 1907", GV + ", Cullinagh, Kilmeaden"],
+  "the calendar page itself for his 1907 probate at willcalendars.nationalarchives.ie (Ancestry's index gives only the date, the place and 'primary beneficiary Richard Gamble'; the page would give the value of the effects and how the executor is described)",
+  GV + ", Cullinagh, Kilmeaden, where the 1850 occupier was a Mrs Margaret Gamble and not Richard himself",
+  "the Registry of Deeds name index (irishdeedsindex.net) for Gambles in the barony of Middlethird, and for the 1695 Otterington lease of Cullinagh, which is the one way to test the pedigree in his 1889 bible entry"],
  "I262557103201": [  # Catherine Gamble (Acheson)
+  "her 1896 death register page (Waterford district, irishgenealogy.ie cide-4110857), to see who reported the death",
   WILLS + ", 1896", "her marriage to Richard Gamble in " + ML + " (Waterford and Lismore) or the Kilrossanty/Kilmeaden church registers"],
  "I262553183735": [  # Henry Patrick McCarthy c.1740
   "the Registry of Deeds name index (irishdeedsindex.net) for McCarthys in Kilfinane and the barony of Coshlea, 1740–1800; the dates in the tree are estimates"],
  "I262558570915": [  # Robert Acheson
-  "his civil death entry (May 1864) on irishgenealogy.ie", GV + ", Briska, Kilrossanty (Waterford, 1848–51)", WILLS + ", 1864–65"],
+  "his 1864 death register page (Kilmacthomas district, irishgenealogy.ie cide-8534824; the index entry was found on 15 Dec 2026 and gives his age as 75)",
+  GV + ", Briska, Kilrossanty (Waterford, 1848–51)", WILLS + ", 1864–65",
+  "a record for any of his sons, who are the gap in this family: no Acheson marriage at all is indexed in the Kilmacthomas district between 1845 and 1885"],
  "I262558570917": [  # Sarah Gaines
-  "her civil death entry (May 1871) on irishgenealogy.ie",
-  ML + ", Waterford and Lismore, for an Acheson–Gaines licence about 1815–20"],
+  "her 1871 death register page (Kilmacthomas district, irishgenealogy.ie cide-7226839; the index entry was found on 15 Dec 2026 and gives her age as 76)",
+  ML + ", Cashel and Emly as well as Waterford and Lismore, for an Acheson–Gaines licence about 1814–15; this is the record that would prove her maiden name and her own father"],
  "I262558740398": [  # George Gamble
   "the indexes of Waterford and Lismore diocesan wills (FamilySearch collection 3498611, Phillimore indexes) for a Gamble will about 1813–14",
   ML + ", for a Gamble–Power licence about 1810"],
@@ -69,7 +77,8 @@ REVISIT = {
   "the source of her death date (15 May 1819)",
   "the Registry of Deeds index for Elliots in Slievardagh and Mullinahone"],
  "I262558571991": [  # John Acheson
-  TAB + ", Shanrahan parish, Co. Tipperary (he died in 1827, so he may be listed)"],
+  TAB + ", Shanrahan parish, Co. Tipperary (he died in 1827, so he may be listed); the site was still unreachable on 15 Dec 2026",
+  "anything at all that names Robert Acheson of Briska as his son: DNA was checked on 15 Dec 2026 and cannot help, because every match runs down through Robert himself"],
  "I262558571998": [  # Mary Rainsberry
   ML + " (Cashel or Lismore) for an Acheson–Rainsberry licence about 1775–85"],
  "I262557481467": [  # Ellenor Neill

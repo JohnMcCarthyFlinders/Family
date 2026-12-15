@@ -28,8 +28,8 @@
    }
   ],
   "checks": [
-   "To revisit: his civil marriage to Norah Fitzgerald (Kilmallock district, about 1890s) on irishgenealogy.ie, for both fathers and the witnesses; Griffith's Valuation (askaboutireland.ie) and the Valuation Office revision ('cancelled') books, which track a holding year by year and often give the year of death by a change of occupier, for the Kilfinane house or holding; his civil death entry on irishgenealogy.ie, and the National Archives will calendars (from 1858; also on FamilySearch).",
-   "Two other McCarthy households lived at Mortlestown in 1911 (house 7: Daniel McCarthy, 55, and family; house 8: the brothers Jeremiah, 41, and John McCarthy, 42, 'of The Boreen'). No link to this family is known: see the society's pages for houses 7 and 8."
+   "Two other McCarthy households lived at Mortlestown in 1911 (house 7: Daniel McCarthy, 55, and family; house 8: the brothers Jeremiah, 41, and John McCarthy, 42, 'of The Boreen'). No link to this family is known: see the society's pages for houses 7 and 8.",
+   "To revisit: his civil marriage to Norah Fitzgerald (Kilmallock district, about 1890s) on irishgenealogy.ie, for both fathers and the witnesses; Griffith's Valuation (askaboutireland.ie) and the Valuation Office revision ('cancelled') books, which track a holding year by year and often give the year of death by a change of occupier, for the Kilfinane house or holding; his civil death entry on irishgenealogy.ie, and the National Archives will calendars (from 1858; also on FamilySearch)."
   ],
   "searched": [
    {
@@ -71,7 +71,7 @@
   "records": [
    {
     "label": "Civil birth: Robert Gerald McCarthy, 13 Feb 1909, Kilfinane; father Thomas McCarthy, merchant; mother Nora formerly Fitzgerald (irishgenealogy.ie)",
-    "url": "https://www.irishgenealogy.ie/view?record_id=cibi-923243"
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cibi-923243"
    },
    {
     "label": "1911 census return, Mortlestown (Form A, p.1)",
@@ -79,11 +79,11 @@
    },
    {
     "label": "Civil marriage: Catherine Kickham and Robert McCarthy, 2 Sep 1941, Clogheen district (irishgenealogy.ie index)",
-    "url": "https://www.irishgenealogy.ie/view?record_id=cima-1377760"
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-1377760"
    },
    {
     "label": "Death: Robert Gerard McCarthy, 1 May 1967, 66 Main Street, Cashel, aged 58, bank manager (irishgenealogy.ie)",
-    "url": "https://www.irishgenealogy.ie/view?record_id=cide-554148"
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-554148"
    },
    {
     "label": "Kilfinane Coshlea Historical Society, 1911 Census Project: McCarthy occupants, Mortlestown house no. 2 (photos, notices, biography)",
@@ -91,7 +91,8 @@
    }
   ],
   "checks": [
-   "Death notices in the Limerick Leader, Nationalist (Clonmel) or Irish Independent, May 1967 (Irish Newspaper Archives; NLI reading room free access); his bank's staff records (he was a clerk in Cork in 1941 and a manager in Cashel by 1967)."
+   "Death notices in the Limerick Leader, Nationalist (Clonmel) or Irish Independent, May 1967 (Irish Newspaper Archives; NLI reading room free access); his bank's staff records (he was a clerk in Cork in 1941 and a manager in Cashel by 1967).",
+   "To revisit: his civil marriage entry on irishgenealogy.ie (marriages are online to about 1950), which would give both fathers' names and occupations; death notices in the Limerick Leader or the Irish Independent (Irish Newspaper Archives, NLI reading room free access)."
   ],
   "searched": []
  },
@@ -391,14 +392,15 @@
   "records": [
    {
     "label": "Civil birth: Catherine Kickham, 11 Jul 1911, Youghal district; mother's birth surname Ahern (irishgenealogy.ie index)",
-    "url": "https://www.irishgenealogy.ie/view?record_id=cibi-1108527"
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cibi-1108527"
    },
    {
     "label": "Civil marriage: Catherine Kickham and Robert McCarthy, 2 Sep 1941, Clogheen district (irishgenealogy.ie index)",
-    "url": "https://www.irishgenealogy.ie/view?record_id=cima-1377760"
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cima-1377760"
    }
   ],
   "checks": [
+   "Her birth and death details rest on a family-tree source. A civil birth registration from Youghal in 1911 would confirm them.",
    "A family note calls her 'Catherine McCarthy née Kickham from Kilfinnan, Limerick'. Kilfinane was her husband's home town; her own family were in Youghal and Enniscorthy."
   ]
  },
@@ -481,10 +483,28 @@
   ]
  },
  "I262553185316": {
-  "bio": "Jane Gamble was born at Cullenagh (Cullinagh), Kilmeaden, Co. Waterford, on 13 January 1845, a daughter of Richard Gamble and Catherine Acheson. She married Moses Kennington of Fiddown, Co. Kilkenny, on 1 October 1862 and bore at least seven children before her death at Cullenagh on 19 February 1884, aged 39.",
+  "bio": "Jane Gamble was born at Cullinagh (Cullenagh), Kilmeaden, Co. Waterford, on 19 May 1845, the seventh of the twelve children of Richard Gamble and Catherine Acheson. She married Moses Kennington of Fiddown, Co. Kilkenny, on 1 October 1862 and bore at least seven children before her death at Cullenagh on 19 February 1884, aged 38.",
   "records": [],
   "checks": [
-   "To revisit: the Kilmeaden Church of Ireland registers (Representative Church Body Library, Dublin; check the RCB list of surviving registers first) for her baptism (1845) and burial (1884); a headstone at Kilmeaden."
+   "Her birth date was corrected on 15 December 2026. The tree had 13 January 1845; her father's own list of his children, written in the family bible in 1889, gives 19 May 1845, and her civil death entry of 1884 gives her age as 38, which fits May and not January.",
+   "Her death register has not been read. Waterford district, 1884, Jane Kennington, aged 38: irishgenealogy.ie record cide-6298106, register page files/civil/deaths_returns/deaths_1884/06333/4816265.pdf. It should name the informant and the cause.",
+   "To revisit: her 1884 death register page (Waterford district, irishgenealogy.ie cide-6298106), for the informant and the cause; Church of Ireland registers (Representative Church Body Library, Dublin; check the RCB list of surviving registers first): the Kilmeaden Church of Ireland register, for her baptism in 1845 and her father's in 1812."
+  ],
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "irishgenealogy.ie, civil deaths",
+    "what": "Jane Kennington, 1880-1890",
+    "found": "Jane Kennington, 1884, Waterford district, aged 38 (cide-6298106). The age fits the bible's 19 May 1845 and rules out the 13 January 1845 the tree carried.",
+    "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Jane&lastname=Kennington&yearStart=1880&yearEnd=1890&event-death=on&location=Waterford"
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "irishgenealogy.ie, civil deaths",
+    "what": "Kennington deaths in the Waterford and Carrick-on-Suir districts, 1881-1890, for her children",
+    "found": "Richard 1881 (12, which matches the Graigavine burial already in the tree), Mary 1881 (2), Catherine 1883 (16), Moses 1886 (23), Rosanna 1888 (24), Richard 1889 (22). Probably all children of Moses and Jane; none of the register pages has been read, so none has been added."
+   }
   ]
  },
  "I262557081310": {
@@ -537,7 +557,7 @@
   ]
  },
  "I262557103200": {
-  "bio": "Richard Gamble was born at Cullinagh House, Kilmeaden, Co. Waterford, on 17 June 1812, and married Catherine Acheson at Comeragh in January 1834. They farmed at Cullenagh for more than sixty years, raising children including Anne (1835), Sarah (1836), Jane (1845), John (1853) and Richard (about 1861).\n\nIn the 1901 census he was 88, a widower, described as \"farmer and householder\", living with his unmarried son Richard. Other Gamble households, headed by William and George, lived on either side. Unusually for a Church of Ireland farmer, he gave his language as Irish and English. He died at Cullenagh on 31 March 1907, aged 94.",
+  "bio": "Richard Gamble was born at Cullinagh House, Kilmeaden, Co. Waterford, on 17 June 1812, and married Catherine Acheson at Comeragh in January 1834. They farmed at Cullenagh for more than sixty years, raising children including Anne (1835), Sarah (1836), Jane (1845), John (1853) and Richard (about 1861).\n\nIn the 1901 census he was 88, a widower, described as \"farmer and householder\", living with his unmarried son Richard. Other Gamble households, headed by William and George, lived on either side. Unusually for a Church of Ireland farmer, he gave his language as Irish and English. He died at Cullenagh on 31 March 1907, aged 94.\n\n**His own account of the family.** In May and November 1889, and again after his wife died in 1896, Richard Gamble wrote in the family bible at Cullinagh Cottage. The bible itself has not been found, but the entries were transcribed in 1936 and the transcription was shared on Ancestry in 2019. It is the best record the family has, and almost everything now known about the Gambles above him comes from it.\n\nHe names his parents (George Gamble and Anne Power), his baptism at Kilmeaden church on 17 June 1812 by the Rev. Henry Archdale, his marriage on 28 January 1834 to \"Catherine, second daughter of Robert Acheson of Comragh\", and all twelve of their children with their birth dates. He also sets out the land: his eldest son George had the forty plantation acres he had given him, he had bought five and a half acres for himself and Catherine, and later \"Dillon field\" of an acre and a quarter for seventy pounds, \"both places for ever rent free\". His son Robert, he wrote, \"was a large merchant tailor in Dublin and doing a flourishing business when he died of heart disease\", and was buried at Mount Jerome.\n\nLast, he gives the male line: he was the only son of George, who was the eldest son of Richard, the eldest son of Richard, the only son of Thomas, the eldest son of Richard, the eldest son of Thomas of Cullinagh, \"having got a lease of Cullinagh from John Otterington, dated 1695, and that forever\". Thomas left the townland between his sons Richard and William, and from William came the Thomas and Stephen of Richard's own day.",
   "records": [
    {
     "label": "1901 census return, Cullenagh (Form A)",
@@ -545,14 +565,60 @@
    }
   ],
   "checks": [
-   "To revisit: the National Archives will calendars (from 1858; also on FamilySearch), 1907; Griffith's Valuation (askaboutireland.ie) and the Valuation Office revision ('cancelled') books, which track a holding year by year and often give the year of death by a change of occupier, Cullinagh, Kilmeaden."
+   "The 1695 lease checks out independently. The Landed Estates database (NUI Galway, estate 3429) records that 'the 1695 original lease was between John Otterington and Thomas Gamble', and that a Stephen Gamble offered his interest for sale in the Encumbered Estates Court in 1855 and in the Landed Estates Court in 1864, which matches the second branch the bible describes. The statement is also internally consistent: the 'great great grandfather Thomas' who divided the land is exactly the Thomas four steps up the pedigree.",
+   "The five generations above George were added as tentative. They rest on one family statement, written in 1889 and copied in 1936, with no register, deed or will yet joining any of them to the next. The Registry of Deeds name index (irishdeedsindex.net) for Gambles in the barony of Middlethird, and the 1695 lease itself, are the way to test it.",
+   "His 1907 will-calendar entry is indexed but not read. Ancestry's index of the National Archives calendars gives only: Richard Gamble, died 31 Mar 1907, Waterford, primary beneficiary Richard Gamble. The calendar page, with the value of the effects and the executor's description, needs willcalendars.nationalarchives.ie, which is not reachable at present.",
+   "Griffith's Valuation for Cullenagh, Kilmeaden (printed 1850) lists the occupier as Mrs Margaret Gamble, holding from the Doneraile estate at a valuation of £11 15s (landedestates.ie property 4298). Richard was 38 and married in 1850, so either he was not yet the tenant of record or Margaret held a different part of the townland. Worth settling from the Valuation Office cancelled books.",
+   "The 1936 transcription also copies four Wilson baptisms from the Kilmeaden church register (1683-1695) and the 1705 Waterford tomb inscription of Captain Henry Nicoll of Penrose, Cornwall. Neither has any known connection to the Gambles; they were probably copied because they stood on the same bible page.",
+   "To revisit: the calendar page itself for his 1907 probate at willcalendars.nationalarchives.ie (Ancestry's index gives only the date, the place and 'primary beneficiary Richard Gamble'; the page would give the value of the effects and how the executor is described); Griffith's Valuation (askaboutireland.ie) and the Valuation Office revision ('cancelled') books, which track a holding year by year and often give the year of death by a change of occupier, Cullinagh, Kilmeaden, where the 1850 occupier was a Mrs Margaret Gamble and not Richard himself; the Registry of Deeds name index (irishdeedsindex.net) for Gambles in the barony of Middlethird, and for the 1695 Otterington lease of Cullinagh, which is the one way to test the pedigree in his 1889 bible entry."
+  ],
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "Ancestry gallery of Richard Gamble (I262557103200)",
+    "what": "every item in his Ancestry gallery, to see what had not been read",
+    "found": "Two pages headed 'Transcribed From Cullinagh Cottage Bible in 1936 Plus Notes', shared by another member in 2019 and never worked through: his own statements of 1889 and 1896. Also a September 1979 colour photograph of his and Catherine's tomb at Kilmeaden, with the inscription hidden by lichen."
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "Ancestry, his source list",
+    "what": "the Calendar of Wills and Administrations entry attached to him",
+    "found": "Indexed only: Richard Gamble, died 31 Mar 1907, Waterford, primary beneficiary Richard Gamble. The citation points at willcalendars.nationalarchives.ie, which is not reachable; the calendar page itself has not been read."
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "irishgenealogy.ie, civil deaths",
+    "what": "Richard Gamble, Waterford district, 1900-1910",
+    "found": "Richard Gamble, 1907, aged 95 (cide-4905075). The tree says 94; the register page (files/civil/deaths_returns/deaths_1907/05528/4549699.pdf) would settle it.",
+    "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Richard&lastname=Gamble&yearStart=1900&yearEnd=1910&event-death=on&location=Waterford"
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "irishgenealogy.ie, civil deaths",
+    "what": "all Gamble deaths around Cullinagh, 1900-1950, to place the other Gamble households",
+    "found": "William 1932 (82), Anne 1911 (58), Mary 1942 (63), Francis 1946 (70), George 1946 (59), Richard 1947 (70), besides his own children. The neighbouring William and George of the 1901 census belong to the other branches of the townland and have not been tied in."
+   }
   ]
  },
  "I262557103201": {
-  "bio": "Catherine Acheson was born at Comeragh, Co. Waterford, on 19 September 1817, the daughter of Robert Acheson and Sarah Gaines. She married Richard Gamble in January 1834, aged 16, and spent her married life at Cullenagh, Kilmeaden. She died at Kilmeaden on 3 June 1896.",
+  "bio": "Catherine Acheson was born at Comeragh, Co. Waterford, on 19 September 1817, the second daughter of Robert Acheson and Sarah Gaines. She married Richard Gamble on 28 January 1834, aged 16, and spent her married life at Cullenagh, Kilmeaden, where she bore twelve children over twenty-six years, the last a pair of twins when she was forty-two. She died at Cullinagh on 3 June 1896, aged 78.\n\nHer husband wrote in the family bible: \"My dearly beloved wife Catherine, daughter of Robert Acheson of Comragh died on June 3, 1896, at 11 A.M., aged seventy-eight years. We were married sixty-two and a half years and lived a very happy life. Reared a large and respectable family. She was as good and charitable a woman as ever lived. She left me broken-hearted. She is buried in our tomb in Kilmeaden graveyard where when I die I hope to be with her.\"",
   "records": [],
   "checks": [
-   "To revisit: the National Archives will calendars (from 1858; also on FamilySearch), 1896; her marriage to Richard Gamble in the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866) (Waterford and Lismore) or the Kilrossanty/Kilmeaden church registers."
+   "Both her birth date and her age at death come from her husband's bible entries, and her civil death entry of 1896 agrees on the age (Waterford district, aged 78: irishgenealogy.ie cide-4110857, register page files/civil/deaths_returns/deaths_1896/05897/4673041.pdf, not yet read).",
+   "Her parents are now probable rather than tentative: the bible names her father twice, and AncestryDNA matches descend from five of Robert Acheson's other children as well as from her. Sarah Gaines is probable by inference only, as Robert's wife throughout the marriage; no record names Catherine's mother.",
+   "The tomb of Richard and Catherine Gamble at Kilmeaden church is photographed in the Ancestry gallery (a colour photograph of September 1979), but the inscription is covered in lichen and unreadable, and a living person stands in the picture, so it cannot go on the site. A fresh photograph of that tomb would be worth having.",
+   "To revisit: her 1896 death register page (Waterford district, irishgenealogy.ie cide-4110857), to see who reported the death; the National Archives will calendars (from 1858; also on FamilySearch), 1896; her marriage to Richard Gamble in the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866) (Waterford and Lismore) or the Kilrossanty/Kilmeaden church registers."
+  ],
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "irishgenealogy.ie, civil deaths",
+    "what": "Catherine Gamble, Waterford district, 1890-1900",
+    "found": "Catherine Gamble, 1896, aged 78 (cide-4110857), which matches the bible exactly. Register page files/civil/deaths_returns/deaths_1896/05897/4673041.pdf, not yet read.",
+    "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Catherine&lastname=Gamble&yearStart=1890&yearEnd=1900&event-death=on&location=Waterford"
+   }
   ]
  },
  "I262552053402": {
@@ -678,7 +744,7 @@
   "records": [
    {
     "label": "Civil birth: Richard (Percy) Kennington, 1 May 1912, Carrick-on-Suir district; mother's birth surname Kennington (irishgenealogy.ie index)",
-    "url": "https://www.irishgenealogy.ie/view?record_id=cibi-962718"
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cibi-962718"
    }
   ],
   "checks": [
@@ -2446,8 +2512,8 @@
    "His death in 1833 is from other researchers' trees, not a record; the tithe book shows only that he was alive in 1830.",
    "Conflict found 14 Dec 2026: John Daniel of Raheen died in 1864 aged 82 (born about 1782). If Henry was born about 1775 (other researchers' trees, no source), he cannot be John's father. Look for Henry's real age: his burial or headstone (Fiddown or Kilmoganny), or a Registry of Deeds lease naming him with his sons.",
    "The Alice Deacon warning on this page is borne out. ThruLines, on 15 December 2026, offers ALICE DANIEL (Deacon), 1778-1873, as the mother of John Daniel of Raheen, which the dates rule out, and both the name and the generation point to a tree confusing her with Eliza Deacon, who married the younger Henry in 1832. No DNA stands behind Alice herself.",
-   "A third man for this generation: the same ThruLines page puts a Patrick Daniel, 1810-1894, beside Henry junior, with three matches of 9 to 26 centimorgans descending through two of Patrick's children. If Henry senior is right as the father of the 1810 cohort, Patrick is probably another of his sons, which would make three brothers at Raheenarran and Blackbog rather than two. Patrick's death in 1894 and his children's marriages in the civil registers would place him.",
-   "ThruLines also offers James Daniel, 1750-1805, as this Henry's father. That is the same unsourced claim this page already records from other researchers' trees, and nothing new stands behind it: no other child, and no DNA path except straight down John's own line. Leave it as a tree claim."
+   "ThruLines also offers James Daniel, 1750-1805, as this Henry's father. That is the same unsourced claim this page already records from other researchers' trees, and nothing new stands behind it: no other child, and no DNA path except straight down John's own line. Leave it as a tree claim.",
+   "A third man for this generation: the same ThruLines page puts a Patrick Daniel, 1810-1894, beside Henry junior, with three matches of 9 to 26 centimorgans descending through two of Patrick's children. If Henry senior is right as the father of the 1810 cohort, Patrick is probably another of his sons, which would make three brothers at Raheenarran and Blackbog rather than two. Patrick's death in 1894 and his children's marriages in the civil registers would place him."
   ],
   "refs": [
    {
@@ -2706,12 +2772,11 @@
    "Kate's own baptism (about 1846) has not been found in the Killeagh index; it may be unindexed or under another spelling.",
    "Find a Grave's memorials for him and Kate were added together, with no photograph. A headstone photograph would show who else is named on the stone.",
    "When Mary McCarthy died (after 1889, before 1901) is not yet found.",
-   "Lead from another member's Ancestry tree (no source shown): born 30 Sep 1810 at Ferry, Aghada, Co. Cork, son of Philip O'Neill and Catherine Henebry. Ancestry also offers these two as 'potential parents' from shared DNA origins. Unverified: look for the baptism in the Aghada (Cloyne) Catholic registers on registers.nli.ie, about 1809-1811. The naming fits (his son was Philip). Note also an Edmund Neill at Ightermurragh (Imokilly, near Ballymacoda) in the 1847 Valuation Office books (FamilySearch QVML-35T2).",
    "Lead from another member's Ancestry tree (no source shown): born 30 Sep 1810 at Ferry, Aghada, Co. Cork, son of Philip O'Neill and Catherine Henebry. Ancestry also offers these two as 'potential parents' from shared DNA origins. Unverified: look for the baptism in the Aghada (Cloyne) Catholic registers on registers.nli.ie, about 1809-1811. The naming fits (his son was Philip). AncestryDNA ThruLines (checked 14 Dec 2026) lists Philip O'Neill and Catherine Henebry O'Neill as John's potential 4x great-grandparents, i.e. DNA matches descend from people others have placed as their children; ThruLines rests on members' trees, so it supports but does not prove the link. Note also an Edmund Neill at Ightermurragh (Imokilly, near Ballymacoda) in the 1847 Valuation Office books (FamilySearch QVML-35T2).",
    "ThruLines, looked at again on 15 December 2026, still offers Philip O'Neill and Catherine Henebry as his parents, and this time there is some DNA behind it: five of John's matches, sharing 10 to 18 centimorgans, descend through two women whom other members' trees make Edmund's sisters, Honora O'Neill (married a Terry) and Mary O'Neill (married an O'Connell). Two separate sibling lines is better than one, but segments that small at fifth-cousin range prove nothing on their own, and every step of each path comes from a member's tree. The parents stay a lead.",
    "The birth claimed in that tree, 30 September 1810 at Ferry, Aghada, cannot be checked against the parish register, because none survives for the date: the National Library's Aghada (Cloyne) baptisms begin on 1 January 1815, and Killeagh, where Edmund later farmed and had his own children baptised, begins on 29 March 1829. So the 1810 date rests on something other than a Catholic register. Treat it as unsourced.",
-   "Worth doing: read the Killeagh marriage register image by image (National Library microfilm 04992/04, 11 November 1822 to 1 March 1881, 62 images) for Edmund's marriage to Mary McCarthy, about 1835 to 1845. Ancestry's index does not have it. The witnesses could name a brother or a brother-in-law and so test the Honora and Mary connection.",
-   "A caution on that tree, found 15 December 2026: at the generation above, it offers Catherine Henebry's father as a man called 'Linking Jniberry', with no dates, no other children and no DNA path of any kind. That is somebody's working placeholder left in a public tree, and 'Jniberry' looks like a mangling of Henebry itself. It does not disprove the O'Neill suggestion, which rests on the matches and not on this tree's tidiness, but it is a reason to lean on the Killeagh register rather than on the tree."
+   "A caution on that tree, found 15 December 2026: at the generation above, it offers Catherine Henebry's father as a man called 'Linking Jniberry', with no dates, no other children and no DNA path of any kind. That is somebody's working placeholder left in a public tree, and 'Jniberry' looks like a mangling of Henebry itself. It does not disprove the O'Neill suggestion, which rests on the matches and not on this tree's tidiness, but it is a reason to lean on the Killeagh register rather than on the tree.",
+   "Worth doing: read the Killeagh marriage register image by image (National Library microfilm 04992/04, 11 November 1822 to 1 March 1881, 62 images) for Edmund's marriage to Mary McCarthy, about 1835 to 1845. Ancestry's index does not have it. The witnesses could name a brother or a brother-in-law and so test the Honora and Mary connection."
   ],
   "refs": [],
   "searched": [
@@ -3397,124 +3462,6 @@
   ],
   "refs": []
  },
- "I262552052814": {
-  "bio": "Margaret Kennington, the only daughter of Percy Kennington and Olivia Carr, was born on 2 January 1940 and registered at Thomastown, Co. Kilkenny. She grew up at Blackbog, near Kilmoganny, with her brothers, and went to school at the Flood Memorial School and at Stoneyford. She married in Piltown Church, and had four children, Sonja, Thomas, John and Sarah. Margaret taught English and Irish at primary and secondary schools over a long career. She passed on December 25th 2023.",
-  "records": [],
-  "checks": [
-   "Photographs: the Kennington family album (Facebook, 2022) has her at the Flood Memorial School (possibly 1948), at Stoneyford School with her brothers, a 1960s studio portrait, a graduation photo (about 1958 by the album, though the clothes look 1960s; only a MyHeritage-enhanced copy survives) and several 1960s snapshots, including one with Tilley Quigley, wife of Albert Carr. Where and what she studied, and the year, are still to be recorded."
-  ]
- },
- "I262552053461": {
-  "bio": "James (\"Jimmy\") Kennington, the eldest child of Percy Kennington and Olivia Carr, was born in 1938 and registered at Thomastown, Co. Kilkenny. He grew up at Blackbog, near Kilmoganny, and went to Stoneyford School with his brothers and his sister Margaret. He worked for the Ulster Bank and later lived at Dunmore Upper, near Kilkenny, where he died on 1 August 2009. After a funeral service at St Paul's Church, Piltown, he was buried in the churchyard there.",
-  "records": [],
-  "checks": [
-   "The Kennington family album (Facebook, 2022) calls him Jimmy and has him at Stoneyford School with his brothers and sister, in a 1945 snapshot with Bobby and Al, and in a 1960s portrait. His wife and children are not yet in the tree; his 2009 death notice names no relatives."
-  ]
- },
- "I262552053539": {
-  "bio": "",
-  "records": [],
-  "checks": [
-   "A William Kennington is shown milking in the yard in the Kennington family album, but the album does not say which William."
-  ]
- },
- "I262552510714": {
-  "bio": "",
-  "records": [],
-  "checks": [
-   "To revisit: the Tithe Applotment Books (1823–37, National Archives of Ireland, titheapplotmentbooks.nationalarchives.ie), Kilfinane parish; Griffith's Valuation (askaboutireland.ie) and the Valuation Office revision ('cancelled') books, which track a holding year by year and often give the year of death by a change of occupier, Kilfinane, about 1852: was he still the occupier?; the source of the '1821' residence: almost none of the 1821 census survives for Limerick, so check where the tree got it."
-  ]
- },
- "I262552667961": {
-  "bio": "",
-  "records": [],
-  "checks": [
-   "To revisit: Frazer is unusual in Kilfinane and may point to a Protestant family: check the Kilfinane Church of Ireland registers (Representative Church Body Library, Dublin; check the RCB list of surviving registers first); the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866), Limerick diocese, for a McCarthy–Frazer licence about 1800–15; the source for her death on 20 March 1851.",
-   "ThruLines offers Michael O'Brien (1775-1830) and Johanna 'Mammy Jug' Purcell (1777-1841) as her parents. Rejected on 15 December 2026 on the dates alone: they are only eleven and nine years older than Mary, and a daughter of theirs would not be surnamed Frazer. The DNA drawn on that path (three matches, 8 to 24 cM, every step a half-relationship) belongs to some other connection, if it means anything at all."
-  ],
-  "refs": [],
-  "searched": [
-   {
-    "date": "15 Dec 2026",
-    "where": "AncestryDNA ThruLines",
-    "what": "the parents suggested for Mary Frazer",
-    "found": "Michael O'Brien and Johanna Purcell, both born after 1774 and so far too young; rejected. No match names recorded."
-   }
-  ]
- },
- "I262553183735": {
-  "bio": "",
-  "records": [],
-  "checks": [
-   "To revisit: the Registry of Deeds name index (irishdeedsindex.net) for McCarthys in Kilfinane and the barony of Coshlea, 1740–1800; the dates in the tree are estimates."
-  ]
- },
- "I262558570915": {
-  "bio": "",
-  "records": [],
-  "checks": [
-   "To revisit: his civil death entry (May 1864) on irishgenealogy.ie; Griffith's Valuation (askaboutireland.ie) and the Valuation Office revision ('cancelled') books, which track a holding year by year and often give the year of death by a change of occupier, Briska, Kilrossanty (Waterford, 1848–51); the National Archives will calendars (from 1858; also on FamilySearch), 1864–65."
-  ]
- },
- "I262558570917": {
-  "bio": "",
-  "records": [],
-  "checks": [
-   "To revisit: her civil death entry (May 1871) on irishgenealogy.ie; the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866), Waterford and Lismore, for an Acheson–Gaines licence about 1815–20."
-  ]
- },
- "I262558740398": {
-  "bio": "",
-  "records": [],
-  "checks": [
-   "To revisit: the indexes of Waterford and Lismore diocesan wills (FamilySearch collection 3498611, Phillimore indexes) for a Gamble will about 1813–14; the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866), for a Gamble–Power licence about 1810.",
-   "ThruLines, on 15 December 2026, offers Richard (or Robert) Gamble, 1744-1797, and Jane Cronyn, 1765-1818, as his parents, and gives him a brother, Dr T C Gamble, 1788-1872. One of John's matches, sharing 13 centimorgans, descends that way, through the doctor's son Thomas W Gamble (1822-1868) and grandson John F Gamble (1864-1939). Thirteen centimorgans at that distance is slight, but the path runs through another child and not through George himself, which is more than almost any other suggestion in this set manages, and it is the only parent lead George has. A doctor is also the kind of man who leaves records: finding Dr T C Gamble, and whether he was a brother of the George who died in 1813 aged twenty-six, would test the whole thing."
-  ],
-  "refs": [],
-  "searched": [
-   {
-    "date": "15 Dec 2026",
-    "where": "AncestryDNA ThruLines",
-    "what": "parents suggested for George Gamble, and whether any DNA supports them",
-    "found": "Richard (Robert) Gamble and Jane Cronyn, with one match of 13 cM descending through a putative brother, Dr T C Gamble (1788-1872). No match names recorded."
-   }
-  ]
- },
- "I262558740401": {
-  "bio": "",
-  "records": [],
-  "checks": [
-   "To revisit: her civil death entry (Dublin South, 1868) on irishgenealogy.ie, which may give her age and address."
-  ]
- },
- "I262557482005": {
-  "bio": "",
-  "records": [],
-  "checks": [
-   "To revisit: the source of her death date (15 May 1819); the Registry of Deeds index for Elliots in Slievardagh and Mullinahone."
-  ]
- },
- "I262558571991": {
-  "bio": "",
-  "records": [],
-  "checks": [
-   "To revisit: the Tithe Applotment Books (1823–37, National Archives of Ireland, titheapplotmentbooks.nationalarchives.ie), Shanrahan parish, Co. Tipperary (he died in 1827, so he may be listed)."
-  ]
- },
- "I262558571998": {
-  "bio": "",
-  "records": [],
-  "checks": [
-   "To revisit: the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866) (Cashel or Lismore) for an Acheson–Rainsberry licence about 1775–85."
-  ]
- },
- "IKENHANNAH1901": {
-  "bio": "",
-  "records": [],
-  "checks": [
-   "Jim Kennington's notes list a baptism on 17 Feb 1923 (born 1 Feb) for a child of Hannah Kennington of Ballygowan, probably this Hannah. Not added; check with the family."
-  ]
- },
  "IMCCMARYTERESA1861": {
   "bio": "Mary Teresa McCarthy was born at Kilfinane, Co. Limerick, about 1861, a daughter of John McCarthy, merchant, and his wife Kate (Catherine Dillon), and an elder sister of Thomas Patrick McCarthy.\n\nOn 12 January 1887, aged 24, she married William Coman, a 25-year-old merchant from Tipperary and son of Patrick Coman, merchant, in the Catholic chapel at Kilfinane. Her husband's father and a Mary McCarthy were the witnesses.\n\nShe and William lived on Main Street, Tipperary, where he was a hardware merchant. She had suffered from Bright's disease (kidney disease) for three years when she died there on 1 October 1892, aged 31, after ten hours in a uraemic coma; William was with her. Her mother remembered her on the family headstone at Kilfinane as \"her daughter Mary S. Coman\", with the date 21 October and age 32.",
   "records": [
@@ -3657,13 +3604,13 @@
    }
   ],
   "checks": [
-   "His death record (Youghal, after 1911) would give one more age; his burial place might link him to Killeagh (Aherns are buried at Killeagh and Clonpriest).",
-   "The other Killeagh couple with a son Michael, Michael Ahern and Mary Long (Michael bapt. 29 Sep 1833), fits his census ages less well (he would have been 67 in 1901 and 77 in 1911, not 63 and 74).",
-   "His age varies in the records (shipwright of full age in 1868; 63 in 1901; 74 in 1911, so born about 1837).",
+   "Daniel Ahern, carpenter, 13 Strand Street (69 in 1901, born about 1832): a possible brother. His marriage or death record, or his household's 1911 return, might name a shared parent or place.",
+   "'Michael Ahern and Son', boat builders, Strand Street (Slater 1881, 1895), and 'Michael Ahern sr' (1871): check whether our Michael had a son (civil births 1880 no. 8809673; 1881 'Aher' no. 10721430; death 1885 aged 7), or whether the firm was his father and himself.",
    "What would decide it: Michael's own baptism with a named sponsor or townland; a link between the Youghal shipwright and Andrew Ahern of Monatrea (for example, Andrew or his children as sponsors or witnesses, or Michael working as a boat builder at Ferrypoint); a burial or headstone for Michael (1914) or for the boat builder (1867) naming family; or a Flynn or Long connection in Killeagh.",
    "Mary Ahern, who reported the boat builder's death in 1867, could be a daughter or daughter-in-law: look for her in Kinsalebeg or Youghal.",
-   "Daniel Ahern, carpenter, 13 Strand Street (69 in 1901, born about 1832): a possible brother. His marriage or death record, or his household's 1911 return, might name a shared parent or place.",
-   "'Michael Ahern and Son', boat builders, Strand Street (Slater 1881, 1895), and 'Michael Ahern sr' (1871): check whether our Michael had a son (civil births 1880 no. 8809673; 1881 'Aher' no. 10721430; death 1885 aged 7), or whether the firm was his father and himself."
+   "His death record (Youghal, after 1911) would give one more age; his burial place might link him to Killeagh (Aherns are buried at Killeagh and Clonpriest).",
+   "The other Killeagh couple with a son Michael, Michael Ahern and Mary Long (Michael bapt. 29 Sep 1833), fits his census ages less well (he would have been 67 in 1901 and 77 in 1911, not 63 and 74).",
+   "His age varies in the records (shipwright of full age in 1868; 63 in 1901; 74 in 1911, so born about 1837)."
   ],
   "refs": [],
   "searched": [
@@ -3698,10 +3645,63 @@
     "found": "Nothing near Youghal or Killeagh (only Cork city, Limerick and elsewhere)"
    },
    {
+    "date": "14 Dec 2026",
+    "where": "FamilySearch, Ireland Census Search Forms 1841 and 1851 (signed in)",
+    "what": "Michael Ahern and variants",
+    "found": "Four forms, none ours: Michael Ahearn (Temple Etney, Tipperary), Michael Aherne (attached in FamilySearch tree to a Michael Ahern 1834-1881), Michael Hearns and a Hearns of Kilmoremoy, Mayo. No pension age claim by our Michael",
+    "url": "https://www.familysearch.org/en/search/record/results?q.givenName=Michael&q.surname=Ahern&f.collectionId=2346275"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "Civil birth register images, Youghal (downloaded by John McCarthy)",
+    "what": "Michael Ahern 1880 (8809673) and Michael Aher 1881 (10721430)",
+    "found": "Neither is our Michael's son: 1880 is son of William Ahern, sailor, and Bridget Griffin, Windmill Lane; 1881 (Michael Patrick) is son of Thomas Aher, sailor, and Alice Dunne, Quay. So the 'Son' of 'Michael Ahern and Son' is still unidentified"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "1901 census Form A, 13 Strand Street, Youghal (image downloaded by John McCarthy)",
+    "what": "Daniel Ahern's household",
+    "found": "Daniel 69, carpenter, and Mary 67, both born Co. Cork, Irish and English; sons John 21 and Daniel 25, carpenters; daughters Margaret 30, Norah 28, Bridget 26, Ellie 23; granddaughter Mary Bridget 11. No link to our Michael stated",
+    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000599975"
+   },
+   {
+    "date": "13 Dec 2026",
+    "where": "Irish Historic Towns Atlas no. 27, Youghal (RIA 2015), text checked directly",
+    "what": "Ahern entries (lead from ChatGPT research shared by John)",
+    "found": "Confirmed: boat builders Stephen Ahern, Cross Lane 1881; Maurice Ahern 1881, 1895 (location unknown); Michael Ahern and Son, Strand St 1881, 1895; Daniel Ahern 1895 (all Slater). Corn stores Strand St E: Michael Ahern sr 1871. Forges: Michael Ahern, Strand St W 1889; Patrick Ahern, Water St 1876. Also Maurice Ahern store and coal yard, North Main St 1853-64, Widow Ahern 1869; Daniel Ahern Turkish baths, Strand St W 1886. No Ahern among Youghal ship or boat builders 1846-1870",
+    "url": "https://s3.eu-west-1.amazonaws.com/assets.ria.ie/ihta/ihta-digital/anglo-norman-towns/youghal/IHTA_27_Youghal_Text.pdf"
+   },
+   {
+    "date": "13 Dec 2026",
+    "where": "National Archives of Ireland, 1901 and 1911 census index (Youghal DEDs)",
+    "what": "all Ahern/Aherne aged 50+",
+    "found": "1911: only Michael 74 (ours), Edward 71 and Mary 72 (Haymans Hill). Maurice of Cork Lane (ship carpenter) was 46 and Maurice of Williamstown 53, so neither is the Clashmore Maurice of 1834. 1901: Daniel Ahern, 69, carpenter, 13 Strand Street, born Co. Cork, Irish and English, married (wife Mary 67): same street and trade as our Michael, kinship unproven; William 70, Strand Street Mall; two John Aherns, Tallow Street (one born Co. Waterford)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/"
+   },
+   {
+    "date": "13 Dec 2026",
+    "where": "irishgenealogy.ie, civil births, Youghal district",
+    "what": "Michael Ahern born 1868-1882 (a son for 'Michael Ahern and Son')",
+    "found": "Two: 1880 (8809673) and 1881 (Aher, 10721430); parents not in the index. A Michael Ahern died in the district in 1885 aged 7. Not yet linked to our Michael"
+   },
+   {
     "date": "12 Dec 2026",
-    "where": "Killeagh register image (NLI, via Ancestry)",
-    "what": "the 9 Nov 1836 entry",
-    "found": "Parents Michl Ahern and Mary Flyn; sponsors Patrick Murray and Bridget Tracy (surnames uncertain); no townland given in this register"
+    "where": "Civil death register images (irishgenealogy.ie, downloaded by John McCarthy)",
+    "what": "Michael Ahern deaths: 1867 aged 86; 1866 aged 32; 1914 aged 77",
+    "found": "1867: Monatrea, widower, 86, boat builder, informant Mary Ahern. 1866: Ballydahin (Killeagh district), bachelor farmer, 32, informant Denis Doyle. 1914: Market Place, Youghal, widower, 77, shopkeeper (our Michael)"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Griffith's Valuation (Libraries Ireland), Kinsalebeg",
+    "what": "occupiers of Monatray East, Middle and West",
+    "found": "Andrew Hearne and Michael Hearne share a house and garden at Monatray East (lessor Maurice Connolly); no other Aherns",
+    "url": "https://griffiths.librariesireland.ie/place/1323828"
+   },
+   {
+    "date": "12 Dec 2026",
+    "where": "Ancestry, Ireland Catholic Parish Registers (index and image)",
+    "what": "Clashmore and Kinsalebeg baptisms with father Michael Ahern, 1815-1845; children of Michael Ahern and Catherine Roche anywhere",
+    "found": "Only Maurice, 18 Jun 1834, son of Michael Ahern and Catherine Roche (sponsors Thomas Keefe and Jenny Walsh; no townland). Andrew Ahern married there in 1840 (Alicia) and 1843 (Margaret)"
    },
    {
     "date": "12 Dec 2026",
@@ -3743,62 +3743,9 @@
    },
    {
     "date": "12 Dec 2026",
-    "where": "Civil death register images (irishgenealogy.ie, downloaded by John McCarthy)",
-    "what": "Michael Ahern deaths: 1867 aged 86; 1866 aged 32; 1914 aged 77",
-    "found": "1867: Monatrea, widower, 86, boat builder, informant Mary Ahern. 1866: Ballydahin (Killeagh district), bachelor farmer, 32, informant Denis Doyle. 1914: Market Place, Youghal, widower, 77, shopkeeper (our Michael)"
-   },
-   {
-    "date": "12 Dec 2026",
-    "where": "Griffith's Valuation (Libraries Ireland), Kinsalebeg",
-    "what": "occupiers of Monatray East, Middle and West",
-    "found": "Andrew Hearne and Michael Hearne share a house and garden at Monatray East (lessor Maurice Connolly); no other Aherns",
-    "url": "https://griffiths.librariesireland.ie/place/1323828"
-   },
-   {
-    "date": "12 Dec 2026",
-    "where": "Ancestry, Ireland Catholic Parish Registers (index and image)",
-    "what": "Clashmore and Kinsalebeg baptisms with father Michael Ahern, 1815-1845; children of Michael Ahern and Catherine Roche anywhere",
-    "found": "Only Maurice, 18 Jun 1834, son of Michael Ahern and Catherine Roche (sponsors Thomas Keefe and Jenny Walsh; no townland). Andrew Ahern married there in 1840 (Alicia) and 1843 (Margaret)"
-   },
-   {
-    "date": "13 Dec 2026",
-    "where": "Irish Historic Towns Atlas no. 27, Youghal (RIA 2015), text checked directly",
-    "what": "Ahern entries (lead from ChatGPT research shared by John)",
-    "found": "Confirmed: boat builders Stephen Ahern, Cross Lane 1881; Maurice Ahern 1881, 1895 (location unknown); Michael Ahern and Son, Strand St 1881, 1895; Daniel Ahern 1895 (all Slater). Corn stores Strand St E: Michael Ahern sr 1871. Forges: Michael Ahern, Strand St W 1889; Patrick Ahern, Water St 1876. Also Maurice Ahern store and coal yard, North Main St 1853-64, Widow Ahern 1869; Daniel Ahern Turkish baths, Strand St W 1886. No Ahern among Youghal ship or boat builders 1846-1870",
-    "url": "https://s3.eu-west-1.amazonaws.com/assets.ria.ie/ihta/ihta-digital/anglo-norman-towns/youghal/IHTA_27_Youghal_Text.pdf"
-   },
-   {
-    "date": "13 Dec 2026",
-    "where": "National Archives of Ireland, 1901 and 1911 census index (Youghal DEDs)",
-    "what": "all Ahern/Aherne aged 50+",
-    "found": "1911: only Michael 74 (ours), Edward 71 and Mary 72 (Haymans Hill). Maurice of Cork Lane (ship carpenter) was 46 and Maurice of Williamstown 53, so neither is the Clashmore Maurice of 1834. 1901: Daniel Ahern, 69, carpenter, 13 Strand Street, born Co. Cork, Irish and English, married (wife Mary 67): same street and trade as our Michael, kinship unproven; William 70, Strand Street Mall; two John Aherns, Tallow Street (one born Co. Waterford)",
-    "url": "https://nationalarchives.ie/collections/search-the-census/"
-   },
-   {
-    "date": "13 Dec 2026",
-    "where": "irishgenealogy.ie, civil births, Youghal district",
-    "what": "Michael Ahern born 1868-1882 (a son for 'Michael Ahern and Son')",
-    "found": "Two: 1880 (8809673) and 1881 (Aher, 10721430); parents not in the index. A Michael Ahern died in the district in 1885 aged 7. Not yet linked to our Michael"
-   },
-   {
-    "date": "14 Dec 2026",
-    "where": "FamilySearch, Ireland Census Search Forms 1841 and 1851 (signed in)",
-    "what": "Michael Ahern and variants",
-    "found": "Four forms, none ours: Michael Ahearn (Temple Etney, Tipperary), Michael Aherne (attached in FamilySearch tree to a Michael Ahern 1834-1881), Michael Hearns and a Hearns of Kilmoremoy, Mayo. No pension age claim by our Michael",
-    "url": "https://www.familysearch.org/en/search/record/results?q.givenName=Michael&q.surname=Ahern&f.collectionId=2346275"
-   },
-   {
-    "date": "14 Dec 2026",
-    "where": "Civil birth register images, Youghal (downloaded by John McCarthy)",
-    "what": "Michael Ahern 1880 (8809673) and Michael Aher 1881 (10721430)",
-    "found": "Neither is our Michael's son: 1880 is son of William Ahern, sailor, and Bridget Griffin, Windmill Lane; 1881 (Michael Patrick) is son of Thomas Aher, sailor, and Alice Dunne, Quay. So the 'Son' of 'Michael Ahern and Son' is still unidentified"
-   },
-   {
-    "date": "14 Dec 2026",
-    "where": "1901 census Form A, 13 Strand Street, Youghal (image downloaded by John McCarthy)",
-    "what": "Daniel Ahern's household",
-    "found": "Daniel 69, carpenter, and Mary 67, both born Co. Cork, Irish and English; sons John 21 and Daniel 25, carpenters; daughters Margaret 30, Norah 28, Bridget 26, Ellie 23; granddaughter Mary Bridget 11. No link to our Michael stated",
-    "url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000599975"
+    "where": "Killeagh register image (NLI, via Ancestry)",
+    "what": "the 9 Nov 1836 entry",
+    "found": "Parents Michl Ahern and Mary Flyn; sponsors Patrick Murray and Bridget Tracy (surnames uncertain); no townland given in this register"
    }
   ]
  },
@@ -3818,24 +3765,24 @@
   "checks": [
    "Mary's baptism (about 1830-1835) would be in the Abbeyleix Church of Ireland register, if it survives; check the RCB Library list and RootsIreland (Laois).",
    "A William Warren marriage of about 1825-1835 in the Ossory or Leighlin marriage licence indexes (FamilySearch full text) would give the bride's name.",
-   "William Warren's family was probably the Warrens of Lisbigny and Stewart's Grove (see his page). If so, her marriage to William would be a gentry-farmer marriage, likely by licence: search the Ossory and Leighlin licence bonds and the Registry of Deeds (marriage settlements) for William Warren, about 1820-1835.",
    "Ruled out: Catherine Warren, d. 1 Mar 1879 aged 82 at Derreen (Aghmacart), farmer's widow, informant William Warren (his mark). Derreen was the home of a Catholic Warren family, not William of Curraghacronacon's.",
-   "The NAI will calendars (John Ralph Warren 1862) were not loading on 14 Dec 2026, and the Abbeyleix Church of Ireland register is not online (RCB Library, Dublin: a search request by post or email, or a visit, is the only way)."
+   "The NAI will calendars (John Ralph Warren 1862) were not loading on 14 Dec 2026, and the Abbeyleix Church of Ireland register is not online (RCB Library, Dublin: a search request by post or email, or a visit, is the only way).",
+   "William Warren's family was probably the Warrens of Lisbigny and Stewart's Grove (see his page). If so, her marriage to William would be a gentry-farmer marriage, likely by licence: search the Ossory and Leighlin licence bonds and the Registry of Deeds (marriage settlements) for William Warren, about 1820-1835."
   ],
   "refs": [],
   "searched": [
-   {
-    "date": "14 Dec 2026",
-    "where": "Rev. Thomas Warren, The Warren Family (1902), pp. 315-316",
-    "what": "wife of William of Lisbigny",
-    "found": "None named: the book says William of Lisbigny died unmarried"
-   },
    {
     "date": "14 Dec 2026",
     "where": "irishgenealogy.ie, civil deaths, Abbeyleix district, 1864-1900",
     "what": "Warren women old enough to be Mary's mother (born before about 1815)",
     "found": "One: Catherine Warren, 1879, aged 82 (cide-6499192). Register read 14 Dec 2026: died 1 March 1879 at Derreen, farmer's widow; informant William Warren, his mark. Ruled out (Catholic Warrens of Derreen, Aghmacart)",
     "url": "https://www.irishgenealogy.ie/view/?record_id=cide-6499192"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "Rev. Thomas Warren, The Warren Family (1902), pp. 315-316",
+    "what": "wife of William of Lisbigny",
+    "found": "None named: the book says William of Lisbigny died unmarried"
    }
   ]
  },
@@ -3843,33 +3790,26 @@
   "bio": "This placeholder stands for the unknown wife of John Daniel of Raheen, Fiddown, Co. Kilkenny, and mother of James Daniel (born about 1824) and his brothers Thomas, Samuel, Abraham and probably John. The family was Church of Ireland. John's sons married at Kilmoganny and Fiddown; the Fiddown Church of Ireland baptisms before 1877 were destroyed in 1922.\n\nShe was alive in February 1864: John's death register (Raheen, 14 February 1864, aged 82) calls him 'married'. If she was much younger than John, she was probably born about 1790-1805 and died after 1864, so her own death should be in the civil registers of the Carrick-on-Suir district. Of the Daniel women who died there between 1864 and 1900, the only candidate so far is **Rebecca Danniel**, who died at Dowling, in Fiddown parish, on 12 March 1874, aged 75, a 'farmer's wife'. She is the right age and Rebecca is a typically Protestant name; but the register calls her married, not widowed, ten years after John's death, and there was no Daniel holding at Dowling in 1850. She is a candidate, not a finding.\n\n**The leading candidate (found 14 Dec 2026): Mary Daniel, died at Ballycahane on 13 August 1864, aged 72, a widow, 'wife of John Daniel, farmer'; her son John Daniel, of Ballycahane, reported the death.** Six months earlier John Daniel of Raheen had died 'married', so his wife was then a new widow; John had a son John (married 1855); and Mary's birth about 1792 fits sons born between 1824 and 1832. Against it: Ballycahane is across the Suir in Guilcagh parish, Co. Waterford, near Portlaw (the register is from Portlaw registrar's district), about ten miles from Raheen, and John was called a labourer, not a farmer, in his own death register. She may have gone to live with her son John after her husband died; whether that John lived at Ballycahane is not yet shown (Griffith's has no surviving entries for that townland).",
   "records": [],
   "checks": [
+   "To test Mary Daniel of Ballycahane (d. 1864): find where John Daniel junior (married Mary Anne Welwood, Kilmanagh, 1855) lived in the 1860s - his children's births (1864+) in the Carrick-on-Suir or Callan districts, or his own death - and whether he was ever at Ballycahane.",
    "Kilmoganny Church of Ireland baptisms are transcribed on RootsIreland (Kilkenny, Rothe House): the sons' baptisms there would name their mother.",
    "The Ossory marriage licence index (FamilySearch full text, collection M9VM-9DP) may have John Daniel's marriage, about 1815-1823.",
-   "John's own death (1860s) and the informant are leads on his page.",
-   "To test Mary Daniel of Ballycahane (d. 1864): find where John Daniel junior (married Mary Anne Welwood, Kilmanagh, 1855) lived in the 1860s - his children's births (1864+) in the Carrick-on-Suir or Callan districts, or his own death - and whether he was ever at Ballycahane."
+   "John's own death (1860s) and the informant are leads on his page."
   ],
   "refs": [],
   "searched": [
    {
     "date": "14 Dec 2026",
-    "where": "FamilySearch, Ireland Diocesan and Prerogative Marriage Licence Bonds Indexes (Ossory index page with all Daniels, film 007246537 image 180)",
-    "what": "John Daniel, about 1805-1832",
-    "found": "No John Daniel. Daniels in the Ossory index: Henry Daniell & Sarah Mitchel 1816; Mary Anne Daniel & Frederick Browne Sandwith 1820; Pierce Hughes Daniel & Louisa Sandwith 1820; Maria Daniel & Richard Barry 1831; Elizabeth Daniel & John Sloan 1831; Henry Daniel & Eliza Deacon 1832; William Daniel & Margaret Morris 1838; Sarah Daniel & John Lyndon 1838. So John probably married by banns, in a register now lost",
-    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94X-1DTB"
+    "where": "Civil death registers, Carrick-on-Suir union (images downloaded by John McCarthy)",
+    "what": "Catherine Daniel 1867 (76), Mary Daniel 1864 (72), Margaret Daniel 1869 (67), Mary Daniel 1867 (65)",
+    "found": "Mary 1864: Ballycahane (Guilcagh, Co. Waterford), widow, 'wife of John Daniel farmer', informant her son John: LEADING CANDIDATE. Mary 1867: Avenue, widow, servant, informant Moses Kennington, occupier: possible. Catherine 1867: Castletown, horse breaker's wife, husband living: ruled out. Margaret 1869: workhouse widow: unlikely",
+    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8321943"
    },
    {
     "date": "14 Dec 2026",
-    "where": "irishgenealogy.ie, civil deaths, Carrick-on-Suir district, 1864-1900 (159 Daniel entries, Catholic and Protestant together)",
-    "what": "Daniel women born about 1785-1812 (old enough to be the mother of James, b. 1824, and Abraham, b. 1832)",
-    "found": "Candidates to read: Rebecca Danniel 1874 aged 75 (cide-7501383; Rebecca is a typically Protestant name); Mary 1864 aged 72 (b. ~1792); Catherine 1867 aged 76; Mary 1867 aged 65; Margaret 1869 aged 67; Mary 1872 aged 73 (cide-7326081); Bridget 1873 aged 70 (cide-7414094); Catherine 1876 aged 69; Catherine 1881 aged 78; Margaret 1882 aged 85; Catherine 1887 aged 98; Catherine 1890 aged 92; Catherine 1891 aged 96. Eliza 1895 aged 85 is probably Henry's wife Eliza Deacon. Images are PDFs that only John can download",
-    "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Daniel&yearStart=1864&yearEnd=1900&event-death=on&location=Carrick-on-Suir"
-   },
-   {
-    "date": "14 Dec 2026",
-    "where": "FamilySearch, all collections",
-    "what": "marriage of a John Daniel in Ireland, 1805-1832",
-    "found": "Only Catholic marriages (Killenaule, Fethard, Bansha, Skull): none fits a Church of Ireland farmer of Raheen",
-    "url": "https://www.familysearch.org/search/record/results?q.givenName=John&q.surname=Daniel&q.marriageLikeDate.from=1805&q.marriageLikeDate.to=1832&q.anyPlace=Ireland"
+    "where": "Griffith's Valuation (place search) and NAI census 1901 (Waterford)",
+    "what": "Daniels at Ballycahane, Guilcagh",
+    "found": "Griffith's lists the townland but no occupier entries survive; no Daniel in Co. Waterford in 1901 near Portlaw (all Catholic Daniels in the Comeragh and Waterford city areas)",
+    "url": "https://griffiths.librariesireland.ie/search/place/results?q=Ballycahane"
    },
    {
     "date": "14 Dec 2026",
@@ -3893,30 +3833,34 @@
    },
    {
     "date": "14 Dec 2026",
-    "where": "Civil death registers, Carrick-on-Suir union (images downloaded by John McCarthy)",
-    "what": "Catherine Daniel 1867 (76), Mary Daniel 1864 (72), Margaret Daniel 1869 (67), Mary Daniel 1867 (65)",
-    "found": "Mary 1864: Ballycahane (Guilcagh, Co. Waterford), widow, 'wife of John Daniel farmer', informant her son John: LEADING CANDIDATE. Mary 1867: Avenue, widow, servant, informant Moses Kennington, occupier: possible. Catherine 1867: Castletown, horse breaker's wife, husband living: ruled out. Margaret 1869: workhouse widow: unlikely",
-    "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8321943"
+    "where": "FamilySearch, Ireland Diocesan and Prerogative Marriage Licence Bonds Indexes (Ossory index page with all Daniels, film 007246537 image 180)",
+    "what": "John Daniel, about 1805-1832",
+    "found": "No John Daniel. Daniels in the Ossory index: Henry Daniell & Sarah Mitchel 1816; Mary Anne Daniel & Frederick Browne Sandwith 1820; Pierce Hughes Daniel & Louisa Sandwith 1820; Maria Daniel & Richard Barry 1831; Elizabeth Daniel & John Sloan 1831; Henry Daniel & Eliza Deacon 1832; William Daniel & Margaret Morris 1838; Sarah Daniel & John Lyndon 1838. So John probably married by banns, in a register now lost",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94X-1DTB"
    },
    {
     "date": "14 Dec 2026",
-    "where": "Griffith's Valuation (place search) and NAI census 1901 (Waterford)",
-    "what": "Daniels at Ballycahane, Guilcagh",
-    "found": "Griffith's lists the townland but no occupier entries survive; no Daniel in Co. Waterford in 1901 near Portlaw (all Catholic Daniels in the Comeragh and Waterford city areas)",
-    "url": "https://griffiths.librariesireland.ie/search/place/results?q=Ballycahane"
+    "where": "irishgenealogy.ie, civil deaths, Carrick-on-Suir district, 1864-1900 (159 Daniel entries, Catholic and Protestant together)",
+    "what": "Daniel women born about 1785-1812 (old enough to be the mother of James, b. 1824, and Abraham, b. 1832)",
+    "found": "Candidates to read: Rebecca Danniel 1874 aged 75 (cide-7501383; Rebecca is a typically Protestant name); Mary 1864 aged 72 (b. ~1792); Catherine 1867 aged 76; Mary 1867 aged 65; Margaret 1869 aged 67; Mary 1872 aged 73 (cide-7326081); Bridget 1873 aged 70 (cide-7414094); Catherine 1876 aged 69; Catherine 1881 aged 78; Margaret 1882 aged 85; Catherine 1887 aged 98; Catherine 1890 aged 92; Catherine 1891 aged 96. Eliza 1895 aged 85 is probably Henry's wife Eliza Deacon. Images are PDFs that only John can download",
+    "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Daniel&yearStart=1864&yearEnd=1900&event-death=on&location=Carrick-on-Suir"
+   },
+   {
+    "date": "14 Dec 2026",
+    "where": "FamilySearch, all collections",
+    "what": "marriage of a John Daniel in Ireland, 1805-1832",
+    "found": "Only Catholic marriages (Killenaule, Fethard, Bansha, Skull): none fits a Church of Ireland farmer of Raheen",
+    "url": "https://www.familysearch.org/search/record/results?q.givenName=John&q.surname=Daniel&q.marriageLikeDate.from=1805&q.marriageLikeDate.to=1832&q.anyPlace=Ireland"
    }
   ]
  },
  "IUNK_BOYLE_M": {
-  "bio": "This placeholder stands for the unknown mother of Anne Boyle (born about 1827), who married James Daniel at Kilmoganny in 1853. Anne's father was Edward Boyle, a policeman, very probably the sub-constable killed at Carrickshock on 14 December 1831, so her mother was probably left a widow with young children.",
+  "bio": "",
   "records": [],
   "checks": [
-   "Widows of the constables killed at Carrickshock were reported in the newspapers and may have received compensation or a pension: the Kilkenny Moderator and Kilkenny Journal (Dec 1831-1832) and the parliamentary papers on the Carrickshock affair may name 'the widow Boyle'.",
-   "Edward Boyle's constabulary register entry (HO 184, Findmypast) gives his age and county of birth, and sometimes when he married.",
-   "Anne's sister Mary Boyle (Mrs Jaques) may lead to their mother in later records.",
    "Kilmoganny Church of Ireland combined register (RCB Library P.0391.01), reported by ChatGPT to survive with baptisms 1819-1845, marriages 1826-1873, burials 1828-1845 and censuses of Protestant inhabitants for 1840 and 1843: Anne's baptism (about 1827), Mary's (about 1830), Edward's burial (Dec 1831), and the widow in the 1840/1843 parish censuses. The RCB handlist PDF did not open for checking on 14 Dec 2026.",
-   "The 1821 census fragment for Fiddown survives (Kilkenny County Library local studies, surname-indexed): a young Edward Boyle there might be the later constable.",
-   "Mary Boyle's marriage to Daniel Jaques, Fiddown, 20 Apr 1858: the FamilySearch index (QGVD-BW8F) confirms her father as Edward Boyle. The register image on irishgenealogy.ie would give his occupation (policeman? deceased?), her residence and the witnesses (an Anne Daniel would tie the sisters together)."
+   "Mary Boyle's marriage to Daniel Jaques, Fiddown, 20 Apr 1858: the FamilySearch index (QGVD-BW8F) confirms her father as Edward Boyle. The register image on irishgenealogy.ie would give his occupation (policeman? deceased?), her residence and the witnesses (an Anne Daniel would tie the sisters together).",
+   "The 1821 census fragment for Fiddown survives (Kilkenny County Library local studies, surname-indexed): a young Edward Boyle there might be the later constable."
   ],
   "refs": [],
   "searched": [
@@ -3926,6 +3870,269 @@
     "what": "Edward Boyle's wife; Edward as the Carrickshock victim",
     "found": "No wife's name found. Confirmed online: the Police Roll of Honour lists Sub-Constable Edward Boyle, Leinster Constabulary, killed at Carrickshock 14 Dec 1831; the Kilmoganny graveyard survey names him among the 11 sub-constables. No Boyle stone at Kilmoganny. Identification of Anne's father with him stays PROBABLE (name, occupation, place, date), with no record joining them yet",
     "url": "https://policememorial.org.uk/roll-of-honour/edward-boyle/"
+   }
+  ]
+ },
+ "IWARRENJOHN_LIS": {
+  "bio": "John Warren of Lisbigny, near Ballinakill in Queen's County, is known from Rev. Thomas Warren's family history of 1902. He was the only surviving child of Thomas Warren of Lisbigny. He married twice; his first wife, whose name is not known, had no children. By his second wife, Elizabeth Power (Le Poer), he had Thomas and Eliza, who died before him, William 'of Lisbigny', other daughters who married, and John Ralph Warren, who lived in Upper Baggot Street, Dublin, and died in 1862. The family's burial place was Clonking (Clonkeen) graveyard, on the lands of Lisbigny, where a flat tombstone 'to the memory of Mr. John Warren' was mostly illegible by 1902.\n\nHe is shown here as the **tentative** father of William Warren of Curraghacronacon, Mary Warren's father (see William's page for the reasons and the one conflict).",
+  "records": [
+   {
+    "label": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), p. 315 (FamilySearch Books, image 330)",
+    "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=330&viewer=picture&o=search&n=0&q=Lisbigny"
+   }
+  ],
+  "checks": [
+   "His tombstone at Clonkeen (Clonking), Lisbigney: Historic Graves lists the graveyard but has no burial register; a photograph of the flat stone might give his dates.",
+   "His dates are not known. His son John Ralph's wife was born about 1790, so John was probably born about 1740-1760."
+  ],
+  "refs": [],
+  "searched": []
+ },
+ "IWARRENTHOMAS_LIS": {
+  "bio": "Thomas Warren is 'the first of the family known' in Rev. Thomas Warren's account (1902) of the Warrens of Lisbigny and Stewart's Grove, Queen's County. He was of Lisbigny, was an only surviving child, married, and had a son John. The compiler guessed that a Rev. Ralph Warren, clerk, of Castlejordan in 1619 might have been an ancestor, because the name Ralph recurs in the family. Nothing else is known of him.",
+  "records": [
+   {
+    "label": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), p. 315 (FamilySearch Books, image 330)",
+    "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=330&viewer=picture&o=search&n=0&q=Lisbigny"
+   }
+  ],
+  "checks": [
+   "The Registry of Deeds (from 1708) may hold a lease of Lisbigny to a Thomas Warren; the 1717-1723 memorials show George Stringer of Lisbigny, so the Warrens probably came later."
+  ],
+  "refs": [],
+  "searched": []
+ },
+ "IPOWERELIZ_LIS": {
+  "bio": "Elizabeth Power (or Le Poer) was the second wife of John Warren of Lisbigny, according to Rev. Thomas Warren's family history (1902). Her children were Thomas and Eliza, who died young, William 'of Lisbigny', several daughters, and John Ralph Warren (died 1862). If William of Lisbigny was Mary Warren's father, she was Mary's grandmother; that link is tentative.",
+  "records": [
+   {
+    "label": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), p. 315 (FamilySearch Books, image 330)",
+    "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=330&viewer=picture&o=search&n=0&q=Lisbigny"
+   }
+  ],
+  "checks": [
+   "Her marriage (about 1780-1790) may be in the Ossory or Leighlin marriage licence bonds (FamilySearch full text) as Warren and Power."
+  ],
+  "refs": [],
+  "searched": []
+ },
+ "IWARRENJOHNRALPH": {
+  "bio": "John Ralph Warren continued the Warrens of Lisbigny, according to Rev. Thomas Warren's family history (1902). He lived in Upper Baggot Street, Dublin, and died in 1862. He married Caroline Turpin, who died in 1846 aged 56. Of their children only Rev. John Thomas Warren (1820-1897), rector of Ballymascanlon, Co. Louth, for 45 years, grew up; the compiler's information on the family probably came through his line. A John Ralph Warren still held land at Curraclone, Queen's County, in 1844 (Valuation Office books).\n\nHe is shown as a brother of William Warren of Curraghacronacon; that depends on the tentative link between William and this family.",
+  "records": [
+   {
+    "label": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), p. 316 (FamilySearch Books, image 331)",
+    "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=331&viewer=picture&o=search&n=0&q=Lisbigny"
+   },
+   {
+    "label": "Valuation Office books, 1844: John Ralph Warren, Curraclone, Queen's County (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QVMG-JN53"
+   }
+  ],
+  "checks": [
+   "His will or administration (1862) in the NAI calendars may name his brother William or his nieces, which would settle the link to Mary Warren."
+  ],
+  "refs": [],
+  "searched": []
+ },
+ "I262552667961": {
+  "bio": "",
+  "records": [],
+  "checks": [
+   "ThruLines offers Michael O'Brien (1775-1830) and Johanna 'Mammy Jug' Purcell (1777-1841) as her parents. Rejected on 15 December 2026 on the dates alone: they are only eleven and nine years older than Mary, and a daughter of theirs would not be surnamed Frazer. The DNA drawn on that path (three matches, 8 to 24 cM, every step a half-relationship) belongs to some other connection, if it means anything at all.",
+   "To revisit: Frazer is unusual in Kilfinane and may point to a Protestant family: check the Kilfinane Church of Ireland registers (Representative Church Body Library, Dublin; check the RCB list of surviving registers first); the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866), Limerick diocese, for a McCarthy–Frazer licence about 1800–15; the source for her death on 20 March 1851."
+  ],
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "AncestryDNA ThruLines",
+    "what": "the parents suggested for Mary Frazer",
+    "found": "Michael O'Brien and Johanna Purcell, both born after 1774 and so far too young; rejected. No match names recorded."
+   }
+  ]
+ },
+ "ICALLAGHANBRIDGET": {
+  "bio": "Bridget Callaghan married Eugene Byrne, a farmer at Gortnahown and later at Graigue, just outside Kilworth, Co. Cork. She is named as the mother in her children's baptisms at Glanworth, among them Catharina (Kate), baptised 12 February 1845, who married Maurice Fitzgerald of Mortlestown, and Bridget, baptised 14 September 1850. Nothing is yet known of her own parents or of her dates.",
+  "records": [],
+  "checks": [
+   "ThruLines, on 15 December 2026, offers Patrick Byrne (1783-1870) and Catherine 'Kate' Hughes (Kelly) as her parents. Rejected: a daughter of Patrick Byrne would have been a Byrne, and Bridget was a Byrne only by her marriage to Eugene. The likelier reading is that the tree behind the suggestion attached Eugene's father to Eugene's wife; that note is on Eugene's page. No DNA supports the pair in any case."
+  ],
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "AncestryDNA ThruLines",
+    "what": "parents suggested for Bridget Callaghan",
+    "found": "Patrick Byrne and Catherine Hughes (Kelly), which the surname rules out; no match descends through any other child of theirs. No match names recorded."
+   }
+  ]
+ },
+ "I262558740398": {
+  "bio": "\n\n**What the bible adds.** His son Richard, writing in 1889, calls himself 'the only son of my father George and his wife Anne Power', and says George 'was the oldest son of his father Richard'. George died in December 1813 at Cullinagh, aged twenty-six, when Richard was eighteen months old, so the farm must have been carried by others until Richard came of age. The forename of George's own father, Richard, agrees with what AncestryDNA's ThruLines proposes from other people's trees, which were put together without the bible.",
+  "records": [],
+  "checks": [
+   "ThruLines, on 15 December 2026, offers Richard (or Robert) Gamble, 1744-1797, and Jane Cronyn, 1765-1818, as his parents, and gives him a brother, Dr T C Gamble, 1788-1872. One of John's matches, sharing 13 centimorgans, descends that way, through the doctor's son Thomas W Gamble (1822-1868) and grandson John F Gamble (1864-1939). Thirteen centimorgans at that distance is slight, but the path runs through another child and not through George himself, which is more than almost any other suggestion in this set manages, and it is the only parent lead George has. A doctor is also the kind of man who leaves records: finding Dr T C Gamble, and whether he was a brother of the George who died in 1813 aged twenty-six, would test the whole thing.",
+   "George's parents are tentative, not probable. Two independent things point the same way (a family statement of 1889 and a 13 cM match descending through a supposed brother), but 13 centimorgans at that distance is slight, and the bible gives no dates or wife for the elder Richard. The test is Dr T C Gamble (1788-1872): a doctor leaves records, and a record making him a son of Richard Gamble of Cullinagh, or a brother of the George who died in 1813, would settle the step.",
+   "No will has been found for him. He died in December 1813, before the civil calendars begin, so it would be a Waterford and Lismore diocesan will; the Phillimore indexes (FamilySearch collection 3498611) have not been searched.",
+   "To revisit: the indexes of Waterford and Lismore diocesan wills (FamilySearch collection 3498611, Phillimore indexes) for a Gamble will about 1813–14; the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866), for a Gamble–Power licence about 1810."
+  ],
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "AncestryDNA ThruLines",
+    "what": "parents suggested for George Gamble, and whether any DNA supports them",
+    "found": "Richard (Robert) Gamble and Jane Cronyn, with one match of 13 cM descending through a putative brother, Dr T C Gamble (1788-1872). No match names recorded."
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "Ancestry gallery of Richard Gamble (I262557103200)",
+    "what": "the two pages of the 1936 transcription of the Cullinagh Cottage bible",
+    "found": "Richard Gamble's statements of May and November 1889 and of 1896, naming George Gamble and Anne Power as his parents and carrying the male line back five further generations to Thomas of Cullinagh, who leased the place from John Otterington in 1695."
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "landedestates.ie (NUI Galway)",
+    "what": "the Gamble holding at Cullenagh, Kilmeadan, and the 1695 lease",
+    "found": "Estate 3429 states that 'the 1695 original lease was between John Otterington and Thomas Gamble', and records Stephen Gamble selling his interest in the Encumbered Estates Court in 1855 and the Landed Estates Court in 1864. Property 4298: the 1850 occupier of Cullenagh was Mrs Margaret Gamble, valuation £11 15s, under the Viscount Doneraile estate.",
+    "url": "https://landedestates.ie/estate/3429"
+   }
+  ]
+ },
+ "I262558570926": {
+  "bio": "",
+  "records": [],
+  "checks": [],
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "irishgenealogy.ie, civil marriages",
+    "what": "Gamble marriages in the Waterford district, 1860-1890, for Richard and Catherine's daughters",
+    "found": "Fifteen results. Two are theirs: Joseph Thompson and Sarah Gamble, 25 Jul 1863 (cima-3323147; the same entry is indexed again under John Thompson), and Edward Johnston and Susan Gamble, 7 Jan 1874 (cima-2832703). Others not yet placed: Richard Kennington and Eliza Gamble 1867, Richard Power and Anne Gamble 1862, William Batchelor and Alice Gamble 1862, Robert Scollon and Jane Gamble 1866, John Crampton and Susan Gamble 1878, William Kelly and Kate Gamble 1888. Five more on a second page, unseen.",
+    "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Gamble&yearStart=1860&yearEnd=1890&event-marriage=on&location=Waterford"
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "irishgenealogy.ie, civil deaths",
+    "what": "Sarah Thompson, Kilmacthomas district",
+    "found": "Sarah Thompson, 1925, aged 88 (cide-2705376), which fits the bible's birth of 16 Sep 1836 and the Kealfoun death already in the tree."
+   }
+  ]
+ },
+ "I262558740401": {
+  "bio": "\n\n**What the bible adds.** Richard Gamble's 1889 entry names his mother as Anne Power, and him as her only son. She outlived George by fifty-five years and is recorded as dying in Dublin South in 1868.",
+  "records": [],
+  "checks": [
+   "Nothing new was found for her on 15 December 2026. Her Dublin South death entry of 1868 is still the next step: it should give her age and address, and whether she had remarried after George died in 1813.",
+   "To revisit: her civil death entry (Dublin South, 1868) on irishgenealogy.ie, which may give her age and address."
+  ],
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "Ancestry gallery of Richard Gamble (I262557103200)",
+    "what": "whether the bible names her family or says anything of her after 1813",
+    "found": "Only her name, as George's wife and Richard's mother. Nothing about her people or her widowhood."
+   }
+  ]
+ },
+ "I262558570915": {
+  "bio": "\n\n**His death found.** Robert Acheson died at Briska, Kilrossanty, on 28 May 1864, and the civil register gives his age as 75, which fits a birth about 1789. His wife Sarah died at the same house in May 1871, aged 76. His daughter Catherine's husband called him 'Robert Acheson of Comragh' in 1889.",
+  "records": [],
+  "checks": [
+   "His link to Catherine Gamble is now probable rather than tentative. Her husband names him twice in the family bible, and AncestryDNA shows matches descending from five of Robert's other children besides Catherine: Anne (1834-1901), Elizabeth (1826-1891), Mary (1815-1862), Sarah (1832-1912) and Susan (1821-1850). That is a strong pattern for a man of this date.",
+   "One caution on the DNA. The line through Mary Acheson runs on through a Gamble-Kennington marriage, so those matches may be sharing Kennington ancestry with John rather than Acheson. The Armstrong line from Anne and the two lines from Elizabeth do not have that problem, and they are what the case rests on.",
+   "His own parents stay tentative. On 15 December 2026 every one of the 24 ThruLines matches offered for John Acheson (1750-1827) was found to descend through Robert himself, so they say nothing about whose son Robert was. Nothing but the family arrangement of the tree now links Robert to John Acheson and Mary Rainsberry of Rehill.",
+   "Searching note: Kilrossanty, Briska and Comeragh are in the KILMACTHOMAS registration district, not Waterford. irishgenealogy.ie filters by district, not county, so an Acheson search under 'Waterford' returns nothing for this family.",
+   "To revisit: his 1864 death register page (Kilmacthomas district, irishgenealogy.ie cide-8534824; the index entry was found on 15 Dec 2026 and gives his age as 75); Griffith's Valuation (askaboutireland.ie) and the Valuation Office revision ('cancelled') books, which track a holding year by year and often give the year of death by a change of occupier, Briska, Kilrossanty (Waterford, 1848–51); the National Archives will calendars (from 1858; also on FamilySearch), 1864–65; a record for any of his sons, who are the gap in this family: no Acheson marriage at all is indexed in the Kilmacthomas district between 1845 and 1885."
+  ],
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "irishgenealogy.ie, civil deaths",
+    "what": "Robert Acheson, Co. Waterford, 1860-1870",
+    "found": "Nothing under Waterford. Under Kilmacthomas: Robert Acheson, 1864, aged 75 (cide-8534824), which is him. Register page files/civil/deaths_returns/deaths_1864/21016/7373212.pdf, not yet read.",
+    "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Robert&lastname=Acheson&yearStart=1860&yearEnd=1870&event-death=on&location=Kilmacthomas"
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "irishgenealogy.ie, civil marriages",
+    "what": "any Acheson marriage in Kilmacthomas district, 1845-1885, for his children",
+    "found": "None at all. The only Acheson or Aitchison marriage in the Waterford district between 1845 and 1895 is George Aitchison and Isabella Palmer, 25 Apr 1849 (cima-3187988). His daughters married under their husbands' names and his sons seem to have married elsewhere or before civil registration."
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "AncestryDNA ThruLines",
+    "what": "which of Robert Acheson's children carry DNA matches",
+    "found": "Matches descend through Anne (two lines, 15 and 22 cM, plus a private match), Elizabeth (two lines, 27/29 cM and 29 cM), Mary (16 cM, but through a Kennington marriage), Sarah (seven matches) and Susan (four), as well as Catherine's own line. No match names recorded."
+   }
+  ]
+ },
+ "I262558570917": {
+  "bio": "\n\n**Her death found.** Sarah Acheson died at Briska, Kilrossanty, on 10 May 1871; the civil register gives her age as 76, so she was born about 1795, which agrees with the Maudemount birth of 1796 already in the tree.",
+  "records": [],
+  "checks": [
+   "She is Catherine Gamble's mother by inference, not by record. She was Robert Acheson's wife from their marriage in 1814 until his death in 1864 and died at the same house seven years later, so Catherine, born 1817, was almost certainly hers; but the bible names only the father, and no register has been read.",
+   "The Acheson-Gaines marriage licence of about 1814-15 (Cashel and Emly, or Waterford and Lismore) is still the record that would prove her maiden name and her own father.",
+   "To revisit: her 1871 death register page (Kilmacthomas district, irishgenealogy.ie cide-7226839; the index entry was found on 15 Dec 2026 and gives her age as 76); the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866), Cashel and Emly as well as Waterford and Lismore, for an Acheson–Gaines licence about 1814–15; this is the record that would prove her maiden name and her own father."
+  ],
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "irishgenealogy.ie, civil deaths",
+    "what": "Sarah Acheson, 1865-1880",
+    "found": "Sarah Acheson, 1871, Kilmacthomas district, aged 76 (cide-7226839; the same entry is indexed again as cidenc-671371). Register page files/civil/deaths_returns/deaths_1871/20771/7286765.pdf, not yet read.",
+    "url": "https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Sarah&lastname=Acheson&yearStart=1865&yearEnd=1880&event-death=on&location=Kilmacthomas"
+   }
+  ]
+ },
+ "I262558571991": {
+  "bio": "",
+  "records": [],
+  "checks": [
+   "Checked by DNA on 15 December 2026 and not supported. All 24 of his ThruLines matches run down through his supposed son Robert, which is John McCarthy's own line, so none of them is evidence that Robert belonged to this family. The link stays tentative until a record is found.",
+   "There is also a conflict to settle in the next generation down. A John Acheson died in the Kilmacthomas district in 1894 aged 60 (cide-3939648), while the tree has Robert's son John dying at Lemybrien in 1893 aged about 65, with two different days recorded for it (10 July and 18 July 1893). One of the three is wrong; the register images would show which.",
+   "To revisit: the Tithe Applotment Books (1823–37, National Archives of Ireland, titheapplotmentbooks.nationalarchives.ie), Shanrahan parish, Co. Tipperary (he died in 1827, so he may be listed); the site was still unreachable on 15 Dec 2026; anything at all that names Robert Acheson of Briska as his son: DNA was checked on 15 Dec 2026 and cannot help, because every match runs down through Robert himself."
+  ],
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "AncestryDNA ThruLines",
+    "what": "whether any DNA match supports John Acheson and Mary Rainsberry as Robert Acheson's parents",
+    "found": "No. All 24 matches descend through Robert himself, so they test nothing above him. No match names recorded."
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "irishgenealogy.ie, civil deaths",
+    "what": "Acheson deaths in the Kilmacthomas district, 1885-1915, for the family's later generation",
+    "found": "John 1894 (aged 60), Charles 1890 (18), Sarah 1897 (0), William 1910 (53), Ellen 1914 (83). The 1894 John conflicts with the 1893 death already in the tree."
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "titheapplotmentbooks.nationalarchives.ie",
+    "what": "John Acheson at Shanrahan, Co. Tipperary, as the 'to revisit' note asks",
+    "found": "The site is still unreachable, as on 14 December: robots.txt cannot be read, over both http and https. Stays on the recheck list."
+   }
+  ]
+ },
+ "I262558571998": {
+  "bio": "",
+  "records": [],
+  "checks": [
+   "Nothing new on 15 December 2026, and the DNA does not reach her: every match offered for her husband descends through Robert Acheson, so none of them tests this generation. The Cashel or Lismore marriage licence bond index, for an Acheson-Rainsberry licence about 1775-85, is still the only lead.",
+   "To revisit: the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866) (Cashel or Lismore) for an Acheson–Rainsberry licence about 1775–85."
+  ],
+  "refs": [],
+  "searched": [
+   {
+    "date": "15 Dec 2026",
+    "where": "AncestryDNA ThruLines",
+    "what": "whether any DNA match sits above Robert Acheson on the Rainsberry side",
+    "found": "None. The Rainsberrys carry no matches of their own; the whole 24 belong to Robert's line."
    }
   ]
  },
@@ -4107,81 +4314,53 @@
   "refs": [],
   "searched": []
  },
- "IWARRENJOHN_LIS": {
-  "bio": "John Warren of Lisbigny, near Ballinakill in Queen's County, is known from Rev. Thomas Warren's family history of 1902. He was the only surviving child of Thomas Warren of Lisbigny. He married twice; his first wife, whose name is not known, had no children. By his second wife, Elizabeth Power (Le Poer), he had Thomas and Eliza, who died before him, William 'of Lisbigny', other daughters who married, and John Ralph Warren, who lived in Upper Baggot Street, Dublin, and died in 1862. The family's burial place was Clonking (Clonkeen) graveyard, on the lands of Lisbigny, where a flat tombstone 'to the memory of Mr. John Warren' was mostly illegible by 1902.\n\nHe is shown here as the **tentative** father of William Warren of Curraghacronacon, Mary Warren's father (see William's page for the reasons and the one conflict).",
-  "records": [
-   {
-    "label": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), p. 315 (FamilySearch Books, image 330)",
-    "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=330&viewer=picture&o=search&n=0&q=Lisbigny"
-   }
-  ],
-  "checks": [
-   "His tombstone at Clonkeen (Clonking), Lisbigney: Historic Graves lists the graveyard but has no burial register; a photograph of the flat stone might give his dates.",
-   "His dates are not known. His son John Ralph's wife was born about 1790, so John was probably born about 1740-1760."
-  ],
-  "refs": [],
-  "searched": []
- },
- "IWARRENTHOMAS_LIS": {
-  "bio": "Thomas Warren is 'the first of the family known' in Rev. Thomas Warren's account (1902) of the Warrens of Lisbigny and Stewart's Grove, Queen's County. He was of Lisbigny, was an only surviving child, married, and had a son John. The compiler guessed that a Rev. Ralph Warren, clerk, of Castlejordan in 1619 might have been an ancestor, because the name Ralph recurs in the family. Nothing else is known of him.",
-  "records": [
-   {
-    "label": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), p. 315 (FamilySearch Books, image 330)",
-    "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=330&viewer=picture&o=search&n=0&q=Lisbigny"
-   }
-  ],
-  "checks": [
-   "The Registry of Deeds (from 1708) may hold a lease of Lisbigny to a Thomas Warren; the 1717-1723 memorials show George Stringer of Lisbigny, so the Warrens probably came later."
-  ],
-  "refs": [],
-  "searched": []
- },
- "IPOWERELIZ_LIS": {
-  "bio": "Elizabeth Power (or Le Poer) was the second wife of John Warren of Lisbigny, according to Rev. Thomas Warren's family history (1902). Her children were Thomas and Eliza, who died young, William 'of Lisbigny', several daughters, and John Ralph Warren (died 1862). If William of Lisbigny was Mary Warren's father, she was Mary's grandmother; that link is tentative.",
-  "records": [
-   {
-    "label": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), p. 315 (FamilySearch Books, image 330)",
-    "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=330&viewer=picture&o=search&n=0&q=Lisbigny"
-   }
-  ],
-  "checks": [
-   "Her marriage (about 1780-1790) may be in the Ossory or Leighlin marriage licence bonds (FamilySearch full text) as Warren and Power."
-  ],
-  "refs": [],
-  "searched": []
- },
- "IWARRENJOHNRALPH": {
-  "bio": "John Ralph Warren continued the Warrens of Lisbigny, according to Rev. Thomas Warren's family history (1902). He lived in Upper Baggot Street, Dublin, and died in 1862. He married Caroline Turpin, who died in 1846 aged 56. Of their children only Rev. John Thomas Warren (1820-1897), rector of Ballymascanlon, Co. Louth, for 45 years, grew up; the compiler's information on the family probably came through his line. A John Ralph Warren still held land at Curraclone, Queen's County, in 1844 (Valuation Office books).\n\nHe is shown as a brother of William Warren of Curraghacronacon; that depends on the tentative link between William and this family.",
-  "records": [
-   {
-    "label": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), p. 316 (FamilySearch Books, image 331)",
-    "url": "https://www.familysearch.org/library/books/viewer/104809/?offset=0#page=331&viewer=picture&o=search&n=0&q=Lisbigny"
-   },
-   {
-    "label": "Valuation Office books, 1844: John Ralph Warren, Curraclone, Queen's County (FamilySearch index)",
-    "url": "https://www.familysearch.org/ark:/61903/1:1:QVMG-JN53"
-   }
-  ],
-  "checks": [
-   "His will or administration (1862) in the NAI calendars may name his brother William or his nieces, which would settle the link to Mary Warren."
-  ],
-  "refs": [],
-  "searched": []
- },
- "ICALLAGHANBRIDGET": {
-  "bio": "Bridget Callaghan married Eugene Byrne, a farmer at Gortnahown and later at Graigue, just outside Kilworth, Co. Cork. She is named as the mother in her children's baptisms at Glanworth, among them Catharina (Kate), baptised 12 February 1845, who married Maurice Fitzgerald of Mortlestown, and Bridget, baptised 14 September 1850. Nothing is yet known of her own parents or of her dates.",
+ "I262552052814": {
+  "bio": "Margaret Kennington, the only daughter of Percy Kennington and Olivia Carr, was born on 2 January 1940 and registered at Thomastown, Co. Kilkenny. She grew up at Blackbog, near Kilmoganny, with her brothers, and went to school at the Flood Memorial School and at Stoneyford. She married in Piltown Church, and had four children, Sonja, Thomas, John and Sarah. Margaret taught English and Irish at primary and secondary schools over a long career. She passed on December 25th 2023.",
   "records": [],
   "checks": [
-   "ThruLines, on 15 December 2026, offers Patrick Byrne (1783-1870) and Catherine 'Kate' Hughes (Kelly) as her parents. Rejected: a daughter of Patrick Byrne would have been a Byrne, and Bridget was a Byrne only by her marriage to Eugene. The likelier reading is that the tree behind the suggestion attached Eugene's father to Eugene's wife; that note is on Eugene's page. No DNA supports the pair in any case."
-  ],
-  "refs": [],
-  "searched": [
-   {
-    "date": "15 Dec 2026",
-    "where": "AncestryDNA ThruLines",
-    "what": "parents suggested for Bridget Callaghan",
-    "found": "Patrick Byrne and Catherine Hughes (Kelly), which the surname rules out; no match descends through any other child of theirs. No match names recorded."
-   }
+   "Photographs: the Kennington family album (Facebook, 2022) has her at the Flood Memorial School (possibly 1948), at Stoneyford School with her brothers, a 1960s studio portrait, a graduation photo (about 1958 by the album, though the clothes look 1960s; only a MyHeritage-enhanced copy survives) and several 1960s snapshots, including one with Tilley Quigley, wife of Albert Carr. Where and what she studied, and the year, are still to be recorded."
+  ]
+ },
+ "I262552053461": {
+  "bio": "James (\"Jimmy\") Kennington, the eldest child of Percy Kennington and Olivia Carr, was born in 1938 and registered at Thomastown, Co. Kilkenny. He grew up at Blackbog, near Kilmoganny, and went to Stoneyford School with his brothers and his sister Margaret. He worked for the Ulster Bank and later lived at Dunmore Upper, near Kilkenny, where he died on 1 August 2009. After a funeral service at St Paul's Church, Piltown, he was buried in the churchyard there.",
+  "records": [],
+  "checks": [
+   "The Kennington family album (Facebook, 2022) calls him Jimmy and has him at Stoneyford School with his brothers and sister, in a 1945 snapshot with Bobby and Al, and in a 1960s portrait. His wife and children are not yet in the tree; his 2009 death notice names no relatives."
+  ]
+ },
+ "I262552053539": {
+  "bio": "",
+  "records": [],
+  "checks": [
+   "A William Kennington is shown milking in the yard in the Kennington family album, but the album does not say which William."
+  ]
+ },
+ "I262552510714": {
+  "bio": "",
+  "records": [],
+  "checks": [
+   "To revisit: the Tithe Applotment Books (1823–37, National Archives of Ireland, titheapplotmentbooks.nationalarchives.ie), Kilfinane parish; Griffith's Valuation (askaboutireland.ie) and the Valuation Office revision ('cancelled') books, which track a holding year by year and often give the year of death by a change of occupier, Kilfinane, about 1852: was he still the occupier?; the source of the '1821' residence: almost none of the 1821 census survives for Limerick, so check where the tree got it."
+  ]
+ },
+ "I262553183735": {
+  "bio": "",
+  "records": [],
+  "checks": [
+   "To revisit: the Registry of Deeds name index (irishdeedsindex.net) for McCarthys in Kilfinane and the barony of Coshlea, 1740–1800; the dates in the tree are estimates."
+  ]
+ },
+ "I262557482005": {
+  "bio": "",
+  "records": [],
+  "checks": [
+   "To revisit: the source of her death date (15 May 1819); the Registry of Deeds index for Elliots in Slievardagh and Mullinahone."
+  ]
+ },
+ "IKENHANNAH1901": {
+  "bio": "",
+  "records": [],
+  "checks": [
+   "Jim Kennington's notes list a baptism on 17 Feb 1923 (born 1 Feb) for a child of Hannah Kennington of Ballygowan, probably this Hannah. Not added; check with the family."
   ]
  }
 }
