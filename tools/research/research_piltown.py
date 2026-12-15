@@ -268,7 +268,7 @@ Olivia Carr, the youngest child of William Warren Carr and Sarah Daniel, was bor
 """, [rec("1911 census return, Raheenarran (Form A, p.1)", "nai002626910")], [], [VD, REG])
 
 # ---- McCarthy family notes ----
-R["I262552053082"]["bio"] += "\n\nFamily notes remember Robert as working in a bank, possibly the Royal Irish Bank. When he married Catherine Mary Kickham at St Mary's, Cahir, on 2 September 1941, he was a bank clerk living at Turner's Cross, Cork. The marriage register names his father as "John McCarthy, banker", which does not match Thomas Patrick McCarthy, the farmer and shopkeeper who died in 1913; see the open questions below."
+R["I262552053082"]["bio"] += "\n\nFamily notes remember Robert as working in a bank, possibly the Royal Irish Bank. When he married Catherine Mary Kickham at St Mary's, Cahir, on 2 September 1941, he was a bank clerk living at Turner's Cross, Cork. The marriage register names his father as 'John McCarthy, banker', which does not match Thomas Patrick McCarthy, the farmer and shopkeeper who died in 1913; see the open questions below."
 R["I262552053080"]["checks"].append("A family note calls her 'Catherine McCarthy née Kickham from Kilfinnan, Limerick'. Kilfinane was her husband's home town; her own family were in Youghal and Enniscorthy.")
 
 # ===================== Which Moses? (Dec 2026 research) =====================

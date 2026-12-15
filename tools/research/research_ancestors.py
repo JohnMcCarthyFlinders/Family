@@ -32,7 +32,7 @@ The register of James's wedding, in Kilmoganny parish church, gives more: James 
       fsa("Marriage of Samuel Daniel, son of John, and Mary Flynn, Fiddown, 21 Jan 1863", "QGVD-5BDY"), M1863,
       fsa("Marriage of John Daniel, son of John, and Mary Anne Welwood, 20 Feb 1855", "QGVD-W1ZF"), M1855,
       igr("Death of John Daniel, Raheen, 14 Feb 1864, aged 82, married, labourer; informant his son Samuel", "cide-8652359")],
- [""His wife's name is not known. The baptisms of his sons would be in the Church of Ireland registers of Fiddown or Kilmoganny. Kilmoganny's Church of Ireland baptisms are transcribed on RootsIreland (Kilkenny, Rothe House), which is where the family's copies of the 1854 and 1865 baptisms came from; a search there for Daniel baptisms of the 1820s and 1830s may name John's wife.",
+ ["His wife's name is not known. The baptisms of his sons would be in the Church of Ireland registers of Fiddown or Kilmoganny. Kilmoganny's Church of Ireland baptisms are transcribed on RootsIreland (Kilkenny, Rothe House), which is where the family's copies of the 1854 and 1865 baptisms came from; a search there for Daniel baptisms of the 1820s and 1830s may name John's wife.",
   "Henry Daniel of Raheenarran was the father of Michael Daniel, who married Sarah Richardson at Fiddown in 1860. Henry may be John's brother; nothing yet shows it."],
  [VDA, GVD])
 
