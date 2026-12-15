@@ -2235,7 +2235,20 @@
     "label": "1853 marriage register entry, Kilmoganny parish church (family copy, from the Ancestry gallery)"
    }
   ],
-  "searched": []
+  "searched": [
+   {
+    "date": "14 Dec 2026",
+    "where": "Police Roll of Honour, Kilmoganny graveyard survey, FamilySearch, Ancestry hints",
+    "what": "whether Edward Boyle was the sub-constable killed at Carrickshock, and who his wife was",
+    "found": "The Carrickshock identification stays probable. Mary Boyle, who married Daniel Jaques at Fiddown in 1858, is his daughter and very probably Anne's sister. His wife was not found, and the line was worked to a dead end: what is left is offline, and is listed in TODO_later.md (the PSNI service-record search, the Kilmoganny combined register, the 1821 Fiddown census and the December 1831 newspapers)."
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "the repository's own notes",
+    "what": "whether this line had been worked",
+    "found": "Yes, to a dead end on 14 December 2026. That work was written up in HANDOVER_gen5_Carr.md and in the README, but not in this list, so the page read as untouched. Logged here so it does not look open again."
+   }
+  ]
  },
  "IPOWERMARIA": {
   "bio": "Maria Power, daughter of George Power, married Thomas Daniel, son of John Daniel, at Kilmoganny on 2 August 1858. Thomas farmed at Blackbog, Kilmoganny, until his death in 1905, and their son Robert married Ellen Kennington in 1919.",

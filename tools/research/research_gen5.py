@@ -372,6 +372,12 @@ TL = {
             {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "parents suggested for Mary McCarthy, wife of Edmund O'Neill, and whether any DNA supports them", "found": "John McCarthy (1790-1847) and Mary O'Connor, with one match of 29 cM through a putative sister who married a Curtin. No match names recorded."},
         ],
     },
+    "I262553837179": {
+        "searched": [
+            {"date": "14 Dec 2026", "where": "Police Roll of Honour, Kilmoganny graveyard survey, FamilySearch, Ancestry hints", "what": "whether Edward Boyle was the sub-constable killed at Carrickshock, and who his wife was", "found": "The Carrickshock identification stays probable. Mary Boyle, who married Daniel Jaques at Fiddown in 1858, is his daughter and very probably Anne's sister. His wife was not found, and the line was worked to a dead end: what is left is offline, and is listed in TODO_later.md (the PSNI service-record search, the Kilmoganny combined register, the 1821 Fiddown census and the December 1831 newspapers)."},
+            {"date": "15 Dec 2026", "where": "the repository's own notes", "what": "whether this line had been worked", "found": "Yes, to a dead end on 14 December 2026. That work was written up in HANDOVER_gen5_Carr.md and in the README, but not in this list, so the page read as untouched. Logged here so it does not look open again."},
+        ],
+    },
     "I262558740398": {
         "checks": [
             "ThruLines, on 15 December 2026, offers Richard (or Robert) Gamble, 1744-1797, and Jane Cronyn, 1765-1818, as his parents, and gives him a brother, Dr T C Gamble, 1788-1872. One of John's matches, sharing 13 centimorgans, descends that way, through the doctor's son Thomas W Gamble (1822-1868) and grandson John F Gamble (1864-1939). Thirteen centimorgans at that distance is slight, but the path runs through another child and not through George himself, which is more than almost any other suggestion in this set manages, and it is the only parent lead George has. A doctor is also the kind of man who leaves records: finding Dr T C Gamble, and whether he was a brother of the George who died in 1813 aged twenty-six, would test the whole thing.",
