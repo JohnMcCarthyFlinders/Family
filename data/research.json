@@ -3357,9 +3357,9 @@
   "checks": [
    "Thomas's own parents, wife and dates are unknown. A 'John Lyndon and Alice Clifford' took out an Ossory marriage licence in 1765; they could be Thomas's parents (unproven).",
    "Searched without result (11 Dec 2026): Registry of Deeds index (only memorial 62809 names a Lyndon at Tibrid); FamilySearch full text of the deed books for Tibrid, Tibberaghny, Furness and Lyndon in the 1700s (the machine reading of the early volumes is patchy); Phillimore's Ossory wills index to 1800 (no Lyndon wills in Ossory).",
-   "Decisive next check, on FamilySearch (sign-in needed): Registry of Deeds memorial 30009, Lord Viscount Duncannon to 'Lawden', vol 45 p 456 (transcript film DGS 008088375), registered 1720s. Is the grantee really Lyndon, what land is let, and does it name Furness? Then memorial 32136, Duncannon to Elliott, vol 48 p 432 (film 0522814): is it Tibrid, and does it say who held it before? Either could carry the Lyndon tenancy back from 1737.",
    "Lead for the family's origin: the only Lyndons near Iverk in the deeds before 1800 are in Waterford city and Dungarvan, and Thomas's son Richard worked in Waterford city. Waterford Church of Ireland registers (St Olave's, Holy Trinity, St Patrick's) and the Rev. Edward Lyndon of Dungarvan (died by 1778) are worth a look.",
    "Still open for the earlier Tybroughney tenancy: Eustace's Registry of Deeds abstracts of wills, vols I-III (Irish Manuscripts Commission; only part of vol I read online); eighteenth-century Bessborough estate papers, privately held (enquiries via West Sussex Record Office); the Tithe Applotment Books for Tibberaghny and Fiddown (site down 14-15 Dec 2026). The 1659 census has no Lyndon, and the NLI's Bessborough papers start in 1826, so both are done.",
+   "The two unabstracted Duncannon leases of the 1720s were read on 15 Dec 2026 and neither concerns the Lyndons (see the search log). The earlier Furness and Lyndon lease of Tibrid was probably never registered, or was a sub-letting, so the Registry of Deeds is unlikely to give more; what is left is offline (below).",
    "To prove Thomas > Richard > John: the Bessborough estate rentals 1826-1842 at the National Library of Ireland (MS 29,791 (1)-(17)); the National Archives will calendars after 1858 for Richard (died 1864?) and John (died 1878). The 1831 census extracts for Iverk (FamilySearch film 100158 item 63) cover Tibberaghny, Rathkieran, Kilmacow, Aglish, Pollrone and Clonmore but not Fiddown, so they could show Lyndons at Tybroughney in 1831 but not at Gurtrush."
   ],
   "refs": [],
@@ -3434,6 +3434,18 @@
     "where": "web search",
     "what": "Lyndon with Tybroughney, Tibberaghny, Fiddown or Piltown",
     "found": "Nothing relevant."
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "Registry of Deeds memorial books on FamilySearch (vol 45 p 456, film 008088375, image 235)",
+    "what": "memorial 30009, Lord Duncannon to 'Lawden', in case it was Lyndon",
+    "found": "Not Lyndon. A lease of 14 Oct 1725 from Brabazon, Lord Viscount Duncannon, to James Lowder (or Louder) of Kilmore, Co. Roscommon, of Drumshanbo and other townlands in Kiltoghert parish, Co. Leitrim."
+   },
+   {
+    "date": "15 Dec 2026",
+    "where": "Registry of Deeds memorial books on FamilySearch (vol 48 p 432, film 008093165, image 264)",
+    "what": "memorial 32136, Lord Duncannon to Elliott, in case it was Tibrid",
+    "found": "Not Tibrid. A lease of 4 Feb 1723[/4] to Robert Elliot of Clonmore, gent, of part of the lands of Fiddown, between the River Suir, Clonmore, Curlanough [Corlahan?] and the road to the street before the Great House of Fiddown; lives of Robert, his brother Edward Elliot and John Bowers junior; rent 80 pounds; registered 20 Jun 1726. No Lyndon or Furness."
    }
   ]
  },

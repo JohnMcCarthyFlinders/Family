@@ -48,7 +48,7 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 
 ### Registry of Deeds, Henrietta Street, Dublin (memorial books; many are also on FamilySearch full text)
 - **Warren of Lisbigny / Stewart's Grove / Curraghacronacon** (`IWARRENTHOMAS_LIS`, `IWARRENJOHN_LIS`, `IWARRENWILL`). Read the 1717–1723 George Stringer of Lisbigny deeds, which convey "Lisbigny, Clonkeen and Curragh…". Also read the 1848 and 1865–1871 Curraghacronacon memorials for Warren.
-- **Lyndon tenancy of Tybroughney** (`ILYNDONTHOMAS1811`). The online index is done (15 Dec 2026). What is left is reading memorial books. Memorial 30009 (Lord Duncannon to "Lawden", vol 45 p 456, 1720s): is it Lyndon, and which land? Memorial 32136 (Duncannon to Elliott, vol 48 p 432): is it Tibrid, and who held it before? Both are also on FamilySearch, signed in. Also Eustace's abstracts of wills, vols I-III, for Lyndon and Furness.
+- **Lyndon tenancy of Tybroughney** (`ILYNDONTHOMAS1811`). The online index is done (15 Dec 2026). Memorials 30009 and 32136 were read on FamilySearch the same night and are not relevant. Left: Eustace's abstracts of wills, vols I-III, for Lyndon and Furness.
 - **Kilmacow vestry book** (held by the Dean of Waterford; has some Fiddown entries 1698-1723): Lyndon or Furness.
 - **McCarthys of Kilfinane / Coshlea, 1740–1800** (`I262553183735`). **Elliots** of Slievardagh / Mullinahone (`I262557482005`).
 
