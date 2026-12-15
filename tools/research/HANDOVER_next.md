@@ -2,7 +2,7 @@
 
 Repo: JohnMcCarthyFlinders/Family, cloned at `/home/claude/family` (add it with add_repo if the clone is missing). Ancestry tree: "McCarthy Family Tree", id 195534832, ancestry.com.au. Read `tools/research/README.md` first (pipeline, John's rules, row tracker, Ancestry notes), then `HANDOVER_gen5_Carr.md` (workflow and site tips that still apply) and `TODO_later.md` (Ireland-trip archive work and websites to recheck).
 
-## First task: the AncestryDNA parent split has arrived
+## First task: the AncestryDNA parent split has arrived (DONE 15 Dec 2026: results logged in README 'AncestryDNA (15 Dec 2026)'; ThruLines check still open)
 John reports the "By parent" results (maternal/paternal, and possibly grandparent) are now available. Not yet looked at, and nothing about it is logged.
 1. Open ancestry.com.au/dna, then the DNA summary and the "By parent" tab (DNA test id F4D95F27-8D5B-480C-8468-A9A002846DCF). Read the ethnicity regions per side; Origins was also being reprocessed with SideView, so the old figures (Leinster 47%, Munster 24%, 12 regions) may have changed.
 2. Record the result in the README DNA-status line and in `tools/research/research_gen5.py` where useful. Do not record any DNA match names.
