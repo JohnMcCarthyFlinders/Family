@@ -247,7 +247,7 @@ details .body a{display:inline-block;margin:2px 10px 2px 0;font-size:14.5px}
 #mLegend{z-index:500;display:flex;flex-wrap:wrap;gap:4px 12px;max-width:calc(100% - 340px)}
 #mLegend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:4px;vertical-align:-1px}
 #mLegend i.ap{border:1.5px dashed #777;background:transparent}
-#mLegend i.cty{border:1.5px dashed #777;background:rgba(120,120,120,.12);width:16px;height:16px}
+#mLegend i.cty{border:1.5px dotted #777;background:transparent}
 .mpop{font:14px/1.4 var(--sans)}
 .mpop ul{list-style:none;padding:0;margin:6px 0;max-height:220px;overflow:auto}
 .mpop li{padding:2px 0;border-bottom:1px solid #eee}
@@ -848,7 +848,8 @@ function mediaCard(k){
 let GEO = {}, theMap = null, pathLayer = null;
 const mapState = {who:"all", types:{BIRT:1,BAPM:1,MARR:1,RESI:1,DEAT:1,BURI:1,OCCU:1,PROB:0}, y0:1400, y1:2030};
 const geoOfAny = place => place ? GEO[place.trim()] : null;
-/* Places recorded only to a county are drawn as an area; only to a country or state, not at all. */
+/* Places recorded only to a county are shown only for people with no town or townland anywhere,
+   as a small dotted ring at the middle of the county; places naming only a country or state, not at all. */
 const geoOf = place => { const g = geoOfAny(place); return g && g.level === "country" ? null : g; };
 const geoPrecise = place => { const g = geoOfAny(place); return g && !g.level ? g : null; };
 const SURN_COL = ["#3d5f7a","#8a4a52","#a87c2f","#476b55","#6b4f8a","#2f7f84","#9a5b2e","#5e6b2f"];
@@ -889,13 +890,16 @@ function mapEvents(){
   mapEvents.vague = 0;
   const geoOf = place => { const g = geoOfAny(place); if (g?.level === "country"){ mapEvents.vague++; return null; } return g; };
   const keep = id => mapState.who === "all" ? blood.has(id) : anc.has(id);
+  const hasPoint = id => { const p = P[id]; return !!p && [...p.events, ...(p.fams||[]).flatMap(f => F[f]?.events || [])].some(e => geoPrecise(e.place)); };
   Object.values(P).forEach(p => {
     if (!keep(p.id)) return;
-    p.events.forEach(e => { const g = geoOf(e.place); if (g && mapState.types[e.type]) out.push({pid:p.id, e, g}); });
+    const pt = hasPoint(p.id);
+    p.events.forEach(e => { const g = geoOf(e.place); if (g && mapState.types[e.type] && !(pt && g.level === "county")) out.push({pid:p.id, e, g}); });
   });
   Object.values(F).forEach(f => f.events.forEach(e => {
     const g = geoOf(e.place), who = [f.husb, f.wife].filter(x => x && P[x]).sort((a,b) => keep(b) - keep(a));
     if (!who.length || !keep(who[0])) return;
+    if (g?.level === "county" && who.every(hasPoint)) return;
     if (g && who.length && mapState.types[e.type]) out.push({pid:who[0], with:who[1], e, g});
   }));
   return out.filter(x => { const y = x.e.sort?.[0]; return y == null ? mapState.y0 <= 1700 : y >= mapState.y0 && y <= mapState.y1; });
@@ -944,13 +948,13 @@ function viewMap(){
       }
       const op = g.approx ? 0.15 : faint ? 0.28 : 0.6;
       const mk = g.level === "county"
-        ? L.circle([g.lat, g.lon], {radius: 22000, color: colour, weight: 1.5, dashArray: "6 5", fillColor: colour, fillOpacity: 0.07}).addTo(layer)
+        ? L.circleMarker([g.lat, g.lon], {radius: 4 + Math.sqrt(ppl)*2, color: colour, weight: 1.5, dashArray: "2 3", fill: false}).addTo(layer)
         : L.circleMarker([g.lat, g.lon], {radius: 5 + Math.sqrt(ppl)*2.6, color: colour, weight: g.approx?1.5:2, dashArray: g.approx?"3 3":null, fillColor: colour, fillOpacity: op}).addTo(layer);
       items.sort((a,b)=>(a.e.sort?.[0]??9999)-(b.e.sort?.[0]??9999));
       const pl = placeFor(items[0].e.place);
       const places = [...new Set(items.map(x=>x.e.place))];
       mk.bindPopup(() => `<div class="mpop"><b>${esc(places[0])}</b>${places.length>1?`<small> and ${places.length-1} spelling${places.length>2?"s":""}</small>`:""}
-        ${g.level==="county"?`<div class="note">Recorded only as ${esc(g.area)}, with no town or townland, so this is shown as an area around the middle of the county, not a point.</div>`:g.approx?`<div class="note">Approximate position: only ${esc(g.q.split(",")[0])} could be found on the map.</div>`:""}
+        ${g.level==="county"?`<div class="note">Recorded only as ${esc(g.area)}, with no town or townland, so this is shown at the middle of the county. It appears only for people with no town or townland recorded anywhere.</div>`:g.approx?`<div class="note">Approximate position: only ${esc(g.q.split(",")[0])} could be found on the map.</div>`:""}
         <ul>${items.slice(0,60).map(x=>`<li><span class="y">${x.e.sort?.[0]??"?"}</span> ${esc(x.e.label)} · <a href="#" onclick="toggleCard('p','${x.pid}');return false">${esc(name(P[x.pid]))}</a>${byRel&&relShort(x.pid)?` <span class="rt ${relGroup(x.pid)}">${esc(relShort(x.pid))}</span>`:""}${x.with?` &amp; <a href="#" onclick="toggleCard('p','${x.with}');return false">${esc(name(P[x.with]))}</a>${byRel&&relShort(x.with)?` <span class="rt ${relGroup(x.with)}">${esc(relShort(x.with))}</span>`:""}`:""}</li>`).join("")}</ul>
         ${pl?`<button class="btn" onclick="toggleCard('pl','${pl.key}')">📍 Pin card for ${esc(pl.name)}</button>`:""}</div>`, {maxWidth: 340});
       mk.bindTooltip(`${esc(g.level==="county" ? g.area+" (county only)" : places[0].split(",")[0])} · ${ppl} ${ppl===1?"person":"people"}${relTip?` (${esc(relTip)})`:""}`);
@@ -958,7 +962,7 @@ function viewMap(){
     });
     $("#mLegend").innerHTML = (byRel
       ? REL_LEG.map(([k,l])=>`<span><i style="background:${REL_COL[k]}"></i>${esc(l)}</span>`).join("") + `<span><i class="faint"></i>paler: no one there has a recorded religion (inferred from family or period)</span>`
-      : top.map(s=>`<span><i style="background:${col(s)}"></i>${esc(s)}</span>`).join("")) + `<span><i class="ap"></i>approximate</span><span><i class="cty"></i>county only (no town recorded)</span>${mapEvents.vague?`<span>${mapEvents.vague} record${mapEvents.vague>1?"s":""} naming only a country or state ${mapEvents.vague>1?"are":"is"} not shown.</span>`:""}<span>Pinned people's life paths are drawn as lines.</span>`;
+      : top.map(s=>`<span><i style="background:${col(s)}"></i>${esc(s)}</span>`).join("")) + `<span><i class="ap"></i>approximate</span><span><i class="cty"></i>county only: people with no town recorded anywhere</span>${mapEvents.vague?`<span>${mapEvents.vague} record${mapEvents.vague>1?"s":""} naming only a country or state ${mapEvents.vague>1?"are":"is"} not shown.</span>`:""}<span>Pinned people's life paths are drawn as lines.</span>`;
     if (fit && pts.length) theMap.fitBounds(pts, {padding:[40,40], maxZoom:9});
     drawPaths();
   };
