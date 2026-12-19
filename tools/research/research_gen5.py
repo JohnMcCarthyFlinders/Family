@@ -212,6 +212,8 @@ GEN5 = {
         ],
         "searched": [
             {"date": "14 Dec 2026", "where": "Civil death registers, Carrick-on-Suir union (images downloaded by John McCarthy)", "what": "John Daniel, 1864 (82) and 1866 (70)", "found": "1864: died 14 Feb at Raheen, married, 82, labourer, informant Samuel Daniel (his son), present: this is John of Raheen. 1866: widower in Carrick workhouse, 70: someone else", "url": "https://www.irishgenealogy.ie/view/?record_id=cide-8652359"},
+            {"date": "19 Dec 2026", "where": "irishgenealogy.ie civil death index", "what": "Patrick Daniel, death 1893-95", "found": "One fit: Patrick Daniel, died 1895 (registered), aged 84, Carrick-on-Suir district (cide-4018025). Age 84 gives birth about 1810-11, matching ThruLines (which says 1894). The register image would give townland, informant and occupation; it needs John to read it.", "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4018025"},
+            {"date": "19 Dec 2026", "where": "irishgenealogy.ie civil marriage index", "what": "Daniel marriages in Carrick-on-Suir district, 1845-1900", "found": "49 indexed; the index gives no fathers, so none can be tied to Patrick without the images. One candidate for ThruLines' Rebecca Daniel (1845-1920): Rebecca Daniel married John Power on 29 Apr 1893 (cima-2583222), unconfirmed. Richard Daniel (1841-1908) not yet looked for.", "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2583222"},
         ],
     },
     "IDANHENRYSR": {
@@ -327,6 +329,7 @@ TL = {
             {"date": "15 Dec 2026", "where": "Ancestry, Ireland Catholic Parish Registers (index)", "what": "baptism of an Edmund O'Neill, 1805-1815, Co. Cork", "found": "Nothing in or near Aghada or Killeagh. The ten indexed Edmund O'Neill baptisms of those years are in Tipperary, Kilkenny and Dublin.", "url": ANC},
             {"date": "15 Dec 2026", "where": "Ancestry, Ireland Catholic Parish Registers (index)", "what": "marriage of an Edmund O'Neill to a Mary McCarthy, about 1830-1850", "found": "Not in the index; the Killeagh register would have to be read image by image"},
             {"date": "15 Dec 2026", "where": "AncestryDNA ThruLines", "what": "whether the Philip O'Neill suggestion has DNA behind it", "found": "Yes, weakly: five matches of 10 to 18 cM through two putative sisters of Edmund (a Terry line and an O'Connell line). No match names recorded."},
+            {"date": "19 Dec 2026", "where": "registers.nli.ie, Killeagh marriages (microfilm 04992/04, images 39-40)", "what": "marriage of Edmund O'Neill and Mary McCarthy: the 1837 marriages and the 1838-39 spread", "found": "Not found. Read by zoom from the NLI viewer; the 1837 entries show no O'Neill or Neill, and the 1838-39 spread shows only a James Neile and Mary Evans. Handwriting is faint and some lines are illegible, so this is not a clean negative. Years 1822-36 and 1840-45 remain unread. Use the viewer's Filter Events/Dates (Select Year, then Apply) to jump to a year.", "url": "https://registers.nli.ie/registers/vtls000634263?locale=en#page/39/mode/1up"},
         ],
     },
     "I262557481475": {

@@ -78,3 +78,7 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 | seekingmyroots.com PDF of *The Warren Family* (1902) | 14 Dec 2026 | Not needed: read on FamilySearch Books instead (item 104809) |
 | HathiTrust (bot check) | 14 Dec 2026 | Not needed |
 | irishgenealogy.ie register PDFs, from this workspace | 15 Dec 2026 | Not a site outage: the workspace's network settings refuse the host, so the PDFs cannot be downloaded or converted here. Its search and view pages read fine. John reads the register pages himself. |
+
+### Added 19 Dec 2026 (for John to read, or for a later session)
+- **Patrick Daniel's death register image** (died 1895, aged 84, Carrick-on-Suir; `IDANHENRYSR` / `I262553837161` pages): https://www.irishgenealogy.ie/view/?record_id=cide-4018025 then "View record image". Look for: townland, occupation, informant (a child?), and the exact date. Then the marriage of Rebecca Daniel to John Power, 29 Apr 1893: https://www.irishgenealogy.ie/view/?record_id=cima-2583222 (father's name and occupation).
+- **Killeagh marriages 04992/04 (NLI viewer):** 1837 and 1838-39 read, no Edmund O'Neill. Still to read: 1822-36 and 1840-45. https://registers.nli.ie/registers/vtls000634263 (Filter Events/Dates, pick the year, Apply).
