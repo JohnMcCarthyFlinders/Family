@@ -91,3 +91,5 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 - **1901 Daniels of Raheenarran:** George (b. about 1852) and William (b. about 1867) do not appear at Raheenarran in 1901. Try the 1901 census with townland spellings Raheenaran, Rahenarran, Boolyglass, and by first name George/William Daniel in Kilkenny. Then George marriage about 1892 (Annie, Tipperary, maybe Switzer) and William marriage about 1906-08 (Hannah Quigley, Waterford) in the civil index.
 
 - **CORRECTION (20 Dec):** George (b. about 1852) and William (b. about 1867) Daniel of Raheenarran are probably sons of James Daniel and Anne Boyle (Sarah Daniel Carr, their daughter, lived beside them). Check civil births 1864-70 and the 1893 death informant; add them to the tree only once evidence is seen.
+
+- **Census gaps:** see `census_gaps.md` (43 households, 171 person-census gaps, 20 Dec 2026). Work through by surname + county CSV exports.
