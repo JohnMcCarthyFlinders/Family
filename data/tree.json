@@ -3106,6 +3106,18 @@
      ],
      "place": "Kilfinane, Limerick, Ireland",
      "note": "Probable: Catherina, daughter of John Dillane [Dillon] and Ellen [Q]uaid [?, under an ink blot] of Kilfinane; sponsors William Brien and Johanna Dillon (register image read)"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Main Street, Kilfinnane, Limerick, Ireland",
+     "note": "PROBABLE. Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Kate McCarthy, 73, widow, shopkeeper, born Co. Limerick, head (house 29). The export lists only McCarthys, so others in the house are not shown; the form image would settle it"
     }
    ],
    "media": [],
@@ -3608,6 +3620,18 @@
      ],
      "place": "Ballyneale, Tipperary, Ireland",
      "note": "Probable: Mary, daughter of Michael Walsh and Margaret Mara; sponsors Thomas Walsh and Mary Quinn"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Castlejohn, Newtown, Tipperary, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Mary Kickham, 72, head, born Co. Kilkenny (widowed since 1907)"
     }
    ],
    "media": [
@@ -3913,8 +3937,8 @@
       3,
       31
      ],
-     "place": "Newtown, Tipperary, Ireland",
-     "note": "Marital Status: Single; Relation to Head: Son",
+     "place": "Castlejohn, Newtown, Tipperary, Ireland",
+     "note": "Marital Status: Single; Relation to Head: Son; Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: John Kickham, 63, slate maker; Mary, 58, wife, born Co. Kilkenny; Michael, 26, slate maker; Mary, 19, housekeeper",
      "cites": [
       {
        "s": "S908238036"
@@ -4002,8 +4026,8 @@
       3,
       31
      ],
-     "place": "Newtown, Tipperary, Ireland",
-     "note": "Marital Status: Single; Relation to Head: Daughter",
+     "place": "Castlejohn, Newtown, Tipperary, Ireland",
+     "note": "Marital Status: Single; Relation to Head: Daughter; Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: John Kickham, 63, slate maker; Mary, 58, wife, born Co. Kilkenny; Michael, 26, slate maker; Mary, 19, housekeeper",
      "cites": [
       {
        "s": "S908238036"
@@ -4106,8 +4130,8 @@
       4,
       2
      ],
-     "place": "Fiddown, Kilkenny, Ireland",
-     "note": "Relation to Head: Head; Marital Status: Married",
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Relation to Head: Head; Marital Status: Married; Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: James Kennington, 37, farmer, head; Maggie, 33, wife (married 5 years, 2 children born, 1 living); Moses, 4, son",
      "cites": [
       {
        "s": "S908185575"
@@ -4134,6 +4158,18 @@
       7,
       26
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: James Kennington, 27, son, unmarried, farmer's son, in his widowed father Moses's household"
     }
    ],
    "media": [],
@@ -4212,8 +4248,8 @@
       4,
       2
      ],
-     "place": "Fiddown, Kilkenny, Ireland",
-     "note": "Relation to Head: Wife; Marital Status: Married",
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Relation to Head: Wife; Marital Status: Married; Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: James Kennington, 37, farmer, head; Maggie, 33, wife (married 5 years, 2 children born, 1 living); Moses, 4, son",
      "cites": [
       {
        "s": "S908185575"
@@ -4848,6 +4884,18 @@
       3,
       12
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Moses Kennington, 72, widower, farmer, head; with his son James, 27"
     }
    ],
    "media": [],
@@ -8103,8 +8151,8 @@
       3,
       31
      ],
-     "place": "Kilmeadan, Waterford, Ireland",
-     "note": "Marital Status: Widower; Relation to Head: Head of Family",
+     "place": "Cullenagh, Kilmeaden, Waterford, Ireland",
+     "note": "Marital Status: Widower; Relation to Head: Head of Family; Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Richard Gamble, 88, widower, farmer and householder, Irish and English speaker, head; with his son Richard, 40",
      "cites": [
       {
        "s": "S908238036"
@@ -8384,6 +8432,18 @@
       6
      ],
      "place": "Graigavine, Clonmore, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: James Kennington, 40, farmer, head; Hannah, 26, wife (married 7 years, 4 children born, 4 living); Ralph 6, Maggie 4, John 2, Ellie 1"
     }
    ],
    "media": [],
@@ -8412,9 +8472,9 @@
     {
      "type": "BIRT",
      "label": "Birth",
-     "date": "1880",
+     "date": "abt 1874",
      "sort": [
-      1880,
+      1874,
       0,
       0
      ],
@@ -8423,7 +8483,8 @@
       {
        "s": "S908238036"
       }
-     ]
+     ],
+     "note": "Corrected 20 Dec 2026 from 1880: aged 27 in the 1901 census (Corloughan) and 37 in 1911 (Dowling), both pointing to about 1874"
     },
     {
      "type": "RESI",
@@ -8440,6 +8501,18 @@
        "s": "S908238036"
       }
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Lizzie Daniel, 37, wife (married 6 years, 3 children born, 3 living), in Richard Daniel's household, with daughter Margaret, 4"
     }
    ],
    "media": [],
@@ -8517,6 +8590,18 @@
       3,
       3
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Ellen Kennington, 31, sister-in-law, unmarried, in the household of Richard and Lizzie Daniel"
     }
    ],
    "media": [],
@@ -8858,6 +8943,18 @@
       16
      ],
      "place": "Piltown, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: John Kennington, 28, farmer, head; Hannah, 32, wife; Margaret, 2; Hannah, 0 (townland spelt Ballygown)"
     }
    ],
    "media": [],
@@ -10759,8 +10856,8 @@
       4,
       2
      ],
-     "place": "Fiddown, Kilkenny, Ireland",
-     "note": "Relation to Head: Son; Marital Status: Single",
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Relation to Head: Son; Marital Status: Single; Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: James Kennington, 37, farmer, head; Maggie, 33, wife (married 5 years, 2 children born, 1 living); Moses, 4, son",
      "cites": [
       {
        "s": "S908185575"
@@ -14485,8 +14582,8 @@
       3,
       31
      ],
-     "place": "Kilmeadan, Waterford, Ireland",
-     "note": "Marital Status: Single; Relation to Head: Son",
+     "place": "Cullenagh, Kilmeaden, Waterford, Ireland",
+     "note": "Marital Status: Single; Relation to Head: Son; Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Richard Gamble, 40, son, unmarried, farmer, in his father's household",
      "cites": [
       {
        "s": "S908238036"
@@ -14503,6 +14600,18 @@
       8
      ],
      "place": "Kilmeadan, County Waterford, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Cullenagh, Kilmeaden, Waterford, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Richard Gamble, farmer, head (age misread in the index); Margaret Louisa, 34, wife, married 1 year, 1 child born"
     }
    ],
    "media": [],
@@ -14854,6 +14963,18 @@
       6,
       14
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: James Kennington, 40, farmer, head; Hannah, 26, wife (married 7 years, 4 children born, 4 living); Ralph 6, Maggie 4, John 2, Ellie 1"
     }
    ],
    "media": []
@@ -14899,6 +15020,18 @@
       7,
       8
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: James Kennington, 40, farmer, head; Hannah, 26, wife (married 7 years, 4 children born, 4 living); Ralph 6, Maggie 4, John 2, Ellie 1"
     }
    ],
    "media": [
@@ -16730,6 +16863,30 @@
       29
      ],
      "place": "Ballygowan, Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: John Kennington, 28, farmer, head; Hannah, 32, wife; Margaret, 2; Hannah, 0 (townland spelt Ballygown)"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Hannah Kennington, 42, head, farmer's wife (married 13 years, 9 children born, 7 living); Margaret 11, Ralph 10, Michael 9, Hannah 8, Roseanna 7, Robert 6, Richard 5. Her husband John was away on census night"
     }
    ],
    "media": [],
@@ -16766,6 +16923,30 @@
       8,
       29
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: John Kennington, 28, farmer, head; Hannah, 32, wife; Margaret, 2; Hannah, 0 (townland spelt Ballygown)"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Hannah Kennington, 42, head, farmer's wife (married 13 years, 9 children born, 7 living); Margaret 11, Ralph 10, Michael 9, Hannah 8, Roseanna 7, Robert 6, Richard 5. Her husband John was away on census night"
     }
    ],
    "media": [],
@@ -16802,6 +16983,30 @@
       3,
       18
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: 'Ralphie Kennington', 1, grandson, in the household of his grandparents Ralph and Margaret Kennington"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Hannah Kennington, 42, head, farmer's wife (married 13 years, 9 children born, 7 living); Margaret 11, Ralph 10, Michael 9, Hannah 8, Roseanna 7, Robert 6, Richard 5. Her husband John was away on census night"
     }
    ],
    "media": [],
@@ -16838,6 +17043,30 @@
       2,
       21
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: John Kennington, 28, farmer, head; Hannah, 32, wife; Margaret, 2; Hannah, 0 (townland spelt Ballygown)"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Hannah Kennington, 42, head, farmer's wife (married 13 years, 9 children born, 7 living); Margaret 11, Ralph 10, Michael 9, Hannah 8, Roseanna 7, Robert 6, Richard 5. Her husband John was away on census night"
     }
    ],
    "media": [],
@@ -16874,6 +17103,18 @@
       5,
       11
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Hannah Kennington, 42, head, farmer's wife (married 13 years, 9 children born, 7 living); Margaret 11, Ralph 10, Michael 9, Hannah 8, Roseanna 7, Robert 6, Richard 5. Her husband John was away on census night"
     }
    ],
    "media": [],
@@ -16921,6 +17162,18 @@
       13
      ],
      "place": "Dowling, Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Hannah Kennington, 42, head, farmer's wife (married 13 years, 9 children born, 7 living); Margaret 11, Ralph 10, Michael 9, Hannah 8, Roseanna 7, Robert 6, Richard 5. Her husband John was away on census night"
     }
    ],
    "media": [],
@@ -17015,6 +17268,18 @@
       16
      ],
      "place": "Ballygowan, Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Hannah Kennington, 42, head, farmer's wife (married 13 years, 9 children born, 7 living); Margaret 11, Ralph 10, Michael 9, Hannah 8, Roseanna 7, Robert 6, Richard 5. Her husband John was away on census night"
     }
    ],
    "media": [],
@@ -17051,6 +17316,18 @@
       4,
       3
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Hannah Kennington, 42, head, farmer's wife (married 13 years, 9 children born, 7 living); Margaret 11, Ralph 10, Michael 9, Hannah 8, Roseanna 7, Robert 6, Richard 5. Her husband John was away on census night"
     }
    ],
    "media": [],
@@ -17077,6 +17354,18 @@
       6
      ],
      "place": "Dowling, Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Richard Daniel, 38, farmer, Church of Ireland, head; Lizzie, 37, wife; Margaret, 4, daughter; Ellen Kennington, 31, sister-in-law"
     }
    ],
    "media": [],
@@ -18623,6 +18912,30 @@
      ],
      "place": "Kilmeadan, Waterford, Ireland",
      "note": "Civil death register, Waterford district, 1912: George Gamble, aged 72, which fits the bible's birth date exactly (irishgenealogy.ie cide-5223132). Register image not yet read."
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Cullenagh, Kilmeaden, Waterford, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: George Gamble, 62, farmer, head; Anne, 48, wife, born Co. Tipperary; Richard 24, Jane 19, Thomas 16, George 15, Sarah 11, Anne 8, Charles 6, Joseph Arthur 2"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Cullenagh, Kilmeaden, Waterford, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: George Gamble, 71, farmer, head; Anne, 58, wife, born Co. Tipperary (married 37 years, 14 children born, 9 living); Richard 34, George 24, Sarah 21, Annie 17, Charles 16, Joseph 12"
     }
    ],
    "media": [],
@@ -18957,6 +19270,123 @@
    "events": [],
    "media": [],
    "cites": []
+  },
+  "IKENRALPH1905": {
+   "id": "IKENRALPH1905",
+   "given": "Ralph",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "F23"
+   ],
+   "fams": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1905",
+     "sort": [
+      1905,
+      0,
+      0
+     ],
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+     "note": "Estimated from the 1911 census age"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: James Kennington, 40, farmer, head; Hannah, 26, wife (married 7 years, 4 children born, 4 living); Ralph 6, Maggie 4, John 2, Ellie 1"
+    }
+   ]
+  },
+  "IKENMARGARET1907": {
+   "id": "IKENMARGARET1907",
+   "given": "Margaret (Maggie)",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "F23"
+   ],
+   "fams": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1907",
+     "sort": [
+      1907,
+      0,
+      0
+     ],
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+     "note": "Estimated from the 1911 census age"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: James Kennington, 40, farmer, head; Hannah, 26, wife (married 7 years, 4 children born, 4 living); Ralph 6, Maggie 4, John 2, Ellie 1"
+    }
+   ]
+  },
+  "IKENELLEN1910": {
+   "id": "IKENELLEN1910",
+   "given": "Ellen (Ellie)",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "F23"
+   ],
+   "fams": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1910",
+     "sort": [
+      1910,
+      0,
+      0
+     ],
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+     "note": "Estimated from the 1911 census age"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: James Kennington, 40, farmer, head; Hannah, 26, wife (married 7 years, 4 children born, 4 living); Ralph 6, Maggie 4, John 2, Ellie 1"
+    }
+   ]
   }
  },
  "families": {
@@ -19356,7 +19786,10 @@
    "husb": "I262557103918",
    "wife": "I262567801132",
    "chil": [
+    "IKENRALPH1905",
+    "IKENMARGARET1907",
     "I262566991156",
+    "IKENELLEN1910",
     "IKENELIZESTHER1913"
    ],
    "events": [
@@ -21327,7 +21760,8 @@
    "Named in her husband's 1889 bible entry as 'Catherine, second daughter of Robert Acheson of Comragh', born 19 September 1817, and again in his 1896 note as 'my dearly beloved wife Catherine, daughter of Robert Acheson of Comragh', who 'died on June 3, 1896, at 11 A.M., aged seventy-eight years'. Her civil death entry (Waterford district, 1896) gives her age as 78, which agrees (irishgenealogy.ie cide-4110857)."
   ],
   "I262552579584": [
-   "Duplicate John Kickham (Patrick Joseph's father) merged."
+   "Duplicate John Kickham (Patrick Joseph's father) merged.",
+   "Next door at Castlejohn in 1901 and 1911 was another Kickham widow, Catherine (56 in 1901, 69 in 1911), also born in Co. Kilkenny, with her son John (19, then 30). Kickham servants Thomas (36) and Martin (34) worked at Castlejohn in 1911. Probably his brother's family; not yet placed."
   ],
   "I262552579585": [
    "Duplicate Mary Walsh (Patrick Joseph's mother) merged.",
@@ -21404,7 +21838,8 @@
   ],
   "I262553184620": [
    "Death corrected from 12 Sep 1906 to March 1906: he was buried on 12 Mar 1906, aged 79, and his son James's marriage in July 1906 calls him deceased.",
-   "Buried 12 March 1906 from The Avenue, aged 79 (so born about 1827, not 1832) (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
+   "Buried 12 March 1906 from The Avenue, aged 79 (so born about 1827, not 1832) (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
+   "Two more Kennington households lived at Ballyglassoon: in 1901 Ralph, 57, with his sister Catherine, 52, and Richard, 50, with his son Ralph, 29; in 1911 the elder Ralph (given as 72) and the younger Ralph (40). Neither the older Ralph (born about 1844) nor Richard (about 1851) is in the tree; probably cousins."
   ],
   "I262557103929": [
    "Removed 'Kenmare' as her birthplace (a mix-up with the Kerry Kenningtons); she was of Corloughan."
@@ -21566,7 +22001,8 @@
    "Married John Henry Williams in Piltown Church (parish of Fiddown) by licence on 19 Dec 1877 (civil register, Carrick-on-Suir district, no. 86; read by John McCarthy): both of full age; he a bachelor and gardener of Knocktopher, son of John Williams, farmer; she a spinster of Gortrush, daughter of John Lyndon, farmer. Witnesses Alexander McKinley and Anne Lyndon. In 1901 she was 48, married, living at Gortrush with her brother John."
   ],
   "ILYNDONJOHN1857": [
-   "Farmer at Gortrush, single, Church of Ireland: head of the house in 1901 (44, with his sisters Sarah Williams and Annie Keeffe and his nephew Joseph Doherty) and in 1911 (54, with his sister Ann). Very probably the John Lyndon who witnessed the Kennington weddings of 1904."
+   "Farmer at Gortrush, single, Church of Ireland: head of the house in 1901 (44, with his sisters Sarah Williams and Annie Keeffe and his nephew Joseph Doherty) and in 1911 (54, with his sister Ann). Very probably the John Lyndon who witnessed the Kennington weddings of 1904.",
+   "Next door at Gortrush in 1901 was William Lyndon, 80, with his children Edmond (45), Ellen (42) and Stasia (40); in 1911 Edmond, Ellen and Stasia were still there. Not yet placed; perhaps the family of a brother of John Lyndon senior."
   ],
   "ILYNDONANN": [
    "Witness, as Anne Lyndon, to her sister Sarah's marriage in 1877; living with her brother John at Gortrush in 1911, aged 56, single. The 'Annie Keeffe', 46, married, listed as John's sister in 1901 may be her under a mistaken surname, or another sister."
@@ -21608,7 +22044,8 @@
    "Probably the Robert Kennington buried 16 June 1970, aged 65, from Ballygowan (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
   ],
   "I262557103919": [
-   "Married (as Eliza Kennington of Corlohan) Richard Daniel, farmer of Dowling, son of Richard Daniel, farmer, at Piltown Church on 6 October 1904; witnesses James and Maggie Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
+   "Married (as Eliza Kennington of Corlohan) Richard Daniel, farmer of Dowling, son of Richard Daniel, farmer, at Piltown Church on 6 October 1904; witnesses James and Maggie Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
+   "Birth year corrected from 1880 to about 1874 (20 Dec 2026): she was 27 at Corloughan in 1901 and 37 at Dowling in 1911."
   ],
   "I262553185315": [
    "Married John Newman, farmer of Rogerstown, son of Daniel Newman, veterinary surgeon, at Fiddown Church on 4 March 1854; she was of The Avenue, daughter of Moses Kennington, shoemaker. Witnesses Dan Newman and Moses Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
@@ -21743,6 +22180,24 @@
   ],
   "IGAMBLESUSAN1847": [
    "The 1936 transcription has 'Grandmother Johnston' pencilled against her name, and the copy was described as coming 'from the Johnstons on Harstone'. She married Edward Johnston in the Waterford district on 7 January 1874 (civil index), so the bible came down through her family."
+  ],
+  "IKENJOHN1904": [
+   "Not in his family's 1911 census return at Ballygowan; his mother then had 7 of 9 children living, so he had probably died young."
+  ],
+  "IKENRALPH1905": [
+   "Added 20 Dec 2026 from the 1911 census of Corloughan, Fiddown, where this child is listed with James and Hannah Kennington. Birth register entry not yet looked for."
+  ],
+  "IKENMARGARET1907": [
+   "Added 20 Dec 2026 from the 1911 census of Corloughan, Fiddown, where this child is listed with James and Hannah Kennington. Birth register entry not yet looked for."
+  ],
+  "IKENELLEN1910": [
+   "Added 20 Dec 2026 from the 1911 census of Corloughan, Fiddown, where this child is listed with James and Hannah Kennington. Birth register entry not yet looked for."
+  ],
+  "I262558740405": [
+   "Married about 1910: the 1911 census at Cullenagh lists his wife Margaret Louisa, 34, married 1 year. Her surname and the marriage entry have not been looked for."
+  ],
+  "IGAMBLEGEORGE1839": [
+   "In the 1901 and 1911 censuses at Cullenagh, next to his father, with his wife Anne (born Co. Tipperary about 1853; married about 1874; 14 children, 9 living in 1911). Children named in the returns: Richard (about 1877), Jane (1882), Thomas (1885), George (1886), Sarah (1890), Anne (1893), Charles (1895) and Joseph Arthur (1899). Not yet added to the tree."
   ]
  },
  "corrections": [
@@ -21829,7 +22284,8 @@
   "Wife of John Daniel of Raheen named tentatively as Mary (d. Ballycahane, Portlaw district, 13 Aug 1864, aged 72).",
   "Rose, wife of Moses Kennington (b. 1787): surname Deacon from the 1825 Ossory/Ferns marriage licence index.",
   "Robert Gerald McCarthy: 1926 census residence at Mortlestown (Ancestry hint accepted).",
-  "The Cullinagh Cottage bible (15 Dec 2026): Richard Gamble's 1889 statement added seven children (Ann 1838, George 1839, Robert 1841, Thomas 1844, Susan 1847, Maria 1850, Catherine Elizabeth 1860), two marriages (Sarah to Joseph Thompson 1863, Susan to Edward Johnston 1874), corrected Jane's birth to 19 May 1845 and Richard junior's to 19 July 1860, and carried the male line back five generations to Thomas Gamble, who leased Cullinagh in 1695 (tentative)."
+  "The Cullinagh Cottage bible (15 Dec 2026): Richard Gamble's 1889 statement added seven children (Ann 1838, George 1839, Robert 1841, Thomas 1844, Susan 1847, Maria 1850, Catherine Elizabeth 1860), two marriages (Sarah to Joseph Thompson 1863, Susan to Edward Johnston 1874), corrected Jane's birth to 19 May 1845 and Richard junior's to 19 July 1860, and carried the male line back five generations to Thomas Gamble, who leased Cullinagh in 1695 (tentative).",
+  "1901 and 1911 censuses (20 Dec 2026): residences added for the Kenningtons of Ballyglassoon, Corloughan, Ballygowan and Dowling, the Kickhams of Castlejohn, the Gambles of Cullenagh and (probable) Kate Dillon at Kilfinnane; Lizzie Kennington's birth corrected to about 1874; three children of James Kennington and Hannah Power added (Ralph, Maggie, Ellie)."
  ],
  "merged": {
   "I262552335896": "I262552335905",

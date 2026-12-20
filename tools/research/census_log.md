@@ -56,9 +56,42 @@ Re-export needed: Carr (Kilkenny + Laois), Gamble (Kilkenny + Waterford), Ahern 
 ### Gubbins
 - No confident match. None of the old generation (Robert, Fannie, Catherine, Edward, James Madden) appears in Limerick, Cork or Tipperary at the right ages. Joseph (b. 1863) may be the Joseph at Davis Street, Tipperary (35, boarder, 1901) and Nelson Street (46, 1911), but that is weak. The family was well off and may have been in Dublin or England.
 
-## Proposed tree changes (not yet made; site and Ancestry must match)
-1. Add 1901 and 1911 census residences for the confident matches above.
-2. James "The Ripper" Kennington and Maggie: 1911 residence Ballyglassoon; marriage about 1906.
-3. Elizabeth (Lizzie) Kennington: birth to about 1874 (from two censuses).
-4. Add children of James Kennington and Hannah Power: Ralph (about 1905), Margaret (about 1907), Ellen (about 1910).
-5. Kate Dillon: 1911 Main Street, Kilfinnane, as *probable*, pending the form image.
+### Second batch (20 Dec 2026, evening)
+- **Gamble, Waterford: Cullenagh, Kilmeaden (complete for both years).**
+  - 1901: Richard Gamble (b. 1812), 88, widower, with his son Richard, 40.
+  - 1901 and 1911: George (b. 1839), 62 then 71, with his wife **Anne, b. Co. Tipperary (married about 1874, 14 children born, 9 living)** and their children Richard, Jane, Thomas, George, Sarah, Anne, Charles and Joseph Arthur.
+  - 1911: Richard jr (b. 1860), head, with his wife **Margaret Louisa, 34, married 1 year**. The index misreads his age.
+  - A third household, William Gamble (60 in 1901), is the Thomas/Stephen branch of the 1889 statement, not Richard's.
+  - Ballycahane: nephews George and William Gamble. Not placed.
+- **Gamble, Kilkenny:** only an RIC pensioner from Cavan. Not ours.
+- **Carr, Kilkenny:**
+  - The full 1901 Raheenarran household is there (already in the tree).
+  - **James William Carr (b. 1893) is not in Kilkenny in 1911.**
+  - John Carr, an RIC sergeant born in Queen's Co. about 1845 (Catholic), was at Thomastown in 1901 and 1911. Not linked to the tree; probably not ours given his religion.
+- **Carr, Laois:** the file came back empty. The census county is probably named "Queen's Co."; search under that.
+- **Ahern, Youghal Harbour, 1901:** a ship's return lists a Michael Ahern (no details) and Patrick Ahern, 26, mate. Michael Ahern of Market Quay already has 1901 evidence on land, so this is probably another man. Not used.
+- **Ahern, Old Youghal Road:** a street in Cork city. Not relevant.
+
+## Applied to the site (20 Dec 2026): `census_20dec2026()` in tools/corrections.py
+Applied to data/tree.json directly, because the GEDCOM wasn't attached. certainty.py and sides.py were rerun. The function:
+- Adds 1901/1911 residences, each with the household transcribed in the note, for:
+  - Moses Kennington and James "The Ripper" (1901, Ballyglassoon).
+  - James, Maggie and Moses jr (1911, Ballyglassoon; this replaces "Fiddown").
+  - Ralph (b. 1900) with his grandparents (1901).
+  - John Kennington's family (1901 and 1911, Ballygowan).
+  - James and Hannah Power's family (1911, Corloughan).
+  - Richard Daniel, Lizzie and Ellie (1911, Dowling).
+  - Mary Walsh Kickham (1911) and her children Michael and Mary (1901), Castlejohn.
+  - Kate Dillon (1911, Main Street, Kilfinnane; **probable**).
+  - Richard Gamble sr and jr, and George Gamble (1901/1911, Cullenagh).
+- Lizzie Kennington's birth: 1880 changed to about 1874.
+- New people: Ralph (about 1905), Margaret "Maggie" (about 1907) and Ellen "Ellie" (about 1910), children of James Kennington and Hannah Power (F23).
+- Notes on the unplaced neighbours:
+  - the Kennington cousins at Ballyglassoon;
+  - the widow Catherine Kickham at Castlejohn;
+  - William Lyndon's family at Gortrush;
+  - George Gamble's household;
+  - Richard Gamble jr's marriage about 1910;
+  - John Kennington (b. 1904), missing from 1911.
+
+**Still to do on Ancestry (parity):** every item above. The census residences can go in as Residence facts with the household in the description. The three new children are added under James Kennington and Hannah Power. Lizzie's birth year needs changing. Kate Dillon's 1911 fact is marked PROBABLE.

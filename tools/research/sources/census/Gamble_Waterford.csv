@@ -1,0 +1,41 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+2381182,1911,Waterford,Gamble,George,Ballycahane,Kilmeaden,34,M,5,Nephew,Church of Ireland,Read and write,Farmer's Son,Single,,,,Co Waterford,,,909542
+2381183,1911,Waterford,Gamble,William,Ballycahane,Kilmeaden,23,M,5,Nephew,Church of Ireland,Read and write,Farmer's Son,Single,,,,Co Waterford,,,909542
+2381184,1911,Waterford,Gamble,Jane,Ballycahane,Kilmeaden,6,F,5,Sister,Church of Ireland,Read and write,Farmers Wife,Married,,,,Co Waterford,,,909542
+2382186,1911,Waterford,Gamble,Catherine,"Whitestown, West",Clonea,28,F,5,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Waterford,Irish and Eng,,910046
+3178488,1911,Waterford,Gamble,Richard,Cullenagh,Kilmeadan,5,M,24,Head of Family,Church of Ireland,Read and write,Farmer,Married,,,,Co Waterford,,,911248
+3178489,1911,Waterford,Gamble,Margaret Louisa,Cullenagh,Kilmeadan,34,F,24,Wife,Church of Ireland,Read and write,,Married,1,1,,Co Waterford,,,911248
+3178491,1911,Waterford,Gamble,William,Cullenagh,Kilmeadan,6,M,25,Head of Family,Church of Ireland,Read and write,Farmer,Married,23,8,7,Co Waterford,English,,911249
+3178492,1911,Waterford,Gamble,Sara,Cullenagh,Kilmeadan,2,F,25,Daughter,Church of Ireland,Read and write,Farmers Daughter,Single,,,,,,,911249
+3178493,1911,Waterford,Gamble,John,Cullenagh,Kilmeadan,19,M,25,Son,Church of Ireland,,Farmers Son,Single,,,,,,,911249
+3178494,1911,Waterford,Gamble,George,Cullenagh,Kilmeadan,71,M,26,Head of Family,Church of Ireland,Read and write,Farmer,Married,37,14,9,Co Waterford,,,911250
+3178495,1911,Waterford,Gamble,Anne,Cullenagh,Kilmeadan,58,F,26,Wife,Church of Ireland,Read and write,,Married,37,14,9,Co Tipperary,,,911250
+3178496,1911,Waterford,Gamble,Richard,Cullenagh,Kilmeadan,34,M,26,Son,Church of Ireland,Read and write,Farmers Son,Single,,,,Co Waterford,,,911250
+3178497,1911,Waterford,Gamble,George,Cullenagh,Kilmeadan,24,M,26,Son,Church of Ireland,Read and write,Farmers Son,Single,,,,Co Waterford,,,911250
+3178498,1911,Waterford,Gamble,Sarah,Cullenagh,Kilmeadan,21,F,26,Daughter,Church of Ireland,Read and write,,Single,,,,Co Waterford,,,911250
+3178499,1911,Waterford,Gamble,Annie,Cullenagh,Kilmeadan,17,F,26,Daughter,Church of Ireland,Read and write,,Single,,,,Co Waterford,,,911250
+3178500,1911,Waterford,Gamble,Charles,Cullenagh,Kilmeadan,16,M,26,Son,Church of Ireland,Read and write,Scholar,Single,,,,Co Waterford,,,911250
+3178501,1911,Waterford,Gamble,Joseph,Cullenagh,Kilmeadan,12,M,26,Son,Church of Ireland,Read and write,Scholar,Single,,,,Co Waterford,,,911250
+7187366,1901,Waterford,Gamble,William,Cullenagh,Kilmeadan,60,M,21,Head of Family,Church of England,Read and write,Farmer,Married,,,,Co Waterford,,,1759431
+7187367,1901,Waterford,Gamble,Mary Jane,Cullenagh,Kilmeadan,22,F,21,Daughter,Church of England,Read and write,House Keeper,Not Married,,,,Co Waterford,,,1759431
+7187368,1901,Waterford,Gamble,Sarah,Cullenagh,Kilmeadan,14,F,21,Daughter,Church of England,Read and write,Assistant,Not Married,,,,Co Waterford,,,1759431
+7187369,1901,Waterford,Gamble,William,Cullenagh,Kilmeadan,12,M,21,Son,Church of England,Read and write,Scholar,Not Married,,,,Co Waterford,,,1759431
+7187370,1901,Waterford,Gamble,John,Cullenagh,Kilmeadan,10,M,21,Son,Church of England,Read and write,Scholar,Not Married,,,,Co Waterford,,,1759431
+7187371,1901,Waterford,Gamble,Richard,Cullenagh,Kilmeadan,88,M,22,Head of Family,Church of Ireland,Can read and write,Farmer and Householder,Widower,,,,County Waterford,Irish and English,,1759432
+7187372,1901,Waterford,Gamble,Richard,Cullenagh,Kilmeadan,40,M,22,Son,Church of Ireland,Read and write,Farmer,Not Married,,,,County Waterford,,,1759432
+7187374,1901,Waterford,Gamble,George,Cullenagh,Kilmeadan,62,M,23,Head of Family,Church of Ireland,Read and write,Farmer,Married,,,,County Waterford,,,1759433
+7187375,1901,Waterford,Gamble,Anne,Cullenagh,Kilmeadan,48,F,23,Wife,Church of Ireland,Read and write,,Married,,,,County Tipperary,,,1759433
+7187376,1901,Waterford,Gamble,Richard,Cullenagh,Kilmeadan,24,M,23,Son,Church of Ireland,Read and write,Farmer,Not Married,,,,County Waterford,,,1759433
+7187377,1901,Waterford,Gamble,Jane,Cullenagh,Kilmeadan,19,F,23,Daughter,Church of Ireland,Read and write,Helper at Home,Not Married,,,,County Waterford,,,1759433
+7187378,1901,Waterford,Gamble,Thomas,Cullenagh,Kilmeadan,16,M,23,Son,Church of Ireland,Read and write,Scholar,Not Married,,,,County Waterford,,,1759433
+7187379,1901,Waterford,Gamble,George,Cullenagh,Kilmeadan,15,M,23,Son,Church of Ireland,Read and write,Scholar,Not Married,,,,County Waterford,,,1759433
+7187380,1901,Waterford,Gamble,Sarah,Cullenagh,Kilmeadan,11,F,23,Daughter,Church of Ireland,Read and write,Scholar,Not Married,,,,County Waterford,,,1759433
+7187381,1901,Waterford,Gamble,Anne,Cullenagh,Kilmeadan,8,F,23,Daughter,Church of Ireland,Read and write,Scholar,Not Married,,,,County Waterford,,,1759433
+7187382,1901,Waterford,Gamble,Charles,Cullenagh,Kilmeadan,6,M,23,Son,Church of Ireland,Read,Scholar,Not Married,,,,County Waterford,,,1759433
+7187383,1901,Waterford,Gamble,Joseph Arthur,Cullenagh,Kilmeadan,2,M,23,Son,Church of Ireland,Cannot read,,,,,,County Waterford,,,1759433
+7195636,1901,Waterford,Gamble,Edward,O'Connell St. (Pt. of),Waterford No. 1 Urban,22,M,43.1,Boarder,Church of Ireland,Read and write,Shopman Drapery,Not Married,,,,Co Waterford,,,1761296
+7195638,1901,Waterford,Gamble,Robert,O'Connell St. (Pt. of),Waterford No. 1 Urban,21,M,43.1,Boarder,Church of Ireland,Read and write,Shopman Drapery,Not Married,,,,Co Waterford,,,1761296
+7230687,1901,Waterford,Gamble,George,Ballycahane,Kilmeadan,24,M,6,Niece,Irish Church,Read and write,Farmer Son,Not Married,,,,Co Waterford,,,1768187
+7230689,1901,Waterford,Gamble,Jane,Ballycahane,Kilmeadan,40,F,6,Visitor,Irish Church,Read and write,Domestic Servant,Married,,,,Co Waterford,,,1768187
+7232180,1901,Waterford,Gamble,Richard,William Street,Portlaw,18,M,6,Boarder,Church of Ireland,Read and write,P. O. Assistant,Not Married,,,,Co Waterford,,,1768467
+7234312,1901,Waterford,Gamble,Kattie,Mothel,Mothel,20,F,8,Servant,R Catholic,Read and write,General Servant,,,,,Co Waterford,Irish and English,,1768912

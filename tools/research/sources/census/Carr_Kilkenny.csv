@@ -1,0 +1,42 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+3319341,1911,Kilkenny,Carr,Arabella S,Garranbehy Little,Rosbercon Rural,84,F,1,Head of Family,Church of Ireland,Read and write,,Widow,,1,,Co Waterford,,,529056
+3340319,1911,Kilkenny,Carr,Patrick M I,Knocktopher Manor,Knocktopher,76,M,3,Head of Family,Roman Catholic,Read and write,Prior of Carmelite Community,Single,,,,Co Galway,Irish and English,,531320
+3347793,1911,Kilkenny,Carr,John,Thomastown,Thomastown,68,M,74,Head of Family,Roman Catholic,Read and write,Retired Sergent From R I Constabuloryon Pension,Married,,,,Queens Co,,,532072
+3347795,1911,Kilkenny,Carr,Sarah anne,Thomastown,Thomastown,56,F,74,Wife,Roman Catholic,Read and write,,Married,34,13,12,Co Carlow,,,532072
+3347797,1911,Kilkenny,Carr,Bernard,Thomastown,Thomastown,18,M,74,Son,Roman Catholic,Read and write,Tailor Apprentice,Single,,,,Co Kilkenny,,,532072
+3347799,1911,Kilkenny,Carr,Judith,Thomastown,Thomastown,16,F,74,Daughter,Roman Catholic,Read and write,,Single,,,,Co Kilkenny,Irish and English,,532072
+3347801,1911,Kilkenny,Carr,Eileen,Thomastown,Thomastown,14,F,74,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kilkenny,Irish and English,,532072
+3347803,1911,Kilkenny,Carr,Catherine,Thomastown,Thomastown,10,F,74,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kilkenny,Irish and English,,532072
+3393731,1911,Kilkenny,Carr,William W,Raheenarran,Boolyglass,53,M,1,Head of Family,Church of Ireland,Read and write,Farmer,Married,,,,Queen's Co,,,563667
+3393733,1911,Kilkenny,Carr,Sarah,Raheenarran,Boolyglass,44,F,1,Wife,Church of Ireland,Read and write,,Married,19,10,7,Co Kilkenny,,,563667
+3393735,1911,Kilkenny,Carr,Albert Ed,Raheenarran,Boolyglass,14,M,1,Son,Church of Ireland,Read and write,Scholars,Single,,,,Co Kilkenny,,,563667
+3393737,1911,Kilkenny,Carr,Cecil,Raheenarran,Boolyglass,13,M,1,Son,Church of Ireland,Read and write,Scholar,Single,,,,Co Kilkenny,,,563667
+3393739,1911,Kilkenny,Carr,Arthur,Raheenarran,Boolyglass,12,M,1,Son,Church of Ireland,Read and write,Scholar,Single,,,,Co Kilkenny,,,563667
+3393741,1911,Kilkenny,Carr,Helena,Raheenarran,Boolyglass,11,F,1,Daughter,Church of Ireland,Read and write,Scholar,Single,,,,Co Kilkenny,,,563667
+3393743,1911,Kilkenny,Carr,William,Raheenarran,Boolyglass,7,M,1,Son,Ch of Ireland,Cannot read,Scholar,Single,,,,Co Kilkenny,,,563667
+3393745,1911,Kilkenny,Carr,Olivia,Raheenarran,Boolyglass,4,F,1,Daughter,Ch Ireland,Cannot read,Scholar,Single,,,,Co Kilkenny,,,563667
+4391212,1901,Kilkenny,Carr,Charles,Ballylough Street,Kilkenny Urban,28,M,15.8,,Church of England,Read and write,General Laborer,Not Married,,,,England,English,,1449690
+6859787,1901,Kilkenny,Carr,William,Raheenarran,Boolyglass,41,M,1,Head of Family,Church of England,Read and write,Farmer Servant,Married,,,,Queens Co,,,1446219
+6859788,1901,Kilkenny,Carr,Sarah,Raheenarran,Boolyglass,34,F,1,Wife,Church of England,Read and write,,Married,,,,Co Kilkenny,,,1446219
+6859789,1901,Kilkenny,Carr,James,Raheenarran,Boolyglass,7,M,1,Son,Church of England,Read and write,Scholar,Not Married,,,,Co Kilkenny,,,1446219
+6859790,1901,Kilkenny,Carr,Albert,Raheenarran,Boolyglass,4,M,1,Son,Church of England,Cannot read,,Not Married,,,,Co Kilkenny,,,1446219
+6859791,1901,Kilkenny,Carr,Cecil,Raheenarran,Boolyglass,3,M,1,Son,Church of England,Cannot read,,Not Married,,,,Co Kilkenny,,,1446219
+6859792,1901,Kilkenny,Carr,Arthur,Raheenarran,Boolyglass,2,M,1,Son,Church of England,Cannot read,,Not Married,,,,Co Kilkenny,,,1446219
+6859793,1901,Kilkenny,Carr,Helena,Raheenarran,Boolyglass,1,F,1,Daughter,Church of England,Cannot read,,Not Married,,,,Co Kilkenny,,,1446219
+6859794,1901,Kilkenny,Carr,Herbert,Raheenarran,Boolyglass,0,M,1,Son,Church of England,Cannot read,,Not Married,,,,Co Kilkenny,,,1446219
+6861594,1901,Kilkenny,Carr,John,Pilltown,Pilltown,18,M,34,Boarder,Roman Catholic,Read and write,Ordnance Surveyor,Not Married,,,,Co Kilkenny,,,1446625
+6878088,1901,Kilkenny,Carr,Catherine,Raheenduff,Rower,76,F,13,Head of Family,Roman Catholic,Cannot read,Dealer,Widow,,,,Co Kilkenny,,,1452745
+6951819,1901,Kilkenny,Carr,Patrick,Knocktopher Manor,Knocktopher,66,M,2,Sub Prior,Roman Catholic,Read and write,R.C. Clergyman,Not Married,,,,Co Galway,Irish and English,,1454716
+6954841,1901,Kilkenny,Carr,Mary,Market Street,Thomastown,20,F,7,Assistant,R Catholic,Read and write,Shop Assistant,Not Married,,,,Co Kilkenny,,,1455347
+6954936,1901,Kilkenny,Carr,John,Marshes Street,Thomastown,56,M,5,Head of Family,Roman Catholic,Read and write,Sergt R.I. Constabulary,Married,,,,Queens County,,,1455366
+6954937,1901,Kilkenny,Carr,Sarah A,Marshes Street,Thomastown,44,F,5,Wife,Roman Catholic,Read and write,Sergt R.I. Constabulary,Not Married,,,,Co Carlow,,,1455366
+6954938,1901,Kilkenny,Carr,Sarah,Marshes Street,Thomastown,15,F,5,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Kilkenny,,,1455366
+6954939,1901,Kilkenny,Carr,Margaret,Marshes Street,Thomastown,14,F,5,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Kilkenny,,,1455366
+6954940,1901,Kilkenny,Carr,William,Marshes Street,Thomastown,12,M,5,Son,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Kilkenny,,,1455366
+6954941,1901,Kilkenny,Carr,Bernard,Marshes Street,Thomastown,8,M,5,Son,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Kilkenny,,,1455366
+6954942,1901,Kilkenny,Carr,Judith,Marshes Street,Thomastown,5,F,5,Daughter,Roman Catholic,Read,Scholar,Not Married,,,,Co Kilkenny,,,1455366
+6954943,1901,Kilkenny,Carr,Ailie,Marshes Street,Thomastown,4,F,5,Daughter,Roman Catholic,Read,Scholar,Not Married,,,,Co Kilkenny,,,1455366
+6954944,1901,Kilkenny,Carr,Joseph,Marshes Street,Thomastown,3,M,5,Son,Roman Catholic,,Scholar,Not Married,,,,Co Kilkenny,,,1455366
+6954945,1901,Kilkenny,Carr,Catherine,Marshes Street,Thomastown,0,F,5,Daughter,Roman Catholic,,,Not Married,,,,Co Kilkenny,,,1455366
+7367281,1901,Kilkenny,Carr,Charles,Ballylough Street,Kilkenny Urban,28,M,15.8,,Church of England,Read and write,General Laborer,Not Married,,,,England,English,,1449690
+7647150,1901,Kilkenny,Carr,Nicholas,Ballycuddihy,Ballycallan,42,M,5,Servant,Roman Catholic,Cannot read,Farm Servant,Not Married,,,,Co Kilkenny,,,1452243

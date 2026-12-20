@@ -1049,6 +1049,7 @@ def apply(d):
     deacon_14dec2026(d)
     census1926_14dec2026(d)
     gamble_15dec2026(d)
+    census_20dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1530,3 +1531,101 @@ def gamble_15dec2026(d):
     note("I262558570926", "The bible gives her birth as 16 September 1836, a day later than the date in the tree; the tree's source for 15 September is not recorded. She married Joseph Thompson in the Waterford district on 25 July 1863 (civil index), which fits her death at Kealfoun in 1925 as Sarah Thompson, aged 88.")
     note("IGAMBLESUSAN1847", "The 1936 transcription has 'Grandmother Johnston' pencilled against her name, and the copy was described as coming 'from the Johnstons on Harstone'. She married Edward Johnston in the Waterford district on 7 January 1874 (civil index), so the bible came down through her family.")
     LOG.append("The Cullinagh Cottage bible (15 Dec 2026): Richard Gamble's 1889 statement added seven children (Ann 1838, George 1839, Robert 1841, Thomas 1844, Susan 1847, Maria 1850, Catherine Elizabeth 1860), two marriages (Sarah to Joseph Thompson 1863, Susan to Edward Johnston 1874), corrected Jane's birth to 19 May 1845 and Richard junior's to 19 July 1860, and carried the male line back five generations to Thomas Gamble, who leased Cullinagh in 1695 (tentative).")
+
+
+def census_20dec2026(d):
+    """1901 and 1911 census households matched to the tree, 20 Dec 2026, from CSV exports of the National
+    Archives of Ireland census site made by John McCarthy (kept in tools/research/sources/census/; matching
+    notes in tools/research/census_log.md). Adds residences, corrects Lizzie Kennington's birth year, and adds
+    three children of James Kennington and Hannah Power. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IKENRALPH1905" in P or "I262552727415" not in P:
+        return
+    NAI = "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie)"
+    def res(pid, year, place, how, probable=False):
+        if pid not in P: return
+        date, sort = ("31 Mar 1901", [1901, 3, 31]) if year == 1901 else ("2 Apr 1911", [1911, 4, 2])
+        txt = ("PROBABLE. " if probable else "") + NAI + ", %d: %s" % (year, how)
+        for x in P[pid]["events"]:
+            if x["type"] == "RESI" and x.get("date") == date:
+                x["place"] = place
+                x["note"] = (x.get("note", "") + "; " if x.get("note") else "") + txt
+                return
+        P[pid]["events"].append({"type": "RESI", "label": "Residence", "date": date, "sort": sort,
+                                 "place": place, "note": txt})
+    BG = "Ballyglassoon, Fiddown, Kilkenny, Ireland"
+    CL = "Corloughan, Fiddown, Kilkenny, Ireland"
+    BW = "Ballygowan, Fiddown, Kilkenny, Ireland"
+    # --- Moses Kennington's farm, Ballyglassoon ---
+    res("I262553184620", 1901, BG, "Moses Kennington, 72, widower, farmer, head; with his son James, 27")
+    res("I262552727415", 1901, BG, "James Kennington, 27, son, unmarried, farmer's son, in his widowed father Moses's household")
+    h11 = "James Kennington, 37, farmer, head; Maggie, 33, wife (married 5 years, 2 children born, 1 living); Moses, 4, son"
+    for pid in ("I262552727415", "I262552727468", "I262557654412"):
+        res(pid, 1911, BG, h11)
+    # --- Ralph and Margaret's household, Corloughan, 1901: Ralph (b. 1900) was staying with them ---
+    res("IKENRALPH1900", 1901, CL, "'Ralphie Kennington', 1, grandson, in the household of his grandparents Ralph and Margaret Kennington")
+    # --- John Kennington and Anne Hannah Power, Ballygowan ---
+    h01 = "John Kennington, 28, farmer, head; Hannah, 32, wife; Margaret, 2; Hannah, 0 (townland spelt Ballygown)"
+    for pid in ("I262557103933", "IPOWERANNEHANNAH", "IKENMARGARETG1898", "IKENHANNAH1901"):
+        res(pid, 1901, BW, h01)
+    h11b = ("Hannah Kennington, 42, head, farmer's wife (married 13 years, 9 children born, 7 living); Margaret 11, Ralph 10, "
+            "Michael 9, Hannah 8, Roseanna 7, Robert 6, Richard 5. Her husband John was away on census night")
+    for pid in ("IPOWERANNEHANNAH", "IKENMARGARETG1898", "IKENRALPH1900", "IKENMICHAEL1902", "IKENHANNAH1901",
+                "IKENROSANNA1903", "IKENROBERT1906", "IKENRICHARD1908"):
+        res(pid, 1911, BW, h11b)
+    note("IKENJOHN1904", "Not in his family's 1911 census return at Ballygowan; his mother then had 7 of 9 children living, so he had probably died young.")
+    # --- James Kennington and Hannah Power, Corloughan, 1911, with three children not in the tree ---
+    h11c = "James Kennington, 40, farmer, head; Hannah, 26, wife (married 7 years, 4 children born, 4 living); Ralph 6, Maggie 4, John 2, Ellie 1"
+    for pid in ("I262557103918", "I262567801132", "I262566991156"):
+        res(pid, 1911, CL, h11c)
+    fam = F.get("F23")
+    if fam:
+        for pid, given, yr in (("IKENRALPH1905", "Ralph", 1905), ("IKENMARGARET1907", "Margaret (Maggie)", 1907),
+                               ("IKENELLEN1910", "Ellen (Ellie)", 1910)):
+            P[pid] = {"id": pid, "given": given, "surname": "Kennington", "sex": "M" if given == "Ralph" else "F",
+                      "famc": ["F23"], "fams": [], "media": [], "aka": [], "cites": [],
+                      "events": [{"type": "BIRT", "label": "Birth", "date": "abt %d" % yr, "sort": [yr, 0, 0],
+                                  "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+                                  "note": "Estimated from the 1911 census age"}]}
+            res(pid, 1911, CL, h11c)
+            fam["chil"].append(pid)
+            note(pid, "Added 20 Dec 2026 from the 1911 census of Corloughan, Fiddown, where this child is listed with James and Hannah Kennington. Birth register entry not yet looked for.")
+        fam["chil"].sort(key=lambda c: next((e.get("sort") or [9999] for e in P[c]["events"] if e["type"] == "BIRT"), [9999]))
+    # --- Lizzie: born about 1874, not 1880 ---
+    L = "I262557103919"
+    if L in P:
+        for x in P[L]["events"]:
+            if x["type"] == "BIRT" and x.get("date") == "1880":
+                x.update(date="abt 1874", sort=[1874, 0, 0],
+                         note="Corrected 20 Dec 2026 from 1880: aged 27 in the 1901 census (Corloughan) and 37 in 1911 (Dowling), both pointing to about 1874")
+        res(L, 1911, "Dowling, Fiddown, Kilkenny, Ireland",
+            "Lizzie Daniel, 37, wife (married 6 years, 3 children born, 3 living), in Richard Daniel's household, with daughter Margaret, 4")
+        note(L, "Birth year corrected from 1880 to about 1874 (20 Dec 2026): she was 27 at Corloughan in 1901 and 37 at Dowling in 1911.")
+    res("IDANIELRICHARD1904", 1911, "Dowling, Fiddown, Kilkenny, Ireland",
+        "Richard Daniel, 38, farmer, Church of Ireland, head; Lizzie, 37, wife; Margaret, 4, daughter; Ellen Kennington, 31, sister-in-law")
+    res("I262557103920", 1911, "Dowling, Fiddown, Kilkenny, Ireland",
+        "Ellen Kennington, 31, sister-in-law, unmarried, in the household of Richard and Lizzie Daniel")
+    # --- Kickhams, Castlejohn ---
+    CJ = "Castlejohn, Newtown, Tipperary, Ireland"
+    res("I262552579585", 1911, CJ, "Mary Kickham, 72, head, born Co. Kilkenny (widowed since 1907)")
+    for pid in ("I262552668545", "I262552668546"):
+        res(pid, 1901, CJ, "John Kickham, 63, slate maker; Mary, 58, wife, born Co. Kilkenny; Michael, 26, slate maker; Mary, 19, housekeeper")
+    note("I262552579584", "Next door at Castlejohn in 1901 and 1911 was another Kickham widow, Catherine (56 in 1901, 69 in 1911), also born in Co. Kilkenny, with her son John (19, then 30). Kickham servants Thomas (36) and Martin (34) worked at Castlejohn in 1911. Probably his brother's family; not yet placed.")
+    # --- Kate Dillon, Kilfinnane, 1911 (probable) ---
+    res("I262552335905", 1911, "Main Street, Kilfinnane, Limerick, Ireland",
+        "Kate McCarthy, 73, widow, shopkeeper, born Co. Limerick, head (house 29). The export lists only McCarthys, so others in the house are not shown; the form image would settle it",
+        probable=True)
+    # --- Gambles, Cullenagh ---
+    CU = "Cullenagh, Kilmeaden, Waterford, Ireland"
+    res("I262557103200", 1901, CU, "Richard Gamble, 88, widower, farmer and householder, Irish and English speaker, head; with his son Richard, 40")
+    res("I262558740405", 1901, CU, "Richard Gamble, 40, son, unmarried, farmer, in his father's household")
+    res("I262558740405", 1911, CU, "Richard Gamble, farmer, head (age misread in the index); Margaret Louisa, 34, wife, married 1 year, 1 child born")
+    note("I262558740405", "Married about 1910: the 1911 census at Cullenagh lists his wife Margaret Louisa, 34, married 1 year. Her surname and the marriage entry have not been looked for.")
+    G = "IGAMBLEGEORGE1839"
+    res(G, 1901, CU, "George Gamble, 62, farmer, head; Anne, 48, wife, born Co. Tipperary; Richard 24, Jane 19, Thomas 16, George 15, Sarah 11, Anne 8, Charles 6, Joseph Arthur 2")
+    res(G, 1911, CU, "George Gamble, 71, farmer, head; Anne, 58, wife, born Co. Tipperary (married 37 years, 14 children born, 9 living); Richard 34, George 24, Sarah 21, Annie 17, Charles 16, Joseph 12")
+    note(G, "In the 1901 and 1911 censuses at Cullenagh, next to his father, with his wife Anne (born Co. Tipperary about 1853; married about 1874; 14 children, 9 living in 1911). Children named in the returns: Richard (about 1877), Jane (1882), Thomas (1885), George (1886), Sarah (1890), Anne (1893), Charles (1895) and Joseph Arthur (1899). Not yet added to the tree.")
+    # --- unplaced Kenningtons and Lyndons ---
+    note("I262553184620", "Two more Kennington households lived at Ballyglassoon: in 1901 Ralph, 57, with his sister Catherine, 52, and Richard, 50, with his son Ralph, 29; in 1911 the elder Ralph (given as 72) and the younger Ralph (40). Neither the older Ralph (born about 1844) nor Richard (about 1851) is in the tree; probably cousins.")
+    note("ILYNDONJOHN1857", "Next door at Gortrush in 1901 was William Lyndon, 80, with his children Edmond (45), Ellen (42) and Stasia (40); in 1911 Edmond, Ellen and Stasia were still there. Not yet placed; perhaps the family of a brother of John Lyndon senior.")
+    LOG.append("1901 and 1911 censuses (20 Dec 2026): residences added for the Kenningtons of Ballyglassoon, Corloughan, Ballygowan and Dowling, the Kickhams of Castlejohn, the Gambles of Cullenagh and (probable) Kate Dillon at Kilfinnane; Lizzie Kennington's birth corrected to about 1874; three children of James Kennington and Hannah Power added (Ralph, Maggie, Ellie).")
