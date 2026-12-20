@@ -288,10 +288,23 @@ Entry 26, 15 October 1891: George Daniel, full age, bachelor, farmer, of **Kilmo
 - William Prior Daniel and his brother Michael (b. about 1838) are now likely Henry's sons too, but no register has been read for them.
 - Philip Switzer added. The Jane Switzer who visited in 1911 and died in Callan in 1912 aged 80 is probably his widow.
 
-## The fourth image was the wrong entry
-`marriages_1908/10048/5654774.pdf` showed **John Quigley and Elizabeth Jane Ruck, 16 January 1908**, not William Daniel and Hannah Quigley (25 March 1908, cima-2031445). Still useful: John Quigley, gardener of **Ballyquin, Carrick-on-Suir**, was a son of **James Quigley, farmer**, and a **Hannah Quigley witnessed**. Ballyquin is in Co. Waterford, matching Hannah's census birthplace, and her brother at Raheenarran was a William Quigley. So her father was probably James Quigley of Ballyquin.
+## The fourth image was the wrong one of two
+**A record can carry more than one image, and the helper used on 20 Dec only captured the first.** Record cima-2031445 (William Daniel and Hannah Quigley) has **two**: `5654774.pdf` and `5654772.pdf`. The first was read and holds **John Quigley and Elizabeth Jane Ruck, 16 January 1908**, so the entry wanted is on the second.
+
+Full image lists, re-checked 21 Dec 2026:
+
+| Record | Images |
+|---|---|
+| cima-2031445 William Daniel & Hannah Quigley 1908 | `marriages_1908/10048/5654774.pdf` (read, wrong entry), **`marriages_1908/10048/5654772.pdf`** |
+| cima-2146387 William Daniel & Dora Millar 1897 | `marriages_1898/10408/5790108a.pdf`, `5790112.pdf`, `5790108.pdf`, `5790110.pdf` (four) |
+| cibi-10721001 Richard Daniel birth 1873 | `birth_returns/births_1873/03194/2170975.pdf` |
+| cide-5771080 Kate McCarthy d. 1920 | `deaths_returns/deaths_1920/05120/4408685.pdf` |
+| cide-3343910 Kate McCarthy d. 1922 | `deaths_returns/deaths_1922/05070/4390243.pdf` |
+| cima-1199566 Arthur Carr & Mary McCarthy 1923 | `marriages_1923/09186/5322889.pdf` |
+
+The three images that were read on 21 Dec (1904, 1891, 1919) each had only one, so those readings stand. Still useful: John Quigley, gardener of **Ballyquin, Carrick-on-Suir**, was a son of **James Quigley, farmer**, and a **Hannah Quigley witnessed**. Ballyquin is in Co. Waterford, matching Hannah's census birthplace, and her brother at Raheenarran was a William Quigley. So her father was probably James Quigley of Ballyquin.
 
 ## Still wanted
-1. **William Daniel and Hannah Quigley, 25 March 1908, Callan** — the right entry on that page. Would confirm William's father as Henry and settle the third Raheenarran brother.
+1. **William Daniel and Hannah Quigley, 25 March 1908, Callan** — image `marriages_1908/10048/5654772.pdf`. Would confirm William's father as Henry and settle the third Raheenarran brother.
 2. `birth_returns/births_1873/03194/2170975.pdf` — Richard Daniel born 1873, Carrick-on-Suir. Would fix Richard junior's birth year.
 3. The two Kate McCarthy death images, 1920 and 1922, Kilmallock.
