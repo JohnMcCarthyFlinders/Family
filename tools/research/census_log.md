@@ -95,3 +95,15 @@ Applied to data/tree.json directly, because the GEDCOM wasn't attached. certaint
   - John Kennington (b. 1904), missing from 1911.
 
 **Still to do on Ancestry (parity):** every item above. The census residences can go in as Residence facts with the household in the description. The three new children are added under James Kennington and Hannah Power. Lizzie's birth year needs changing. Kate Dillon's 1911 fact is marked PROBABLE.
+
+### Fitzgerald, Kilfinnane DED (1901 only in the export; 20 Dec 2026)
+Five households in Kilfinnane town: David (60, labourer) and Margaret; Mary (62, widow); Thomas FitzGerald (31, teacher, b. Tipperary) and Bridget; Kate (52, widowed assistant teacher) with John 14 and Hanna Mary 12; and Anne (15, servant). **None match the tree.** Kate Byrane was at Mortlestown in 1901. John reports no Fitzgerald results for the Ardpatrick or Particles DEDs, although the tree has William Fitzgerald (b. 1846) at Mortlestown in 1911, so that household must be indexed differently.
+
+Next searches, worked out from where the tree places each person:
+- **Townland Mortlestown, no surname** (all households): William, Mary Anne (Reardon) and children.
+- Townland Ballinvreena: Thomas (b. 1831, d. there 1920).
+- Clare, Kilkee: Robert (b. 1834) and Eliza Anne (b. 1835).
+- Limerick, Manister: John (b. 1842).
+- Tipperary, Ballygorteen: Ailey/Helen (b. 1855) and Mary Teresa (b. 1845).
+- Dublin: Edward (b. 1848, d. Dublin South 1919).
+- James Gubbins Fitzgerald died in Surrey in 1926, so he is probably in the English censuses, not the Irish ones.

@@ -1,0 +1,13 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+6924980,1901,Limerick,Fitzgerald,David,Kilfinnane Town,Kilfinnane,60,M,40,Head of Family,Roman Catholic,Cannot read,Agl Labourer,Married,,,,Co Limerick,,,1492320
+6924981,1901,Limerick,Fitzgerald,Margt,Kilfinnane Town,Kilfinnane,50,F,40,Wife,Roman Catholic,Read and write,Housekeeper,Married,,,,Co Limerick,,,1492320
+6924982,1901,Limerick,Fitzgerald,Wm,Kilfinnane Town,Kilfinnane,14,M,40,Son,Roman Catholic,Cannot read,Farm Servant,Not Married,,,,Co Limerick,,,1492320
+6924983,1901,Limerick,Fitzgerald,Ellie,Kilfinnane Town,Kilfinnane,11,F,40,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Limerick,,,1492320
+6925199,1901,Limerick,Fitzgerald,Mary,Kilfinnane Town,Kilfinnane,62,F,85,Head of Family,Roman Catholic,Cannot read,Agl Labourer,Widow,,,,Co Limerick,Irish and English,,1492363
+6925388,1901,Limerick,FitzGerald,Thomas,Kilfinnane Town,Kilfinnane,31,M,122.1,Head of Family,Roman Catholic,Read and write,School Teacher,Married,,,,Co Tipperary,,,1492398
+6925389,1901,Limerick,FitzGerald,Bridget,Kilfinnane Town,Kilfinnane,29,F,122.1,Wife,Roman Catholic,Read and write,Milliner,Married,,,,Co Limerick,,,1492398
+6925390,1901,Limerick,FitzGerald,Mary,Kilfinnane Town,Kilfinnane,0,F,122.1,Daughter,Roman Catholic,Cannot read,,Not Married,,,,Co Limerick,,,1492398
+6925680,1901,Limerick,Fitzgerald,Anne,Kilfinnane Town,Kilfinnane,15,F,184,Servant,Roman Catholic,Read and write,Domestic Servant,Not Married,,,,Co Limerick,,,1492459
+6925770,1901,Limerick,Fitzgerald,Kate,Kilfinnane Town,Kilfinnane,52,F,201,Head of Family,Roman Catholic,Read and write,School Teacher (Asst),Widow,,,,Co Limerick,English,,1492476
+6925771,1901,Limerick,Fitzgerald,John,Kilfinnane Town,Kilfinnane,14,M,201,Son,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Limerick,English,,1492476
+6925772,1901,Limerick,Fitzgerald,Hanna Mary,Kilfinnane Town,Kilfinnane,12,F,201,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Limerick,English,,1492476
