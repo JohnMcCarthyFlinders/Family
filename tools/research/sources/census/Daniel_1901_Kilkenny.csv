@@ -1,0 +1,31 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+6859574,1901,Kilkenny,Daniel,Thomas,Ballinteskin,Boolyglass,30,M,4,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Kilkenny,English,,1446227
+6859575,1901,Kilkenny,Daniel,Ellen,Ballinteskin,Boolyglass,28,F,4,Wife,Roman Catholic,Read and write,,Married,,,,Co Kilkenny,English,,1446227
+6859750,1901,Kilkenny,Daniel,Thomas,Blackboy,Boolyglass,61,M,2,Head of Family,Church of Ireland,Read and write,Farmer,Married,,,,Co Kilkenny,Irish and English,,1446209
+6859751,1901,Kilkenny,Daniel,Eliza,Blackboy,Boolyglass,57,F,2,Wife,Church of Ireland,Read and write,,Married,,,,Co Kilkenny,,,1446209
+6859752,1901,Kilkenny,Daniel,John,Blackboy,Boolyglass,34,M,2,Son,Church of Ireland,Cannot read,Farmers Son,Not Married,,,,Co Kilkenny,,,1446209
+6859753,1901,Kilkenny,Daniel,Robert,Blackboy,Boolyglass,27,M,2,Son,Church of Ireland,Read and write,Farmers Son,Not Married,,,,Co Kilkenny,,,1446209
+6859754,1901,Kilkenny,Daniel,Alice,Blackboy,Boolyglass,25,F,2,Daughter,Church of Ireland,Read and write,Farmers Daughter,Not Married,,,,Co Kilkenny,,,1446209
+6859760,1901,Kilkenny,Daniel,Henry,Blackboy,Boolyglass,35,M,4,Head of Family,Roman Catholic,Read,Farmer,Married,,,,Co Kilkenny,,,1446211
+6859761,1901,Kilkenny,Daniel,Catherine,Blackboy,Boolyglass,37,F,4,Wife,Roman Catholic,Read and write,,Married,,,,Co Kilkenny,,,1446211
+6859764,1901,Kilkenny,Daniel,John,Blackboy,Boolyglass,45,M,6,Head of Family,Church of Ireland,Read and write,Farmer,Widower,,,,Co Kilkenny,,,1446213
+6859795,1901,Kilkenny,Daniel,Elizabeth,Raheenarran,Boolyglass,12,F,1,A Friend [illegible] Wifes[illegible],Church of Ireland,Read and write,Farmers Daughter,Not Married,,,,Co Kilkenny,,,1446219
+6859796,1901,Kilkenny,Daniel,George,Raheenarran,Boolyglass,45,M,2,Head of Family,Church of Ireland,Read and write,Farmer,Married,,,,Co Kilkenny,Irish and English,,1446220
+6859797,1901,Kilkenny,Daniel,Annie,Raheenarran,Boolyglass,31,F,2,Wife,Church of Ireland,Read and write,,Married,,,,Co Tipperary,,,1446220
+6859798,1901,Kilkenny,Daniel,Henry,Raheenarran,Boolyglass,8,M,2,Son,Church of Ireland,Read and write,Scholar,Not Married,,,,Co Kilkenny,,,1446220
+6859799,1901,Kilkenny,Daniel,Richard,Raheenarran,Boolyglass,7,M,2,Son,Church of Ireland,Read and write,Scholar,Not Married,,,,Co Kilkenny,,,1446220
+6859800,1901,Kilkenny,Daniel,John,Raheenarran,Boolyglass,5,M,2,Son,Church of Ireland,Cannot read,Scholar,Not Married,,,,Co Kilkenny,,,1446220
+6859801,1901,Kilkenny,Daniel,Elizabeth,Raheenarran,Boolyglass,4,F,2,Daughter,Church of Ireland,Cannot read,,Not Married,,,,Co Kilkenny,,,1446220
+6859802,1901,Kilkenny,Daniel,George,Raheenarran,Boolyglass,2,M,2,Son,Church of Ireland,Cannot read,,Not Married,,,,Co Kilkenny,,,1446220
+6859803,1901,Kilkenny,Daniel,Michael,Raheenarran,Boolyglass,1,M,2,Son,Church of Ireland,Cannot read,,Not Married,,,,Co Kilkenny,,,1446220
+6859805,1901,Kilkenny,Daniel,William Prior,Raheenarran,Boolyglass,43,M,3,Head of Family,Church of Ireland,Read and write,Farmer,Married,,,,Co Kilkenny,,,1446221
+6859806,1901,Kilkenny,Daniel,Dora,Raheenarran,Boolyglass,29,F,3,Wife,Church of Ireland,Read and write,,Married,,,,Co Carlow,,,1446221
+6859807,1901,Kilkenny,Daniel,Henry R,Raheenarran,Boolyglass,2,M,3,Son,Church of Ireland,Cannot read,,Not Married,,,,Co Kilkenny,,,1446221
+6859808,1901,Kilkenny,Daniel,Elizabeth P,Raheenarran,Boolyglass,1,F,3,Daughter,Church of Ireland,Cannot read,,Not Married,,,,Co Kilkenny,,,1446221
+6859809,1901,Kilkenny,Daniel,Michael,Raheenarran,Boolyglass,63,M,3,Brother,Church of Ireland,Read and write,Retired Farmer,Married,,,,Co Kilkenny,,,1446221
+6859818,1901,Kilkenny,Daniel,John,Raheenarran,Boolyglass,17,M,5,Servant,Roman Catholic,Read and write,Farm Servant,Not Married,,,,Co Kilkenny,,,1446223
+6860178,1901,Kilkenny,Daniel,Richard,Dowling,Fiddown,60,M,2,Head of Family,Church of Ireland,Read and write,Farmer,Married,,,,Co Kilkenny,,,1446321
+6860179,1901,Kilkenny,Daniel,Margaret,Dowling,Fiddown,50,F,2,Wife,Church of Ireland,Read and write,Farmers Wife,Married,,,,Co Tipperary,,,1446321
+6860180,1901,Kilkenny,Daniel,Richard,Dowling,Fiddown,23,M,2,Son,Church of Ireland,Read and write,Farmers Son,Not Married,,,,Co Kilkenny,,,1446321
+6860181,1901,Kilkenny,Daniel,Charlotte,Dowling,Fiddown,20,F,2,Daughter,Church of Ireland,Read and write,Farmers Daughter,Not Married,,,,Co Kilkenny,,,1446321
+6860182,1901,Kilkenny,Daniel,Margaret,Dowling,Fiddown,19,F,2,Daughter,Church of Ireland,Read and write,Farmers Daughter,Not Married,,,,Co Kilkenny,,,1446321

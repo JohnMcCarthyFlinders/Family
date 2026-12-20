@@ -1,0 +1,24 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+3243991,1911,Limerick,O' Brien,Michael,Ardpatrick,Ardpatrick,28,M,1,Head of Family,Roman Catholic,Read and write,Grocer and Publican,Married,1,,,Co Limerick,,,621329
+3243992,1911,Limerick,O' Brien,Hannie,Ardpatrick,Ardpatrick,40,F,1,Wife,Roman Catholic,Read and write,,Married,1,,,Co Limerick,,,621329
+3243993,1911,Limerick,Murphy,Johanna,Ardpatrick,Ardpatrick,71,F,1,Aunt,Roman Catholic,Read only,,Unmarried,,,,Co Limerick,,,621329
+3243994,1911,Limerick,Hayes,Mollie,Ardpatrick,Ardpatrick,15,F,1,Servant,Roman Catholic,Read and write,General Servant,Single,,,,Co Limerick,,,621329
+3243995,1911,Limerick,Roche,Willie,Ardpatrick,Ardpatrick,19,M,1,Servant,Roman Catholic,Read and write,General Servant,Single,,,,Co Limerick,,,621329
+3243996,1911,Limerick,OKeeffe,John,Ardpatrick,Ardpatrick,35,M,2,Head of Family,Roman Catholic,Read and write,Farm Labourer,Married,,,,Limerick,,,621330
+3243997,1911,Limerick,OKeeffe,Norah,Ardpatrick,Ardpatrick,31,F,2,Wife,Roman Catholic,Read and write,,Married,3,2,2,Cork,,,621330
+3243998,1911,Limerick,OKeeffe,Mary,Ardpatrick,Ardpatrick,2,F,2,Daughter,Roman Catholic,Cannot read,,,,,,Limerick,,,621330
+3243999,1911,Limerick,OKeeffe,Ellen,Ardpatrick,Ardpatrick,1,F,2,Daughter,Roman Catholic,Cannot read,,,,,,Limerick,,,621330
+3244000,1911,Limerick,Sullivan,Thomas,Ardpatrick,Ardpatrick,56,M,3,Head of Family,Roman Catholic,Read and write,Farm Labourer,Married,,,,Co Kerry,Irish and English,,621331
+3244001,1911,Limerick,Sullivan,Margaret,Ardpatrick,Ardpatrick,55,F,3,Wife,Roman Catholic,Read and write,,,35,12,10,Co Kerry,Irish and English,,621331
+3244002,1911,Limerick,Sullivan,Roger,Ardpatrick,Ardpatrick,12,M,3,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,621331
+3244003,1911,Limerick,Sullivan,John,Ardpatrick,Ardpatrick,6,M,3,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Limerick,,,621331
+6926846,1901,Limerick,Murphy,Bridget,Ardpatrick,Ardpatrick,55,F,1,Head of Family,R Catholic,Read and write,Publican,Widow,,,,County Limerick,,,1492691
+6926847,1901,Limerick,Murphy,Johanna,Ardpatrick,Ardpatrick,59,F,1,Sister in Law,R Catholic,Read and write,House Keeper,Not Married,,,,County Limerick,,,1492691
+6926848,1901,Limerick,OBrien,Ellen,Ardpatrick,Ardpatrick,16,F,1,Niece,R Catholic,Read and write,Scholar,Not Married,,,,County Limerick,,,1492691
+6926849,1901,Limerick,Lillis,Hannah,Ardpatrick,Ardpatrick,25,F,1,Barmaid,R Catholic,Read and write,Bar-Maid,Not Married,,,,County Limerick,,,1492691
+6926850,1901,Limerick,OSullivan,Thomas,Ardpatrick,Ardpatrick,48,M,2,Head of Family,Roman Catholic,Read and write,Farm Servant,Married,,,,Kerry,Irish and English,,1492692
+6926851,1901,Limerick,OSullivan,Margaret,Ardpatrick,Ardpatrick,45,F,2,Wife,Roman Catholic,Read and write,,Married,,,,Kerry,Irish and English,,1492692
+6926852,1901,Limerick,OSullivan,Thomas,Ardpatrick,Ardpatrick,10,M,2,Son,Roman Catholic,Read and write,Scholar,Not Married,,,,Kerry,,,1492692
+6926853,1901,Limerick,OSullivan,Hanora,Ardpatrick,Ardpatrick,8,F,2,Daughter,Roman Catholic,Read only,Scholar,Not Married,,,,Limerick,,,1492692
+6926854,1901,Limerick,OSullivan,Daniel,Ardpatrick,Ardpatrick,6,M,2,Son,Roman Catholic,Read only,Scholar,Not Married,,,,Limerick,,,1492692
+6926855,1901,Limerick,OSullivan,Rodger,Ardpatrick,Ardpatrick,2,M,2,Son,Roman Catholic,Cannot read,,Not Married,,,,Limerick,,,1492692

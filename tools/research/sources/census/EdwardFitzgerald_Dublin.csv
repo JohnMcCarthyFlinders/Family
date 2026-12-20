@@ -1,0 +1,31 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+12404,1911,Dublin,Fitzgerald,Edward,North Street,Swords East,40,M,42,Head of Family,Roman Catholic,Read and write,Engine Driver,Married,14,6,5,Co Dublin,,,4968
+12414,1911,Dublin,Fitzgerald,Edward,North Street,Swords East,3,M,42,Son,Roman Catholic,Cannot read or write,,,,,,Co Dublin,,,4968
+20640,1911,Dublin,Fitzgerald,Edward,Summerhill Parade,Mountjoy,29,M,14.2,Head of Family,Roman Catholic,Read and write,Commercial Traveller Electrical Requisiter,Married,0,,,England,,,14174
+28419,1911,Dublin,Fitzgerald,Edward,Oriel St. Lower,North Dock,43,M,35.2,Head of Family,Roman Catholic,Read and write,Postman,Married,20,5,4,Dublin City,,,12611
+57980,1911,Dublin,Fitzgerald,Edward,Cadogan Road,"Clontarf West, Part of",3,M,34.2,Son,R Catholic,Cannot read,,Single,,,,Dublin City,,,20005
+105237,1911,Dublin,Fitzgerald,Edward,Waverley Avenue,"Clontarf West, Part of",26,M,27,Head of Family,Roman Catholic,Read and write,Electrical Engineer,Single,,,,Cork City,,,27810
+125344,1911,Dublin,Fitzgerald,Edward,New Row,New Kilmainham,54,M,4,Head of Family,Roman Catholic,Read and write,Labourer,Married,15,3,3,Co Dublin,English,,9944
+130260,1911,Dublin,Fitzgerald,Edward,"Cumberland Street, North, Upper",Mountjoy,26,M,14.5,Head of Family,Roman Catholic,Read and write,House Painter,Married,3,,,Dublin City,,,28603
+147809,1911,Dublin,Fitzgerald,Edward,Foley Street,North Dock,0,M,123,Son,Catholic Roman,,,Unmarried,,,,City Dublin,English,,31493
+149085,1911,Dublin,Fitzgerald,Edward,Summerhill,Mountjoy,11,M,8.8,Son,Roman Catholic,Read write,School,Single,,,,City Dublin,English,,29015
+155033,1911,Dublin,Fitzgerald,Edward,Kelly's Row,Rotunda,5,M,8.2,Nephew,Roman Catholic,Read only,Scholar,Single,,,,Dublin City,,,32245
+195819,1911,Dublin,Fitzgerald,Edward,"Exchange Street, Upper",South City,29,M,9.4,Head of Family Husband,R Catholic,Read and write,Labourer-General,Married,5,4,4,Dublin City,,,60169
+198696,1911,Dublin,Fitzgerald,Edward,Temple Bar,South City,39,M,4.1,Head of Family,Roman Catholic,Read and write,Chimny Cleaner,Married,12,,,Dublin City,,,60078
+240272,1911,Dublin,Fitzgerald,Edward,Ailesbury Park,Pembroke East,26,M,27,Husband,Roman Catholic,Read and write,Corn Merchant,Married,0,,,Co Dublin,,,45841
+296692,1911,Dublin,Fitzgerald,Edward,Cameron St.,Merchant's Quay,41,M,15,Head of Family,Roman Catholic,Read and write,Engine Driver in Brewery,Married,7,4,3,Co Tipperary,Irish and English,,57454
+296768,1911,Dublin,Fitzgerald,Edward,Cameron St.,Merchant's Quay,1,M,15,Son,Roman Catholic,Cannot read or write,,Single,,,,Dublin City,,,57454
+370092,1911,Dublin,Fitzgerald,Edward,Grattan Terrace,South Dock,26,M,17,Son,Roman Catholic,Read and write,Railway Engine Fitter,Single,,,,Dublin City,,,82864
+380124,1911,Dublin,Fitzgerald,Edward,Allingham St.,Merchant's Quay,34,M,7.1,Head of Family,Roman Catholic,Read and write,Car Propriotor,Married,10,4,4,City of Dublin,Irish and English,,62295
+394930,1911,Dublin,Fitzgerald,Edward,"St. Stephen's Green, East",Mansion House,58,M,50,Domestic Servant Butler,Roman Catholic,Read and write,Domestic Servant Butler,Married,,,,County Kildare,,,87445
+406032,1911,Dublin,Fitzgerald,Edward,Victoria Street,Wood Quay (part of),44,M,4,Boarder,R C,Read and write,Labourer General,Single,,,,"Dublin City, Ireland",English and Irish,,86479
+412787,1911,Dublin,Fitzgerald,Edward,St. John St.,Merchants Quay (part of),47,M,16,Head of Family,Roman Catcholics,Educated,General Labourer,Married,22,,6,Dublin City,,,76623
+412835,1911,Dublin,Fitzgerald,Edward,St. John St.,Merchants Quay (part of),9,M,16,Son,R C,Read and write,Scholar,,,,,Dublin City,,,76623
+413926,1911,Dublin,Fitzgerald,Edward,Wentworth Place,South Dock,26,M,36.5,Son,R Catholic,Read and write,House Painter,Single,,,,City Dublin,,,87515
+416191,1911,Dublin,Fitzgerald,Edward,Wilson's Place,South Dock,12,M,6.2,Son,Roman Catholic,Read and write,Scholar,Single,,,,Dublin City,,,87955
+431880,1911,Dublin,Fitzgerald,Edward,Sorrento Road,Dalkey,59,M,52.1,Head of Family,Roman Catholic,Read and write,Solicitor,Married,33,11,9,Co Dublin,,,96845
+5153965,1901,Dublin,Fitzgerald,Edward,Mountjoy Prison Cottages,Inns Quay,7,M,25,Son,Roman Catholic,Scholars,Scholar,,,,,Dublin,,,1324795
+5185409,1901,Dublin,Fitzgerald,Edward,Sherrard Avenue,Rotunda,26,M,17,Head of Family,Roman Catholic,Read and write,Railway Clerk,Married,,,,Dublin City,,,1331876
+5188390,1901,Dublin,Fitzgerald,Edward,Denmark Place,North City,2,M,7.1,Son,Roman Catholic,,,Not Married,,,,City Dublin,,,1332494
+5236416,1901,Dublin,Fitzgerald,Edward,Aungier Street,Mansion House,21,M,30.6,Son,Roman Catholic,Read and write,House Painter,Not Married,,,,Co Wicklow,English,,1342290
+5255509,1901,Dublin,Fitzgerald,Edward,Daniel Street,Wood Quay,21,M,18,Boarder,Roman Catholic,Read and write,General Labourer,Not Married,,,,Co Carlow,,,1346676

@@ -122,3 +122,25 @@ Next searches, worked out from where the tree places each person:
   - Mountmellick: Arthur Fredk, b. Cork.
   - Clonaslee: Lawrence, b. Meath.
 - **John Thomas Carr (b. 1865): not found.**
+
+### Third batch (20 Dec 2026, late)
+- **Daniel, Kilkenny 1901:** see `census_daniel_ship_20dec2026()`.
+  - **Dowling:** Richard (60) and Margaret (50, b. Tipperary), with Richard 23, Charlotte 20 and Margaret 19. Richard of Dowling (d. 1908) and his family are added to the site, along with Rebecca Elizabeth and her 1893 marriage to John William Power.
+  - **Blackbog** (indexed as "Blackboy"): Thomas (61) and Eliza (57) with John 34, Robert 27 and Alice 25. All three are added as their children; Robert, who married Ellie Kennington in 1919, is marked PROBABLE.
+  - **Raheenarran:**
+    - George, 45, with Annie and six children.
+    - **William Prior Daniel, 43**, with his wife Dora (b. Carlow) and Henry R. 2 and Elizabeth P. 1 (= the Harry and Elizabeth of 1911). His brother Michael, 63, lives with him, which **weakens the idea that George and William were sons of James.**
+    - Elizabeth Daniel, 12, staying with the Carrs ("a friend ... wife's ...", partly illegible).
+- **Ahern, Youghal Harbour, 1901 Form B3 shipping return.** The image is saved as `sources/census/youghal_harbour_1901_shipping_return_B3.jpg`.
+  - Michael Ahern is the master or owner of row 10, the ketch *Skylark* (ON 92012, 28 tons, home trade, Youghal), with 2 crew ashore.
+  - Row 11, the ketch *Gipsy* (ON 618?, 70 tons, Youghal), has **no master named**.
+  - Patrick Ahern, 26, mate, is on the crew pages (Form A, nai000600292-98).
+  - Added to Michael Ahern as a POSSIBLE occupation, with a full note.
+- **Kickham:** two 1901 form images were checked for Patrick Joseph. Neither is him:
+  - Tarsna, Crohane: Edward 62, Margaret 57, Laurence 22, **Patrick 18**, and Michael Shea 50, step-brother.
+  - Kilnagrange, Kilmacthomas: **Patrick 58**, carpenter, Jane 60, Mary 23.
+- **Fitzgerald:**
+  - Ballinvreena 1901: Mary Fitzgerald, 22, servant to Richard Kinkead, **b. Co. Cork**. Not Maria (b. Mortlestown).
+  - Ardpatrick townland: no Fitzgeralds. Kilkee: no results.
+  - Edward in Dublin: no fit for a man born 1848 in Limerick. The nearest are a butler of 58 b. Kildare and a solicitor of 59 b. Co. Dublin.
+  - William Fitzgerald's 1911 Mortlestown household was already in the tree (house 3). **1901 is still needed: search townland Mortlestown with no surname.**

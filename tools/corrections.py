@@ -1051,6 +1051,7 @@ def apply(d):
     gamble_15dec2026(d)
     census_20dec2026(d)
     census_carr_20dec2026(d)
+    census_daniel_ship_20dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1643,3 +1644,107 @@ def census_carr_20dec2026(d):
         "note": "PROBABLE. Census of Ireland 1901 (National Archives of Ireland): George A. Carr, 33, born Queen's Co.; Henrietta R. Carr, 33, born Dublin; Francis L., 8, born Westmeath; Mary Alice R., 7, born Queen's Co. Relationships and occupation not seen (results list only)."})
     note(G, "Probably the George A. Carr, 33, at Haywood Demesne, Ballinakill (the parish of Lisbigney, where his brother William Warren Carr was born) in the 1901 census, with Henrietta R. (33, born Dublin) and children Francis L. (8, born Westmeath) and Mary Alice R. (7). In 1911 Henrietta R. (41), Frank (18) and Mary (16) were still at Haywood Demesne, without George. The age and place fit; the form image would confirm it and give his occupation.")
     LOG.append("George Carr (b. 1868): probable 1901 census household at Haywood Demesne, Ballinakill, Queen's County (20 Dec 2026).")
+
+
+def census_daniel_ship_20dec2026(d):
+    """20 Dec 2026, third census batch (John McCarthy's exports and form images):
+    the 1901 Daniel households of Boolyglass and Fiddown, Kilkenny, and the 1901 shipping return for Youghal
+    Harbour naming Michael Ahern. Adds Richard Daniel of Dowling (d. 1908) and his family, and the children of
+    Thomas Daniel and Eliza Norwood of Blackbog. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IDANIELRICHARDSR" in P or "IDANIELRICHARD1904" not in P:
+        return
+    NAI = "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie)"
+    def e(t, label, date, sort, place=None, note_=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if note_: x["note"] = note_
+        return x
+    def person(pid, given, surname, sex, events):
+        P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": [], "fams": [],
+                  "events": events, "media": [], "aka": [], "cites": []}
+    def res(pid, year, place, how):
+        date, sort = ("31 Mar 1901", [1901, 3, 31]) if year == 1901 else ("2 Apr 1911", [1911, 4, 2])
+        if not any(x["type"] == "RESI" and x.get("date") == date for x in P[pid]["events"]):
+            P[pid]["events"].append(e("RESI", "Residence", date, sort, place, NAI + ", %d: %s" % (year, how)))
+    def kid(fid, pid):
+        if pid not in F[fid]["chil"]: F[fid]["chil"].append(pid)
+        if fid not in P[pid]["famc"]: P[pid]["famc"].append(fid)
+
+    # ---- Richard Daniel of Dowling and his family ----
+    DW = "Dowling, Fiddown, Kilkenny, Ireland"
+    h01 = ("Richard Daniel, 60, farmer, Church of Ireland, head; Margaret, 50, wife, born Co. Tipperary; Richard, 23, son; "
+           "Charlotte, 20, daughter; Margaret, 19, daughter")
+    person("IDANIELRICHARDSR", "Richard", "Daniel", "M", [
+        e("BIRT", "Birth", "abt 1840", [1840, 0, 0], "Co. Kilkenny, Ireland", "Aged 60 in 1901 and 68 at his death in 1908"),
+        e("DEAT", "Death", "24 Feb 1908", [1908, 2, 24], DW,
+          "Civil death register, Carrick-on-Suir district, 1908, no. 345 (register image read by John McCarthy): widower, 68, farmer; "
+          "hemiplegia about 20 years, senile decay; informant Lizzie Daniel, daughter-in-law, present at death; registered 24 Nov 1908")])
+    person("IDANIELMARGARET_DW", "Margaret", "Daniel", "F", [
+        e("BIRT", "Birth", "abt 1851", [1851, 0, 0], "Co. Tipperary, Ireland", "Aged 50, born Co. Tipperary, in the 1901 census"),
+        e("NOTE", "Identification", "", [1901, 3, 31], None, "Maiden name not known. She died between 1901 and 1908: Richard was a widower at his death in February 1908.")])
+    res("IDANIELRICHARDSR", 1901, DW, h01)
+    res("IDANIELMARGARET_DW", 1901, DW, h01)
+    F["FDANIEL_DOWLING"] = {"id": "FDANIEL_DOWLING", "husb": "IDANIELRICHARDSR", "wife": "IDANIELMARGARET_DW", "chil": [], "events": []}
+    P["IDANIELRICHARDSR"]["fams"].append("FDANIEL_DOWLING"); P["IDANIELMARGARET_DW"]["fams"].append("FDANIEL_DOWLING")
+    # Rebecca and her marriage, 1893
+    person("IDANIELREBECCA1877", "Rebecca Elizabeth", "Daniel", "F", [
+        e("BIRT", "Birth", "abt 1877", [1877, 0, 0], DW, "Aged 16 at her marriage in April 1893")])
+    person("IPOWERJOHNWILLIAM", "John William", "Power", "M", [])
+    F["FPOWERDANIEL1893"] = {"id": "FPOWERDANIEL1893", "husb": "IPOWERJOHNWILLIAM", "wife": "IDANIELREBECCA1877", "chil": [],
+        "events": [e("MARR", "Marriage", "29 Apr 1893", [1893, 4, 29], "Piltown Church of Ireland, Kilkenny, Ireland",
+                     "Civil marriage register, Carrick-on-Suir district, 1893 (register image read by John McCarthy): John William Power, "
+                     "son of John Gamble Power, and Rebecca Elizabeth Daniel, 16, of Dowling, daughter of Richard Daniel, farmer")]}
+    P["IPOWERJOHNWILLIAM"]["fams"].append("FPOWERDANIEL1893"); P["IDANIELREBECCA1877"]["fams"].append("FPOWERDANIEL1893")
+    R = "IDANIELRICHARD1904"
+    if not any(x["type"] == "BIRT" for x in P[R]["events"]):
+        P[R]["events"].append(e("BIRT", "Birth", "abt 1873-1878", [1875, 0, 0], DW,
+            "Aged 23 in 1901 but 38 in 1911. A Richard Daniel's birth was registered in Carrick-on-Suir district in 1873 (irishgenealogy.ie cibi-10721001; image not read)"))
+    res(R, 1901, DW, h01)
+    for pid, given, yr in (("IDANIELREBECCA1877", None, None), (R, None, None),
+                           ("IDANIELCHARLOTTE1881", "Charlotte", 1881), ("IDANIELMARGARET1882", "Margaret", 1882)):
+        if given:
+            person(pid, given, "Daniel", "F", [e("BIRT", "Birth", "abt %d" % yr, [yr, 0, 0], DW, "Estimated from the 1901 census age")])
+            res(pid, 1901, DW, h01)
+        kid("FDANIEL_DOWLING", pid)
+    note("IDANIELRICHARDSR", "Added 20 Dec 2026. Richard Daniel, farmer, of Dowling, Fiddown. Three records tie the family together: the 1893 marriage of his daughter Rebecca Elizabeth (16) to John William Power names him as her father; the 1901 census lists him with his wife Margaret (born Tipperary) and children Richard, Charlotte and Margaret; and at his death in 1908 the informant was 'Lizzie Daniel, daughter-in-law', who is Lizzie Kennington, wife of his son Richard. Probably a son of Patrick Daniel of Dowling (d. 1894, aged 84), whose death was registered by his granddaughter Margaret Daniel, but that is not proven, so Patrick is not added.")
+    note(R, "Son of Richard Daniel and Margaret of Dowling: he is 'son' in their 1901 census household, and his wife Lizzie registered his father's death in 1908 as daughter-in-law.")
+    note("IDANIELREBECCA1877", "Added 20 Dec 2026 from her civil marriage entry (1893): Rebecca Elizabeth Daniel, aged 16, of Dowling, father Richard Daniel, farmer; husband John William Power, son of John Gamble Power. The Gambles and Powers are also in John McCarthy's own ancestry, which matters for reading DNA matches through this family.")
+    note("IPOWERJOHNWILLIAM", "Son of John Gamble Power (civil marriage entry, 1893). Not yet linked to the Powers already in the tree.")
+    note("IDANIELMARGARET1882", "Possibly the 'granddaughter Margaret Daniel' who registered Patrick Daniel's death at Dowling in January 1895, though she would then have been only about 12.")
+
+    # ---- Thomas Daniel and Eliza Norwood of Blackbog ----
+    T, E = "I262555174523", "INORWOODELIZA"
+    BB = "Blackbog, Boolyglass, Kilkenny, Ireland"
+    t01 = "Thomas Daniel, 61, farmer, Church of Ireland, head; Eliza, 57, wife; John, 34, son; Robert, 27, son; Alice, 25, daughter (townland indexed as 'Blackboy')"
+    t11 = "Elizabeth Daniel, 70, widow, head; with her children Robert, Alice and John"
+    if T in P and "FDANTHOM1866" in F:
+        res(T, 1901, BB, t01)
+        if E in P:
+            res(E, 1901, BB, t01); res(E, 1911, BB, t11)
+        person("IDANIELJOHN1867", "John", "Daniel", "M", [e("BIRT", "Birth", "abt 1867", [1867, 0, 0], BB, "Aged 34 in the 1901 census")])
+        person("IDANIELALICE1876", "Alice", "Daniel", "F", [e("BIRT", "Birth", "abt 1876", [1876, 0, 0], BB, "Aged 25 in the 1901 census")])
+        RB = "IDANIELROBERT1919"
+        if RB in P and not any(x["type"] == "BIRT" for x in P[RB]["events"]):
+            P[RB]["events"].append(e("BIRT", "Birth", "abt 1874", [1874, 0, 0], BB, "Aged 27 in the 1901 census"))
+        for pid in ("IDANIELJOHN1867", RB, "IDANIELALICE1876"):
+            if pid in P:
+                res(pid, 1901, BB, t01); res(pid, 1911, BB, t11); kid("FDANTHOM1866", pid)
+        note(RB, "PROBABLE parents added 20 Dec 2026: Thomas Daniel and Eliza Norwood of Blackbog. Robert, 27, is their son in the 1901 census at Blackbog; in 1911 he is still there with his widowed mother; and he gave Blackbog as his residence when he married Ellie Kennington in 1919. The marriage register should name his father and would make it certain.")
+
+    # ---- Raheenarran, 1901: correction to the reading of George and William ----
+    J = "I262552729491"
+    if J in P:
+        note(J, "1901 census, Raheenarran (Boolyglass DED, found 20 Dec 2026): next to his daughter Sarah Carr were George Daniel, 45, farmer, with Annie (31, born Tipperary) and six children, and William Prior Daniel, 43, farmer, with Dora (29, born Carlow), children Henry R. (2) and Elizabeth P. (1), and his BROTHER Michael Daniel, 63, retired farmer, married. A brother born about 1838 makes it unlikely that William (born about 1858) was a son of James (born 1824), so the earlier suggestion that George and William were James's missing sons is weakened. Their parentage is open. By 1911 William had married again, to Hannah (probably Quigley, from Waterford).")
+
+    # ---- Michael Ahern and the 1901 shipping return, Youghal Harbour ----
+    M = "I262553312930"
+    if M in P:
+        P[M]["events"].append(e("OCCU", "Master or owner of a vessel (possible)", "31 Mar 1901", [1901, 3, 31], "Youghal Harbour, Cork, Ireland",
+            "POSSIBLE. Census of Ireland 1901, Form B3 (shipping return), Harbour of Youghal, parish of St Mary's, Youghal Urban DED: "
+            "row 10, ketch 'Skylark' (read 'Shylark' in places), official no. 92012, 28 tons, home trade, Ireland, port of Youghal; "
+            "'Name of Captain or Master of Vessel, or Owner of Boat': Michael Ahern; no crew on board, 2 men of the crew on shore. "
+            "Row 11 below it, ketch 'Gipsy', official no. 618 (faint), 70 tons, home trade, Youghal, has no master's name entered."))
+        note(M, "1901 shipping return for Youghal Harbour (Form B3, census night 31 March 1901; form image supplied by John McCarthy, 20 Dec 2026). The enumerator listed eleven vessels in the harbour. Michael Ahern's name is written in the column for 'Captain or Master of Vessel, or Owner of Boat' against row 10: the ketch SKYLARK, official number 92012, 28 tons, in the home trade, belonging to the port of Youghal, with nobody on board and two of her crew ashore. The next line, row 11, is the ketch GIPSY, official number 618 (faint), 70 tons, also home trade and of Youghal; her master's column is blank, so the census does not say who had her, although the online index attaches Michael's name to this return as a whole. A note across the foot of the form says that three yachts, eleven pleasure boats and fifty salmon fishing boats were also in the harbour, and that their crews were enumerated at their own homes. Whether this is the same Michael Ahern as the shopkeeper of Market Quay (then 64) is not proven: Youghal had more than one Michael Ahern, and a shopkeeper on the quay owning a coasting ketch would not be unusual. Next steps: the Mercantile Navy List or the Youghal ship registers for ON 92012 and ON 618 would name the registered owners. The index also lists a Patrick Ahern, 26, unmarried mate, born Co. Cork, on this return; the Form A crew pages (nai000600292-98) would show which vessel he was on.")
+
+    LOG.append("1901 census, third batch (20 Dec 2026): Richard Daniel of Dowling (d. 1908), his wife Margaret and their children Rebecca Elizabeth (m. John William Power, 1893), Richard, Charlotte and Margaret added; John, Robert (probable; husband of Ellie Kennington) and Alice added as children of Thomas Daniel and Eliza Norwood of Blackbog; Michael Ahern named on the 1901 Youghal Harbour shipping return (ketch Skylark; possible).")

@@ -7019,6 +7019,18 @@
      ],
      "place": "Market Place, Youghal, Cork, Ireland",
      "note": "Civil register, Youghal 1914 no. 474: widower, 77, shopkeeper; cystitis, collapse (certified); informant Margaret Keeffe, present at death, Chapel Lane; registered 5 Jan 1914"
+    },
+    {
+     "type": "OCCU",
+     "label": "Master or owner of a vessel (possible)",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Youghal Harbour, Cork, Ireland",
+     "note": "POSSIBLE. Census of Ireland 1901, Form B3 (shipping return), Harbour of Youghal, parish of St Mary's, Youghal Urban DED: row 10, ketch 'Skylark' (read 'Shylark' in places), official no. 92012, 28 tons, home trade, Ireland, port of Youghal; 'Name of Captain or Master of Vessel, or Owner of Boat': Michael Ahern; no crew on board, 2 men of the crew on shore. Row 11 below it, ketch 'Gipsy', official no. 618 (faint), 70 tons, home trade, Youghal, has no master's name entered."
     }
    ],
    "media": [],
@@ -7892,6 +7904,18 @@
       20
      ],
      "place": "Blackbog, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Thomas Daniel, 61, farmer, Church of Ireland, head; Eliza, 57, wife; John, 34, son; Robert, 27, son; Alice, 25, daughter (townland indexed as 'Blackboy')"
     }
    ],
    "media": [],
@@ -15880,7 +15904,32 @@
    "fams": [
     "FDANTHOM1866"
    ],
-   "events": [],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Thomas Daniel, 61, farmer, Church of Ireland, head; Eliza, 57, wife; John, 34, son; Robert, 27, son; Alice, 25, daughter (townland indexed as 'Blackboy')"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Elizabeth Daniel, 70, widow, head; with her children Robert, Alice and John"
+    }
+   ],
    "media": [],
    "aka": [],
    "cites": []
@@ -17351,7 +17400,9 @@
    "given": "Richard",
    "surname": "Daniel",
    "sex": "M",
-   "famc": [],
+   "famc": [
+    "FDANIEL_DOWLING"
+   ],
    "fams": [
     "FDANIEL1904"
    ],
@@ -17378,6 +17429,30 @@
      ],
      "place": "Dowling, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Richard Daniel, 38, farmer, Church of Ireland, head; Lizzie, 37, wife; Margaret, 4, daughter; Ellen Kennington, 31, sister-in-law"
+    },
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1873-1878",
+     "sort": [
+      1875,
+      0,
+      0
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Aged 23 in 1901 but 38 in 1911. A Richard Daniel's birth was registered in Carrick-on-Suir district in 1873 (irishgenealogy.ie cibi-10721001; image not read)"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Richard Daniel, 60, farmer, Church of Ireland, head; Margaret, 50, wife, born Co. Tipperary; Richard, 23, son; Charlotte, 20, daughter; Margaret, 19, daughter"
     }
    ],
    "media": [],
@@ -17389,7 +17464,9 @@
    "given": "Robert",
    "surname": "Daniel",
    "sex": "M",
-   "famc": [],
+   "famc": [
+    "FDANTHOM1866"
+   ],
    "fams": [
     "FDANIEL1919"
    ],
@@ -17404,6 +17481,42 @@
       27
      ],
      "place": "Blackbog, Kilkenny, Ireland"
+    },
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1874",
+     "sort": [
+      1874,
+      0,
+      0
+     ],
+     "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
+     "note": "Aged 27 in the 1901 census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Thomas Daniel, 61, farmer, Church of Ireland, head; Eliza, 57, wife; John, 34, son; Robert, 27, son; Alice, 25, daughter (townland indexed as 'Blackboy')"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Elizabeth Daniel, 70, widow, head; with her children Robert, Alice and John"
     }
    ],
    "media": [],
@@ -19399,6 +19512,330 @@
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: James Kennington, 40, farmer, head; Hannah, 26, wife (married 7 years, 4 children born, 4 living); Ralph 6, Maggie 4, John 2, Ellie 1"
     }
    ]
+  },
+  "IDANIELRICHARDSR": {
+   "id": "IDANIELRICHARDSR",
+   "given": "Richard",
+   "surname": "Daniel",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FDANIEL_DOWLING"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1840",
+     "sort": [
+      1840,
+      0,
+      0
+     ],
+     "place": "Co. Kilkenny, Ireland",
+     "note": "Aged 60 in 1901 and 68 at his death in 1908"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "24 Feb 1908",
+     "sort": [
+      1908,
+      2,
+      24
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Civil death register, Carrick-on-Suir district, 1908, no. 345 (register image read by John McCarthy): widower, 68, farmer; hemiplegia about 20 years, senile decay; informant Lizzie Daniel, daughter-in-law, present at death; registered 24 Nov 1908"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Richard Daniel, 60, farmer, Church of Ireland, head; Margaret, 50, wife, born Co. Tipperary; Richard, 23, son; Charlotte, 20, daughter; Margaret, 19, daughter"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IDANIELMARGARET_DW": {
+   "id": "IDANIELMARGARET_DW",
+   "given": "Margaret",
+   "surname": "Daniel",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FDANIEL_DOWLING"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1851",
+     "sort": [
+      1851,
+      0,
+      0
+     ],
+     "place": "Co. Tipperary, Ireland",
+     "note": "Aged 50, born Co. Tipperary, in the 1901 census"
+    },
+    {
+     "type": "NOTE",
+     "label": "Identification",
+     "date": "",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "note": "Maiden name not known. She died between 1901 and 1908: Richard was a widower at his death in February 1908."
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Richard Daniel, 60, farmer, Church of Ireland, head; Margaret, 50, wife, born Co. Tipperary; Richard, 23, son; Charlotte, 20, daughter; Margaret, 19, daughter"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IDANIELREBECCA1877": {
+   "id": "IDANIELREBECCA1877",
+   "given": "Rebecca Elizabeth",
+   "surname": "Daniel",
+   "sex": "F",
+   "famc": [
+    "FDANIEL_DOWLING"
+   ],
+   "fams": [
+    "FPOWERDANIEL1893"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1877",
+     "sort": [
+      1877,
+      0,
+      0
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Aged 16 at her marriage in April 1893"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IPOWERJOHNWILLIAM": {
+   "id": "IPOWERJOHNWILLIAM",
+   "given": "John William",
+   "surname": "Power",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FPOWERDANIEL1893"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IDANIELCHARLOTTE1881": {
+   "id": "IDANIELCHARLOTTE1881",
+   "given": "Charlotte",
+   "surname": "Daniel",
+   "sex": "F",
+   "famc": [
+    "FDANIEL_DOWLING"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1881",
+     "sort": [
+      1881,
+      0,
+      0
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Estimated from the 1901 census age"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Richard Daniel, 60, farmer, Church of Ireland, head; Margaret, 50, wife, born Co. Tipperary; Richard, 23, son; Charlotte, 20, daughter; Margaret, 19, daughter"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IDANIELMARGARET1882": {
+   "id": "IDANIELMARGARET1882",
+   "given": "Margaret",
+   "surname": "Daniel",
+   "sex": "F",
+   "famc": [
+    "FDANIEL_DOWLING"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1882",
+     "sort": [
+      1882,
+      0,
+      0
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Estimated from the 1901 census age"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Richard Daniel, 60, farmer, Church of Ireland, head; Margaret, 50, wife, born Co. Tipperary; Richard, 23, son; Charlotte, 20, daughter; Margaret, 19, daughter"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IDANIELJOHN1867": {
+   "id": "IDANIELJOHN1867",
+   "given": "John",
+   "surname": "Daniel",
+   "sex": "M",
+   "famc": [
+    "FDANTHOM1866"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1867",
+     "sort": [
+      1867,
+      0,
+      0
+     ],
+     "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
+     "note": "Aged 34 in the 1901 census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Thomas Daniel, 61, farmer, Church of Ireland, head; Eliza, 57, wife; John, 34, son; Robert, 27, son; Alice, 25, daughter (townland indexed as 'Blackboy')"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Elizabeth Daniel, 70, widow, head; with her children Robert, Alice and John"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IDANIELALICE1876": {
+   "id": "IDANIELALICE1876",
+   "given": "Alice",
+   "surname": "Daniel",
+   "sex": "F",
+   "famc": [
+    "FDANTHOM1866"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1876",
+     "sort": [
+      1876,
+      0,
+      0
+     ],
+     "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
+     "note": "Aged 25 in the 1901 census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Thomas Daniel, 61, farmer, Church of Ireland, head; Eliza, 57, wife; John, 34, son; Robert, 27, son; Alice, 25, daughter (townland indexed as 'Blackboy')"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Elizabeth Daniel, 70, widow, head; with her children Robert, Alice and John"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -20967,7 +21404,11 @@
    "id": "FDANTHOM1866",
    "husb": "I262555174523",
    "wife": "INORWOODELIZA",
-   "chil": [],
+   "chil": [
+    "IDANIELJOHN1867",
+    "IDANIELROBERT1919",
+    "IDANIELALICE1876"
+   ],
    "events": [
     {
      "type": "MARR",
@@ -21533,6 +21974,38 @@
     "IGAMBLEWILLIAM_C"
    ],
    "events": []
+  },
+  "FDANIEL_DOWLING": {
+   "id": "FDANIEL_DOWLING",
+   "husb": "IDANIELRICHARDSR",
+   "wife": "IDANIELMARGARET_DW",
+   "chil": [
+    "IDANIELREBECCA1877",
+    "IDANIELRICHARD1904",
+    "IDANIELCHARLOTTE1881",
+    "IDANIELMARGARET1882"
+   ],
+   "events": []
+  },
+  "FPOWERDANIEL1893": {
+   "id": "FPOWERDANIEL1893",
+   "husb": "IPOWERJOHNWILLIAM",
+   "wife": "IDANIELREBECCA1877",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "29 Apr 1893",
+     "sort": [
+      1893,
+      4,
+      29
+     ],
+     "place": "Piltown Church of Ireland, Kilkenny, Ireland",
+     "note": "Civil marriage register, Carrick-on-Suir district, 1893 (register image read by John McCarthy): John William Power, son of John Gamble Power, and Rebecca Elizabeth Daniel, 16, of Dowling, daughter of Richard Daniel, farmer"
+    }
+   ]
   }
  },
  "sources": {
@@ -21878,7 +22351,8 @@
    "Probably the Richard Kennington of The Avenue, aged 12, buried at Graigavine on 25 Nov 1881; the family historian marks the link as possible."
   ],
   "I262552729491": [
-   "Death corrected from December 1893 at Carrick-on-Suir to 26 Oct 1893 at Raheenarran, from Valerie Daniels' notes on the Daniel family (2023)."
+   "Death corrected from December 1893 at Carrick-on-Suir to 26 Oct 1893 at Raheenarran, from Valerie Daniels' notes on the Daniel family (2023).",
+   "1901 census, Raheenarran (Boolyglass DED, found 20 Dec 2026): next to his daughter Sarah Carr were George Daniel, 45, farmer, with Annie (31, born Tipperary) and six children, and William Prior Daniel, 43, farmer, with Dora (29, born Carlow), children Henry R. (2) and Elizabeth P. (1), and his BROTHER Michael Daniel, 63, retired farmer, married. A brother born about 1838 makes it unlikely that William (born about 1858) was a son of James (born 1824), so the earlier suggestion that George and William were James's missing sons is weakened. Their parentage is open. By 1911 William had married again, to Hannah (probably Quigley, from Waterford)."
   ],
   "I262553836810": [
    "Death and burial added from Valerie Daniels' notes on the Daniel family (2023)."
@@ -21944,7 +22418,8 @@
   ],
   "I262553312930": [
    "Wife added: Eleanor, 56, a draper like her husband, in the 1901 census at Market Quay, Youghal, with their daughters Bridget and Mary, both 18. Her maiden name is not yet known.",
-   "Married twice, both times in the Catholic chapel at Youghal: to Kate O'Neill in January 1868 (as a bachelor, son of Michael Ahern, farmer), and to Helena Bracken alias Loughlin, a widow and shopkeeper, on 26 October 1893 (as a widower, son of Michael Ahern, deceased). Helena is the 'Eleanor' of the 1901 census, so Bridget and Mary, born about 1882-83, were very probably Kate's daughters and Helena their stepmother. Register entries read by John McCarthy."
+   "Married twice, both times in the Catholic chapel at Youghal: to Kate O'Neill in January 1868 (as a bachelor, son of Michael Ahern, farmer), and to Helena Bracken alias Loughlin, a widow and shopkeeper, on 26 October 1893 (as a widower, son of Michael Ahern, deceased). Helena is the 'Eleanor' of the 1901 census, so Bridget and Mary, born about 1882-83, were very probably Kate's daughters and Helena their stepmother. Register entries read by John McCarthy.",
+   "1901 shipping return for Youghal Harbour (Form B3, census night 31 March 1901; form image supplied by John McCarthy, 20 Dec 2026). The enumerator listed eleven vessels in the harbour. Michael Ahern's name is written in the column for 'Captain or Master of Vessel, or Owner of Boat' against row 10: the ketch SKYLARK, official number 92012, 28 tons, in the home trade, belonging to the port of Youghal, with nobody on board and two of her crew ashore. The next line, row 11, is the ketch GIPSY, official number 618 (faint), 70 tons, also home trade and of Youghal; her master's column is blank, so the census does not say who had her, although the online index attaches Michael's name to this return as a whole. A note across the foot of the form says that three yachts, eleven pleasure boats and fifty salmon fishing boats were also in the harbour, and that their crews were enumerated at their own homes. Whether this is the same Michael Ahern as the shopkeeper of Market Quay (then 64) is not proven: Youghal had more than one Michael Ahern, and a shopkeeper on the quay owning a coasting ketch would not be unusual. Next steps: the Mercantile Navy List or the Youghal ship registers for ON 92012 and ON 618 would name the registered owners. The index also lists a Patrick Ahern, 26, unmarried mate, born Co. Cork, on this return; the Form A crew pages (nai000600292-98) would show which vessel he was on."
   ],
   "I262552054140": [
    "Marriage added from the civil register (Youghal, 1910, no. 242): married Bridget Ahern in the Catholic church of Youghal on 6 September 1910. Both of full age and living in Youghal; he an accountant, bachelor, son of John Kickham, shopkeeper; she a spinster, daughter of Michael Ahern, shopkeeper. Witnesses Michael Hennessy and Mary Ahern; officiant D. Keller, P.P."
@@ -22213,6 +22688,24 @@
   ],
   "ICARRGEORGE1868": [
    "Probably the George A. Carr, 33, at Haywood Demesne, Ballinakill (the parish of Lisbigney, where his brother William Warren Carr was born) in the 1901 census, with Henrietta R. (33, born Dublin) and children Francis L. (8, born Westmeath) and Mary Alice R. (7). In 1911 Henrietta R. (41), Frank (18) and Mary (16) were still at Haywood Demesne, without George. The age and place fit; the form image would confirm it and give his occupation."
+  ],
+  "IDANIELRICHARDSR": [
+   "Added 20 Dec 2026. Richard Daniel, farmer, of Dowling, Fiddown. Three records tie the family together: the 1893 marriage of his daughter Rebecca Elizabeth (16) to John William Power names him as her father; the 1901 census lists him with his wife Margaret (born Tipperary) and children Richard, Charlotte and Margaret; and at his death in 1908 the informant was 'Lizzie Daniel, daughter-in-law', who is Lizzie Kennington, wife of his son Richard. Probably a son of Patrick Daniel of Dowling (d. 1894, aged 84), whose death was registered by his granddaughter Margaret Daniel, but that is not proven, so Patrick is not added."
+  ],
+  "IDANIELRICHARD1904": [
+   "Son of Richard Daniel and Margaret of Dowling: he is 'son' in their 1901 census household, and his wife Lizzie registered his father's death in 1908 as daughter-in-law."
+  ],
+  "IDANIELREBECCA1877": [
+   "Added 20 Dec 2026 from her civil marriage entry (1893): Rebecca Elizabeth Daniel, aged 16, of Dowling, father Richard Daniel, farmer; husband John William Power, son of John Gamble Power. The Gambles and Powers are also in John McCarthy's own ancestry, which matters for reading DNA matches through this family."
+  ],
+  "IPOWERJOHNWILLIAM": [
+   "Son of John Gamble Power (civil marriage entry, 1893). Not yet linked to the Powers already in the tree."
+  ],
+  "IDANIELMARGARET1882": [
+   "Possibly the 'granddaughter Margaret Daniel' who registered Patrick Daniel's death at Dowling in January 1895, though she would then have been only about 12."
+  ],
+  "IDANIELROBERT1919": [
+   "PROBABLE parents added 20 Dec 2026: Thomas Daniel and Eliza Norwood of Blackbog. Robert, 27, is their son in the 1901 census at Blackbog; in 1911 he is still there with his widowed mother; and he gave Blackbog as his residence when he married Ellie Kennington in 1919. The marriage register should name his father and would make it certain."
   ]
  },
  "corrections": [
@@ -22301,7 +22794,8 @@
   "Robert Gerald McCarthy: 1926 census residence at Mortlestown (Ancestry hint accepted).",
   "The Cullinagh Cottage bible (15 Dec 2026): Richard Gamble's 1889 statement added seven children (Ann 1838, George 1839, Robert 1841, Thomas 1844, Susan 1847, Maria 1850, Catherine Elizabeth 1860), two marriages (Sarah to Joseph Thompson 1863, Susan to Edward Johnston 1874), corrected Jane's birth to 19 May 1845 and Richard junior's to 19 July 1860, and carried the male line back five generations to Thomas Gamble, who leased Cullinagh in 1695 (tentative).",
   "1901 and 1911 censuses (20 Dec 2026): residences added for the Kenningtons of Ballyglassoon, Corloughan, Ballygowan and Dowling, the Kickhams of Castlejohn, the Gambles of Cullenagh and (probable) Kate Dillon at Kilfinnane; Lizzie Kennington's birth corrected to about 1874; three children of James Kennington and Hannah Power added (Ralph, Maggie, Ellie).",
-  "George Carr (b. 1868): probable 1901 census household at Haywood Demesne, Ballinakill, Queen's County (20 Dec 2026)."
+  "George Carr (b. 1868): probable 1901 census household at Haywood Demesne, Ballinakill, Queen's County (20 Dec 2026).",
+  "1901 census, third batch (20 Dec 2026): Richard Daniel of Dowling (d. 1908), his wife Margaret and their children Rebecca Elizabeth (m. John William Power, 1893), Richard, Charlotte and Margaret added; John, Robert (probable; husband of Ellie Kennington) and Alice added as children of Thomas Daniel and Eliza Norwood of Blackbog; Michael Ahern named on the 1901 Youghal Harbour shipping return (ketch Skylark; possible)."
  ],
  "merged": {
   "I262552335896": "I262552335905",
