@@ -1,0 +1,400 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+55886,1911,Dublin,Gubbins,George,Cabragh,Castleknock,8,M,57.1,,Catholic,Read and write,Pupil,Single,,,,Cork,,Deaf and Dumb,3880
+291005,1911,Dublin,Gubbins,Emily Bird,Annesley Park,Rathmines & Rathgar East,64,F,32,Head of Family,Church of Ireland,Read and write,Dividends,Widow,,,,Limerick,,,49794
+294777,1911,Dublin,Gubbins,Elizabeth Dorothea,Ashfield Road,Rathmines & Rathgar East,63,F,22.1,Head of Family,Church of Ireland,Can read and write,Income from Dividends,Single,,,,Co Limerick,,,51321
+430511,1911,Dublin,Gubbins,Elizabeth,Convent Road,Dalkey,18,F,26.1,,Roman Catholic,Read and write,Pupil,Single,,,,Co Limerick,,,98396
+474085,1911,Dublin,Gubbins,Albert,West Terrace,New Kilmainham,1,M,8,Nurse Child,Roman Catalogue,Cannot read,,,,,,Belfast City,,,101579
+1501582,1911,Donegal,Gubbins,Patrick,Drung,Redcastle,77,M,22,Head of Family,,Can Read Aand write,Farmer,Widower,,,,Donegal,,,496382
+1501583,1911,Donegal,Gubbins,Annie,Drung,Redcastle,20,F,22,Daughter,,Read and write,Farmers Daughter,Single,,,,Donegal,,,496382
+1503353,1911,Donegal,Gubbins,Margret,Creehennan,Whitecastle,70,F,26,Head of Family,,Cannot read,Farmer,Widow,,,,Donegal,,,496759
+1503354,1911,Donegal,Gubbins,Maggie,Creehennan,Whitecastle,29,F,26,Daughter,,Read and write,,Single,,,,Donegal,,,496759
+1503657,1911,Donegal,Gubbins,Susan,Meenabaltin,Whitecastle,37,F,3,Head of Family,,Read and write,Farmer,Widow,,,,Co Donegal,,,496827
+1503658,1911,Donegal,Gubbins,Daniel,Meenabaltin,Whitecastle,16,M,3,Son,,Read and write,Farm Labourer,Single,,,,Co Donegal,,,496827
+1503659,1911,Donegal,Gubbins,Andrew,Meenabaltin,Whitecastle,15,M,3,Son,,Cannot read,Farm Labourer,Single,,,,Co Donegal,,,496827
+1503660,1911,Donegal,Gubbins,James,Meenabaltin,Whitecastle,13,M,3,Son,,Cannot read,Schoolar,Single,,,,Co Donegal,,,496827
+1503661,1911,Donegal,Gubbins,Sarah,Meenabaltin,Whitecastle,11,F,3,Daughter,,Read and write,Seamstress,Single,,,,Co Donegal,,,496827
+1503662,1911,Donegal,Gubbins,Eugene,Meenabaltin,Whitecastle,10,M,3,Son,,Cannot read,Schoolar,Single,,,,Co Donegal,,,496827
+1503663,1911,Donegal,Gubbins,John,Meenabaltin,Whitecastle,9,M,3,Son,,Cannot read,Schoolar,Single,,,,Co Donegal,,,496827
+1503664,1911,Donegal,Gubbins,Bernard,Meenabaltin,Whitecastle,5,M,3,Son,,Cannot read,Scholar,Single,,,,Co Donegal,,,496827
+1503665,1911,Donegal,Gubbins,Ellen,Meenabaltin,Whitecastle,4,F,3,Daughter,,Cannot read,Scholar,Single,,,,Co Donegal,,,496827
+1513351,1911,Donegal,Gubbins,William,Ballylawn,Manorcunningham,74,M,2,Head of Family,,Cannot read,Farmer,Widower,,,,Co Donegal,,,499120
+1513352,1911,Donegal,Gubbins,Catherine Agnes,Ballylawn,Manorcunningham,17,F,2,Daughter,,Read and write,,Single,,,,Co Londonderry,,,499120
+1513353,1911,Donegal,Gubbins,Bella Columbo,Ballylawn,Manorcunningham,12,F,2,Daughter,,Read and write,Scholar,Single,,,,Co Londonderry,,,499120
+1513354,1911,Donegal,Gubbins,John,Ballylawn,Manorcunningham,59,M,2,Brother,,Read Only,Agricultural Labourer,Single,,,,Co Donegal,,,499120
+1513355,1911,Donegal,Gubbins,Ellen,Ballylawn,Manorcunningham,47,F,2,Sister,,Read and write,,Single,,,,Co Donegal,,,499120
+1672246,1911,Cork,Gubbins,John,Ballyoran,Castlelyons,25,M,5,Head of Family,Roman Catholic,Read and write,General Labourer,Single,,,,Co Cork,,,412173
+1672247,1911,Cork,Gubbins,Bridget,Ballyoran,Castlelyons,23,F,5,Sister,Roman Catholic,Read and write,,Single,,,,Co Cork,,,412173
+1672248,1911,Cork,Gubbins,Norah,Ballyoran,Castlelyons,20,F,5,Sister,Roman Catholic,Read and write,,Single,,,,Co Cork,,,412173
+1879174,1911,Cork,Gubbins,Frances Gertrude,Dunkettle,Caherlag,75,F,24.1,Head of Family,Church of Ireland,Read and write,Annuity,Widow,47,7,7,Co Limerick,,,407401
+1879175,1911,Cork,Gubbins,Marion Ethel,Dunkettle,Caherlag,48,F,24.1,Daughter,Church of Ireland,Read and write,Dividends,Single,,,,Co Limerick,,,407401
+1879177,1911,Cork,Gubbins,Maria Maud,Dunkettle,Caherlag,38,F,24.1,Daughter,Church of Ireland,Read and write,Dividends,Single,,,,Co Cork,,,407401
+1879178,1911,Cork,Gubbins,Anna Kathleen,Dunkettle,Caherlag,36,F,24.1,Daughter,Church of Ireland,Read and write,Dividends,Single,,,,Co Cork,,,407401
+1879179,1911,Cork,Gubbins,George Stainer,Dunkettle,Caherlag,74,M,24.1,Cousin,Church of Ireland,Read and write,Army Capt Retired,Married,38,1,1,Co Limerick,,,407401
+1880326,1911,Cork,Gubbins,Mary,Ballynanelagh,Knockraha,35,F,1,Servant,Roman Catholic,Read and write,General Servant Domestic,Single,,,,County Cork,,,407664
+1880844,1911,Cork,Gubbins,James,Ballingohig,Riverstown,38,M,1,Head of Family,Roman Catholic,Cannot Read,Farm Labourer,Married,9,,,Co Cork,,,407773
+1880845,1911,Cork,Gubbins,Kate,Ballingohig,Riverstown,36,F,1,Wife,Roman Catholic,Read and write,,Married,9,5,5,Co Cork,,,407773
+1880846,1911,Cork,Gubbins,Laurence,Ballingohig,Riverstown,6,M,1,Son,Roman Catholic,Read Only,Scholar,Single,,,,Co Cork,,,407773
+1880847,1911,Cork,Gubbins,James,Ballingohig,Riverstown,4,M,1,Son,Roman Catholic,Cannot Read,Scholar,Single,,,,Co Cork,,,407773
+1880848,1911,Cork,Gubbins,Mary,Ballingohig,Riverstown,2,F,1,Daughter,Roman Catholic,Cannot Read,,Single,,,,Co Cork,,,407773
+1880849,1911,Cork,Gubbins,Annie,Ballingohig,Riverstown,0,F,1,Daughter,Roman Catholic,Cannot Read,,Single,,,,Co Cork,,,407773
+1881734,1911,Cork,Gubbins,James,Arderrow,Rathcooney,42,M,5,Head of Family,Roman Catholic,Read and write,Bank Clerk,Married,,,,Co Limerick,,,407943
+1881735,1911,Cork,Gubbins,Kathleen,Arderrow,Rathcooney,32,F,5,Wife,Roman Catholic,Read and write,,Married,9,2,2,Co Cork,,,407943
+1881736,1911,Cork,Gubbins,James,Arderrow,Rathcooney,7,M,5,Son,Roman Catholic,Cannot read or write,,Single,,,,Co Cork,,,407943
+1881737,1911,Cork,Gubbins,Edmond,Arderrow,Rathcooney,3,M,5,Son,Roman Catholic,Cannot read or write,,Single,,,,Co Cork,,,407943
+1882563,1911,Cork,Gubbins,Joseph Hartoph,Lota More,Rathcooney,53,M,33,Head of Family,Protestant Ch of Ireland,Can read and write,Landowner and Dividends,Married,,,,City of Cork,,Partially Deaf,408109
+1882564,1911,Cork,Gubbins,Helen,Lota More,Rathcooney,40,F,33,Wife,Protestant Ch of Ireland,Can read and write,,Married,4,1,,London,,,408109
+1933246,1911,Cork,Gubbins,John,Broomfield East,Middleton Rural,17,M,1,Brother,Roman Catholic,Read and write,Apprentice to Harnessmaking,Single,,,,Co Cork,,,434150
+1939398,1911,Cork,Gubbins,James,Rathcobane,Templebodan,66,M,1,Head of Family,Roman Catholic,Cannot Read,Agricultural Labourer,Married,,,,Co Cork,Irish and English,,435590
+1939399,1911,Cork,Gubbins,Margaret,Rathcobane,Templebodan,63,F,1,Wife,Roman Catholic,Cannot Read,,Married,42,12,6,Co Cork,Irish and English,,435590
+1939400,1911,Cork,Gubbins,Norah,Rathcobane,Templebodan,24,F,1,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,,,435590
+1939401,1911,Cork,Gubbins,Michael,Rathcobane,Templebodan,26,M,1,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Cork,,,435590
+1939402,1911,Cork,Gubbins,Thomas,Rathcobane,Templebodan,21,M,1,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Cork,,,435590
+2059456,1911,Cork,Gubbins,William,Caherduggan,Kilcor,32,M,2,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Cork,Irish and English,,411928
+2060435,1911,Cork,Gubbins,Maurice,Coolcarron,Fermoy Rural,32,M,4,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Cork,,,412558
+2098199,1911,Donegal,Gubbins,Mary,Kinnea,Dunaff,25,F,18,Daughter,Roman Catholic,Read and write,Seamstress,Married,0,1,1,Co Donegal,Irish and English,,493843
+2099632,1911,Donegal,Gubbins,Michael,Annagh,Straid,12,M,28,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Donegal,,,494098
+2099764,1911,Donegal,Gubbins,Grace,Binnion,Straid,71,F,21,Head of Family,Roman Catholic,Cannot Read,Farmer,Widow,,,,Co Donegal,Irish and English,,494126
+2099765,1911,Donegal,Gubbins,Lizzie,Binnion,Straid,28,F,21,Daughter,Roman Catholic,Read and write,Seamstress,Single,,,,Co Donegal,,,494126
+2099766,1911,Donegal,Gubbins,John,Binnion,Straid,41,M,20,Head of Family,Roman Catholic,Cannot Read,Farmer,Married,,,,Co Donegal,Irish and English,,494127
+2099767,1911,Donegal,Gubbins,Cassie,Binnion,Straid,40,F,20,Wife,Roman Catholic,Read and write,,Married,17,9,7,Co Donegal,,,494127
+2099768,1911,Donegal,Gubbins,Bridget M,Binnion,Straid,16,F,20,Daughter,Roman Catholic,Read and write,Seamstress,Single,,,,Co Donegal,,,494127
+2099769,1911,Donegal,Gubbins,Grace,Binnion,Straid,15,F,20,Daughter,Roman Catholic,Cannot Read,,Single,,,,Co Donegal,,,494127
+2099770,1911,Donegal,Gubbins,Patrick,Binnion,Straid,10,M,20,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Donegal,,,494127
+2099771,1911,Donegal,Gubbins,Rose,Binnion,Straid,6,F,20,Daughter,Roman Catholic,Read,Scholar,Single,,,,Co Donegal,,,494127
+2099772,1911,Donegal,Gubbins,Kate,Binnion,Straid,5,F,20,Daughter,Roman Catholic,Read,Scholar,Single,,,,Co Donegal,,,494127
+2099773,1911,Donegal,Gubbins,Lizzie,Binnion,Straid,4,F,20,Daughter,Roman Catholic,Cannot Read,,Single,,,,Co Donegal,,,494127
+2100419,1911,Donegal,Gubbins,Mary,Straid,Straid,68,F,38,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Co Donegal,Irish and Englishlish,,494258
+2100420,1911,Donegal,Gubbins,Catherine,Straid,Straid,58,F,38,Sister,Roman Catholic,Read and write,Dress Maker,Single,,,,Co Donegal,Irish and Englishlish,,494258
+2212298,1911,Cork,Gubbins,John,Copley Place,Cork No. 5 Urban (part of),28,M,2.2,Boarder,Roman Catholic,Read and write,Chemist,Single,,,,Limerick,,,397748
+2286096,1911,Cork,Gubbins,Margaret,Bridebridge Town,Castlelyons,24,F,3,Servant,Roman Catholic,Read and write,General Servant Domestic,Single,,,,Co Cork,,,412274
+2340087,1911,Limerick,Gubbins,Margaret,Gortakilleen,Oola,67,F,1,Head of Family,Roman Catholic,Read and write,Farmer,Widow,36,5,4,Co Limerick,,,644107
+2340088,1911,Limerick,Gubbins,John,Gortakilleen,Oola,30,M,1,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Limerick,,,644107
+2340089,1911,Limerick,Gubbins,Robert,Gortakilleen,Oola,25,M,1,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Limerick,,,644107
+2340090,1911,Limerick,Gubbins,Mary,Gortakilleen,Oola,26,F,1,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Single,,,,Co Limerick,,,644107
+2340388,1911,Limerick,Gubbins,James,Oolahills West,Oola,69,M,1,Father in Law,Catholic,Read and write,Farmer,Married,30,,,,,,644169
+2340389,1911,Limerick,Gubbins,Bridget M,Oolahills West,Oola,50,F,1,Mother in Law,Catholic,Read and write,,Married,30,,,,,,644169
+2340433,1911,Limerick,Gubbins,Joseph,Shanaclogh East,Oola,34,M,1,Head of Family,R Catholic Church,Can read and write,Farmer,Married,15,6,6,Co Limerick,English,,644178
+2340434,1911,Limerick,Gubbins,Helena,Shanaclogh East,Oola,34,F,1,Wife,Roman Catholic,Can read and write,,Married,15,6,6,Co Limerick,English,,644178
+2340435,1911,Limerick,Gubbins,Robert,Shanaclogh East,Oola,12,M,1,Son,R Catholic,Can read and write,Scholar,Single,,,,Co Limerick,English,,644178
+2340436,1911,Limerick,Gubbins,Eileen,Shanaclogh East,Oola,10,F,1,Daughter,R Catholic,Can read and write,Scholar,Single,,,,Co Limerick,English,,644178
+2340437,1911,Limerick,Gubbins,Rita,Shanaclogh East,Oola,9,F,1,Daughter,R Catholic,Can read and write,Scholar,Single,,,,Co Limerick,English,,644178
+2340438,1911,Limerick,Gubbins,Willie,Shanaclogh East,Oola,5,M,1,Son,R Catholic,Cant read or write,,,,,,Co Limerick,English,,644178
+2340439,1911,Limerick,Gubbins,Caroline,Shanaclogh East,Oola,3,F,1,Daughter,R Catholic,Can't read or write,,,,,,Co Limerick,English,,644178
+2340440,1911,Limerick,Gubbins,Joseph Patrick,Shanaclogh East,Oola,0,M,1,Son,R Catholic,Can't read or write,,,,,,Co Limerick,English,,644178
+2523326,1911,Limerick,Gubbins,Robert,Brennan's Row,Limerick No. 6 Urban,33,M,30,Head of Family,Roman Catholic,Read and write,Carpenter,Married,,,,Limerick City,,,629065
+2523327,1911,Limerick,Gubbins,Alice,Brennan's Row,Limerick No. 6 Urban,40,F,30,Wife,Roman Catholic,Read and write,,Married,7,3,2,Limerick City,,,629065
+2523328,1911,Limerick,Gubbins,James,Brennan's Row,Limerick No. 6 Urban,5,M,30,Son,Roman Catholic,Cannot read,,Single,,,,Limerick City,,,629065
+2523329,1911,Limerick,Gubbins,Mary anne,Brennan's Row,Limerick No. 6 Urban,2,F,30,Daughter,Roman Catholic,Cannot read,,Single,,,,Limerick City,,,629065
+2638036,1911,Armagh,Gubbins,Francis,Church Street,Keady Urban,79,M,59,Lodger,Roman Catholic,Read,Ratired Farmer,Single,,,,Co Armagh,,,323114
+2774094,1911,Limerick,Gubbins,Ellen,Ballydaheen,Bruff,71,F,4,Mother in Law,Roman Catholic,Cannot read,,Widow,,,,Co Tipperary,,,618079
+2829603,1911,Clare,Gubbins Hurley,Nora,Dunlicky Road,Kilkee,37,F,3,Daughter,Roman Catholic,Read and write,Income From House Property and Land,Single,,,,Tipperary (Town),,,364821
+2829604,1911,Clare,Gubbins Hurley,Margaret,Dunlicky Road,Kilkee,35,F,3,Daughter,Roman Catholic,Read and write,Income From House Property and Land,Single,,,,Tipperary (Town),,,364821
+2945199,1911,Clare,Gubbins,Isabel Constance,Lisheencrony,Moyarta,26,F,16,Cousin,Church of Ireland,Read and write,,Single,,,,Peru,,,363089
+2985231,1911,Kildare,Gubbins,William,Castlebrown (or Clongowes),Balraheen,16,M,8.2,,Roman Catholic,Read and write,Student,Single,,,,Co Limerick,Irish and English,,539762
+2990997,1911,Limerick,Gubbins,Michael,Duggans Row,Limerick No. 8 Urban,24,M,9,Head of Family,Roman Catholic,Read and write,Carpenter,Single,,,,City of Limerick,English,,632432
+2990998,1911,Limerick,Gubbins,Mary,Duggans Row,Limerick No. 8 Urban,55,F,9,Mother,Roman Catholic,Read and write,,Widow,,,,City of Limerick,English,,632432
+2990999,1911,Limerick,Gubbins,Helena,Duggans Row,Limerick No. 8 Urban,26,F,9,Sister,Roman Catholic,Read and write,Seamstress,Single,,,,City of Limerick,English,,632432
+2991000,1911,Limerick,Gubbins,James,Duggans Row,Limerick No. 8 Urban,22,M,9,Brother,Roman Catholic,Read and write,Carpenter,Single,,,,City of Limerick,English,,632432
+2991001,1911,Limerick,Gubbins,John,Duggans Row,Limerick No. 8 Urban,20,M,9,Brother,Roman Catholic,Read and write,Carpenter,Single,,,,City of Limerick,English,,632432
+2991002,1911,Limerick,Gubbins,Kathleen,Duggans Row,Limerick No. 8 Urban,18,F,9,Sister,Roman Catholic,Read and write,Seamstress,Single,,,,City of Limerick,English,,632432
+3120855,1911,Limerick,Gubbins,Anne,Clare Street,Limerick No. 1 Urban,61,F,62.1,Head of Family,R Catholic,Read and write,Retired N Teacher,Widow,,,,Limerick City,,,625522
+3120856,1911,Limerick,Gubbins,Katherine F,Clare Street,Limerick No. 1 Urban,26,F,62.1,Daughter,R Catholic,Read and write,,Single,,,,Limerick City,,,625522
+3120858,1911,Limerick,Gubbins,James,Clare Street,Limerick No. 1 Urban,19,M,62.1,Son,R Catholic,Read and write,Mercantile Clerk,Single,,,,Limerick City,Irish and English,,625522
+3231661,1911,Limerick,Gubbins,Thomas,Ballycullane,Grange,22,M,3,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,617866
+3233081,1911,Limerick,Gubbins,William,Ballybeg,Uregare,64,M,4,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,618742
+3233082,1911,Limerick,Gubbins,Mary,Ballybeg,Uregare,56,F,4,Wife,Roman Catholic,Read and write,,Married,22,3,3,Co Limerick,,,618742
+3233083,1911,Limerick,Gubbins,Bridget,Ballybeg,Uregare,19,F,4,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,618742
+3233084,1911,Limerick,Gubbins,Patrick,Ballybeg,Uregare,18,M,4,Son,Roman Catholic,Read and write,Farm Labourer,Single,,,,Co Limerick,,,618742
+3233115,1911,Limerick,Gubbins,Thomas,Ballynamona,Uregare,53,M,5,Servant,Roman Catholic,Read and write,Farm Labourer,Single,,,,Co Limerick,,,618748
+3233139,1911,Limerick,Gubbins,Patrick,Baunnageeragh,Uregare,20,M,1,Nephew,Roman Catholic,Read and write,Farm Labourer,Single,,,,Co Limerick,,,618755
+3233140,1911,Limerick,Gubbins,Margt,Baunnageeragh,Uregare,21,F,1,Niece,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,618755
+3233157,1911,Limerick,Gubbins,William,Baunnageeragh,Uregare,40,M,4,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,618758
+3233222,1911,Limerick,Gubbins,Patrick,Tankardstown,Uregare,40,M,5,Head of Family,Roman Catholic,Read and write,Farm Labourer,Married,,,,Co Limerick,,,618774
+3233223,1911,Limerick,Gubbins,Kate,Tankardstown,Uregare,50,F,5,Wife,Roman Catholic,Read and write,,Married,22,8,6,Co Limerick,,,618774
+3233224,1911,Limerick,Gubbins,William,Tankardstown,Uregare,14,M,5,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,618774
+3233225,1911,Limerick,Gubbins,Michael,Tankardstown,Uregare,11,M,5,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,618774
+3233226,1911,Limerick,Gubbins,John,Tankardstown,Uregare,9,M,5,Son,Roman Catholic,Read,Scholar,Single,,,,Co Limerick,,,618774
+3235106,1911,Limerick,Gubbins,Charles,Dromin North,Dromin,66,M,2,Servant,Roman Catholic,Cannot read,General Servant,Single,,,,Dublin City,,,619166
+3237017,1911,Limerick,Gubbins,Mary De Pazzi,Castlefarm,Hospital,72,F,2,Rev Mother D P Gubbins (Superior),Roman Catholic,Read and write,Teacher in Presentation Convent School,Professed Religions,,,,Limerick,,,619560
+3238064,1911,Limerick,Gubbins,Helena,Knocklong West,Knocklong,25,F,6,Relative,R Catholic,Read and write,,Single,,,,Co Tipperary,,,620089
+3238348,1911,Limerick,Gubbins,Francis,Kilfrush,Knocklong,45,M,1,Head of Family,Protestant Episcopalian,Read and write,J P G Limerick,Married,,,,Dublin City,,,620143
+3238349,1911,Limerick,Gubbins,May,Kilfrush,Knocklong,39,F,1,Wife,Protestant Episcopalian,Read and write,,Married,17,,,Wales,,,620143
+3239126,1911,Limerick,Gubbins,William,Cush,Emlygrennan,59,M,1,Head of Family,Roman Catholic,Can read and Write,Farming,Married,16,,,Co Limerick,Irish and English,,620306
+3239127,1911,Limerick,Gubbins,Mary,Cush,Emlygrennan,54,F,1,Wife,Roman Catholic,Can read and Write,,Married,,,,Co Dublin,Irish and English,,620306
+3239128,1911,Limerick,Gubbins,Mary,Cush,Emlygrennan,19,F,1,Daughter,Roman Catholic,Can read and Write,,Single,,,,Co Limerick,English,,620306
+3239129,1911,Limerick,Gubbins,Sarah,Cush,Emlygrennan,16,F,1,Daughter,Roman Catholic,Can read and Write,Scholar,Single,,,,Co Limerick,English,,620306
+3239990,1911,Limerick,Gubbins,Kate,Ballingarry,Glenbrohane,62,F,8,Sister,Roman Catholic,Read and write,,Widow,26,4,3,Co Limerick,,,620484
+3239991,1911,Limerick,Gubbins,James,Ballingarry,Glenbrohane,27,M,8,Nephew,Roman Catholic,Read and write,Farm Land,Single,,,,Co Limerick,,,620484
+3243540,1911,Limerick,Gubbins,Mary,Ballyorgan Town,Kilflyn,16,F,19,Niece,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,621233
+3243725,1911,Limerick,Gubbins,Michael,Glenosheen,Particles,66,M,8,Head of Family,R Catholic,Read and write,Farmer,Widower,,,,Co Limerick,Irish and English,,621273
+3243726,1911,Limerick,Gubbins,Thomas,Glenosheen,Particles,27,M,8,Son,R Catholic,Read and write,Sheaphrd,,,,,Co Limerick,,,621273
+3243727,1911,Limerick,Gubbins,Norah,Glenosheen,Particles,23,F,8,Daughter,R Catholic,Read and write,,,,,,Co Limerick,,,621273
+3243728,1911,Limerick,Gubbins,Michael,Glenosheen,Particles,3,M,8,Visitor,R Catholic,Read and write,,,,,,Co Dublin,,,621273
+3243736,1911,Limerick,Gubbins,William,Glenosheen,Particles,38,M,12,Head of Family,R Catholic,Read and write,Coachman,Married,,,,Co Limerick,,,621277
+3243737,1911,Limerick,Gubbins,Ellen,Glenosheen,Particles,36,F,12,Wife,R Catholic,Read and write,,Married,18,7,7,Co Limerick,,,621277
+3243738,1911,Limerick,Gubbins,Nora,Glenosheen,Particles,15,F,12,Daughter,R Catholic,Read and write,,Single,,,,Co Limerick,,,621277
+3243739,1911,Limerick,Gubbins,Michael,Glenosheen,Particles,12,M,12,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,621277
+3243740,1911,Limerick,Gubbins,Maggie,Glenosheen,Particles,9,F,12,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,621277
+3243741,1911,Limerick,Gubbins,Lena,Glenosheen,Particles,6,F,12,Daughter,R Catholic,Cannot read,,Single,,,,Co Limerick,,,621277
+3243742,1911,Limerick,Gubbins,James,Glenosheen,Particles,3,M,12,Son,R Catholic,Cannot read,,Single,,,,Co Limerick,,,621277
+3243743,1911,Limerick,Gubbins,Tom,Glenosheen,Particles,1,M,12,Son,R Catholic,Cannot read,,Single,,,,Co Limerick,,,621277
+3246337,1911,Limerick,Gubbins,Michael,Sheares Street,Kilmallock,75,M,17,Boarder,Roman Catholic,Cannot read,Labourer,Single,,,,Co Limerick,,,622060
+3246580,1911,Limerick,Gubbins,Mary,Wolfe Tone Street,Kilmallock,29,F,23,Head of Family,Roman Catholic,Read and write,Publican,Single,,,,Co Limerick,,,622117
+3248709,1911,Limerick,Gubbins,William Gough,Lismullane,Ballyvarra,60,M,1,Head of Family,Church of Ireland,Read and write,Farmer,Married,,,,United States,,,622529
+3248710,1911,Limerick,Gubbins,Frances,Lismullane,Ballyvarra,60,F,1,Wife,Church of England,Read and write,,Married,27,4,4,Cumberland,,,622529
+3248711,1911,Limerick,Gubbins,Mary Constance,Lismullane,Ballyvarra,25,F,1,Daughter,Church of Ireland,Read and write,,Single,,,,Co Limerick,,,622529
+3248712,1911,Limerick,Gubbins,Eleanor Frances,Lismullane,Ballyvarra,24,F,1,Daughter,Church of Ireland,Read and write,,Single,,,,Co Limerick,,,622529
+3248713,1911,Limerick,Gubbins,Henry Michael Gough,Lismullane,Ballyvarra,22,M,1,Son,Church of Ireland,Read and write,Mechanical Engineers,Single,,,,Co Limerick,,,622529
+3248714,1911,Limerick,Gubbins,John Atkinson,Lismullane,Ballyvarra,19,M,1,Son,Church of Ireland,Read and write,,Single,,,,Co Limerick,,,622529
+3266264,1911,Limerick,Gubbins,Blakeney,Ennis Road,Limerick No. 2 Urban,44,M,7,Head of Family,Church of Ireland,Read and write,Manager of Factory,Married,13,2,2,Limerick Co,English,,626390
+3266265,1911,Limerick,Gubbins,Elizabeth,Ennis Road,Limerick No. 2 Urban,40,F,7,Wife,Church of Ireland,Read and write,,Married,13,2,2,Armagh City,,,626390
+3266266,1911,Limerick,Gubbins,Mary W,Ennis Road,Limerick No. 2 Urban,12,F,7,Daughter,Church of Ireland,Read and write,,,,,,Limerick City,,,626390
+3266267,1911,Limerick,Gubbins,Maurice Gough,Ennis Road,Limerick No. 2 Urban,,,7,,,,,Single,,,,,,,626390
+3624149,1911,Meath,Gubbins,Marcus S B,Garretstown,Skreen,36,M,2,Head of Family,Church of Ireland,Read and write,Late Lient 2nd D. G. (Queen's Bays),Married,,,,England,,,714843
+3624150,1911,Meath,Gubbins,Nina A,Garretstown,Skreen,38,F,2,Wife,Church of Ireland,Read and write,,Married,9,,,England,,,714843
+4022480,1911,Tipperary,Gubbins,John,Abbey Town,Inishlounaght,39,M,17,Head of Family,Roman Catholic,Read and write,Coachman,Married,,,,County Limerick,,,819169
+4022481,1911,Tipperary,Gubbins,Ellen,Abbey Town,Inishlounaght,38,F,17,Wife,Roman Catholic,Read and write,House Wife,Married,19,4,3,City Limerick,,,819169
+4022482,1911,Tipperary,Gubbins,Michael,Abbey Town,Inishlounaght,18,M,17,Son,Roman Catholic,Read and write,Groom,Single,,,,Co Limerick,,,819169
+4022483,1911,Tipperary,Gubbins,Nora,Abbey Town,Inishlounaght,16,F,17,Daughter,Roman Catholic,Read and write,Scholars,Single,,,,Co Limerick,,,819169
+4022484,1911,Tipperary,Gubbins,Cathrine,Abbey Town,Inishlounaght,12,F,17,Daughter,Roman Catholic,Read and write,Scholars,Single,,,,Co Limerick,,,819169
+4065797,1911,Tipperary,Gubbins,Maurice,Collegeland,Tipperary E. Urban,10,M,76,,C I,Read and write,Pupil,Single,,,,Limerick City,,,832643
+4067758,1911,Tipperary,Gubbins,Joseph,Nelson Street,Tipperary E. Urban,46,M,28,Head of Family,Roman Catholic,Read and write,Clerk to Board of Guardians and District Connels,Married,,,,Co Tipperary,,,833032
+4067759,1911,Tipperary,Gubbins,Mary,Nelson Street,Tipperary E. Urban,31,F,28,Wife,Roman Catholic,Read and write,,Married,9,5,5,Co Tipperary,,,833032
+4067760,1911,Tipperary,Gubbins,Nora Mary,Nelson Street,Tipperary E. Urban,8,F,28,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Tipperary,,,833032
+4067761,1911,Tipperary,Gubbins,Robert,Nelson Street,Tipperary E. Urban,6,M,28,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Tipperary,,,833032
+4067762,1911,Tipperary,Gubbins,Bridget,Nelson Street,Tipperary E. Urban,3,F,28,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Tipperary,,,833032
+4067763,1911,Tipperary,Gubbins,Patrick,Nelson Street,Tipperary E. Urban,2,M,28,Son,Roman Catholic,Cannot read,,Single,,,,Co Tipperary,,,833032
+4067764,1911,Tipperary,Gubbins,Joseph,Nelson Street,Tipperary E. Urban,1,M,28,Son,Roman Catholic,Cannot read,,Single,,,,Co Tipperary,,,833032
+4070135,1911,Tipperary,Gubbins,James,Galbally Road,Tipperary West Urban,33,M,44,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,,,Co Limerick,,,833469
+4070136,1911,Tipperary,Gubbins,Mary,Galbally Road,Tipperary West Urban,31,F,44,Wife,Roman Catholic,Read and write,,Married,10,3,3,Co Limerick,,,833469
+4070137,1911,Tipperary,Gubbins,Mary,Galbally Road,Tipperary West Urban,10,F,44,Daughter,Roman Catholic,Read only,,,,,,Co Limerick,,,833469
+4070138,1911,Tipperary,Gubbins,Bridget,Galbally Road,Tipperary West Urban,9,F,44,Daughter,Roman Catholic,,,,,,,Co Limerick,,,833469
+4070139,1911,Tipperary,Gubbins,James,Galbally Road,Tipperary West Urban,4,M,44,Son,Roman Catholic,,,,,,,Co Tipperary,,,833469
+4076894,1911,Tipperary,Gubbins,Elizabeth,Main Street,Fethard Town,52,F,35,Member of Religion Community of Nuus,Roman Catholic,Read and write,Teachers of N School,Single,,,,Limerick,,,842153
+4091602,1911,Tipperary,Gubbins,Patrick,Gotinstown,Ballykisteen,20,M,8,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Tipperary,,,831986
+4103187,1911,Tipperary,Gubbins,Patrick,Castle Street,Nenagh East Urban,37,M,5,Head of Family,Roman Catholic,Read and write,Wool Merchant,Single,,,,Co Tipperary,,,820438
+4103188,1911,Tipperary,Gubbins,Maranne,Castle Street,Nenagh East Urban,63,F,5,Step Mother,Roman Catholic,Read and write,,Widow,,,,Co Tipperary,,,820438
+4103189,1911,Tipperary,Gubbins,Mary,Castle Street,Nenagh East Urban,27,F,5,Sister,Roman Catholic,Read and write,,Single,,,,Co Tipperary,,,820438
+4112211,1911,Tipperary,Gubbins,Richard,Bartoose,Emly,62,M,14,Head Family,Roman Catholic,Read write,Farmer,Married,,,,Co Tipperary,,,830836
+4112212,1911,Tipperary,Gubbins,Emma,Bartoose,Emly,,F,14,Wife,Roman Catholic,Read write,Wife,Married,20,,,Co Tipperary,,,830836
+4112213,1911,Tipperary,Gubbins,Daniel,Bartoose,Emly,44,M,14,Brother,Roman Catholic,Read write,Helps to Work,Unmarried,,,,Co Tipperary,,,830836
+4113711,1911,Tipperary,Gubbins,John,Ballycurrane,Rodus,67,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,40,9,8,Co Tipperary,English,,831143
+4113712,1911,Tipperary,Gubbins,Mgt,Ballycurrane,Rodus,65,F,1,Wife,Roman Catholic,Read and write,,Married,40,9,8,Co Tipperary,English and Irish,,831143
+4113713,1911,Tipperary,Gubbins,William,Ballycurrane,Rodus,29,M,1,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Tipperary,English,,831143
+4114209,1911,Tipperary,Gubbins,Ailbe,Rodus,Rodus,43,M,2,Head of Family,Roman Catholic,Read,Agricultural Labourer,Single,,,,Co Tipperary,,,831247
+4238970,1911,Tyrone,Gubbins,James,Lisanelly,Omagh Rural,42,M,5,Son,Catholic Church,Can write and Read,Farmer,Single,,,,County Tyrone,,,875051
+4238971,1911,Tyrone,Gubbins,Sairah,Lisanelly,Omagh Rural,74,F,5,Mother,Catholic Church,Read,,Widow,,5,5,County Tyrone,,,875051
+4238972,1911,Tyrone,Gubbins,Eliza,Lisanelly,Omagh Rural,32,F,5,Daughter,Catholic Church,Can write and Read,House Keeper,Single,,,,County Tyrone,,,875051
+4238973,1911,Tyrone,Gubbins,Katie,Lisanelly,Omagh Rural,31,F,5,Daughter,Catholic Church,Can write and Read,Servant,Single,,,,County Tyrone,,,875051
+4259668,1911,Tyrone,Gubbins,Lizabeth,Mullaghmore,Omagh Rural,24,F,29,Visitor,Roman Catholic,Read and write,Servant,Single,,,,County Tyrone,,,875092
+4259669,1911,Tyrone,Gubbins,Margt,Mullaghmore,Omagh Rural,0,F,29,Daughter,Roman Catholic,Cannot Read,,,,,,,,,875092
+4259717,1911,Tyrone,Gubbins,Michael,Mullaghmore,Omagh Rural,33,M,44,Head of Family,Roman Catholic,Read write,Farmer,Married,,,,Tyrone,,,875107
+4259718,1911,Tyrone,Gubbins,Catherine,Mullaghmore,Omagh Rural,27,F,44,Wife,Roman Catholic,Read write,,Married,2,2,2,Tyrone,,,875107
+4259719,1911,Tyrone,Gubbins,Annie,Mullaghmore,Omagh Rural,0,F,44,Daughter,Roman Catholic,,,,,,,Tyrone,,,875107
+4259720,1911,Tyrone,Gubbins,Mary Elisebeth,Mullaghmore,Omagh Rural,0,F,44,Daughter,Roman Catholic,,,,,,,Tyrone,,,875107
+4259721,1911,Tyrone,Gubbins,James,Mullaghmore,Omagh Rural,21,M,44,Brother,Roman Catholic,Read write,Farm Labourer,Single,,,,Tyrone,,,875107
+4259722,1911,Tyrone,Gubbins,Bernard,Mullaghmore,Omagh Rural,19,M,44,Brother,Roman Catholic,Read write,Farm Labourer,Single,,,,Tyrone,,,875107
+4259723,1911,Tyrone,Gubbins,Michael,Mullaghmore,Omagh Rural,76,M,44,Uncle,Roman Catholic,Read,Farmer Labourer,Single,,,,Tyrone,,,875107
+4259724,1911,Tyrone,Gubbins,Patrick,Mullaghmore,Omagh Rural,28,M,45,Head of Family,Roman Catholic,Read and write,Labourer,Married,,,,Co Tyrone,English,,875108
+4259725,1911,Tyrone,Gubbins,Bridget,Mullaghmore,Omagh Rural,27,F,45,Wife,Roman Catholic,Read and write,House Keeper,Married,4,1,1,Co Tyrone,English,,875108
+4259726,1911,Tyrone,Gubbins,Michael,Mullaghmore,Omagh Rural,3,M,45,Son,Roman Catholic,Cannot Read,,Single,,,,Co Tyrone,English,,875108
+4259727,1911,Tyrone,Gubbins,Mary,Mullaghmore,Omagh Rural,1,F,45,Daughter,Roman Catholic,Cannot Read,Daughter,Single,,,,Co Tyrone,English,,875108
+4357631,1911,Wicklow,Gubbins,Joseph,Rathdown Upper,Delgany,42,M,10,Head of Family,Roman Catholic,Read and write,Coachman Domestic Servant,Married,,,,Co Limerick,,,892638
+4357632,1911,Wicklow,Gubbins,Margaret,Rathdown Upper,Delgany,31,F,10,Wife,Roman Catholic,Read and write,,Married,10,4,4,Co Cork,,,892638
+4357633,1911,Wicklow,Gubbins,Kathleen,Rathdown Upper,Delgany,9,F,10,Daughter,Roman Catholic,Read only,Scholar,,,,,Co Cork,,,892638
+4357634,1911,Wicklow,Gubbins,Essie,Rathdown Upper,Delgany,7,F,10,Daughter,Roman Catholic,,Scholar,,,,,Co Dublin,,,892638
+4357635,1911,Wicklow,Gubbins,Michael,Rathdown Upper,Delgany,5,M,10,Son,Roman Catholic,,Scholar,,,,,Co Dublin,,,892638
+4357636,1911,Wicklow,Gubbins,William,Rathdown Upper,Delgany,1,M,10,Son,Roman Catholic,,,,,,,,,,892638
+4385253,1911,Londonderry,Gubbins,Charles,Foyle Street,Londonderry No. 3 Urban,32,M,58,Bartender,Catholic,Read and write,Bartender,Single,,,,Donegal,Irish and English,,914851
+4391000,1901,Waterford,Gubbins,Rosetta L M,Newtown Road,Waterford Urban No. 4,22,F,27,Niece,Church of Ireland,Read and write,Spinster,Not Married,,,,Co Limerick,,,1762469
+4689051,1901,Antrim,Gubbins,John,Friendly Street,Cromac,36,M,32,Head of Family,R Catholic,Read and write,General Labourer,Married,,,,Co Limerick,,,969482
+4689052,1901,Antrim,Gubbins,Patrick,Friendly Street,Cromac,7,M,32,Son,R Catholic,Cannot read,,,,,,Co Kildare,,,969482
+4689053,1901,Antrim,Gubbins,Thomas,Friendly Street,Cromac,13,M,32,Son,R Catholic,Read and write,Scholar,Not Married,,,,Co Kildare,,,969482
+4689054,1901,Antrim,Gubbins,Mary,Friendly Street,Cromac,31,F,32,Wife,R Catholic,Read and write,,,,,,Co Limerick,,,969482
+5306793,1901,Dublin,Gubbins,Bridget,Cabragh,Castleknock,16,F,94.2,,R C,Read and write,Pupil,Not Married,,,,Kildare Co,,Deaf and Dumb,1268766
+5405986,1901,Dublin,Gubbins,Elizabeth Dorthea,Mespil Road,Pembroke West,33,F,759.1,Lodger,Church of Ireland,Can read and write,Income from Annuity in Land,Not Married,,,,"Ballingarry, Co Limerick",,,1288688
+5424424,1901,Dublin,Gubbins,Joseph Launcelot,Charleston Avenue,Rathmines & Rathgar East,42,M,13,Head of Family,Church of Ireland,Read and write,Land Agent,Married,,,,County Cork,,,1291675
+5424425,1901,Dublin,Gubbins,Elizabeth Thompson,Charleston Avenue,Rathmines & Rathgar East,39,F,13,Wife,Church of Ireland,Read and write,None,Married,,,,Cork City,,,1291675
+5454769,1901,Dublin,Gubbins,S M Philanane,Brickfield Lane,Merchants Quay,34,F,3.1,Members of the Community,Sister of Mercy Roman Catholic,Read and write,Sister of Mercy,Not Married,,,,Limerick,Irish and English,,1297941
+5454770,1901,Dublin,Gubbins,S M Faelath,Brickfield Lane,Merchants Quay,30,F,3.1,Members of the Community,Sister of Mercy Roman Catholic,Read and write,Sister of Mercy,Not Married,,,,Carttehar,Irish and English,,1297941
+5790731,1901,Cork,Gubbins,William,Shandon Street,Cork Urban No. 4,24,M,107,Boarder,,,No Bottleing Store,Not Married,,,,City of Cork,,,1105123
+5801627,1901,Cork,Gubbins,James,Sundays Well Road,Cork Urban No. 4,30,M,72,Boarder,Church Ireland,Can read and write,Clerk in Bank,Not Married,,,,Co Cork,,No,1107328
+5808015,1901,Cork,Gubbin's,Johanna,Ladyswell Hill,North West Ward,50,F,12,Head of Family,Roman Catholic,Read and write,Householder,Widow,,,,Co Limerick,,,1108607
+5808016,1901,Cork,Gubbin's,Annie,Ladyswell Hill,North West Ward,20,F,12,Daughter,Roman Catholic,Read and write,None,Not Married,,,,Co Limerick,,,1108607
+5882096,1901,Cork,Gubbins,Joseph,Bearforrest Upper,Mallow Rural,26,M,4,Servant,Roman Catholic,Read and write,Coachman Domestic Servant,Not Married,,,,Co Limerick,,,1129857
+5922331,1901,Cork,Gubbins,Thomas Mic,Dunkettle,Cahereag,70,M,26,Head of Family,Irish Church,Read and write,Gentleman,Married,,,,Co Limerick,English,,1139639
+5922332,1901,Cork,Gubbins,Frances Gertrude,Dunkettle,Cahereag,65,F,26,Wife,Irish Church,Read and write,,Married,,,,Co Limerick,English,,1139639
+5922333,1901,Cork,Gubbins,Joseph Hartipp,Dunkettle,Cahereag,42,M,26,Son,Irish Church,Read and write,Gentleman,Not Married,,,,Co Cork,,,1139639
+5922334,1901,Cork,Gubbins,Marian Ethel,Dunkettle,Cahereag,40,F,26,Daughter,Irish Church,Read and write,,Not Married,,,,Co Limerick,,,1139639
+5922336,1901,Cork,Gubbins,Maud,Dunkettle,Cahereag,28,F,26,Daughter,Irish Church,Read and write,,Not Married,,,,Co Cork,,,1139639
+5922337,1901,Cork,Gubbins,Kathleen,Dunkettle,Cahereag,26,F,26,Daughter,Irish Church,Read and write,,Not Married,,,,Co Cork,,,1139639
+5940749,1901,Cork,Gubbins,George,Ballyoran,Castlelyons,45,M,4,Head of Family,Roman Catholic,Cannot read,Agricultural Labourer,Married,,,,Co Cork,Irish and English,,1143840
+5940750,1901,Cork,Gubbins,Mary,Ballyoran,Castlelyons,45,F,4,Wife,Roman Catholic,Cannot read,House Keeper,Married,,,,Co Cork,Irish and English,,1143840
+5940751,1901,Cork,Gubbins,Margaret,Ballyoran,Castlelyons,13,F,4,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,,,,1143840
+5940752,1901,Cork,Gubbins,Nora,Ballyoran,Castlelyons,11,F,4,Daughter,Roman Catholic,Read only,Scholar,Not Married,,,,,,,1143840
+5940914,1901,Cork,Gubbins,John,Farran South,Castlelyons,16,M,4,Servant,Catholic,Cannot read,Farm Servant,Not Married,,,,Co Cork,,,1143867
+5941249,1901,Cork,Gubbins,Jane,Bridesbridge Town,Castlelyons,60,F,18,Head of Family,Roman Catholic,Cannot read,Shop Keeper,Widow,,,,Co Limerick,Irish and English,,1143940
+5943167,1901,Cork,Gubbins,James,Cronoran,Gortroe,57,M,1,Head of Family,Roman Catholic,Cannot read,Agricultural Labourer,Married,,,,Co Cork,Irish and English,,1146133
+5943168,1901,Cork,Gubbins,Margaret,Cronoran,Gortroe,54,F,1,Wife,Roman Catholic,Cannot read,Wife,Married,,,,Co Cork,Irish and English,,1146133
+5943169,1901,Cork,Gubbins,James,Cronoran,Gortroe,21,M,1,Son,Roman Catholic,Read and write,Agricultural Labourer,Not Married,,,,Co Cork,English,,1146133
+5943170,1901,Cork,Gubbins,Michael,Cronoran,Gortroe,16,M,1,Son,Roman Catholic,Read and write,Farm Servant,Not Married,,,,Co Cork,English,,1146133
+5943171,1901,Cork,Gubbins,Norah,Cronoran,Gortroe,13,F,1,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Cork,English,,1146133
+5943172,1901,Cork,Gubbins,Thomas,Cronoran,Gortroe,11,M,1,Son,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Cork,English,,1146133
+5943173,1901,Cork,Gubbins,John,Cronoran,Gortroe,9,M,1,Son,Roman Catholic,Read,Scholar,Not Married,,,,Co Cork,English,,1146133
+5943286,1901,Cork,Gubbins,William,Killamurrin,Gortroe,23,M,5,Farm Servant,Roman Catholic,Read and write,Farm Servant,Not Married,,,,Co Cork,Irish and English,,1146154
+5943471,1901,Cork,Gubbins,Mary,Ballyready,Gortroe,23,F,1,Servant,Roman Catholic,Read and write,Domestic Servant,Not Married,,,,Co Cork,,,1146194
+5943472,1901,Cork,Gubbins,Bridget,Ballyready,Gortroe,19,F,1,Servant,Roman Catholic,Read and write,Domestic Servant,Not Married,,,,Co Cork,,,1146194
+5944995,1901,Cork,Gubbins,Ellen,Main Street,Rathcormac,23,F,31,Servant,Roman Catholic,Read and write,General Domestic Servant,Not Married,,,,Co Cork,,,1146505
+5953136,1901,Cork,Gubbins,Averina,Gortmore,Gortmore,74,F,2,Sister in Law,Church of Ireland,Read and write,No Occupation,Not Married,,,,Limerick City,,,1148116
+6098808,1901,Donegal,Gubbins,Hugh,Ballintlieve,Mintiaghs,57,M,9,Head of Family,Roman Catholic,Cannot read,Farmer,Married,,,,Co Donegal,Irish and English,,1182226
+6098809,1901,Donegal,Gubbins,Catherine,Ballintlieve,Mintiaghs,60,F,9,Wife,Roman Catholic,Cannot read,,Married,,,,Co Donegal,Irish and English,,1182226
+6099180,1901,Donegal,Gubbins,Margery,Chapel Street,Carndonagh,31,F,12,Head of Family,Roman Catholic,Read and write,Shirt Maker,Married,,,,Co Donegal,,,1182559
+6099181,1901,Donegal,Gubbins,Agnes,Chapel Street,Carndonagh,9,F,12,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Donegal,,,1182559
+6099182,1901,Donegal,Gubbins,Barney,Chapel Street,Carndonagh,5,M,12,Son,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Donegal,,,1182559
+6099183,1901,Donegal,Gubbins,Teresa,Chapel Street,Carndonagh,4,F,12,Daughter,Roman Catholic,Read and write,,Not Married,,,,Co Donegal,,,1182559
+6099184,1901,Donegal,Gubbins,William,Chapel Street,Carndonagh,2,M,12,Son,Roman Catholic,,,Not Married,,,,Co Donegal,,,1182559
+6099185,1901,Donegal,Gubbins,Michael,Chapel Street,Carndonagh,1,M,12,Son,Roman Catholic,,,Not Married,,,,Co Donegal,,,1182559
+6099186,1901,Donegal,Gubbins,James,Chapel Street,Carndonagh,42,M,11,Head of Family,Roman Catholic,Cannot read,General Labourer,Married,,,,Co Donegal,Irish and English,,1182558
+6099187,1901,Donegal,Gubbins,James,Chapel Street,Carndonagh,20,M,11,Son,Roman Catholic,Read and write,General Labourer,Not Married,,,,Co Donegal,,,1182558
+6099559,1901,Donegal,Gubbins,Denis,Pound Street,Carndonagh,75,M,32,Head of Family,R Catholic,Read and write,General Labourer,Married,,,,Co Donegal,Irish and English,,1182669
+6099560,1901,Donegal,Gubbins,Sarah,Pound Street,Carndonagh,65,F,32,Wife,R Catholic,Cannot read,Spinning Labourer,Married,,,,Co Donegal,Irish and English,,1182669
+6108095,1901,Donegal,Gubbins,Sarah,Clonmany,Straid,50,F,9,Head of Family,Roman Catholic,Cannot read,Publican,Not Married,,,,Co Donegal,Irish and English,,1184069
+6121219,1901,Donegal,Gubbins,Margaret,Creehennan,Whitecastle,50,F,40,Head of Family,Roman Catholic,Read and write,Farmer,Widow,,,,Co Donegal,,,1186647
+6121220,1901,Donegal,Gubbins,Rose Ann,Creehennan,Whitecastle,23,F,40,Daughter,Roman Catholic,Read and write,Seamstress,Not Married,,,,Co Donegal,,,1186647
+6121221,1901,Donegal,Gubbins,Catherine,Creehennan,Whitecastle,21,F,40,Daughter,Roman Catholic,Read and write,Seamstress,Not Married,,,,Co Donegal,,,1186647
+6121222,1901,Donegal,Gubbins,Mary,Creehennan,Whitecastle,20,F,40,Daughter,Roman Catholic,Read and write,Seamstress,Not Married,,,,Co Donegal,,,1186647
+6121223,1901,Donegal,Gubbins,Margaret,Creehennan,Whitecastle,19,F,40,Daughter,Roman Catholic,Read and write,Seamstress,Not Married,,,,Co Donegal,,,1186647
+6121224,1901,Donegal,Gubbins,Bridget,Creehennan,Whitecastle,17,F,40,Daughter,Roman Catholic,Read and write,Seamstress,Not Married,,,,Co Donegal,,,1186647
+6121466,1901,Donegal,Gubbins,Daniel,Meenbaltin,Whitecastle,77,M,1,Head of Family,Roman Catholic,Cannot read,Farmer,Married,,,,Co Donegal,,,1186702
+6121467,1901,Donegal,Gubbins,Madge,Meenbaltin,Whitecastle,65,F,1,Wife,Roman Catholic,Read and write,,Married,,,,Co Donegal,,,1186702
+6121468,1901,Donegal,Gubbins,Andrew,Meenbaltin,Whitecastle,5,M,1,Grand Son,Roman Catholic,Cannot read,Scholar,Not Married,,,,Co Donegal,,,1186702
+6121473,1901,Donegal,Gubbins,James,Meenbaltin,Whitecastle,33,M,3,Head of Family,Roman Catholic,Cannot read,Farmer and Shoemaker,Married,,,,Co Donegal,,,1186704
+6121474,1901,Donegal,Gubbins,Susan,Meenbaltin,Whitecastle,27,F,3,Wife,Roman Catholic,Read and write,,Married,,,,Co Donegal,,,1186704
+6121475,1901,Donegal,Gubbins,James,Meenbaltin,Whitecastle,4,M,3,Son,Roman Catholic,Cannot read,,Not Married,,,,Co Donegal,,,1186704
+6121476,1901,Donegal,Gubbins,Sarah,Meenbaltin,Whitecastle,2,F,3,Daughter,Roman Catholic,Cannot read,,Not Married,,,,Co Donegal,,,1186704
+6121477,1901,Donegal,Gubbins,Eugane,Meenbaltin,Whitecastle,0,M,3,Son,Roman Catholic,Cannot read,,Not Married,,,,Co Donegal,,,1186704
+6121580,1901,Donegal,Gubbins,Mary Ann,Tromaty,Whitecastle,23,F,1,Domestic Servant,Roman Catholic,Read and write,Cook,Not Married,,,,"Bagstown, Co Donegal",,,1186729
+6130516,1901,Donegal,Gubbins,William,Ballylawn,Manorcunningham,78,M,9,Head of Family,Roman Catholic,Read only,Farmer,Widower,,,,Co Donegal,,,1189218
+6130517,1901,Donegal,Gubbins,Annie,Ballylawn,Manorcunningham,50,F,9,Daughter,Roman Catholic,Read and write,Farmers Daughter,Not Married,,,,Co Donegal,,,1189218
+6130518,1901,Donegal,Gubbins,John,Ballylawn,Manorcunningham,45,M,9,Son,Roman Catholic,Read only,Farmers Son,Not Married,,,,Co Donegal,,,1189218
+6130519,1901,Donegal,Gubbins,Ellen,Ballylawn,Manorcunningham,37,F,9,Daughter,Roman Catholic,Read and write,Farmers Daughter,Not Married,,,,Co Donegal,,,1189218
+6299571,1901,Cork,Gubbins,James,Ballinvinny South,Riverstown,26,M,1.1,Servant,R C,Read,Farm Servant,Single,,,,Co Cork,,,1163553
+6542749,1901,King's Co.,Gubbins,John,Maghereagh,Shinrone,61,M,7,Head of Family,Roman Catholic,Read only,Retired Farmer,Not Married,,,,Kings Co,,,1467958
+6556058,1901,King's Co.,Gubbins,Timothy,Molesworth Street,Philipstown,57,M,31.1,Superior,Catholic,Read and write,Catholic Priest,Not Married,,,,Co Limerick,,,1470820
+6915624,1901,Limerick,Gubbins,Mary,Brackvoan,Bruff,17,F,5,,Roman Catholic,Read and write,Pupil,Not Married,,,,Co Tipperary,,,1489444
+6915625,1901,Limerick,Gubbins,Mary T,Brackvoan,Bruff,10,F,5,,Roman Catholic,Read and write,Pupil,Not Married,,,,Co Limerick,,,1489444
+6918132,1901,Limerick,Gubbins,Patrick,Goat Island,Uregare,64,M,8,Head of Family,Roman Catholic,Cannot read,Small Dealer,Married,,,,Co Limerick,Irish and English,,1490002
+6918133,1901,Limerick,Gubbins,Ellen,Goat Island,Uregare,56,F,8,Wife,Roman Catholic,Cannot read,Small Dealer,Married,,,,Co Limerick,,,1490002
+6918643,1901,Limerick,Gubbins,Letitia B,Ballincolloo,Uregare,50,F,5,Head of Family,Church of Ireland,Read and write,Landholder,Not Married,,,,Co Limerick,,,1490094
+6918644,1901,Limerick,Gubbins,Isabella,Ballincolloo,Uregare,55,F,5,Sister,Church of Ireland,Read and write,Landholder's Sister,Not Married,,,,Co Limerick,,,1490094
+6918655,1901,Limerick,Gubbins,William,Ballybeg,Uregare,54,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,1490098
+6918656,1901,Limerick,Gubbins,Mary,Ballybeg,Uregare,46,F,1,Wife,Roman Catholic,Read and write,Farmers Wife,Married,,,,Co Limerick,,,1490098
+6918657,1901,Limerick,Gubbins,Mary,Ballybeg,Uregare,11,F,1,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Limerick,,,1490098
+6918658,1901,Limerick,Gubbins,Patrick,Ballybeg,Uregare,10,M,1,Son,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Limerick,,,1490098
+6918659,1901,Limerick,Gubbins,Bridget,Ballybeg,Uregare,7,F,1,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Limerick,,,1490098
+6918770,1901,Limerick,Gubbins,Patrick,Bulgaden Hall,Uregare,35,M,4,Head of Family,R Catholic,Read and write,Agricultral Labourer,Married,,,,Co Limerick,,,1490121
+6918771,1901,Limerick,Gubbins,Catherine,Bulgaden Hall,Uregare,40,F,4,Wife,R Catholic,Read and write,Labourer's Wife,Married,,,,Co Limerick,,,1490121
+6918772,1901,Limerick,Gubbins,Thomas,Bulgaden Hall,Uregare,12,M,4,Son,R Catholic,Read and write,Scholar,Not Married,,,,Co Limerick,,,1490121
+6918773,1901,Limerick,Gubbins,Margaret,Bulgaden Hall,Uregare,11,F,4,Daughter,R Catholic,Read and write,Scholar,Not Married,,,,Co Limerick,,,1490121
+6918774,1901,Limerick,Gubbins,Patrick,Bulgaden Hall,Uregare,10,M,4,Son,R Catholic,Read and write,Scholar,Not Married,,,,Co Limerick,,,1490121
+6918775,1901,Limerick,Gubbins,William,Bulgaden Hall,Uregare,4,M,4,Son,R Catholic,Cannot read or write,,Not Married,,,,Co Limerick,,,1490121
+6918776,1901,Limerick,Gubbins,Michael,Bulgaden Hall,Uregare,2,M,4,Son,R Catholic,Cannot read or write,,Not Married,,,,Co Limerick,,,1490121
+6918840,1901,Limerick,Gubbins,Thomas,Tankardstown,Uregare,42,M,8,Servant,Roman Catholic,Read,Farm Servant,Not Married,,,,Co Limerick,,,1490134
+6919144,1901,Limerick,Gubbins,John,Garroose,Bruree,62,M,2,Head of Family,Church of Ireland,Read and write,Gentleman Farmer,Widower,,,,Co Limerick,,,1490171
+6920752,1901,Limerick,Gubbins,Helena,Knocklong West,Knocklong,17,F,16,Visitor,R Catholic,Read and write,,Not Married,,,,Limerick,,,1491470
+6921845,1901,Limerick,Gubbins,William R,Cush,Emlygrennan,50,M,26,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,Irish and English,,1491686
+6921846,1901,Limerick,Gubbins,Mary M C,Cush,Emlygrennan,42,F,26,Wife,Roman Catholic,Read and write,Wife,Married,,,,Co Dublin,Irish and English,,1491686
+6921847,1901,Limerick,Gubbins,Elizabeth,Cush,Emlygrennan,9,F,26,Daughter,Roman Catholic,Read and write,Scholars,Not Married,,,,Co Limerick,,,1491686
+6921848,1901,Limerick,Gubbins,Sally,Cush,Emlygrennan,7,F,26,Daughter,Roman Catholic,Read and write,Scholars,Not Married,,,,Co Limerick,,,1491686
+6921849,1901,Limerick,Gubbins,William,Cush,Emlygrennan,6,M,26,Son,Roman Catholic,Read and write,Scholars,Not Married,,,,Co Limerick,,,1491686
+6922375,1901,Limerick,Gubbins,George,Knocktoran,Emlygrennan,64,M,13,Guest,Church of Ireland,Read and write,Retired Cop from the Royal Irish Regiment,Married,,,,Co Limerick,,,1491790
+6922631,1901,Limerick,Gubbins,Kate,Ballingarry,Glenbrohane,43,F,9,Sister,R Catholic,Read and write,House Keeper,Widow,,,,Co Limerick,English,,1491841
+6922632,1901,Limerick,Gubbins,James,Ballingarry,Glenbrohane,14,M,9,Nephew,R Catholic,Read and write,Scholar,Not Married,,,,Co Limerick,English,,1491841
+6922633,1901,Limerick,Gubbins,Mary,Ballingarry,Glenbrohane,15,F,9,Niece,R Catholic,Read and write,Scholar,Not Married,,,,Co Limerick,English,,1491841
+6926539,1901,Limerick,Gubbins,Michael,Glenosheen,Particles,57,M,6,Head of Family,Roman Catholic,Read and write,Shepherd,Married,,,,Co Limerick,,,1492631
+6926540,1901,Limerick,Gubbins,Catherine,Glenosheen,Particles,55,F,6,Wife,Roman Catholic,Read and write,,Married,,,,Co Limerick,,,1492631
+6926541,1901,Limerick,Gubbins,Robert,Glenosheen,Particles,28,M,6,Son,Roman Catholic,Read and write,Groom,Not Married,,,,Co Limerick,,,1492631
+6926542,1901,Limerick,Gubbins,Mary,Glenosheen,Particles,20,F,6,Daughter,Roman Catholic,Read and write,Dressmaker,Not Married,,,,Co Limerick,,,1492631
+6926543,1901,Limerick,Gubbins,Thomas,Glenosheen,Particles,18,M,6,Son,Roman Catholic,Read and write,Groom,Not Married,,,,Co Limerick,,,1492631
+6926544,1901,Limerick,Gubbins,Norah,Glenosheen,Particles,15,F,6,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Limerick,,,1492631
+6926559,1901,Limerick,Gubbins,William,Glenosheen,Particles,32,M,10,Head of Family,Roman Catholic,Read and write,Labourer,Married,,,,Co Limerick,,,1492635
+6926560,1901,Limerick,Gubbins,Ellen,Glenosheen,Particles,29,F,10,Wife,Roman Catholic,Read and write,Housekeeper,Married,,,,Co Limerick,,,1492635
+6926561,1901,Limerick,Gubbins,Nora,Glenosheen,Particles,6,F,10,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Limerick,,,1492635
+6926562,1901,Limerick,Gubbins,Michael,Glenosheen,Particles,3,M,10,Son,Roman Catholic,Cannot read,,Not Married,,,,Co Limerick,,,1492635
+6926663,1901,Limerick,Gubbins,John,Sunville Upper,Particles,33,M,1,Head of Family,Roman Catholic,Read and write,Coachman,Married,,,,County Limerick,,,1492658
+6926664,1901,Limerick,Gubbins,Ellen,Sunville Upper,Particles,30,F,1,Wife,Roman Catholic,Read and write,,Married,,,,Limerick City,,,1492658
+6926665,1901,Limerick,Gubbins,Michael,Sunville Upper,Particles,8,M,1,Son,Roman Catholic,Read only,Scholar,Not Married,,,,County Limerick,,,1492658
+6926666,1901,Limerick,Gubbins,Hanoria,Sunville Upper,Particles,7,F,1,Daughter,Roman Catholic,Read only,Scholar,Not Married,,,,County Limerick,,,1492658
+6926667,1901,Limerick,Gubbins,Catherine,Sunville Upper,Particles,3,F,1,Daughter,Roman Catholic,Cannot read,Scholar,Not Married,,,,County Limerick,,,1492658
+6928464,1901,Limerick,Gubbins,Ellen,Fanstown,Bulgaden,25,F,7,Servant,Catholic,Read and write,Domestic,Not Married,,,,Co Limerick,English,,1493008
+6929857,1901,Limerick,Gubbins,Michael,Kilmallock Town,Kilmallock,70,M,57,Head of Family,Roman Catholic,Read and write,Coach Builder,Married,,,,Co Limerick,Irish and English,,1493304
+6929858,1901,Limerick,Gubbins,Kate,Kilmallock Town,Kilmallock,45,F,57,Wife,Roman Catholic,Read and write,,Married,,,,Co Limerick,,,1493304
+6929859,1901,Limerick,Gubbins,John,Kilmallock Town,Kilmallock,24,M,57,Son,Roman Catholic,Read and write,Coach Builder,Not Married,,,,Co Limerick,,,1493304
+6929860,1901,Limerick,Gubbins,Mary,Kilmallock Town,Kilmallock,20,F,57,Daughter,Roman Catholic,Read and write,,Not Married,,,,Co Limerick,,,1493304
+6929861,1901,Limerick,Gubbins,Joseph,Kilmallock Town,Kilmallock,15,M,57,Son,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Limerick,,,1493304
+6933102,1901,Limerick,Gubbins,Frances,Lismullane,Ballyvarra,50,F,3,Head of Family,Irish Church,Read and write,,Married,,,,Cumberlans,,,1493862
+6933103,1901,Limerick,Gubbins,Mary Constance,Lismullane,Ballyvarra,15,F,3,Daughter,Church of Ireland,Read and write,Scholar,Not Married,,,,Co Limerick,,,1493862
+6933104,1901,Limerick,Gubbins,Eleanor Frances,Lismullane,Ballyvarra,14,F,3,Daughter,Church of Ireland,Read and write,Scholar,Not Married,,,,Co Limerick,,,1493862
+6933105,1901,Limerick,Gubbins,Henry Nichol,Lismullane,Ballyvarra,12,M,3,Son,Church of Ireland,Read and write,Scholar,Not Married,,,,Co Limerick,,,1493862
+6933106,1901,Limerick,Gubbins,John Atkinson,Lismullane,Ballyvarra,9,M,3,Son,Church of Ireland,Read and write,Scholar,Not Married,,,,Co Limerick,,,1493862
+6935674,1901,Limerick,Gubbins,William,Castleconnell Town,Castleconnell,81,M,22,Head of Family,Irish Church,Read and write,Land Agent Magistrate,Married,,,,Limk City,,,1494377
+6935675,1901,Limerick,Gubbins,Isabella,Castleconnell Town,Castleconnell,59,F,22,Wife,Irish Church,Read and write,,Married,,,,Co Limerick,,,1494377
+6935676,1901,Limerick,Gubbins,Joseph,Castleconnell Town,Castleconnell,19,M,22,Son,Irish Church,Read and write,Engine Fitter at Works,Not Married,,,,Co Limk,,,1494377
+7092438,1901,Limerick,Gubbins,Patrick,Bonfield Lane,Limerick No. 1,53,M,49.1,Head of Family,Roman Catholic,Can read and write,National Teacher,Married,,,,Co Limerick,Irish and English,,1496875
+7092439,1901,Limerick,Gubbins,Anne,Bonfield Lane,Limerick No. 1,52,F,49.1,Wife,Roman Catholic,Can read and write,National Teacher,Married,,,,City Limerick,,,1496875
+7092440,1901,Limerick,Gubbins,Catherine F,Bonfield Lane,Limerick No. 1,22,F,49.1,Daughter,Roman Catholic,Can read and write,,Not Married,,,,City Limerick,,,1496875
+7092441,1901,Limerick,Gubbins,Alice,Bonfield Lane,Limerick No. 1,16,F,49.1,Daughter,Roman Catholic,Can read and write,Scholar,Not Married,,,,City Limerick,Irish and English,,1496875
+7092442,1901,Limerick,Gubbins,James,Bonfield Lane,Limerick No. 1,9,M,49.1,Son,Roman Catholic,Can read and write,Scholar,Not Married,,,,City Limerick,,,1496875
+7096823,1901,Limerick,Gubbins,Blakeney,Ennis Road,Limerick Urban No. 2,34,M,43,Head of Family,Church Ireland,Read and write,Provision Business,Married,,,,Co Limerick,English,,1497592
+7096824,1901,Limerick,Gubbins,Elizabeth,Ennis Road,Limerick Urban No. 2,30,F,43,Wife,Church Ireland,Read and write,,Married,,,,Co Armagh,English,,1497592
+7096825,1901,Limerick,Gubbins,Mary Wanen,Ennis Road,Limerick Urban No. 2,2,F,43,Daughter,Church Ireland,Cannot read and write either,,Not Married,,,,Co Limerick,English,,1497592
+7096826,1901,Limerick,Gubbins,Mannie Gough,Ennis Road,Limerick Urban No. 2,0,M,43,Son,Church Ireland,Cannot read and write either,,Not Married,,,,Co Limerick,English,,1497592
+7109851,1901,Limerick,Gubbins,Michael,Lower William St.,Limerick No. 7,27,M,34,Head of Family,Roman Catholic,Read and write,Hardware Merchant,Not Married,,,,Co Tipperary,English,,1501009
+7118209,1901,Limerick,Gubbins,James,Duggans Row,Shannon Ward No. 8 Limerick City,56,M,8,Head of Family,Roman Catholic,Read and write,Carpenter,Married,,,,Limerick City,,,1503598
+7118210,1901,Limerick,Gubbins,Mary,Duggans Row,Shannon Ward No. 8 Limerick City,53,F,8,Wife,Roman Catholic,Read and write,Wife,Married,,,,Limerick City,,,1503598
+7118211,1901,Limerick,Gubbins,Robert,Duggans Row,Shannon Ward No. 8 Limerick City,22,M,8,Son,Roman Catholic,Read and write,Carpenter,Single,,,,Limerick City,,,1503598
+7118212,1901,Limerick,Gubbins,Mary anne,Duggans Row,Shannon Ward No. 8 Limerick City,20,F,8,Daughter,Roman Catholic,Read and write,House Keeper,Single,,,,Limerick City,,,1503598
+7118213,1901,Limerick,Gubbins,Helen,Duggans Row,Shannon Ward No. 8 Limerick City,18,F,8,Daughter,Roman Catholic,Read and write,Dress Maker,Single,,,,Limerick City,,,1503598
+7118214,1901,Limerick,Gubbins,Michael,Duggans Row,Shannon Ward No. 8 Limerick City,16,M,8,Son,Roman Catholic,Read and write,Apprentice Carpenter,Single,,,,Limerick City,,,1503598
+7118215,1901,Limerick,Gubbins,James,Duggans Row,Shannon Ward No. 8 Limerick City,14,M,8,Son,Roman Catholic,Read and write,Scholars,Single,,,,Limerick City,,,1503598
+7118216,1901,Limerick,Gubbins,John,Duggans Row,Shannon Ward No. 8 Limerick City,12,M,8,Son,Roman Catholic,Read and write,Scholars,Single,,,,Limerick City,,,1503598
+7118217,1901,Limerick,Gubbins,Catherine,Duggans Row,Shannon Ward No. 8 Limerick City,8,F,8,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Limerick City,,,1503598
+7164122,1901,Limerick,Gubbins,Robert,Goatakilleen,Oola,59,M,1,Head of Family,R Catholic,Read and write,Farmer J P,Married,,,,Co Limerick,,,1515417
+7164123,1901,Limerick,Gubbins,Margaret,Goatakilleen,Oola,48,F,1,Wife,R Catholic,Read and write,,Married,,,,Co Cork,,,1515417
+7164124,1901,Limerick,Gubbins,John,Goatakilleen,Oola,23,M,1,Son,R Catholic,Read and write,,Not Married,,,,Co Limerick,,,1515417
+7164444,1901,Limerick,Gubbins,Joseph,Shanaclogh East,Oola,25,M,1,Head of Family,R Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,1515480
+7164445,1901,Limerick,Gubbins,Ellen,Shanaclogh East,Oola,25,F,1,Wife,R Catholic,Read and write,,Married,,,,Co Limerick,,,1515480
+7164446,1901,Limerick,Gubbins,Robert,Shanaclogh East,Oola,2,M,1,Son,R Catholic,Cannot read or write,,Not Married,,,,Co Limerick,,,1515480
+7164447,1901,Limerick,Gubbins,Ellen,Shanaclogh East,Oola,0,F,1,Daughter,R Catholic,Cannot read or write,,Not Married,,,,Co Limerick,,,1515480
+7164540,1901,Limerick,Gubbins,Mary,Oola,Oola,20,F,18,Head of Family,Roman Catholic,Read and write,Domestic Servant,Married,,,,Co Limerick,,,1515506
+7164541,1901,Limerick,Gubbins,Mary,Oola,Oola,0,F,18,Daughter,Roman Catholic,Cannot read,,Not Married,,,,Co Limerick,,,1515506
+7201308,1901,Waterford,Gubbins,Rosetta L M,Newtown Road,Waterford Urban No. 4,22,F,27,Niece,Church of Ireland,Read and write,Spinster,Not Married,,,,Co Limerick,,,1762469
+7214141,1901,Waterford,Gubbins,Patrick,Hudson's Lane,Waterford Urban No. 3,12,M,24,,R Catholic,Can read at write,Pupil,Not Married,,,,Limerick Co,English,,1763957
+7214187,1901,Waterford,Gubbins,James,Hudson's Lane,Waterford Urban No. 3,12,M,24,,R Catholic,Can read at write,Pupil,Not Married,,,,Co Limerick,English,,1763957
+7386561,1901,Limerick,Gubbins,Charles,Maidstown,Dromin,53,M,4,Servant,Roman Catholic,Read only,General Servant Domestic,Not Married,,,,Dublin City,,,1490536
+7388663,1901,Limerick,Gubbins,Nora,Castlefarm East,Hospital,55,F,16,Revd Mother,Roman Catholic,Read and write,Revd Mother,Not Married,,,,Hospital Co Lim,,,1490944
+8146639,1901,Tipperary,Gubbins,Joseph,Castle Street,Nenagh East Urban,59,M,4,Head of Family,Roman Catholic,Read and write,Merchant and Farmer,Married,,,,City Limerick,,,1697570
+8146640,1901,Tipperary,Gubbins,Marianne,Castle Street,Nenagh East Urban,54,F,4,Wife,Roman Catholic,Read and write,Housekeeper,Married,,,,Co Tipperary,,,1697570
+8146641,1901,Tipperary,Gubbins,James,Castle Street,Nenagh East Urban,29,M,4,Son,Roman Catholic,Read and write,Merchant,Not Married,,,,Co Tipperary,,,1697570
+8146642,1901,Tipperary,Gubbins,Patrick,Castle Street,Nenagh East Urban,28,M,4,Son,Roman Catholic,Read and write,Assistant,Not Married,,,,Co Tipperary,,,1697570
+8146643,1901,Tipperary,Gubbins,Josephine,Castle Street,Nenagh East Urban,22,F,4,Daughter,Roman Catholic,Read and write,,Not Married,,,,Co Tipperary,,,1697570
+8182358,1901,Tipperary,Gubbins,Teresa,Main Street,Fethard Fethard Town,53,F,68.2,Religious Sister,R Catholic Nun Presentation Order,Read and write,Teaching Sr of Rels Community,,,,,Co Limerick,,,1704550
+8227045,1901,Tipperary,Gubbins,Richard,Bartoose,Emly,53,M,12,Head of Family,R Catholic,Read and write,Farmer,Married,,,,Tipperary,,,1718063
+8227046,1901,Tipperary,Gubbins,Emma,Bartoose,Emly,43,F,12,Wife,R Catholic,R and write,Wife,Married,,,,Tipperary,,,1718063
+8227047,1901,Tipperary,Gubbins,Daniel,Bartoose,Emly,54,M,12,Brother,R Catholic,R and write,Works on the Farm,Unmarried,,,,,,,1718063
+8228688,1901,Tipperary,Gubbins,John,Ballycurrane,Rodus,55,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Tipperary,,,1718378
+8228689,1901,Tipperary,Gubbins,Margaret,Ballycurrane,Rodus,56,F,1,Wife,Roman Catholic,Read and write,,Married,,,,Co Limerick,,,1718378
+8228690,1901,Tipperary,Gubbins,Wm,Ballycurrane,Rodus,23,M,1,Son,Roman Catholic,Read and write,Farmer's Son,Not Married,,,,Co Tipperary,,,1718378
+8228691,1901,Tipperary,Gubbins,Margaret,Ballycurrane,Rodus,28,F,1,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Not Married,,,,Co Tipperary,,,1718378
+8228692,1901,Tipperary,Gubbins,John,Ballycurrane,Rodus,17,M,1,Son,Roman Catholic,Read and write,Farmer's Son,Not Married,,,,Co Tipperary,,,1718378
+8228693,1901,Tipperary,Gubbins,James,Ballycurrane,Rodus,15,M,1,Son,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Tipperary,,,1718378
+8237322,1901,Tipperary,Gubbins,Joseph,Davis Street,Tipperary Town,35,M,21,Boarder,Roman Catholic,Can read and write,Clerk,Not Married,,,,County Tipperary,,,1720105
+8365483,1901,Longford,Gubbins,Edward Nugent,Curreen,Rathcline,58,M,1,Head of Family,Irish Church,Read and write,Farmer,Married,,,,Co Limerick,,,1554108
+8365484,1901,Longford,Gubbins,Mary H,Curreen,Rathcline,49,F,1,Wife,Irish Church,Read and write,,Married,,,,England,,,1554108
+8584656,1901,Tyrone,Gubbins,James,Lisanelly,Omagh,56,M,19,Head of Family,Roman Catholic,Cannot read,Farmer,Not Married,,,,Tyrone,,,1746501
+8584657,1901,Tyrone,Gubbins,Fredrick,Lisanelly,Omagh,60,M,19,Brother,Roman Catholic,Cannot read,Agricultural Labourer,Married,,,,Tyrone,,,1746501
+8584658,1901,Tyrone,Gubbins,Bernard,Lisanelly,Omagh,24,M,19,Brother,Roman Catholic,Cannot read,Agricultural Labourer,Not Married,,,,Tyrone,,,1746501
+8584659,1901,Tyrone,Gubbins,James,Lisanelly,Omagh,26,M,19,Nephew,Roman Catholic,Read and write,Agricultural Labourer,Not Married,,,,Tyrone,,,1746501
+8584660,1901,Tyrone,Gubbins,Sarah,Lisanelly,Omagh,59,F,19,Sister in Law,Roman Catholic,Read and write,Housekeeper,Married,,,,Tyrone,,,1746501
+8584661,1901,Tyrone,Gubbins,Catherine,Lisanelly,Omagh,18,F,19,Niece,Roman Catholic,Read and write,Worker in Laundry,Not Married,,,,Tyrone,,,1746501
+8584662,1901,Tyrone,Gubbins,Elizabeth,Lisanelly,Omagh,20,F,19,Niece,Roman Catholic,Read and write,Worker in Laundry,Not Married,,,,Tyrone,,,1746501

@@ -1,0 +1,1001 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+6371,1911,Dublin,Ahern,Sallie Mary,Albert Villas,Pembroke West,50,F,7,Head of Family,Roman Catholic,Can read and write,Living on My Dw Activate,Single,,,,City of Cork,,,10105
+10427,1911,Dublin,Ahern,John J,Hollybrook Road,Clontarf West,57,M,70,Boarder,Roman Catholic,Read and write,Customs and Excise Office,Married,32,2,2,Ireland Co Cork,Irish and English,,5698
+15438,1911,Dublin,Aherne,John,Ardilaun Villas,Clontarf East,51,M,1,Head of Family,Roman Catholic,Read and write,Captain Infantry Retired,Married,26,5,2,"Dublin, England",,,6731
+15441,1911,Dublin,Aherne,Adelaide,Ardilaun Villas,Clontarf East,45,F,1,Wife,Roman Catholic,Read and write,,Married,,,,"Dublin, England",,,6731
+19657,1911,Dublin,Ahern,Isabell,Chapel Street,Skerries,64,F,83,Head of Family,Roman Catholic,Read and write,,Widow,,,,Co Cork,English,,1285
+19670,1911,Dublin,Ahern,Francis,Chapel Street,Skerries,32,M,83,Son,Roman Catholic,Read and write,Solicitor,Single,,,,Co Dublin,English,,1285
+19685,1911,Dublin,Ahern,Dorothea,Chapel Street,Skerries,30,F,83,Daughter,Roman Catholic,Read and write,,Single,,,,Scotland,English,,1285
+19687,1911,Dublin,Ahern,Isabel Frances,Chapel Street,Skerries,29,F,83,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,English,,1285
+19756,1911,Dublin,Ahern,Alice Maud,Chapel Street,Skerries,18,F,83,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Dublin City,English,,1285
+45941,1911,Dublin,McGahern,Mary K,Mountjoy Prison,Inn's Quay,35,F,7,,Roman Catholic,Read and write,Assistant Matron Prison Service Ireland,Single,,,,Co Mayo,,,18170
+48401,1911,Dublin,Ahern,Richard,Kellystown,Clonsilla,21,M,12,Servant,R Catholic,Read and write,Farm Servant,Single,,,,Co Dublin,,,3844
+52160,1911,Dublin,Ahern,John,Blythe's Avenue,North Dock,35,M,39,Head of Family,Roman Catholic,Read and write,Railway Ganger,Married,10,2,2,Co Cork,,,19949
+52162,1911,Dublin,Ahern,Julia,Blythe's Avenue,North Dock,34,F,39,Wife,Roman Catholic,Read and write,,Married,,,,Co Cork,,,19949
+52163,1911,Dublin,Ahern,Mary,Blythe's Avenue,North Dock,7,F,39,Daughter,Roman Catholic,Read and write,,Single,,,,"Carrigtwohill, Co Cork",,,19949
+52164,1911,Dublin,Ahern,Noranne,Blythe's Avenue,North Dock,3,F,39,Daughter,Roman Catholic,Cannot readr write,,,,,,Dublin City,,,19949
+71858,1911,Dublin,Aherne,Elizabeth,St. Joseph's Street,Inn's Quay,27,F,10,Visitor,Roman Catholic,Read and write,,Single,,,,Cork Co,,,26154
+72318,1911,Dublin,Aherne,Patrick,Castleknock,Castleknock,13,M,49.1,,Roman Catholic,Read and write,Scholar,Single,,,,Dublin City,,,4727
+93276,1911,Dublin,Ahern,William F,Howth Town,Howth,40,M,44,Head of Family,Roman Catholic,Read and write,Medical Profession General Practitioner M D Univ Dubl,Single,,,,Scotland,,,21230
+99242,1911,Dublin,Aherne,John,Abbey St. Middle,North City,62,M,61,Head of Family,Catholic,Read and write,Tailor,Married,23,2,1,Limerick City,,,15532
+99249,1911,Dublin,Aherne,Catherine,Abbey St. Middle,North City,54,F,61,Wife,Catholic,Read and write,,Married,23,2,1,Dublin City,,,15532
+99250,1911,Dublin,Aherne,Christina,Abbey St. Middle,North City,20,F,61,Daughter,Catholic,Read and write,Vest Maker,Single,,,,Dublin City,,,15532
+102883,1911,Dublin,Ahern,Annie,"Northbrook Avenue, Lower",North Dock,32,F,10.2,Head of Family Sister,Roman Catholic,Read and write,,Single,,,,Dublin City,,,26589
+102887,1911,Dublin,Ahern,Maurice,"Northbrook Avenue, Lower",North Dock,30,M,10.2,Brother,Roman Catholic,Read and write,Law Clerk Solicitors Office,Single,,,,"Kingstown, Co Dublin",,,26589
+148024,1911,Dublin,Aherne,Patrick,Foley Street,North Dock,20,M,134,Servant,R C,Read and write,Grocers Assistant,Single,,,,Co Tipperary,Irish and English,,31530
+153137,1911,Dublin,Ahern,Josephine,Gardiner's Place,Rotunda,21,F,10,Boarder,R C,Read and write,Medical Student,Single,,,,Co Cork,,,31536
+169147,1911,Dublin,Aherne,William,"Dorset Street, Upper",Inns Quay,45,M,141.2,Head of Family,Catholic,Read and write,Solicitors Assistant,Married,,,,County Cork,,,39747
+169168,1911,Dublin,Aherne,Clara,"Dorset Street, Upper",Inns Quay,32,F,141.2,Wife,Catholic,Read and write,,Married,7,1,1,Dublin City,,,39747
+169170,1911,Dublin,Aherne,Mary Ellen,"Dorset Street, Upper",Inns Quay,14,F,141.2,Daughter,Catholic,Read and write,Scholar,Single,,,,Dublin City,,,39747
+169184,1911,Dublin,Aherne,Bridget,"Dorset Street, Upper",Inns Quay,12,F,141.2,Daughter,Catholic,Read and write,Scholar,Single,,,,Dublin City,,,39747
+169186,1911,Dublin,Aherne,Catherine,"Dorset Street, Upper",Inns Quay,11,F,141.2,Daughter,Catholic,Read and write,Scholar,Single,,,,Dublin City,,,39747
+169187,1911,Dublin,Aherne,Agnes,"Dorset Street, Upper",Inns Quay,10,F,141.2,Daughter,Catholic,Read and write,Scholar,Single,,,,Dublin City,,,39747
+169191,1911,Dublin,Aherne,William,"Dorset Street, Upper",Inns Quay,3,M,141.2,Son,Catholic,Cannot read,,,,,,Dublin City,,,39747
+171540,1911,Dublin,Ahern,Mary,Ormond Quay Upper,North City,17,F,8,Niece,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,35942
+171542,1911,Dublin,Ahern,Denis,Ormond Quay Upper,North City,45,M,8,Brother,Roman Catholic,Read and write,Assistant,Single,,,,Co Limerick,English,,35942
+177027,1911,Dublin,Ahern,Bridget,"Wellington Street, Lower",Inns Quay,36,F,52.1,Boarder,R Catholic,Read and write,Dress Maker,Single,,,,Co Cork,,,36261
+213045,1911,Dublin,Ahern,Mary Agnes,"Sherrard Street, Lower",Rotunda,17,F,3,Boarder,Roman Catholic,Read and write,Student of Medicine,Single,,,,Co Kerry,Irish and English,,52289
+213053,1911,Dublin,Ahern,Michael Joseph,"Sherrard Street, Lower",Rotunda,24,M,3,Boarder,Roman Catholic,Read and write,Student of Medicine,Single,,,,Co Kerry,Irish and English,,52289
+221599,1911,Dublin,Aherne,Mary,Prussia Street,Arran Quay,61,F,56.1,Cousin,Roman Catholic,Read and write,General Servant,Single,,,,Co Limerick,English,,46650
+224395,1911,Dublin,Aherne,Robert,Murtagh Road,Arran Quay,29,M,52,Head of Family,R Catholic,Read and write,Tailor,Married,5,,,Dublin City,,,44099
+224396,1911,Dublin,Aherne,Teresa,Murtagh Road,Arran Quay,27,F,52,Wife,R Catholic,Read and write,,Married,5,4,3,Dublin City,,,44099
+224397,1911,Dublin,Aherne,Mary,Murtagh Road,Arran Quay,4,F,52,Daughter,R Catholic,Read only,Scholar,Single,,,,Dublin City,,,44099
+224398,1911,Dublin,Aherne,Nora,Murtagh Road,Arran Quay,2,F,52,Daughter,R Catholic,Cannot read,,Single,,,,Dublin City,,,44099
+224399,1911,Dublin,Aherne,Catherin,Murtagh Road,Arran Quay,0,F,52,Daughter,R Catholic,Cannot read,,Single,,,,Dublin City,,,44099
+224400,1911,Dublin,Aherne,Catherin,Murtagh Road,Arran Quay,50,F,52,Mother,R Catholic,Read and write,,Married,31,8,7,Queens Co,,,44099
+224401,1911,Dublin,Aherne,Sylvester,Murtagh Road,Arran Quay,13,M,52,Brother,R Catholic,Read and write,Scholar,Single,,,,Dublin City,Irish and English,,44099
+224403,1911,Dublin,Aherne,Alphonsus,Murtagh Road,Arran Quay,10,M,52,Brother,R Catholic,Read and write,Scholar,Single,,,,Dublin City,Irish and English,,44099
+230527,1911,Dublin,Ahern,Katie,Clyde Terrace,Pembroke East,28,F,3,Servant,Roman Catholic,Read and write,General Servant-Domestic,Single,,,,Co Cork,,,48008
+232989,1911,Dublin,Aherne,Patrick,Aughrim Street,Arran Quay,64,M,53,Head of Family,Roman Catholic,Read and write,Assistant Superintendent 1st Class G P O Superanurater,Widower,,,,Co Cork,,,38623
+233015,1911,Dublin,Aherne,Leo,Aughrim Street,Arran Quay,23,M,53,Son,Roman Catholic,Read and write,Asylum Attendant,Single,,,,Dublin City,,,38623
+233041,1911,Dublin,Aherne,Dorothea,Aughrim Street,Arran Quay,21,F,53,Daughter,Roman Catholic,Read and write,Telephone Operator G P O,Single,,,,Dublin City,,,38623
+233075,1911,Dublin,Aherne,Eveleen,Aughrim Street,Arran Quay,18,F,53,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Dublin City,,,38623
+234821,1911,Dublin,Ahern,John,"Dorset Street, Upper",Rotunda,50,M,19.1,Boarder,Roman Catholic,Read and write,Cooper,Married,,,,Limerick City,,,37570
+237755,1911,Dublin,Ahern,James,"Dorset Street, Upper",Rotunda,40,M,28.3,Head of Family,R Catholic,Read and write,Carpenter,Married,,,,Cork City,No Irish,,38132
+237761,1911,Dublin,Ahern,Ellen,"Dorset Street, Upper",Rotunda,30,F,28.3,Wife,R Catholic,Cannot read write,,,12,3,3,Cork City,,,38132
+237779,1911,Dublin,Ahern,Hanora,"Dorset Street, Upper",Rotunda,7,F,28.3,Daughter,R Catholic,Cannot read write,Scholar,,,,,Dublin City,,,38132
+237784,1911,Dublin,Ahern,Julia,"Dorset Street, Upper",Rotunda,3,F,28.3,Daughter,R Catholic,Cannot read write,Scholar,,,,,Dublin City,,,38132
+237821,1911,Dublin,Ahern,James,"Dorset Street, Upper",Rotunda,1,M,28.3,Son,R Catholic,,,,,,,Dublin City,,,38132
+274299,1911,Dublin,Aherne,Maurice,"Digges Street, Upper",Mansion House,47,M,13.4,Head of Family,Roman Catholic,Read and write,Tailor,Married,8,1,1,manchester lancashire england,,Lame,100550
+274318,1911,Dublin,Aherne,Teresa,"Digges Street, Upper",Mansion House,30,F,13.4,Wife,Roman Catholic,Read and write,Tailoress,Married,8,1,1,Dublin City,,,100550
+274329,1911,Dublin,Aherne,Joseph,"Digges Street, Upper",Mansion House,6,M,13.4,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Dublin City,,,100550
+285466,1911,Dublin,Ahern,Maurice,Edenvale Road,Rathmines & Rathgar East,45,M,38,Boarder,Roman Catholic,Read and write,D. M. Police Sergt,Married,,,,Co Limerick,,,54384
+285490,1911,Dublin,Ahern,Mary,Edenvale Road,Rathmines & Rathgar East,30,F,38,Boarder,Roman Catholic,Read and write,,Married,7,2,2,Co Kilkenny,,,54384
+285501,1911,Dublin,Ahern,Patrick,Edenvale Road,Rathmines & Rathgar East,6,M,38,Boarder,Roman Catholic,Read and write,Scholar,,,,,Co Dublin,,,54384
+285515,1911,Dublin,Ahern,Laurence,Edenvale Road,Rathmines & Rathgar East,5,M,38,Boarder,Roman Catholic,Cannot read,,,,,,Co Dublin,,,54384
+287533,1911,Dublin,Ahern,Nora,Garville Avenue,Rathmines & Rathgar West,34,F,29,Visitor,Catholic,Read and write,Professor of Music G I C,Single,,,,Kilkenny Co,,,61215
+343032,1911,Dublin,Ahern,Edward,York Street (Part of),Mansion House,39,M,33.5,Head of Family,R C,Read and write,Iron Wrgrs Ast,Married,,,,Co Cork,,,76904
+343045,1911,Dublin,Ahern,Annie,York Street (Part of),Mansion House,44,F,33.5,Wife,R C,Read and write,,Married,19,,,Co Dublin,,,76904
+358347,1911,Dublin,Aherne,Joseph,William's Place,Wood Quay (part of),16,M,1,Boarder,Roman Catholic,Read and write,Messenger,,,,,Dublin City,,,82260
+359715,1911,Dublin,Ahern,Thomas,Kilmainham Lane,Usher's Quay,26,M,29,Assistant,Roman Catholic,Read and write,Butcher,Single,,,,Co Cork,,,57541
+372200,1911,Dublin,Ahern,Daniel,Pigeon House Road,South Dock,53,M,12,Head of Family,Roman Catholic,Read and write,Chief Officer - Coastguard,Married,,,,England,,,76446
+372203,1911,Dublin,Ahern,Katharine,Pigeon House Road,South Dock,45,F,12,Wife,Roman Catholic,Read and write,,Married,25,9,5,Co Donegal,,,76446
+372206,1911,Dublin,Ahern,Daniel,Pigeon House Road,South Dock,24,M,12,Son,Roman Catholic,Read and write,Insurance Agent,Single,,,,Co Down,,,76446
+372209,1911,Dublin,Ahern,Kate Josephine,Pigeon House Road,South Dock,14,F,12,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Down,,,76446
+372212,1911,Dublin,Ahern,Robert Christopher,Pigeon House Road,South Dock,9,M,12,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Down,,,76446
+372224,1911,Dublin,Ahern,Marjorie Emily Mary,Pigeon House Road,South Dock,7,F,12,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Antrim,,,76446
+372239,1911,Dublin,Ahern,Helen,Pigeon House Road,South Dock,74,F,12,Mother,Roman Catholic,Cannot read,Old Age Pensioner,Widow,,,,Co Cork,Irish and English,,76446
+383186,1911,Dublin,Aherne,Mary,"George's Street, South Great",Royal Exchange,43,F,46,Visitor,Catholic,Read and write,,Single,,,,Cork,,,76023
+384384,1911,Dublin,McGahern,Mary,"Fitzwilliam Square, North",Mansion House,37,F,66,Servant,Roman Catholic,Read and write,Cork,Single,,,,Co Leitrim,English,,87641
+388561,1911,Dublin,Ahern,John,Cornmarket,Merchant's Quay,20,M,39,Assistant,Roman Catholic,Read and write,Publican Assistant,Single,,,,Co Limerick,,,69889
+397240,1911,Dublin,Aherne,Frank,"Baggot Street, Lower",South Dock,19,M,48.2,Assistant,Roman Catholic,Read and write,Grocers Assistant,Single,,,,Co Wicklow,,,80102
+406048,1911,Dublin,Ahern,Margaret,Victoria Street,Wood Quay (part of),60,F,4,Boarder,R Catholic,Read and write,,Widow,,,,City Dublin,,,86479
+429717,1911,Dublin,Ahern,Bridget,Crofton Road,Kingstown No. 3,27,F,12,Laundress,Roman Catholic,Read and write,Laundress,Single,,,,Co Dublin,,,90825
+433335,1911,Dublin,Ahern,Maurice,"Galloping Green, North",Stillorgan,21,M,7.1,,R Catholic,Can read and write,Student N U I,Single,,,,Co Down,,,90395
+439964,1911,Dublin,Ahern,Anne,Dundrum,Dundrum,63,F,59,House Keeper,Roman Catholic,Can read and write,House Keeper Domestic Servant,Single,,,,Fermoy Co Cork,,,94146
+548673,1911,Antrim,Ahern,Eugene,Newington Avenue,Duncairn,40,M,27,Brother in Law,R C,Read and write,R. I. C. Constable,Married,12,4,4,Cork,,,142238
+548674,1911,Antrim,Ahern,Honora,Newington Avenue,Duncairn,35,F,27,Sister,R C,Read and write,,Married,12,4,4,Belfast,,,142238
+548677,1911,Antrim,Ahern,Mary Teresa,Newington Avenue,Duncairn,10,F,27,Niece,R C,Read and write,Scholar,Single,,,,Belfast,,,142238
+548678,1911,Antrim,Ahern,Nora,Newington Avenue,Duncairn,8,F,27,Niece,R C,Read and write,Scholar,Single,,,,Belfast,,,142238
+548679,1911,Antrim,Ahern,Monica,Newington Avenue,Duncairn,4,F,27,Niece,R C,Cannot read,,Single,,,,Belfast,,,142238
+548680,1911,Antrim,Ahern,Roger,Newington Avenue,Duncairn,2,M,27,Nephew,R C,Cannot read,,Single,,,,Belfast,,,142238
+598449,1911,Down,Ahern,Thomas,My Lady's Road,Ormeau,83,M,83,Head of Family,Roman Catholic,Read and write,Retired Chief Officer Royal Navy,Widower,,,,Co Cork,Irish and English,,215556
+635575,1911,Down,Ahern,Henry,Park Parade,Ormeau,26,M,12,Head of Family,Roman Catholic,Read and write,Journalist Sub Editor,Single,,,,Co Kerry,,,216069
+635578,1911,Down,Ahern,Lizzie,Park Parade,Ormeau,25,F,12,Sister,Roman Catholic,Read and write,Telephone Operator,Single,,,,Co Kerry,,,216069
+635579,1911,Down,Ahern,Teresa,Park Parade,Ormeau,23,F,12,Sister,Roman Catholic,Read and write,,Single,,,,Co Kerry,,,216069
+635580,1911,Down,Ahern,Alice,Park Parade,Ormeau,20,F,12,Sister,Roman Catholic,Read and write,Telephone Operator,Single,,,,Co Cork,,,216069
+728439,1911,Down,Ahern,John,Kathleen Street,Pottinger (part of),28,M,29,Head of Family,Roman Catholic,Read and write,Cabinetmaker,Married,4,2,1,England,,,221662
+728440,1911,Down,Ahern,Agnes,Kathleen Street,Pottinger (part of),30,F,29,Wife,Roman Catholic,Read and write,,Married,,,,Scotland,,,221662
+728441,1911,Down,Ahern,Thomas,Kathleen Street,Pottinger (part of),1,M,29,Son,Roman Catholic,Cannot read,,,,,,Belfast,,,221662
+924146,1911,Kerry,Aherne,Martin D,Church Street,Milltown,40,M,19,Brother,Roman Catholic,Read and write,Teacher,Single,,,,Kerry,Irish and English,,270034
+924831,1911,Kerry,Ahern,John,Seersha,Aglish,40,M,2,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Kerry,,,270153
+924832,1911,Kerry,Ahern,Julia,Seersha,Aglish,37,F,2,Wife,Roman Catholic,Read and write,Farmers Wife,Married,6,4,4,Co Kerry,Irish and English,,270153
+924833,1911,Kerry,Ahern,Timothy,Seersha,Aglish,3,M,2,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Co Kerry,,,270153
+924834,1911,Kerry,Ahern,Patrick,Seersha,Aglish,2,M,2,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Co Kerry,,,270153
+924835,1911,Kerry,Ahern,Maggie,Seersha,Aglish,1,F,2,Daughter,Roman Catholic,Cannot read,Farmers Daughter,Single,,,,Co Kerry,,,270153
+927331,1911,Kerry,Ahern,Michael,Loughnagore,Kilfelin,48,M,2,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Kerry,,,270564
+927332,1911,Kerry,Ahern,Mary,Loughnagore,Kilfelin,46,F,2,Wife,Roman Catholic,Read and write,,Married,20,10,8,Co Kerry,,,270564
+927333,1911,Kerry,Ahern,John,Loughnagore,Kilfelin,19,M,2,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Kerry,,,270564
+927334,1911,Kerry,Ahern,Maggie,Loughnagore,Kilfelin,17,F,2,Daughter,Roman Catholic,Read and write,Farmers Daughter,Single,,,,Co Kerry,,,270564
+927335,1911,Kerry,Ahern,Ellen,Loughnagore,Kilfelin,11,F,2,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,270564
+927336,1911,Kerry,Ahern,Lizzie,Loughnagore,Kilfelin,9,F,2,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,270564
+927337,1911,Kerry,Ahern,Norah,Loughnagore,Kilfelin,7,F,2,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,270564
+927338,1911,Kerry,Ahern,Bridget,Loughnagore,Kilfelin,5,F,2,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,270564
+927339,1911,Kerry,Ahern,David,Loughnagore,Kilfelin,3,M,2,Son,Roman Catholic,Cannot read,,,,,,,,,270564
+927341,1911,Kerry,Ahern,Michael,Loughnagore,Kilfelin,1,M,2,Son,Roman Catholic,Cannot read,,,,,,,,,270564
+928250,1911,Kerry,Ahern,John,Inchincummer,Killeentierna,42,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Kerry,Irish and English,,270709
+928252,1911,Kerry,Ahern,Mary,Inchincummer,Killeentierna,35,F,1,Wife,Roman Catholic,Read and write,,Married,4,3,3,Co Kerry,,,270709
+928253,1911,Kerry,Ahern,Daniel,Inchincummer,Killeentierna,79,M,1,Father,Roman Catholic,Read and write,Retired Farmer,Married,,,,Co Kerry,Irish and English,,270709
+928254,1911,Kerry,Ahern,Maggie,Inchincummer,Killeentierna,75,F,1,Mother,Roman Catholic,Read and write,,Married,46,6,4,Co Kerry,Irish and English,,270709
+928255,1911,Kerry,Ahern,Daniel,Inchincummer,Killeentierna,3,M,1,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Co Kerry,,,270709
+928256,1911,Kerry,Ahern,Margaret,Inchincummer,Killeentierna,2,F,1,Daughter,Roman Catholic,Cannot read,Scholar,Single,,,,Co Kerry,,,270709
+928257,1911,Kerry,Ahern,Martin,Inchincummer,Killeentierna,0,M,1,Son,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,270709
+928258,1911,Kerry,Ahern,Julia,Inchincummer,Killeentierna,32,F,1,Servant,Roman Catholic,Read and write,General Servant Domestic,Single,,,,Co Kerry,Irish and English,,270709
+928261,1911,Kerry,Ahern,John,Inchincummer,Killeentierna,30,M,2,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Kerry,,,270710
+928263,1911,Kerry,Ahern,Maurice,Inchincummer,Killeentierna,26,M,2,Brother,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Kerry,,,270710
+931829,1911,Kerry,Ahern,Patrick,"Kilconly, South",Beal,24,M,5,Son,Roman Catholic,Read and write,Grocer's Assistant,Single,,,,Kerry,,,271321
+934514,1911,Kerry,Ahern,Jeremiah,Loughanes,Urlee,39,M,13,Head of Family,Roman Catholic,Cannot read,Labourer,Married,,,,Co Kerry,,,271771
+934515,1911,Kerry,Ahern,Mary,Loughanes,Urlee,47,F,13,Wife,Roman Catholic,Cannot read,,Married,5,3,3,Co Kerry,,,271771
+934516,1911,Kerry,Ahern,Mary,Loughanes,Urlee,13,F,13,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,271771
+934517,1911,Kerry,Ahern,William,Loughanes,Urlee,9,M,13,Son,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,271771
+934519,1911,Kerry,Ahern,Maggie,Loughanes,Urlee,7,F,13,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,271771
+937272,1911,Kerry,Ahern,Thomas,Causeway Town,Causeway,40,M,16,Boarder,Roman Catholic,Read and write,Cattle Dealer,Married,,,,Co Limerick,,,272228
+939866,1911,Kerry,Ahern,Roger,Dromloughra,Ennismore,9,M,9,Nephew,Roman Catholic,Read and write,Scholar,Single,,,,County Kerry,Irish and English,,272957
+942356,1911,Kerry,Ahern,Thomas,Knocknaglogh,Kilshenane,40,M,4,Head of Family,R Catholic Church,Read and write,Farmer,Married,,,,Co Kerry,English,,273347
+942357,1911,Kerry,Ahern,Ellen,Knocknaglogh,Kilshenane,38,F,4,Wife,R Catholic Church,Read and write,,Married,3,2,2,Co Kerry,English,,273347
+942358,1911,Kerry,Ahern,Michael,Knocknaglogh,Kilshenane,2,M,4,Son,R Catholic Church,Cannot read or write,,Single,,,,Co Kerry,,,273347
+942359,1911,Kerry,Ahern,Eily,Knocknaglogh,Kilshenane,0,F,4,Daughter,R Catholic Church,Cannot read or write,,Single,,,,Co Kerry,,,273347
+942361,1911,Kerry,Ahern,Michael P,Knocknaglogh,Kilshenane,35,M,5,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Kerry,,,273348
+942362,1911,Kerry,Ahern,Mary,Knocknaglogh,Kilshenane,28,F,5,Wife,Roman Catholic,Read and write,,Married,3,3,3,Co Kerry,,,273348
+942363,1911,Kerry,Ahern,Johanna,Knocknaglogh,Kilshenane,71,F,5,Mother,Roman Catholic,Read and write,Retired Farmer,Widow,,,,Co Kerry,,,273348
+942364,1911,Kerry,Ahern,Ellen,Knocknaglogh,Kilshenane,37,F,5,Sister,Roman Catholic,Read and write,,Single,,,,Co Kerry,,,273348
+942365,1911,Kerry,Ahern,Patrick,Knocknaglogh,Kilshenane,2,M,5,Son,Roman Catholic,Read and write,,Single,,,,Co Kerry,,,273348
+942366,1911,Kerry,Ahern,James,Knocknaglogh,Kilshenane,1,M,5,Son,Roman Catholic,Read and write,,Single,,,,Co Kerry,,,273348
+942367,1911,Kerry,Ahern,Joseph,Knocknaglogh,Kilshenane,0,M,5,Son,Roman Catholic,Read and write,,Single,,,,Co Kerry,,,273348
+942369,1911,Kerry,Ahern,Michael J,Knocknaglogh,Kilshenane,36,M,6,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Kerry,,,273349
+942370,1911,Kerry,Ahern,Margaret,Knocknaglogh,Kilshenane,38,F,6,Wife,Roman Catholic,Read and write,,Married,10,4,4,Co Kerry,,,273349
+942372,1911,Kerry,Ahern,John,Knocknaglogh,Kilshenane,9,M,6,Son,Roman Catholic,Can read only,Scholar,Single,,,,Co Kerry,,,273349
+942373,1911,Kerry,Ahern,James,Knocknaglogh,Kilshenane,6,M,6,Son,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,273349
+942374,1911,Kerry,Ahern,Patrick,Knocknaglogh,Kilshenane,4,M,6,Son,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,273349
+942375,1911,Kerry,Ahern,Julia,Knocknaglogh,Kilshenane,2,F,6,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,273349
+942376,1911,Kerry,Ahern,Michael M,Knocknaglogh,Kilshenane,44,M,7,Head of Family,Roman Catholic,Read and write,Farmer,Married,,2,2,Co Kerry,,,273350
+942377,1911,Kerry,Ahern,Lizzie,Knocknaglogh,Kilshenane,42,F,7,Wife,Roman Catholic,Read and write,,Married,8,2,2,Co Kerry,,,273350
+942378,1911,Kerry,Ahern,Mary,Knocknaglogh,Kilshenane,6,F,7,Daughter,Roman Catholic,Read and write,Scholars,Single,,,,Co Kerry,,,273350
+942379,1911,Kerry,Ahern,Nora,Knocknaglogh,Kilshenane,6,F,7,Daughter,Roman Catholic,Read and write,Scholars,Single,,,,Co Kerry,,,273350
+962541,1911,Kerry,Ahern,David,Commons,Kilbonane,33,M,3,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Co Kerry,,,290116
+962542,1911,Kerry,Ahern,Julia,Commons,Kilbonane,35,F,3,Sister,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Kerry,,,290116
+962790,1911,Kerry,Ahern,Michael,Lisheenashingane,Kilbonane,56,M,6,Head of Family,Roman Catholic,Read write,Farmer,Widower,30,9,6,Kerry,English Irish,,290153
+962791,1911,Kerry,Ahern,Michl,Lisheenashingane,Kilbonane,17,M,6,Son,Roman Catholic,Read write,Scholar,Single,,,,Kerry,English,,290153
+963143,1911,Kerry,Ahern,Cornelins,Slievegaura,Kilbonane,4,M,8,Grand Son,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,290209
+1056943,1911,Kerry,Ahern,Michael,Tullig Beg,Killorglin,39,M,68,Head of Family,Roman Catholic,Cannot read,Farmer,Married,5,3,3,Co Kerry,Irish and English,,289682
+1056944,1911,Kerry,Ahern,Bridget,Tullig Beg,Killorglin,35,F,68,Wife,Roman Catholic,Read and write,,Married,,,,Co Kerry,Irish and English,,289682
+1056945,1911,Kerry,Ahern,Ellie,Tullig Beg,Killorglin,4,F,68,Daughter,,Cannot read,,Single,,,,Co Kerry,,,289682
+1056946,1911,Kerry,Ahern,Margret,Tullig Beg,Killorglin,2,F,68,Daughter,,,,Single,,,,Co Kerry,,,289682
+1056948,1911,Kerry,Ahern,Joanna,Tullig Beg,Killorglin,0,F,68,Daughter,,,,Single,,,,Co Kerry,,,289682
+1056949,1911,Kerry,Ahern,Ellin,Tullig Beg,Killorglin,68,F,68,Mother,,Cannot read,,Widow,,,,Co Kerry,Irish and English,,289682
+1060568,1911,Kerry,Ahern,Johanna,Rahoonane,Tralee Rural,61,F,1,Head of Family,Roman Catholic,Read and write,Farmer,Widow,9,4,2,Co Kerry,Irish English,,291351
+1060834,1911,Kerry,Aherne,James,Abbey Street Lower,Tralee Urban (part of),46,M,5,Head of Family,R Catholic,Read and write,Cooper,Married,15,6,6,Kerry,,,291402
+1060835,1911,Kerry,Aherne,Hannah,Abbey Street Lower,Tralee Urban (part of),41,F,5,Wife,R Catholic,Read and write,,Married,15,6,6,Kerry,,,291402
+1060836,1911,Kerry,Aherne,Anna,Abbey Street Lower,Tralee Urban (part of),14,F,5,Daughter,R Catholic,Read and write,Scholar,,,,,Kerry,,,291402
+1060837,1911,Kerry,Aherne,Michael,Abbey Street Lower,Tralee Urban (part of),11,M,5,Son,R Catholic,Read and write,Scholar,,,,,Kerry,,,291402
+1060839,1911,Kerry,Aherne,John,Abbey Street Lower,Tralee Urban (part of),10,M,5,Son,R Catholic,Read and write,Scholar,,,,,Kerry,,,291402
+1060840,1911,Kerry,Aherne,James,Abbey Street Lower,Tralee Urban (part of),7,M,5,Son,R Catholic,Read and write,Scholar,,,,,Kerry,,,291402
+1060841,1911,Kerry,Aherne,Patrick,Abbey Street Lower,Tralee Urban (part of),5,M,5,Son,R Catholic,,Scholar,,,,,Kerry,,,291402
+1060842,1911,Kerry,Aherne,Catherine May,Abbey Street Lower,Tralee Urban (part of),2,F,5,Daughter,R Catholic,,,,,,,Kerry,,,291402
+1081803,1911,Kerry,Ahern,Michael,Goat Street,Dingle,21,M,37,Brother,Roman Catholic,Read and write,Cooper,Single,,,,Kerry,English,,105478
+1084620,1911,Kerry,Ahern,James,Ballyrishteen,Glin,38,M,6,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Kerry,Irish and English,,105897
+1084621,1911,Kerry,Ahern,Hannah,Ballyrishteen,Glin,32,F,6,Wife,Roman Catholic,Read and write,,Married,10,6,5,Co Kerry,Irish and English,,105897
+1084622,1911,Kerry,Ahern,Mary,Ballyrishteen,Glin,7,F,6,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Kerry,Irish and English,,105897
+1084623,1911,Kerry,Ahern,John,Ballyrishteen,Glin,6,M,6,Son,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,105897
+1084624,1911,Kerry,Ahern,Maurice,Ballyrishteen,Glin,4,M,6,Son,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,105897
+1084625,1911,Kerry,Ahern,Bridget,Ballyrishteen,Glin,2,F,6,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,105897
+1084627,1911,Kerry,Ahern,Edward,Ballyrishteen,Glin,0,M,6,Son,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,105897
+1086350,1911,Kerry,Ahern,Eugene,Tobernamoodane,Kinard,78,M,8,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Kerry,Irish and English,,106117
+1086351,1911,Kerry,Ahern,Mary,Tobernamoodane,Kinard,56,F,8,Wife,Roman Catholic,Cannot read,,Married,40,10,5,Co Kerry,Irish and English,,106117
+1086352,1911,Kerry,Ahern,John,Tobernamoodane,Kinard,30,M,8,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Kerry,Irish and English,,106117
+1086353,1911,Kerry,Ahern,Johanna,Tobernamoodane,Kinard,24,F,8,Daughter,Roman Catholic,Read and write,,Single,,,,Co Kerry,Irish and English,,106117
+1086354,1911,Kerry,Ahern,Edward,Tobernamoodane,Kinard,21,M,8,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Kerry,Irish and English,,106117
+1095333,1911,Antrim,Ahern,Thomas,Old Park Road,Clifton,27,M,11.2,Boarder,Roman Catholic,Read and write,General Labourer,Single,,,,Limerick City,,,146483
+1169179,1911,Kerry,Ahern,Mary,Toornageehy,Rathea,25,F,1,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Kerry,,,273579
+1170469,1911,Kerry,Ahern,Jeremiah,Main Street,Lislaughtin,60,M,6,Head of Family,R Catholic,Read and write,Shopkeeper,Married,23,13,8,Co Kerry,Irish and English,,274106
+1170470,1911,Kerry,Ahern,Margaret,Main Street,Lislaughtin,45,F,6,Wife,R Catholic,Read and write,,Married,23,13,8,Co Kerry,English,,274106
+1170471,1911,Kerry,Ahern,Nora,Main Street,Lislaughtin,21,F,6,Daughter,R Catholic,Read and write,,Single,,,,Co Kerry,English,,274106
+1170472,1911,Kerry,Ahern,Mary,Main Street,Lislaughtin,18,F,6,Daughter,R Catholic,Read and write,,Single,,,,Co Kerry,English,,274106
+1170473,1911,Kerry,Ahern,Margaret,Main Street,Lislaughtin,15,F,6,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Kerry,English,,274106
+1170474,1911,Kerry,Ahern,Bridget,Main Street,Lislaughtin,13,F,6,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Kerry,English,,274106
+1170475,1911,Kerry,Ahern,Johanna,Main Street,Lislaughtin,11,F,6,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Kerry,English,,274106
+1170476,1911,Kerry,Ahern,Ellen,Main Street,Lislaughtin,8,F,6,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Kerry,English,,274106
+1170478,1911,Kerry,Ahern,Anne,Main Street,Lislaughtin,6,F,6,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Kerry,English,,274106
+1170479,1911,Kerry,Ahern,Eliza,Main Street,Lislaughtin,4,F,6,Daughter,R Catholic,Cannot read or write,,Single,,,,Co Kerry,English,,274106
+1171320,1911,Kerry,Ahern,Maurice,Lyre,Lisselton,23,M,2,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Kerry,,,274266
+1171647,1911,Kerry,Aherne,Margaret,Pollagh,Shronowen,22,F,2,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Kerry,,,274319
+1171963,1911,Kerry,Ahern,John,Cloonmackon,Cloontubbrid,71,M,17,Head of Family,Roman Catholic,Cannot read,Tailor,Married,,,,Co Kerry,,,274370
+1171964,1911,Kerry,Ahern,Julia,Cloonmackon,Cloontubbrid,59,F,17,Wife,Roman Catholic,Read and write,,Married,30,9,8,Co Kerry,,,274370
+1171965,1911,Kerry,Ahern,Patrick,Cloonmackon,Cloontubbrid,29,M,17,Son,Roman Catholic,Read and write,Farm Labourer,Single,,,,Co Kerry,,,274370
+1171967,1911,Kerry,Ahern,Bridget,Cloonmackon,Cloontubbrid,16,F,17,Daughter,Roman Catholic,Read and write,,Single,,,,Co Kerry,,,274370
+1171968,1911,Kerry,Ahern,John,Cloonmackon,Cloontubbrid,14,M,17,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,274370
+1171984,1911,Kerry,Ahern,Julia,"Cloontubbrid, North",Cloontubbrid,16,F,2,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Kerry,,,274374
+1173501,1911,Kerry,Ahern,Michael,Pilgrim Hill,Kilmeany,10,M,17,Grand Son,Catholic,Read and write,,Single,,,,Kerry,,,274627
+1173832,1911,Kerry,Ahern,Deborah,Carhooearagh,Kilmeany,59,F,13,Head of Family,Roman Catholic,Read and write,Farmer,Widow,,8,8,County Kerry,,,274682
+1173833,1911,Kerry,Ahern,Daniel,Carhooearagh,Kilmeany,34,M,13,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,County Kerry,,,274682
+1173834,1911,Kerry,Ahern,John,Carhooearagh,Kilmeany,21,M,13,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,County Kerry,,,274682
+1173974,1911,Kerry,Ahern,Nora,Carhooearagh,Kilmeany,19,F,38,Servant,Roman Catholic,Read and write,General Servant Domestic,Single,,,,Co Kerry,,,274704
+1174016,1911,Kerry,Ahern,Patrick,Kilmeany,Kilmeany,24,M,5,Servant,Roman Catholic Church,Read and write,General Servant Domestic,Single,,,,Co Kerry,,,274709
+1174017,1911,Kerry,Ahern,Deborah,Kilmeany,Kilmeany,18,F,5,Servant,Roman Catholic Church,Read and write,General Servant Domestic,Single,,,,Co Kerry,,,274709
+1174040,1911,Kerry,Ahern,Margaret,Kilmeany,Kilmeany,32,F,11,Servant,R Catholic,Read and write,Domestic Servant,Single,,,,Co Kerry,,,274715
+1174070,1911,Kerry,Aherne,Sarah,Market Street,Listowel Urban,24,F,3,Servant,Roman Catholic,Read and write,Servant,Single,,,,Co Kerry,,,275433
+1174504,1911,Kerry,Aherne,Catherine,William Street,Listowel Urban,18,F,3,Servant,Roman Catholic,Read and write,General Domestic Servant,Single,,,,Co Kerry,English only,,275517
+1174895,1911,Kerry,Ahern,Cissie,William Street,Listowel Urban,10,F,63,,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,275575
+1175649,1911,Kerry,Ahern,Michael,Moynsha,Moynsha,79,M,3,Head of Family,Roman Catholic,Read and write,Dairyman,Married,,,,Co Kerry,Irish and English,,275697
+1175650,1911,Kerry,Ahern,Ellen,Moynsha,Moynsha,68,F,3,Wife,Roman Catholic,Read and write,,Married,42,10,9,Co Kerry,Irish and English,,275697
+1175651,1911,Kerry,Ahern,Michael,Moynsha,Moynsha,23,M,3,Son,Roman Catholic,Read and write,,Single,,,,Co Kerry,,,275697
+1175652,1911,Kerry,Ahern,Eily,Moynsha,Moynsha,20,F,3,Daughter,Roman Catholic,Read and write,,Single,,,,Co Kerry,,,275697
+1175988,1911,Kerry,Ahern,Jeremiah,Castlemaine Town,Kiltallagh,50,M,6,Head of Family,Roman Catholic,Read and write,Shop Keeper,Single,,,,Co Kerry,Irish and English,,280564
+1176107,1911,Kerry,Aherne,John,"Cappaclogh, East",Kilgobban,17,M,4,Apprentice,Roman Catholic,Read and write,Tailor,Single,,,,Co Kerry,,,280586
+1176797,1911,Kerry,Ahern,Joseph,Knockglass More,Knockglass,18,M,1,Servant,Roman Catholic,Read and write,Apprentice Boot and Shoemaker,Single,,,,Co Kerry,English,,280695
+1179007,1911,Kerry,Ahern,Michael,Caherleheen,Ballyseedy,42,M,6,Head of Family Father,Roman Catholic,Read and write,Farmer and Contractor,Married,3,1,1,Kerry,,,281047
+1179008,1911,Kerry,Ahern,Julia,Caherleheen,Ballyseedy,31,F,6,Wife,Roman Catholic,Read and write,,Married,3,1,1,Kerry,,,281047
+1179010,1911,Kerry,Ahern,Patrick,Caherleheen,Ballyseedy,0,M,6,Son,Roman Catholic,Read and write,,,,,,Kerry,,,281047
+1179096,1911,Kerry,Ahern,Margaret,Camp,Ballyseedy,55,F,4,Sister in Law,Roman Catholic,Read write,,Single,,,,Co Kerry,,,281060
+1180944,1911,Kerry,Ahern,John,Shanaknock,O'Brennan,66,M,3,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Kerry,,,281331
+1180945,1911,Kerry,Ahern,Julia,Shanaknock,O'Brennan,56,F,3,Wife,Roman Catholic,Read and write,,Married,34,10,9,Co Kerry,,,281331
+1180946,1911,Kerry,Ahern,Catherine,Shanaknock,O'Brennan,33,F,3,Daughter,Roman Catholic,Read and write,,Single,,,,Co Kerry,,,281331
+1180947,1911,Kerry,Ahern,Bryan,Shanaknock,O'Brennan,22,M,3,Son,Roman Catholic,Read and write,Postman,Single,,,,Co Kerry,,,281331
+1180948,1911,Kerry,Ahern,Patrick,Shanaknock,O'Brennan,20,M,3,Son,Roman Catholic,Read and write,Postman,Single,,,,Co Kerry,,,281331
+1180949,1911,Kerry,Ahern,Michael,Shanaknock,O'Brennan,16,M,3,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,281331
+1186515,1911,Kerry,Aherne,Katherine,Nelson Street,Tralee Urban (part of),25,F,3,Clerk,Roman Catholic,Can read and write,Tobacconast Clerk,Single,,,,Cork,,,282204
+1191967,1911,Kerry,Ahern,Maurice,Mausrower,Coom,39,M,12,Head of Family,Roman Catholic,Read and write,Farmer,Married,2,,,Co Kerry,,,285555
+1191968,1911,Kerry,Ahern,Ellen,Mausrower,Coom,29,F,12,Wife,Roman Catholic,Read and write,,Married,2,2,2,Co Kerry,,,285555
+1191969,1911,Kerry,Ahern,Margret,Mausrower,Coom,5,F,12,Daughter,Roman Catholic,Cannot read or write,Scholar,Single,,,,Co Kerry,,,285555
+1191970,1911,Kerry,Ahern,Mary,Mausrower,Coom,1,F,12,Daughter,Roman Catholic,Cannot read or write,,,,,,Co Kerry,,,285555
+1191971,1911,Kerry,Ahern,Hannah,Mausrower,Coom,0,F,12,Daughter,Roman Catholic,Cannot read or write,,,,,,Co Kerry,,,285555
+1199073,1911,Kerry,Ahern,Hannah,Ballally Lane,Killarney Urban,63,F,7,Head of Family,Roman Catholic,Read and write,Housekeeper,Widow,,,,Kerry,,,286723
+1199074,1911,Kerry,Ahern,Daniel,Ballally Lane,Killarney Urban,23,M,7,Son,Roman Catholic,Read and write,Shoemaker,Single,,,,Kerry,,,286723
+1199075,1911,Kerry,Ahern,John,Ballally Lane,Killarney Urban,20,M,7,Son,Roman Catholic,Read and write,Shoemaker,Single,,,,Kerry,,,286723
+1200055,1911,Kerry,Ahern,William,High Street (West Side),Killarney Urban,34,M,34,Head of Family,Roman Catholic,Read and write,Publican,Married,,,,Kerry,Irish and English,,286925
+1200056,1911,Kerry,Ahern,Maria,High Street (West Side),Killarney Urban,32,F,34,Wife,Roman Catholic,Read and write,,Married,0,,,Kerry,,,286925
+1200060,1911,Kerry,Ahern,Hanora,High Street (West Side),Killarney Urban,73,F,36,Head of Family,Roman Catholic,Read,Shop Keeper,Widow,,,,Killarney Co Kerry,Irish and English,,286927
+1200061,1911,Kerry,Ahern,John,High Street (West Side),Killarney Urban,32,M,36,Son,Roman Catholic,Read and write,Lineman,Single,,,,Killarney Co Kerry,,,286927
+1202117,1911,Kerry,Ahern,Ellen,Main Street,Killarney Urban,22,F,14,Shop Assistant,Roman Catholic,Read and write,Shop Assistant Spirits Grocery and Hardware,Single,,,,Cork,,,288043
+1203586,1911,Kerry,Ahern,Timothy,Ballintleave Commons,Caragh,40,M,3,Head of Family,Roman Catolic,Read and write,Farmer,Married,,,,Co Kerry,Irish and English,,288342
+1203587,1911,Kerry,Ahern,Ellen,Ballintleave Commons,Caragh,51,F,3,Wife,Roman Catolic,Read and write,,Married,17,5,2,Co Kerry,Irish and English,,288342
+1203588,1911,Kerry,Ahern,Michael,Ballintleave Commons,Caragh,14,M,3,Son,Roman Catolic,Read and write,Farmer's Son,Single,,,,Co Kerry,Irish and English,,288342
+1203589,1911,Kerry,Ahern,Mary Bridget,Ballintleave Commons,Caragh,5,F,3,Daughter,Roman Catolic,Cannot read or write,Farmer's Daughter,Single,,,,Co Kerry,Irish,,288342
+1203607,1911,Kerry,Ahern,Timothy C,Ballintleave Commons,Caragh,69,M,6,Head of Family,Roman Catholic,Cannot write,Farmer,Married,,,,Co Kerry,Irish and English,,288345
+1203608,1911,Kerry,Ahern,Julia,Ballintleave Commons,Caragh,66,F,6,Wife,Roman Catholic,Cannot write,,Married,38,9,6,Co Kerry,Irish and English,,288345
+1203609,1911,Kerry,Ahern,James,Ballintleave Commons,Caragh,30,M,6,Son,Roman Catholic,Read and write,,Married,1,,,Co Kerry,Irish and English,,288345
+1203610,1911,Kerry,Ahern,Ellen,Ballintleave Commons,Caragh,24,F,6,Daughter in Law,Roman Catholic,Read and write,,Married,1,,,Co Kerry,Irish and English,,288345
+1203611,1911,Kerry,Ahern,Timothy,Ballintleave Commons,Caragh,22,M,6,Son,Roman Catholic,Read and write,,Single,,,,Co Kerry,Irish and English,,288345
+1203612,1911,Kerry,Ahern,John,Ballintleave Commons,Caragh,21,M,6,Son,Roman Catholic,Read and write,,Single,,,,Co Kerry,Irish and English,,288345
+1203613,1911,Kerry,Ahern,Jerry,Ballintleave Commons,Caragh,18,M,6,Son,Roman Catholic,Read and write,Smith Journeyman,Single,,,,Co Kerry,Irish and English,,288345
+1204299,1911,Kerry,Aherne,Julia,Knockaunglass,Caragh,4,F,1,Grand Daughter,Roman Catholic,Cannot read,,Single,,,,County Kerry,Irish and English,,288464
+1204713,1911,Kerry,Aherne,Mary,Tooreennasliggaun,Caragh,23,F,15,Servant,Roman Catholic,Read and write,Housemaid Domestic Servant,Single,,,,Co Kerry,,,288528
+1204721,1911,Kerry,Ahern,Patrick,Tooreennasliggaun,Caragh,60,M,17,Head of Family,Catholic,Read and write,Farmer,Married,24,6,6,Ireland,Irish and English,,288530
+1204722,1911,Kerry,Ahern,Bridget,Tooreennasliggaun,Caragh,58,F,17,Wife,Catholic,Cannot read,,Married,24,6,6,County Kerry,Irish and English,,288530
+1204723,1911,Kerry,Ahern,Daniel,Tooreennasliggaun,Caragh,20,M,17,Son,Catholic,Read and write,Labourer,Single,,,,,Irish and English,,288530
+1204724,1911,Kerry,Ahern,James,Tooreennasliggaun,Caragh,18,M,17,Son,Catholic,Read and write,Labourer,Single,,,,,Irish and English,,288530
+1204725,1911,Kerry,Ahern,Patrick,Tooreennasliggaun,Caragh,16,M,17,Son,Catholic,Read and write,Labourer,Single,,,,,Irish and English,,288530
+1204726,1911,Kerry,Ahern,John,Tooreennasliggaun,Caragh,14,M,17,Son,Catholic,Read and write,Scholar,Single,,,,,Irish and English,,288530
+1362474,1911,Kerry,Ahern,Mary,"Aghanagran, Lower",Carrig,14,F,3,Servant,R Catholic,Read and write,Domestic Servant,Single,,,,Kerry,,,273793
+1363067,1911,Kerry,Ahern,Timothy,Coolard,Gunsborough,50,M,7,Head of Family,Roman Catholic,Read and write,Farmer,Widower,,,,Co Kerry,,,273909
+1363068,1911,Kerry,Ahern,Jerry,Coolard,Gunsborough,20,M,7,Son,Roman Catholic,Read and write,Shop Assistant,Single,,,,Co Kerry,,,273909
+1363070,1911,Kerry,Ahern,Denis,Coolard,Gunsborough,18,M,7,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Kerry,,,273909
+1363071,1911,Kerry,Ahern,Michael,Coolard,Gunsborough,14,M,7,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,273909
+1363072,1911,Kerry,Ahern,Mary,Coolard,Gunsborough,16,F,7,Daughter,Roman Catholic,Read and write,,Single,,,,Co Kerry,,,273909
+1363073,1911,Kerry,Ahern,Margaret,Coolard,Gunsborough,12,F,7,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,Irish and English,,273909
+1363074,1911,Kerry,Ahern,Annie,Coolard,Gunsborough,6,F,7,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,273909
+1363668,1911,Kerry,Ahern,John,"Ballyline, West",Lislaughtin,35,M,17,Head of Family,Catholic,Read and write,Farmer,Married,7,,,Kerry,,,274005
+1363671,1911,Kerry,Ahern,Annie,"Ballyline, West",Lislaughtin,37,F,17,Wife,Catholic,Read and write,,Married,7,3,3,Kerry,,,274005
+1363672,1911,Kerry,Ahern,Jerry,"Ballyline, West",Lislaughtin,6,M,17,Son,Catholic,Read and write,Scholar,Single,,,,Kerry,,,274005
+1363673,1911,Kerry,Ahern,Johanna,"Ballyline, West",Lislaughtin,4,F,17,Daughter,Catholic,Cannot read,Scholar,Single,,,,Kerry,,,274005
+1363674,1911,Kerry,Ahern,Bridget,"Ballyline, West",Lislaughtin,2,F,17,Daughter,Catholic,Cannot read,,Single,,,,Kerry,,,274005
+1363678,1911,Kerry,Ahern,Margaret,"Ballyline, West",Lislaughtin,71,F,18,Head of Family,Catholic,Read,Farmer,Widow,13,8,8,Co Kerry,Irish and English,,274006
+1363679,1911,Kerry,Ahern,James,"Ballyline, West",Lislaughtin,36,M,18,Son,Catholic,Read and write,Agricultural Labourer,Single,,,,Co Kerry,,,274006
+1363680,1911,Kerry,Ahern,Edmond,"Ballyline, West",Lislaughtin,34,M,18,Son,Catholic,Read and write,Agricultural Labourer,Single,,,,Co Kerry,,,274006
+1363707,1911,Kerry,Ahern,Denis,"Ballyline, West",Lislaughtin,25,M,22,Servant,Roman Catholic,Cannot read,Farm Servant,Single,,,,Co Kerry,,,274010
+1363745,1911,Kerry,Ahern,Mary,"Ballyline, West",Lislaughtin,2,F,30,Grand Daughter,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,274018
+1363930,1911,Kerry,Ahern,John,Gurteennacloona,Lislaughtin,40,M,4,Head of Family,R Catholic,Read and write,Farmer,Married,12,3,3,Co Kerry,English,,274050
+1363931,1911,Kerry,Ahern,Kate,Gurteennacloona,Lislaughtin,42,F,4,Wife,R Catholic,Read and write,,Married,12,3,3,Co Kerry,,,274050
+1363932,1911,Kerry,Ahern,Michael,Gurteennacloona,Lislaughtin,3,M,4,Son,R Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,274050
+1363933,1911,Kerry,Ahern,Thomas,Gurteennacloona,Lislaughtin,3,M,4,Son,R Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,274050
+1363934,1911,Kerry,Ahern,Margaret,Gurteennacloona,Lislaughtin,3,F,4,Daughter,R Catholic,Cannot read,,Single,,,,Co Kerry,,,274050
+1364468,1911,Kerry,Ahern,Daniel,Billeragh,Listowel Rural,70,M,2,Head of Family,Roman Catholic,Read and write,Farm Labourer,Married,25,,,Kerry,,,274782
+1364469,1911,Kerry,Ahern,Ellen,Billeragh,Listowel Rural,64,F,2,Wife,Roman Catholic,Read and write,,Married,25,3,3,Kerry,,,274782
+1365418,1911,Kerry,Aherne,Mary,Skehanierin (Egan),Listowel Rural,73,F,9,Sister,Roman Catholic,Cannot read,,Single,,,,Kerry,,,274938
+1365595,1911,Kerry,Ahern,Margaret,Ballygologue,Listowel Urban,23,F,6,Servant,Roman Catholic,Read and write,General Servant Domestic,Single,,,,Co Kerry,Irish and English,,274965
+1367362,1911,Kerry,Ahern,Ellen,Church Street,Listowel Urban,21,F,46,Servant,Roman Catholic,Read and write,,Single,,,,"Listowel, Co Kerry",Irish and English,,275256
+1367612,1911,Kerry,Ahern,Nora,Church Street,Listowel Urban,23,F,90,Assistant in Shop,Roman Catholic,Read and write,Grocer's Assistant,Single,,,,Co Limerick,,,275305
+1368587,1911,Kerry,Ahern,Norah,Church Street,Tarbert,72,F,1,Head of Family,Roman Catholic,Read and write,Retired Draper,Widow,,,,Co Kerry,Irish and English,,276531
+1368588,1911,Kerry,Ahern,Annie,Church Street,Tarbert,32,F,1,Daughter,Roman Catholic,Read and write,,Single,,,,Co Kerry,,,276531
+1368914,1911,Kerry,Ahern,Ellen,Dooncaha,Tarmon,75,F,44,Mother in Law,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,276598
+1369053,1911,Kerry,Ahern,Patrick,"Glancullare, South",Tarmon,60,M,6,Head of Family,Catholic Church,Read and write,Farmer,Married,,,,Co Kerry,Irish and English,,276624
+1369054,1911,Kerry,Ahern,Katie,"Glancullare, South",Tarmon,63,F,6,Wife,Catholic Church,Read and write,,Married,30,6,3,Co Kerry,English,,276624
+1369055,1911,Kerry,Ahern,Mike,"Glancullare, South",Tarmon,27,M,6,Son,Catholic Church,Read and write,Farm Labourer,Single,,,,Co Kerry,English,,276624
+1369056,1911,Kerry,Ahern,Ellie,"Glancullare, South",Tarmon,25,F,6,Daughter,Catholic Church,Read and write,,Single,,,,Co Kerry,English,,276624
+1369057,1911,Kerry,Ahern,Maggie,"Glancullare, South",Tarmon,23,F,6,Daughter,Catholic Church,Read and write,,Single,,,,Co Kerry,English,,276624
+1369058,1911,Kerry,Ahern,Timothy,"Glancullare, South",Tarmon,52,M,7,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Kerry,,,276625
+1369059,1911,Kerry,Ahern,Margaret,"Glancullare, South",Tarmon,52,F,7,Wife,Roman Catholic,Read and write,,Married,16,6,5,Limerick,,,276625
+1369060,1911,Kerry,Ahern,Mary,"Glancullare, South",Tarmon,11,F,7,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Kerry,,,276625
+1369061,1911,Kerry,Ahern,Patrick,"Glancullare, South",Tarmon,13,M,7,Son,Roman Catholic,Read and write,Scholar,Single,,,,Kerry,Irish and English,,276625
+1369063,1911,Kerry,Ahern,John,"Glancullare, South",Tarmon,8,M,7,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Kerry,,,276625
+1369064,1911,Kerry,Ahern,Daniel,"Glancullare, South",Tarmon,5,M,7,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Kerry,,,276625
+1369065,1911,Kerry,Ahern,Timothy,"Glancullare, South",Tarmon,1,M,7,Son,Roman Catholic,Cannot read,,Single,,,,Kerry,,,276625
+1369182,1911,Kerry,Ahern,Margaret,Pulleen,Tarmon,44,F,7,Head of Family,R Catholic,Read and write,Farmer Wife,Widow,11,5,5,Co Kerry,Irish English,,276645
+1369183,1911,Kerry,Ahern,Madge,Pulleen,Tarmon,11,F,7,Daughter,R Catholic,Read and write,,Single,,,,Co Kerry,English,,276645
+1369185,1911,Kerry,Ahern,Bridget,Pulleen,Tarmon,9,F,7,Daughter,R Catholic,Read and write,,Single,,,,Co Kerry,English,,276645
+1369186,1911,Kerry,Ahern,Nellie,Pulleen,Tarmon,7,F,7,Daughter,R Catholic,Read only,,Single,,,,Co Kerry,English,,276645
+1369187,1911,Kerry,Ahern,John,Pulleen,Tarmon,60,M,7,Boarder,R Catholic,Read and write,,Single,,,,Co Kerry,English,,276645
+1371984,1911,Kerry,Ahern,Denis,"Kilnabrack, Upper",Glanbehy,67,M,18,Father in Law,Roman Catholic,Cannot read,Farmer Retired,Married,42,1,1,Co Kerry,Irish and English,,104889
+1371985,1911,Kerry,Ahern,Bridget,"Kilnabrack, Upper",Glanbehy,66,F,18,Mother in Law,Roman Catholic,Cannot read,Wife of Above,Married,42,1,1,Co Kerry,Irish and English,,104889
+1377826,1911,Kerry,Ahern,John,Knockaunbrack,Trienearagh,75,M,2,Head of Family,R Catholic,Read and write,Farmer,Married,,,,Co Kerry,Irish and English,,275768
+1377827,1911,Kerry,Ahern,Mary,Knockaunbrack,Trienearagh,69,F,2,Wife,Roman Catholic,Read and write,,Married,30,10,8,Co Kerry,Irish and English,,275768
+1377828,1911,Kerry,Ahern,John,Knockaunbrack,Trienearagh,30,M,2,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Kerry,English,,275768
+1377829,1911,Kerry,Ahern,Patrick,Knockaunbrack,Trienearagh,28,M,2,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Kerry,English,,275768
+1377830,1911,Kerry,Ahern,Daniel,Knockaunbrack,Trienearagh,26,M,2,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Kerry,English,,275768
+1377831,1911,Kerry,Ahern,Andrew,Knockaunbrack,Trienearagh,2,M,2,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Kerry,English,,275768
+1377832,1911,Kerry,Ahern,Lizzie,Knockaunbrack,Trienearagh,20,F,2,Daughter,Roman Catholic,Read and write,,Single,,,,Co Kerry,English,,275768
+1377833,1911,Kerry,Ahern,Ellie,Knockaunbrack,Trienearagh,11,F,2,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,English,,275768
+1379016,1911,Kerry,Ahern,Bridget,"Glannalappa, East",Leitrim,20,F,7,Servant,R Catholic,Read and write,Domestic Servant,Single,,,,Co Limerick,,,275956
+1379283,1911,Kerry,Ahern,John,"Leitrim, Middle",Leitrim,55,M,6,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Kerry,,,275997
+1379284,1911,Kerry,Ahern,Catherine,"Leitrim, Middle",Leitrim,53,F,6,Wife,Roman Catholic,Read and write,,Married,3,2,2,Co Kerry,,,275997
+1379285,1911,Kerry,Ahern,Patrick,"Leitrim, Middle",Leitrim,19,M,6,Son,Roman Catholic,Read and write,Farmer,Single,,,,Co Kerry,,,275997
+1379286,1911,Kerry,Ahern,John,"Leitrim, Middle",Leitrim,13,M,6,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,275997
+1379288,1911,Kerry,Ahern,Patrick,"Leitrim, Middle",Leitrim,46,M,7,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Kerry,,,275998
+1379289,1911,Kerry,Ahern,Mary,"Leitrim, Middle",Leitrim,51,F,7,Wife,Roman Catholic,Read and write,,Married,24,12,9,Co Kerry,,,275998
+1379290,1911,Kerry,Ahern,Katie,"Leitrim, Middle",Leitrim,18,F,7,Daughter,Roman Catholic,Read and write,Farmers Daughter,Single,,,,Co Kerry,,,275998
+1379292,1911,Kerry,Ahern,Patrick,"Leitrim, Middle",Leitrim,17,M,7,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Kerry,,,275998
+1379293,1911,Kerry,Ahern,Margaret,"Leitrim, Middle",Leitrim,14,F,7,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,275998
+1379294,1911,Kerry,Ahern,John,"Leitrim, Middle",Leitrim,12,M,7,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,275998
+1379295,1911,Kerry,Ahern,Annie,"Leitrim, Middle",Leitrim,9,F,7,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,275998
+1379296,1911,Kerry,Ahern,Johanno,"Leitrim, Middle",Leitrim,23,F,7,Daughter,Roman Catholic,Read and write,Farmers Daughter,Married,0,,,Co Kerry,,,275998
+1379341,1911,Kerry,Ahern,Michael,"Leitrim, Middle",Leitrim,66,M,16,Head of Family,Roman Catholic,Read and write,Farmer,Widower,,11,11,Co Kerry,,,276007
+1379342,1911,Kerry,Ahern,Johanna,"Leitrim, Middle",Leitrim,29,F,16,Daughter,Roman Catholic,Read and write,Farmers Daughter,Single,,,,Co Kerry,,,276007
+1379343,1911,Kerry,Ahern,Mary,"Leitrim, Middle",Leitrim,24,F,16,Daughter,Roman Catholic,Read and write,Farmers Daughter,Single,,,,Co Kerry,,,276007
+1379344,1911,Kerry,Ahern,Patrick,"Leitrim, Middle",Leitrim,22,M,16,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Kerry,,,276007
+1379345,1911,Kerry,Ahern,Joseph,"Leitrim, Middle",Leitrim,19,M,16,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Kerry,,,276007
+1379347,1911,Kerry,Ahern,Richard,"Leitrim, Middle",Leitrim,15,M,16,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,276007
+1379453,1911,Kerry,Ahern,Mary,Moher,Leitrim,35,F,3,Niece,R Catholic,Read and write,Farmers Daughter,Single,,,,Co Limerick,,,276029
+1379536,1911,Kerry,Ahern,Michael,Beennanaspuck,Newtownsandes,39,M,9,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,County Kerry,,,276042
+1379537,1911,Kerry,Ahern,Annie,Beennanaspuck,Newtownsandes,38,F,9,Wife,Roman Catholic,Read and write,,Married,18,7,7,County Kerry,,,276042
+1379538,1911,Kerry,Ahern,Madge,Beennanaspuck,Newtownsandes,16,F,9,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,County Kerry,,,276042
+1379539,1911,Kerry,Ahern,Maurice,Beennanaspuck,Newtownsandes,14,M,9,Son,Roman Catholic,Read and write,Scholar,,,,,County Kerry,,,276042
+1379540,1911,Kerry,Ahern,John,Beennanaspuck,Newtownsandes,13,M,9,Son,Roman Catholic,Read and write,Scholar,,,,,County Kerry,,,276042
+1379541,1911,Kerry,Ahern,Mary,Beennanaspuck,Newtownsandes,12,F,9,Daughter,Roman Catholic,Read and write,Scholar,,,,,County Kerry,,,276042
+1379542,1911,Kerry,Ahern,Nora,Beennanaspuck,Newtownsandes,11,F,9,Daughter,Roman Catholic,Read and write,Scholar,,,,,County Kerry,,,276042
+1379543,1911,Kerry,Ahern,Annie,Beennanaspuck,Newtownsandes,9,F,9,Daughter,Roman Catholic,Read and write,Scholar,,,,,County Kerry,,,276042
+1379544,1911,Kerry,Ahern,Hannah,Beennanaspuck,Newtownsandes,7,F,9,Daughter,Roman Catholic,Read and write,Scholar,,,,,County Kerry,,,276042
+1379718,1911,Kerry,Ahern,James,Gortdromagownagh,Newtownsandes,44,M,25,Head of Family,Roman Catholic,Read and write,Agl Labourer,Married,,,,Kerry Co,English,,276066
+1379719,1911,Kerry,Ahern,Ellie,Gortdromagownagh,Newtownsandes,31,F,25,Wife,Roman Catholic,Read and write,,Married,4,4,3,Kerry Co,English,,276066
+1379720,1911,Kerry,Ahern,Molley,Gortdromagownagh,Newtownsandes,3,F,25,Daughter,Roman Catholic,Cannot read,,Single,,,,Kerry Co,English,,276066
+1379721,1911,Kerry,Ahern,Catherine,Gortdromagownagh,Newtownsandes,2,F,25,Daughter,Roman Catholic,Cannot read,,Single,,,,Kerry Co,,,276066
+1379722,1911,Kerry,Ahern,Lizzie,Gortdromagownagh,Newtownsandes,0,F,25,Daughter,Roman Catholic,Cannot read,,Single,,,,Kerry Co,,,276066
+1379744,1911,Kerry,Ahern,Ellen,Kealid,Newtownsandes,79,F,2,Head of Family,Roman Catholic,Cannot read,,Widow,,9,9,County Kerry,,,276070
+1379745,1911,Kerry,Ahern,Thomas,Kealid,Newtownsandes,51,M,2,Son,Roman Catholic,Read and write,Farm Labourer,,,,,County Kerry,,,276070
+1379815,1911,Kerry,Ahern,Patrick,Kealid,Newtownsandes,46,M,20,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Married,,,,Co Kerry,,,276083
+1379816,1911,Kerry,Ahern,Katie,Kealid,Newtownsandes,48,F,20,Wife,Roman Catholic,Read and write,,Married,20,2,2,Co Kerry,,,276083
+1379817,1911,Kerry,Ahern,John,Kealid,Newtownsandes,17,M,20,Son,Roman Catholic,Read and write,Agl Labourer,Single,,,,Co Kerry,,,276083
+1379818,1911,Kerry,Ahern,Mary,Kealid,Newtownsandes,14,F,20,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,276083
+1380104,1911,Kerry,Ahern,James,Ahalahana,Newtownsandes,28,M,2,Relative,Roman Catholic,Read and write,Farm Servant,Married,0,,,Co Kerry,,,276131
+1380357,1911,Kerry,Aherne,Catherine,Drommurher,Newtownsandes,28,F,2,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Kerry,,,276169
+1381069,1911,Kerry,Ahern,Elizabeth,Newtownsandes Town,Newtownsandes,16,F,18,,R Catholic,Both,Shop Assistant,Single,,,,Co Kerry,English,,276278
+1381237,1911,Kerry,Ahern,Mary,Newtownsandes Town,Newtownsandes,21,F,48,Servant,Roman Catholic,Can read and write,Butter Maker Domestic Servant,Single,,,,Co Kerry,,,276308
+1381239,1911,Kerry,Ahern,Nora,Newtownsandes Town,Newtownsandes,20,F,48,Servant,Roman Catholic,Can read and write,Shop Assistant Domestic Servant,Single,,,,Co Kerry,,,276308
+1381548,1911,Kerry,Ahern,Mary,Farranawana,Tarbert,72,F,2,Head of Family,Roman Catholic,Cannot read,,Widow,,,,Co Kerry,,,276367
+1381787,1911,Kerry,Ahern,John,Ralappane,Tarbert,15,M,1,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Kerry,,,276414
+1385175,1911,Kerry,Ahern,Julia,Bawnmore,Ballynorig,75,F,11,Head of Family,R Catholic,Read and write,,Widow,40,1,1,Kerry,English,,277290
+1385176,1911,Kerry,Ahern,James,Bawnmore,Ballynorig,36,M,11,Son,R Catholic,Read and write,,Single,,,,Kerry,,,277290
+1385204,1911,Kerry,Ahern,Eugene,Bawnmore,Ballynorig,65,M,15,Head of Family,Roman Catholic,Read,Agricultural Labourer,Married,,,,Co Kerry,Irish and English,,277294
+1385205,1911,Kerry,Ahern,Margarett,Bawnmore,Ballynorig,66,F,15,Wife,Roman Catholic,Cannot read,,Married,40,8,6,Co Kerry,Irish and English,,277294
+1385206,1911,Kerry,Ahern,Michael,Bawnmore,Ballynorig,32,M,15,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Kerry,English,,277294
+1385207,1911,Kerry,Ahern,Hannah,Bawnmore,Ballynorig,25,F,15,Daughter,Roman Catholic,Read and write,General Servant Domestic,Single,,,,Co Kerry,English,,277294
+1385208,1911,Kerry,Ahern,Lizzie,Bawnmore,Ballynorig,20,F,15,Daughter,Roman Catholic,Read and write,General Servant Domestic,Single,,,,Co Kerry,Irish and English,,277294
+1390595,1911,Kerry,Ahern,Hannah,Brosna Town,Brosna,45,F,2,Shop Assistant,Roman Catholic,Read and write,Shop Assistant,Single,,,,Co Cork,Irish and English,,278128
+1390687,1911,Kerry,Ahern,Michael,Brosna Town,Brosna,60,M,22,Head of Family,Roman Catholic,Read and write,Physician and Surgeon General Practitionist L R C P I S E,Widower,,,,County Limerick,,,278145
+1390689,1911,Kerry,Ahern,Hanoria Mary,Brosna Town,Brosna,22,F,22,Daughter,Roman Catholic,Read and write,,Single,,,,County Kerry,,,278145
+1392947,1911,Kerry,Ahern,Ellie,"Knocknagashel, West",Knocknagashel,26,F,25,Visitor,Roman Catholic,Read and write,Farmers Daughter,Single,,,,Co Kerry,,,278503
+1393665,1911,Kerry,Ahern,Julia,Knocknagashel Town,Knocknagashel,20,F,22,Visitor,Roman Catholic,Can read and write,Domestic Servant,Single,,,,Co Kerry,English,,278620
+1393694,1911,Kerry,Ahern,Julia,Knocknagashel Town,Knocknagashel,20,F,28.1,Visitor,Roman Catholic,Read and write,General Servant,Single,,,,County Kerry,,,278625
+1393696,1911,Kerry,Ahern,Ellie,Knocknagashel Town,Knocknagashel,25,F,28.1,Visitor,Roman Catholic,,General Servant,Single,,,,Co Kerry,,,278625
+1398222,1911,Kerry,Ahern,John,Scart,Ballyegan,46,M,2,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Kerry,,,279350
+1398223,1911,Kerry,Ahern,Nano,Scart,Ballyegan,44,F,2,Wife,Roman Catholic,Read and write,,Married,12,5,3,Co Kerry,,,279350
+1398224,1911,Kerry,Ahern,Annie,Scart,Ballyegan,7,F,2,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,279350
+1398225,1911,Kerry,Ahern,John,Scart,Ballyegan,5,M,2,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,279350
+1398226,1911,Kerry,Ahern,Michael,Scart,Ballyegan,3,M,2,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Co Kerry,,,279350
+1399540,1911,Kerry,Ahern,Edward,Pound Road,Castleisland,67,M,3,Head of Family,Roman Catholic,Read and write,Shoe Maker,Widower,,,,,,,279578
+1401236,1911,Kerry,Aherne,Patrick,Knockariddera,Lackabawn,39,M,11,Head of Family,R Catholic,Read write,Farmer,Married,12,,7,Co Kerry,,,279888
+1401238,1911,Kerry,Aherne,Julia,Knockariddera,Lackabawn,39,F,11,Wife,R Catholic,Read write,,Married,12,7,7,Co Kerry,,,279888
+1401239,1911,Kerry,Aherne,Mary,Knockariddera,Lackabawn,11,F,11,Daughter,R Catholic,Read write,Scholars,Single,,,,Co Kerry,,,279888
+1401240,1911,Kerry,Aherne,Julia,Knockariddera,Lackabawn,3,F,11,Daughter,R Catholic,Cannot read or write,,,,,,Co Kerry,,,279888
+1401241,1911,Kerry,Aherne,Ellie,Knockariddera,Lackabawn,2,F,11,Daughter,R Catholic,Cannot read or write,,Single,,,,Co Kerry,,,279888
+1401242,1911,Kerry,Aherne,Michael,Knockariddera,Lackabawn,9,M,11,Son,R Catholic,Read write,Scholars,Single,,,,Co Kerry,,,279888
+1401243,1911,Kerry,Aherne,John,Knockariddera,Lackabawn,7,M,11,Son,R Catholic,Read only,Scholars,Single,,,,Co Kerry,,,279888
+1401473,1911,Kerry,Ahern,Jeremiah,Muingvautia,Lackabawn,30,M,18,Head of Family,Roman Catholic,Read and write,Dairyman,Married,,,,Co Kerry,,,279927
+1401474,1911,Kerry,Ahern,Johanna,Muingvautia,Lackabawn,33,F,18,Wife,Roman Catholic,Read and write,,Married,5,,,Co Kerry,,,279927
+1401487,1911,Kerry,Aherne,Michael,Muingvautia,Lackabawn,67,M,21,Head of Family,Roman Catholic,Read and write,Farmer and Shop Keeper,Married,,,,Co Kerry,Irish and English,,279930
+1401488,1911,Kerry,Aherne,Mary,Muingvautia,Lackabawn,67,F,21,Wife,Roman Catholic,Read and write,,Married,42,8,7,Co Kerry,Irish and English,,279930
+1401489,1911,Kerry,Aherne,Julia,Muingvautia,Lackabawn,29,F,21,Daughter,Roman Catholic,Read and write,,Single,,,,Co Kerry,,,279930
+1401490,1911,Kerry,Aherne,Michael,Muingvautia,Lackabawn,27,M,21,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Kerry,,,279930
+1401491,1911,Kerry,Aherne,Thomas,Muingvautia,Lackabawn,25,M,21,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Kerry,,,279930
+1401492,1911,Kerry,Aherne,Maggie,Muingvautia,Lackabawn,7,F,21,Grand Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,279930
+1403667,1911,Kerry,Ahern,John,Farna,Boolteens,44,M,14,Head of Family,Roman Catholic,Read and write,Farmer,Widower,,5,3,Co Kerry,Irish and English,,280266
+1403668,1911,Kerry,Ahern,William,Farna,Boolteens,9,M,14,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Kerry,English,,280266
+1403669,1911,Kerry,Ahern,Mary,Farna,Boolteens,8,F,14,Daughter,Roman Catholic,Read and write,Farmers Daughter,Single,,,,Co Kerry,English,,280266
+1403670,1911,Kerry,Ahern,Jeremiah,Farna,Boolteens,6,M,14,Son,Roman Catholic,Cannot read,Farmers Son,Single,,,,Co Kerry,English,,280266
+1407879,1911,Kerry,Ahern,Ellie,Clash,Killarney Rural,30,F,4,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Kerry,Irish and English,,287538
+1408569,1911,Kerry,Ahern,Bridget,Minish,Killarney Rural,69,F,14,Head of Family,Roman Catholic,Cannot read,Farmer,Widow,,,,Co Kerry,Irish and English,,287658
+1408570,1911,Kerry,Ahern,Timothy,Minish,Killarney Rural,36,M,14,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Kerry,Irish and English,,287658
+1408572,1911,Kerry,Ahern,Michael,Minish,Killarney Rural,74,M,14,Boarder,Roman Catholic,Read and write,Farmer,Single,,,,Co Kerry,Irish and English,,287658
+1408573,1911,Kerry,Ahern,Mary,Minish,Killarney Rural,68,F,14,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Kerry,Irish and English,,287658
+1409619,1911,Kerry,Ahern,Denis,College Street,Killarney Urban,45,M,6,Visitor,R Catholic,Read and write,Cattle Dealer,Married,,,,Cork City,,,287842
+1409796,1911,Kerry,Ahern,Cornelius,Duckett's Lane (Killarney No. 2),Killarney Urban,26,M,2,Head of Family,Roman Chatolic,Read write,Shoe Maker,Single,,,,"Killarney, Co Kerry",,,287874
+1409797,1911,Kerry,Ahern,Margret,Duckett's Lane (Killarney No. 2),Killarney Urban,23,F,2,Sister,Roman Chatolic,Read write,Boot Machinest,Single,,,,"Killarney, Co Kerry",,,287874
+1411872,1911,Kerry,Ahern,Michael,Laharan,Killorglin,60,M,78,Head of Family,Roman Catholic,Cant read or write,Farmer,,,,,Kerry,Irish and English,,289532
+1411873,1911,Kerry,Ahern,Ellen,Laharan,Killorglin,50,F,78,Wife,,Cannot write,,Married,36,8,6,Lahern,Irish and English,,289532
+1411874,1911,Kerry,Ahern,Dan,Laharan,Killorglin,19,M,78,Son,,Cannot write,General Labourer,Single,,,,,English,,289532
+1411875,1911,Kerry,Ahern,Kate,Laharan,Killorglin,22,F,78,Daughter,,Cannot write,General Labourer,,,,,,English,,289532
+1411876,1911,Kerry,Ahern,Ellen,Laharan,Killorglin,16,F,78,Daughter,,Cannot write,General Labourer,,,,,,English,,289532
+1412157,1911,Kerry,Ahern,Bridget,Pembroke Street or Ballooragh,Tralee Urban (part of),13,F,19.2,,Roman Catholic,Read and write,Industrial Pupil,Single,,,,Co Kerry,,,291923
+1412158,1911,Kerry,Ahern,Ellen,Pembroke Street or Ballooragh,Tralee Urban (part of),14,F,19.2,,Roman Catholic,Read and write,Industrial Pupil,Single,,,,Co Kerry,,,291923
+1412379,1911,Kerry,Ahern,John,Pembroke Street or Ballooragh,Tralee Urban (part of),12,M,10,Boarder,Roman Catholic,Read and write,Scholar,Single,,,,Kerry,,,291931
+1412427,1911,Kerry,Ahern,Mary,Pembroke Street or Ballooragh,Tralee Urban (part of),80,F,19.1,Sister,Roman Catholic,Read and write,Religions Community,Single,,,,Co Cork,,,291936
+1414169,1911,Kerry,Ahern,William,Spa Road,Tralee Urban (part of),50,M,25,Head of Family,R Catholic,Read and write,Retired Farmer,Widower,,,,Co Kerry,,,292242
+1414170,1911,Kerry,Ahern,John,Spa Road,Tralee Urban (part of),18,M,25,Son,R Catholic,Read and write,Pork Butcher,Single,,,,Co Kerry,,,292242
+1414171,1911,Kerry,Ahern,Nora,Spa Road,Tralee Urban (part of),20,F,25,Daughter,R Catholic,Read and write,,Single,,,,Co Kerry,,,292242
+1414172,1911,Kerry,Ahern,Thomas,Spa Road,Tralee Urban (part of),56,M,25,Brother,R Catholic,Read and write,Cooper,Single,,,,Co Kerry,,,292242
+1426582,1911,Donegal,McGahern,John,Donegal Town: The Diamond (part of),Donegal,69,M,10,Head of Family,Roman Catholic,Read and write,Publican,Married,,,,Co Donegal,Irish and English,,478419
+1426583,1911,Donegal,McGahern,Susan,Donegal Town: The Diamond (part of),Donegal,66,F,10,Wife,Roman Catholic,Read and write,,Married,41,8,6,Co Donegal,,,478419
+1426584,1911,Donegal,McGahern,Susan,Donegal Town: The Diamond (part of),Donegal,33,F,10,Daughter,Roman Catholic,Read and write,,Single,,,,Co Donegal,,,478419
+1426585,1911,Donegal,McGahern,Mary,Donegal Town: The Diamond (part of),Donegal,29,F,10,Daughter,Roman Catholic,Read and write,P O Telegraphist,Single,,,,Co Donegal,,,478419
+1426586,1911,Donegal,McGahern,James,Donegal Town: The Diamond (part of),Donegal,27,M,10,Son,Roman Catholic,Read and write,Car Driver,Single,,,,Co Donegal,Irish and English,,478419
+1434052,1911,Cork,Ahern,Eugene,Prosperous Place,Cork No. 4 Urban (part of),32,M,2,Head of Family,R Catholic,Read and write,Fisherman Boat,Married,6,3,2,Cork City,English,,388550
+1434053,1911,Cork,Ahern,Hannah,Prosperous Place,Cork No. 4 Urban (part of),30,F,2,Wife,R Catholic,Read and write,,Married,6,3,2,Cork City,English,,388550
+1434054,1911,Cork,Ahern,Kitty,Prosperous Place,Cork No. 4 Urban (part of),4,F,2,Daughter,R Catholic,Cannot read,,Single,,,,Cork City,English,,388550
+1434055,1911,Cork,Ahern,Patrick,Prosperous Place,Cork No. 4 Urban (part of),0,M,2,Son,R Catholic,Cannot read,,Single,,,,Cork City,English,,388550
+1435239,1911,Cork,Ahern,Kate Jeremiah,Roches Buildings,Cork No. 4 Urban (part of),,,71,Head of Family,,,,,,,,,,,388788
+1435240,1911,Cork,Ahern,Catharine,Roches Buildings,Cork No. 4 Urban (part of),38,F,71,Wife,Roman Catholic,Read and write,,Married,12,5,4,Cork City,,,388788
+1435241,1911,Cork,Ahern,Patrick,Roches Buildings,Cork No. 4 Urban (part of),11,M,71,Son,Roman Catholic,Read and write,Scholar,Single,,,,Cork City,,,388788
+1435242,1911,Cork,Ahern,Catharine,Roches Buildings,Cork No. 4 Urban (part of),9,F,71,Daughter,Roman Catholic,Read only,Scholar,Single,,,,Cork City,,,388788
+1435243,1911,Cork,Ahern,John Joe,Roches Buildings,Cork No. 4 Urban (part of),5,M,71,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Cork City,,,388788
+1435244,1911,Cork,Ahern,Jeremiah,Roches Buildings,Cork No. 4 Urban (part of),2,M,71,Son,Roman Catholic,Cannot read,,Single,,,,Cork City,,,388788
+1435939,1911,Cork,Ahern,Denis,St. Mary's Terrace,Cork No. 4 Urban (part of),44,M,1,Head of Family,Roman Catholic,Read and write,Cattle Dealer,Married,18,8,7,Co Cork,English,,388922
+1435940,1911,Cork,Ahern,Katie,St. Mary's Terrace,Cork No. 4 Urban (part of),37,F,1,Wife,Roman Catholic,Read and write,,Married,18,8,7,Co Cork,English,,388922
+1435941,1911,Cork,Ahern,Josephine,St. Mary's Terrace,Cork No. 4 Urban (part of),14,F,1,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,Irish and English,,388922
+1435942,1911,Cork,Ahern,Maria,St. Mary's Terrace,Cork No. 4 Urban (part of),11,F,1,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,Irish and English,,388922
+1435943,1911,Cork,Ahern,Madgie,St. Mary's Terrace,Cork No. 4 Urban (part of),8,F,1,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,Irish and English,,388922
+1435944,1911,Cork,Ahern,Mathew,St. Mary's Terrace,Cork No. 4 Urban (part of),6,M,1,Son,Roman Catholic,Read,Scholar,Single,,,,Co Cork,English,,388922
+1435945,1911,Cork,Ahern,Denis,St. Mary's Terrace,Cork No. 4 Urban (part of),4,M,1,Son,Roman Catholic,Cannot read,,Single,,,,Co Cork,English,,388922
+1435946,1911,Cork,Ahern,Kathleen,St. Mary's Terrace,Cork No. 4 Urban (part of),1,F,1,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Cork,,,388922
+1436267,1911,Cork,Ahern,James,Seminary Buildings,Cork No. 4 Urban (part of),54,M,7,Head of Family,Roman Catholic,Read and write,Builder Machinest,Married,,,,Co Waterford,Irish and English,,388998
+1436268,1911,Cork,Ahern,Annie,Seminary Buildings,Cork No. 4 Urban (part of),45,F,7,Wife,Roman Catholic,Read and write,,Married,21,,,Co Cork,,,388998
+1436973,1911,Cork,Ahern,Catherine,Spring Lane,Cork No. 4 Urban (part of),40,F,32,Head of Family,Roman Catholic,Read and write,,Widow,,,,County of Cork,English,,389139
+1436974,1911,Cork,Ahern,Hannah,Spring Lane,Cork No. 4 Urban (part of),7,F,32,Daughter,Roman Catholic,Read,,Single,,2,1,City of Cork,English,,389139
+1437349,1911,Cork,Ahern,Nora,Step Lane,Cork No. 4 Urban (part of),67,F,12.2,Head of Family,Roman Catholic,Cannot read or write,General Servant Domestic,Widow,,,,Cork City,,,389206
+1437411,1911,Cork,Ahern,Jeremiah,Straw Hall,Cork No. 4 Urban (part of),44,M,3,Head of Family,Roman Catholic,Read,Quay Labourer,Married,18,7,3,City Cork,English,,389217
+1437412,1911,Cork,Ahern,Mary,Straw Hall,Cork No. 4 Urban (part of),44,F,3,Wife,Roman Catholic,Cannot read,House Keeper,Married,18,7,3,City Cork,[illegible],,389217
+1437413,1911,Cork,Ahern,Mary,Straw Hall,Cork No. 4 Urban (part of),15,F,3,Daughter,Roman Catholic,Read and write,Flax Factory Spinner,Single,,,,City Cork,English,,389217
+1437414,1911,Cork,Ahern,Michael,Straw Hall,Cork No. 4 Urban (part of),7,M,3,Son,Roman Catholic,Cannot read,Scholar,Single,,,,City Cork,[illegible],,389217
+1437415,1911,Cork,Ahern,Bridget,Straw Hall,Cork No. 4 Urban (part of),4,F,3,Daughter,Roman Catholic,Cannot read,,Single,,,,City Cork,[illegible],,389217
+1440003,1911,Donegal,McGahern,Patrick,Carrick Upper and Lower Bar,Laghy,80,M,3,Head of Family,R Catholic,Cannot read,Farmer,Married,,,,Co Donegal,,,479941
+1440004,1911,Donegal,McGahern,Catherine,Carrick Upper and Lower Bar,Laghy,76,F,3,Wife,R Catholic,Cannot read,,Married,55,11,7,Co Donegal,,,479941
+1440005,1911,Donegal,McGahern,Mary,Carrick Upper and Lower Bar,Laghy,40,F,3,Daughter,R Catholic,Cannot read,,Single,,,,Co Donegal,,,479941
+1440148,1911,Donegal,McGahern,William,Cormullin,Laghy,72,M,14,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Donegal,,,479972
+1440149,1911,Donegal,McGahern,Margaret,Cormullin,Laghy,67,F,14,Wife,Roman Catholic,Read and write,,Married,42,7,5,Donegal,,,479972
+1440150,1911,Donegal,McGahern,Maggie,Cormullin,Laghy,34,F,14,Daughter,Roman Catholic,Read and write,,Single,,,,Donegal,,,479972
+1440151,1911,Donegal,McGahern,Willie,Cormullin,Laghy,28,M,14,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Donegal,,,479972
+1440152,1911,Donegal,McGahern,Edward,Cormullin,Laghy,22,M,14,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Donegal,,,479972
+1440153,1911,Donegal,McGahern,James,Cormullin,Laghy,60,M,15,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Donegal,,,479973
+1440154,1911,Donegal,McGahern,Marget,Cormullin,Laghy,56,F,15,Wife,Roman Catholic,Cannot read,,Married,22,2,1,Co Donegal,,,479973
+1440155,1911,Donegal,McGahern,John,Cormullin,Laghy,18,M,15,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Donegal,,,479973
+1440169,1911,Donegal,McGahern,Mary,Cormullin,Laghy,75,F,18,Head of Family,Roman Catholic,Cannot read,Farmer,Widow,,,,Co Donegal,,,479976
+1498891,1911,Donegal,Ahern,James,Stroove,Greencastle,38,M,30,Head of Family,,Read and write,Light House Keeper,Married,,,,Co Cork,,,495811
+1498892,1911,Donegal,Ahern,Sarah,Stroove,Greencastle,38,F,30,Wife,,Read and write,,Married,14,4,4,Co Down,,,495811
+1498893,1911,Donegal,Ahern,Isabel,Stroove,Greencastle,12,F,30,Daughter,,Read and write,Scholar,Single,,,,Co Down,,,495811
+1498894,1911,Donegal,Ahern,Richard,Stroove,Greencastle,10,M,30,Son,,Read and write,Scholar,Single,,,,Co Down,,,495811
+1498895,1911,Donegal,Ahern,Winifred,Stroove,Greencastle,5,F,30,Daughter,,Read,Scholar,Single,,,,Co Antrim,,,495811
+1498896,1911,Donegal,Ahern,Mary,Stroove,Greencastle,3,F,30,Daughter,,Cannot read,,Single,,,,Co Antrim,,,495811
+1511211,1911,Donegal,Ahern,Mary,Santry Hill,Letterkenny Urban,37,F,17.1,,,Read and write,Sister of Mercy,Single,,,,Dublin,English and Irish,,498673
+1534160,1911,Donegal,McGahern,Charles,Cappry,Dooish,80,M,18,Head of Family,,Cannot read,Farmer,Single,,,,Donegal,,,507797
+1534161,1911,Donegal,McGahern,Catherine,Cappry,Dooish,70,F,18,Sister,,Read only,,Single,,,,Donegal,,,507797
+1571734,1911,Cork,Ahern,John,Kilbrittain,Kilbrittain,25,M,2,Servant,R Catholic,Read and write,Domestic Servant,Single,,,,Co Cork,,,371222
+1571744,1911,Cork,Aherne,Anne,Kilbrittain,Kilbrittain,56,F,4,Head of Family,Roman Catholic,Read and write,,Widow,30,8,6,County Cork,Irish,,371224
+1571745,1911,Cork,Aherne,James,Kilbrittain,Kilbrittain,24,M,4,Son,Roman Catholic,Read and write,Farm Labourer,Single,,,,County Cork,,,371224
+1571746,1911,Cork,Aherne,Jeremiah,Kilbrittain,Kilbrittain,22,M,4,Son,Roman Catholic,Read and write,Farm Labourer,Single,,,,County Cork,,,371224
+1571747,1911,Cork,Aherne,Annie,Kilbrittain,Kilbrittain,17,F,4,Daughter,Roman Catholic,Read and write,,Single,,,,County Cork,,,371224
+1571765,1911,Cork,Ahern,Catherine,Kilbrittain,Kilbrittain,17,F,10,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,County Cork,,,371228
+1571818,1911,Cork,Ahern,Cornelius,Garranefeen,Kilbrittain,65,M,2,Head of Family,Catholic,Read and write,Farmer,Married,,,,Co Cork,Irish and English,,371239
+1571819,1911,Cork,Ahern,Annie,Garranefeen,Kilbrittain,61,F,2,Wife,Catholic,Read and write,,Married,,8,6,Co Cork,Irish and English,,371239
+1571820,1911,Cork,Ahern,James,Garranefeen,Kilbrittain,31,M,2,Son,Catholic,Read and write,Farmers Son,Single,,,,Co Cork,English,,371239
+1571821,1911,Cork,Ahern,Katie,Garranefeen,Kilbrittain,26,F,2,Daughter,Catholic,Read and write,,Single,,,,Co Cork,English,,371239
+1571822,1911,Cork,Ahern,Cornelius,Garranefeen,Kilbrittain,20,M,2,Son,Catholic,Read and write,Farmers Son,Single,,,,Co Cork,English,,371239
+1571823,1911,Cork,Ahern,Patrick,Garranefeen,Kilbrittain,60,M,3,Husband,Roman Catholic,Read and write,Farmer,Married,,5,4,County Cork,Irish and English,,371240
+1571824,1911,Cork,Ahern,Mary,Garranefeen,Kilbrittain,53,F,3,Wife,Roman Catholic,Read and write,,Married,27,5,4,Co Cork,Irish and English,,371240
+1571825,1911,Cork,Ahern,Jeremiah,Garranefeen,Kilbrittain,23,M,3,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Cork,,,371240
+1571826,1911,Cork,Ahern,James,Garranefeen,Kilbrittain,20,M,3,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Cork,,,371240
+1571827,1911,Cork,Ahern,Anne,Garranefeen,Kilbrittain,19,F,3,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,,,371240
+1571828,1911,Cork,Ahern,Patrick,Garranefeen,Kilbrittain,16,M,3,Son,Roman Catholic,Cannot read or write,,Single,,,,Co Cork,,Idiot,371240
+1571836,1911,Cork,Ahern,Mary,Garranefeen,Kilbrittain,68,F,5,Head of Family,Roman Catholic,Cannot read,Farmer,Widow,,8,7,Co Cork,Irish and English,,371242
+1571837,1911,Cork,Ahern,James,Garranefeen,Kilbrittain,41,M,5,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Cork,,,371242
+1571838,1911,Cork,Ahern,Daniel,Garranefeen,Kilbrittain,39,M,5,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Cork,,,371242
+1571839,1911,Cork,Ahern,Mary Anne,Garranefeen,Kilbrittain,38,F,5,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Single,,,,Co Cork,,,371242
+1571840,1911,Cork,Ahern,William,Garranefeen,Kilbrittain,29,M,5,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Cork,,,371242
+1571841,1911,Cork,Ahern,Patrick,Garranefeen,Kilbrittain,79,M,6,Head of Family,Roman Catholic,Read and write,Farmer,Widower,,,,Co Cork,Irish and English,,371243
+1571842,1911,Cork,Ahern,Mary,Garranefeen,Kilbrittain,29,F,6,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Single,,,,Co Cork,,,371243
+1571843,1911,Cork,Ahern,Kate,Garranefeen,Kilbrittain,26,F,6,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Single,,,,Co Cork,,,371243
+1571844,1911,Cork,Ahern,Patrick,Garranefeen,Kilbrittain,23,M,6,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Cork,,,371243
+1571845,1911,Cork,Ahern,Dan,Garranefeen,Kilbrittain,21,M,6,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Cork,,,371243
+1571846,1911,Cork,Ahern,Jeremiah,Garranefeen,Kilbrittain,19,M,6,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Cork,,,371243
+1571847,1911,Cork,Ahern,Michael,Garranefeen,Kilbrittain,68,M,7,Head of Family,Roman Catholic,Read and write,Farmer,Married,30,8,8,Co Cork,Irish and English,,371244
+1571848,1911,Cork,Ahern,Catherine,Garranefeen,Kilbrittain,55,F,7,Wife,R Catholic,Read and write,,Married,,,,Co Cork,Irish and English,,371244
+1571849,1911,Cork,Ahern,James,Garranefeen,Kilbrittain,25,M,7,Son,R Catholic,Read and write,Farmers Son,Single,,,,Co Cork,,,371244
+1571850,1911,Cork,Ahern,Catherine,Garranefeen,Kilbrittain,23,F,7,Daughter,R Catholic,Read and write,Farmers Daughter,Single,,,,Co Cork,,,371244
+1571851,1911,Cork,Ahern,Michael,Garranefeen,Kilbrittain,22,M,7,Son,R Catholic,Read and write,Farmers Son,Single,,,,Co Cork,,,371244
+1571852,1911,Cork,Ahern,Nelly,Garranefeen,Kilbrittain,16,F,7,Daughter,R Catholic,Read and write,Scholar,,,,,Co Cork,,,371244
+1571853,1911,Cork,Ahern,Nancy,Garranefeen,Kilbrittain,15,F,7,Daughter,R Catholic,Read and write,Scholar,,,,,Co Cork,,,371244
+1571854,1911,Cork,Ahern,John,Garranefeen,Kilbrittain,13,M,7,Son,R Catholic,Read and write,Scholar,,,,,Co Cork,,,371244
+1571869,1911,Cork,Ahern,John,Garranefeen,Kilbrittain,54,M,11,Head of Family,Roman Catholic,Read and write,Farmer,Married,18,3,3,County Cork,Irish and English,,371248
+1571870,1911,Cork,Ahern,Hanora,Garranefeen,Kilbrittain,50,F,11,Wife,Roman Catholic,Read and write,,Married,,,,Co Cork,English,,371248
+1571871,1911,Cork,Ahern,Katie,Garranefeen,Kilbrittain,17,F,11,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,,,371248
+1571872,1911,Cork,Ahern,Mary,Garranefeen,Kilbrittain,12,F,11,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,371248
+1571873,1911,Cork,Ahern,Jeremiah,Garranefeen,Kilbrittain,11,M,11,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,371248
+1572217,1911,Cork,Aherne,Mary,Loughbeg,Carrigaline,50,F,43,Head of Family,Roman Catholic,Read and write,,Widow,,,,Co Cork,,,384010
+1572218,1911,Cork,Aherne,James,Loughbeg,Carrigaline,27,M,43,Son,Roman Catholic,Read and write,Dockyard Labourer,Single,,,,Co Cork,,,384010
+1572219,1911,Cork,Aherne,John,Loughbeg,Carrigaline,25,M,43,Son,Roman Catholic,Read and write,General Labourer,Single,,,,Co Cork,,,384010
+1572244,1911,Cork,Ahern,John,Loughbeg,Carrigaline,48,M,49,Head of Family,Roman Catholic,Read write,Naval Pensioner,Married,5,2,2,Co Cork,,,384015
+1572245,1911,Cork,Ahern,Fanny,Loughbeg,Carrigaline,30,F,49,Wife,Rn Catholic,Read write,,Married,5,2,2,Cork,,,384015
+1572246,1911,Cork,Ahern,James,Loughbeg,Carrigaline,4,M,49,Son,Roman Catholic,Cannot read,,Single,,,,City Cork,,,384015
+1572247,1911,Cork,Ahern,Catherine Mary,Loughbeg,Carrigaline,2,F,49,Daughter,Roman Catholic,Cannot read,,Single,,,,City Cork,,,384015
+1572548,1911,Cork,Ahern,Kate,Loughbeg or Ringaskiddy Town,Carrigaline,38,F,62,Head of Family,Roman Catholic,Read and write,Grocer,Widow,,,,Co Mayo,,,384082
+1572854,1911,Cork,Ahern,Maurice,Carrigaline Middle,Carrigaline,36,M,17,Head of Family,Roman Catholic,Cannot read,Farm Labourer,Married,,,,Co Cork,,,384145
+1572855,1911,Cork,Ahern,Margaret,Carrigaline Middle,Carrigaline,35,F,17,Wife,Roman Catholic,Read only,,Married,12,6,6,Co Cork,,,384145
+1572856,1911,Cork,Ahern,John,Carrigaline Middle,Carrigaline,11,M,17,Son,Roman Catholic,Read and write,Scholar,Single,12,,,Co Cork,,,384145
+1572857,1911,Cork,Ahern,Maurice,Carrigaline Middle,Carrigaline,7,M,17,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Co Cork,,,384145
+1572858,1911,Cork,Ahern,Michael,Carrigaline Middle,Carrigaline,5,M,17,Son,Roman Catholic,Cannot read,,Single,,,,Co Cork,,,384145
+1572859,1911,Cork,Ahern,William,Carrigaline Middle,Carrigaline,3,M,17,Son,Roman Catholic,Cannot read,,Single,,,,Co Cork,,,384145
+1572860,1911,Cork,Ahern,Mary M,Carrigaline Middle,Carrigaline,8,F,17,Daughter,Roman Catholic,Cannot read,Scholar,Single,,,,Co Cork,,,384145
+1572861,1911,Cork,Ahern,Margaret,Carrigaline Middle,Carrigaline,1,F,17,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Cork,,,384145
+1573238,1911,Cork,Aherne,Edward,Raheens,Carrigaline,65,M,10,Head of Family,Roman Catholic,Read and write,Gardner,Widower,,,,Co Cork,Irish and English,,384224
+1573240,1911,Cork,Aherne,Edward,Raheens,Carrigaline,21,M,10,Son,Roman Catholic,Read and write,Builders Labourer,Single,,,,Co Cork,Irish and English,,384224
+1573241,1911,Cork,Aherne,James,Raheens,Carrigaline,18,M,10,Son,Roman Catholic,Read and write,School boy,Single,,,,Co Cork,English,,384224
+1573242,1911,Cork,Aherne,Abina,Raheens,Carrigaline,14,F,10,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,Irish and English,,384224
+1573264,1911,Cork,Aherne,James,Shanbally,Carrigaline,23,M,1,Servant,Roman Catholic,Read and write,Agr Labourer,Single,,,,Co Cork,Irish and English,,384228
+1573273,1911,Cork,Ahern,Julia,Shanbally,Carrigaline,76,F,5,Visitor,Roman Catholic,Cannot read,,Widow,,,,Co Cork,Irish and English,,384230
+1574471,1911,Cork,Ahern,Margaret,Cork Street,Monkstown,82,F,24.2,Head of Family,Roman Catholic,Read and write,,Widow,,,,Co Cork,,,384505
+1575814,1911,Cork,Ahern,Michael,Wolfe Tone Street,Cork No. 4 Urban (part of),51,M,97,Head of Family,Roman Catholic,Read and write,Cattle Dealer,Married,18,7,7,Cork City,English,,389569
+1575815,1911,Cork,Ahern,Elizabeth,Wolfe Tone Street,Cork No. 4 Urban (part of),36,F,97,Wife,Roman Catholic,Read and write,House Keeper,Married,18,7,7,Cork City,English,,389569
+1575816,1911,Cork,Ahern,Anna,Wolfe Tone Street,Cork No. 4 Urban (part of),17,F,97,Daughter,Roman Catholic,Read and write,House Keeper,Single,,,,,Irish and English,,389569
+1575817,1911,Cork,Ahern,Michael,Wolfe Tone Street,Cork No. 4 Urban (part of),15,M,97,Son,Roman Catholic,Read and write,Scholar,Single,,,,,Irish and English,,389569
+1575818,1911,Cork,Ahern,Mary,Wolfe Tone Street,Cork No. 4 Urban (part of),12,F,97,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,,Irish and English,,389569
+1575819,1911,Cork,Ahern,Frank,Wolfe Tone Street,Cork No. 4 Urban (part of),10,M,97,Son,Roman Catholic,Read and write,Scholar,Single,,,,,Irish and English,,389569
+1575820,1911,Cork,Ahern,Eileen,Wolfe Tone Street,Cork No. 4 Urban (part of),9,F,97,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,,Irish and English,,389569
+1575821,1911,Cork,Ahern,Walter,Wolfe Tone Street,Cork No. 4 Urban (part of),5,M,97,Son,Roman Catholic,Cannot read,Scholar,Single,,,,,English,,389569
+1575822,1911,Cork,Ahern,Eveleen,Wolfe Tone Street,Cork No. 4 Urban (part of),0,F,97,Daughter,Roman Catholic,Cannot read,,Single,,,,,,,389569
+1576262,1911,Cork,Ahern,Mary Ellen,Carrignaveigh,Cork No. 4 Urban (part of),14,F,1.3,,Roman Catholic,Can read and write,Pupil,Single,,,,Co Cork,Irish and English,,389623
+1577300,1911,Cork,Aherne,Jeremiah,Blarney Street,Cork No. 4 Urban (part of),38,M,3.1,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,,,Cork City,,,389788
+1577301,1911,Cork,Aherne,Ellen,Blarney Street,Cork No. 4 Urban (part of),50,F,3.1,Wife,Roman Catholic,Cannot read,,Married,8,,,Cork,,,389788
+1577302,1911,Cork,Aherne,Michael,Blarney Street,Cork No. 4 Urban (part of),15,M,3.1,Son,Roman Catholic,Read and write,General Labourer,Single,,,,Cork City,,,389788
+1577303,1911,Cork,Aherne,Catherine,Blarney Street,Cork No. 4 Urban (part of),12,F,3.1,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Cork City,,,389788
+1577760,1911,Cork,Ahern,Michael,Blarney Street,Cork No. 4 Urban (part of),38,M,352,Head of Family,Roman Catholic,Read and write,Shop Assistant,Married,17,,,Co Cork,,,389897
+1577761,1911,Cork,Ahern,Mary,Blarney Street,Cork No. 4 Urban (part of),38,F,352,Wife,Roman Catholic,Read and write,,Married,17,9,8,Co Cork,,,389897
+1577763,1911,Cork,Ahern,Michael,Blarney Street,Cork No. 4 Urban (part of),16,M,352,Son,Roman Catholic,Read and write,Shop Assistant,Single,,,,Cork City,,,389897
+1577764,1911,Cork,Ahern,James,Blarney Street,Cork No. 4 Urban (part of),13,M,352,Son,Roman Catholic,Read and write,Scholar,Single,,,,Cork City,,,389897
+1577765,1911,Cork,Ahern,Mary,Blarney Street,Cork No. 4 Urban (part of),11,F,352,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Cork City,,,389897
+1577766,1911,Cork,Ahern,John,Blarney Street,Cork No. 4 Urban (part of),9,M,352,Son,Roman Catholic,Read and write,Scholar,Single,,,,Cork City,,,389897
+1577767,1911,Cork,Ahern,Thomas,Blarney Street,Cork No. 4 Urban (part of),7,M,352,Son,Roman Catholic,Read and write,Scholar,Single,,,,Cork City,,,389897
+1577768,1911,Cork,Ahern,Francis,Blarney Street,Cork No. 4 Urban (part of),4,M,352,Son,Roman Catholic,,,Single,,,,Cork City,,,389897
+1577769,1911,Cork,Ahern,Elizabeth,Blarney Street,Cork No. 4 Urban (part of),3,F,352,Daughter,Roman Catholic,,,Single,,,,Cork City,,,389897
+1577770,1911,Cork,Ahern,Christina,Blarney Street,Cork No. 4 Urban (part of),1,F,352,Daughter,Roman Catholic,,,Single,,,,Cork City,,,389897
+1577897,1911,Cork,Ahern,Terence,Blarney Street,Cork No. 4 Urban (part of),73,M,374,Head of Family,Roman Catholic,Read and write,Retired Farmer,Married,,,,Co Cork,Irish and English,,389925
+1577898,1911,Cork,Ahern,Mary,Blarney Street,Cork No. 4 Urban (part of),71,F,374,Wife,Roman Catholic,Read and write,,Married,34,3,3,Co Cork,Irish and English,,389925
+1577899,1911,Cork,Ahern,John,Blarney Street,Cork No. 4 Urban (part of),32,M,374,Son,Roman Catholic,Read and write,Auctioneer's Labourer,Single,,,,Co Cork,,,389925
+1577900,1911,Cork,Ahern,Thomas,Blarney Street,Cork No. 4 Urban (part of),28,M,374,Son,Roman Catholic,Read and write,Boot and Shoe Trade,Single,,,,Co Cork,,,389925
+1577901,1911,Cork,Ahern,Catherine,Blarney Street,Cork No. 4 Urban (part of),30,F,374,Daughter,Roman Catholic,Read and write,Heel Birer,Single,,,,Co Cork,,,389925
+1577990,1911,Cork,Ahern,Thomas,Blarney Street,Cork No. 4 Urban (part of),56,M,390.1,Head of Family,Roman Catholic,Read and write,Wine Porter,Married,21,8,6,Co Cork,,,389939
+1577991,1911,Cork,Ahern,Hannah,Blarney Street,Cork No. 4 Urban (part of),42,F,390.1,Wife,Roman Catholic,Read and write,Assistant - Bilter Factory,Married,21,8,6,Co Cork,,,389939
+1577992,1911,Cork,Ahern,Mary Frances,Blarney Street,Cork No. 4 Urban (part of),20,F,390.1,Daughter,Roman Catholic,Read and write,Assistant Laundry Shop,Single,,,,City of Cork,,,389939
+1577993,1911,Cork,Ahern,Elizabeth,Blarney Street,Cork No. 4 Urban (part of),18,F,390.1,Daughter,Roman Catholic,Read and write,Assistant Laundry Shop,Single,,,,City of Cork,,,389939
+1577994,1911,Cork,Ahern,Julia,Blarney Street,Cork No. 4 Urban (part of),16,F,390.1,Daughter,Roman Catholic,Read and write,Assistant Laundry Shop,Single,,,,Co of Cork,,,389939
+1577995,1911,Cork,Ahern,Thomas Joseph,Blarney Street,Cork No. 4 Urban (part of),14,M,390.1,Son,Roman Catholic,Read and write,Scholars,Single,,,,City of Cork,,,389939
+1577996,1911,Cork,Ahern,David,Blarney Street,Cork No. 4 Urban (part of),9,M,390.1,Son,Roman Catholic,Read and write,Scholar,Single,,,,City of Cork,,,389939
+1577997,1911,Cork,Ahern,Hannah,Blarney Street,Cork No. 4 Urban (part of),5,F,390.1,Daughter,Roman Catholic,Cannot read,Scholar,Single,,,,City of Cork,,,389939
+1578230,1911,Cork,Ahern,James,Blarney Street,Cork No. 4 Urban (part of),75,M,107,Brother,Roman Catholic,Read and write,General Labourer,Single,,,,Cork City,,,389988
+1579288,1911,Cork,Aherne,Cornelius,Boyces Street,Cork No. 4 Urban (part of),60,M,17,Head of Family,Roman Catholic,Read and write,Carriage Painter,Widower,8,,1,Cork City,Irish and English,,390202
+1579289,1911,Cork,Aherne,Dominick,Boyces Street,Cork No. 4 Urban (part of),24,M,17,Son,Roman Catholic,Read and write,Clerk in Paper Shop Unemployed,Single,,,,Cork City,Irish and English,,390202
+1579686,1911,Cork,Ahern,John,2nd Burnt Lane,Cork No. 4 Urban (part of),24,M,8.3,Head of Family,Roman Catholic,Read and write,? Labourer,Married,,,,Cork City,,,390295
+1579687,1911,Cork,Ahern,Margarat,2nd Burnt Lane,Cork No. 4 Urban (part of),23,F,8.3,Wife,Roman Catholic,Read,,Married,3,,,Cork City,,,390295
+1580524,1911,Cork,Ahern,William,Corbett's Lane,Cork No. 4 Urban (part of),78,M,28,Head of Family,Catholic,Read and write,Cooper and Old Age Pensioner,Widower,,,,City of Cork,,,390462
+1580525,1911,Cork,Ahern,Daniel,Corbett's Lane,Cork No. 4 Urban (part of),38,M,28,Son,Catholic,Read and write,Cooper,Single,,,,Cork City,,,390462
+1580526,1911,Cork,Ahern,Mary,Corbett's Lane,Cork No. 4 Urban (part of),28,F,28,Daughter,Catholic,Cannot read,,Single,,,,Cork City,,,390462
+1580527,1911,Cork,Ahern,Norarh,Corbett's Lane,Cork No. 4 Urban (part of),21,F,28,Daughter,Catholic,Cannot read,,Single,,,,Cork City,,,390462
+1580788,1911,Cork,Ahern,Maurice,Fair Hill,Cork No. 4 Urban (part of),61,M,7,Head of Family,R Catholic,Read and write,General Labourer,Married,29,,,Co Cork,,,390522
+1580789,1911,Cork,Ahern,Margret,Fair Hill,Cork No. 4 Urban (part of),63,F,7,Wife,R Catholic,Cannot read,,Married,29,11,9,City,,,390522
+1580790,1911,Cork,Ahern,Jeremiah,Fair Hill,Cork No. 4 Urban (part of),23,M,7,Son,R Catholic,Read and write,Cotton Weaver,Single,,,,City,,,390522
+1580791,1911,Cork,Ahern,Nora,Fair Hill,Cork No. 4 Urban (part of),21,F,7,Daughter,R Catholic,Read and write,Cotton Weaver,Single,,,,,,,390522
+1582492,1911,Cork,Ahern,John,North Mall,Cork No. 4 Urban (part of),18,M,19,Boarder,Roman Catholic,Read and write,Hardware Assistant,Single,,,,Co Cork,Irish and English,,390857
+1583257,1911,Cork,Aherne,John,Rock Buildings,Cork No. 4 Urban (part of),43,M,13,Head of Family,Roman Catholic,Read Write,General Labourer,Married,26,,,Cork City,,,391007
+1583258,1911,Cork,Aherne,Norah,Rock Buildings,Cork No. 4 Urban (part of),39,F,13,Wife,Roman Catholic,Read Write,,Married,26,4,4,Cork City,,,391007
+1583259,1911,Cork,Aherne,Mary,Rock Buildings,Cork No. 4 Urban (part of),18,F,13,Daughter,Roman Catholic,Read Write,Folder in Laundry,Single,,,,Cork City,,,391007
+1583260,1911,Cork,Aherne,Hannah,Rock Buildings,Cork No. 4 Urban (part of),16,F,13,Daughter,Roman Catholic,Read Write,Nurse Domestic,Single,,,,Cork City,,,391007
+1583261,1911,Cork,Aherne,Katty,Rock Buildings,Cork No. 4 Urban (part of),12,F,13,Daughter,Roman Catholic,Read Write,Scholar,Single,,,,Cork City,,,391007
+1583262,1911,Cork,Aherne,Eugane,Rock Buildings,Cork No. 4 Urban (part of),10,M,13,Son,Roman Catholic,Read Write,Scholar,Single,,,,Cork City,,,391007
+1584358,1911,Cork,Ahern,Margaret,Sundays Well Road (part of),Cork No. 4 Urban (part of),32,F,44,Servant,Roman Catholic,Read and write,Domestic Servant General,Single,,,,Co Cork,,,391243
+1584757,1911,Cork,Aherne,Michael,Sundays Well Road (part of),Cork No. 4 Urban (part of),78,M,128,Head of Family,R Catholic,Read and write,Builder Retired,Widower,,,,Co Cork,Irish and English,,391324
+1584758,1911,Cork,Aherne,Cornelius,Sundays Well Road (part of),Cork No. 4 Urban (part of),42,M,128,Son,R Catholic,Read and write,Carpenter,Single,,,,Cork City,,,391324
+1584759,1911,Cork,Aherne,Ellen,Sundays Well Road (part of),Cork No. 4 Urban (part of),42,F,128,Daughter,R Catholic,Read and write,Dressmaker,Single,,,,Cork City,,,391324
+1584760,1911,Cork,Aherne,Mary,Sundays Well Road (part of),Cork No. 4 Urban (part of),36,F,128,Daughter,R Catholic,Read and write,,Single,,,,Cork City,,,391324
+1587148,1911,Cork,Ahern,Micheal,Harpurs Lane,Cork No. 2,30,M,14.1,Head of Family,Roman Catholic,Cannot read or write,Dock Labourer,Married,11,6,3,Cork City,,,391851
+1587149,1911,Cork,Ahern,Julia,Harpurs Lane,Cork No. 2,28,F,14.1,Wife,R C,Cannot read or write,,Married,11,6,3,Cork City,,,391851
+1587150,1911,Cork,Ahern,Mary,Harpurs Lane,Cork No. 2,5,F,14.1,Daughter,R C,Cannot read or write,,,,,,Cork City,,,391851
+1587151,1911,Cork,Ahern,Margaret,Harpurs Lane,Cork No. 2,3,F,14.1,Daughter,R C,Cannot read or write,,,,,,Cork City,,,391851
+1587152,1911,Cork,Ahern,Patrick,Harpurs Lane,Cork No. 2,0,M,14.1,Son,R C,Cannot read or write,,,,,,,,,391851
+1587173,1911,Cork,Ahern,Patrick,Harpurs Lane,Cork No. 2,40,M,15,Head of Family,R C,,Labourer Fire Wood Making,Married,16,8,3,City Cork,,,391856
+1587174,1911,Cork,Ahern,Ann,Harpurs Lane,Cork No. 2,39,F,15,Wife,R C,,,Married,16,8,3,City Cork,,,391856
+1587175,1911,Cork,Ahern,Allel,Harpurs Lane,Cork No. 2,15,F,15,Daughter,R C,Read and write,,Single,,,,City Cork,,,391856
+1587176,1911,Cork,Ahern,Mary,Harpurs Lane,Cork No. 2,5,F,15,Daughter,R C,,School,Single,,,,City Cork,,,391856
+1587177,1911,Cork,Ahern,Patrick,Harpurs Lane,Cork No. 2,4,M,15,Son,R C,,School,Single,,,,City Cork,,,391856
+1587482,1911,Cork,Ahern,Hannah,Lavitts Quay,Cork No. 2,34,F,24.1,Relation,R Catholic,Read and write,Bar Maid,Single,,,,Co Cork,Irish and English,,391926
+1587513,1911,Cork,Ahern,Lucy,Lavitts Quay,Cork No. 2,62,F,29.4,Mother in Law,Roman Catholic,Cannot Read or write,Charwoman,Widow,34,4,3,Cork City,,,391936
+1587514,1911,Cork,Ahern,Patrick,Lavitts Quay,Cork No. 2,26,M,29.4,Brother in Law,Roman Catholic,Cannot Read or write,Genl Labourer,Single,,,,Cork City,,,391936
+1587569,1911,Cork,Ahern,Mary,Paul's Street,Cork No. 2,48,F,8.9,Head of Family,Roman Catholic,Read and write,General Servant Domestic not employed,Single,,,,Co Cork,,,391954
+1588279,1911,Cork,Ahern,Timothy,Maryborough,Douglas,74,M,7,Head of Family,Roman Catholic,Cannot read,Labourer,Married,,,,Co Cork,Irish and English,,403657
+1588517,1911,Cork,Aherne,Mary Ann,Monfieldstown,Douglas,57,F,14,Wife,Roman Catholic,Read and write,,Married,36,7,3,Co Cork,,,403708
+1588518,1911,Cork,Aherne,Mary,Monfieldstown,Douglas,28,F,14,Daughter,Roman Catholic,Read and write,Woolen Winder,,,,,Co Cork,,,403708
+1588519,1911,Cork,Aherne,John,Monfieldstown,Douglas,26,M,14,Son,Roman Catholic,Read and write,Railway Labourer,,,,,Co Cork,,,403708
+1588520,1911,Cork,Aherne,Kate,Monfieldstown,Douglas,18,F,14,Daughter,Roman Catholic,Read and write,Woolen Twister,,,,,Co Cork,,,403708
+1588521,1911,Cork,Aherne,David,Monfieldstown,Douglas,66,M,14,Head of Family,Roman Catholic,Read and write,Dock Labourer,Married,36,7,3,Co Cork,Irish and English,,403708
+1588661,1911,Cork,Ahern,John,Monfieldstown,Douglas,30,M,45,Servant,R Catholic,Read and write,Servant,Single,,,,Co Cork,,,403737
+1588762,1911,Cork,Ahern,Ellen,Mounthovel,Douglas,69,F,16,Head of Family,Roman Catholic,Read only,,Widow,,,,Cork,Irish and English,,403757
+1588901,1911,Cork,Aherne,Mary,Rochestown,Douglas,27,F,19,Servant,Roman Catholic,Read and write,General Domestic Servant Cook,Single,,,,Co Cork,,,403782
+1589181,1911,Cork,Ahern,Julia,Castletreasure (Donnybrook Town),Douglas,37,F,37,Head of Family,Roman Catholic,Read and write,Woollen Weaver,Married,18,4,4,County Cork,Irish and English,,403837
+1589182,1911,Cork,Ahern,Daniel,Castletreasure (Donnybrook Town),Douglas,15,M,37,Son,Roman Catholic,Read and write,Loom Tuning,Single,,,,Co Cork,English,,403837
+1589183,1911,Cork,Ahern,Mary,Castletreasure (Donnybrook Town),Douglas,13,F,37,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,English,,403837
+1589184,1911,Cork,Ahern,Ellen,Castletreasure (Donnybrook Town),Douglas,11,F,37,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,English,,403837
+1589185,1911,Cork,Ahern,Michael Joseph,Castletreasure (Donnybrook Town),Douglas,8,M,37,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,English,,403837
+1589422,1911,Cork,Ahern,James,Douglas (Douglas Town),Douglas,69,M,44,Head of Family,Roman Catholic,Read and write,Verger,Married,37,2,1,Co Cork,English,,403896
+1589423,1911,Cork,Ahern,Ellen,Douglas (Douglas Town),Douglas,67,F,44,Wife,Roman Catholic,Read and write,,Married,37,2,1,Co Cork,Irish and English,,403896
+1589424,1911,Cork,Ahern,Lizzie,Douglas (Douglas Town),Douglas,32,F,44,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,English,,403896
+1589512,1911,Cork,Ahern,Mary,Douglas (Douglas Town),Douglas,70,F,63,Head of Family,Roman Catholic,Read and write,,Married,52,14,10,Cork,Irish and English,,403915
+1589513,1911,Cork,Ahern,Bridget,Douglas (Douglas Town),Douglas,35,F,63,Daughter,Roman Catholic,Read and write,Woollen Weaver,Single,,,,Cork,English,,403915
+1589514,1911,Cork,Ahern,Timothy,Douglas (Douglas Town),Douglas,30,M,63,Son,Roman Catholic,Read and write,Dyers Labourer,Single,,,,Cork,Irish and English,,403915
+1589549,1911,Cork,Ahern,John,Douglas (Douglas Town),Douglas,65,M,72,Head of Family,R Catholic,Read and write,General Labourer,Married,29,,9,Cork,Irish and English,,403924
+1589550,1911,Cork,Ahern,Margaret,Douglas (Douglas Town),Douglas,56,F,72,Wife,R Catholic,Read and write,,Married,29,9,9,,Irish and English,,403924
+1589551,1911,Cork,Ahern,Mary,Douglas (Douglas Town),Douglas,27,F,72,Daughter,R Catholic,Read and write,Mill Worker,Single,,,,,,,403924
+1589552,1911,Cork,Ahern,Margaret,Douglas (Douglas Town),Douglas,25,F,72,Daughter,R Catholic,Read and write,Woollen Weaver,Single,,,,,,,403924
+1589553,1911,Cork,Ahern,Aillien,Douglas (Douglas Town),Douglas,23,F,72,Daughter,R Catholic,Read and write,Mill Worker,Single,,,,,,,403924
+1589554,1911,Cork,Ahern,Agnes,Douglas (Douglas Town),Douglas,21,F,72,Daughter,R Catholic,Read and write,Woollen Weaver,Single,,,,,,,403924
+1589555,1911,Cork,Ahern,James,Douglas (Douglas Town),Douglas,18,M,72,Son,R Catholic,Read and write,Mill Worker,Single,,,,,,,403924
+1589556,1911,Cork,Ahern,Cathleen,Douglas (Douglas Town),Douglas,16,F,72,Daughter,R Catholic,Read and write,Mill Hand,Single,,,,,,,403924
+1589557,1911,Cork,Ahern,John,Douglas (Douglas Town),Douglas,15,M,72,Son,R Catholic,Read and write,Mill Hand,Single,,,,,,,403924
+1589558,1911,Cork,Ahern,William,Douglas (Douglas Town),Douglas,13,M,72,Son,R Catholic,Read and write,Scholar,,,,,,,,403924
+1589559,1911,Cork,Ahern,Emily,Douglas (Douglas Town),Douglas,10,F,72,Daughter,R Catholic,Read and write,Scholar,,,,,,,,403924
+1589582,1911,Cork,Ahern,Margaret,Douglas (Douglas Town),Douglas,59,F,77,Head of Family,Catholic,Read and write,Shop Keeper,Widow,,,,Co Cork,English,,403929
+1589583,1911,Cork,Ahern,Maryanne,Douglas (Douglas Town),Douglas,46,F,77,Step Daughter,Catholic,Read and write,,Single,,,,Co Cork,English,,403929
+1590712,1911,Cork,Aherne,Cornelius A,Pluckanes South,Firmount,51,M,5,Head of Family,Roman Catholic,Read and write,Farmer,Married,20,7,6,Cork Co,Irish and English,,404426
+1590713,1911,Cork,Aherne,Andrew J,Pluckanes South,Firmount,19,M,5,Son,R Catholic,Read and write,Farmers Son,Single,,,,Cork Co,English,,404426
+1590714,1911,Cork,Aherne,Bridget Mary,Pluckanes South,Firmount,16,F,5,Daughter,R Catholic,Read and write,,Single,,,,Co Cork,English,,404426
+1590715,1911,Cork,Aherne,Patrick Willie,Pluckanes South,Firmount,15,M,5,Son,R Catholic,Read and write,Scholar,Single,,,,Co Cork,Irish and English,,404426
+1590716,1911,Cork,Aherne,Con Agustine,Pluckanes South,Firmount,12,M,5,Son,R Catholic,Read and write,Scholar,Single,,,,Co Cork,Irish and English,,404426
+1590717,1911,Cork,Aherne,Daniel Brendan,Pluckanes South,Firmount,6,M,5,Son,R Catholic,Read and write,Scholar,Single,,,,Co Cork,Irish and English,,404426
+1590846,1911,Cork,Ahern,Patrick,Cloghphilip,Matehy,50,M,17,,Roman Catholic,Read and write,Road Labourer,Single,,,,Co Cork,,,404453
+1590847,1911,Cork,Ahern,Jane,Cloghphilip,Matehy,74,F,17,Mother,Roman Catholic,Can't read or write,,Widow,,,,Co Cork,Irish and English,,404453
+1590848,1911,Cork,Ahern,Mary,Cloghphilip,Matehy,48,F,17,Sister,Roman Catholic,Read and write,,Single,,,,Co Cork,,,404453
+1590849,1911,Cork,Ahern,Ellen,Cloghphilip,Matehy,94,F,17,Aunt,Roman Catholic,Can't read or write,,Single,,,,Co Cork,Irish and English,,404453
+1591486,1911,Cork,Ahern,William,Gilcagh,Matehy,35,M,6,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Co Cork,English,,404582
+1591487,1911,Cork,Ahern,Richard,Gilcagh,Matehy,30,M,6,Son,Roman Catholic,Read and write,,Single,,,,Co Cork,English,,404582
+1591488,1911,Cork,Ahern,Margaret,Gilcagh,Matehy,25,F,6,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,English,,404582
+1591489,1911,Cork,Ahern,Margaret,Gilcagh,Matehy,72,F,6,Mother,Roman Catholic,Read and write,,Widow,,,,Co Cork,English,,404582
+1591859,1911,Cork,Ahern,John,Vicarstown,Matehy,73,M,7,Head of Family,Roman Catholic,Read and write,Carpenter,Widower,,,,Co Cork,Irish and English,,404658
+1592030,1911,Cork,Ahern,Denis,Cottrells Row Lower,Queenstown,50,M,9,Boarder,R Catholic,Read and write,Mason,Single,,,,Co Cork,,,404919
+1592119,1911,Cork,Aherne,Frances,Cottrells Row Middle,Queenstown,28,F,3.1,Daughter,R Catholic,Read and write,No Occupation,Married,1,1,1,"Queenstown, Co Cork",,,404941
+1592120,1911,Cork,Aherne,Michael,Cottrells Row Middle,Queenstown,0,M,3.1,Grand Son,R Catholic,Read and write,,Single,,,,"Queenstown, Co Cork",,,404941
+1592488,1911,Cork,Aherne,Patrick,Queen Street,Queenstown,55,M,12.1,Head of Family,Roman Catholic,Read and write,Boot and Shoemaker,Married,28,7,5,County Cork,,,405036
+1592489,1911,Cork,Aherne,Hannah,Queen Street,Queenstown,50,F,12.1,Wife,Roman Catholic,Read and write,General Labourer,Married,28,7,5,County Cork,,,405036
+1592490,1911,Cork,Aherne,Patrick,Queen Street,Queenstown,26,M,12.1,Son,Roman Catholic,Read and write,Boot and Shoemaker,Single,,,,County Cork,,,405036
+1592491,1911,Cork,Aherne,Maurice,Queen Street,Queenstown,24,M,12.1,Son,Roman Catholic,Read and write,,Single,,,,County Cork,,,405036
+1592492,1911,Cork,Aherne,Mary Frances,Queen Street,Queenstown,19,F,12.1,Daughter,Roman Catholic,Read and write,,Single,,,,County Cork,,,405036
+1592878,1911,Cork,Aherne,David,The Mall,Queenstown,41,M,3.1,Head of Family,Roman Catholic,Read and write,Ship Wright,Married,14,7,7,Co Cork,,,405130
+1592879,1911,Cork,Aherne,Katherine,The Mall,Queenstown,34,F,3.1,Wife,Roman Catholic,Read and write,,Married,14,7,7,Co Cork,,,405130
+1592880,1911,Cork,Aherne,Alice Mary,The Mall,Queenstown,12,F,3.1,Daughter,Roman Catholic,Read and write,Scholar,,,,,Co Cork,,,405130
+1592881,1911,Cork,Aherne,Katherine,The Mall,Queenstown,9,F,3.1,Daughter,Roman Catholic,Read and write,Scholar,,,,,Co Cork,,,405130
+1592882,1911,Cork,Aherne,Richard,The Mall,Queenstown,7,M,3.1,Son,Roman Catholic,Read and write,Scholar,,,,,Co Cork,,,405130
+1592883,1911,Cork,Aherne,Josephine,The Mall,Queenstown,6,F,3.1,Daughter,Roman Catholic,Scholar,Scholar,,,,,Co Cork,,,405130
+1592884,1911,Cork,Aherne,Johannah,The Mall,Queenstown,4,F,3.1,Daughter,Roman Catholic,,,,,,,Co Cork,,,405130
+1592885,1911,Cork,Aherne,Mary,The Mall,Queenstown,2,F,3.1,Daughter,Roman Catholic,,,,,,,Co Cork,,,405130
+1592886,1911,Cork,Aherne,David,The Mall,Queenstown,0,M,3.1,Son,Roman Catholic,,,,,,,Co Cork,,,405130
+1593502,1911,Cork,Ahern,Kate,Sea View Terrace,Queenstown,65,F,3.1,Head of Family,Roman Catholic,Read and write,,Widow,28,1,1,Co Cork,,,405275
+1594151,1911,Cork,Ahern,Hannah,Belvelly (part of),Queenstown,41,F,34,Head of Family,Roman Catholic,Read and write,,Married,13,6,6,Co Cork Ireland,,,405407
+1594152,1911,Cork,Ahern,James,Belvelly (part of),Queenstown,12,M,34,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork Ireland,,,405407
+1594153,1911,Cork,Ahern,Margaret,Belvelly (part of),Queenstown,9,F,34,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork Ireland,,,405407
+1594154,1911,Cork,Ahern,Patrick,Belvelly (part of),Queenstown,8,M,34,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork Ireland,,,405407
+1594155,1911,Cork,Ahern,Hannorah,Belvelly (part of),Queenstown,7,F,34,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork Ireland,,,405407
+1594156,1911,Cork,Ahern,Michael,Belvelly (part of),Queenstown,4,M,34,Son,Roman Catholic,,Scholar,Single,,,,Co Cork Ireland,,,405407
+1594157,1911,Cork,Ahern,Thomas,Belvelly (part of),Queenstown,0,M,34,Son,Roman Catholic,,,,,,,Co Cork Ireland,,,405407
+1594274,1911,Cork,Aherne,James,Foaty,Queenstown,30,M,12,Head of Family,Roman Catholic,Read and write,Domestic St Gardener,Single,,,,Co Cork,,,405431
+1594540,1911,Cork,Ahern,Mary,Ringmeen Rural,Queenstown,26,F,16,Daughter,Roman Catholic,Read and write,,Married,6,2,1,Co Cork,English,,405486
+1594544,1911,Cork,Ahern,Michael,Ringmeen Rural,Queenstown,2,M,16,Grand Son,Roman Catholic,,,Single,,,,Co Cork,English,,405486
+1594586,1911,Cork,Ahern,John,Ballywilliam (part of),Queenstown,58,M,1,Head of Family,Catholic (Roman),Read and write,Farmer,Widower,28,5,3,County Cork,English,,405494
+1594587,1911,Cork,Ahern,Simon,Ballywilliam (part of),Queenstown,21,M,1,Son,Catholic (Roman),Read and write,Farmer's Son,Single,,,,County Cork,English,,405494
+1594588,1911,Cork,Ahern,Margaret M,Ballywilliam (part of),Queenstown,23,F,1,Daughter,Catholic (Roman),Read and write,Farmer's Daughter,Single,,,,County Cork,English,,405494
+1594589,1911,Cork,Ahern,Nellie May,Ballywilliam (part of),Queenstown,17,F,1,Daughter,Catholic (Roman),Read and write,Farmer's Daughter,Single,,,,County Cork,English,,405494
+1595967,1911,Cork,Aherne,Mary,"Ballyvoloon, part of",Queenstown No. 2 Urban,28,F,7,Servant,Roman Catholic,Read and write,Cook Domestic Servant,Single,,,,"Castlemartyr, Co Cork",,,405684
+1596650,1911,Cork,Ahern,Coleman,"Ballyvoloon, part of (Park Road)",Queenstown No. 2 Urban,59,M,1,Head of Family,Roman Catholic,Read and write,Postman,Married,25,,,Co Cork,,,405827
+1596651,1911,Cork,Ahern,Kate,"Ballyvoloon, part of (Park Road)",Queenstown No. 2 Urban,52,F,1,Wife,Roman Catholic,Read and write,,Married,25,5,5,Co Cork,,,405827
+1596652,1911,Cork,Ahern,James,"Ballyvoloon, part of (Park Road)",Queenstown No. 2 Urban,22,M,1,Son,Roman Catholic,Read and write,Postman,Single,,,,Co Cork,,,405827
+1596653,1911,Cork,Ahern,Anne,"Ballyvoloon, part of (Park Road)",Queenstown No. 2 Urban,24,F,1,Daughter,Roman Catholic,Read and write,Book Keeper,Single,,,,Co Cork,,,405827
+1596654,1911,Cork,Ahern,Mary,"Ballyvoloon, part of (Park Road)",Queenstown No. 2 Urban,23,F,1,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,,,405827
+1596655,1911,Cork,Ahern,Nora,"Ballyvoloon, part of (Park Road)",Queenstown No. 2 Urban,20,F,1,Daughter,Roman Catholic,Read and write,Shop Assistant,Single,,,,Co Cork,,,405827
+1596656,1911,Cork,Ahern,Elizabeth,"Ballyvoloon, part of (Park Road)",Queenstown No. 2 Urban,19,F,1,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,,,405827
+1596879,1911,Cork,Ahern,Margaret,"Ballyvoloon, part of (Spy Hill)",Queenstown No. 2 Urban,13,F,3.2,,Roman Catholic,Read and write,Pupil,,,,,County Cork,,,405867
+1596905,1911,Cork,Ahern,Kate,"Ballyvoloon, part of (Spy Hill)",Queenstown No. 2 Urban,12,F,3.2,,Roman Catholic,Read and write,Pupil,,,,,County Cork,,,405867
+1597037,1911,Cork,Aherne,Ellen Agnes,"Ballyvoloon, part of (The Crescent)",Queenstown No. 2 Urban,11,F,6,Daughter,R C,Read and write,Scholar,Single,,,,Co Cork,Irish and English,,405890
+1597116,1911,Cork,Ahern,Catherine,"Ballyvoloon, part of (Westbourne Place)",Queenstown No. 2 Urban,40,F,1,Visitor,Roman Catholic,Read and write,,Single,,,,Co Wexford,,,405913
+1597230,1911,Cork,Aherne,Minnie,"Ballyvoloon, part of (Westbourne Place)",Queenstown No. 2 Urban,49,F,15,Servant,R Catholic,Read and write,Servant,Single,,,,Co Cork,English,,405928
+1599189,1911,Cork,Ahern,Mary,Orelia Terrace,Queenstown No. 2 Urban,49,F,9,Head of Family,Roman Catholic,Read and write,,Married,26,3,1,Queenstown,,,406354
+1599190,1911,Cork,Ahern,Harriette M,Orelia Terrace,Queenstown No. 2 Urban,22,F,9,Daughter,Roman Catholic,Read and write,,Single,,,,Queenstown,,,406354
+1599194,1911,Cork,Ahern,Thomas,Orelia Terrace,Queenstown No. 2 Urban,43,M,10.1,Head of Family,Roman Catholic,Read and write,Naval Pensioner Signalman at Admiralty Signal Station,Married,,,,County Cork,,,406355
+1599195,1911,Cork,Ahern,Margaret,Orelia Terrace,Queenstown No. 2 Urban,39,F,10.1,Wife,Roman Catholic,Read and write,,Married,16,8,6,County Cork,,,406355
+1599196,1911,Cork,Ahern,Mary Margery,Orelia Terrace,Queenstown No. 2 Urban,15,F,10.1,Daughter,Roman Catholic,Read and write,,Single,,,,County Cork,,,406355
+1599197,1911,Cork,Ahern,James Peter,Orelia Terrace,Queenstown No. 2 Urban,14,M,10.1,Son,Roman Catholic,Read and write,Scholar,Single,,,,County Cork,,,406355
+1599198,1911,Cork,Ahern,William,Orelia Terrace,Queenstown No. 2 Urban,13,M,10.1,Son,Roman Catholic,Read and write,Scholar,Single,,,,County Cork,,,406355
+1599199,1911,Cork,Ahern,Richard,Orelia Terrace,Queenstown No. 2 Urban,7,M,10.1,Son,Roman Catholic,Read and write,Scholar,Single,,,,County Cork,,,406355
+1599200,1911,Cork,Ahern,Eileen Josephine,Orelia Terrace,Queenstown No. 2 Urban,3,F,10.1,Daughter,Roman Catholic,Cannot read,,Single,,,,County Cork,,,406355
+1599201,1911,Cork,Ahern,Christopher Bernard,Orelia Terrace,Queenstown No. 2 Urban,1,M,10.1,Son,Roman Catholic,Cannot read,,Single,,,,County Cork,,,406355
+1599382,1911,Cork,Ahern,John Henry,Roches Row,Queenstown No. 2 Urban,32,M,19.1,Head of Family,Roman Catholic,Read and write,Seaman Royal Navy.,Married,4,2,1,County Cork,,,406398
+1599383,1911,Cork,Ahern,Florence Annie,Roches Row,Queenstown No. 2 Urban,26,F,19.1,Wife,Roman Catholic,Read and write,,Married,4,2,1,England,,,406398
+1599384,1911,Cork,Ahern,Ellen Mary,Roches Row,Queenstown No. 2 Urban,0,F,19.1,Daughter,Roman Catholic,,,,,,,England,,,406398
+1599578,1911,Cork,Ahern,Richard,Sandymount,Queenstown No. 2 Urban,31,M,1,Head of House,Roman Catholic,Read and write,Seaman,Single,,,,Co Cork,,,406444
+1599579,1911,Cork,Ahern,Mary,Sandymount,Queenstown No. 2 Urban,36,F,1,Sister,Roman Catholic,Read and write,Seamstress,Single,,,,Co Cork,,,406444
+1599729,1911,Cork,Ahern,James,Thomas Street,Queenstown No. 2 Urban,50,M,7,Head of Family,R Catholic,Read and write,School Attenance Officer,Married,,,,Co Cork,,,406482
+1599730,1911,Cork,Ahern,Margaret,Thomas Street,Queenstown No. 2 Urban,43,F,7,Wife,R Catholic,Read and write,,Married,21,10,7,Co Cork,,,406482
+1599731,1911,Cork,Ahern,Kathleen,Thomas Street,Queenstown No. 2 Urban,18,F,7,Daughter,R Catholic,Read and write,Shop Assistant,Single,,,,Co Cork,,,406482
+1599732,1911,Cork,Ahern,Bessie,Thomas Street,Queenstown No. 2 Urban,16,F,7,Daughter,R Catholic,Read and write,Monitress,Single,,,,Co Cork,,,406482
+1599733,1911,Cork,Ahern,Maggie,Thomas Street,Queenstown No. 2 Urban,15,F,7,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,406482
+1599734,1911,Cork,Ahern,Annie Agnes,Thomas Street,Queenstown No. 2 Urban,14,F,7,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,406482
+1599735,1911,Cork,Ahern,John O,Thomas Street,Queenstown No. 2 Urban,11,M,7,Son,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,406482
+1599736,1911,Cork,Ahern,Mary Teresa,Thomas Street,Queenstown No. 2 Urban,9,F,7,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,406482
+1599871,1911,Cork,Aherne,Maurice Patrick,Thomas Street,Queenstown No. 2 Urban,35,M,14.4,Head of Family,Roman Catholic,Read and write,Labourer,Married,3,2,2,Co Cork,English,,406511
+1599872,1911,Cork,Aherne,Norah,Thomas Street,Queenstown No. 2 Urban,25,F,14.4,Wife,Roman Catholic,Read and write,,Married,,,,Co Cork,English,,406511
+1599873,1911,Cork,Aherne,James,Thomas Street,Queenstown No. 2 Urban,2,M,14.4,Son,Roman Catholic,,,,,,,Co Cork,,,406511
+1599874,1911,Cork,Aherne,Norah,Thomas Street,Queenstown No. 2 Urban,0,F,14.4,Daughter,Roman Catholic,,,,,,,Co Cork,,,406511
+1600037,1911,Cork,Aherne,Nellie,West Beach,Queenstown No. 2 Urban,25,F,1,Servant,Roman Catholic,Read and write,Servant,Single,,,,Co Cork,Irish and English,,406544
+1600343,1911,Cork,Aherne,David,Propoge,Castlecooke,34,M,16,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Cork,,,413773
+1600344,1911,Cork,Aherne,Mary,Propoge,Castlecooke,32,F,16,Wife,Roman Catholic,Read and write,,Married,3,2,2,Co Cork,,,413773
+1600345,1911,Cork,Aherne,Patrick,Propoge,Castlecooke,1,M,16,Son,Roman Catholic,Cannot read,,Single,,,,Co Cork,,,413773
+1600346,1911,Cork,Aherne,John,Propoge,Castlecooke,0,M,16,Son,Roman Catholic,Cannot read,,Single,,,,Co Cork,,,413773
+1601233,1911,Cork,Ahern,William,Ballynamona,Glanworth West,53,M,4,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Co Cork,,,413953
+1601234,1911,Cork,Ahern,Francis,Ballynamona,Glanworth West,47,M,4,Brother,Roman Catholic,Read and write,Farmer,Single,,,,Co Cork,,,413953
+1601235,1911,Cork,Ahern,Bridget,Ballynamona,Glanworth West,43,F,4,Sister,Roman Catholic,Read and write,,Single,,,,Co Cork,,,413953
+1601594,1911,Cork,Ahern,Margaret,Barleyhill,Barleyhill,33,F,15,Head of Family,Roman Catholic,Read and write,Farmer,Widow,,,,Co Cork,,,420142
+1601595,1911,Cork,Ahern,Nora,Barleyhill,Barleyhill,8,F,15,Daughter,Roman Catholic,Read and write,Scholar,,,,,Co Cork,,,420142
+1601596,1911,Cork,Ahern,Hugh,Barleyhill,Barleyhill,6,M,15,Son,Roman Catholic,Cannot read,,,,,,Co Cork,,,420142
+1602233,1911,Cork,Ahern,David,Toorard,Barleyhill,40,M,10,Cousin,Catholic,Read and write,,Single,,,,Co Cork,English,,420271
+1605143,1911,Cork,Ahern,Hannah,Fartha,Ballyfeard,55,F,5,Head of Family,Roman Catholic,Cannot Read,Farmer,Widow,,,,Co Cork,Irish and English,,422216
+1605144,1911,Cork,Ahern,Thomas,Fartha,Ballyfeard,29,M,5,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Cork,,,422216
+1605145,1911,Cork,Ahern,Michael,Fartha,Ballyfeard,26,M,5,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Cork,,,422216
+1605146,1911,Cork,Ahern,Minnie,Fartha,Ballyfeard,24,F,5,Daughter,Roman Catholic,Read and write,Farmers Daughter,Single,,,,Co Cork,,,422216
+1605150,1911,Cork,Ahern,Michael,Fartha,Ballyfeard,63,M,7,Head of Family,Roman Catholic,Read and write,Farmer,Widower,,2,2,Co Cork,Irish and English,,422218
+1605151,1911,Cork,Ahern,Nora,Fartha,Ballyfeard,56,F,7,Sister,Roman Catholic,Read and write,House Keeper,Single,,,,Co Cork,Irish and English,,422218
+1605152,1911,Cork,Ahern,Cornelius,Fartha,Ballyfeard,11,M,7,Son,Roman Catholic,Read and write,Scholar,,,,,Co Cork,English,,422218
+1605153,1911,Cork,Ahern,Kate,Fartha,Ballyfeard,26,F,7,Niece,Roman Catholic,Read and write,Visitor,Single,,,,Co Cork,English,,422218
+1605297,1911,Cork,Ahern,Maurice,Britfieldstown,Ballyfoyle,80,M,17,Head of Family,Roman Catholic,Cannot Read or write,Old Age Pensioner,Widower,,,,Co Cork,Irish and English,,422250
+1605301,1911,Cork,Aherne,Timothy,Britfieldstown,Ballyfoyle,57,M,20,Head of Family,Roman Catholic,Read and write,National Teacher,Single,,,,Co Cork,Irish and Eng,,422253
+1605333,1911,Cork,Ahern,James,Killowen,Ballyfoyle,46,M,4,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Married,,,,Co Cork,Irish and English,,422262
+1605334,1911,Cork,Ahern,Lizzie,Killowen,Ballyfoyle,38,F,4,Wife,Roman Catholic,Read and write,,Married,5,2,2,Co Cork,,,422262
+1605335,1911,Cork,Ahern,Lizzie,Killowen,Ballyfoyle,4,F,4,Daughter,Roman Catholic,,,Single,,,,Co Cork,,,422262
+1605336,1911,Cork,Ahern,James,Killowen,Ballyfoyle,1,M,4,Son,Roman Catholic,,,Single,,,,Co Cork,,,422262
+1605337,1911,Cork,Ahern,John,Killowen,Ballyfoyle,51,M,5,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Cork,Irish and English,,422263
+1605338,1911,Cork,Ahern,Mary,Killowen,Ballyfoyle,47,F,5,Wife,Roman Catholic,Read and write,,Married,14,4,4,Co Cork,Irish and English,,422263
+1605339,1911,Cork,Ahern,Timothy,Killowen,Ballyfoyle,11,M,5,Son,Roman Catholic,Read and write,,Single,,,,Co Cork,,,422263
+1605340,1911,Cork,Ahern,Ellen,Killowen,Ballyfoyle,12,F,5,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,,,422263
+1605341,1911,Cork,Ahern,Margaret,Killowen,Ballyfoyle,9,F,5,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,,,422263
+1605342,1911,Cork,Ahern,Annie,Killowen,Ballyfoyle,7,F,5,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,,,422263
+1605353,1911,Cork,Ahern,Daniel,Killowen,Ballyfoyle,73,M,9,Head of Family,Roman Catholic,Read and write,Farmer,Married,40,,,Co Cork,Irish and English,,422267
+1605354,1911,Cork,Ahern,Catherine,Killowen,Ballyfoyle,65,F,9,Wife,Roman Catholic,Read and write,,Married,40,12,10,Co Cork,Irish and English,,422267
+1605355,1911,Cork,Ahern,Denis,Killowen,Ballyfoyle,36,M,9,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Cork,Irish and English,,422267
+1605356,1911,Cork,Ahern,Margaret,Killowen,Ballyfoyle,26,F,9,Daughter,Roman Catholic,Read and write,,Married,1,,,Co Cork,Irish and English,,422267
+1605358,1911,Cork,Ahern,Mary,Killowen,Ballyfoyle,74,F,11,Head of Family,Roman Catholic,Cannot Read,Farmer,Widow,49,8,6,Co Cork,Irish and English,,422269
+1605359,1911,Cork,Ahern,Mary,Killowen,Ballyfoyle,40,F,11,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,Irish and English,,422269
+1605360,1911,Cork,Ahern,Ellen,Killowen,Ballyfoyle,36,F,11,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,Irish and English,,422269
+1605361,1911,Cork,Ahern,Norah,Killowen,Ballyfoyle,34,F,11,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,,,422269
+1605362,1911,Cork,Ahern,Bridget,Killowen,Ballyfoyle,32,F,11,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,,,422269
+1605491,1911,Cork,Ahern,John,Reagrove,Ballyfoyle,43,M,17,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Cork,,,422292
+1605492,1911,Cork,Ahern,Mary,Reagrove,Ballyfoyle,41,F,17,Wife,Roman Catholic,Read and write,,Married,16,7,7,Co Cork,,,422292
+1605493,1911,Cork,Ahern,David,Reagrove,Ballyfoyle,15,M,17,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,422292
+1605494,1911,Cork,Ahern,Thomas,Reagrove,Ballyfoyle,14,M,17,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,422292
+1605495,1911,Cork,Ahern,Ellena,Reagrove,Ballyfoyle,12,F,17,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,422292
+1605496,1911,Cork,Ahern,Daniel,Reagrove,Ballyfoyle,10,M,17,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,422292
+1605497,1911,Cork,Ahern,John,Reagrove,Ballyfoyle,8,M,17,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,422292
+1605498,1911,Cork,Ahern,Norah,Reagrove,Ballyfoyle,6,F,17,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,422292
+1605499,1911,Cork,Ahern,Jeremiah,Reagrove,Ballyfoyle,4,M,17,Son,Roman Catholic,Cannot Read,Scholar,Single,,,,Co Cork,,,422292
+1605632,1911,Cork,Ahern,William,Annacarriga,Farranbrien,41,M,3,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Cork,Irish and English,,422320
+1605633,1911,Cork,Ahern,Mary,Annacarriga,Farranbrien,38,F,3,Wife,Roman Catholic,Read and write,,Married,14,7,5,Co Cork,Irish and English,,422320
+1605634,1911,Cork,Ahern,Kitty,Annacarriga,Farranbrien,12,F,3,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,Irish and English,,422320
+1605635,1911,Cork,Ahern,James,Annacarriga,Farranbrien,10,M,3,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,Irish and English,,422320
+1605636,1911,Cork,Ahern,Michael,Annacarriga,Farranbrien,7,M,3,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,English,,422320
+1605637,1911,Cork,Ahern,Mary Angela,Annacarriga,Farranbrien,3,F,3,Daughter,Roman Catholic,Cannot Read,,Single,,,,Co Cork,English,,422320
+1605638,1911,Cork,Ahern,Patrick,Annacarriga,Farranbrien,1,M,3,Son,Roman Catholic,Cannot Read,,Single,,,,Co Cork,,,422320
+1605664,1911,Cork,Ahern,Thomas,Ballinvarrig,Farranbrien,40,M,4,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Cork,,,422325
+1605825,1911,Cork,Ahern,Mary,Farranbrien West,Farranbrien,66,F,6,Head of Family,Roman Catholic,Cannot read,Farmer,Widow,,,,Co Cork,Irish and English,,422356
+1605826,1911,Cork,Ahern,William,Farranbrien West,Farranbrien,26,M,6,Son,Roman Catholic,Read and write,,Single,,,,Co Cork,,,422356
+1605827,1911,Cork,Ahern,Daniel,Farranbrien West,Farranbrien,24,M,6,Son,Roman Catholic,Read and write,,Single,,,,Co Cork,,,422356
+1605828,1911,Cork,Ahern,Margaret,Farranbrien West,Farranbrien,23,F,6,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,,,422356
+1605829,1911,Cork,Ahern,Ellen,Farranbrien West,Farranbrien,68,F,7,Head of Family,R Catholic,Read and write,House Keeper,Widower,33,,5,County Cork,,,422357
+1605830,1911,Cork,Ahern,John,Farranbrien West,Farranbrien,31,M,7,Son,R Catholic,Read and write,General Labourer,Single,,,,County Cork,,,422357
+1605831,1911,Cork,Ahern,Maurice,Farranbrien West,Farranbrien,28,M,7,Son,R Catholic,Cannot Read,General Labourer,Single,,,,County Cork,,,422357
+1605832,1911,Cork,Ahern,Patrick,Farranbrien West,Farranbrien,26,M,7,Son,R Catholic,Read write,General Labour,Single,,,,County Cork,,,422357
+1605833,1911,Cork,Ahern,Lizzie,Farranbrien West,Farranbrien,23,F,7,Daughter,R Catholic,Read write,Domestic Servant,Single,,,,County Cork,,,422357
+1605845,1911,Cork,Ahern,Cornelius,Farranbrien West,Farranbrien,69,M,12,Servant,Roman Catholic,Cannot Read or write,Farm Labourer,Single,,,,Co Cork,,,422362
+1605846,1911,Cork,Ahern,Patrick,Farranbrien West,Farranbrien,23,M,12,Servant,Roman Catholic,Read and write,Farm Labourer,Single,,,,Co Cork,,,422362
+1606059,1911,Cork,Aherne,Thomas Andrew,Ringabella,Farranbrien,37,M,4,Head of Family,R Catholic,Read and write,Stoker in R N,Married,,,,England,,,422404
+1606060,1911,Cork,Aherne,Catherine,Ringabella,Farranbrien,42,F,4,Wife,R Catholic,Read and write,,Married,17,7,5,Co Cork,,,422404
+1606061,1911,Cork,Aherne,Mary Agnes,Ringabella,Farranbrien,16,F,4,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,422404
+1606062,1911,Cork,Aherne,Maurice and Christopher,Ringabella,Farranbrien,14,M,4,Son,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,422404
+1606063,1911,Cork,Aherne,Helena,Ringabella,Farranbrien,11,F,4,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,422404
+1606064,1911,Cork,Aherne,Nora Bridget,Ringabella,Farranbrien,10,F,4,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,422404
+1606065,1911,Cork,Aherne,Joseph,Ringabella,Farranbrien,7,M,4,Son,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,422404
+1606177,1911,Cork,Ahern,John,Ballynacourty,Kilmonoge,35,M,6,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Married,,,,Co Cork,,,422433
+1606178,1911,Cork,Ahern,Mary,Ballynacourty,Kilmonoge,30,F,6,Wife,Roman Catholic,Read and write,,Married,10,5,5,Co Cork,,,422433
+1606179,1911,Cork,Ahern,Michael,Ballynacourty,Kilmonoge,10,M,6,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,422433
+1606180,1911,Cork,Ahern,Nellie,Ballynacourty,Kilmonoge,9,F,6,Daughter,Roman Catholic,Cannot Read or write,Going to School,Single,,,,Co Cork,,,422433
+1606181,1911,Cork,Ahern,John J,Ballynacourty,Kilmonoge,6,M,6,Son,Roman Catholic,Cannot Read and write,Going to School,Single,,,,Co Cork,,,422433
+1606182,1911,Cork,Ahern,Patrick,Ballynacourty,Kilmonoge,4,M,6,Son,Roman Catholic,Cannot Read,,Single,,,,Co Cork,,,422433
+1606183,1911,Cork,Ahern,Kate,Ballynacourty,Kilmonoge,1,F,6,Daughter,Roman Catholic,Cannot Read,,Single,,,,Co Cork,,,422433
+1606197,1911,Cork,Ahern,Catherine,Ballynacourty,Kilmonoge,15,F,11,Niece,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,422437
+1606270,1911,Cork,Aherne,Michael,Ballindeenisk,Kilmonoge,23,M,12,Servant,Catholic Religion,Can Read and write,Farm Servant and groom,Single,,,,Co Cork,,,422455
+1607505,1911,Cork,Aherne,Denis,Ballineadig,Aglish,60,M,9,Head of Family,Catholic,Read and write,Farmer,Married,32,,,Co Cork,Irish and English,,423434
+1607506,1911,Cork,Aherne,Margaret,Ballineadig,Aglish,63,F,9,Wife,Catholic,Read and write,,Married,32,8,5,Co Cork,Irish and English,,423434
+1607507,1911,Cork,Aherne,Daniel,Ballineadig,Aglish,30,M,9,Son,Catholic,Read and write,,Single,,,,Co Cork,,,423434
+1607508,1911,Cork,Aherne,Margaret,Ballineadig,Aglish,26,F,9,Daughter,Catholic,Read and write,,Single,,,,Co Cork,,,423434
+1607509,1911,Cork,Aherne,Julia,Ballineadig,Aglish,24,F,9,Daughter,Catholic,Read and write,,Single,,,,Co Cork,,,423434
+1607759,1911,Cork,Aherne,Jeremiah,Currahaly,Aglish,45,M,27,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Married,,,,Co Cork,,,423487
+1607760,1911,Cork,Aherne,Ellen,Currahaly,Aglish,39,F,27,Wife,Roman Catholic,Read and write,,Married,16,8,6,Co Cork,,,423487
+1607761,1911,Cork,Aherne,Minnie,Currahaly,Aglish,15,F,27,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,,,423487
+1607762,1911,Cork,Aherne,Maggie,Currahaly,Aglish,13,F,27,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,423487
+1607763,1911,Cork,Aherne,Helena,Currahaly,Aglish,10,F,27,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,423487
+1607764,1911,Cork,Aherne,Michael,Currahaly,Aglish,8,M,27,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,423487
+1607765,1911,Cork,Aherne,Lizzie,Currahaly,Aglish,6,F,27,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,423487
+1607766,1911,Cork,Aherne,Bridget,Currahaly,Aglish,3,F,27,Daughter,Roman Catholic,Cannot Read,,Single,,,,Co Cork,,,423487
+1608561,1911,Cork,Ahern,Daniel,Rathonoane,Cannaway,32,M,9,Head of Family,Roman Catholic,Read and write,Farm Labourer,Married,,,,Co Cork,English,,423651
+1608562,1911,Cork,Ahern,Mary,Rathonoane,Cannaway,29,F,9,Wife,Roman Catholic,Read and write,,Married,8,4,4,Co Cork,English,,423651
+1608563,1911,Cork,Ahern,Mary,Rathonoane,Cannaway,6,F,9,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,English,,423651
+1608564,1911,Cork,Ahern,Margaret,Rathonoane,Cannaway,5,F,9,Daughter,Roman Catholic,Cannot Read,,Single,,,,Co Cork,English,,423651
+1608565,1911,Cork,Ahern,Lizzie,Rathonoane,Cannaway,4,F,9,Daughter,Roman Catholic,Cannot Read,,Single,,,,Co Cork,English,,423651
+1608566,1911,Cork,Ahern,Ellen,Rathonoane,Cannaway,2,F,9,Daughter,Roman Catholic,Cannot Read,,Single,,,,Co Cork,English,,423651
+1608768,1911,Cork,Ahern,Batt,Thomas Street,Middleton Urban,48,M,11.2,Head of Family,Roman Catholic,Cannot read,Blacksmith,Married,,,,Co Cork,,,434811
+1608769,1911,Cork,Ahern,Kate,Thomas Street,Middleton Urban,46,F,11.2,Wife,Roman Catholic,Cannot read,,Married,25,11,8,Co Cork,,,434811
+1608770,1911,Cork,Ahern,Michael,Thomas Street,Middleton Urban,19,M,11.2,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Co Cork,,,434811
+1608771,1911,Cork,Ahern,William,Thomas Street,Middleton Urban,15,M,11.2,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Co Cork,,,434811
+1608772,1911,Cork,Ahern,James,Thomas Street,Middleton Urban,12,M,11.2,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Co Cork,,,434811
+1608773,1911,Cork,Ahern,John,Thomas Street,Middleton Urban,4,M,11.2,Son,Roman Catholic,Cannot read,,Single,,,,Co Cork,,,434811
+1608774,1911,Cork,Ahern,Batt,Thomas Street,Middleton Urban,0,M,11.2,Son,Roman Catholic,Cannot read,,Single,,,,Co Cork,,,434811
+1608775,1911,Cork,Ahern,Mary Kate,Thomas Street,Middleton Urban,24,F,11.2,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,,,434811
+1608776,1911,Cork,Ahern,Eileen,Thomas Street,Middleton Urban,22,F,11.2,Daughter,Roman Catholic,Read and write,Dressmaker,Single,,,,Co Cork,,,434811
+1608777,1911,Cork,Ahern,Agnes,Thomas Street,Middleton Urban,17,F,11.2,Daughter,Roman Catholic,Read and write,Dressmaker,Single,,,,Co Cork,,,434811
+1608850,1911,Cork,Ahern,Bridget,William Street,Middleton Urban,48,F,10,Head of Family,R Catholic,Read and write,Grocer,Single,,,,Co Cork,,,434824
+1608851,1911,Cork,Ahern,Patrick,William Street,Middleton Urban,54,M,10,Brother,R Catholic,Read and write,Baker,Single,,,,Co Cork,,,434824
+1608852,1911,Cork,Ahern,James,William Street,Middleton Urban,52,M,10,Brother,R Catholic,Read and write,Customs Excise Exams Officer Retired,Single,,,,Co Cork,,,434824
+1608853,1911,Cork,Ahern,William,William Street,Middleton Urban,43,M,10,Brother,R Catholic,Read and write,,Single,,,,Co Cork,,,434824
+1608917,1911,Cork,Ahern,Daniel,William Street,Middleton Urban,63,M,27,Head of Family,Catholic,Read and write,Labourer,Married,,,,Co Cork,,,434843
+1608920,1911,Cork,Ahern,Kate,William Street,Middleton Urban,60,F,27,Wife,Catholic,Read and write,,Married,36,4,4,Co Cork,,,434843
+1608957,1911,Cork,Ahern,William,William Street,Middleton Urban,42,M,36,Head of Family,Roman Catholic,Read and write,Carpenter,Married,,,,Co Cork,,,434853
+1608958,1911,Cork,Ahern,Hanora,William Street,Middleton Urban,30,F,36,Wife,Roman Catholic,Read and write,,Married,5,4,4,Co Cork,,,434853
+1608959,1911,Cork,Ahern,William,William Street,Middleton Urban,4,M,36,Son,Roman Catholic,Cannot read,Scholar,,,,,Co Cork,,,434853
+1608960,1911,Cork,Ahern,Eugene,William Street,Middleton Urban,3,M,36,Son,Roman Catholic,Cannot read,Scholar,,,,,Co Cork,,,434853
+1608961,1911,Cork,Ahern,Michael,William Street,Middleton Urban,1,M,36,Son,Roman Catholic,Cannot read,,,,,,Co Cork,,,434853
+1608962,1911,Cork,Ahern,Margaret,William Street,Middleton Urban,0,F,36,Daughter,Roman Catholic,Cannot read,,,,,,Co Cork,,,434853
+1609017,1911,Cork,Ahern,Michael,William Street,Middleton Urban,47,M,47.2,Head of Family,Roman Catholic,Read and write,Baker,Single,,,,Co Cork,,,434865
+1609018,1911,Cork,Ahern,John,William Street,Middleton Urban,50,M,48,Head of Family,Roman Catholic,Read and write,Labourer,Married,,,,Co Cork,,,434866
+1609019,1911,Cork,Ahern,Ellen,William Street,Middleton Urban,44,F,48,Wife,Roman Catholic,Read and write,,Married,10,4,4,Co Cork,,,434866
+1609020,1911,Cork,Ahern,Elizabeth,William Street,Middleton Urban,9,F,48,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,434866
+1609021,1911,Cork,Ahern,Maureen,William Street,Middleton Urban,7,F,48,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,434866
+1609022,1911,Cork,Ahern,Helen Dolores,William Street,Middleton Urban,5,F,48,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,434866
+1609023,1911,Cork,Ahern,Kathleen,William Street,Middleton Urban,0,F,48,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Cork,,,434866
+1609085,1911,Cork,Ahern,Catherine,William Street,Middleton Urban,30,F,61,Boarder,R Catholic,Read and write,,Married,11,4,4,United States America,,,434879
+1609086,1911,Cork,Ahern,Minnie,William Street,Middleton Urban,9,F,61,Boarder,R Catholic,Read and write,Scholar,Single,,,,United States America,,,434879
+1609087,1911,Cork,Ahern,William,William Street,Middleton Urban,6,M,61,Boarder,R Catholic,Read and write,Scholar,Single,,,,United States America,,,434879
+1609088,1911,Cork,Ahern,John,William Street,Middleton Urban,5,M,61,Boarder,R Catholic,Read and write,Scholar,Single,,,,United States America,,,434879
+1609089,1911,Cork,Ahern,Catherine,William Street,Middleton Urban,0,F,61,Boarder,R Catholic,Cannot read,,Single,,,,Co Cork,,,434879
+1609291,1911,Cork,Ahern,James,Killahora,Carrigtohill,20,M,6,Nephew,Catholic,Read and write,Farm Labourer,Single,,,,Co Cork,,,434922
+1609343,1911,Cork,Ahern,Thomas,Killahora,Carrigtohill,54,M,18,Head of Family,R Catholic,Read and write,Labourer,Single,,,,Co Cork,,,434932
+1609344,1911,Cork,Ahern,Hannah,Killahora,Carrigtohill,45,F,18,Sister,R Catholic,Read and write,Domestic,Single,,,,Co Cork,,,434932
+1609478,1911,Cork,Ahern,Margaret,Ballycurreen,Carrigtohill,80,F,4,Boarder,R Catholic,Cannot read or write,,Widow,,,,Co Cork,,,434958
+1609559,1911,Cork,Ahern,John,Barryscourt,Carrigtohill,65,M,5,Head of Family,Roman Catholic,Can read and write,Farm Labourer,Widower,36,6,4,Co Cork,Irish and English,,434975
+1609560,1911,Cork,Ahern,Mathew,Barryscourt,Carrigtohill,25,M,5,Son,Roman Catholic,Can read and write,Farm Labourer,Single,,,,County of Cork,,,434975
+1609561,1911,Cork,Ahern,Patrick,Barryscourt,Carrigtohill,48,M,6,Head of Family,Roman Catholic,Read and write,Farmer,Married,22,10,10,County Cork,,,434976
+1609562,1911,Cork,Ahern,Julia,Barryscourt,Carrigtohill,45,F,6,Wife,Roman Catholic,Read and write,,Married,22,10,10,Co Cork,,,434976
+1609563,1911,Cork,Ahern,John,Barryscourt,Carrigtohill,21,M,6,Farmer Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Cork,,,434976
+1609564,1911,Cork,Ahern,William,Barryscourt,Carrigtohill,25,M,6,Son,Roman Catholic,Read and write,Drapers Clark,Single,,,,Co Cork,,,434976
+1609565,1911,Cork,Ahern,Johanna,Barryscourt,Carrigtohill,17,F,6,Daughter,Roman Catholic,Read and write,Farmers Daughter,Single,,,,Co Cork,,,434976
+1609566,1911,Cork,Ahern,David,Barryscourt,Carrigtohill,15,M,6,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,434976
+1609567,1911,Cork,Ahern,James,Barryscourt,Carrigtohill,13,M,6,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,434976
+1609568,1911,Cork,Ahern,Bridget,Barryscourt,Carrigtohill,10,F,6,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,434976
+1609569,1911,Cork,Ahern,Patrick,Barryscourt,Carrigtohill,7,M,6,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,434976
+1609570,1911,Cork,Ahern,Honora,Barryscourt,Carrigtohill,5,F,6,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Cork,,,434976
+1609571,1911,Cork,Ahern,Daniel,Barryscourt,Carrigtohill,3,M,6,Son,Roman Catholic,Cannot read,,Single,,,,Co Cork,,,434976
+1609572,1911,Cork,Ahern,Julia,Barryscourt,Carrigtohill,2,F,6,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Cork,,,434976
+1610202,1911,Cork,Aherne,Thomas,Curraghgorm,Marshalstown,61,M,16,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Married,,,,Co Cork,Irish and English,,438279
+1610203,1911,Cork,Aherne,Margaret,Curraghgorm,Marshalstown,72,F,16,Wife,Roman Catholic,Cannot read,,Married,38,4,3,Co Cork,Irish and English,,438279
+1610204,1911,Cork,Aherne,Hannah,Curraghgorm,Marshalstown,31,F,16,Daughter,Roman Catholic,Read and write,,Single,,,,Co Cork,,,438279
+1610205,1911,Cork,Aherne,Thomas,Curraghgorm,Marshalstown,29,M,16,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Cork,,,438279
+1610260,1911,Cork,Ahern,William,Curraghgorm,Marshalstown,16,M,27,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Cork,,,438290
+1611959,1911,Cork,Ahern,Timothy,Flemingstown,Kilphelan,60,M,25,Head of Family,Catholic,Read and write,Farmer,Married,,,,Co Cork,,,438638
+1611960,1911,Cork,Ahern,Kate,Flemingstown,Kilphelan,50,F,25,Wife,Catholic,Read and write,,Married,27,5,5,Co Cork,,,438638
+1611961,1911,Cork,Ahern,Thomas,Flemingstown,Kilphelan,22,M,25,Son,Catholic,Read and write,,Single,,,,Co Cork,,,438638
+1611962,1911,Cork,Ahern,Michael,Flemingstown,Kilphelan,9,M,25,Son,Catholic,Read and write,Scholar,Single,,,,Co Cork,,,438638
+1611963,1911,Cork,Ahern,Norah,Flemingstown,Kilphelan,18,F,25,Daughter,Catholic,Read and write,,Single,,,,Co Cork,,,438638
+1611964,1911,Cork,Ahern,Katie,Flemingstown,Kilphelan,17,F,25,Daughter,Catholic,Read and write,,Single,,,,Co Cork,,,438638
+1611965,1911,Cork,Ahern,May,Flemingstown,Kilphelan,12,F,25,Daughter,Catholic,Read and write,Scholar,Single,,,,Co Cork,,,438638
+1612080,1911,Cork,Aherne,Anne Mary,Ballyadack South,Kilphelan,32,F,1,Daughter,R Catholic,Read and write,,Married,,,,Co Cork,,,438659
+1612081,1911,Cork,Aherne,John,Ballyadack South,Kilphelan,30,M,1,Son in Law,R Catholic,Read and write,Agricultural Labourer,Married,3,2,1,Co Cork,,,438659
+1612082,1911,Cork,Aherne,James,Ballyadack South,Kilphelan,1,M,1,Grand Son,R Catholic,Cannot read,,Single,,,,Co Cork,,,438659
+1612111,1911,Cork,Aherne,Ellen,Curraghoo Beg,Kilphelan,18,F,2,Servant,Roman Catholic,Read and write,Domestic and Farm Servant,Single,,,,Co Cork,,,438667
+1612777,1911,Cork,Aherne,Catherine,Coolyregan,Mitchelstown,72,F,14,Head of Family,Roman Catholic,Can't Read or write,Farmer,Widow,,,,Co Cork,,,438793
+1612778,1911,Cork,Aherne,Patrick,Coolyregan,Mitchelstown,36,M,14,Son,Roman Catholic,Can't Read or write,Agricultural Labourer,Single,,,,Co Cork,,,438793
+1612846,1911,Cork,Ahern,Brigid,Corracunna,Mitchelstown,16,F,9,Servant,Catholic,Read and write,Gen Servant Domestic,Single,,,,Co Cork,Irish and English,,438806
+1612880,1911,Cork,Aherne,John,Curraghavoe,Mitchelstown,46,M,6,Head of Family,Catholic,Read and write,Carpenter,Married,15,7,6,Co Cork,Irish and English,,438814
+1612881,1911,Cork,Aherne,Margaret,Curraghavoe,Mitchelstown,48,F,6,Wife,Catholic,Read and write,,Married,15,7,6,Co Cork,English,,438814
+1612882,1911,Cork,Aherne,Patrick,Curraghavoe,Mitchelstown,13,M,6,Son,Catholic,Read and write,Scholar,Single,,,,Co Cork,English,,438814
+1612883,1911,Cork,Aherne,Catherine,Curraghavoe,Mitchelstown,9,F,6,Daughter,Catholic,Read and write,Scholar,Single,,,,Co Cork,English,,438814
+1612884,1911,Cork,Aherne,Maggie,Curraghavoe,Mitchelstown,8,F,6,Daughter,Catholic,Read and write,Scholar,Single,,,,Co Cork,English,,438814
+1612885,1911,Cork,Aherne,Hannorah,Curraghavoe,Mitchelstown,5,F,6,Daughter,Catholic,Read Only,Scholar,Single,,,,Co Cork,English,,438814
+1612886,1911,Cork,Aherne,Mathew,Curraghavoe,Mitchelstown,4,M,6,Son,Catholic,Cant Read or write,,Single,,,,Co Cork,English,,438814
+1612908,1911,Cork,Ahern,Michael,Curraghavoe,Mitchelstown,26,M,10,Head of Family,Catholic,Read and write,Carpenter,Married,2,,,Co Cork,English,,438818
+1612909,1911,Cork,Ahern,Bridget,Curraghavoe,Mitchelstown,36,F,10,Wife,Catholic,Read and write,,Married,2,,,Co Cork,English,,438818
+1613220,1911,Cork,Aherne,Daniel,Glenduff,Mitchelstown,37,M,1,Servant,R Catholic,Read and write,Farm Servant,Not Married,,,,Co Cork,Irish and English,,438882
+1613253,1911,Cork,Aherne,Patrick,Glenduff,Mitchelstown,76,M,7,Head of Family,Roman Catholic,Can't Read or write,Farmer,Widower,,,,Cork,Irish and English,,438888
+1613386,1911,Cork,Aherne,Mary,Glenduff,Mitchelstown,12,F,32,Visitor,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,,,438913
+1613416,1911,Cork,Ahern,Daniel,Gurteennaboul,Mitchelstown,65,M,6,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Cork,Irish and English,,438919
+1613439,1911,Cork,Aherne,John,Kildrum,Mitchelstown,68,M,5,Head of Family,Catholic,Cannot read,Agricultural Labourer,Married,,,,County Cork,Irish and English,,438924
+1613440,1911,Cork,Aherne,Ellen,Kildrum,Mitchelstown,66,F,5,Wife,Catholic,Read,,Married,44,10,7,County Cork,Irish and English,,438924
+1613441,1911,Cork,Aherne,Margaret,Kildrum,Mitchelstown,25,F,5,Daughter,Catholic,Read and write,,Single,,,,County Cork,English,,438924
+1613924,1911,Cork,Ahern,James,Skeheen Upper,Mitchelstown,52,M,4,Head of Family,Roman Catholick,Read and write,Carpenter,Married,18,,11,Co Cork,,,438992
+1613925,1911,Cork,Ahern,Mary,Skeheen Upper,Mitchelstown,40,F,4,Wife,Roman Catholick,Read and write,,Married,18,12,11,Co Limerick,,,438992
+1613926,1911,Cork,Ahern,William,Skeheen Upper,Mitchelstown,15,M,4,Son,Roman Catholick,Read and write,Scholar,Single,,,,Co Cork,,,438992
+1613927,1911,Cork,Ahern,Thomas,Skeheen Upper,Mitchelstown,13,M,4,Son,Roman Catholick,Read and write,Scholar,Single,,,,Co Cork,,,438992
+1613928,1911,Cork,Ahern,Mark,Skeheen Upper,Mitchelstown,11,M,4,Son,Roman Catholick,Read and write,Scholar,Single,,,,Co Cork,,,438992
+1613929,1911,Cork,Ahern,Maurice,Skeheen Upper,Mitchelstown,10,M,4,Son,Roman Catholick,Read and write,Scholar,Single,,,,Co Cork,,,438992
+1613930,1911,Cork,Ahern,Robert,Skeheen Upper,Mitchelstown,6,M,4,Son,Roman Catholick,Cant Read or write,Scholar,Single,,,,Co Cork,,,438992
+1613931,1911,Cork,Ahern,Mary,Skeheen Upper,Mitchelstown,8,F,4,Daughter,Roman Catholick,Cant Read or write,Scholar,Single,,,,Co Cork,,,438992
+1613932,1911,Cork,Ahern,Margret,Skeheen Upper,Mitchelstown,7,F,4,Daughter,Roman Catholick,Cant Read or write,Scholar,Single,,,,Co Cork,,,438992
+1613933,1911,Cork,Ahern,Katie,Skeheen Upper,Mitchelstown,2,F,4,Daughter,Roman Catholick,Cant Read or write,,Single,,,,Co Cork,,,438992
+1613934,1911,Cork,Ahern,Jane,Skeheen Upper,Mitchelstown,0,F,4,Daughter,Roman Catholick,Cant Read or write,,Single,,,,Co Cork,,,438992
+1623216,1911,Donegal,McGahern,Michael,Goland,Goland,70,M,13,Head of Family,,Read and write,Farmer,Married,,,,Co Donegal,,,508390
+1623217,1911,Donegal,McGahern,Annie,Goland,Goland,55,F,13,Wife,,Read and write,,Married,20,4,4,Co Donegal,Irish and English,,508390
+1623218,1911,Donegal,McGahern,Mary Anne,Goland,Goland,17,F,13,Daughter,,Read and write,Scholar,Single,,,,Co Donegal,,,508390
+1623219,1911,Donegal,McGahern,Susan,Goland,Goland,14,F,13,Daughter,,Read and write,Scholar,Single,,,,Co Donegal,,,508390
+1623220,1911,Donegal,McGahern,John,Goland,Goland,12,M,13,Son,,Read and write,Scholar,Single,,,,Co Donegal,,,508390
+1623221,1911,Donegal,McGahern,Eddy Joseph,Goland,Goland,8,M,13,Son,,Read and write,Scholar,Single,,,,Co Donegal,,,508390
+1633489,1911,Galway,Ahern,John,Abbeygate St. Lower,"Galway East, Urban",86,M,5.1,Head of Family,Roman Catholic,Read and write,RJC Pensioner,Widower,,,,Co Limerick,,,454020
+1633490,1911,Galway,Ahern,Kate,Abbeygate St. Lower,"Galway East, Urban",38,F,5.1,Daughter,Roman Catholic,Read and write,,Single,,,,Co Mayo,,,454020
+1634694,1911,Galway,Ahern,John,Foster Street,"Galway East, Urban",32,M,11,Lodger,Catholic,Read and write,Stone Cutter,Single,,,,Co Meath,,,454270
+1649263,1911,Cork,Ahern,Daniel,Ballymountain,Knockavilly,34,M,8,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Married,,,,Co Cork,,,370901
+1649264,1911,Cork,Ahern,William,Ballymountain,Knockavilly,56,M,8,Brother,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Cork,,,370901
+1649265,1911,Cork,Ahern,Daniel,Ballymountain,Knockavilly,0,M,8,Son,Roman Catholic,Cannot read,,,,,,Co Cork,,,370901
+1650320,1911,Cork,Ahern,Maurice,Burren,Rathclarin,63,M,9,Servant,Roman Catholic,Cannot read,Farm Servant,Widower,,,,Co Cork,Irish and English,,371341
+1650959,1911,Cork,Ahern,Timothy,Lissarourke,Bengour,64,M,9,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,County of Cork,English and Irish,,371463
+1650960,1911,Cork,Ahern,Mary Ann,Lissarourke,Bengour,52,F,9,Wife,Roman Catholic,Read and write,Farmers Wife,Married,28,10,8,County of Cork,English and Irish,,371463
+1650961,1911,Cork,Ahern,Timothy,Lissarourke,Bengour,26,M,9,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,County of Cork,English,,371463
+1650962,1911,Cork,Ahern,Kate,Lissarourke,Bengour,24,F,9,Daughter,Roman Catholic,Read and write,Farmers Daughter,Single,,,,County of Cork,English,,371463
+1650963,1911,Cork,Ahern,James,Lissarourke,Bengour,17,M,9,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,County of Cork,English and Irish,,371463
+1650964,1911,Cork,Ahern,Helena,Lissarourke,Bengour,15,F,9,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,County of Cork,English,,371463
+1650965,1911,Cork,Ahern,Ellen,Lissarourke,Bengour,10,F,9,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,County of Cork,English,,371463
+1650966,1911,Cork,Ahern,Margaret,Lissarourke,Bengour,7,F,9,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,County of Cork,English,,371463
+1652400,1911,Cork,Ahern,John,Ballincourcey,Templeomalus,19,M,2,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,America,Irish and English,,382087
+1654357,1911,Cork,Ahern,Miceal,Ballincollig Town,Ballincollig,36,M,45,Head of Family,R Catholic,Read and write,Plasterer and Slater,Married,16,8,7,Co Cork,English,,382518
+1654358,1911,Cork,Ahern,Ellie,Ballincollig Town,Ballincollig,35,F,45,Wife,R Catholic,Read and write,,Married,16,8,7,Co Cork,English,,382518
+1654359,1911,Cork,Ahern,Julia,Ballincollig Town,Ballincollig,15,F,45,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,382518
+1654360,1911,Cork,Ahern,James,Ballincollig Town,Ballincollig,13,M,45,Son,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,382518
+1654361,1911,Cork,Ahern,Mary Ann,Ballincollig Town,Ballincollig,11,F,45,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,382518
+1654362,1911,Cork,Ahern,Daniel,Ballincollig Town,Ballincollig,9,M,45,Son,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,382518
+1654363,1911,Cork,Ahern,Cathleen,Ballincollig Town,Ballincollig,7,F,45,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,382518
+1654364,1911,Cork,Ahern,Timothy,Ballincollig Town,Ballincollig,5,M,45,Son,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,382518
+1654365,1911,Cork,Ahern,Corneilus,Ballincollig Town,Ballincollig,3,M,45,Son,R Catholic,Read and write,Scholar,Single,,,,Co Cork,,,382518
+1655624,1911,Cork,Ahern,Michael,Dromasmole,Carrigrohane Beg,31,M,1,Head of Family,R Catholic,Read and write,Relieving Officer,Single,,,,Co Cork,,,382709
+1655625,1911,Cork,Ahern,Hannal Christina,Dromasmole,Carrigrohane Beg,30,F,1,Sister,R Catholic,Read and write,,Single,,,,Co Cork,,,382709
+1655626,1911,Cork,Ahern,Denis,Dromasmole,Carrigrohane Beg,28,M,1,Brother,R Catholic,Read and write,Clerk,Single,,,,Co Cork,,,382709
+1656263,1911,Cork,Ahern,Denis,Castleinch,Ovens,32,M,1,Son in Law,Catholic,Read and write,Labourer,Married,,,,Co Cork,,,382833
+1656264,1911,Cork,Ahern,Mary,Castleinch,Ovens,34,F,1,Daughter,Catholic,Read and write,,Married,3,1,1,Co Cork,,,382833
+1656265,1911,Cork,Ahern,Jeremiah,Castleinch,Ovens,1,M,1,Son,Catholic,Cannot read,,Single,,,,Co Cork,,,382833
+1656671,1911,Cork,Ahern,John,Knockanemore,Ovens,50,M,46,Head of Family,Catholic,Read and write,Farmer,Married,,,,County Cork,Irish and English,,382915
+1656672,1911,Cork,Ahern,Julia,Knockanemore,Ovens,53,F,46,Wife,Catholic,Read and write,,Married,27,3,1,County Cork,Irish and English,,382915
+1656673,1911,Cork,Ahern,William,Knockanemore,Ovens,21,M,46,Son,Catholic,Read and write,Farmers Son,Single,,,,County Cork,,,382915
+1656834,1911,Cork,Ahern,Denis,Adamstown,Ballygarvan,38,M,9,Head of Family,R Catholic,Read and write,Labourer in Pottery,Married,,,,County Cork,Irish and English,,382953
+1656835,1911,Cork,Ahern,Ellie,Adamstown,Ballygarvan,33,F,9,Wife,R Catholic,Read and write,,Married,4,3,3,County Cork,Irish and English,,382953
+1656836,1911,Cork,Ahern,John,Adamstown,Ballygarvan,8,M,9,Son,R Catholic,Cannot read,Scholar,Single,,,,County Cork,English,,382953
+1656837,1911,Cork,Ahern,Michael,Adamstown,Ballygarvan,3,M,9,Son,R Catholic,Cannot read,,Single,,,,Country Cork,English,,382953
+1656838,1911,Cork,Ahern,Maggie,Adamstown,Ballygarvan,1,F,9,Daughter,R Catholic,Cannot read,,Single,,,,Country Cork,English,,382953
+1656978,1911,Cork,Ahern,Daniel,Rearour and Barretshill,Ballygarvan,77,M,6,Head of Family,Roman Catholic,Cannot read,Agricultural Labourer,Widower,,,,Cork Co,English,,382979
+1656979,1911,Cork,Ahern,Jeremiah,Rearour and Barretshill,Ballygarvan,30,M,6,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Cork Co,English,,382979
+1656980,1911,Cork,Ahern,Hannah,Rearour and Barretshill,Ballygarvan,36,F,6,Daughter,Roman Catholic,Read and write,,Single,,,,Cork Co,English,,382979
+1657069,1911,Cork,Ahern,Denis,Tullig More,Ballygarvan,38,M,7,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Married,,,,Co Cork,,,382998
+1657070,1911,Cork,Ahern,Margaret,Tullig More,Ballygarvan,39,F,7,Wife,Roman Catholic,Read and write,Labourer's Wife,Married,9,4,2,Co Cork,,,382998
+1657071,1911,Cork,Ahern,James,Tullig More,Ballygarvan,3,M,7,Son,Roman Catholic,Cannot read,,Single,,,,Co Cork,,,382998

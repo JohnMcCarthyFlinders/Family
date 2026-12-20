@@ -1,0 +1,1001 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+2323420,1911,Limerick,McCarthy,John,Edward Street (Pt. of),Limerick No. 4 Urban,47,M,34.1,Head of Family,Roman Catholic,Read and write,Sergeant R.I.Const,Married,4,2,2,Co Cork,,,630700
+2323421,1911,Limerick,McCarthy,Margaret,Edward Street (Pt. of),Limerick No. 4 Urban,28,F,34.1,Wife,Roman Catholic,Read and write,,Married,4,2,2,Kings Co,,,630700
+2323422,1911,Limerick,McCarthy,Mary Francees,Edward Street (Pt. of),Limerick No. 4 Urban,1,F,34.1,Daughter,Roman Catholic,Read and write,,,,,,Limerick City,,,630700
+2323423,1911,Limerick,McCarthy,John Joseph,Edward Street (Pt. of),Limerick No. 4 Urban,0,M,34.1,Son,Roman Catholic,Read and write,,,,,,Limerick City,,,630700
+2323424,1911,Limerick,McCarthy,Nora,Edward Street (Pt. of),Limerick No. 4 Urban,24,F,34.1,Sister,Roman Catholic,Read and write,Farmer's Daughter,Single,,,,Co Cork,,,630700
+2323443,1911,Limerick,McCarthy,John,Edward Street (Pt. of),Limerick No. 4 Urban,59,M,37,Boarder,Roman Catholic,Read and write,Gardener - Domestic Servant,Widower,,,,Limerick City,Irish and English,,630706
+2323458,1911,Limerick,McCarthy,Jane,Edward Street (Pt. of),Limerick No. 4 Urban,51,F,40,Head of Family,Roman Catholic,Read and write,Licensed Publican,Widow,24,6,2,Limerick City,,,630712
+2323459,1911,Limerick,McCarthy,Mary,Edward Street (Pt. of),Limerick No. 4 Urban,21,F,40,Daughter,Roman Catholic,Read and write,Assistant Licensed Publican,Single,,,,Limerick City,,,630712
+2323497,1911,Limerick,McCarthy,Michael,Edward Street (Pt. of),Limerick No. 4 Urban,58,M,47.1,Head of Family,Roman Catholic,Read and write,Tailor,Married,28,,,Limerick City,English,Lame,630721
+2323498,1911,Limerick,McCarthy,Annie,Edward Street (Pt. of),Limerick No. 4 Urban,46,F,47.1,Wife,Roman Catholic,Read and write,,Married,28,,,Limerick City,English,,630721
+2325596,1911,Limerick,McCarthy,Thomas,Ballynacarriga,Ballynacarriga,80,M,23,Head of Family,Roman Catholic,Read and write,Farmer,Married,44,7,5,County Limerick,English,,640680
+2325597,1911,Limerick,McCarthy,Ellen,Ballynacarriga,Ballynacarriga,72,F,23,Wife,Roman Catholic,Read and write,Farmers Wife,Married,44,7,5,Co Limerick,English,,640680
+2325598,1911,Limerick,McCarthy,Charles,Ballynacarriga,Ballynacarriga,37,M,23,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,,,,640680
+2327068,1911,Limerick,McCarthy,John,Court,Kildimo,80,M,3,Head of Family,Roman Catholic,Read and write,,Married,,,,Co Limerick,,,641024
+2327069,1911,Limerick,McCarthy,Mary,Court,Kildimo,70,F,3,Wife,Roman Catholic,Read and write,,Married,50,13,9,Co Limerick,,,641024
+2327070,1911,Limerick,McCarthy,Michael,Court,Kildimo,30,M,3,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Limerick,,,641024
+2327355,1911,Limerick,McCarthy,Mary,Monanooig,Kildimo,70,F,3,Mother in Law,Roman Catholic,Read and write,,Widow,17,8,8,Co Limerick,English Irish,,641092
+2327357,1911,Limerick,McCarthy,Ellen,Monanooig,Kildimo,26,F,3,Sister in Law,Roman Catholic,Read and write,General Domestic Servant,Single,22,10,10,Co Limerick,English Irish,,641092
+2327947,1911,Limerick,McCarthy,Mary,Tonlegee,Pallaskenry,55,F,1,Head of Family,Roman Catholic,Read and write,,Widow,,,,Co Limerick,,,641237
+2327949,1911,Limerick,McCarthy,Margaret,Tonlegee,Pallaskenry,19,F,1,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,641237
+2327950,1911,Limerick,McCarthy,Michael,Tonlegee,Pallaskenry,15,M,1,Son,Roman Catholic,Read and write,General Labourer,Single,,,,Co Limerick,,,641237
+2328468,1911,Limerick,McCarthy,Florence,Cahermoyle,Kilscannel,22,M,10,Nephew,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,641336
+2328590,1911,Limerick,McCarthy,Denis,"Blossomhill, Pt. of (Rural)",Rathkeale Rural,75,M,12,Head of Family,Roman Catholic,Read and write,Farmer,Widower,,,,Co Limk,,,641372
+2328591,1911,Limerick,McCarthy,Denis,"Blossomhill, Pt. of (Rural)",Rathkeale Rural,40,M,12,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Limk,,,641372
+2329294,1911,Limerick,McCarthy,Taskey,Gaol Borheen,Rathkeale Urban,4,M,1,Grand Son,Catholic,,,Not Married,,,,City Limerick,,,641499
+2329497,1911,Limerick,McCarthy,Jane,Church Street,Rathkeale Urban,72,F,11,Head of Family,Roman Catholic,Cannot read or write,,,,,,Co Limerick,,Lame,641542
+2329618,1911,Limerick,McCarthy,Charles,Fair Green Hill,Rathkeale Urban,32,M,16,Head of Family,Roman Catholic,Read Only,Horse Dealer,Married,,,,Co Cork,,,641578
+2329619,1911,Limerick,McCarthy,Norah,Fair Green Hill,Rathkeale Urban,30,F,16,Wife,Roman Catholic,Cannot read or write,,Married,11,4,4,Co Limk,,,641578
+2329620,1911,Limerick,McCarthy,Patrick,Fair Green Hill,Rathkeale Urban,10,M,16,Son,Roman Catholic,Cannot read or write,Scholar,Single,,,,Co Cork,,,641578
+2329621,1911,Limerick,McCarthy,Dan,Fair Green Hill,Rathkeale Urban,7,M,16,Son,Roman Catholic,Cannot read or write,Scholar,Single,,,,Co Limk,,,641578
+2329622,1911,Limerick,McCarthy,Micheal,Fair Green Hill,Rathkeale Urban,1,M,16,Son,Roman Catholic,Cannot read or write,,Single,,,,Co Limk,,,641578
+2329623,1911,Limerick,McCarthy,Hannah,Fair Green Hill,Rathkeale Urban,9,F,16,Daughter,Roman Catholic,Cannot read or write,Scholar,Single,,,,Co Limk,,,641578
+2329704,1911,Limerick,McCarthy,Margaret,Main Street (Contd.),Rathkeale Urban,49,F,11,Head of Family,Roman Catholic,Read and write,Draper,Widow,4,,,Co Limerick,,,641602
+2330101,1911,Limerick,McCarthy,Thomas,Main Street (Contd.),Rathkeale Urban,78,M,105.2,Head of Family,Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,641689
+2330102,1911,Limerick,McCarthy,Kate,Main Street (Contd.),Rathkeale Urban,62,F,105.2,Wife,Catholic,Read and write,,Married,41,,,Co Limerick,,,641689
+2330351,1911,Limerick,McCarthy,David,The Square,Rathkeale Urban,74,M,8,Head of Family,Catholic,Read and write,Retired Plasterer,Widower,,,,Co Limerick,,,641756
+2330352,1911,Limerick,McCarthy,Elizabeth,The Square,Rathkeale Urban,40,F,8,Daughter,Catholic,Read and write,,Single,,,,Co Limerick,,,641756
+2330353,1911,Limerick,McCarthy,Agnes,The Square,Rathkeale Urban,38,F,8,Daughter,Catholic,Read and write,,Single,,,,Co Limerick,,,641756
+2330393,1911,Limerick,McCarthy,Jane,The Square,Rathkeale Urban,18,F,16,Servant,R C,Read and write,,Single,,,,Killarney,English,,641763
+2330448,1911,Limerick,McCarthy,Morah,Thomas Street,Rathkeale Urban,32,F,11.1,Nun,Roman Catholic,Read and write,Sister of Mercy,Single,,,,Co Cork,Irish and English,,641776
+2330829,1911,Limerick,McCarthy,May,Riddlestown,Riddlestown,16,F,7,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Limerick,,,641863
+2331801,1911,Limerick,McCarthy,Norah,Clonshire Beg,Croagh,36,F,12,Head of Family,Roman Catholic,Read and write,General Servant Domestic,Single,,,,Co Limerick,,,642069
+2331833,1911,Limerick,McCarthy,Patrick,Garraunboy,Croagh,86,M,2,Head of Family,Roman Catholic,Read and write,Farmer,Married,50,10,10,Co Limerick,,,642077
+2331834,1911,Limerick,McCarthy,Hanorah,Garraunboy,Croagh,67,F,2,Wife,Roman Catholic,Read and write,,Married,50,10,10,Co Limerick,English and Irish,,642077
+2331835,1911,Limerick,McCarthy,Thomas,Garraunboy,Croagh,38,M,2,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Limerick,,,642077
+2331836,1911,Limerick,McCarthy,Nora,Garraunboy,Croagh,27,F,2,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,642077
+2332602,1911,Limerick,McCarthy,Thomas,Baurnalicka,Dromard,35,M,2,Servant Man,R C Church,Read and write,Farm Servant,Single,,,,Co Limk,,,642238
+2333774,1911,Limerick,McCarthy,John,Knockbweeheen,Dunmoylan East,32,M,2,Head of Family,Roman Catholic,Read and write,Farmer,Married,1,,,Co Limerick,,,642507
+2333775,1911,Limerick,McCarthy,Margaret,Knockbweeheen,Dunmoylan East,28,F,2,Wife,Roman Catholic,Read and write,,Married,1,,,Co Limerick,,,642507
+2334185,1911,Limerick,McCarthy,Patt,Park,Dunmoylan West,40,M,3,Nephew,Roman Catholic,Read and write,Farmer,Not Married,,,,Limerick,,,642590
+2335753,1911,Limerick,McCarthy,Margaret,Foynes Town,Shanagolden,57,F,43,Head of Family,Roman Catholic,Read and write,,Widow,,,,Co Limerick,,,642927
+2335754,1911,Limerick,McCarthy,Michael John,Foynes Town,Shanagolden,30,M,43,Son,Roman Catholic,Read and write,Retired Warder Prison Service,Single,,,,England,,,642927
+2335755,1911,Limerick,McCarthy,Francis W,Foynes Town,Shanagolden,23,M,43,Son,Roman Catholic,Read and write,Caretaker of Club,Single,,,,England,,,642927
+2335756,1911,Limerick,McCarthy,Margaret,Foynes Town,Shanagolden,20,F,43,Daughter,Roman Catholic,Read and write,,Single,,,,England,Irish and English,,642927
+2335757,1911,Limerick,McCarthy,Ellie,Foynes Town,Shanagolden,18,F,43,Daughter,Roman Catholic,Read and write,,Single,,,,England,Irish and English,,642927
+2335758,1911,Limerick,McCarthy,Gerald,Foynes Town,Shanagolden,15,M,43,Son,Roman Catholic,Read and write,Scholar,Single,,,,England,Irish and English,,642927
+2335759,1911,Limerick,McCarthy,Cecil J,Foynes Town,Shanagolden,14,M,43,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,642927
+2335760,1911,Limerick,McCarthy,William,Foynes Town,Shanagolden,10,M,43,Grand Son,Roman Catholic,Read and write,Scholar,Single,,,,England,Irish and English,,642927
+2335761,1911,Limerick,McCarthy,Edwin,Foynes Town,Shanagolden,4,M,43,Grand Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,Irish and English,,642927
+2336818,1911,Limerick,McCarthy,James,Gortavalla South,Doon South,59,M,1,Head of Family,Catholic,Read and write,Farmer,Single,,,,Co Limerick,,,643454
+2336831,1911,Limerick,McCarthy,James,Gortavalla South,Doon South,68,M,5,Head of Family,R Catholic,Read and write,Farmer,Married,,,,Co Limerick,English,,643458
+2336832,1911,Limerick,McCarthy,Mary,Gortavalla South,Doon South,55,F,5,Wife,R Catholic,Read and write,,Married,35,15,9,Co Tipperary,,,643458
+2336833,1911,Limerick,McCarthy,Ellen,Gortavalla South,Doon South,86,F,5,Mother,R Catholic,Read and write,,Widow,,,,Co Limerick,,,643458
+2336834,1911,Limerick,McCarthy,Ned,Gortavalla South,Doon South,33,M,5,Son,R Catholic,Read and write,Farmer's Son,Single,,,,Co Limerick,,,643458
+2336835,1911,Limerick,McCarthy,Michael,Gortavalla South,Doon South,20,M,5,Son,R Catholic,Read and write,Farmer's Son,Single,,,,Co Limerick,,,643458
+2336836,1911,Limerick,McCarthy,James,Gortavalla South,Doon South,12,M,5,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,643458
+2336837,1911,Limerick,McCarthy,John,Gortavalla South,Doon South,10,M,5,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,643458
+2336838,1911,Limerick,McCarthy,Mary,Gortavalla South,Doon South,26,F,5,Daughter,R Catholic,Read and write,,Single,,,,Co Limerick,,,643458
+2336839,1911,Limerick,McCarthy,Katie,Gortavalla South,Doon South,15,F,5,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,643458
+2336855,1911,Limerick,McCarthy,John,Gortavalla South,Doon South,64,M,9,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Limerick,,,643462
+2337481,1911,Limerick,McCarthy,Johanna,Doon Town,Doon South,73,F,44,Head of Family,Catholic,Read,,Widow,52,8,4,Co Tipperary,,,643592
+2337482,1911,Limerick,McCarthy,Thomas,Doon Town,Doon South,39,M,44,Son,Catholic,Read and write,Agricultural Labourer,Single,,,,Co Limerick,,,643592
+2337714,1911,Limerick,McCarthy,Madge,Doon Town,Doon South,14,F,84,,Roman Catholic,Read and write,Pupil,Single,,,,Limerick,,,643633
+2337736,1911,Limerick,McCarthy,John,Corelish West,Grean,10,M,3,Relative,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,643637
+2338284,1911,Limerick,McCarthy,James,Cloghaderreen,Grean,25,M,6,Servant,Roman Catholic,Can read and write,Farm Servant,Single,,,,Co Limk,,,643753
+2338312,1911,Limerick,McCarthy,Timothy,Coologe,Grean,32,M,3,Head of Family,Roman Catholic,Read and write,Boot Maker,Married,,,,Co Limerick,,,643761
+2338313,1911,Limerick,McCarthy,Mary,Coologe,Grean,24,F,3,Wife,Roman Catholic,Read and write,,Married,3,2,2,Co Limerick,,,643761
+2338314,1911,Limerick,McCarthy,Catherine,Coologe,Grean,3,F,3,Daughter,Roman Catholic,,,,,,,Co Limerick,,,643761
+2338315,1911,Limerick,McCarthy,Johanna,Coologe,Grean,1,F,3,Daughter,Roman Catholic,,,,,,,Co Limerick,,,643761
+2338426,1911,Limerick,McCarthy,Patrick,Garrane More,Grean,41,M,5,Head of Family,Roman Catholic,Can read and write,Farmer,Married,,8,6,Co Limerick,,,643785
+2338427,1911,Limerick,McCarthy,Hanoria,Garrane More,Grean,42,F,5,Wife,Roman Catholic,Read and write,,Married,15,8,6,Co Limerick,,,643785
+2338428,1911,Limerick,McCarthy,Patrick,Garrane More,Grean,13,M,5,Son,Roman Catholic,Read and write,Scholar,,,,,Co Limerick,,,643785
+2338429,1911,Limerick,McCarthy,Daniel,Garrane More,Grean,11,M,5,Son,Roman Catholic,Read and write,Scholar,,,,,Co Limerick,,,643785
+2338430,1911,Limerick,McCarthy,James,Garrane More,Grean,7,M,5,Daughter,Roman Catholic,Read and write,Scholar,,,,,Co Limerick,,,643785
+2338431,1911,Limerick,McCarthy,Mary,Garrane More,Grean,8,F,5,Daughter,Roman Catholic,Read and write,Scholar,,,,,Co Limerick,,,643785
+2338432,1911,Limerick,McCarthy,Joe,Garrane More,Grean,6,F,5,Daughter,Roman Catholic,Read only,Scholar,,,,,Co Limerick,,,643785
+2338433,1911,Limerick,McCarthy,Hanoria,Garrane More,Grean,3,F,5,Daughter,Roman Catholic,,,,,,,Co Limerick,,,643785
+2338726,1911,Limerick,McCarthy,Catherine,Moymore,Grean,71,F,12,Head of Family,R Catholic,Read and write,Domestic,Single,,,,Co Limerick,Irish,,643845
+2339586,1911,Limerick,McCarthy,Winifred,Carrig More,Oola,16,F,3,Servant,Catholic,Read and write,Servant,Single,,,,Tipperary,English,,644006
+2339655,1911,Limerick,McCarthy,Daniel,Coolbaun,Oola,41,M,5,Head of Family,R Catholic,Read and write,Farmer,Married,,,,Co Limerick,English,,644018
+2339656,1911,Limerick,McCarthy,John,Coolbaun,Oola,98,M,5,Father,R Catholic,Read and write,Retired Farmer,Married,51,,,Co Limerick,English,,644018
+2339657,1911,Limerick,McCarthy,Bessie,Coolbaun,Oola,85,F,5,Mother,R Catholic,Read and write,,Married,51,5,4,Co Tipperary,English,,644018
+2339658,1911,Limerick,McCarthy,Hanoria,Coolbaun,Oola,65,F,5,Wife,R Catholic,Read and write,,Married,19,8,8,Co Limerick,English,,644018
+2339659,1911,Limerick,McCarthy,Bridget,Coolbaun,Oola,18,F,5,Daughter,R Catholic,Read and write,Milliner,Single,,,,Co Limerick,English,,644018
+2339660,1911,Limerick,McCarthy,Lizzie,Coolbaun,Oola,16,F,5,Daughter,R Catholic,Read and write,,Single,,,,Co Limerick,English,,644018
+2339661,1911,Limerick,McCarthy,Agnes,Coolbaun,Oola,15,F,5,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,644018
+2339662,1911,Limerick,McCarthy,Nonie,Coolbaun,Oola,12,F,5,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,644018
+2339663,1911,Limerick,McCarthy,William,Coolbaun,Oola,12,M,5,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,644018
+2339664,1911,Limerick,McCarthy,Katie,Coolbaun,Oola,8,F,5,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,644018
+2339665,1911,Limerick,McCarthy,Jocie,Coolbaun,Oola,6,F,5,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,644018
+2339666,1911,Limerick,McCarthy,Mary,Coolbaun,Oola,4,F,5,Daughter,R Catholic,Read and write,,Single,,,,Co Limerick,English,,644018
+2339952,1911,Limerick,McCarthy,Michael,Ballylahiff,Oola,15,M,3,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,644073
+2340674,1911,Limerick,McCarthy,Ellen,Old Hills West,Oola,55,F,9,Mother,R Catholic,Read and write,,Widow,24,8,4,Co Tipperary,English,,644238
+2340675,1911,Limerick,McCarthy,Denis,Old Hills West,Oola,22,M,9,Son,Roman Catholic,Read and write,Farm Labourer,Married,1,1,1,Co Limerick,,,644238
+2340676,1911,Limerick,McCarthy,Elley,Old Hills West,Oola,24,F,9,Daughter in Law,Roman Catholic,Read and write,,Married,1,1,1,Co Tipperary,,,644238
+2340677,1911,Limerick,McCarthy,Patrick,Old Hills West,Oola,19,M,9,Son,Roman Catholic,Read and write,Soldier,Single,,,,Co Limerick,,,644238
+2340678,1911,Limerick,McCarthy,Noria,Old Hills West,Oola,12,F,9,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,644238
+2340679,1911,Limerick,McCarthy,Patrick,Old Hills West,Oola,0,M,9,Son,Roman Catholic,Cannot Read,,Single,,,,Co Limerick,,,644238
+2340835,1911,Limerick,McCarthy,Michael,Cross,Oola,67,M,7,Head of Family,Catholic Church,Read and write,Farmers,Married,35,6,3,Limerick,English,Deaf,644274
+2340836,1911,Limerick,McCarthy,Bridget,Cross,Oola,68,F,7,Wife,Catholic Church,Read and write,,,,,,Limerick,,,644274
+2340837,1911,Limerick,McCarthy,Michael,Cross,Oola,33,M,7,Son,Catholic Church,Read and write,,Single,,,,Limerick,,,644274
+2340838,1911,Limerick,McCarthy,Mary Anne,Cross,Oola,29,F,7,Daughter,Catholic Church,Read and write,,Single,,,,Limerick,,,644274
+2340904,1911,Limerick,McCarthy,Thomas,Reask,Oola,39,M,8,Head of Family,Roman Catholic,Read and write,Farmer,Married,12,7,7,Co Limerick,,,644290
+2340905,1911,Limerick,McCarthy,Madeleine,Reask,Oola,34,F,8,Wife,Roman Catholic,Read and write,,Married,12,7,7,Co Limerick,,,644290
+2340906,1911,Limerick,McCarthy,Charles,Reask,Oola,12,M,8,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,644290
+2340907,1911,Limerick,McCarthy,Tho's A,Reask,Oola,9,M,8,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,644290
+2340908,1911,Limerick,McCarthy,Elizabeth,Reask,Oola,10,F,8,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,644290
+2340909,1911,Limerick,McCarthy,Tobias,Reask,Oola,4,M,8,Son,Roman Catholic,Cannot,,Single,,,,Co Limerick,,,644290
+2340910,1911,Limerick,McCarthy,Catherine,Reask,Oola,6,F,8,Daughter,Roman Catholic,Cannot,,Single,,,,Co Limerick,,Deaf and Dumb,644290
+2340911,1911,Limerick,McCarthy,Madeleine,Reask,Oola,2,F,8,Daughter,Roman Catholic,Cannot,,Single,,,,Co Limerick,,,644290
+2341637,1911,Limerick,McCarthy,John,Garrydoolis,Templebredon,38,M,13,Head of Family,Roman Catholic,Read and write,Farm Labourer,Married,,,,Co Limerick,,,644445
+2341638,1911,Limerick,McCarthy,Ellen,Garrydoolis,Templebredon,38,F,13,Wife,Roman Catholic,Read and write,,Married,17,8,8,Co Limerick,,,644445
+2341639,1911,Limerick,McCarthy,Annie,Garrydoolis,Templebredon,17,F,13,Daughter,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Limerick,,,644445
+2341640,1911,Limerick,McCarthy,Michael,Garrydoolis,Templebredon,13,M,13,Son,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,644445
+2341641,1911,Limerick,McCarthy,David,Garrydoolis,Templebredon,11,M,13,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,644445
+2341642,1911,Limerick,McCarthy,Mary,Garrydoolis,Templebredon,9,F,13,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,644445
+2341643,1911,Limerick,McCarthy,John,Garrydoolis,Templebredon,6,M,13,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,644445
+2341644,1911,Limerick,McCarthy,Catherine,Garrydoolis,Templebredon,4,F,13,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,644445
+2341645,1911,Limerick,McCarthy,Norah,Garrydoolis,Templebredon,1,F,13,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,644445
+2341653,1911,Limerick,McCarthy,Anny,Garrydoolis,Templebredon,16,F,14,Servant,Catholic,Read and write,,Single,,,,Co Limerick,,,644446
+2342718,1911,Limerick,McCarthy,Michael,Nicholas Street (Pt. of),Limerick No. 2 Urban,40,M,11.6,Head of Family,Roman Catholic,,Labourer Gl,Married,21,4,4,County Limk,,,649705
+2342719,1911,Limerick,McCarthy,Mary,Nicholas Street (Pt. of),Limerick No. 2 Urban,40,F,11.6,Wife,Roman Catholic,Read and write,Labourer,,,,,,,,649705
+2342720,1911,Limerick,McCarthy,Joseph,Nicholas Street (Pt. of),Limerick No. 2 Urban,20,M,11.6,Son,Roman Catholic,Read and write,Labourer,,,,,,,,649705
+2342721,1911,Limerick,McCarthy,Patrick,Nicholas Street (Pt. of),Limerick No. 2 Urban,18,M,11.6,Son,Roman Catholic,Read and write,Labourer,,,,,,,,649705
+2342722,1911,Limerick,McCarthy,William,Nicholas Street (Pt. of),Limerick No. 2 Urban,14,M,11.6,Son,Roman Catholic,Read and write,,,,,,,,,649705
+2342723,1911,Limerick,McCarthy,Margaret,Nicholas Street (Pt. of),Limerick No. 2 Urban,13,F,11.6,Daughter,Roman Catholic,Read and write,,,,,,,,,649705
+2517572,1911,Limerick,McCarthy,Pheiba,Adare Town,Adare South,22,F,67,Step Daughter,Roman Catholic,Can read and write,,Single,,,,County Limerick,,,616016
+2518340,1911,Limerick,McCarthy,Peter,Dunnaman,Dunnaman,38,M,23,Head of Family,R Catholic,R and write,Farmer,Single,,,,Co Limerick,,,616200
+2518970,1911,Limerick,McCarthy,Michael,Knockainy West,Knockainy,57,M,14,Head of Family,Roman Catholic,Cannot read,Farmer,Married,,,,Co Limerick,,,618464
+2518971,1911,Limerick,McCarthy,Bridget,Knockainy West,Knockainy,65,F,14,Wife,Roman Catholic,Read only,,Married,28,1,1,Co Limerick,,,618464
+2519983,1911,Limerick,McCarthy,John J,Hospital Town,Hospital,25,M,58,Assistant,R C,Read and write,Drapers Assistant,Single,,,,Co Cork,,,619717
+2520135,1911,Limerick,McCarthy,John,Hospital Town,Hospital,40,M,94,Head of Family,Roman Catholic,Read only,Tin Smith,Widower,,,,Co Limerick,,,619753
+2520136,1911,Limerick,McCarthy,John,Hospital Town,Hospital,10,M,94,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Co Limerick,,,619753
+2520487,1911,Limerick,McCarthy,Patrick J,Kilteely Town,Kilteely,50,M,19,Head of Family,Roman Catholic,Read and write,Farmer Shop Keeper,Married,24,4,3,Co Limerick,English,,619836
+2520488,1911,Limerick,McCarthy,Lizzie,Kilteely Town,Kilteely,49,F,19,Wife,Roman Catholic,Read and write,,Married,24,,,Co Tipperary,English,,619836
+2520489,1911,Limerick,McCarthy,May,Kilteely Town,Kilteely,23,F,19,Daughter,Roman Catholic,Read and write,,Single,,,,Lydney [illegible],English,,619836
+2520490,1911,Limerick,McCarthy,Kelly,Kilteely Town,Kilteely,17,F,19,Daughter,Roman Catholic,Read and write,,Single,,,,Tipperary,English,,619836
+2520491,1911,Limerick,McCarthy,John,Kilteely Town,Kilteely,19,M,19,Son,Roman Catholic,Read and write,,Single,,,,[illegible] Lydney,English,,619836
+2521261,1911,Limerick,McCarthy,Margaret,Back Clare Street (West),Limerick No. 6 Urban (Pt. of),60,F,15,Head of Family,Roman Catholic,Read and write,Licensed Trader,Widow,,7,4,City of Limerick,,,627137
+2521262,1911,Limerick,McCarthy,Patrick,Back Clare Street (West),Limerick No. 6 Urban (Pt. of),31,M,15,Son,Roman Catholic,Read and write,,Single,,,,City of Limerick,,,627137
+2521746,1911,Limerick,McCarthy,Daniel,Donovan's Row,Limerick No. 6 Urban (Pt. of),55,M,6,Head of Family,Roman Catholic,Read and write,Fitter,Married,,,,City Limerick,,,627244
+2521747,1911,Limerick,McCarthy,Anne,Donovan's Row,Limerick No. 6 Urban (Pt. of),58,F,6,Wife,Roman Catholic,Read and write,,Married,18,1,1,City Limerick,,,627244
+2521748,1911,Limerick,McCarthy,James Christopher,Donovan's Row,Limerick No. 6 Urban (Pt. of),16,M,6,Son,Roman Catholic,Read and write,Apprentice to Fitter,Single,,,,City Limerick,Irish and English,,627244
+2521926,1911,Limerick,McCarthy,Christopher,Garryowen East,Limerick No. 6 Urban (Pt. of),28,M,18,Head of Family,Roman Catholic,Read and write,Labourer (General),Married,4,2,1,Limerick City,,,627276
+2521927,1911,Limerick,McCarthy,Mary,Garryowen East,Limerick No. 6 Urban (Pt. of),25,F,18,Wife,Roman Catholic,Read and write,,Married,4,2,1,Limerick City,,,627276
+2521928,1911,Limerick,McCarthy,Katie,Garryowen East,Limerick No. 6 Urban (Pt. of),0,F,18,Daughter,Roman Catholic,Cannot read,,Single,,,,Limerick City,,,627276
+2522657,1911,Limerick,McCarthy,John,John Street East,Limerick No. 6 Urban (Pt. of),36,M,12.1,Boarder,Roman Catholic,Read and write,Labourer,Single,,,,Tipperary,,,627397
+2522739,1911,Limerick,McCarthy,Peter,Lock Quay,Limerick No. 6 Urban (Pt. of),40,M,3.3,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,,,Limerick City,,,627417
+2522740,1911,Limerick,McCarthy,Mary,Lock Quay,Limerick No. 6 Urban (Pt. of),38,F,3.3,Wife,Roman Catholic,Cannot read,Factory Hand,Married,13,7,4,Limerick City,,,627417
+2522741,1911,Limerick,McCarthy,Annie,Lock Quay,Limerick No. 6 Urban (Pt. of),10,F,3.3,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Limerick City,,,627417
+2522742,1911,Limerick,McCarthy,Nora,Lock Quay,Limerick No. 6 Urban (Pt. of),8,F,3.3,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Limerick City,,,627417
+2522743,1911,Limerick,McCarthy,Joseph,Lock Quay,Limerick No. 6 Urban (Pt. of),5,M,3.3,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Limerick City,,,627417
+2522744,1911,Limerick,McCarthy,Christy,Lock Quay,Limerick No. 6 Urban (Pt. of),2,M,3.3,Son,Roman Catholic,Cannot read,,Single,,,,Limerick City,,,627417
+2523239,1911,Limerick,McCarthy,Michael,Brennan's Row,Limerick No. 6 Urban,77,M,15,Head of Family,Roman Catholic,Can Read and write,Mechanical Fitter,Married,,,,Limerick City,English,,629041
+2523240,1911,Limerick,McCarthy,Mary,Brennan's Row,Limerick No. 6 Urban,77,F,15,Wife,Roman Catholic,Illiterate,,Married,57,,,Limerick City,English,,629041
+2523716,1911,Limerick,McCarthy,Bridget,Dillon's Lane,Limerick No. 6 Urban,71,F,1.2,Head of Family,Catholic,Read and write,,Widow,51,,,City of Limerick,,,629150
+2524403,1911,Limerick,McCarthy,William,Ascot Terrace,Limerick No. 4 Urban,48,M,26,Head of Family,Methodist,Read and write,Cashier Bacon Factory,Married,,,,Co Cork,,,630247
+2524404,1911,Limerick,McCarthy,Sarah,Ascot Terrace,Limerick No. 4 Urban,37,F,26,Wife,Methodist,Read and write,,Married,9,3,3,Waterford City,,,630247
+2524405,1911,Limerick,McCarthy,Burton,Ascot Terrace,Limerick No. 4 Urban,8,M,26,Son,Methodist,Read and write,Scholar,Single,,,,Limerick City,,,630247
+2524406,1911,Limerick,McCarthy,Leslie,Ascot Terrace,Limerick No. 4 Urban,5,M,26,Son,Methodist,Cannot read,Scholar,Single,,,,Limerick City,,,630247
+2524407,1911,Limerick,McCarthy,Florence,Ascot Terrace,Limerick No. 4 Urban,2,F,26,Daughter,Methodist,Cannot read,,Single,,,,Limerick City,,,630247
+2525819,1911,Limerick,McCarthy,Julia,South Circular Road,Limerick No. 4 Urban,48,F,5,Head of Family,Roman Catholic,Read and write,Living on Intrest,Single,,,,Limerick,English,,630441
+2526026,1911,Limerick,McCarthy,Hanna,South Circular Road,Limerick No. 4 Urban,20,F,49,,Roman Catholic,Read and write,Student of Teaching Profession,Single,,,,Co Cork,,,630482
+2526085,1911,Limerick,McCarthy,Catherine,South Circular Road,Limerick No. 4 Urban,22,F,49,,Roman Catholic,Read and write,Student of Teaching Profession,Single,,,,Cork,,,630482
+2526727,1911,Limerick,McCarthy,Robert,Hartstonge Street Lower,Limerick No. 4 Urban,17,M,12,Boarder,Church of Ireland,Read and write,Grocer Apprentice,Single,,,,County Tipperary,,,630941
+2527318,1911,Limerick,McCarthy,Sarah,Laurel Hill Avenue,Limerick No. 4 Urban,23,F,9,Assistant,Roman Catholic,Read and write,Refaration Sister,Religious,,,,Co Cork,,,631102
+2527366,1911,Limerick,McCarthy,Florence,Laurel Hill Avenue,Limerick No. 4 Urban,17,F,11,,Catholic,Read and write,Pupil,Single,,,,Limerick,Irish and English,,631104
+2527652,1911,Limerick,McCarthy,Thomas,Madden's Lane,Limerick No. 4 Urban,36,M,1,Relative,Catholic,Can read and write,Genl Labourer,Single,,,,City of Limerick,Irish and English,,631135
+2527924,1911,Limerick,McCarthy,John,Military Road (Pt. of),Limerick No. 4 Urban,40,M,38,Head of Family,Roman Catholic,Read and write,Post Office Clerk,Married,5,3,3,Limerick City,,,631191
+2527925,1911,Limerick,McCarthy,Frances,Military Road (Pt. of),Limerick No. 4 Urban,30,F,38,Wife,Roman Catholic,Read and write,,Married,5,3,3,Dublin City,,,631191
+2527926,1911,Limerick,McCarthy,Mary,Military Road (Pt. of),Limerick No. 4 Urban,4,F,38,Daughter,Roman Catholic,Cannot read,,Single,,,,Limerick City,,,631191
+2527927,1911,Limerick,McCarthy,Kathleen,Military Road (Pt. of),Limerick No. 4 Urban,3,F,38,Daughter,Roman Catholic,Cannot read,,Single,,,,Limerick City,,,631191
+2527928,1911,Limerick,McCarthy,Eileen,Military Road (Pt. of),Limerick No. 4 Urban,1,F,38,Daughter,Roman Catholic,Cannot read,,Single,,,,Limerick City,,,631191
+2528285,1911,Limerick,McCarthy,Emma,Military Road (Pt. of),Limerick No. 4 Urban,50,F,57,,Roman Catholic,Can read and write,Teacher,Widow,,,,City of Limerick,,,631263
+2530857,1911,Limerick,McCarthy,Mary,Cecil Street Upper,Limerick No. 5 Urban,75,F,44,Head of Family,R C,Read and write,Hotel Proprietress,Widow,,6,4,Kings County,,,632021
+2530858,1911,Limerick,McCarthy,Annie,Cecil Street Upper,Limerick No. 5 Urban,36,F,44,Daughter,R C,Read and write,,Single,,,,Limerick City,,,632021
+2531675,1911,Limerick,McCarthy,William,Glentworth Street (Pt. of),Limerick No. 5 Urban,65,M,22,Head of Family,Roman Catholic,Read and write,Clerk Saving Bank,Married,41,14,6,Co Limerick,,,903645
+2531676,1911,Limerick,McCarthy,Catherine,Glentworth Street (Pt. of),Limerick No. 5 Urban,63,F,22,Wife,Roman Catholic,Read and write,,Married,41,14,6,Co Clare,,,903645
+2531897,1911,Limerick,McCarthy,John,Hall's Lane,Limerick No. 5 Urban,0,M,2,Relative,Roman Catholic,Cannot,,Single,,,,,,,903681
+2532094,1911,Limerick,McCarthy,Justin,Henry Street,Limerick No. 5 Urban,17,M,7.2,,Roman Catholic,Read and write,Pupil,Single,,,,Limerick County,Irish and English,,903718
+2532802,1911,Limerick,McCarthy,Magaret,Mallow Street Upper,Limerick No. 5 Urban,47,F,27,Servant,Church of Ireland,Read and write,Cook Domestic Servant,Single,,,,Co Limerick,,,903854
+2532832,1911,Limerick,McCarthy,Mary,Moyles Street,Limerick No. 5 Urban,72,F,2.2,Head of Family,Roman Catholic,Cannot read,Lace Worker Retired Old age Pensioner,Single,,,,Limerick City,,,903859
+2532903,1911,Limerick,McCarthy,Mary Margaret,Moyles Street,Limerick No. 5 Urban,71,F,12.2,Head of Family,Roman Catholic,Read and write,Dress Maker,Married,30,,,Limerick City,,,903877
+2534315,1911,Limerick,McCarthy,John,Bilboa,Bilboa,52,M,8,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,English,,643147
+2534316,1911,Limerick,McCarthy,Mary,Bilboa,Bilboa,45,F,8,Wife,Roman Catholic,Read and write,,Married,16,1,1,Co Limerick,English,,643147
+2534317,1911,Limerick,McCarthy,John Joseph,Bilboa,Bilboa,8,M,8,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,643147
+2534318,1911,Limerick,McCarthy,Timothy,Bilboa,Bilboa,79,M,8,Father,Roman Catholic,Read and write,Farmer Retired,Widower,,,,Co Limerick,English,,643147
+2535088,1911,Limerick,McCarthy,Michael,Shanacloon,Bilboa,55,M,6,Head of Family,R Catholic Church,Read and write,Farmer,Married,,,,Co Limerick,English,,643295
+2535089,1911,Limerick,McCarthy,Johanna,Shanacloon,Bilboa,50,F,6,Wife,R Catholic Church,Read and write,,Married,22,7,4,Co Limerick,English,,643295
+2535090,1911,Limerick,McCarthy,Mary,Shanacloon,Bilboa,18,F,6,Daughter,R Catholic Church,Read and write,,Single,,,,Co Limerick,English,,643295
+2535091,1911,Limerick,McCarthy,Willie,Shanacloon,Bilboa,17,M,6,Son,R Catholic Church,Read and write,,Single,,,,Co Limerick,English,,643295
+2535092,1911,Limerick,McCarthy,Norah,Shanacloon,Bilboa,16,F,6,Daughter,R Catholic Church,Read and write,,Single,,,,Co Limerick,English,,643295
+2535093,1911,Limerick,McCarthy,Madge,Shanacloon,Bilboa,15,F,6,Daughter,R Catholic Church,Read and write,Scholar,,,,,Co Limerick,English,,643295
+2535222,1911,Limerick,McCarthy,Anne,Castlegarde,Doon South,69,F,7,Sister,R Catholic,Cannot read or write,,Married,48,4,3,Co Limerick,,Blind,643320
+2618555,1911,Limerick,McCarthy,Owen,Perry Street Terrace,Limerick No. 5 Urban,67,M,19,Head of Family,Roman Catholic,Read and write,Skin and Iron Merchant Commercial,Married,,,,City Limerick,,,632119
+2618556,1911,Limerick,McCarthy,Michael J,Perry Street Terrace,Limerick No. 5 Urban,35,M,19,Son,Roman Catholic,Read and write,Accountant Iron and Skin Commercial,Single,,,,City Limerick,,,632119
+2618557,1911,Limerick,McCarthy,Andrew P,Perry Street Terrace,Limerick No. 5 Urban,30,M,19,Son,Roman Catholic,Read and write,Accountant Iron and Skin,Single,,,,City Limerick,,,632119
+2619489,1911,Limerick,McCarthy,Annie,Walsh's Lane (Off Carey's Road),Limerick No. 5 Urban,64,F,2,Head of Family,Roman Catholic,Read and write,Seamstress,Single,,,,City of Limerick,,,632298
+2620898,1911,Limerick,McCarthy,William,Cappamore Town,Cappamore,48,M,2,Head of Family,Roman Catholic,Yes,Shopkeeper and Farmer,Widower,20,9,7,County Limerick,,,633159
+2620899,1911,Limerick,McCarthy,John,Cappamore Town,Cappamore,26,M,2,Son,Roman Catholic,Yes,,,,,,County Limerick,,,633159
+2620900,1911,Limerick,McCarthy,Eilly,Cappamore Town,Cappamore,18,F,2,Daughter,Roman Catholic,Yes,Scholar,,,,,County Limerick,,Lost One Eye,633159
+2620901,1911,Limerick,McCarthy,Joseph,Cappamore Town,Cappamore,14,M,2,Son,Roman Catholic,Yes,Scholar,,,,,County Limerick,,,633159
+2620902,1911,Limerick,McCarthy,William,Cappamore Town,Cappamore,9,M,2,Son,Roman Catholic,Yes,Scholar,,,,,County Limerick,,,633159
+2620917,1911,Limerick,McCarthy,John,Cappamore Town,Cappamore,35,M,3,Servant,Roman Catholic,Read and write,General Labourer,Single,,,,Co Kerry,,,633160
+2620929,1911,Limerick,McCarthy,James,Cappamore Town,Cappamore,25,M,8.1,Head of Family,Roman Catholic,Read and write,National Teacher,Married,0,,,Co Limerick,,,633165
+2620930,1911,Limerick,McCarthy,Annie,Cappamore Town,Cappamore,24,F,8.1,Wife,Roman Catholic,Read and write,,Married,0,,,Co Limerick,,,633165
+2621014,1911,Limerick,McCarthy,Mary,Cappamore Town,Cappamore,52,F,33,Head of Family,Roman Catholic,Read and write,Shopkeepers,Widow,2,1,1,County Limerick,,,633191
+2621015,1911,Limerick,McCarthy,Justin,Cappamore Town,Cappamore,20,M,33,Son,Roman Catholic,Read and write,Shopkeepers,Single,,,,Newyork U S A,,,633191
+2621169,1911,Limerick,McCarthy,Katherine,Cappamore Town,Cappamore,64,F,65,Mother in law,Roman Catholic,Read and write,,Widow,39,5,2,County Limerick,,,633226
+2622380,1911,Limerick,McCarthy,Mary,Ashroe,Glenstal,35,F,21,Servant,Roman Catholic,Read and write,Parlormaid Domestic,Married,4,1,1,Co Limerick,,,633493
+2772944,1911,Limerick,McCarthy,Johanna,Main Street,Croom,73,F,35,,Roman Catholic,Read and write,Boarding House Keeper,Single,,,,County Limerick,,,617557
+2772959,1911,Limerick,McCarthy,Mary,Main Street,Croom,19,F,39,Servant,Roman Catholic,Read and write,Domestic,Single,,,,Co Limerick,,,617560
+2773030,1911,Limerick,McCarthy,John,Main Street,Croom,19,M,57,Boarder,R C,Read and write,Boarder,Single,,,,Co Cork,,,617576
+2773279,1911,Limerick,McCarthy,John,Carnane,Fedamore,44,M,2,Head of Family,R Catholic,Cannot read,Tinsmith,Married,,,,Co Tipperary,,,617638
+2773280,1911,Limerick,McCarthy,Norah,Carnane,Fedamore,40,F,2,Wife,R Catholic,Read only,,Married,22,9,6,Co Cork,,,617638
+2773281,1911,Limerick,McCarthy,Margaret,Carnane,Fedamore,12,F,2,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,617638
+2773282,1911,Limerick,McCarthy,Charles,Carnane,Fedamore,10,M,2,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,617638
+2773283,1911,Limerick,McCarthy,John,Carnane,Fedamore,8,M,2,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,617638
+2773284,1911,Limerick,McCarthy,Mary,Carnane,Fedamore,6,F,2,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,617638
+2773294,1911,Limerick,McCarthy,Mary,Carnane,Fedamore,69,F,6,Head of Family,Roman Catholic,Read,Farmer,Single,,,,Co Limk,,,617642
+2773295,1911,Limerick,McCarthy,Patrick,Carnane,Fedamore,28,M,6,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Limk,,,617642
+2773406,1911,Limerick,McCarthy,Bridget,Castlequarter,Fedamore,39,F,14,Sister,Roman Catholic,Read and write,,Married,20,6,4,Co Limerick,,,617670
+2773407,1911,Limerick,McCarthy,Michael,Castlequarter,Fedamore,15,M,14,Nephew,Roman Catholic,Cannot read or write,,Single,,,,Co Limerick,,Imbecile,617670
+2773408,1911,Limerick,McCarthy,Thomas,Castlequarter,Fedamore,5,M,14,Nephew,Roman Catholic,Cannot read or write,Scholar,Single,,,,Newyork,,,617670
+2773409,1911,Limerick,McCarthy,Frank,Castlequarter,Fedamore,3,M,14,Nephew,Roman Catholic,Cannot read or write,Scholar,Single,,,,Co Limerick,,,617670
+2773410,1911,Limerick,McCarthy,Margaret,Castlequarter,Fedamore,1,F,14,Niece,Roman Catholic,Cannot read or write,,Single,,,,Co Limerick,,,617670
+2774530,1911,Limerick,McCarthy,Mary,Bruff Town,Bruff,12,F,12,Grand Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,618150
+2774531,1911,Limerick,McCarthy,Margaret,Bruff Town,Bruff,11,F,12,Grand Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,618150
+2775904,1911,Limerick,McCarthy,John,Abbeyfarm,Kilmallock,32,M,1,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Married,2,1,1,Co Limerick,,,621732
+2775905,1911,Limerick,McCarthy,Eliza,Abbeyfarm,Kilmallock,30,F,1,Wife,Roman Catholic,Read and write,,Married,2,1,1,Co Limerick,,,621732
+2775906,1911,Limerick,McCarthy,Kate,Abbeyfarm,Kilmallock,1,F,1,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,621732
+2776086,1911,Limerick,McCarthy,Katie,Ballycullane,Kilmallock,20,F,2,Servant,Roman Catholic,Read and write,Housemaid Domestic Servant,Single,,,,Co Kerry,,,621764
+2776138,1911,Limerick,McCarthy,Daniel F,Bawntard South,Kilmallock,38,M,2,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,621776
+2776139,1911,Limerick,McCarthy,Margaret Teresa,Bawntard South,Kilmallock,24,F,2,Wife,Roman Catholic,Read and write,Farmer,Married,2,1,1,Co Limerick,,,621776
+2776166,1911,Limerick,McCarthy,James,Breesheen South,Kilmallock,62,M,4,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Married,,,,Co Limerick,English,,621782
+2776167,1911,Limerick,McCarthy,Johana,Breesheen South,Kilmallock,50,F,4,Wife,Roman Catholic,Read only,,Married,24,7,6,Co Cork,English,,621782
+2776168,1911,Limerick,McCarthy,Callaghan,Breesheen South,Kilmallock,23,M,4,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,7,6,Co Limerick,English,,621782
+2776169,1911,Limerick,McCarthy,Mathew,Breesheen South,Kilmallock,20,M,4,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Limerick,English,,621782
+2776170,1911,Limerick,McCarthy,James,Breesheen South,Kilmallock,15,M,4,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,621782
+2776171,1911,Limerick,McCarthy,Johana,Breesheen South,Kilmallock,8,F,4,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,621782
+2776217,1911,Limerick,McCarthy,John,Coolroe,Kilmallock,48,M,6,Servant,Roman Catholic,Read and write,General Labourer,Single,,,,Co Limerick,Irish and English,,621791
+2776367,1911,Limerick,McCarthy,Lawrence,Glenfield,Kilmallock,56,M,8,Head of Family,Roman Catholic,Read and write,Farmer,Married,18,2,2,Co Limerick,,,621822
+2776368,1911,Limerick,McCarthy,Kate,Glenfield,Kilmallock,56,F,8,Wife,Roman Catholic,Read and write,,Married,18,2,2,Co Limerick,,,621822
+2776369,1911,Limerick,McCarthy,Daniel,Glenfield,Kilmallock,15,M,8,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Limerick,,,621822
+2776370,1911,Limerick,McCarthy,Patrick,Glenfield,Kilmallock,10,M,8,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,621822
+2776385,1911,Limerick,McCarthy,Maria,Glenfield,Kilmallock,60,F,12,Head of Family,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,621826
+2776386,1911,Limerick,McCarthy,Margret,Glenfield,Kilmallock,40,F,12,Sister,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,621826
+2776695,1911,Limerick,McCarthy,Callaghan,Treanlewis,Kilmallock,46,M,1,Head of Family,Roman Catholic,Read and write,Agl Labourer,Married,10,8,7,Co Limerick,,,621891
+2776696,1911,Limerick,McCarthy,Margaret,Treanlewis,Kilmallock,30,F,1,Wife,Roman Catholic,Read and write,,Married,10,8,7,Co Limerick,,,621891
+2776697,1911,Limerick,McCarthy,Mary,Treanlewis,Kilmallock,7,F,1,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,621891
+2776698,1911,Limerick,McCarthy,Hannah,Treanlewis,Kilmallock,5,F,1,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,621891
+2776699,1911,Limerick,McCarthy,Catherine,Treanlewis,Kilmallock,4,F,1,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,621891
+2776700,1911,Limerick,McCarthy,John,Treanlewis,Kilmallock,4,M,1,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,621891
+2776701,1911,Limerick,McCarthy,Julia,Treanlewis,Kilmallock,3,F,1,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,621891
+2776702,1911,Limerick,McCarthy,Margaret,Treanlewis,Kilmallock,0,F,1,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,621891
+2776703,1911,Limerick,McCarthy,Thomas,Treanlewis,Kilmallock,60,M,1,Visitor,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Limerick,,,621891
+2776720,1911,Limerick,McCarthy,John,Chapel Lane,Kilmallock,36,M,1,Boarder,Roman Catholic,Read and write,Carman,Single,,,,Co Limerick,,,621896
+2776767,1911,Limerick,McCarthy,Nellie,Emmet Street,Kilmallock,0,F,5,Boarder,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,621906
+2777629,1911,Limerick,McCarthy,Patrick,Montpelier Town,Castleconnell,25,M,30,Head of Family,R Catholic,Can read only,Horse Dealer (Blocker),Married,,,,Co Limerick,,,623129
+2777630,1911,Limerick,McCarthy,Bridget,Montpelier Town,Castleconnell,23,F,30,Wife,R Catholic,Read and write,,Married,3,1,1,Co Limerick,,,623129
+2777631,1911,Limerick,McCarthy,Michael,Montpelier Town,Castleconnell,1,M,30,Son,R Catholic,Cannot read,,Single,,,,Co Limerick,,,623129
+2782208,1911,Limerick,McCarthy,Catherine,Derreen,Kilmoylan,22,F,22,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,634322
+2782253,1911,Limerick,McCarthy,Mary,Derreen,Kilmoylan,60,F,29,Head of Family,Roman Catholic,Read and write,Widow of A Labourer,Widow,,,,Co Kerry,,,634329
+2782254,1911,Limerick,McCarthy,John,Derreen,Kilmoylan,14,M,29,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Limerick,,,634329
+2782255,1911,Limerick,McCarthy,Mary,Derreen,Kilmoylan,11,F,29,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,634329
+2782376,1911,Limerick,McCarthy,Thomas,Derreen,Kilmoylan,23,M,55,Servant,R Catholic,Read and write,Farm Servant,Single,,,,Kerry,,,634354
+2783204,1911,Limerick,McCarthy,Michael,Ballynatona,Kilbeheny,38,M,2,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Co Cork,Irish and English,,635159
+2783205,1911,Limerick,McCarthy,Catherine,Ballynatona,Kilbeheny,73,F,2,Mother,Roman Catholic,Read and write,,Widow,,,,Co Limerick,Irish and English,,635159
+2783206,1911,Limerick,McCarthy,Ellen,Ballynatona,Kilbeheny,42,F,2,Sister,Roman Catholic,Read and write,,Single,,,,Co Cork,Irish and English,,635159
+2783207,1911,Limerick,McCarthy,Nora,Ballynatona,Kilbeheny,40,F,2,Sister,Roman Catholic,Read and write,,Single,,,,Co Cork,Irish and English,,635159
+2783208,1911,Limerick,McCarthy,Bridget,Ballynatona,Kilbeheny,32,F,2,Sister,Roman Catholic,Read and write,,Single,,,,Co Limerick,Irish and English,,635159
+2783209,1911,Limerick,McCarthy,John,Ballynatona,Kilbeheny,30,M,2,Brother,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Limerick,Irish and English,,635159
+2783810,1911,Limerick,McCarthy,Ellen,Geeragh,Kilglass,27,F,12,House Keeper,R Catholic,Read and write,Spinster,Single,,,,Tipperary,,,635285
+2784245,1911,Limerick,McCarthy,Mary,Ballaghbehy,Dromtrasna,19,F,39,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Limerick,,,635872
+2785089,1911,Limerick,McCarthy,John,"Dromtrasna, South",Dromtrasna,45,M,4,Head of Family,Roman Catholic,Cant read or write,Farm Labourer,Married,,,,Co Limerick,Irish and English,,636015
+2785090,1911,Limerick,McCarthy,Mary,"Dromtrasna, South",Dromtrasna,38,F,4,Wife,Roman Catholic,Cant read or write,,Married,15,7,7,Co Limerick,Irish and English,,636015
+2785091,1911,Limerick,McCarthy,John,"Dromtrasna, South",Dromtrasna,9,M,4,Son,Roman Catholic,Can read and write,Scholar,Single,,,,Co Limerick,,,636015
+2785092,1911,Limerick,McCarthy,Timothy,"Dromtrasna, South",Dromtrasna,4,M,4,Son,Roman Catholic,Can read and write,Scholar,Single,,,,Co Limerick,,,636015
+2785093,1911,Limerick,McCarthy,Patrick,"Dromtrasna, South",Dromtrasna,2,M,4,Son,Roman Catholic,Cant read or write,,Single,,,,Co Limerick,,,636015
+2785094,1911,Limerick,McCarthy,Cornelius,"Dromtrasna, South",Dromtrasna,1,M,4,Son,Roman Catholic,Cant read or write,,Single,,,,Co Limerick,,,636015
+2785095,1911,Limerick,McCarthy,Mary,"Dromtrasna, South",Dromtrasna,7,F,4,Daughter,Roman Catholic,Cant read or write,Scholar,Single,,,,Co Limerick,,,636015
+2785096,1911,Limerick,McCarthy,Ellen,"Dromtrasna, South",Dromtrasna,5,F,4,Daughter,Roman Catholic,Cant read or write,Scholar,Single,,,,Co Limerick,,,636015
+2785097,1911,Limerick,McCarthy,Margaret,"Dromtrasna, South",Dromtrasna,80,F,4,Mother,Roman Catholic,Cant read or write,,Widow,,,,Co Limerick,Irish and English,,636015
+2785191,1911,Limerick,McCarthy,Simon,"Dromtrasna, South",Dromtrasna,72,M,21,Head of Family,Roman Catholic,Cant read or write,Farmer,Married,,,,Co Limerick,Irish and English,,636032
+2785192,1911,Limerick,McCarthy,Mary,"Dromtrasna, South",Dromtrasna,67,F,21,Wife,Roman Catholic,Cant read or write,,Married,42,10,10,Co Limerick,Irish and English,,636032
+2785193,1911,Limerick,McCarthy,Daniel,"Dromtrasna, South",Dromtrasna,37,M,21,Son,Roman Catholic,Can read and write,Farmers Son,Single,,,,Co Limerick,Irish and English,,636032
+2785194,1911,Limerick,McCarthy,Kate,"Dromtrasna, South",Dromtrasna,30,F,21,Daughter,Roman Catholic,Can read and write,,Single,,,,Co Limerick,Irish and English,,636032
+2785203,1911,Limerick,McCarthy,James,"Dromtrasna, South",Dromtrasna,40,M,23,Head of Family,R Catholic,Can read and write,Farmer,Married,,,,Limerick,Irish and English,,636034
+2785204,1911,Limerick,McCarthy,James,"Dromtrasna, South",Dromtrasna,42,F,23,Wife,R Catholic,Can read and write,,Married,6,3,3,Limerick,Irish and English,,636034
+2785205,1911,Limerick,McCarthy,Denis,"Dromtrasna, South",Dromtrasna,5,M,23,Son,R Catholic,Cant read or write,,Single,,,,Limerick,,,636034
+2785206,1911,Limerick,McCarthy,Ellie May,"Dromtrasna, South",Dromtrasna,2,F,23,Daughter,R Catholic,Cant read or write,,Single,,,,Limerick,,,636034
+2785207,1911,Limerick,McCarthy,John,"Dromtrasna, South",Dromtrasna,0,M,23,Son,R Catholic,Cant read or write,,Single,,,,Limerick,,,636034
+2785208,1911,Limerick,McCarthy,D,"Dromtrasna, South",Dromtrasna,74,F,23,Mother,R Catholic,Cant read or write,,Single,,,,Limerick,Irish and English,,636034
+2785209,1911,Limerick,McCarthy,Denis,"Dromtrasna, South",Dromtrasna,38,M,23,Son,R Catholic,Can read and write,Labourer,Single,,,,Limerick,Irish and English,,636034
+2785210,1911,Limerick,McCarthy,Katerine,"Dromtrasna, South",Dromtrasna,28,F,23,Daughter,R Catholic,Can read and write,,Single,,,,Limerick,Irish and English,,636034
+2785211,1911,Limerick,McCarthy,Wm,"Dromtrasna, South",Dromtrasna,22,M,23,Son,R Catholic,Can read and write,Carpenter,Single,,,,Limerick,Irish and English,,636034
+2785212,1911,Limerick,McCarthy,Katerine,"Dromtrasna, South",Dromtrasna,12,F,23,Servant,R Catholic,Can read and write,Fm Servant,Single,,,,Limerick,Irish and English,,636034
+2785731,1911,Limerick,McCarthy,Norah,Knocknadiha,Glengort,22,F,9,Niece,Roman Catholic,Read and write,,Single,,,,Co Cork,,,636130
+2785732,1911,Limerick,McCarthy,James,Knocknadiha,Glengort,20,M,9,Nephew,Roman Catholic,Read and write,,Single,,,,Co Cork,,,636130
+2785803,1911,Limerick,McCarthy,John,Knocknadiha,Glengort,56,M,25,Head of Family,Roman Catholic,Cannot,Caretaker,Married,,,,Co Limerick,,,636146
+2785804,1911,Limerick,McCarthy,Ellen,Knocknadiha,Glengort,55,F,25,Wife,Roman Catholic,Read and write,,Married,34,8,6,Co Limerick,Irish and English,,636146
+2785805,1911,Limerick,McCarthy,Moses,Knocknadiha,Glengort,22,M,25,Son,Roman Catholic,Read and write,Post Man,Single,,,,Co Limerick,Irish and English,,636146
+2785806,1911,Limerick,McCarthy,John,Knocknadiha,Glengort,20,M,25,Son,Roman Catholic,Read and write,Harness Maker,Single,,,,Co Limerick,Irish and English,,636146
+2785807,1911,Limerick,McCarthy,Ellen,Knocknadiha,Glengort,14,F,25,Daughter,Roman Catholic,Scholar,,Single,,,,Co Limerick,Irish and English,,636146
+2785941,1911,Limerick,McCarthy,Jeremiah,Tournafulla,Glengort,32,M,19,Servant,Catholic Religion,Read and write,Farm Servant,Single,,,,Co Cork,,,636170
+2786715,1911,Limerick,McCarthy,Patrick,Mountcollins,Mountcollins,49,M,10,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Married,,,,Co Limerick,Irish and English,,636305
+2786716,1911,Limerick,McCarthy,Julia,Mountcollins,Mountcollins,49,F,10,Wife,Roman Catholic,Read and write,,Married,18,8,6,Co Limerick,Irish and English,,636305
+2786717,1911,Limerick,McCarthy,John,Mountcollins,Mountcollins,14,M,10,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,636305
+2786718,1911,Limerick,McCarthy,Statia,Mountcollins,Mountcollins,12,F,10,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,636305
+2786719,1911,Limerick,McCarthy,Denis,Mountcollins,Mountcollins,11,M,10,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,636305
+2786720,1911,Limerick,McCarthy,Patrick,Mountcollins,Mountcollins,8,M,10,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,636305
+2786721,1911,Limerick,McCarthy,Daniel,Mountcollins,Mountcollins,6,M,10,Son,Roman Catholic,Cannot write,Scholar,Single,,,,Co Limerick,,,636305
+2786722,1911,Limerick,McCarthy,Hanora,Mountcollins,Mountcollins,89,F,10,Mother,Roman Catholic,Cannot,Retired Domestic Servant,Widow,,,,Co Limerick,Irish and English,,636305
+2787249,1911,Limerick,McCarthy,Mary,Knockbrack,Port,56,F,23,Head of Family,Roman Catholic,Read and write,,Widow,,10,8,Co Limerick,,,636409
+2787250,1911,Limerick,McCarthy,William,Knockbrack,Port,34,M,23,Son,Roman Catholic,Read and write,General Practitioner MBRUI,Single,,,,Co Limerick,,,636409
+2787251,1911,Limerick,McCarthy,Philip,Knockbrack,Port,26,M,23,Son,Roman Catholic,Read and write,General Practitioner IRCOZ,Single,,,,Co Limerick,,,636409
+2787402,1911,Limerick,McCarthy,John,Knocknasnaa,Port,70,M,26,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Married,,,,County Limerick,,,636441
+2787403,1911,Limerick,McCarthy,Johanna,Knocknasnaa,Port,69,F,26,Wife,Roman Catholic,Cannot read,,Married,40,5,4,County Limerick,,,636441
+2787404,1911,Limerick,McCarthy,Thomas,Knocknasnaa,Port,26,M,26,Son,Roman Catholic,Read and write,,Single,,,,County Limerick,,,636441
+2787405,1911,Limerick,McCarthy,Hannie,Knocknasnaa,Port,33,F,26,Daughter,Roman Catholic,Read and write,,Single,,,,County Limerick,,,636441
+2787509,1911,Limerick,McCarthy,Patrick,Knocknasnaa,Port,27,M,42.2,Head of Family,Roman Catholic,Read and write,National Teacher,Single,,,,Co Limerick,Irish and English,,636459
+2787510,1911,Limerick,McCarthy,Norah,Knocknasnaa,Port,20,F,42.2,Sister,Roman Catholic,Read and write,National Teacher,Single,,,,Co Limerick,Irish and English,,636459
+2787511,1911,Limerick,McCarthy,John,Knocknasnaa,Port,18,M,42.2,Brother,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,636459
+2787512,1911,Limerick,McCarthy,Margaret,Knocknasnaa,Port,13,F,42.2,Sister,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,636459
+2787514,1911,Limerick,McCarthy,Michael,Knocknasnaa,Port,33,M,43,Head of Family,R Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,636460
+2787515,1911,Limerick,McCarthy,Nellie,Knocknasnaa,Port,28,F,43,Wife,R Catholic,Read and write,Farmer,Married,4,,,Co Limerick,,,636460
+2787516,1911,Limerick,McCarthy,Margaret,Knocknasnaa,Port,28,F,43,Sister,R Catholic,Read and write,Farmer,Single,,,,Co Limerick,,,636460
+2787517,1911,Limerick,McCarthy,John,Knocknasnaa,Port,99,M,43,Grand Father,R Catholic,Read and write,Farmer,Widower,,,,Co Limerick,Irish and English,Deaf,636460
+2787529,1911,Limerick,McCarthy,Francis,Knocknasnaa,Port,25,M,45,Head of Family,Roman Catholic,Read and write,Farmer,Married,1,,,Co Limerick,,,636462
+2787530,1911,Limerick,McCarthy,Kate,Knocknasnaa,Port,35,F,45,Wife,Roman Catholic,Read and write,Farmer,Married,1,,,Co Limerick,,,636462
+2787531,1911,Limerick,McCarthy,Mary,Knocknasnaa,Port,78,F,45,Grand Mother,Roman Catholic,Cannot read or write,,Widow,50,14,2,Co Limerick,Irish and English,Blind,636462
+2787532,1911,Limerick,McCarthy,Dan,Knocknasnaa,Port,17,M,45,Brother,Roman Catholic,Read and write,Labourer,Single,,,,Co Limerick,,,636462
+2787602,1911,Limerick,McCarthy,Margaret,Port,Port,43,F,10,Wife,Roman Catholic,Read and write,,Married,11,5,3,Kerry,,,636476
+2787617,1911,Limerick,McCarthy,Jeremiah,Port,Port,54,M,13,Head of Family,R C,Read and write,Labourer General,Married,,,,Co Limerick,Irish,,636479
+2787618,1911,Limerick,McCarthy,Margaret,Port,Port,44,F,13,Wife,R C,Read and write,,Married,26,,,Co Limerick,,,636479
+2787649,1911,Limerick,McCarthy,Francis,Port,Port,28,M,18,Head of Family,Roman Catholic,Can read and write,Farmer,Single,,,,Co Limerick,English,,636484
+2787650,1911,Limerick,McCarthy,Lizzie,Port,Port,22,F,18,Sister,Roman Catholic,Can read and write,,Single,,,,Co Limerick,English,,636484
+2787651,1911,Limerick,McCarthy,Timothy,Port,Port,17,M,18,Brother,Roman Catholic,Can read and write,,Single,,,,Co Limerick,English,,636484
+2787735,1911,Limerick,McCarthy,Eugene,Port,Port,20,M,32,Servant,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Limerick,,,636498
+2787770,1911,Limerick,McCarthy,Florence,Port,Port,49,M,39,Head of Family,R Catholic,Cannot read,Railway Labourer,Married,7,5,4,Co Kerry,,,636505
+2787771,1911,Limerick,McCarthy,Johanna,Port,Port,55,F,39,Wife,R Catholic,Read and write,,Married,7,5,4,Co Kerry,,,636505
+2787772,1911,Limerick,McCarthy,Denis,Port,Port,15,M,39,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,636505
+2787785,1911,Limerick,McCarthy,Eugene,Port,Port,13,M,42,Son Illegitimate,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,636508
+2789430,1911,Limerick,McCarthy,James,Ardagh,Ardagh,76,M,1,Father in Law,Roman Catholic,Read and write,General Labourer,Married,,,,Co Limerick,,,636812
+2789431,1911,Limerick,McCarthy,Mary,Ardagh,Ardagh,70,F,1,Mother in Law,Roman Catholic,Read and write,,Married,48,10,7,Co Limerick,,,636812
+2789432,1911,Limerick,McCarthy,James,Ardagh,Ardagh,27,M,1,Brother in Law,Roman Catholic,Read and write,General Labourer,Single,,,,Co Limerick,,,636812
+2789458,1911,Limerick,McCarthy,Thomas,Ardvone,Ardagh,32,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Cork,,,636820
+2789459,1911,Limerick,McCarthy,Mary,Ardvone,Ardagh,32,F,1,Wife,Roman Catholic,Read and write,,Married,0,,,Co Limerick,,,636820
+2789460,1911,Limerick,McCarthy,Mary,Ardvone,Ardagh,72,F,1,Mother,Roman Catholic,Read and write,,Widow,,,,Co Limerick,,,636820
+2789629,1911,Limerick,McCarthy,Margaret,Ballyregan,Mahoonagh,76,F,1,Head of Family,Roman Catholic,Read,Retired Servant,Widow,,,,Limerick,,,639310
+2789630,1911,Limerick,McCarthy,Denis,Ballyregan,Mahoonagh,25,M,1,Son,Roman Catholic,Read and write,Postman,Single,,,,Limerick,,,639310
+2789687,1911,Limerick,McCarthy,John,Curragh,Mahoonagh,64,M,10,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Limerick,,,639322
+2789770,1911,Limerick,McCarthy,John J,Gortskagh,Mahoonagh,26,M,3,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Limerick,,,639344
+2789771,1911,Limerick,McCarthy,Mary,Gortskagh,Mahoonagh,50,F,3,Mother,Roman Catholic,Read and write,Farmer,Widow,,,,Limerick,Irish and English,,639344
+2789772,1911,Limerick,McCarthy,Charles,Gortskagh,Mahoonagh,24,M,3,Brother,Roman Catholic,Read and write,Farm Servant,Single,,,,Limerick,,,639344
+2789843,1911,Limerick,McCarthy,Ellen,Mahoonagh Beg,Mahoonagh,23,F,1,Servant,Catholic,Read and write,General Domestic Servant,Single,,,,Limerick,,,639357
+2789844,1911,Limerick,McCarthy,Timothy,Mahoonagh Beg,Mahoonagh,15,M,1,Servant,Catholic,Read and write,Farm Labourer,Single,,,,Limerick,,,639357
+2790102,1911,Limerick,McCarthy,Bridget,Moneedy,Newcastle Rural,33,F,1,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,639414
+2790215,1911,Limerick,McCarthy,John,Ballintubbrid,Newcastle Rural,47,M,7,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,County Limerick,,,639432
+2790216,1911,Limerick,McCarthy,Mary Elizabeth,Ballintubbrid,Newcastle Rural,43,F,7,Wife,Roman Catholic,Read and write,,Married,17,6,3,County Kerry,,,639432
+2790217,1911,Limerick,McCarthy,Eileen,Ballintubbrid,Newcastle Rural,15,F,7,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,County Tipperary,Irish and English,,639432
+2790218,1911,Limerick,McCarthy,William,Ballintubbrid,Newcastle Rural,13,M,7,Son,Roman Catholic,Read and write,Scholar,Single,,,,County Tipperary,Irish and English,,639432
+2790219,1911,Limerick,McCarthy,Mary,Ballintubbrid,Newcastle Rural,9,F,7,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,County Tipperary,,,639432
+2790220,1911,Limerick,McCarthy,Patrick,Ballintubbrid,Newcastle Rural,83,M,7,Father,Roman Catholic,Read and write,,Married,,,,County Limerick,,,639432
+2790221,1911,Limerick,McCarthy,Johanna,Ballintubbrid,Newcastle Rural,79,F,7,Mother,Roman Catholic,Read,,Married,49,7,4,County Limerick,,,639432
+2790350,1911,Limerick,McCarthy,Marian,Cullenagh,Newcastle Rural,64,F,3,Widow,Catholic Roman,Can read and write,,,,,5,New Castle W,,,639463
+2790351,1911,Limerick,McCarthy,Meta,Cullenagh,Newcastle Rural,34,F,3,Spinster,Catholic Roman,Read and write,,,,,,New Castle W,,,639463
+2790352,1911,Limerick,McCarthy,Charlott,Cullenagh,Newcastle Rural,30,F,3,Spinster,Catholic Roman,Read and write,,,,,,New Castle W,,,639463
+2790353,1911,Limerick,McCarthy,Henriatta,Cullenagh,Newcastle Rural,28,F,3,Spinster,Catholic Roman,Read and write,,,,,,New Castle W,,,639463
+2790456,1911,Limerick,McCarthy,Daniel,Treanboy,Newcastle Rural,42,M,3,Head of Family,Roman Catholic,Cannot read,Agricultural Labourer,Married,,,,Limerick,,,639490
+2790457,1911,Limerick,McCarthy,Mary,Treanboy,Newcastle Rural,30,F,3,Wife,Roman Catholic,Read and write,,Married,3,2,2,Limerick,,,639490
+2790458,1911,Limerick,McCarthy,Jeremiah,Treanboy,Newcastle Rural,3,M,3,Son,Roman Catholic,Cannot read,,Single,,,,Limerick,,,639490
+2790459,1911,Limerick,McCarthy,Bridget,Treanboy,Newcastle Rural,1,F,3,Daughter,Roman Catholic,Cannot read,,Single,,,,Limerick,,,639490
+2790460,1911,Limerick,McCarthy,Denis,Treanboy,Newcastle Rural,32,M,3,Brother,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Limerick,,,639490
+2791455,1911,Limerick,McCarthy,James,Knockane,Newcastle Urban,73,M,12,Head of Family,R Catholic,Read,Labourer,Married,,,,Co Limerick,Irish and English,,639708
+2791456,1911,Limerick,McCarthy,Ellen,Knockane,Newcastle Urban,72,F,12,Wife,R Catholic,Cannot read,,Married,34,4,4,Co Limerick,English,,639708
+2791457,1911,Limerick,McCarthy,John,Knockane,Newcastle Urban,30,M,12,Son,R Catholic,Cannot read,Labourer,Single,,,,Co Limerick,English,,639708
+2791458,1911,Limerick,McCarthy,Hannah,Knockane,Newcastle Urban,30,F,12,Daughter,R Catholic,Cannot read,,Single,,,,Co Limerick,English,,639708
+2791459,1911,Limerick,McCarthy,James,Knockane,Newcastle Urban,27,M,12,Son,R Catholic,Cannot read,Labourer,Single,,,,Co Limerick,English,,639708
+2792226,1911,Limerick,McCarthy,Mary,Bridge Street,Newcastle Urban,32,F,13,Servant,Roman Catholic,Read and write,General Servant (Domestic),Single,,,,Limerick,,,639828
+2792242,1911,Limerick,McCarthy,Grace,Bridge Street,Newcastle Urban,35,F,16.2,Niece,Roman Catholic,Read and write,,Married,10,2,2,Co Limerick,,,639832
+2792259,1911,Limerick,McCarthy,Kathleen,Bridge Street,Newcastle Urban,23,F,19,Assistant,Roman Catholic,Read and write,Milliner,Single,,,,Co Limerick,,,639835
+2792268,1911,Limerick,McCarthy,Johanna,Bridge Street,Newcastle Urban,29,F,21,Servant,Roman Catholic,Read and write,General Servant (Domestic),Single,,,,Co Limerick,,,639837
+2792563,1911,Limerick,McCarthy,Mary,Maiden Street,Newcastle Urban,63,F,70,Head of Family,Roman Catholic,Can read and write,Shop Keeper,Single,,,,County of Limerick,English,,639905
+2792564,1911,Limerick,McCarthy,Margret,Maiden Street,Newcastle Urban,58,F,70,Sister,Roman Catholic,Can read and write,Assistant,Single,,,,County of Limerick,English,,639905
+2793070,1911,Limerick,McCarthy,Mary,Church Street,Newcastle Urban,37,F,7,Cousin,Roman Catholic,Read and write,Shop Assistant,Single,,,,Co Limerick,,,640015
+2793690,1911,Limerick,McCarthy,Timothy,Church Street,Askeaton East,42,M,18,Head of Family,Roman Catholic,Read and write,Labourer,Married,,,,Co Cork,,,640149
+2793691,1911,Limerick,McCarthy,Mary,Church Street,Askeaton East,42,F,18,Wife,Roman Catholic,Read and write,General Domestic Servant,Married,22,3,2,Co Cork,,,640149
+2793692,1911,Limerick,McCarthy,Timothy,Church Street,Askeaton East,18,M,18,Son,Roman Catholic,Read and write,Post Man,Single,,,,Co Limerick,,,640149
+2793719,1911,Limerick,McCarthy,Margaret,Church Street,Askeaton East,11,F,23,Grand Child,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,640154
+2794237,1911,Limerick,McCarthy,Timothy,West Square,Askeaton West,51,M,6,Head of Family,Roman Catholic,Read write,Baker Unemployed,Married,14,,,Co Limerick,,,640292
+2794238,1911,Limerick,McCarthy,Ellen,West Square,Askeaton West,42,F,6,Wife,R Catholic,Read write,,Married,14,4,4,Co Limerick,,,640292
+2794239,1911,Limerick,McCarthy,Micheal,West Square,Askeaton West,13,M,6,Son,R Catholic,Read write,Scholar,Single,,,,Co Limerick,Irish and English,,640292
+2794240,1911,Limerick,McCarthy,Mary,West Square,Askeaton West,10,F,6,Daughter,R Catholic,Read write,Scholar,Single,,,,Co Limerick,,,640292
+2794241,1911,Limerick,McCarthy,Ellen,West Square,Askeaton West,7,F,6,Daughter,R Catholic,Read only,Scholar,Single,,,,Co Limerick,,,640292
+2794242,1911,Limerick,McCarthy,Timothy,West Square,Askeaton West,5,M,6,Son,R Catholic,Cannot read,,Single,,,,Co Limerick,,,640292
+2794266,1911,Limerick,McCarthy,Patrick,William Street,Askeaton West,39,M,6,Head of Family,Roman Catholic,Read and write,Baker,Married,,,,Co Limerick,,,640298
+2794267,1911,Limerick,McCarthy,Mary,William Street,Askeaton West,39,F,6,Wife,Roman Catholic,Read and write,,Married,19,10,10,Co Limerick,,,640298
+2794268,1911,Limerick,McCarthy,John,William Street,Askeaton West,18,M,6,Son,Roman Catholic,Read and write,General Labourer,Single,,,,Co Limerick,,,640298
+2794269,1911,Limerick,McCarthy,Charles,William Street,Askeaton West,14,M,6,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,640298
+2794270,1911,Limerick,McCarthy,Mary,William Street,Askeaton West,12,F,6,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,640298
+2794271,1911,Limerick,McCarthy,Theresa,William Street,Askeaton West,10,F,6,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,640298
+2794272,1911,Limerick,McCarthy,Michael,William Street,Askeaton West,6,M,6,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,640298
+2794273,1911,Limerick,McCarthy,Patrick,William Street,Askeaton West,4,M,6,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,640298
+2794274,1911,Limerick,McCarthy,William,William Street,Askeaton West,2,M,6,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,640298
+2794275,1911,Limerick,McCarthy,Kathleen,William Street,Askeaton West,0,F,6,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,640298
+2794413,1911,Limerick,McCarthy,Bridget Mary,Tomdeely North,Askeaton West,12,F,8,Visitor,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,640326
+2794419,1911,Limerick,McCarthy,Christy,Tomdeely North,Askeaton West,16,M,9,Servant,Roman Catholic,Read and write,Farm Labourer,Single,,,,Co Limerick,,,640327
+2794420,1911,Limerick,McCarthy,James,Tomdeely North,Askeaton West,12,M,9,Visitor,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,640327
+2794462,1911,Limerick,McCarthy,John,Morgans North,Aughinish,74,M,5,Head of Family,Roman Catholic,Read only,Labourer,Widower,,,,Co Limerick,English,,640338
+2888429,1911,Limerick,McCarthy,Margaret,Abbeyfeale Town,Abbeyfeale,48,F,26,Head of Family,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Limerick,English,,635557
+2888768,1911,Limerick,McCarthy,Cathrina,Abbeyfeale Town,Abbeyfeale,,,102.1,Boarder,R Catholic,Read and write,,,,,,Co Kerry,Irish and English,,635624
+2888833,1911,Limerick,McCarthy,Daniel,Abbeyfeale Town,Abbeyfeale,79,M,112,Head of Family,Roman Catholic,Read and write,Carpenter,Married,18,,1,Limerick,English,,635636
+2888834,1911,Limerick,McCarthy,Mary,Abbeyfeale Town,Abbeyfeale,59,F,112,Wife,Roman Catholic,Read and write,,,38,3,1,Limerick,English,,635636
+2888853,1911,Limerick,McCarthy,Justin,Abbeyfeale Town,Abbeyfeale,52,M,117,Head of Family,Roman Catholic,Read and write,Harness Maker,Single,,,,Co Limerick,,,635641
+2889191,1911,Limerick,McCarthy,Jeremiah,Abbeyfeale Town,Abbeyfeale,64,M,186,Head of Family,Roman Catholic,Read and write,National Teacher,Married,,,,Co Limerick,Irish and English,,635711
+2889192,1911,Limerick,McCarthy,Margaret,Abbeyfeale Town,Abbeyfeale,64,F,186,Wife,Roman Catholic,Read and write,Ex National Teacher,Married,32,7,6,Co Limerick,Irish and English,,635711
+2889193,1911,Limerick,McCarthy,Denis,Abbeyfeale Town,Abbeyfeale,31,M,186,Son,Roman Catholic,Read and write,Assistant National Teacher,Single,,,,Co Limerick,Irish and English,,635711
+2889490,1911,Limerick,McCarthy,Ellen,Caher (Hayes),Caher,82,F,14,Head of Family,Roman Catholic,Cannot read,,Single,,,,Co Limerick,Irish and English,Blind,635767
+2889635,1911,Limerick,McCarthy,Timothy,Caher (Lane),Caher,40,M,17,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Limerick,Irish and English,,635792
+2889636,1911,Limerick,McCarthy,Maurice,Caher (Lane),Caher,32,M,17,Brother,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Limerick,Irish and English,,635792
+2889637,1911,Limerick,McCarthy,Mary,Caher (Lane),Caher,71,F,17,Mother,Roman Catholic,Cannot read and write,,Widow,30,6,6,Co Limerick,Irish and English,,635792
+2889739,1911,Limerick,McCarthy,Timothy J,Caher (Lane),Caher,70,M,33,Head of Family,Roman Catholic,Read and write,Farmer,Married,35,12,10,Co Limerick,Irish and English,,635808
+2889740,1911,Limerick,McCarthy,Hanora,Caher (Lane),Caher,58,F,33,Wife,Roman Catholic,Read and write,,Married,35,12,10,Co Limerick,Irish and English,,635808
+2889741,1911,Limerick,McCarthy,Ellen M,Caher (Lane),Caher,27,F,33,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,635808
+2889742,1911,Limerick,McCarthy,Timothy,Caher (Lane),Caher,26,M,33,Son,Roman Catholic,Read and write,Farmer,Single,,,,Co Limerick,,,635808
+2890074,1911,Limerick,McCarthy,Annie,Bauraneag,Glensharrold,40,M,13,Servant,Roman Catholic,Read and write,Domestic Servant,,,,,Limerick,,,637094
+2890186,1911,Limerick,McCarthy,Micheal,Knockfinnisk,Glensharrold,50,M,20,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Limerick,,,637119
+2890187,1911,Limerick,McCarthy,Patrick,Knockfinnisk,Glensharrold,44,M,20,Brother,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Limerick,,,637119
+2890380,1911,Limerick,McCarthy,Mary,Glensharrold,Glensharrold,80,F,16,Mother in Law,Roman Catholic,Cannot read,,Widow,,,,Co Kerry,Irish and English,,637159
+2891725,1911,Limerick,McCarthy,Jeremiah,Athea Town (Pt. of),Rathronan,28,M,24,Boarder,Roman Catholic,Read and write,Mason,Single,,,,Co Kerry,,,637413
+2892720,1911,Limerick,McCarthy,John,Killeedy North,Ballintober,0,M,13,Step Son,Roman Catholic,Cannot read,,Single,,,,County Limerick,,,637620
+2892721,1911,Limerick,McCarthy,John,Killeedy North,Ballintober,80,M,13,Father in Law,Catholic Roman,Cannot read,Labourer,Widower,,,,County Limerick,Irish and English,,637620
+2892926,1911,Limerick,McCarthy,Margaret,Raheenagh,Ballintober,30,F,8,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Limerick,,,637655
+2893068,1911,Limerick,McCarthy,David,Knockglass,Boola,68,M,10,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,637686
+2893069,1911,Limerick,McCarthy,Catherine,Knockglass,Boola,69,F,10,Wife,Roman Catholic,Read and write,,Married,40,4,4,Co Limerick,,,637686
+2893070,1911,Limerick,McCarthy,Philip,Knockglass,Boola,30,M,10,Son,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,637686
+2893071,1911,Limerick,McCarthy,Ellen,Knockglass,Boola,26,F,10,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,637686
+2893138,1911,Limerick,McCarthy,Robert,Knocktoosh,Boola,52,M,9,Head of Family,Roman Catholic,Read and write,Farmer,Married,23,8,7,County Limerick,English,,637700
+2893139,1911,Limerick,McCarthy,Hanna,Knocktoosh,Boola,54,F,9,Wife,Roman Catholic,Read and write,Farmers Wife,Married,23,8,7,County Cork,English,,637700
+2893140,1911,Limerick,McCarthy,Flourence,Knocktoosh,Boola,20,M,9,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,County Limerick,English,,637700
+2893141,1911,Limerick,McCarthy,Timothy,Knocktoosh,Boola,17,M,9,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,County Limerick,English,,637700
+2893142,1911,Limerick,McCarthy,Hanna,Knocktoosh,Boola,21,F,9,Daughter,Roman Catholic,Read and write,Farmers Daughter,Single,,,,County Limerick,English,,637700
+2893143,1911,Limerick,McCarthy,Mary,Knocktoosh,Boola,11,F,9,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,County Limerick,English,,637700
+2893184,1911,Limerick,McCarthy,Margaret,Knocktoosh,Boola,83,F,21,Head of Family,Roman Catholic,Cannot read,Farmer,Widow,25,6,6,Co Cork,Irish and English,,637710
+2893185,1911,Limerick,McCarthy,Daniel,Knocktoosh,Boola,45,M,21,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Limerick,,,637710
+2893186,1911,Limerick,McCarthy,Catherine,Knocktoosh,Boola,30,F,21,Daughter,Roman Catholic,Read and write,Seamstress,Single,,,,Co Limerick,,,637710
+2893454,1911,Limerick,McCarthy,Daniel,Farrihy,Broadford,40,M,14,Head of Family,Roman Catholic,Read and write,Farmer,Married,13,,,Co Limerick,,,637764
+2893455,1911,Limerick,McCarthy,Margaret,Farrihy,Broadford,50,F,14,Wife,Roman Catholic,Read and write,,Married,13,1,1,Co Limerick,,,637764
+2893456,1911,Limerick,McCarthy,Ellie,Farrihy,Broadford,12,F,14,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,637764
+2894118,1911,Limerick,McCarthy,John,Gortmore,Broadford,88,M,2,Head of Family,R Catholic,Read write,Farmer,Married,47,7,7,County Cork,English,,637906
+2894119,1911,Limerick,McCarthy,Anne,Gortmore,Broadford,74,F,2,Wife,R Catholic,Read write,,Married,47,7,7,County Cork,English,,637906
+2894120,1911,Limerick,McCarthy,Jerh,Gortmore,Broadford,40,M,2,Son,R Catholic,Read write,Farmer Son,Single,,,,County Cork,English,,637906
+2894121,1911,Limerick,McCarthy,Anne,Gortmore,Broadford,30,F,2,Daughter,R Catholic,Read write,,Single,,,,County Cork,English,,637906
+2894122,1911,Limerick,McCarthy,James,Gortmore,Broadford,75,M,2,Brother,R Catholic,Cannot read,Farm Labourer,Single,,,,County Cork,,,637906
+2894460,1911,Limerick,McCarthy,Margaret,Gortnaclohy,Cleanglass,16,F,12,Sister in Law,Roman Catholic,Cannot read or write,Scholar,Single,,,,Co Limerick,,,637969
+2894526,1911,Limerick,McCarthy,Jeremiah,Mauricetown,Cleanglass,53,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,637986
+2894527,1911,Limerick,McCarthy,Mary,Mauricetown,Cleanglass,53,F,1,Wife,Roman Catholic,Read and write,,Married,22,4,4,Co Limerick,,,637986
+2894528,1911,Limerick,McCarthy,Jeremiah,Mauricetown,Cleanglass,17,M,1,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Limerick,,,637986
+2894529,1911,Limerick,McCarthy,Julia,Mauricetown,Cleanglass,19,F,1,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,637986
+2894530,1911,Limerick,McCarthy,Mary Anne,Mauricetown,Cleanglass,14,F,1,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,637986
+2894723,1911,Limerick,McCarthy,Willie,Ahawilk,Danganbeg,9,M,8,Nephew,Roman Catholic,Read and write,Scholar,Single,,,,America,Irish and English,,638024
+2895209,1911,Limerick,McCarthy,Mary,Ballykenny,Monagay,58,F,15,Head of Family,Roman Catholic,Read and write,,Widow,,,,Co Limerick,English,,638116
+2895210,1911,Limerick,McCarthy,Denis,Ballykenny,Monagay,20,M,15,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Limerick,English,,638116
+2895427,1911,Limerick,McCarthy,Mary,Glenmore East,Monagay,14,F,5,Servant,R Catholic,Read and write,Nurse,Single,,,,Co Limerick,,,638159
+2895452,1911,Limerick,McCarthy,John,Glenmore East,Monagay,73,M,12,Head of Family,Roman Catholic,Cannot,Black Smith,Widower,,,,Co Limerick,English,,638166
+2895453,1911,Limerick,McCarthy,Tim,Glenmore East,Monagay,34,M,12,Son,Roman Catholic,Can read and write,Black Smith,Single,,,,Co Limerick,English,,638166
+2895454,1911,Limerick,McCarthy,William,Glenmore East,Monagay,27,M,12,Son,Roman Catholic,Read and write,Black Smith,Single,,,,Co Limerick,English,,638166
+2895455,1911,Limerick,McCarthy,Mary,Glenmore East,Monagay,30,F,12,Daughter,Roman Catholic,Read and write,Domestic,Single,,,,Co Limerick,English,,638166
+2895511,1911,Limerick,McCarthy,William,Glenmore East,Monagay,55,M,29,Head of Family,R Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,638183
+2895512,1911,Limerick,McCarthy,Johnna,Glenmore East,Monagay,50,F,29,Wife,R Catholic,Read and write,N Teacher,Married,18,4,4,Co Limerick,,,638183
+2895513,1911,Limerick,McCarthy,Patrick,Glenmore East,Monagay,17,M,29,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,638183
+2895514,1911,Limerick,McCarthy,Lena,Glenmore East,Monagay,15,F,29,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,638183
+2895515,1911,Limerick,McCarthy,Bridget,Glenmore East,Monagay,13,F,29,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,638183
+2895516,1911,Limerick,McCarthy,Denis,Glenmore East,Monagay,10,M,29,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,638183
+2895517,1911,Limerick,McCarthy,Moses,Glenmore East,Monagay,49,M,29,Brother,R Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,638183
+2895553,1911,Limerick,McCarthy,Thomas,Glenmore East,Monagay,50,M,34,Visitor,Roman Catholic,Cannot read,Farmer,Single,,,,,English,,638188
+2895724,1911,Limerick,McCarthy,Mary,Glenquin,Monagay,75,F,20,Head of Family,Roman Catholic,Read and write,Farmer,Widow,,,,Limerick,Irish and English,,638220
+2895728,1911,Limerick,McCarthy,William,Glenquin,Monagay,9,M,20,Grand Son,R Catholic,Read and write,Scholar,Single,,,,Limerick,,,638220
+2895767,1911,Limerick,McCarthy,Patrick,Rahanagh,Monagay,15,M,3,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,638229
+2895796,1911,Limerick,McCarthy,Timothy,Arranagh,Monagay,72,M,1,Head of Family,Roman Catholic,Read and write,Black Smith,Married,,,,Co Limerick,Irish and English,,638234
+2895797,1911,Limerick,McCarthy,Ellen,Arranagh,Monagay,64,F,1,Wife,Roman Catholic,Read and write,,Married,33,7,7,Co Limerick,Irish and English,,638234
+2895798,1911,Limerick,McCarthy,Patrick,Arranagh,Monagay,28,M,1,Son,Roman Catholic,Read and write,Black Smith,Single,,,,Co Limerick,,,638234
+2895799,1911,Limerick,McCarthy,Denis,Arranagh,Monagay,26,M,1,Son,Roman Catholic,Read and write,Black Smith,Single,,,,Co Limerick,,,638234
+2895800,1911,Limerick,McCarthy,Timothy,Arranagh,Monagay,19,M,1,Son,Roman Catholic,Read and write,Labourer (General),Single,,,,Co Limerick,Irish and English,,638234
+2895881,1911,Limerick,McCarthy,John,Ballymurragh East,Monagay,50,M,6,Head of Family,Roman Catholic,Read and write,Farmer,Married,6,,,Co Limerick,,,638254
+2895882,1911,Limerick,McCarthy,Ellen,Ballymurragh East,Monagay,35,F,6,Wife,Roman Catholic,Read and write,,Married,6,4,4,Co Limerick,,,638254
+2895883,1911,Limerick,McCarthy,Anne,Ballymurragh East,Monagay,5,F,6,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,638254
+2895884,1911,Limerick,McCarthy,Moses,Ballymurragh East,Monagay,3,M,6,Son,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,638254
+2895885,1911,Limerick,McCarthy,Thomas,Ballymurragh East,Monagay,2,M,6,Son,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,638254
+2895886,1911,Limerick,McCarthy,John,Ballymurragh East,Monagay,1,M,6,Son,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,638254
+2895887,1911,Limerick,McCarthy,Ellen,Ballymurragh East,Monagay,53,F,6,Sister in Law,Roman Catholic,Read and write,,Widow,,,,Co Limerick,,,638254
+2896039,1911,Limerick,McCarthy,Norah,Camas,Monagay,25,F,7,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Limerick,Irish and English,,638285
+2896110,1911,Limerick,McCarthy,Jeremiah,Crean,Monagay,51,M,3,Head of Family,Roman Catholic,Read write,Farmer,Married,18,10,10,Co Limerick,English,,638301
+2896111,1911,Limerick,McCarthy,Kate,Crean,Monagay,42,F,3,Wife,Roman Catholic,Read write,Farmer,Married,18,10,10,Co Limerick,English,,638301
+2896112,1911,Limerick,McCarthy,John,Crean,Monagay,14,M,3,Son,Roman Catholic,Read write,Scholar,,,,,Co Limerick,English,,638301
+2896113,1911,Limerick,McCarthy,Julia,Crean,Monagay,13,F,3,Daughter,Roman Catholic,Read write,Scholar,,,,,Co Limerick,English,,638301
+2896114,1911,Limerick,McCarthy,Thomas,Crean,Monagay,12,M,3,Son,Roman Catholic,Read write,Scholar,,,,,Co Limerick,English,,638301
+2896115,1911,Limerick,McCarthy,Kate,Crean,Monagay,11,F,3,Daughter,Roman Catholic,Read write,Scholar,,,,,Co Limerick,English,,638301
+2896116,1911,Limerick,McCarthy,A Annie,Crean,Monagay,10,F,3,Daughter,Roman Catholic,Read write,Scholar,,,,,Co Limerick,English,,638301
+2896117,1911,Limerick,McCarthy,Michael,Crean,Monagay,8,M,3,Son,Roman Catholic,Read,Scholar,,,,,Co Limerick,English,,638301
+2896118,1911,Limerick,McCarthy,Maggie,Crean,Monagay,6,F,3,Daughter,Roman Catholic,Cannot read,Scholar,,,,,Co Limerick,English,,638301
+2896119,1911,Limerick,McCarthy,Hanorah,Crean,Monagay,4,F,3,Daughter,Roman Catholic,Cannot read,,,,,,Co Limerick,English,,638301
+2896376,1911,Limerick,McCarthy,John,Glendarragh,Monagay,42,M,24,Head of Family,Catholic R,Read and write,Blacksmith,Married,,,,Co Limerick,,,638351
+2896377,1911,Limerick,McCarthy,Lizzie,Glendarragh,Monagay,35,F,24,Wife,Catholic R,Read and write,,Married,12,3,3,Co Limerick,,,638351
+2896378,1911,Limerick,McCarthy,John,Glendarragh,Monagay,10,M,24,Son,Catholic R,Read and write,Scholar,,,,,Co Limerick,,,638351
+2896379,1911,Limerick,McCarthy,Patrick,Glendarragh,Monagay,8,M,24,Son,Catholic R,Read and write,Scholar,,,,,Co Limerick,,,638351
+2896380,1911,Limerick,McCarthy,Mary,Glendarragh,Monagay,5,F,24,Daughter,Catholic R,Cannot read,Scholar,,,,,Co Limerick,,,638351
+2896413,1911,Limerick,McCarthy,John,Gorteenreynard,Monagay,45,M,3,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,638358
+2896414,1911,Limerick,McCarthy,Ellen,Gorteenreynard,Monagay,40,F,3,Wife,Roman Catholic,Read and write,,Married,8,6,6,Co Limerick,,,638358
+2896415,1911,Limerick,McCarthy,Bridget,Gorteenreynard,Monagay,7,F,3,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,638358
+2896416,1911,Limerick,McCarthy,Mary,Gorteenreynard,Monagay,6,F,3,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,638358
+2896417,1911,Limerick,McCarthy,Patrick,Gorteenreynard,Monagay,4,M,3,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,638358
+2896418,1911,Limerick,McCarthy,Margaret,Gorteenreynard,Monagay,3,F,3,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,638358
+2896419,1911,Limerick,McCarthy,Timothy,Gorteenreynard,Monagay,2,M,3,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,638358
+2896420,1911,Limerick,McCarthy,Ellen,Gorteenreynard,Monagay,1,F,3,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,638358
+2896421,1911,Limerick,McCarthy,Bridget,Gorteenreynard,Monagay,80,F,3,Mother,Roman Catholic,Read and write,,Widow,,,,Co Limerick,Irish and English,,638358
+2896483,1911,Limerick,McCarthy,John,Rathcahill East,Monagay,14,M,6,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,638369
+2896504,1911,Limerick,McCarthy,Julia,Rathcahill East,Monagay,90,F,11,Mother in Law,Roman Catholic,Cannot read or write,,Widow,,,,Co Limerick,Irish,,638374
+2896510,1911,Limerick,McCarthy,Mary,Rathcahill East,Monagay,35,F,12,Visitor,Roman Catholic,Read and write,,Single,,,,Co Limerick,English,,638375
+2896526,1911,Limerick,McCarthy,Johanna,Rathcahill East,Monagay,75,F,16,Mother,Roman Catholic,Read,House Keeper,Widow,,,,County Limerick,,,638379
+2896664,1911,Limerick,McCarthy,Charles,Coolaleen,Mountplummer,33,M,5,Head of Family,Catholic Catholice Church,Read and write,Farmer and Shop Keeper,Married,3,,1,Co Limerick,English,,638408
+2896665,1911,Limerick,McCarthy,Margret,Coolaleen,Mountplummer,35,F,5,Wife,Catholic Catholice Church,Read and write,,Married,3,1,1,Co Limerick,English,,638408
+2896666,1911,Limerick,McCarthy,Patrick,Coolaleen,Mountplummer,2,M,5,Son,Roman Catholic Catholice Church,Cannot read,,Single,,,,Co Limerick,,,638408
+2896667,1911,Limerick,McCarthy,Daniel,Coolaleen,Mountplummer,36,M,5,Brother,Catholic Catholice Church,Read and write,Labourer,Single,,,,Co Limerick,English,,638408
+2896799,1911,Limerick,McCarthy,Timothy,Coolnanoglagh,Mountplummer,77,M,4,Head of Family,Roman Catholic,Read and write,Labourer,,,,,,,,638436
+2896800,1911,Limerick,McCarthy,Margaret,Coolnanoglagh,Mountplummer,73,F,4,Wife,Roman Catholic,Cannot read,,Married,37,3,2,,,,638436
+2896801,1911,Limerick,McCarthy,Kate,Coolnanoglagh,Mountplummer,34,F,4,Daughter,Roman Catholic,Read and write,,Single,,,,,,,638436
+2896858,1911,Limerick,McCarthy,John J,Dromdeeveen,Mountplummer,33,M,12,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,638451
+2896859,1911,Limerick,McCarthy,Mary,Dromdeeveen,Mountplummer,36,F,12,Wife,Roman Catholic,Read and write,,Married,5,2,2,Co Limerick,,,638451
+2896860,1911,Limerick,McCarthy,Timothy,Dromdeeveen,Mountplummer,3,M,12,Son,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,638451
+2896861,1911,Limerick,McCarthy,Patrick,Dromdeeveen,Mountplummer,1,M,12,Son,Roman Catholic,,,Single,,,,Co Limerick,,,638451
+2896889,1911,Limerick,McCarthy,Daniel J,Dromdeeveen,Mountplummer,65,M,18,Head of Family,Roman Catholic,Read and write,Farmer,Widower,,,,Co Limerick,Irish and English,,638457
+2896890,1911,Limerick,McCarthy,Jeremiah,Dromdeeveen,Mountplummer,32,M,18,Son,Roman Catholic,Read and write,Farmer,Single,,,,Co Limerick,,,638457
+2896891,1911,Limerick,McCarthy,Annie,Dromdeeveen,Mountplummer,28,F,18,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,638457
+2896892,1911,Limerick,McCarthy,Denis,Dromdeeveen,Mountplummer,27,M,18,Son,Roman Catholic,Read and write,Farmer,Single,,,,Co Limerick,,,638457
+2896893,1911,Limerick,McCarthy,Daniel D,Dromdeeveen,Mountplummer,49,M,19,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,638458
+2896894,1911,Limerick,McCarthy,Mary,Dromdeeveen,Mountplummer,50,F,19,Wife,Roman Catholic,Read and write,,Married,20,,,Co Limerick,,,638458
+2896895,1911,Limerick,McCarthy,John J,Dromdeeveen,Mountplummer,64,M,20,Head of Family,Roman Catholic,Can read and write,Farmer,Married,20,,,Co Limerick,Irish and English,,638459
+2896896,1911,Limerick,McCarthy,Bessy,Dromdeeveen,Mountplummer,56,F,20,Wife,Roman Catholic,Can read and write,,Married,20,5,5,Co Limerick,English,,638459
+2896897,1911,Limerick,McCarthy,Ellie,Dromdeeveen,Mountplummer,18,F,20,Daughter,Roman Catholic,Can read and write,Scholar,Single,,,,Co Limerick,English,,638459
+2896898,1911,Limerick,McCarthy,John,Dromdeeveen,Mountplummer,15,M,20,Son,Roman Catholic,Can read and write,Scholar,Single,,,,Co Limerick,Irish and English,,638459
+2896899,1911,Limerick,McCarthy,Bridget,Dromdeeveen,Mountplummer,14,F,20,Daughter,Roman Catholic,Can read and write,Scholar,Single,,,,Co Limerick,Irish and English,,638459
+2896900,1911,Limerick,McCarthy,Nora,Dromdeeveen,Mountplummer,10,F,20,Daughter,Roman Catholic,Can read and write,Scholar,Single,,,,Co Limerick,Irish and English,,638459
+2896902,1911,Limerick,McCarthy,John,Dromdeeveen,Mountplummer,96,M,21,Head of Family,Roman Catholic,Cannot read,Farmer,Widower,,,,Co Limerick,Irish and English,,638460
+2896903,1911,Limerick,McCarthy,Jeremiah,Dromdeeveen,Mountplummer,60,M,21,Son,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,Irish and English,,638460
+2896904,1911,Limerick,McCarthy,Hana,Dromdeeveen,Mountplummer,43,F,21,Daughter in Law,Roman Catholic,Read and write,,Married,12,1,1,Co Cork,,,638460
+2896905,1911,Limerick,McCarthy,John,Dromdeeveen,Mountplummer,11,M,21,Grand Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,638460
+2896906,1911,Limerick,McCarthy,Timothy,Dromdeeveen,Mountplummer,19,M,21,Servant,Roman Catholic,Read and write,Farm Labourer,Single,,,,Co Limerick,,,638460
+2897446,1911,Limerick,McCarthy,Maurice,Dromcolliher Town,Dromcolliher,44,M,77,Head of Family,R Catholic,Read and write,Carpenter,Married,,,,Co Cork,,,638832
+2897447,1911,Limerick,McCarthy,Anne,Dromcolliher Town,Dromcolliher,52,F,77,Wife,R Catholic,Read and write,,Married,18,4,3,Co Limerick,,,638832
+2897448,1911,Limerick,McCarthy,Anthony,Dromcolliher Town,Dromcolliher,16,M,77,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,638832
+2897449,1911,Limerick,McCarthy,Eugene,Dromcolliher Town,Dromcolliher,12,M,77,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,638832
+2897450,1911,Limerick,McCarthy,William,Dromcolliher Town,Dromcolliher,11,M,77,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,638832
+2897468,1911,Limerick,McCarthy,Jeremiah,Dromcolliher Town,Dromcolliher,50,M,87,Head of Family,Roman Catholic,Read and write,Cattle Dealer,Married,,,,Co Cork,,,638840
+2897469,1911,Limerick,McCarthy,Margaret,Dromcolliher Town,Dromcolliher,45,F,87,Wife,Roman Catholic,Read and write,,Married,23,7,4,Co Cork,,,638840
+2897470,1911,Limerick,McCarthy,John,Dromcolliher Town,Dromcolliher,22,M,87,Son,Roman Catholic,Read and write,Cattle Dealer,Single,,,,Co Cork,Irish and English,,638840
+2897471,1911,Limerick,McCarthy,Jeremiah,Dromcolliher Town,Dromcolliher,20,M,87,Son,Roman Catholic,Read and write,Cattle Dealer,Single,,,,Co Cork,,,638840
+2897472,1911,Limerick,McCarthy,Mary Ellen,Dromcolliher Town,Dromcolliher,3,F,87,Daughter,Roman Catholic,Cannot read,Scholar,Single,,,,Co Limerick,,,638840
+2897538,1911,Limerick,McCarthy,Margaret,Dromcolliher Town,Dromcolliher,80,F,102,Head of Family,Roman Catholic,Cannot read,,Widow,,,,Co Cork,Irish and English,,638855
+2897539,1911,Limerick,McCarthy,John,Dromcolliher Town,Dromcolliher,56,M,102,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Cork,Irish and English,,638855
+2897697,1911,Limerick,McCarthy,Charles S,Feenagh,Feenagh,34,M,1,Head of Family,Roman Catholic,Read and write,Shop Keeper,Married,,,,Co Limerick,,,638898
+2897698,1911,Limerick,McCarthy,Maggie,Feenagh,Feenagh,28,F,1,Wife,Roman Catholic,Read and write,,Married,1,1,1,Co Limerick,,,638898
+2897699,1911,Limerick,McCarthy,Ellie,Feenagh,Feenagh,0,F,1,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,638898
+2897700,1911,Limerick,McCarthy,Charles C,Feenagh,Feenagh,44,M,2,Head of Family,Roman Catholic,Read and write,Farmer,Married,4,3,3,Co Limerick,,,638899
+2897701,1911,Limerick,McCarthy,Mary,Feenagh,Feenagh,31,F,2,Wife,Roman Catholic,Read and write,,Married,4,3,3,Co Limerick,,,638899
+2897702,1911,Limerick,McCarthy,Charles J,Feenagh,Feenagh,3,M,2,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,638899
+2897703,1911,Limerick,McCarthy,Patrick,Feenagh,Feenagh,2,M,2,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,638899
+2897704,1911,Limerick,McCarthy,Cornelius,Feenagh,Feenagh,1,M,2,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,638899
+2897762,1911,Limerick,McCarthy,Timothy,Gorteen,Feenagh,41,M,1,Head of Family,R Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,638912
+2897763,1911,Limerick,McCarthy,Margaret,Gorteen,Feenagh,35,F,1,Wife,R Catholic,Read and write,,Married,2,1,1,Co Limerick,,,638912
+2897764,1911,Limerick,McCarthy,Charles,Gorteen,Feenagh,0,M,1,Son,R Catholic,,,Single,,,,,,,638912
+2897765,1911,Limerick,McCarthy,Charles,Gorteen,Feenagh,65,M,2,Head of Family,R Catholic,Read and write,Farmer,Single,,,,Co Limerick,,,638913
+2897766,1911,Limerick,McCarthy,Johanna,Gorteen,Feenagh,70,F,2,Sister,R Catholic,Read and write,,Single,,,,Co Limerick,Irish and English,,638913
+2897767,1911,Limerick,McCarthy,Mary,Gorteen,Feenagh,62,F,2,Sister,R Catholic,Read and write,,Single,,,,Co Limerick,,,638913
+2897768,1911,Limerick,McCarthy,Ellen,Gorteen,Feenagh,60,F,2,Sister,R Catholic,Read and write,,Single,,,,Co Limerick,,,638913
+2897769,1911,Limerick,McCarthy,John,Gorteen,Feenagh,16,M,2,Nephew,R Catholic,Read and write,,Single,,,,Co Limerick,,,638913
+2897770,1911,Limerick,McCarthy,Charles,Gorteen,Feenagh,14,M,2,Nephew,R Catholic,Read and write,,Single,,,,Co Limerick,,,638913
+2897811,1911,Limerick,McCarthy,Bridget,Gorteen,Feenagh,60,F,13,Head of Family,R Catholic,Read and write,Farming,Widow,34,4,4,Co Limerick,English,,638924
+2897812,1911,Limerick,McCarthy,Hanora,Gorteen,Feenagh,60,F,13,Sister in Law,Roman Catholic,Read and write,Farming,Single,,,,Co Limerick,,,638924
+2897813,1911,Limerick,McCarthy,Kate,Gorteen,Feenagh,35,F,13,Daughter,Roman Catholic,Read and write,Farming,Single,,,,Co Limerick,,,638924
+2897814,1911,Limerick,McCarthy,Pat,Gorteen,Feenagh,34,M,13,Son,Roman Catholic,Read and write,Farming,Single,,,,Co Limerick,,,638924
+2897931,1911,Limerick,McCarthy,Mary,Highmount,Feenagh,66,F,17,Mother in Law,Roman Catholic,Read and write,,Widow,,,,Co Limerick,Irish and English,,638948
+2897959,1911,Limerick,McCarthy,Alexander,Kilmurry (Archer),Feenagh,66,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,County Cork,,,638954
+2897960,1911,Limerick,McCarthy,Catherine,Kilmurry (Archer),Feenagh,70,F,1,Wife,Roman Catholic,Read and write,,Married,42,9,7,County Limerick,,,638954
+2897961,1911,Limerick,McCarthy,Mary Anne,Kilmurry (Archer),Feenagh,35,F,1,Daughter,Roman Catholic,Read and write,,Single,,,,County Limerick,,,638954
+2897962,1911,Limerick,McCarthy,John,Kilmurry (Archer),Feenagh,30,M,1,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,County Limerick,,,638954
+2897973,1911,Limerick,McCarthy,Charles,Kilmurry (Archer),Feenagh,33,M,3,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Limerick,,,638956
+2897974,1911,Limerick,McCarthy,Bridget,Kilmurry (Archer),Feenagh,39,F,3,Sister,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,638956
+2991138,1911,Limerick,McCarthy,Stephen J J,George Street,Limerick No. 8 Urban,62,M,38,Head of Family,Roman Catholic,Yes,Merchant Furniture Trade,Married,,,,Limerick,,,632461
+2991139,1911,Limerick,McCarthy,Mina,George Street,Limerick No. 8 Urban,42,F,38,Wife,Roman Catholic,Yes,,,20,7,6,Limerick,,,632461
+2991140,1911,Limerick,McCarthy,Peter,George Street,Limerick No. 8 Urban,19,M,38,Son,Roman Catholic,Yes,Commercial Clerk Music Warehouse,Single,,,,Limerick,,,632461
+2991141,1911,Limerick,McCarthy,Joseph,George Street,Limerick No. 8 Urban,18,M,38,Son,Roman Catholic,Yes,Commercial at Cabenet Marehouse,Single,,,,Limerick,,,632461
+2991142,1911,Limerick,McCarthy,Margaret,George Street,Limerick No. 8 Urban,4,F,38,Daughter,Roman Catholic,,,,,,,,,,632461
+2991145,1911,Limerick,McCarthy,Donold,George Street,Limerick No. 8 Urban,10,M,38,Son,Roman Catholic,Yes,At School,Single,,,,Limerick,,,632461
+2991146,1911,Limerick,McCarthy,Mary Anne,George Street,Limerick No. 8 Urban,58,F,38,Sister,Roman Catholic,Yes,,Single,,,,City of Limerick,,,632461
+2991597,1911,Limerick,McCarthy,Denis,Hunt's Lane,Limerick No. 8 Urban,37,M,18.1,Head of Family,Church of Ireland,Read and write,Labourer,Married,7,,,Limerick City,,,632553
+2991598,1911,Limerick,McCarthy,Margaret,Hunt's Lane,Limerick No. 8 Urban,34,F,18.1,,Roman Catholic,Cannot read,,Married,7,,,Limerick City,,,632553
+2991681,1911,Limerick,McCarthy,Michael,Keating's Lane,Limerick No. 8 Urban,69,M,13,Boarder,R Catholic,Read and write,Labourer,Widower,,,,Limerick City,English,,632575
+2991682,1911,Limerick,McCarthy,Frank,Keating's Lane,Limerick No. 8 Urban,40,M,13,Boarder,R Catholic,Read and write,Labourer,Single,,,,Limerick City,English,,632575
+2991818,1911,Limerick,McCarthy,Mary,Myles Lane,Limerick No. 8 Urban,71,F,3,Lodger,Roman Catholic,Cannot read,,Widow,,,,Limerick,,,632609
+2992028,1911,Limerick,McCarthy,Margaret,Nelson Street,Limerick No. 8 Urban,70,F,21,Head of Family,Roman Catholic,Read and write,,Widow,45,8,3,City Limerick,,,632654
+2992029,1911,Limerick,McCarthy,Ellen,Nelson Street,Limerick No. 8 Urban,30,F,21,Daughter,Roman Catholic,Read and write,Dressmaker,Single,,,,City Limerick,,,632654
+2992171,1911,Limerick,McCarthy,Catherine,Nelson Street,Limerick No. 8 Urban,50,F,47,Servant,Roman Catholic,Cannot Read,Domestic Works,Widow,,1,1,Cork,English,,632681
+2992172,1911,Limerick,McCarthy,James,Nelson Street,Limerick No. 8 Urban,14,M,47,Son,Roman Catholic,Can read and write,Messenger Boy,Single,,,,Limerick,English,,632681
+2992331,1911,Limerick,McCarthy,Michael,O'Briens Lane,Limerick No. 8 Urban,61,M,13,Lodger,Roman Catholic,Read only,Labourer,Widower,,,,Co Limerick,,,632701
+2992592,1911,Limerick,McCarthy,Daniel,Bohard,Kilmeedy,20,M,1,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,639004
+2992593,1911,Limerick,McCarthy,Margaret,Bohard,Kilmeedy,24,F,1,Servant,Roman Catholic,Read and write,General Servant Domestic,Single,,,,Co Limerick,,,639004
+2992818,1911,Limerick,McCarthy,John,Drominacreen,Kilmeedy,72,M,7,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limk,,,639059
+2992819,1911,Limerick,McCarthy,Mary,Drominacreen,Kilmeedy,69,F,7,Wife,Roman Catholic,Read and write,,Married,38,5,4,Co Limerick,,,639059
+2992820,1911,Limerick,McCarthy,Michael,Drominacreen,Kilmeedy,34,M,7,Son,Roman Catholic,Read and write,Farmers Son,Married,,,,Co Limerick,,,639059
+2992821,1911,Limerick,McCarthy,Nora,Drominacreen,Kilmeedy,36,F,7,Daughter in Law,Roman Catholic,Read and write,,Married,1,,,Co Limerick,,,639059
+2992822,1911,Limerick,McCarthy,Catherine,Drominacreen,Kilmeedy,25,F,7,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,639059
+2992964,1911,Limerick,McCarthy,Michael,Pallas,Kilmeedy,63,M,2,Head of Family,Roman Catholic,Read,Small Farmer,Single,,,,Co Limerick,English,,639091
+2993022,1911,Limerick,McCarthy,John,Kilmeedy Town,Kilmeedy,40,M,9,Head of Family,Roman Catholic,Read and write,Farmer and Shop Keeper,Married,,,,Co Limerick,,,639106
+2993023,1911,Limerick,McCarthy,Johanna,Kilmeedy Town,Kilmeedy,36,F,9,Wife,Roman Catholic,Read and write,,Married,0,,,Co Limerick,,,639106
+2993024,1911,Limerick,McCarthy,Patrick,Kilmeedy Town,Kilmeedy,10,M,9,Son,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,639106
+2993025,1911,Limerick,McCarthy,Annie,Kilmeedy Town,Kilmeedy,6,F,9,Daughter,Roman Catholic,Read,,Single,,,,Co Limerick,,,639106
+2993026,1911,Limerick,McCarthy,John,Kilmeedy Town,Kilmeedy,5,M,9,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,639106
+2993138,1911,Limerick,McCarthy,William,Killaghteen,Garryduff,62,M,6,Head of Family,Catholic,Read and write,Farmer,Married,,,,Co Limerick,Irish and English,,639132
+2993139,1911,Limerick,McCarthy,Hanora,Killaghteen,Garryduff,54,F,6,Wife,Catholic,Read and write,,Married,36,11,6,Co Limerick,Irish and English,,639132
+2993140,1911,Limerick,McCarthy,Lillie,Killaghteen,Garryduff,,F,6,Daughter,Catholic,Read and write,,Married,,,,Co Limerick,Irish and English,,639132
+2993141,1911,Limerick,McCarthy,Daniel,Killaghteen,Garryduff,25,M,6,Son,Catholic,Read and write,Farmer's Son,Single,,,,Co Limerick,Irish and English,,639132
+2993142,1911,Limerick,McCarthy,Kate,Killaghteen,Garryduff,,F,6,Daughter,Catholic,Read and write,,,,,,Co Limerick,Irish and English,,639132
+2993143,1911,Limerick,McCarthy,Michael,Killaghteen,Garryduff,17,M,6,Son,Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,639132
+2993144,1911,Limerick,McCarthy,Mary,Killaghteen,Garryduff,15,F,6,Daughter,Catholic,Read and write,,Single,,,,Co Limerick,Irish and English,,639132
+2993145,1911,Limerick,McCarthy,Maggie,Killaghteen,Garryduff,9,F,6,Daughter,Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,639132
+2993233,1911,Limerick,McCarthy,Patrick,Garryduff,Garryduff,55,M,7,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,5,5,Co Limerick,Irish and English,,639153
+2993234,1911,Limerick,McCarthy,Mary,Garryduff,Garryduff,54,F,7,Wife,Roman Catholic,Read and write,,Married,19,5,5,Co Limerick,Irish and English,,639153
+2993235,1911,Limerick,McCarthy,John,Garryduff,Garryduff,11,M,7,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,639153
+2993236,1911,Limerick,McCarthy,Lizzie,Garryduff,Garryduff,6,F,7,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,English,,639153
+2993287,1911,Limerick,McCarthy,Timothy,Sugarhill,Garryduff,50,M,2,Head of Family,Catholic,Read and write,Labourer,Married,27,,,Co Limerick,English,,639165
+2993288,1911,Limerick,McCarthy,Ellen,Sugarhill,Garryduff,51,F,2,Wife,Catholic,Read and write,,Married,27,16,14,,English,,639165
+2993289,1911,Limerick,McCarthy,Michael,Sugarhill,Garryduff,13,M,2,Son,Catholic,Read and write,Scholar,Single,,,,,English,,639165
+2993290,1911,Limerick,McCarthy,Patrick,Sugarhill,Garryduff,11,M,2,Son,Catholic,Read and write,Scholar,Single,,,,,,,639165
+2993291,1911,Limerick,McCarthy,Denis,Sugarhill,Garryduff,9,M,2,Son,Catholic,Read and write,Scholar,Single,,,,,,,639165
+2993292,1911,Limerick,McCarthy,Hannie,Sugarhill,Garryduff,8,F,2,Daughter,Catholic,Read and write,Scholar,Single,,,,,,,639165
+2993293,1911,Limerick,McCarthy,Joe,Sugarhill,Garryduff,7,M,2,Son,Catholic,Cant read,,Single,,,,,,,639165
+2993294,1911,Limerick,McCarthy,Maurice,Sugarhill,Garryduff,6,M,2,Son,Catholic,Cant read,,Single,,,,,,,639165
+3071322,1911,Limerick,McCarthy,James,Mountplummer,Mountplummer,17,M,5,Servant,Roman Catholic,Read and write,Farm Labourer,Single,,,,Co Limerick,Irish and English,,638474
+3071391,1911,Limerick,McCarthy,Mark,Mountplummer,Mountplummer,11,M,19,Grand Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,638488
+3071770,1911,Limerick,McCarthy,John,Ballykevan East,Cloncagh,52,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,17,6,6,Co Limerick,English,,638569
+3071771,1911,Limerick,McCarthy,Bridget,Ballykevan East,Cloncagh,46,F,1,Wife,Roman Catholic,Read and write,,Married,,,,Co Limerick,English,,638569
+3071772,1911,Limerick,McCarthy,Lelia,Ballykevan East,Cloncagh,14,F,1,Daughter,Roman Catholic,Read and write,Scholars,,,,,Co Limerick,English,,638569
+3071773,1911,Limerick,McCarthy,John,Ballykevan East,Cloncagh,13,M,1,Son,Roman Catholic,Read and write,Scholars,,,,,Co Limerick,English,,638569
+3071774,1911,Limerick,McCarthy,Timothy Niel,Ballykevan East,Cloncagh,11,M,1,Son,Roman Catholic,Read and write,Scholars,,,,,Co Limerick,English,,638569
+3071775,1911,Limerick,McCarthy,Margaret,Ballykevan East,Cloncagh,9,F,1,Daughter,Roman Catholic,Read and write,Scholars,,,,,Co Limerick,English,,638569
+3071776,1911,Limerick,McCarthy,Josephine,Ballykevan East,Cloncagh,7,F,1,Daughter,Roman Catholic,Read and write,Scholars,,,,,Co Limerick,English,,638569
+3071785,1911,Limerick,McCarthy,Charles,Ballykevan West,Cloncagh,44,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,11,3,2,County Limerick,,,638572
+3071786,1911,Limerick,McCarthy,Grace,Ballykevan West,Cloncagh,37,F,1,Wife,Roman Catholic,Read and write,,Married,11,,,County Limerick,,,638572
+3071787,1911,Limerick,McCarthy,James,Ballykevan West,Cloncagh,10,M,1,Son,Roman Catholic,Read and write,Scholar,Single,,,,County Limerick,,,638572
+3071788,1911,Limerick,McCarthy,John,Ballykevan West,Cloncagh,0,M,1,Son,R Catholic,Cannot read or write,,,,,,County Limerick,,,638572
+3071858,1911,Limerick,McCarthy,Denis,Ballyhahil,Cloncagh,41,M,6,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,638587
+3071859,1911,Limerick,McCarthy,Margaret,Ballyhahil,Cloncagh,43,F,6,Wife,Roman Catholic,Read and write,,Married,9,4,2,Co Limerick,,,638587
+3071860,1911,Limerick,McCarthy,Mary Josephine,Ballyhahil,Cloncagh,7,F,6,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,638587
+3071861,1911,Limerick,McCarthy,Nora Pauline,Ballyhahil,Cloncagh,8,F,6,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,638587
+3072201,1911,Limerick,McCarthy,John,Callahow,Dromcolliher,16,M,5,Servant,Roman Catholic,Can read and write,General Farm Labourer,Single,,,,Limerick,,,638653
+3072202,1911,Limerick,McCarthy,Kate,Callahow,Dromcolliher,20,F,5,Servant,Roman Catholic,Can read and write,General Servant Domestic,Single,,,,Limerick,,,638653
+3072211,1911,Limerick,McCarthy,Thomas,Cloncrew,Dromcolliher,11,M,1,Servant,Roman Catholic,Read and write,General Labourer,Single,,,,Co Cork,Irish and English,,638654
+3072280,1911,Limerick,McCarthy,Denis,Highmount,Dromcolliher,17,M,5,Servant,R Catholic,Read and write,Farm Servant,Single,,,,Co Limk,,,638665
+3120402,1911,Limerick,McCarthy,Kate,Clare Street,Limerick No. 1 Urban,46,F,51.1,Members of the Community of the Good Shepherd,Roman Catholic,Read and write,Religious,Single,,,,Co Limerick,,,625493
+3120435,1911,Limerick,McCarthy,Nora,Clare Street,Limerick No. 1 Urban,26,F,51.1,Head of the Noviciate of the Good Shepherd,Roman Catholic,Read and write,A Noviss,Single,,,,Co Waterford,,,625493
+3120593,1911,Limerick,McCarthy,Mary,Clare Street,Limerick No. 1 Urban,12,F,51.2,,Roman Catholic,Read and write,Pupil,Single,,,,Limerick,,,625494
+3120594,1911,Limerick,McCarthy,Margaret,Clare Street,Limerick No. 1 Urban,12,F,51.2,,Roman Catholic,Read and write,Pupil,Single,,,,Limerick,,,625494
+3120723,1911,Limerick,McCarthy,Christina,Clare Street,Limerick No. 1 Urban,13,F,51.2,,R Catholic,Read and write,Scholar,Single,,,,Cork City,,Sound,625494
+3165664,1911,Limerick,McCarthy,David,Curraghturk,Ballylanders,23,M,16,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,634537
+3165665,1911,Limerick,McCarthy,Mary,Curraghturk,Ballylanders,26,F,16,Wife,Roman Catholic,Read and write,,Married,2,,,Co Limerick,,,634537
+3165670,1911,Limerick,McCarthy,Patrick,Curraghturk,Ballylanders,60,M,17,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,Irish and English,,634538
+3165671,1911,Limerick,McCarthy,Johanna,Curraghturk,Ballylanders,45,F,17,Wife,Roman Catholic,Read and write,,Married,21,7,4,Co Limerick,,,634538
+3165672,1911,Limerick,McCarthy,Hannah,Curraghturk,Ballylanders,17,F,17,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,634538
+3165673,1911,Limerick,McCarthy,Mary Kate,Curraghturk,Ballylanders,16,F,17,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,634538
+3165674,1911,Limerick,McCarthy,John,Curraghturk,Ballylanders,12,M,17,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,634538
+3165675,1911,Limerick,McCarthy,Michael,Curraghturk,Ballylanders,8,M,17,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Co Limerick,,,634538
+3165676,1911,Limerick,McCarthy,Mary Anne,Curraghturk,Ballylanders,42,F,18,Head of Family,Roman Catholic,Read and write,Farmer,Widow,44,9,8,Co Limerick,,,634539
+3165677,1911,Limerick,McCarthy,Mary,Curraghturk,Ballylanders,19,F,18,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,634539
+3165678,1911,Limerick,McCarthy,Patrick,Curraghturk,Ballylanders,17,M,18,Son,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,634539
+3165679,1911,Limerick,McCarthy,Bridget,Curraghturk,Ballylanders,16,F,18,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,634539
+3165680,1911,Limerick,McCarthy,John,Curraghturk,Ballylanders,14,M,18,Son,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,634539
+3165681,1911,Limerick,McCarthy,Helena,Curraghturk,Ballylanders,12,F,18,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,634539
+3165761,1911,Limerick,McCarthy,Patrick,Glennahaglish,Ballylanders,50,M,8,Head of Family,Roman Catholic,Read and write,Labourer,Married,7,3,3,Limerick,,,634555
+3165762,1911,Limerick,McCarthy,Ellen,Glennahaglish,Ballylanders,30,F,8,Wife,Roman Catholic,Read and write,,,,,,Limerick,,,634555
+3165763,1911,Limerick,McCarthy,Mary,Glennahaglish,Ballylanders,8,F,8,Daughter,Roman Catholic,Write only,Scholar,,,,,Limerick,,,634555
+3165764,1911,Limerick,McCarthy,Patrick,Glennahaglish,Ballylanders,2,M,8,Son,,Cannot read or write,,,,,,Limerick,,,634555
+3165765,1911,Limerick,McCarthy,Michael,Glennahaglish,Ballylanders,1,M,8,Son,,,,,,,,Limerick,,,634555
+3165766,1911,Limerick,McCarthy,John,Glennahaglish,Ballylanders,39,M,9,,Roman Catholic,Read and write,Labourer,Married,,,,Co Limerick,,,634556
+3165767,1911,Limerick,McCarthy,Catherine,Glennahaglish,Ballylanders,38,F,9,Wife,Roman Catholic,Read and write,,Married,2,,,Co Limerick,,,634556
+3166787,1911,Limerick,McCarthy,Margaret,Cullane South,Cullane,68,F,19,Head of Family,R Catholic,Cannot read or write,Domestic Servant,Widow,,6,6,Co Limerick,,,634753
+3166788,1911,Limerick,McCarthy,Denis,Cullane South,Cullane,30,M,19,Son,R Catholic,Read and write,Farm Labourer,Single,,,,Co Limerick,,,634753
+3166907,1911,Limerick,McCarthy,John,Tooraleagan,Cullane,47,M,3,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Limerick,Irish and English,,634775
+3167019,1911,Limerick,McCarthy,Edmond,Ballynamona,Duntryleague,15,M,8,Servant,Roman Catholic,Read and write,Farmer Servant,Single,,,,Co Limerick,,,634797
+3167385,1911,Limerick,McCarthy,Jeremiah,Lackelly East,Duntryleague,65,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,24,10,7,Co Limerick,,,634882
+3167386,1911,Limerick,McCarthy,Margret,Lackelly East,Duntryleague,55,F,1,Wife,Roman Catholic,Read and write,,Married,24,10,7,Co Limerick,,,634882
+3167387,1911,Limerick,McCarthy,Jeremiah,Lackelly East,Duntryleague,23,M,1,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Limerick,,,634882
+3167388,1911,Limerick,McCarthy,Richard,Lackelly East,Duntryleague,18,M,1,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,634882
+3167389,1911,Limerick,McCarthy,Thomas,Lackelly East,Duntryleague,15,M,1,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,634882
+3167390,1911,Limerick,McCarthy,Edmond,Lackelly East,Duntryleague,12,M,1,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,634882
+3167391,1911,Limerick,McCarthy,John,Lackelly East,Duntryleague,11,M,1,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,634882
+3167392,1911,Limerick,McCarthy,Mary,Lackelly East,Duntryleague,20,F,1,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,634882
+3167418,1911,Limerick,McCarthy,Ellen,Lackelly West,Duntryleague,84,F,4,Head of Family,Roman Catholic,Read and write,Farmer,Widow,30,9,9,Co Limerick,Irish and English,,634888
+3167419,1911,Limerick,McCarthy,Michael,Lackelly West,Duntryleague,50,M,4,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Limerick,,,634888
+3167420,1911,Limerick,McCarthy,Patrick,Lackelly West,Duntryleague,38,M,4,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Limerick,,,634888
+3167429,1911,Limerick,McCarthy,Bridget,Lackelly West,Duntryleague,58,F,6,Wife,Roman Catholic,Read and write,,Married,31,2,2,Co Limerick,English,,634890
+3167430,1911,Limerick,McCarthy,John,Lackelly West,Duntryleague,30,M,6,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Limerick,English,,634890
+3167431,1911,Limerick,McCarthy,Timothy,Lackelly West,Duntryleague,65,M,6,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,Irish and English,,634890
+3167805,1911,Limerick,McCarthy,Patrick,Garrynalyna,Galbally,64,M,5,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,,,Co Limk,Irish and English,,634975
+3167806,1911,Limerick,McCarthy,Bridget,Garrynalyna,Galbally,16,F,5,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,634975
+3167996,1911,Limerick,McCarthy,Nellie,Lissard,Galbally,7,F,18,Boarder,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,635014
+3168047,1911,Limerick,McCarthy,James,Park,Galbally,34,M,9,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,635027
+3168330,1911,Limerick,McCarthy,Denis,Boher,Knocknascrow,33,M,3,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Cork,,,635336
+3169187,1911,Limerick,McCarthy,Denis,Kilkinlea Lower,Abbeyfeale,52,M,30,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,635492
+3169188,1911,Limerick,McCarthy,Catherine,Kilkinlea Lower,Abbeyfeale,40,F,30,Wife,Roman Catholic,Read and write,,Married,20,8,8,Co Kerry,,,635492
+3169189,1911,Limerick,McCarthy,John,Kilkinlea Lower,Abbeyfeale,19,M,30,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Limerick,Irish and English,,635492
+3169190,1911,Limerick,McCarthy,Richard,Kilkinlea Lower,Abbeyfeale,17,M,30,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Limerick,Irish and English,,635492
+3169191,1911,Limerick,McCarthy,Maurice,Kilkinlea Lower,Abbeyfeale,15,M,30,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,635492
+3169192,1911,Limerick,McCarthy,Mary,Kilkinlea Lower,Abbeyfeale,12,F,30,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,635492
+3169193,1911,Limerick,McCarthy,Catherine,Kilkinlea Lower,Abbeyfeale,10,F,30,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,635492
+3169194,1911,Limerick,McCarthy,Denis,Kilkinlea Lower,Abbeyfeale,6,M,30,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,635492
+3169195,1911,Limerick,McCarthy,Cornelius,Kilkinlea Lower,Abbeyfeale,3,M,30,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,635492
+3224468,1911,Limerick,McCarthy,John,Tuogh,Adare North,30,M,1,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Kerry,Irish and English,,615797
+3224640,1911,Limerick,McCarthy,John,Ballycasey,Adare North,45,M,15,Head of Family,Roman Catholic,Read and write,Labourer,Married,,,,Limerick,English,,615831
+3224641,1911,Limerick,McCarthy,Annie,Ballycasey,Adare North,40,F,15,Wife,Roman Catholic,Read write,,Married,12,2,1,Limerick,English,,615831
+3224642,1911,Limerick,McCarthy,Patrick,Ballycasey,Adare North,11,M,15,Son,Roman Catholic,Read write,Scholar,Single,,,,Limerick,Irish and English,,615831
+3224847,1911,Limerick,McCarthy,Patrick,Islandea,Adare South,34,M,2,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,County Limerick,,,615880
+3224848,1911,Limerick,McCarthy,Kate,Islandea,Adare South,40,F,2,Wife,Roman Catholic,Read and write,,Married,5,,,Co Limerick,,,615880
+3225712,1911,Limerick,McCarthy,Peter,Skehanagh,Kilpeacon,84,M,4,Head of Family,Roman Catholic,Read and write,Farmer,Widower,,,,Co Limerick,,,616328
+3225713,1911,Limerick,McCarthy,Sarah,Skehanagh,Kilpeacon,52,F,4,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,616328
+3225714,1911,Limerick,McCarthy,John,Skehanagh,Kilpeacon,49,M,4,Son,Roman Catholic,Read and write,Farmer,Single,,,,Co Limerick,,,616328
+3225715,1911,Limerick,McCarthy,Peter,Skehanagh,Kilpeacon,46,M,4,Son,Roman Catholic,Read and write,Farmer Son,Single,,,,Co Limerick,,,616328
+3225909,1911,Limerick,McCarthy,Timothy,Kilpeacon,Kilpeacon,43,M,5,Head of Family,R Catholic,Read and write,Farmer,Single,,,,Co Limerick,English,,616369
+3225910,1911,Limerick,McCarthy,Margaret,Kilpeacon,Kilpeacon,52,F,5,Sister,R Catholic,Read and write,,Single,,,,Co Limerick,English,,616369
+3225911,1911,Limerick,McCarthy,Julia,Kilpeacon,Kilpeacon,48,F,5,Sister,R Catholic,Read and write,,Single,,,,Co Limerick,English,,616369
+3225912,1911,Limerick,McCarthy,Catherine,Kilpeacon,Kilpeacon,47,F,5,Sister,R Catholic,Read and write,,Single,,,,Co Limerick,English,,616369
+3226422,1911,Limerick,McCarthy,Kate,Lissamota,Ballingarry,18,F,11,Servant,Roman Catholic,Read and write,General Servant Domestic,Single,,,,Co Limerick,English,,616473
+3226423,1911,Limerick,McCarthy,Thomas,Lissamota,Ballingarry,14,M,11,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,English,,616473
+3226824,1911,Limerick,McCarthy,Bridget,Ballingarry Town,Ballingarry,74,F,112,Sister in Law,Roman Catholic,Read,,Widow,,,,Co Limerick,,,616586
+3227111,1911,Limerick,McCarthy,Charles Timothy,Cappanihane,Ballyagran,5,M,20,Grand Son,Roman Catholic,Cannot read,,,,,,Co Cork,,,616656
+3227790,1911,Limerick,McCarthy,Patrick,Lisduane,Ballygrennan,40,M,4,Servant,Roman Catholic,,Farm Servant,Single,,,,Co Clare,,,616807
+3229554,1911,Limerick,McCarthy,Mary Anne,Tullovin,Abbeyville,50,F,3,Head of Family,Catholic,Read and write,Farmer,Widow,10,4,2,County Limerick,English,,617193
+3229555,1911,Limerick,McCarthy,Michael John,Tullovin,Abbeyville,9,M,3,Son,Catholic,Read and write,Scholar,Single,,,,County Limerick,English,,617193
+3229556,1911,Limerick,McCarthy,Alice Francis,Tullovin,Abbeyville,19,F,3,Daughter,Catholic,Read and write,,Single,,,,County Limerick,English,,617193
+3229572,1911,Limerick,McCarthy,Charles,Tullovin,Abbeyville,30,M,5,Servant,Catholic,Read and write,Farm Servant,Single,,,,Limerick,English,,617195
+3229586,1911,Limerick,McCarthy,John,Ballymacsradeen East,Abbeyville,52,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,Irish and English,,617201
+3229587,1911,Limerick,McCarthy,Catherine,Ballymacsradeen East,Abbeyville,25,F,1,Wife,Roman Catholic,Read and write,Farmers Wife,Married,4,2,2,Co Limerick,Irish and English,,617201
+3229588,1911,Limerick,McCarthy,Bridget,Ballymacsradeen East,Abbeyville,35,F,1,Sister,Roman Catholic,Read and write,,Single,,,,Co Limerick,Irish and English,,617201
+3229589,1911,Limerick,McCarthy,Patrick,Ballymacsradeen East,Abbeyville,2,M,1,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,617201
+3229590,1911,Limerick,McCarthy,Michael,Ballymacsradeen East,Abbeyville,1,M,1,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,617201
+3229943,1911,Limerick,McCarthy,Margaret,Creevebeg,Ballynabanoge,62,F,1,Head of Family,R C,Read and write,Farmer,Widow,,,,Co Limerick,,,617279
+3229944,1911,Limerick,McCarthy,Thomas,Creevebeg,Ballynabanoge,22,M,1,Son,R C,Read and write,Farmers Son,Single,,,,Co Limerick,,,617279
+3230077,1911,Limerick,McCarthy,Daniel,Pullagh,Ballynabanoge,77,M,2,Head of Family,R Catholic,Read and write,Farmer,Widower,,,,Co Limerick,,,617306
+3230078,1911,Limerick,McCarthy,James,Pullagh,Ballynabanoge,40,M,2,Son,R Catholic,Read and write,Farmers Son,Married,,,,Co Limerick,,,617306
+3230079,1911,Limerick,McCarthy,Ellen,Pullagh,Ballynabanoge,35,F,2,Sons Wife,R Catholic,Read and write,,Married,0,,,Co Limerick,,,617306
+3230080,1911,Limerick,McCarthy,Ellen,Pullagh,Ballynabanoge,36,F,2,Daughter,R Catholic,Read and write,,Single,,,,Co Limerick,,,617306
+3230082,1911,Limerick,McCarthy,Patrick,Pullagh,Ballynabanoge,72,M,3,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,Irish and English,,617307
+3230083,1911,Limerick,McCarthy,Bridget,Pullagh,Ballynabanoge,68,F,3,Wife,Roman Catholic,Read and write,,Married,40,9,8,Co Limerick,Irish and English,,617307
+3230084,1911,Limerick,McCarthy,Bridget,Pullagh,Ballynabanoge,33,F,3,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Single,,,,Co Limerick,English,,617307
+3230085,1911,Limerick,McCarthy,James,Pullagh,Ballynabanoge,28,M,3,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Limerick,English,,617307
+3230086,1911,Limerick,McCarthy,Patrick,Pullagh,Ballynabanoge,25,M,3,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Limerick,English,,617307
+3230087,1911,Limerick,McCarthy,Nora,Pullagh,Ballynabanoge,25,F,3,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Single,,,,Co Limerick,English,,617307
+3230629,1911,Limerick,McCarthy,Charles,Croom,Croom,46,M,8,Boarder,Roman Catholic,Read and write,Catholic Curate,,,,,Co Limerick,,,617417
+3231058,1911,Limerick,McCarthy,James,Bridewell Lane,Croom,66,M,14,Head of Family,Roman Catholic,Read and write,Railway Labourer,Married,,,,Co Limerick,,,617473
+3231059,1911,Limerick,McCarthy,Margaret,Bridewell Lane,Croom,64,F,14,Wife,Roman Catholic,Cannot read,,Married,42,8,6,Co Limerick,,,617473
+3231060,1911,Limerick,McCarthy,Joseph,Bridewell Lane,Croom,25,M,14,Son,Roman Catholic,Read and write,General Labourer,Single,,,,Co Limerick,,,617473
+3231192,1911,Limerick,McCarthy,James,High Street,Croom,42,M,10,Head of Family,Roman Catholic,Read and write,Railway Millesman,Married,,,,Co Limerick,,,617511
+3231193,1911,Limerick,McCarthy,Julia,High Street,Croom,35,F,10,Wife,Roman Catholic,Read and write,,Married,4,,,Co Kerry,,,617511
+3231971,1911,Limerick,McCarthy,John,Grange Upper,Grange,24,M,14,Servant,Roman Catholic,Read and write,Farm Labourer,Single,,,,Co Cork,,,617930
+3232064,1911,Limerick,McCarthy,Martin,Glenogra,Rathmore,70,M,7,Head of Family,Roman Catholic,Read and write,Retired Farmer,Widower,,1,,Co Limerick,English,,617951
+3232065,1911,Limerick,McCarthy,Patrick,Glenogra,Rathmore,30,M,7,Son,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,English,,617951
+3232066,1911,Limerick,McCarthy,Mary Agnes,Glenogra,Rathmore,29,F,7,Daughter in Law,Roman Catholic,Read and write,,Married,0,,,Co Limerick,English,,617951
+3232106,1911,Limerick,McCarthy,James,Killorath,Rathmore,18,M,5,Servant,Roman Catholic,Read and write,Farmers Servant,Single,,,,Co Limerick,,,617956
+3232120,1911,Limerick,McCarthy,Michael,Meanus,Rathmore,50,M,4,Head of Family,Roman Catholic,Read and write,Farm Labourer,Married,22,,,Co Limerick,English,,617960
+3232121,1911,Limerick,McCarthy,Ellen,Meanus,Rathmore,44,F,4,Wife,Roman Catholic,Read and write,,Married,22,5,5,Co Limerick,English,,617960
+3232122,1911,Limerick,McCarthy,Ellen,Meanus,Rathmore,11,F,4,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,617960
+3232123,1911,Limerick,McCarthy,Patrick,Meanus,Rathmore,8,M,4,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,617960
+3232207,1911,Limerick,McCarthy,Michael,Rathmore North,Rathmore,17,M,8,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,617975
+3232229,1911,Limerick,McCarthy,David,Rathmore South,Rathmore,17,M,2,Servant,R C,Read and write,Farm Labourer,Single,,,,Co Limerick,,,617979
+3232239,1911,Limerick,McCarthy,David,Rathmore South,Rathmore,17,M,3,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,617980
+3232521,1911,Limerick,McCarthy,William,Bulgaden,Uregare,75,M,4,Head of Family,Roman Catholic,Read and write,Farmer,Widower,,,4,Co Limerick,,,618628
+3232522,1911,Limerick,McCarthy,Margret,Bulgaden,Uregare,35,F,4,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,618628
+3232523,1911,Limerick,McCarthy,Patt,Bulgaden,Uregare,33,M,4,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Limerick,,,618628
+3232524,1911,Limerick,McCarthy,Nora,Bulgaden,Uregare,31,F,4,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,618628
+3232525,1911,Limerick,McCarthy,Hanna,Bulgaden,Uregare,29,F,4,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,618628
+3232725,1911,Limerick,McCarthy,Ellen,Gormanstown,Uregare,18,F,9,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Kerry,,,618672
+3232794,1911,Limerick,McCarthy,Mary,Baggotstown East,Uregare,19,F,10,Servant,R Catholic,Read and write,General Servant,Not Married,,,,Co Kerry,,,618690
+3233088,1911,Limerick,McCarthy,Denis,Ballynamona,Uregare,76,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,618744
+3233089,1911,Limerick,McCarthy,Mary,Ballynamona,Uregare,58,F,1,Wife,Roman Catholic,Read and write,,Married,30,,,Co Limerick,,,618744
+3233090,1911,Limerick,McCarthy,John,Ballynamona,Uregare,71,M,1,Brother,Roman Catholic,Read and write,Farm Labourer,Single,,,,Co Limerick,,,618744
+3233092,1911,Limerick,McCarthy,Peter,Ballynamona,Uregare,52,M,2,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,618745
+3233093,1911,Limerick,McCarthy,Ellen,Ballynamona,Uregare,44,F,2,Wife,Roman Catholic,Read and write,,Married,19,8,6,Co Limerick,,,618745
+3233094,1911,Limerick,McCarthy,Catherine,Ballynamona,Uregare,16,F,2,Daughter,Roman Catholic,Read and write,,Single,,,,Co Limerick,Irish,,618745
+3233095,1911,Limerick,McCarthy,Ellen,Ballynamona,Uregare,15,F,2,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,618745
+3233096,1911,Limerick,McCarthy,Thomas,Ballynamona,Uregare,13,M,2,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,618745
+3233097,1911,Limerick,McCarthy,Johanna,Ballynamona,Uregare,9,F,2,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,618745
+3233098,1911,Limerick,McCarthy,Bridget,Ballynamona,Uregare,2,F,2,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,618745
+3233756,1911,Limerick,McCarthy,Lizzie,Bruree Town,Bruree,19,F,36,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Cork,,,618885
+3234062,1911,Limerick,McCarthy,Michael,Tankardstown North,Bruree,70,M,3,Head of Family,Catholic Romans,Read and write,Mason Farmer,Married,,,,Co Limerick,,,618951
+3234063,1911,Limerick,McCarthy,Margret,Tankardstown North,Bruree,57,F,3,Wife,Catholic Romans,Read and write,,Married,31,10,9,Co Limerick,Irish and English,,618951
+3234064,1911,Limerick,McCarthy,Martin,Tankardstown North,Bruree,25,M,3,Son,Catholic Romans,Read and write,Mason,Single,,,,Co Limerick,,,618951
+3234065,1911,Limerick,McCarthy,Denis,Tankardstown North,Bruree,18,M,3,Son,Catholic Romans,Read and write,A P,Single,,,,Co Limerick,,,618951
+3234066,1911,Limerick,McCarthy,James,Tankardstown North,Bruree,17,M,3,Son,Catholic Romans,Read and write,General Labourer,Single,,,,,,,618951
+3234392,1911,Limerick,McCarthy,Jeremiah,Fort West,Colmanswell,23,M,3,Servant,R Catholic,Read and write,Farm Servant,Single,,,,Co Cork,,,619018
+3234403,1911,Limerick,McCarthy,Cornelies,Fort West,Colmanswell,18,M,5,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Cork,,,619020
+3234529,1911,Limerick,McCarthy,Mary,Killacolla,Colmanswell,33,F,2,Servant,Roman Catholic,Read and write,General Domestic Servant,Single,,,,Co Cork,,,619048
+3234709,1911,Limerick,McCarthy,Philip,Creggane,Colmanswell,63,M,3,Servant,Roman Catholic,Read and write,Agricultural Labourer,Widower,,,,Co Limerick,,,619084
+3234859,1911,Limerick,McCarthy,Daniel,Ballingayrour,Dromin,15,M,2,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,619115
+3234919,1911,Limerick,McCarthy,Mary,Ballynamuddagh,Dromin,50,F,6,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Cork,,,619128
+3235102,1911,Limerick,McCarthy,Ellen,Dromin North,Dromin,72,F,1,Head of Family,Roman Catholic,Read and write,Old Age Pensioner,Widow,20,,,Co Limerick,Irish and English,,619165
+3235242,1911,Limerick,McCarthy,Hanorah,Ballinstona North,Dromin,27,F,8,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Kerry,,,619198
+3235273,1911,Limerick,McCarthy,William,Ballyania,Dromin,36,M,6,Head of Family,R Catholic,Read and write,Farm Labourer,Single,,,,Co Limerick,,,619205
+3235667,1911,Limerick,McCarthy,Johanna,Dromacummer East,Rockhill,77,F,1,Head of Family,Roman Catholic,Cannot read or write,,Widow,,10,7,Co Limk,Irish and English,,619286
+3235668,1911,Limerick,McCarthy,James,Dromacummer East,Rockhill,24,M,1,Son,Roman Catholic,Cannot read or write,General Labourer,Single,,,,Co Limk,English,,619286
+3235669,1911,Limerick,McCarthy,Maggie,Dromacummer East,Rockhill,22,F,1,Daughter,Roman Catholic,Cannot read or write,Postmistress,Single,,,,Co Limk,English,,619286
+3235670,1911,Limerick,McCarthy,James,Dromacummer East,Rockhill,15,M,1,Relative,Roman Catholic,Cannot read or write,,Single,,,,America,English,,619286
+3235671,1911,Limerick,McCarthy,Michl,Dromacummer East,Rockhill,14,M,1,Relative,Roman Catholic,Cannot read or write,A Scholar,Single,,,,Co Cork,English,,619286
+3235764,1911,Limerick,McCarthy,Margret,Howardstown South,Rockhill,67,F,9,Head of Family,Roman Catholick,Read and write,Farmer,Widow,,,,Co Limerick,,,619307
+3235765,1911,Limerick,McCarthy,James,Howardstown South,Rockhill,27,M,9,Son,Roman Catholick,Read and write,Farmers Son,Single,,,,Co Limerick,,,619307
+3235766,1911,Limerick,McCarthy,Mary,Howardstown South,Rockhill,29,F,9,Daughter,Roman Catholick,Read and write,Farmer's Daughter,Single,,,,Co Limerick,Irish and English,,619307
+3236206,1911,Limerick,McCarthy,Thomas,Cahercorney,Cahercorney,58,M,3,Head of Family,R Catholic,Read and write,Farmer,Single,,,,Co Limk,English,,619392
+3236207,1911,Limerick,McCarthy,Jeremiah,Cahercorney,Cahercorney,23,M,3,Nephew,R Catholic,Read and write,Farmer,Single,,,,Co Limk,English,,619392
+3236208,1911,Limerick,McCarthy,Richard,Cahercorney,Cahercorney,25,M,3,Nephew,R Catholic,Read and write,Farmer,Single,,,,Co Limk,English,,619392
+3236243,1911,Limerick,McCarthy,Daniel,Cahercorney,Cahercorney,30,M,10,Head of Family,R Catholic,Read and write,General Labourer,Married,0,,,Co Cork,,,619399
+3236244,1911,Limerick,McCarthy,Mary,Cahercorney,Cahercorney,28,F,10,Wife,R Catholic,Read and write,,Married,0,,,Co Limerick,,,619399
+3236759,1911,Limerick,McCarthy,Mary,Ballynamona,Hospital,20,F,11,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Kerry,Irish and English,,619509
+3236934,1911,Limerick,McCarthy,Daniel,Ballycahill,Hospital,50,M,5,Servant,R Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,619542
+3236954,1911,Limerick,McCarthy,James,Ballycahill,Hospital,40,M,10,Head of Family,Roman Catholic,Read and write,Farm Labourer,Married,12,8,6,Co Limerick,,,619547
+3236955,1911,Limerick,McCarthy,Hanora,Ballycahill,Hospital,38,F,10,Wife,Roman Catholic,Read and write,,,,,,Co Limerick,,,619547
+3236956,1911,Limerick,McCarthy,Mary,Ballycahill,Hospital,11,F,10,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,619547
+3236957,1911,Limerick,McCarthy,Hannah,Ballycahill,Hospital,10,F,10,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,619547
+3236958,1911,Limerick,McCarthy,John,Ballycahill,Hospital,8,M,10,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,619547
+3236959,1911,Limerick,McCarthy,Johanna,Ballycahill,Hospital,6,F,10,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,619547
+3236960,1911,Limerick,McCarthy,Eliza,Ballycahill,Hospital,5,F,10,Daughter,Roman Catholic,Cannot,,Single,,,,Co Limerick,,,619547
+3236961,1911,Limerick,McCarthy,Ellen,Ballycahill,Hospital,2,F,10,Daughter,Roman Catholic,Cannot,,Single,,,,Co Limerick,,,619547
+3237096,1911,Limerick,McCarthy,Michael,Castlefarm,Hospital,29,M,14,Servant,R Catholic,Read and write,Servant,Single,,,,Kerry,,,619572
+3238226,1911,Limerick,McCarthy,John,Raheennamadra,Knocklong,75,M,5,Head of Family,Roman Catholic,Read and write,Farm Labourer,,52,11,8,Co Limerick,Irish and English,,620119
+3238227,1911,Limerick,McCarthy,Nora,Raheennamadra,Knocklong,73,F,5,Wife,Roman Catholic,Read and write,,Married,52,,,Co Limerick,Irish and English,,620119
+3238228,1911,Limerick,McCarthy,Mary,Raheennamadra,Knocklong,40,F,5,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,620119
+3238284,1911,Limerick,McCarthy,Jeremiah,Ballincarroona,Knocklong,49,M,3,Head of Family,Roman Catholic,Read and write,Farm Labourer,Married,,,,Co Limerick,,,620130
+3238285,1911,Limerick,McCarthy,Mary,Ballincarroona,Knocklong,28,F,3,Wife,Roman Catholic,Read and write,,Married,8,4,3,Co Limerick,,,620130
+3238286,1911,Limerick,McCarthy,James,Ballincarroona,Knocklong,7,M,3,Son,Roman Catholic,Read,Scholar,Single,,,,Co Limerick,,,620130
+3238287,1911,Limerick,McCarthy,Bridget,Ballincarroona,Knocklong,3,F,3,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,620130
+3238288,1911,Limerick,McCarthy,John,Ballincarroona,Knocklong,0,M,3,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,620130
+3238289,1911,Limerick,McCarthy,Patrick,Ballincarroona,Knocklong,39,M,3,Brother in Law,Roman Catholic,Read and write,Farm Labourer,Single,,,,Co Limerick,,,620130
+3238351,1911,Limerick,McCarthy,Jane,Kilfrush,Knocklong,22,F,1,Servant,Roman Catholic,Read and write,Parlour Maid Domestic Servant,Single,,,,Co Westmeath,,,620143
+3238660,1911,Limerick,McCarthy,William,Ruppulagh,Darragh,19,M,5,Servant,Roman Catholic,Read and write,Agricultural Labourer,Unmarried,,,,Co Limerick,English,,620201
+3238953,1911,Limerick,McCarthy,Bridget,Martinstown,Emlygrennan,68,F,14,Head of Family,Roman Catholic,Cannot read or write,,Widow,40,6,5,County Limerick,,,620267
+3238954,1911,Limerick,McCarthy,Patrick,Martinstown,Emlygrennan,30,M,14,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,County Limerick,,,620267
+3239069,1911,Limerick,McCarthy,John,Ballinvana,Emlygrennan,45,M,1,Head of Family,R Catholic,Read and write,Dairy Man,Married,14,7,6,Co Limerick,English,,620296
+3239070,1911,Limerick,McCarthy,Hanoria,Ballinvana,Emlygrennan,39,F,1,Wife,R Catholic,Read and write,,Married,14,7,6,Co Limerick,English,,620296
+3239071,1911,Limerick,McCarthy,John,Ballinvana,Emlygrennan,13,M,1,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,620296
+3239072,1911,Limerick,McCarthy,Annie,Ballinvana,Emlygrennan,12,F,1,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,620296
+3239073,1911,Limerick,McCarthy,Molley,Ballinvana,Emlygrennan,10,F,1,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,620296
+3239074,1911,Limerick,McCarthy,Patrick,Ballinvana,Emlygrennan,9,M,1,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,620296
+3239075,1911,Limerick,McCarthy,Bridget,Ballinvana,Emlygrennan,7,F,1,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,620296
+3239076,1911,Limerick,McCarthy,Thomas,Ballinvana,Emlygrennan,6,M,1,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,620296
+3239172,1911,Limerick,McCarthy,Willie,Cush,Emlygrennan,15,M,9,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,620313
+3239269,1911,Limerick,McCarthy,Dennis,Darranstown,Emlygrennan,44,M,6,Head of Family,R Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,620338
+3239270,1911,Limerick,McCarthy,Margaret,Darranstown,Emlygrennan,38,F,6,Wife,R Catholic,Read and write,,Married,13,8,7,Co Limerick,,,620338
+3239271,1911,Limerick,McCarthy,Michael,Darranstown,Emlygrennan,12,M,6,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,620338
+3239272,1911,Limerick,McCarthy,Hanora,Darranstown,Emlygrennan,9,F,6,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,620338
+3239273,1911,Limerick,McCarthy,Jeremiah,Darranstown,Emlygrennan,7,M,6,Son,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,620338
+3239274,1911,Limerick,McCarthy,Margaret,Darranstown,Emlygrennan,6,F,6,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,620338
+3239275,1911,Limerick,McCarthy,Mary,Darranstown,Emlygrennan,3,F,6,Daughter,R Catholic,Cannot Read or Write,,Single,,,,Co Limerick,,,620338
+3239276,1911,Limerick,McCarthy,Johanna,Darranstown,Emlygrennan,1,F,6,Daughter,R Catholic,Cannot Read or Write,,Single,,,,Co Limerick,,,620338
+3239277,1911,Limerick,McCarthy,Elizabeth,Darranstown,Emlygrennan,0,F,6,Daughter,R Catholic,Cannot Read or Write,,Single,,,,Co Limerick,,,620338
+3239381,1911,Limerick,McCarthy,Gerald,Darranstown,Emlygrennan,40,M,32,Head of Family,R Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,620362
+3239382,1911,Limerick,McCarthy,Maria,Darranstown,Emlygrennan,33,F,32,Wife,R Catholic,Read and write,Farmers Wife,Married,8,3,3,Co Limerick,,,620362
+3239383,1911,Limerick,McCarthy,Michael,Darranstown,Emlygrennan,5,M,32,Son,R Catholic,,Scholar,Single,,,,Co Limerick,,,620362
+3239384,1911,Limerick,McCarthy,Thomas,Darranstown,Emlygrennan,3,M,32,Son,R Catholic,,Infant,Single,,,,Co Limerick,,,620362
+3239385,1911,Limerick,McCarthy,Nora,Darranstown,Emlygrennan,1,F,32,Daughter,R Catholic,,Infant,Single,,,,Co Limerick,,,620362
+3239455,1911,Limerick,McCarthy,Edmond,Kilmurry,Emlygrennan,20,M,9,Servant,Roman Catholic,Cannot read,General Servant,Single,,,,Co Limerick,English,,620375
+3240649,1911,Limerick,McCarthy,Timothy,Mitchelstowndown North,Glenbrohane,30,M,7,Servant,R Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,620624
+3240699,1911,Limerick,McCarthy,Daniel,Ahnagurra,Griston,46,M,4,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,,,Co Limerick,,,620635
+3240700,1911,Limerick,McCarthy,Nora,Ahnagurra,Griston,41,F,4,Wife,Roman Catholic,Read and write,,Married,14,8,,Co Limerick,,,620635
+3240701,1911,Limerick,McCarthy,Alice,Ahnagurra,Griston,13,F,4,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,620635
+3240702,1911,Limerick,McCarthy,James,Ahnagurra,Griston,11,M,4,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,620635
+3240703,1911,Limerick,McCarthy,Patrick,Ahnagurra,Griston,10,M,4,Son,Roman Catholic,Cannot Read or write,Scholar,Single,,,,Co Limerick,,,620635
+3240704,1911,Limerick,McCarthy,Mary,Ahnagurra,Griston,8,F,4,Daughter,Roman Catholic,Cannot Read or write,,Single,,,,Co Limerick,,,620635
+3240705,1911,Limerick,McCarthy,John,Ahnagurra,Griston,6,M,4,Son,Roman Catholic,Cannot Read or write,,Single,,,,Co Limerick,,,620635
+3240706,1911,Limerick,McCarthy,Cathern,Ahnagurra,Griston,4,F,4,Daughter,Roman Catholic,Cannot Read or write,,,,,,Co Limerick,,,620635
+3240707,1911,Limerick,McCarthy,Thomas,Ahnagurra,Griston,2,M,4,Son,Roman Catholic,Cannot Read or write,,,,,,Co Limerick,,,620635
+3240708,1911,Limerick,McCarthy,Nora,Ahnagurra,Griston,0,F,4,Daughter,Roman Catholic,Cannot Read or write,,,,,,Co Limerick,,,620635
+3240745,1911,Limerick,McCarthy,Ellen,Ahnagurra,Griston,72,F,12,Head of Family,Roman Catholic,Cannot Read or write,Old Age Pensioner,Widow,,11,8,Co Limerick,,,620643
+3240746,1911,Limerick,McCarthy,James,Ahnagurra,Griston,37,M,12,Son,Roman Catholic,Read and write,General Labourer,Single,,,,Co Limerick,,,620643
+3240747,1911,Limerick,McCarthy,Maggie,Ahnagurra,Griston,35,F,12,Daughter,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Limerick,,,620643
+3240748,1911,Limerick,McCarthy,Lizzie,Ahnagurra,Griston,31,F,12,Daughter,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Limerick,,,620643
+3241022,1911,Limerick,McCarthy,Mary,Ballintober,Griston,17,F,5,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,620698
+3241250,1911,Limerick,McCarthy,James,Ballinanima (Brew),Kilfinnane,46,M,4,Head of Family,Roman Catholic,Read write,Farmer,Married,13,,,Limerick,English,,620750
+3241251,1911,Limerick,McCarthy,Norah,Ballinanima (Brew),Kilfinnane,43,F,4,Wife,Roman Catholic,Read write,,Married,13,4,4,,English,,620750
+3241252,1911,Limerick,McCarthy,William,Ballinanima (Brew),Kilfinnane,12,M,4,Son,Roman Catholic,Read write,Scholars,Single,,4,4,,Irish and Englis,,620750
+3241253,1911,Limerick,McCarthy,Michael,Ballinanima (Brew),Kilfinnane,10,M,4,Son,Roman Catholic,Read write,Scholars,Single,,,,,English,,620750
+3241254,1911,Limerick,McCarthy,Mary,Ballinanima (Brew),Kilfinnane,7,F,4,Daughter,Roman Catholic,Read write,Scholars,Single,,,,,English,,620750
+3241255,1911,Limerick,McCarthy,John,Ballinanima (Brew),Kilfinnane,5,M,4,Son,Roman Catholic,Not Read and write,Scholars,Single,,,,,English,,620750
+3241612,1911,Limerick,McCarthy,Thomas,Bosnetstown,Kilfinnane,56,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,4,,,Limerick,,,620830
+3241613,1911,Limerick,McCarthy,Josephine,Bosnetstown,Kilfinnane,36,F,1,Wife,Roman Catholic,Read and write,,Married,4,,,Limerick,,,620830
+3241614,1911,Limerick,McCarthy,Henry,Bosnetstown,Kilfinnane,11,M,1,Nephew,Roman Catholic,Read and write,Scholar,Single,,,,Cork,,,620830
+3241635,1911,Limerick,McCarthy,Kate,Bosnetstown,Kilfinnane,35,F,4,Servant,Roman Catholic,Read and write,General Domestic Servant,Single,,,,Co Kerry,,,620833
+3241962,1911,Limerick,McCarthy,Michael,Killeen,Kilfinnane,22,M,2,Servant,R Catholic,Read and write,Servant,Single,,,,Limerick,,,620898
+3241963,1911,Limerick,McCarthy,Maggie,Killeen,Kilfinnane,19,F,2,Servant,R Catholic,Read and write,Servant,Single,,,,Limerick,,,620898
+3242073,1911,Limerick,McCarthy,Denis,Thomastown,Kilfinnane,67,M,9,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Cork,Irish and English,,620920
+3242074,1911,Limerick,McCarthy,Johanna,Thomastown,Kilfinnane,43,F,9,Wife,Roman Catholic,Read and write,,Married,14,7,6,America,,,620920
+3242075,1911,Limerick,McCarthy,Ellie,Thomastown,Kilfinnane,13,F,9,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,620920
+3242076,1911,Limerick,McCarthy,Bridie,Thomastown,Kilfinnane,11,F,9,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,620920
+3242077,1911,Limerick,McCarthy,Peter,Thomastown,Kilfinnane,9,M,9,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,620920
+3242078,1911,Limerick,McCarthy,Maggie,Thomastown,Kilfinnane,7,F,9,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,620920
+3242079,1911,Limerick,McCarthy,Michael,Thomastown,Kilfinnane,5,M,9,Son,Roman Catholic,,,Single,,,,Co Limerick,,,620920
+3242080,1911,Limerick,McCarthy,Owen,Thomastown,Kilfinnane,1,M,9,Son,Roman Catholic,,,Single,,,,Co Limerick,,,620920
+3242133,1911,Limerick,McCarthy,William,Captains Lane,Kilfinnane,57,M,4,Head of Family,Roman Catholic,Read and write,Metal Caster,Married,30,13,8,Co Tipperary,English,,620935
+3242134,1911,Limerick,McCarthy,Margaret,Captains Lane,Kilfinnane,41,F,4,Wife,Roman Catholic,Read and write,,Married,30,13,8,Co Limerick,English,,620935
+3242135,1911,Limerick,McCarthy,Jack,Captains Lane,Kilfinnane,11,M,4,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,620935
+3242136,1911,Limerick,McCarthy,Katherine,Captains Lane,Kilfinnane,15,F,4,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,620935
+3242137,1911,Limerick,McCarthy,Daniel,Captains Lane,Kilfinnane,10,M,4,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,620935
+3242138,1911,Limerick,McCarthy,Charles,Captains Lane,Kilfinnane,8,M,4,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,English,,620935
+3242139,1911,Limerick,McCarthy,Mary,Captains Lane,Kilfinnane,40,F,4,Relative,Roman Catholic,Read and write,Servant Domestic,Single,,,,Co Limerick,English,,620935
+3242250,1911,Limerick,McCarthy,Michael,Chapel Lane,Kilfinnane,40,M,19,Head of Family,Roman Catholic,Cannot read,Tin Smith,Married,,,,Co Cork,,,620962
+3242251,1911,Limerick,McCarthy,Ellen,Chapel Lane,Kilfinnane,50,F,19,Wife,Roman Catholic,Cannot read,,Married,33,7,6,Co Limerick,,,620962
+3242252,1911,Limerick,McCarthy,Patrick,Chapel Lane,Kilfinnane,22,M,19,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Limerick,,,620962
+3242273,1911,Limerick,McCarthy,Bridget,Chapel Lane,Kilfinnane,10,F,23,Relative,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,Irish and English,,620966
+3242522,1911,Limerick,McCarthy,Kate,Main Street,Kilfinnane,73,F,29,Head of Family,Roman Catholic,Read and write,Shop Keeper,Widow,,,,Co Limerick,,,621027
+3242764,1911,Limerick,McCarthy,Mary Anne,Main Street,Kilfinnane,50,F,84,Head of Family,Roman Catholic,Read and write,Shop Keeper,Widow,,,,Co Limerick,,,621076
+3242765,1911,Limerick,McCarthy,Henry,Main Street,Kilfinnane,28,M,84,Son,Roman Catholic,Read and write,Shop Keeper,Single,,,,Co Limerick,,,621076
+3242766,1911,Limerick,McCarthy,Thomas,Main Street,Kilfinnane,19,M,84,Son,Roman Catholic,Read and write,Shop Keeper,Single,,,,Co Limerick,English and Irish,,621076
+3242767,1911,Limerick,McCarthy,Daniel,Main Street,Kilfinnane,14,M,84,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,English and Irish,,621076
+3242768,1911,Limerick,McCarthy,Patrick,Main Street,Kilfinnane,10,M,84,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,621076
+3242769,1911,Limerick,McCarthy,Birdie,Main Street,Kilfinnane,12,F,84,Relative,Roman Catholic,Read and write,Scholar,Single,,,,Co Cork,English and Irish,,621076
+3242789,1911,Limerick,McCarthy,Kathleen,Main Street,Kilfinnane,15,F,88,Servant,Catholic,Read and write,Servant,Single,,,,Ireland,English,,621080
+3243038,1911,Limerick,McCarthy,Justin,Ballygeagoge,Kilfinnane,49,M,3,Head of Family,Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,621133
+3243039,1911,Limerick,McCarthy,Bridget,Ballygeagoge,Kilfinnane,47,F,3,Wife,Catholic,Read and write,,Married,15,4,4,Co Limerick,,,621133
+3243040,1911,Limerick,McCarthy,Ellen,Ballygeagoge,Kilfinnane,14,F,3,Daughter,Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,621133
+3243041,1911,Limerick,McCarthy,Henry,Ballygeagoge,Kilfinnane,12,M,3,Son,Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,621133
+3243042,1911,Limerick,McCarthy,Justin,Ballygeagoge,Kilfinnane,11,M,3,Son,Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,621133
+3243043,1911,Limerick,McCarthy,Bridget,Ballygeagoge,Kilfinnane,9,F,3,Daughter,Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,621133
+3243044,1911,Limerick,McCarthy,John,Ballygeagoge,Kilfinnane,9,M,3,Nephew,Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,621133
+3243582,1911,Limerick,McCarthy,Denis,Baunatlea,Particles,66,M,2,Head of Family,Roman Catholic,Read and write,Farm Labourer,Married,,,,Co Limerick,,,621242
+3243583,1911,Limerick,McCarthy,Denis,Baunatlea,Particles,32,M,2,Father,Roman Catholic,Read and write,Farm Labourer,Widower,,,,Co Limerick,,,621242
+3243584,1911,Limerick,McCarthy,Mary,Baunatlea,Particles,29,F,2,Wife,Roman Catholic,Read and write,,Married,1,1,1,Co Limerick,,,621242
+3243585,1911,Limerick,McCarthy,Patrick,Baunatlea,Particles,1,M,2,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,621242
+3243729,1911,Limerick,McCarthy,Bridget,Glenosheen,Particles,60,F,9,Head of Family,Roman Catholic,Read and write,,Widow,,,,Co Limerick,,,621274
+3243730,1911,Limerick,McCarthy,William,Glenosheen,Particles,23,M,9,Son,Roman Catholic,Read and write,Ahricultural Labourer,Single,,,,Co Cork,,,621274
+3243949,1911,Limerick,McCarthy,Mary,Sunville Upper,Particles,27,F,20,Boarder,R Catholic,Read and write,Dairy Maid,Single,,,,Co Cork,,,621318
+3244118,1911,Limerick,McCarthy,John,Baunmore,Ardpatrick,66,M,5,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Co Limerick,,,621351
+3244119,1911,Limerick,McCarthy,Mary,Baunmore,Ardpatrick,67,F,5,Sister,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,621351
+3244120,1911,Limerick,McCarthy,Johanna,Baunmore,Ardpatrick,65,F,5,Sister,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,621351
+3244121,1911,Limerick,McCarthy,Margaret,Baunmore,Ardpatrick,58,F,5,Sister,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,621351
+3244123,1911,Limerick,McCarthy,John,Baunmore,Ardpatrick,36,M,6,Head of Family,R Catholick,Read and write,Farm Labourer,Married,,,,Co Limerick,,,621352
+3244124,1911,Limerick,McCarthy,Julia,Baunmore,Ardpatrick,31,F,6,Wife,R Catholick,Read and write,,Married,8,5,5,Co Limerick,,,621352
+3244125,1911,Limerick,McCarthy,Denis,Baunmore,Ardpatrick,7,M,6,Son,R Catholick,Cannot read,Scholar,Single,,,,Co Limerick,,,621352
+3244126,1911,Limerick,McCarthy,Patrick,Baunmore,Ardpatrick,6,M,6,Son,R Catholick,Cannot read,Scholar,Single,,,,Co Limerick,,,621352
+3244127,1911,Limerick,McCarthy,James,Baunmore,Ardpatrick,5,M,6,Son,R Catholick,Cannot read,,Single,,,,Co Limerick,,,621352
+3244128,1911,Limerick,McCarthy,Margaret,Baunmore,Ardpatrick,3,F,6,Daughter,R Catholick,Cannot read,,Single,,,,Co Limerick,,,621352
+3244129,1911,Limerick,McCarthy,Eugene,Baunmore,Ardpatrick,1,M,6,Son,R Catholick,Cannot read,,Single,,,,Co Limerick,,,621352
+3244186,1911,Limerick,McCarthy,Denis,Bohernagore,Ardpatrick,16,M,3,Servant,Roman Catholic,Read and write,General Servant,Single,,,,Co Cork,,,621361
+3244447,1911,Limerick,McCarthy,Thomas,Mortlestown,Ardpatrick,43,M,2,Head of Family,R Catholic,Read and write,Farmer and Shop Keeper,Married,15,11,7,Co Limerick,,,621411
+3244448,1911,Limerick,McCarthy,Nora,Mortlestown,Ardpatrick,38,F,2,Wife,R Catholic,Read and write,,Married,15,11,7,Co Limerick,,,621411
+3244449,1911,Limerick,McCarthy,Kathleen,Mortlestown,Ardpatrick,12,F,2,Daughter,R Catholic,Read and write,Scholar,,,,,Co Limerick,,,621411
+3244450,1911,Limerick,McCarthy,Tom,Mortlestown,Ardpatrick,5,M,2,Son,R Catholic,Cannot read,Scholar,,,,,Co Limerick,,,621411
+3244451,1911,Limerick,McCarthy,Patrick,Mortlestown,Ardpatrick,3,M,2,Son,R Catholic,Cannot read,,,,,,Co Limerick,,,621411
+3244452,1911,Limerick,McCarthy,Robert,Mortlestown,Ardpatrick,2,M,2,Son,R Catholic,Cannot read,,,,,,Co Limerick,,,621411
+3244453,1911,Limerick,McCarthy,Nora,Mortlestown,Ardpatrick,0,F,2,Daughter,R Catholic,Cannot read,,,,,,Co Limerick,,,621411
+3244454,1911,Limerick,McCarthy,Kate,Mortlestown,Ardpatrick,64,F,2,Mother in Law,R Catholic,Read and write,,Widow,,,,Co Cork,,,621411
+3244478,1911,Limerick,McCarthy,Daniel,Mortlestown,Ardpatrick,28,M,6,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Kerry,,,621415
+3244480,1911,Limerick,McCarthy,Daniel,Mortlestown,Ardpatrick,55,M,7,Head of Family,Roman Catholic,Read and write,Farmer,Married,18,6,4,Limerick Co,English,,621416
+3244481,1911,Limerick,McCarthy,Mary,Mortlestown,Ardpatrick,45,F,7,Wife,Roman Catholic,Read and write,,Married,18,6,4,Limerick Co,English,,621416
+3244482,1911,Limerick,McCarthy,Patrick,Mortlestown,Ardpatrick,13,M,7,Son,Roman Catholic,Read and write,Scholar,Single,,,,Limerick Co,Irish and English,,621416
+3244483,1911,Limerick,McCarthy,Katheleen,Mortlestown,Ardpatrick,8,F,7,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Limerick Co,Irish and English,,621416
+3244484,1911,Limerick,McCarthy,Edmond,Mortlestown,Ardpatrick,6,M,7,Son,Roman Catholic,Read and write,Scholar,Single,,,,Limerick Co,Irish and English,,621416
+3244487,1911,Limerick,McCarthy,Jeremiah,Mortlestown,Ardpatrick,41,M,8,Head of Family,Catholic,Read and write,Farmer,Married,,,,Co Limerick,,,621417
+3244488,1911,Limerick,McCarthy,Katie,Mortlestown,Ardpatrick,38,F,8,Wife,Catholic,Read and write,,Married,7,,,Co Tipperary,,,621417
+3244489,1911,Limerick,McCarthy,John,Mortlestown,Ardpatrick,42,M,8,Brother,Catholic,Read and write,,Single,,,,Co Limerick,,,621417
+3244585,1911,Limerick,McCarthy,Johanna,Ballyvoodane,Ballymacshaneboy,84,F,5,Head of Family,Catholic Religion,Read and write,Farmer,Widow,,,,Co Limerick,Irish and English,,621438
+3244586,1911,Limerick,McCarthy,Charles,Ballyvoodane,Ballymacshaneboy,53,M,5,Son,Catholic Religion,Read and write,Farmers Son,Single,,,,Co Limerick,English,,621438
+3244587,1911,Limerick,McCarthy,Robert,Ballyvoodane,Ballymacshaneboy,48,M,5,Son,Catholic Religion,Read and write,Farmers Son,Single,,,,Co Limerick,English,,621438
+3244822,1911,Limerick,McCarthy,Mary,Brickfield,Ballymacshaneboy,50,F,1,Servant,Catholic,,Domestic Servant,Single,,,,Co Limerick,English,,621487
+3244823,1911,Limerick,McCarthy,John,Brickfield,Ballymacshaneboy,32,M,1,Servant,Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,English,,621487
+3245205,1911,Limerick,McCarthy,Peter,Garranekeagh,Ballymacshaneboy,27,M,3,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,621561
+3245707,1911,Limerick,McCarthy,John,Kilbreedy East,Bulgaden,35,M,1,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Married,,,,Co Limerick,,,621660
+3245708,1911,Limerick,McCarthy,Catherine,Kilbreedy East,Bulgaden,35,F,1,Wife,Roman Catholic,Read and write,,Married,8,3,3,Co Limerick,,,621660
+3245709,1911,Limerick,McCarthy,Bridget,Kilbreedy East,Bulgaden,7,F,1,Daughter,Roman Catholic,Cannot read,Scholar,Single,,,,Co Limerick,,,621660
+3245710,1911,Limerick,McCarthy,John,Kilbreedy East,Bulgaden,3,M,1,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,621660
+3245711,1911,Limerick,McCarthy,Denis,Kilbreedy East,Bulgaden,0,M,1,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,621660
+3245968,1911,Limerick,McCarthy,Mary,Orr Street,Kilmallock,26,F,26,Head of Family,Roman Catholic,Cannot read,General Labourer,Married,6,4,3,Co Cork,,,621986
+3245969,1911,Limerick,McCarthy,Michael,Orr Street,Kilmallock,4,M,26,Son,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,621986
+3245970,1911,Limerick,McCarthy,Maggie,Orr Street,Kilmallock,2,F,26,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,621986
+3245971,1911,Limerick,McCarthy,Richard,Orr Street,Kilmallock,0,M,26,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Limerick,,,621986
+3246132,1911,Limerick,McCarthy,Mary,Sarsfield Street,Kilmallock,40,F,28,Servant,Roman Catholic,Cannot read,Domestic Servant General,Single,,,,Co Limerick,,,622016
+3246164,1911,Limerick,McCarthy,Ellie,Sarsfield Street,Kilmallock,17,F,34,Servant,Roman Catholic,Can read and write,Domestic Servant General,Single,,,,County of Limerick,Irish and English,,622022
+3246267,1911,Limerick,McCarthy,Daniel,Sarsfield Street,Kilmallock,46,M,60,Head of Family,Roman Catholic,Cannot read,Pump Linker,Single,,,,Co Limerick,,,622043
+3246321,1911,Limerick,McCarthy,Richard,Sheares Street,Kilmallock,45,M,13,Boarder,Roman Catholic,Read and write,Labourer General,Single,,,,Co Limerick,,,622056
+3246523,1911,Limerick,McCarthy,Laurence,Wolfe Tone Street,Kilmallock,40,M,9,Boarder,Roman Catholic,Read and write,Agri Labourer,Single,,,,Co Limerick,,,622103
+3246656,1911,Limerick,McCarthy,Julia,Garryncoonagh North,Tobernea,20,F,7,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Cork,,,622132
+3246657,1911,Limerick,McCarthy,James,Garryncoonagh North,Tobernea,62,M,8,Head of Family,Roman Catholic,Read and write,Farmer,Married,1,,,Limerick,,,622133
+3246658,1911,Limerick,McCarthy,Alice,Garryncoonagh North,Tobernea,51,F,8,Wife,Roman Catholic,Read and write,,Married,19,9,8,Limerick,,,622133

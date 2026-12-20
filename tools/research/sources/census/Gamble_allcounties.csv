@@ -1,0 +1,1001 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+12841,1911,Dublin,Gamble,John,Glasnevin Village,Glasnevin,20,M,34.1,,Presbyterian,Read and write,Student,Single,,,,Co Cavan,,,8306
+28954,1911,Dublin,Gamble,Amy Maud,"Whitworth Road, Drumcondra",Glasnevin,25,F,67,Niece,Church of Ireland,Read and write,,Single,,,,Dublin City,,,14444
+28958,1911,Dublin,Gamble,Cecil Arthur,"Whitworth Road, Drumcondra",Glasnevin,33,M,67,Brother in Law,Church of Ireland,Read and write,Clerk,Single,,,,Dublin City,,,14444
+41028,1911,Dublin,Gamble,William,Portraine Demesne,Donabate,45,M,2,Head of Family,Protestant Irish Church,Read and write,Tailor,Married,15,4,4,Co Monaghan,,,7164
+41029,1911,Dublin,Gamble,Annie,Portraine Demesne,Donabate,33,F,2,Wife,Protestant Irish Church,Read and write,,Married,15,4,4,Co Monaghan,,,7164
+41030,1911,Dublin,Gamble,Sarah,Portraine Demesne,Donabate,14,F,2,Daughter,Protestant Irish Church,Read and write,Scholar,Single,,,,Co Armagh,,,7164
+41031,1911,Dublin,Gamble,Mary,Portraine Demesne,Donabate,12,F,2,Daughter,Protestant Irish Church,Read and write,Scholar,Single,,,,Dublin City,,,7164
+41032,1911,Dublin,Gamble,William,Portraine Demesne,Donabate,10,M,2,Son,Protestant Irish Church,Read and write,Scholar,Single,,,,Dublin City,,,7164
+41033,1911,Dublin,Gamble,Ellen,Portraine Demesne,Donabate,3,F,2,Daughter,Protestant Irish Church,Cannot read,,,,,,Co Dublin,,,7164
+45992,1911,Dublin,Gamble,Thomas Herbert,"Mountjoy Prison Cottages, Male",Inn's Quay,44,M,1,Head of Family,Church of Ireland,Read and write,Clerk Irish Prison's Service,Married,,,,England,,,18173
+45993,1911,Dublin,Gamble,Sara Elizabeth,"Mountjoy Prison Cottages, Male",Inn's Quay,38,F,1,Wife,Church of Ireland,Read and write,,Married,9,1,1,Co Cavan,,,18173
+45994,1911,Dublin,Gamble,Ida Maud,"Mountjoy Prison Cottages, Male",Inn's Quay,7,F,1,Daughter,Church of Ireland,Read and write,Scholar,Single,,,,Co Louth,,,18173
+54468,1911,Dublin,Gamble,Louis Guisa Kinsman,Burrow South (covers all of Burrow Townland in Howth Parish),Howth,40,M,70,Head of Family,Church of Ireland,Read and write,Magistrate Secretary to Insurance Company,Married,3,1,1,Coy Fermanagh,,,19687
+54472,1911,Dublin,Gamble,Mabel Allaid,Burrow South (covers all of Burrow Townland in Howth Parish),Howth,28,F,70,Wife,Church of Ireland,Read and write,,Married,3,1,1,"Hampshire, England",,,19687
+54479,1911,Dublin,Gamble,Beryl Allard,Burrow South (covers all of Burrow Townland in Howth Parish),Howth,2,F,70,Daughter,Church of Ireland,Cannot read or write,,,,,,Co Dublin,,,19687
+57730,1911,Dublin,Gamble,Albert Edward,Millmount Avenue,Drumcondra,46,M,44,Head of Family,Church of Ireland,Read and write,Lithographic Artist,Married,,,,Burton on Trent,English,,15158
+57731,1911,Dublin,Gamble,Jane Anne,Millmount Avenue,Drumcondra,44,F,44,Wife,Church of Ireland,Read and write,,Married,26,9,8,Dublin City,English,,15158
+57732,1911,Dublin,Gamble,Elizabeth Mabel,Millmount Avenue,Drumcondra,20,F,44,Daughter,Church of Ireland,Read and write,,Single,,,,Dublin City,English,,15158
+57733,1911,Dublin,Gamble,Edward Cecil,Millmount Avenue,Drumcondra,14,M,44,Son,Church of Ireland,Read and write,Scholar,Single,,,,Dublin City,English,,15158
+57735,1911,Dublin,Gamble,Edith Mary,Millmount Avenue,Drumcondra,10,F,44,Daughter,Church of Ireland,Read and write,Scholar,Single,,,,Dublin City,English,,15158
+57738,1911,Dublin,Gamble,Samuel Beers,Millmount Avenue,Drumcondra,8,M,44,Son,Church of Ireland,Read and write,Scholar,Single,,,,Dublin City,English,,15158
+57740,1911,Dublin,Gamble,Catherine,Millmount Avenue,Drumcondra,6,F,44,Daughter,Church of Ireland,Cannot read,Scholar,Single,,,,Dublin City,English,,15158
+57741,1911,Dublin,Gamble,James Norman,Millmount Avenue,Drumcondra,4,M,44,Son,Church of Ireland,Cannot read,,Single,,,,Dublin City,English,,15158
+57744,1911,Dublin,Gamble,Ernest Frederick,Millmount Avenue,Drumcondra,1,M,44,Son,Church of Ireland,Cannot read,,Single,,,,Dublin City,English,,15158
+67222,1911,Dublin,Gamble,Alice Elson,Quarry,Howth,65,F,21,Mother,Unitarian,Read and write,,Widow,40,13,9,Co Fermanagh,Irish and English,,20656
+67225,1911,Dublin,Gamble,Alice Elson,Quarry,Howth,28,F,21,Daughter,Church of Ireland,Read and write,,Unmarried,,,,County Fermanagh,Irish and English,,20656
+103480,1911,Dublin,Galt Gamble,Eleanor A,Sibylhill (Part of Rural),Drumcondra Rural,42,F,1,Daughter,Church of Ireland,Read and write,,Married,19,1,1,Dublin City,English,,7842
+107788,1911,Dublin,Gamble,Samuel,"Northbrook Terrace, North Strand Road",North Dock,22,M,10,Brother,Church of Ireland,Read and write,Draper's Assistant,Single,,,,Cavan,English,,26801
+107793,1911,Dublin,Gamble,Jane,"Northbrook Terrace, North Strand Road",North Dock,25,F,10,Sister,Church of Ireland,Read and write,Draper's Assistant,Single,,,,Cavan,English,,26801
+107805,1911,Dublin,Gamble,Isabella,"Northbrook Terrace, North Strand Road",North Dock,20,F,10,Sister,Church of Ireland,Read and write,Draper's Assistant,Single,,,,Cavan,English,,26801
+107809,1911,Dublin,Gamble,Annie,"Northbrook Terrace, North Strand Road",North Dock,18,F,10,Sister,Church of Ireland,Read and write,House Keeper,Single,,,,Cavan,English,,26801
+108226,1911,Dublin,Gamble,Christina,St. Clement's Road,Drumcondra,21,F,10,Servant,Roman Catholic,Read and write,,Single,,,,City Dublin,,,27135
+128692,1911,Dublin,Gamble,Elizabeth,Mespil Road,Pembroke West,30,F,1.3,Servant,Roman Catholic,Read and write,General Domestic Servant,Single,,,,Dublin,,,11152
+136860,1911,Dublin,Gamble,Florence,Elgin Road,Pembroke West,31,F,18,Parlour Maid Domestic Servant,Church of Ireland,Read and write,Domestic Servant,Single,,,,Mayo,,,11470
+160426,1911,Dublin,Gamble,Margaret,Charles Street West,Inns Quay,31,F,17.2,Head of Family,Church of Ireland,Read and write,Charwoman,Widow,16,4,2,Dublin City,English,,34572
+160427,1911,Dublin,Gamble,May,Charles Street West,Inns Quay,14,F,17.2,Daughter,Church of Ireland,Read and write,Scholar,Single,,,,Dublin City,English,,34572
+160428,1911,Dublin,Gamble,Charles,Charles Street West,Inns Quay,10,M,17.2,Son,Church of Ireland,Read and write,Scholar,Single,,,,Dublin City,English,,34572
+160429,1911,Dublin,Gamble,Margaret,Charles Street West,Inns Quay,2,F,17.2,Daughter,Church of Ireland,Cannot read,Scholar,Single,,,,Dublin City,English,,34572
+164785,1911,Dublin,Gamble,Joseph,Rutland Square,Rotunda,23,M,15,Servant,Catholic,Read and write,Boots,Single,,,,Co Mayo,Irish and English,,33970
+165600,1911,Dublin,Gamble,Julia,Rutland Square,Rotunda,30,F,7,Boarder,Roman Catholic,Read and write,Cutter-Ladies Tailoring,Single,,,,Co Cork,English,,33921
+191270,1911,Dublin,Gamble,Edward,"Dorset Street, Lower",Rotunda,26,M,1,Assistant,Church of Ireland,Read and write,Drapery Salesman,Single,,,,Co Cavan,,,30131
+193067,1911,Dublin,Gamble,Joseph,Crampton Quay,South City,56,M,6.1,Head of Family,R C,Read and write,Boot Maker,Married,,,,,,,62511
+193068,1911,Dublin,Gamble,Mary Jane,Crampton Quay,South City,38,F,6.1,Wife,R C,Read and write,,Married,,12,10,Dublin City,English,,62511
+193069,1911,Dublin,Gamble,Mary,Crampton Quay,South City,16,F,6.1,Daughter,R C,Read and write,,,,,,,,,62511
+193070,1911,Dublin,Gamble,Rose Anne,Crampton Quay,South City,15,F,6.1,Daughter,R C,Read and write,,,,,,,,,62511
+193071,1911,Dublin,Gamble,Francis,Crampton Quay,South City,13,F,6.1,Daughter,R C,Read and write,,,,,,,,,62511
+193072,1911,Dublin,Gamble,William,Crampton Quay,South City,10,M,6.1,Son,R C,Read and write,,,,,,,,,62511
+193074,1911,Dublin,Gamble,Anne,Crampton Quay,South City,9,F,6.1,Daughter,R C,Cant read,,,,,,,,,62511
+193077,1911,Dublin,Gamble,Aileen,Crampton Quay,South City,7,F,6.1,Daughter,R C,Cant read,,,,,,,,,62511
+193078,1911,Dublin,Gamble,Sarah,Crampton Quay,South City,5,F,6.1,Daughter,R C,Cant read,,,,,,,,,62511
+193079,1911,Dublin,Gamble,Gerard,Crampton Quay,South City,1,M,6.1,Son,R C,Cant read,,,,,,,,,62511
+219160,1911,Dublin,Gamble,Robert,"Dominick Street, Lower",Rotunda,53,M,57.1,Father,Church of Ireland,Can read and write,Labourer,Married,24,6,6,City of Dublin,,,41554
+219164,1911,Dublin,Gamble,Maria,"Dominick Street, Lower",Rotunda,52,F,57.1,Wife,Church of Ireland,Can read and write,Boot Machinist,,,,,City of Dublin,,,41554
+219167,1911,Dublin,Gamble,William Henry,"Dominick Street, Lower",Rotunda,22,M,57.1,Son,Church of Ireland,Can read and write,Labourer,,,,,City of Dublin,,,41554
+219179,1911,Dublin,Gamble,Maude,"Dominick Street, Lower",Rotunda,18,F,57.1,Daughter,Church of Ireland,Can read and write,Labourer,,,,,City of Dublin,,,41554
+219190,1911,Dublin,Gamble,Elizabeth,"Dominick Street, Lower",Rotunda,15,F,57.1,Daughter,Church of Ireland,Can read and write,Domestic Servant,,,,,City of Dublin,,,41554
+219195,1911,Dublin,Gamble,George,"Dominick Street, Lower",Rotunda,11,M,57.1,Son,Church of Ireland,At School,At School,,,,,City of Dublin,,,41554
+219209,1911,Dublin,Gamble,Edward,"Dominick Street, Lower",Rotunda,8,M,57.1,Son,Church of Ireland,At School,At School,,,,,City of Dublin,,,41554
+219796,1911,Dublin,Gamble,George,"Dominick Street, Lower",Rotunda,21,M,58.1,Son,C I,Read and write,Clerk,Single,,,,,English,,41634
+219802,1911,Dublin,Gamble,Kate,"Dominick Street, Lower",Rotunda,18,F,58.1,Daughter,C I,Read and write,Clerk,Single,,,,,English,,41634
+242907,1911,Dublin,Gamble,Thomas,"Dorset Street, Upper",Rotunda,37,M,34.7,Nephew,Roman Catholic,Read and write,Pensioner of Army Pt R D Fur,Single,,,,Dublin City,English,,38778
+261006,1911,Dublin,Gamble,Colin,Taylor's Grange,Whitechurch,15,,12.1,,Church of Ireland,Read and write,Student,Single,,,,Co Limerick,,,57954
+263088,1911,Dublin,Gamble,Thomas,Cuffe Street,Mansion House,28,M,44.9,Head of Family,Roman Catholic,Read and write,Huckney Cardriver,Married,1,,,Dublin Cy,,,99861
+263100,1911,Dublin,Gamble,Mary,Cuffe Street,Mansion House,23,F,44.9,Wife,Roman Catholic,Read and write,,Married,0,,,Dublin Cy,,,99861
+297401,1911,Dublin,Gamble,George Francis,Mount Jerome,Rathmines & Rathgar West,74,M,1,Head of Family,Church of Ireland,Read and write,Retired Major Now Secretary Mt Jerome Cemetery Co,Married,45,,,London Midx,,,63991
+297410,1911,Dublin,Gamble,Florence,Mount Jerome,Rathmines & Rathgar West,70,F,1,Wife,Church of Ireland,Read and write,,Married,45,5,4,Dublin,,,63991
+297417,1911,Dublin,Gamble,Alfred,Mount Jerome,Rathmines & Rathgar West,31,M,1,Son,Church of Ireland,Read and write,Farmer in Temporary Retirement,Single,,,,Dublin,,,63991
+301189,1911,Dublin,Gamble,Cecilia,Cork St.,Merchant's Quay,29,F,22.3,Boarder,Roman Catholic,Read and write,Field Worker,Single,,,,Queens Co,,,57549
+337727,1911,Dublin,Gamble,Thomas,"Mercer Street, Upper",Mansion House,60,M,32.7,Head of Family,R Catholic,Read and write,Publish or Porter,Married,39,7,7,Dublin City,English,,74878
+337729,1911,Dublin,Gamble,Eliza,"Mercer Street, Upper",Mansion House,53,F,32.7,Wife,Roman Catholic,Read and write,No Business,Married,39,7,7,Cork St,English,,74878
+337743,1911,Dublin,Gamble,Maggie,"Mercer Street, Upper",Mansion House,20,F,32.7,Daughter,Roman Catholic,Cannot read,No Business,Single,,,,Dublin City Mercer St,English,,74878
+337744,1911,Dublin,Gamble,Teresa,"Mercer Street, Upper",Mansion House,19,F,32.7,Daughter,Roman Catholic,Read and write,Fancy Box Making in Box Factory,Single,,,,Mercer St,English,,74878
+337750,1911,Dublin,Gamble,Martha,"Mercer Street, Upper",Mansion House,17,F,32.7,Daughter,Roman Catholic,Read and write,No Business,Single,,,,Mercer St,English,,74878
+341250,1911,Dublin,Gamble,Mary,Bonham St.,Usher's Quay,50,F,2,Head of Family,Roman Catholic,Read and write,Office Cleaner,Widow,,,,Queens County,,,70743
+341261,1911,Dublin,Gamble,William,Bonham St.,Usher's Quay,27,M,2,Son,Roman Catholic,Read and write,Railway Labourer,Single,,,,Queens County,,,70743
+341265,1911,Dublin,Gamble,Alice,Bonham St.,Usher's Quay,22,F,2,Daughter,Roman Catholic,Read and write,Wateres,Single,,,,Queens County,,,70743
+341268,1911,Dublin,Gamble,Mary,Bonham St.,Usher's Quay,21,F,2,Daughter,Roman Catholic,Read and write,Factory Girl,Single,,,,Dublin City,,,70743
+341272,1911,Dublin,Gamble,Ester,Bonham St.,Usher's Quay,17,F,2,Daughter,Roman Catholic,Read and write,Factory Girl,Single,,,,Dublin City,,,70743
+341274,1911,Dublin,Gamble,Thomas,Bonham St.,Usher's Quay,16,M,2,Son,Roman Catholic,Read and write,Scholar,Single,,,,Dublin City,,,70743
+356306,1911,Dublin,Gamble,Richard Keene,"Fitzwilliam Square, West",Mansion House,50,M,51,Head of Family,Church of Ireland,Read and write,Barrister at Law not practising J P Charman Broom [illegible] Builders Providers Director Dublin Brech Lite C,Married,18,3,3,Co Dublin,,,85372
+356307,1911,Dublin,Gamble,Hannah Maria,"Fitzwilliam Square, West",Mansion House,46,F,51,Wife,Church of Ireland,Read and write,Barrister at Law not practising J P Charman Broom [illegible] Builders Providers Director Dublin Brech Lite C,Married,18,3,3,Co Dublin,,,85372
+360127,1911,Dublin,Gamble,Bridget,Drury St.,Royal Exchange,19,F,20,Niece,Roman Catholic,Read and write,Jacobs-Factory,Single,,,,Dublin,,,74732
+374157,1911,Dublin,Gamble,Clara,Queen's Square,South Dock,38,F,11.2,Boarder,Roman Catholic,Read and write,Office Cleaning,Married,16,1,,Dublin City,,,81041
+379616,1911,Dublin,Gamble,Ellen,Island Villas,South Dock,18,F,2,Niece,R Catholic,Read and write,Working in Factory,Single,,,,Dublin City,,,77247
+401056,1911,Dublin,Gamble,Hugh Ferguson,"William Street, South",Royal Exchange,25,M,25.2,Head of Family,Church of Ireland,Can read wright,Motor Mechanic,Married,4,,,Co Donegal,English,,78015
+401097,1911,Dublin,Gamble,Jane,"William Street, South",Royal Exchange,30,F,25.2,Wife,Church of Ireland,Can read wright,,Married,4,2,2,Co Cavan,English,,78015
+401126,1911,Dublin,Gamble,Tom,"William Street, South",Royal Exchange,2,M,25.2,Son,Church of Ireland,Cannot,,Single,,,,City Dublin,,,78015
+401130,1911,Dublin,Gamble,Mary,"William Street, South",Royal Exchange,0,F,25.2,Daughter,Church of Ireland,Cannot,,Single,,,,City Dublin,,,78015
+416010,1911,Dublin,Gamble,Hugh,Alma Road,Blackrock No. 3,17,M,25,Servant,Church of Ireland,Read and write,Coachman Domestic Servant,Single,,,,"Kingstown, Dublin",,,90939
+428087,1911,Dublin,Gamble,Fredrick West,Coliemore Road,Dalkey,38,M,57,Head of Family,Church of Ireland,Read and write,Stockbroker (Member of Dublin Stock Exchange),Married,6,3,3,Co Fermanagh,,,98212
+428094,1911,Dublin,Gamble,Edith,Coliemore Road,Dalkey,36,F,57,Wife,Presbyterian,Read and write,,Married,6,3,3,Co Dublin,,,98212
+428100,1911,Dublin,Gamble,Edward Moore,Coliemore Road,Dalkey,5,M,57,Son,Presbyterian,Neither,,,,,,Co Dublin,,,98212
+428111,1911,Dublin,Gamble,Fredk Herbert,Coliemore Road,Dalkey,4,M,57,Son,Presbyterian,Neither,,,,,,Co Dublin,,,98212
+428119,1911,Dublin,Gamble,Sarah Woods,Coliemore Road,Dalkey,0,F,57,Daughter,Presbyterian,Neither,,,,,,Co Dublin,,,98212
+430967,1911,Dublin,Gamble,Hugh,Avoca Square,Kingstown No. 1,55,M,18,Head of Family,Presbyterian,Read and write,Carpenter Unemployed,Married,,,,Co Down,,,99205
+431008,1911,Dublin,Gamble,Margaret,Avoca Square,Kingstown No. 1,48,F,18,Wife,Church of Ireland,Read and write,,Married,27,6,5,Co Dublin,,,99205
+431022,1911,Dublin,Gamble,Henry,Avoca Square,Kingstown No. 1,16,M,18,Son,Church of Ireland,Read and write,,Single,,,,Co Dublin,,,99205
+431033,1911,Dublin,Gamble,Robert,Avoca Square,Kingstown No. 1,14,M,18,Son,Church of Ireland,Read and write,Scholar,Single,,,,Co Dublin,,,99205
+434843,1911,Dublin,Gamble,Maggie,Sydney Avenue,Blackrock No. 2,22,F,30.2,Servant,Church of Ireland,Read and write,General Servant Domestic,Single,,,,Co Dublin,,,88663
+439130,1911,Dublin,Gamble,Charles George,Killiney,Killiney,43,M,66,Head of Family,Church of Ireland Protestant,Read and write,Solicitor,Married,3,,,Dublin Co,,,97576
+439142,1911,Dublin,Gamble,Hoph Zibah Mary,Killiney,Killiney,44,F,66,Wife,Irish Church of Ireland Protestant,Read and write,,Married,3,,,Dublin Co,,,97576
+439146,1911,Dublin,Gamble,Frederick Charles,Killiney,Killiney,19,M,66,Son,Irish Church of Ireland Protestant,Read and write,Under Graduate Oxford,Single,,,,Dublin Co,,,97576
+439166,1911,Dublin,Gamble,Kyrgan Webber,Killiney,Killiney,14,M,66,Son,Irish Church of Ireland Protestant,Read and write,Scholar,Single,,,,Dublin Co,,,97576
+478679,1911,Dublin,Gamble,William,Alexandra Basin,North Dock,32,M,ship,Fireman,Church of Ireland,Read and write,Fireman,Married,,,,Belfast City,,,22933
+481226,1911,Antrim,Gamble,Margaret,Ballynaloob,Killagan,70,F,2,Boarder,Presbyterian G A,Read,,Widow,,,,Co Antrim,,,128147
+487719,1911,Antrim,Gamble,William John,Carrowreagh,Dirraw,39,M,16,Head of Family,Presbyterian,Read and write,Farmer,Married,,,,Co Antrim,,,129436
+487720,1911,Antrim,Gamble,Emma,Carrowreagh,Dirraw,25,F,16,Wife,Presbyterian,Read and write,,Married,0,,,Co Antrim,,,129436
+487721,1911,Antrim,Gamble,Robert,Carrowreagh,Dirraw,37,M,16,Brother,Presbyterian,Read and write,Farmer,Single,,,,Co Antrim,,,129436
+487722,1911,Antrim,Gamble,Sarah,Carrowreagh,Dirraw,35,F,16,Sister,Presbyterian,Read and write,,Single,,,,Co Antrim,,,129436
+487729,1911,Antrim,Gamble,Annie,Carrowreagh,Dirraw,65,F,18,Head of Family,Presbyterian,Read and write,Farmer,Single,,,,Co Antrim,,,129438
+487849,1911,Antrim,Gamble,Thomas,Craigs,Dirraw,45,M,17,Head of Family,Presbyterian,Cannot read,Agricultural Labourer,Married,,,,Co Antrim,,,129461
+487850,1911,Antrim,Gamble,Martha,Craigs,Dirraw,41,F,17,Wife,Presbyterian,Read and write,,Married,21,8,8,Co Antrim,,,129461
+487852,1911,Antrim,Gamble,Mary,Craigs,Dirraw,17,F,17,Daughter,Presbyterian,Read and write,Dressmaker,Single,,,,Co Antrim,,,129461
+487853,1911,Antrim,Gamble,Thompson,Craigs,Dirraw,14,M,17,Son,Presbyterian,Read and write,Agricultural Labourer,Single,,,,Co Antrim,,,129461
+487854,1911,Antrim,Gamble,Sarah,Craigs,Dirraw,12,F,17,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Antrim,,,129461
+487855,1911,Antrim,Gamble,Jeanie,Craigs,Dirraw,10,F,17,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Antrim,,,129461
+487857,1911,Antrim,Gamble,Maggie,Craigs,Dirraw,7,F,17,Daughter,Presbyterian,Cannot read,Scholar,Single,,,,Co Antrim,,,129461
+487858,1911,Antrim,Gamble,Agnes,Craigs,Dirraw,4,F,17,Daughter,Presbyterian,Cannot read,,Single,,,,Co Antrim,,,129461
+487859,1911,Antrim,Gamble,Jessie,Craigs,Dirraw,1,F,17,Daughter,Presbyterian,Cannot read,,Single,,,,Co Antrim,,,129461
+488048,1911,Antrim,Gamble,James,Drumlee,Dirraw,85,M,4,Head of Family,Presbyterian,Read and write,Farmer,Married,42,,,Antrim,,,129499
+488049,1911,Antrim,Gamble,Susannah,Drumlee,Dirraw,62,F,4,Wife,Presbyterian,Read and write,,Married,42,6,6,Antrim,,,129499
+488050,1911,Antrim,Gamble,John,Drumlee,Dirraw,38,M,4,Son,Presbyterian,Read and write,Farmer,Single,,,,Antrim,,,129499
+488051,1911,Antrim,Gamble,Susannah,Drumlee,Dirraw,26,F,4,Daughter,Presbyterian,Read and write,,Single,,,,Antrim,,,129499
+488068,1911,Antrim,Gamble,James Pinkerton,Drumlee,Dirraw,43,M,8,Head of Family,Presbyterian,Read and write,Farmer,Married,,,,Co Antrim,,,129503
+488069,1911,Antrim,Gamble,Sarah,Drumlee,Dirraw,25,F,8,Wife,Presbyterian,Read and write,,Married,2,1,1,Co Antrim,,,129503
+488070,1911,Antrim,Gamble,Robert James,Drumlee,Dirraw,0,M,8,Son,Presbyterian,Cannot read or write,,Single,,,,Co Antrim,,,129503
+488129,1911,Antrim,Gamble,Jane,Drumlee,Dirraw,49,F,23,Head of Family,Presbyterian,Read only,General Servant,Single,,,,Co Antrim,,,129516
+488130,1911,Antrim,Gamble,James,Drumlee,Dirraw,19,M,23,Son,Presbyterian,Read and write,Farm Servant,Single,,,,Co Antrim,,,129516
+488131,1911,Antrim,Gamble,Nancy,Drumlee,Dirraw,26,F,23,Daughter in Law,Presbyterian,Read and write,,Married,9,5,3,Co Antrim,,,129516
+488132,1911,Antrim,Gamble,Jennie,Drumlee,Dirraw,8,F,23,Daughter of Law,Presbyterian,Read only,,Single,,,,Co Antrim,,,129516
+488133,1911,Antrim,Gamble,Agnes,Drumlee,Dirraw,2,F,23,Daughter of Law,Presbyterian,Cannot read or write,,Single,,,,Scotland,,,129516
+488356,1911,Antrim,Gamble,Margaret,Moneycanon,Dirraw,79,F,6,Boarder,Presbyterian,Read only,Old Age Pensioner,Widow,,,,Co Antrim,,,129560
+488413,1911,Antrim,Lecky Gamble,William John,Moneycanon,Dirraw,31,M,20,Head of Family,Presbyterian,Read and write,Farmer,Single,,,,Co Antrim,Irish,,129574
+488499,1911,Antrim,Gamble,Margaret J,Moneycanon,Dirraw,80,F,38,Head of Family,Presbyterian,Read or write,,Widow,60,7,6,Co Antrim,English,,129590
+488500,1911,Antrim,Gamble,Jane,Moneycanon,Dirraw,51,F,38,Daughter,Presbyterian,Read or write,Linen Waver,Single,,,,Co Antrim,,,129590
+488501,1911,Antrim,Gamble,Maggie,Moneycanon,Dirraw,39,F,38,Daughter,Presbyterian,Read or write,,Single,,,,Co Antrim,,,129590
+488991,1911,Antrim,Gamble,Mary,Garryduff,Dunloy,70,F,8,Visitor,Presbyterian,Read and write,,Single,,,,Co Antrim,,,129691
+491256,1911,Antrim,Gamble,Robert,Rasharkin Town,Killoquin,49,M,28,Head of Family,Church of Ireland,Read and write,Farm Servant,Married,,,,Co Antrim,,,130147
+491257,1911,Antrim,Gamble,Annie,Rasharkin Town,Killoquin,59,F,28,Wife,Church of Ireland,Read and write,,Married,26,3,2,Co Antrim,,,130147
+491258,1911,Antrim,Gamble,Martha,Rasharkin Town,Killoquin,15,F,28,Daughter,Church of Ireland,Read and write,,Single,,,,Co Antrim,,,130147
+492814,1911,Antrim,Gamble,Thomas,Ballytun,The Vow,16,M,5,Servant,Presbyterian,Read write,Labourer,Single,,,,Antrim,,,130465
+493156,1911,Antrim,Gamble,Nancy,Lisheegan,The Vow,39,F,2,Step Daughter,Presbyterian,Read and write,,Widow,,4,3,County Antrim,English,,130537
+493157,1911,Antrim,Gamble,Martha,Lisheegan,The Vow,18,F,2,Grand Daughter,Presbyterian,Read and write,,Single,,,,County Antrim,English,,130537
+493158,1911,Antrim,Gamble,Thomas,Lisheegan,The Vow,16,M,2,Grand Son,Presbyterian,Read and write,Farm Labourer,Single,,,,County Antrim,English,,130537
+493159,1911,Antrim,Gamble,Agnes,Lisheegan,The Vow,6,F,2,Grand Daughter,Presbyterian,,Scholar,Single,,,,County Antrim,English,,130537
+493460,1911,Antrim,Gamble,Susan Jane,Moore Lodge,The Vow,22,F,1,House Maid,Protestant Church of Ireland,Read and write,House Maid,Single,,,,"Lessa Chrin, Co Derry",,,130595
+494624,1911,Antrim,Gamble,Sarah,Antrim Gardens,Portrush Town,25,F,4,Servant,Church of Ireland,Read and write,Housemaid Domestic Servant,Single,,,,Donyar,,,130825
+495863,1911,Antrim,Gamble,Isabella,Lansdowne Crescent,Portrush Town,28,F,4,Boarder,Presbyterian,Read and write,Teacher,Single,,,,Belfast,,,131091
+498171,1911,Antrim,Gamble,John,Earl Place,Dock Ward (Belfast Clifton),52,M,3,Head of Family,Church of Ireland,Read,Labourer,Married,,,,City Belfast,,,131486
+498172,1911,Antrim,Gamble,Ann,Earl Place,Dock Ward (Belfast Clifton),52,F,3,Wife,Church of Ireland,Read,,Married,30,9,7,City Belfast,,,131486
+498173,1911,Antrim,Gamble,Annie,Earl Place,Dock Ward (Belfast Clifton),24,F,3,Daughter,Church of Ireland,Read and write,Flax Preparer,Single,,,,City Belfast,,,131486
+498175,1911,Antrim,Gamble,John,Earl Place,Dock Ward (Belfast Clifton),21,M,3,Son,Church of Ireland,Read and write,Gate Porter,Single,,,,City Belfast,,,131486
+498176,1911,Antrim,Gamble,William,Earl Place,Dock Ward (Belfast Clifton),19,M,3,Son,Church of Ireland,Read and write,Messenger,Single,,,,City Belfast,,,131486
+498178,1911,Antrim,Gamble,Robert,Earl Place,Dock Ward (Belfast Clifton),17,M,3,Son,Church of Ireland,Read and write,Solderer,Single,,,,City Belfast,,,131486
+498179,1911,Antrim,Gamble,Henry,Earl Place,Dock Ward (Belfast Clifton),15,M,3,Son,Church of Ireland,Read and write,Messenger,Single,,,,City Belfast,,,131486
+498616,1911,Antrim,Gamble,James,Earl Street,Dock Ward (Belfast Clifton),77,M,36,Head of Family,Presbyterian,Read and write,Grocer,Married,27,,,Co Derry,,,131565
+498617,1911,Antrim,Gamble,Metilda,Earl Street,Dock Ward (Belfast Clifton),67,F,36,Wife,Presbyterian,Read and write,,Married,27,,,Co Down,,,131565
+499668,1911,Antrim,Gamble,James,Ballycor,Ballyclare Rural,73,M,25,Head of Family,Presbyterian,Cannot Read,Labourer Stonebrick,Married,50,9,3,Co Antrim,English,,108773
+499679,1911,Antrim,Gamble,Elizabeth,Ballycor,Ballyclare Rural,74,F,25,Wife,Presbyterian,Cannot Read,,Married,50,9,3,Co Antrim,English,,108773
+499690,1911,Antrim,Gamble,James,Ballycor,Ballyclare Rural,35,M,25,Son,Presbyterian,Read and write,Butler of Cloth,Single,,,,Co Antrim,English,,108773
+502313,1911,Antrim,Gamble,Agnes,York Street,Dock Ward (Belfast Clifton),66,F,68,Head of Family,Irish Church,Read and write,Shop Assistant,Widow,,,,Co Antrim,,,132145
+502314,1911,Antrim,Gamble,John Rodgers,York Street,Dock Ward (Belfast Clifton),34,F,68,Daughter,Irish Church,Read and write,Clerkess,Single,,,,Co Antrim,,,132145
+507410,1911,Antrim,Gamble,Robert,Academy (file 2),St. Anne's Ward,61,M,13,Head of Family,Church of Ireland,Read and write,Church Sexton,Married,39,11,6,County Armagh,,,133302
+507412,1911,Antrim,Gamble,Sarah,Academy (file 2),St. Anne's Ward,61,F,13,Wife,Church of Ireland,Read and write,,Married,39,11,6,County Armagh,,,133302
+507413,1911,Antrim,Gamble,Minnie,Academy (file 2),St. Anne's Ward,24,F,13,Daughter,Church of Ireland,Read and write,,Single,,,,Belfast City,,,133302
+507414,1911,Antrim,Gamble,Norah,Academy (file 2),St. Anne's Ward,21,F,13,Daughter,Church of Ireland,Read and write,,Single,,,,Belfast City,,,133302
+508424,1911,Antrim,Gamble,Thomas David,Corporation Street,St. Anne's Ward,30,M,55,Head of Family,Presbyterian,Read and write,Grocers Assistant,Single,,,,Co Down,,,133471
+510807,1911,Antrim,Gamble,Nellie,Waring Street(part of),St. Anne's Ward,17,F,5,Servant,Roman Catholic,Read and write,Housemaid,Single,,,,Co Antrim,,,134014
+521998,1911,Antrim,Gamble,John,Lord George's Street,Dock Ward,8,M,34,Boarder,Roman Catholic,Read only,Scholar,Single,,,,Belfast,,,136695
+532682,1911,Antrim,Gamble,William,Ballyeaston Road,Ballyclare Urban,31,M,23,Grand Son in Law,Church of Ireland,Read and write,Cloth Checker,Married,8,4,3,Co Antrim,,,109361
+532693,1911,Antrim,Gamble,Isabella,Ballyeaston Road,Ballyclare Urban,23,F,23,Grand Daughter,Church of Ireland,Read and write,,Married,8,4,3,Co Antrim,,,109361
+532704,1911,Antrim,Gamble,Elizabeth Jane,Ballyeaston Road,Ballyclare Urban,7,F,23,Great Grand Daughter,Church of Ireland,Cannot read and write,Scholar,Single,,,,Co Antrim,,,109361
+532715,1911,Antrim,Gamble,Rebecca Isabella,Ballyeaston Road,Ballyclare Urban,5,F,23,Great Grand Daughter,Church of Ireland,Cannot read and write,Scholar,Single,,,,Co Antrim,,,109361
+532726,1911,Antrim,Gamble,William James,Ballyeaston Road,Ballyclare Urban,0,M,23,Great Grand Son,Church of Ireland,Cannot read and write,,Single,,,,Co Antrim,,,109361
+537872,1911,Antrim,Gamble,Robert,Main Street,Ballyclare Urban,45,M,25,Head of Family,Methodist Church,Both,Cattle Dealer,Married,,1,1,Co Antrim,English,,109449
+537883,1911,Antrim,Gamble,Cecil,Main Street,Ballyclare Urban,44,F,25,Wife,Methodist Church,Both,,Married,,1,1,Wales,English,,109449
+537894,1911,Antrim,Gamble,Wilfred,Main Street,Ballyclare Urban,20,M,25,Son,Methodist Church,Both,,Single,,,,England,English,,109449
+538687,1911,Antrim,Gamble,James,Gainsborough Drive,Duncairn,45,M,45,Head of Family,Church of Ireland,Read and write,Stone Cutter,Married,,,,Co W Meath,,,140450
+538688,1911,Antrim,Gamble,Christina,Gainsborough Drive,Duncairn,36,F,45,Wife,Church of Ireland,Read and write,,Married,0,,,Scotland,,,140450
+545576,1911,Antrim,Gamble,John,Ballygallagh (part of),Ballyclare Urban,20,M,6,Head of Family,Presbyterian,Read and write,Despatch Clean in Paper Mill,Married,,,,Co Antrim,,,109608
+545587,1911,Antrim,Gamble,Jane,Ballygallagh (part of),Ballyclare Urban,25,F,6,Wife,Presbyterian,Read and write,,Married,1,1,1,Co Antrim,,,109608
+545598,1911,Antrim,Gamble,Jeannie Agnes,Ballygallagh (part of),Ballyclare Urban,1,F,6,Daughter,Presbyterian,Cannot Read,,Single,,,,Co Antrim,,,109608
+561324,1911,Antrim,Gamble,James,Clifton Park Avenue,Clifton,67,M,35,Head of Family,Presbyterian,Read and write,Retired Sheet Metal Worker,Married,39,,,Belfast,,,144829
+561325,1911,Antrim,Gamble,Mary,Clifton Park Avenue,Clifton,67,F,35,Wife,Presbyterian,Read and write,,Married,39,7,7,Edinburgh,,,144829
+561326,1911,Antrim,Gamble,Alexander Mac Donal,Clifton Park Avenue,Clifton,31,M,35,Son,Presbyterian,Read and write,Registered Druggist and Commercial Traveller,Single,,,,Belfast,,,144829
+561327,1911,Antrim,Gamble,Albert Franices,Clifton Park Avenue,Clifton,29,M,35,Son,Presbyterian,Read and write,Woolen Cloth Buyer and Traveller,Single,,,,Belfast,,,144829
+561328,1911,Antrim,Gamble,George William,Clifton Park Avenue,Clifton,26,M,35,Son,Presbyterian,Read and write,Carpet Warehouse Salesman,Single,,,,Belfast,,,144829
+561329,1911,Antrim,Gamble,Edith Florence,Clifton Park Avenue,Clifton,21,F,35,Daughter,Presbyterian,Read and write,National School Teacher,Single,,,,Belfast,,,144829
+565224,1911,Antrim,Gamble,Margaret,Brown,Smithfield Ward,70,F,22,Servant,Presbyterian,Cannot read,General Servant - Domestic,Widow,,,,India,,Deaf,154878
+566596,1911,Down,Gamble,Jennie,Lurganbane,Dromore Rural,19,F,29,Grand Daughter,Church of Ireland,Read and write,Laundress,Single,,,,Co Down,,,203711
+566597,1911,Down,Gamble,Maggie,Lurganbane,Dromore Rural,14,F,29,Grand Daughter,Church of Ireland,Read and write,Laundress,Single,,,,Co Down,,,203711
+566598,1911,Down,Gamble,Annie,Lurganbane,Dromore Rural,3,F,29,Grand Daughter,Church of Ireland,Cannot read,,Single,,,,Co Down,,,203711
+567283,1911,Down,Gamble,Hugh,Banbridge Road,Dromore Urban,45,M,18,Head of Family,Church of Ireland,Read and write,Tailor,Married,20,5,5,Co Down Dromore,English,,203869
+567284,1911,Down,Gamble,Agness,Banbridge Road,Dromore Urban,49,F,18,Wife,Church of Ireland,Read,House Wife,Married,20,5,5,Co Down Dromore,English,,203869
+567285,1911,Down,Gamble,Elizabeth,Banbridge Road,Dromore Urban,18,F,18,Daughter,Church of Ireland,Read and write,Stitcher,Single,,,,Co Down Dromore,English,,203869
+567286,1911,Down,Gamble,Matthew,Banbridge Road,Dromore Urban,17,M,18,Son,Church of Ireland,Read and write,Tailor,Single,,,,Co Down Dromore,English,,203869
+567287,1911,Down,Gamble,Margret,Banbridge Road,Dromore Urban,15,F,18,Daughter,Church of Ireland,Read and write,Stitcher,Single,,,,Co Down Dromore,English,,203869
+567288,1911,Down,Gamble,William,Banbridge Road,Dromore Urban,13,M,18,Son,Church of Ireland,Read and write,Clerk,Single,,,,Co Down Dromore,English,,203869
+567290,1911,Down,Gamble,Robert,Banbridge Road,Dromore Urban,10,M,18,Son,Church of Ireland,Read and write,Scholars,Single,,,,Co Down Dromore,English,,203869
+571613,1911,Down,Gamble,Samuel,Kilpike,Banbridge Rural,44,M,39,Head of Family,Church of Ireland,Read and write,Domestic Labourer,Married,,,,Co Down,,,205729
+571614,1911,Down,Gamble,Letitia,Kilpike,Banbridge Rural,39,F,39,Wife,Church of Ireland,Read and write,,Married,19,5,4,Co Down,,,205729
+571615,1911,Down,Gamble,Annie,Kilpike,Banbridge Rural,18,F,39,Daughter,Church of Ireland,Read and write,Yarn Reeler,Single,,,,Scotland,,,205729
+571616,1911,Down,Gamble,Samuel,Kilpike,Banbridge Rural,16,M,39,Son,Church of Ireland,Read and write,Thread Polisher,Single,,,,Co Down,,,205729
+571617,1911,Down,Gamble,Lizzie,Kilpike,Banbridge Rural,5,F,39,Daughter,Church of Ireland,Cannot read,Scholar,Single,,,,Co Down,,,205729
+571618,1911,Down,Gamble,Letitia,Kilpike,Banbridge Rural,3,F,39,Daughter,Church of Ireland,Cannot read,,Single,,,,Co Down,,,205729
+572720,1911,Down,Gamble,Margaret,Ballydown,Banbridge Rural,67,F,48,Head of Family,Presbyterian,Read and write,,Widow,,,,Co Down,,,205960
+572721,1911,Down,Gamble,William,Ballydown,Banbridge Rural,26,M,48,Son,Presbyterian,Read and write,Tailor,Single,,,,Co Down,,,205960
+572722,1911,Down,Gamble,Isabella,Ballydown,Banbridge Rural,24,F,48,Daughter,Presbyterian,Read and write,Linen Warper,Single,,,,Co Down,,,205960
+573892,1911,Down,Gamble,Joseph,Bridge Street,Banbridge East Urban,15,M,18,Servant,Presbyterian,Read and write,Apprentice to Drapery,Single,,,,"Banbridge, Co Down",,,206200
+575819,1911,Down,Gamble,Robt Alexander,Albertbridge Road,Ormeau,32,M,65,Head of Family,Presbyterian,Read and write,Confectioner,Married,8,,,Co Down,,,209988
+575820,1911,Down,Gamble,Sarah,Albertbridge Road,Ormeau,39,F,65,Wife,Presbyterian,Read and write,,Married,8,2,2,Co Down,,,209988
+575823,1911,Down,Gamble,Lucy,Albertbridge Road,Ormeau,7,F,65,Daughter,Presbyterian,Presbyterian,Scholar,,,2,2,Belfast,,,209988
+575824,1911,Down,Gamble,Violet,Albertbridge Road,Ormeau,1,F,65,Daughter,Presbyterian,Presbyterian,,,,,,Belfast,,,209988
+581927,1911,Down,Gamble,David,Fernwood Street,Ormeau,45,M,15,Head of Family,Presbyterian,Read and write,Bricklayer,Married,18,5,4,Belfast,,,211919
+581928,1911,Down,Gamble,Susan,Fernwood Street,Ormeau,35,F,15,Wife,Presbyterian,Read and write,,,18,5,4,Belfast,,,211919
+581930,1911,Down,Gamble,Ruth,Fernwood Street,Ormeau,16,F,15,Daughter,Presbyterian,Read and write,Stitcher,,,,,Belfast,,,211919
+581931,1911,Down,Gamble,Tillie,Fernwood Street,Ormeau,15,F,15,Daughter,Presbyterian,Read and write,Shop Girl,,,,,Belfast,,,211919
+581932,1911,Down,Gamble,Minnie,Fernwood Street,Ormeau,12,F,15,Daughter,Presbyterian,Read and write,Scholar,,,,,Belfast,,,211919
+581933,1911,Down,Gamble,Herbert,Fernwood Street,Ormeau,2,M,15,Son,Presbyterian,Read and write,,,,,,Belfast,,,211919
+586164,1911,Down,Gamble,James,Ballykelly,Magherally,60,M,22,Head of Family,Presbyterian,Read and write,Farmer,Married,29,4,4,Co Down,,,212758
+586165,1911,Down,Gamble,Mary,Ballykelly,Magherally,51,F,22,Wife,Presbyterian,Read and write,,Married,29,4,4,Co Down,,,212758
+586166,1911,Down,Gamble,Emma,Ballykelly,Magherally,21,F,22,Daughter,Presbyterian,Read and write,Clerk,Single,,,,Co Down,,,212758
+587804,1911,Down,Gamble,William,Lenaderg,Tullylish,20,M,22,Head of Family,Church of Ireland,Read and write,Bleacher in Bleach Work,Single,,,,Co Down,,,213088
+587805,1911,Down,Gamble,Agnes,Lenaderg,Tullylish,22,F,22,Sister,Church of Ireland,Read and write,Viewer in Bleach Work,Single,,,,Co Down,,,213088
+588076,1911,Down,Gamble,Henry,Lenaderg,Tullylish,50,M,83,Head of Family,Presbyterian,Read and write,Farmer,Married,,,,Co Down,,,213144
+588077,1911,Down,Gamble,Elizabeth,Lenaderg,Tullylish,45,F,83,Wife,Presbyterian,Read and write,,Married,9,6,5,Co Down,,,213144
+588080,1911,Down,Gamble,John Henry,Lenaderg,Tullylish,8,M,83,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,213144
+588081,1911,Down,Gamble,Jessie Mable,Lenaderg,Tullylish,8,M,83,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,213144
+588082,1911,Down,Gamble,Nellie Hawthorne,Lenaderg,Tullylish,7,F,83,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,213144
+588083,1911,Down,Gamble,James,Lenaderg,Tullylish,5,M,83,Son,Presbyterian,Cannot read,Scholar,Single,,,,Co Down,,,213144
+588084,1911,Down,Gamble,Frederick George,Lenaderg,Tullylish,1,M,83,Son,Presbyterian,Cannot read,,Single,,,,Co Down,,,213144
+588086,1911,Down,Gamble,Isabella,Lenaderg,Tullylish,16,F,83,Daughter,Presbyterian,Read and write,Damask Weaver,Single,,,,Co Down,,,213144
+588087,1911,Down,Gamble,Sarah John,Lenaderg,Tullylish,12,F,83,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,213144
+590295,1911,Down,Gamble,Jane,Ardtanagh,Artanagh,61,F,23,Head of Family,Reformed Presbyteria,Read and write,Shop Keeper,Widow,,2,2,"Ireland, Co Down",,,213589
+590296,1911,Down,Gamble,Mary Agnes,Ardtanagh,Artanagh,26,F,23,Daughter,Reformed Presbyteria,Read and write,Seamstress,Single,,,,"Ireland, Co Down",,,213589
+590639,1911,Down,Gamble,Henry,Levallyreagh,Artanagh,68,M,20,Head of Family,Reformed Presbyterian,Read and write,Stone Mason,Widower,,,,Co Down,,,213660
+590692,1911,Down,Gamble,Maira,Moybrick Lower,Artanagh,73,F,14,Head of Family,Reformed Presbyterian,Read and write,,Widow,,,,Co Down,,,213674
+590791,1911,Down,Gamble,James,Finnis,Artanagh,39,M,20,Head of Family,Ref Presbyterian,Read and write,Brick Mason,Married,,,,Co Down,,,213701
+590792,1911,Down,Gamble,Jane Alise,Finnis,Artanagh,39,F,20,Wife,Ref Presbyterian,Read and write,,Married,14,5,5,Co Down,,,213701
+590794,1911,Down,Gamble,Lizzie Jane,Finnis,Artanagh,11,F,20,Daughter,Ref Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,213701
+590795,1911,Down,Gamble,Ethel Alise,Finnis,Artanagh,9,F,20,Daughter,Ref Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,213701
+590796,1911,Down,Gamble,James,Finnis,Artanagh,8,M,20,Son,Ref Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,213701
+590797,1911,Down,Gamble,Henry John,Finnis,Artanagh,6,M,20,Son,Ref Presbyterian,Cannot read,Scholar,Single,,,,Co Down,,,213701
+590798,1911,Down,Gamble,Adam Martin,Finnis,Artanagh,4,M,20,Son,Ref Presbyterian,Cannot read,,Single,,,,Co Down,,,213701
+591109,1911,Down,Gamble,George,Gransha,Artanagh,48,M,39,Head of Family,Presbyterian,Read and write,National School Teacher and Farmer,Not Married,,,,Down,,,213783
+591110,1911,Down,Gamble,Annie,Gransha,Artanagh,38,F,40,Head of Family,Presbyterian,Read and write,Seamstress,Widow,,4,4,Co Down,English,,213784
+591111,1911,Down,Gamble,Sarah,Gransha,Artanagh,12,F,40,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Down,English,,213784
+591112,1911,Down,Gamble,Mary Ann,Gransha,Artanagh,9,F,40,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Down,English,,213784
+591236,1911,Down,Gamble,George,Moybrick Upper,Artanagh,77,M,4,Head of Family,Presbyterian,Read and write,Farmer,Widower,,,,Down,,,213815
+591238,1911,Down,Gamble,Robert H B B,Moybrick Upper,Artanagh,75,M,4,Brother,Presbyterian,Cannot read or write,Farmer,Single,,,,Down,,,213815
+591239,1911,Down,Gamble,Mary G,Moybrick Upper,Artanagh,45,F,4,Daughter,Presbyterian,Read and write,,Single,,,,Down,,,213815
+592182,1911,Down,Gamble,Robert,Carnew,Garvaghy,80,M,28,Head of Family,Reformed Pries,Can read or write,Retired Sindon,Married,37,,,Co Down,,,214036
+592183,1911,Down,Gamble,Mary An,Carnew,Garvaghy,77,F,28,Wife,Reformed Pries,Cannot read,,Married,37,,,,,,214036
+592227,1911,Down,Gamble,Robert,Enagh,Garvaghy,49,M,8,Head of Family,Presbyterian,Read and write,Farmer,Married,11,4,4,Co Down,English,,214048
+592228,1911,Down,Gamble,Blanch,Enagh,Garvaghy,32,F,8,Wife,Presbyterian,Read and write,,Married,11,4,4,Co Down,English,,214048
+592229,1911,Down,Gamble,Robert James,Enagh,Garvaghy,9,M,8,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,214048
+592230,1911,Down,Gamble,Anne Mary,Enagh,Garvaghy,8,F,8,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,214048
+592231,1911,Down,Gamble,Lilly Willhelson,Enagh,Garvaghy,5,F,8,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,214048
+592232,1911,Down,Gamble,Charles,Enagh,Garvaghy,0,M,8,Son,Presbyterian,Cannot read,,Single,,,,Co Down,,,214048
+592593,1911,Down,Gamble,Mary,Garvaghy,Garvaghy,57,F,29,Head of House,Church of Ireland,Read only,,Single,,,,Co Down,,,214123
+592594,1911,Down,Gamble,James,Garvaghy,Garvaghy,53,M,29,Brother,Church of Ireland,Read only,Labourer,Single,,,,Co Down,,,214123
+592595,1911,Down,Gamble,George,Garvaghy,Garvaghy,25,M,29,Son,Church of Ireland,Read and write,Labourer,Single,,,,Scotland,,,214123
+592665,1911,Down,Gamble,William,Tullinisky,Garvaghy,35,M,11,Head of Family,Reformed Presbyterian,Read rite,Farm Labourer,Married,7,3,2,Co Down,,,214135
+592666,1911,Down,Gamble,Carolina,Tullinisky,Garvaghy,28,F,11,Wife,Reformed Presbyterian,Read,,Married,7,3,2,Co Down,,,214135
+592668,1911,Down,Gamble,David John,Tullinisky,Garvaghy,3,M,11,Son,Reformed Presbyterian,Cannot read,,Single,,,,Co Down,,,214135
+592669,1911,Down,Gamble,Hearbert Jane,Tullinisky,Garvaghy,1,M,11,Son,Reformed Presbyterian,Cannot read,,Single,,,,Co Down,,,214135
+594188,1911,Down,Gamblee,Robert,Henryville Street,Ormeau,46,M,20,Head of Family,Church of Ireland,Read and write,Paper Cutter,Married,15,4,4,Co Antrim,E and Irish,,214414
+594189,1911,Down,Gamblee,Annie,Henryville Street,Ormeau,39,F,20,Wife,Church of Ireland,Read and write,,Married,,,,Co Antrim,,,214414
+594190,1911,Down,Gamblee,William,Henryville Street,Ormeau,14,M,20,Son,Church of Ireland,Read and write,Messenger,Single,,,,Co Antrim,,,214414
+594192,1911,Down,Gamblee,Elizabeth,Henryville Street,Ormeau,12,F,20,Daughter,Church of Ireland,Read and write,Scholar,Single,,,,Co Antrim,,,214414
+594193,1911,Down,Gamblee,Harbert,Henryville Street,Ormeau,4,M,20,Son,Church of Ireland,Cannot,,Single,,,,Co Antrim,,,214414
+594194,1911,Down,Gamblee,Ellen,Henryville Street,Ormeau,1,F,20,Daughter,Church of Ireland,Cannot,,Single,,,,Co Down,,,214414
+597072,1911,Down,Gamble,Robert,Moneyrea Street,Ormeau,45,M,43,Head of Family,Congregational,Read write,Insurence Agent,Married,8,,,County Antrim,English,,215297
+597073,1911,Down,Gamble,Mary John,Moneyrea Street,Ormeau,43,F,43,Wife,,,House Wife,,,,,England,,,215297
+597074,1911,Down,Gamble,Robert,Moneyrea Street,Ormeau,19,M,43,Son,,,Van Driver,Single,,,,Belfast,,,215297
+597075,1911,Down,Gamble,Leonard,Moneyrea Street,Ormeau,16,M,43,Son,,,Scholar,Single,,,,Belfast,,,215297
+599489,1911,Down,Gamble,Margaret,North Parade,Ormeau,65,F,49,Head of Family,Church of Ireland,Read and write,Annuitant,Widow,,4,3,Belfast,,,215745
+599490,1911,Down,Gamble,Robert Parker,North Parade,Ormeau,40,M,49,Son,Church of Ireland,Read and write,Secretary Lenin Trade,Single,,,,Belfast,,,215745
+599491,1911,Down,Gamble,Florence,North Parade,Ormeau,38,F,49,Daughter,Church of Ireland,Read and write,,Single,,,,Belfast,,,215745
+599492,1911,Down,Gamble,Edith Frances,North Parade,Ormeau,36,F,49,Daughter,Church of Ireland,Read and write,,Single,,,,Belfast,,,215745
+599748,1911,Down,Gamble,William James,Ogilvie Street,Ormeau,26,M,82,Head of Family,Presbyterian,Read and write,Plater,Married,4,2,2,Co Antrim,,,215793
+599749,1911,Down,Gamble,Margaret Jane,Ogilvie Street,Ormeau,23,F,82,Wife,Presbyterian,Read and write,,Married,,,,Belfast,,,215793
+599751,1911,Down,Gamble,Thomas James,Ogilvie Street,Ormeau,2,M,82,Son,Presbyterian,Cannot read,,Single,,,,Belfast,,,215793
+599752,1911,Down,Gamble,Martha Jane,Ogilvie Street,Ormeau,1,F,82,Daughter,Presbyterian,Cannot read,,Single,,,,Belfast,,,215793
+601590,1911,Antrim,Gamble,Mary A,Annaghmore,Cargin,5,F,5,Niece,Roman Catholic,,Scholar,Single,,,,Co Antrim,,,110454
+601591,1911,Antrim,Gamble,John,Annaghmore,Cargin,50,M,6,Head of Family,Roman Catholic,Read and write,Fisherman,Married,,,,Co Antrim,,,110455
+601592,1911,Antrim,Gamble,Kate,Annaghmore,Cargin,39,F,6,Wife,Roman Catholic,Read and write,,Married,20,8,6,Co Antrim,,,110455
+601593,1911,Antrim,Gamble,Charles,Annaghmore,Cargin,19,M,6,Son,Roman Catholic,Read and write,Fisherman,Single,,,,Co Antrim,,,110455
+601594,1911,Antrim,Gamble,Ellen,Annaghmore,Cargin,14,F,6,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Antrim,,,110455
+601595,1911,Antrim,Gamble,Kate,Annaghmore,Cargin,9,F,6,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Antrim,,,110455
+601597,1911,Antrim,Gamble,Alice,Annaghmore,Cargin,5,F,6,Daughter,Roman Catholic,,,,,,,Co Antrim,,,110455
+601598,1911,Antrim,Gamble,Jane,Annaghmore,Cargin,3,F,6,Daughter,Roman Catholic,,,,,,,Co Antrim,,,110455
+601602,1911,Antrim,Gamble,Francis,Annaghmore,Cargin,73,M,9,Head of Family,Roman Catholic,Cannot Read,Farmer,Single,,,,Co Antrim,,,110458
+601603,1911,Antrim,Gamble,Charles,Annaghmore,Cargin,30,M,9,Nephew,Roman Catholic,Read and write,Boarder,Single,,,,Co Antrim,,,110458
+601920,1911,Antrim,Gamble,Frank,Carlane,Cargin,16,M,8,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Antrim,,,110534
+605938,1911,Antrim,Gamble,Samuel,Anticur,Glenbuck,52,M,18,Head of Family,Presbyterian,Read and write,Farmer,Single,,,,Co Antrim,,,120185
+605939,1911,Antrim,Gamble,Robert,Anticur,Glenbuck,49,M,18,Brother,Presbyterian,Read and write,Farmer,Single,,,,Co Antrim,,,120185
+605941,1911,Antrim,Gamble,Jane,Anticur,Glenbuck,58,F,18,Sister,Presbyterian,Read and write,,Single,,,,Co Antrim,,,120185
+606725,1911,Antrim,Gamble,Sarah,Townparks,Ballymoney,19,F,10,Servant,Episcopalian,Read and write,General Servant,Single,,,,Co Antrim,,,125339
+607861,1911,Antrim,Gamble,Margett,Townhead Street,Ballymoney,76,F,6,Head of Family,Church of Ireland,Cannot read or write,,Widower,,,,Co Antrim,,,125868
+607862,1911,Antrim,Gamble,Mary Jane,Townhead Street,Ballymoney,46,F,6,Daughter,Church of Ireland,Cannot read or write,,Single,,,,Co Antrim,,,125868
+607863,1911,Antrim,Gamble,Robert,Townhead Street,Ballymoney,24,M,6,Grand Son,Church of Ireland,Read and write,Shoe Maker,Single,,,,Co Antrim,,,125868
+607864,1911,Antrim,Gamble,Joseph,Townhead Street,Ballymoney,20,M,6,Grand Son,Church of Ireland,Read and write,Grocers Labourer,Single,,,,Co Antrim,,,125868
+608032,1911,Antrim,Gamble,William John,Townhead Street,Ballymoney,74,M,48,Head of Family,Reformed Presbyterian,Read and write,Painter and Glayer,Single,,,,County Antrim,,,125900
+608033,1911,Antrim,Gamble,James,Townhead Street,Ballymoney,72,M,48,Brother,Reformed Presbyterian,Read and write,Farmer,Single,,,,Co Antrim,,,125900
+608833,1911,Antrim,Gamble,Hamilton,"Bravallen, Lower part of, (Rural)",Enagh,56,M,12,Head of Family,Prebyterian Church,Read and write,Agricultural Labourer,Married,,3,3,County Derry,English,,126051
+608835,1911,Antrim,Gamble,Mary,"Bravallen, Lower part of, (Rural)",Enagh,57,F,12,Wife,Prebyterian Church,Read and write,,Married,23,3,3,County Antrim,English,,126051
+609800,1911,Antrim,Gamble,Andrew,North Derby,Duncairn Ward,44,M,12.2,Head of Family,Presbyterian,Read only,Labourer General,Single,,,,Belfast,,,132360
+609802,1911,Antrim,Gamble,Margaret,North Derby,Duncairn Ward,75,F,12.2,Mother,Presbyterian,Read only,,Widow,,,,Co Antrim,,,132360
+611543,1911,Antrim,Gamble,Robert James Rea,Hill Street,St. Anne's Ward,46,M,7,Head of Family,Methodist,Read and write,Estates Manager,Married,22,,,County Down,,,133651
+611544,1911,Antrim,Gamble,Theresa Maud,Hill Street,St. Anne's Ward,46,F,7,Wife,Methodist,Read and write,,Married,22,,,County Tyrone,,,133651
+613666,1911,Antrim,Gamble,James Gardner,Hopefield Avenue,"Clifton, Belfast Urban No. 2",49,M,38,Head of Family,Presbyterian,Read and write,Architect,Married,,,,Co Derry,,,134408
+613667,1911,Antrim,Gamble,Sarah Emily,Hopefield Avenue,"Clifton, Belfast Urban No. 2",37,F,38,Wife,Presbyterian,Read and write,,Married,14,6,5,Co Fermanagh,,,134408
+613668,1911,Antrim,Gamble,Elizabeth Davidson,Hopefield Avenue,"Clifton, Belfast Urban No. 2",19,F,38,Daughter,Presbyterian,Read and write,,Single,,,,City of Dublin,,,134408
+613669,1911,Antrim,Gamble,Sarah Agnes,Hopefield Avenue,"Clifton, Belfast Urban No. 2",18,F,38,Daughter,Presbyterian,Read and write,Clerk-Linen Mesh Coy,Single,,,,Dublin,,,134408
+613670,1911,Antrim,Gamble,James Reginald Dundas,Hopefield Avenue,"Clifton, Belfast Urban No. 2",11,M,38,Son,Presbyterian,Read and write,Scholar,Single,,,,Belfast,,,134408
+613672,1911,Antrim,Gamble,Wilson Gardner,Hopefield Avenue,"Clifton, Belfast Urban No. 2",10,M,38,Son,Presbyterian,Read and write,Scholar,Single,,,,Whitehead Co Antrim,,,134408
+613673,1911,Antrim,Gamble,Alfred Brummell,Hopefield Avenue,"Clifton, Belfast Urban No. 2",7,M,38,Son,Presbyterian,Read and write,Scholar,Single,,,,Belfast,,,134408
+613674,1911,Antrim,Gamble,William Macartney,Hopefield Avenue,"Clifton, Belfast Urban No. 2",3,M,38,Son,Presbyterian,Cannot Read,,Single,,,,Belfast,,,134408
+613675,1911,Antrim,Gamble,John Dickson Hopper,Hopefield Avenue,"Clifton, Belfast Urban No. 2",1,M,38,Son,Presbyterian,Cannot Read,,Single,,,,Belfast,,,134408
+617736,1911,Antrim,Gamble,Mary,Everton Street,Clifton,31,F,37,Sister,Congregationalist,,Weaver in Linen,Married,11,1,1,Belfast,,,145317
+617738,1911,Antrim,Gamble,Sarah,Everton Street,Clifton,1,F,37,Daughter,Congregationalist,Cannot read,,Single,,,,Belfast,,,145317
+633959,1911,Down,Gamble,William,Omeath Street,Ormeau,55,M,81,Head of Family,Baptist,Read and write,Engine Driver,Married,,,,Co Down,,,215861
+633960,1911,Down,Gamble,Annie,Omeath Street,Ormeau,46,F,81,Wife,Baptist,Read and write,,Married,20,2,1,Co Antrim,,,215861
+633961,1911,Down,Gamble,Madge,Omeath Street,Ormeau,8,F,81,Daughter,Baptist,Read and write,Scholar,,,,,Co Down,,,215861
+636080,1911,Down,Gamble,Grace,Portallo Street,Ormeau,58,F,71.2,,Presbyterian,Presbyterian,,Widow,,,,County Down,English,,216153
+641448,1911,Antrim,Gamble,Ellen,Aghrunniaght,Armoy,80,F,8,Visitor,Church of Ireland,Cannot wread nor write,General Domestic Servant Retired,Widow,,,,Co Antrim,English,,112172
+641816,1911,Antrim,Gamble,George,Balleny,Armoy,56,M,3,Head of Family,Church of Ireland,Read,Labourer,Married,,,,Co Antrim,,,112180
+641827,1911,Antrim,Gamble,Mary,Balleny,Armoy,66,F,3,Wife,Church of Ireland,Read,,Married,30,4,4,Co Antrim,,,112180
+641838,1911,Antrim,Gamble,Ellen,Balleny,Armoy,35,F,3,Daughter,Church of Ireland,Read and write,,Single,,,,Scotland,,,112180
+641849,1911,Antrim,Gamble,Mary,Balleny,Armoy,34,F,3,Daughter,Church of Ireland,Read,,Single,,,,Scotland,,,112180
+641860,1911,Antrim,Gamble,Edward,Balleny,Armoy,33,M,3,Son,Church of Ireland,Read and write,Labourer,Single,,,,Co Antrim,,,112180
+641871,1911,Antrim,Gamble,James,Balleny,Armoy,25,M,3,Son,Church of Ireland,Read,Labourer,Single,,,,Co Antrim,,,112180
+641882,1911,Antrim,Gamble,Daniel,Balleny,Armoy,9,M,3,Grand Son,Church of Ireland,Read and write,Scholar,,,,,Scotland,,,112180
+642919,1911,Antrim,Gamble,Eliza,Bunshanacloney,Armoy,22,F,1,Servant,Church of Ireland,Read and write,Domestic,Single,,,,Co Antrim,,,112200
+643719,1911,Down,Gamble,Mary,Spring Street,Ormeau,24,F,5,Relative,R C,Read and write,Stitcher,Single,,,,,,,217554
+646884,1911,Antrim,Gamble,William,Park,Armoy,27,M,2,Head of Family,Church of Ireland,Read and write,General Labourer,Married,2,,,Co Antrim,English,,112278
+646895,1911,Antrim,Gamble,Lizzie,Park,Armoy,24,F,2,Wife,Church of Ireland,Read and write,,Married,2,,,America,English,,112278
+647030,1911,Down,Gamble,John,Willowfield Drive,Ormeau,36,M,21,Head of Family,Presbyterian,Read and write,Grocer and Provision Merchant,Married,0,1,1,Co Down,,,218181
+647031,1911,Down,Gamble,Eleanor,Willowfield Drive,Ormeau,28,F,21,Wife,Presbyterian,Read and write,,Married,0,1,1,Co Down,,,218181
+647032,1911,Down,Gamble,Martha Mearns Chambers,Willowfield Drive,Ormeau,0,F,21,Daughter,Presbyterian,Cannot read or write,,Single,,,,Co Antrim,,,218181
+647033,1911,Down,Gamble,Martha,Willowfield Drive,Ormeau,24,F,21,Sister,Presbyterian,Read and write,Nurse Hospital,Single,,,,Co Antrim,,,218181
+647465,1911,Down,Gamble,Jane,Willowfield Street,Ormeau,25,F,93,Boarder,Presbyterian,Read and write,Patent Turner,Single,,,,"Lurgan, Co Armagh",English,,218267
+647904,1911,Down,Gamble,Henry,Perry Street,Pottinger (part of),40,M,41,Head of Family,The Church of Ireland,Read and write,Tram Conductor,Married,12,,,Co Antrim,English,,219439
+647905,1911,Down,Gamble,Mary,Perry Street,Pottinger (part of),31,F,41,Wife,Church of Ireland,Read and write,,Married,12,3,3,Co Antrim,English,,219439
+647906,1911,Down,Gamble,Samuel,Perry Street,Pottinger (part of),7,M,41,Son,Church of Ireland,Read and write,Scholar,Single,,,,Belfast,English,,219439
+647907,1911,Down,Gamble,Mamie,Perry Street,Pottinger (part of),5,F,41,Daughter,Church of Ireland,Cannot read,,Single,,,,Belfast,English,,219439
+647909,1911,Down,Gamble,Anna,Perry Street,Pottinger (part of),3,F,41,Daughter,Church of Ireland,Cannot read,,Single,,,,Belfast,English,,219439
+647910,1911,Down,Gamble,Margaret,Perry Street,Pottinger (part of),35,F,41,Relative,Church of Ireland,Read and write,Domestic Servant,Single,,,,Co Antrim,English,,219439
+650741,1911,Down,Gamble,James,Baskin Street,Pottinger (part of),34,M,20,Head of Family,Presbyterian Church,Read and write,Labourer,Married,6,1,1,"Baltyton, Co Antrim",English,,219934
+650742,1911,Down,Gamble,Margaret,Baskin Street,Pottinger (part of),33,F,20,Wife,Presbyterian Church,Read and write,,Married,6,1,1,Co Down,English,,219934
+650743,1911,Down,Gamble,Robert J,Baskin Street,Pottinger (part of),3,M,20,Son,Presbyterian,Cannot read,,Single,,,,Belfast,English,,219934
+665883,1911,Down,Gamble,John,Solway,Victoria (part of),41,M,75,Head of Family,Presbyterian,Read and write,Boilermaker,Married,,,,Belfast,,,226775
+665884,1911,Down,Gamble,Phoebe,Solway,Victoria (part of),45,F,75,Wife,Presbyterian,Cannot read,,Married,14,4,3,Wales,,,226775
+665885,1911,Down,Gamble,Agnes,Solway,Victoria (part of),13,F,75,Daughter,Presbyterian,Read and write,Seamstress,Single,,,,Wales,,,226775
+665886,1911,Down,Gamble,Phoebe E,Solway,Victoria (part of),12,F,75,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Wales,,,226775
+665887,1911,Down,Gamble,Wilson,Solway,Victoria (part of),11,M,75,Son,Presbyterian,Read and write,Scholar,Single,,,,Belfast,,,226775
+672205,1911,Down,Gamble,Nathaniel,Castleview Road,Pottinger (part of),44,M,1,Head of Family,Presbyterian,Read and write,Weigh Master,Married,,,,Co Armagh,,,227867
+672206,1911,Down,Gamble,Elizabeth,Castleview Road,Pottinger (part of),41,F,1,Wife,Presbyterian,Read and write,,Married,21,6,4,Co Down,,,227867
+672207,1911,Down,Gamble,Albert,Castleview Road,Pottinger (part of),18,M,1,Son,Presbyterian,Read and write,Blacksmith,Single,,,,City Belfast,,,227867
+672209,1911,Down,Gamble,Olive,Castleview Road,Pottinger (part of),15,F,1,Daughter,Presbyterian,Read and write,Mantle Maker,Single,,,,City Belfast,,,227867
+672210,1911,Down,Gamble,Jas Cecil,Castleview Road,Pottinger (part of),6,M,1,Son,Presbyterian,Read and write,Scholar,Single,,,,City Belfast,,,227867
+672211,1911,Down,Gamble,Ethel,Castleview Road,Pottinger (part of),3,F,1,Daughter,Presbyterian,Cannot read,,Single,,,,City Belfast,,,227867
+679961,1911,Down,Gamble,Sara,Victoria Avenue,Victoria (part of),64,F,6,Head of Family,Methodist,Read and write,,Widow,43,3,3,Belfast,,,231637
+679962,1911,Down,Gamble,Edith,Victoria Avenue,Victoria (part of),54,F,6,Daughter,Methodist,Read and write,Bookfolder,Single,,,,Belfast,,,231637
+679963,1911,Down,Gamble,Robert,Victoria Avenue,Victoria (part of),32,M,6,Son,Methodist,Read and write,Clerk,Single,,,,Belfast,,,231637
+681425,1911,Down,Gamble,Sarah Jane,Tullycarnet,Castlereagh,70,F,10,House Keeper,Presbyterian,Read and write,House Keeper,Single,,,,Co Derry,,,231862
+681568,1911,Down,Gamble,William Johnston,Ballymaconaghy,Castlereagh,61,M,25,Head of Family,Presbyterian,Read and write,Sheet Metal Worker Master,Married,22,,,Belfast,,,231889
+681569,1911,Down,Gamble,Martha,Ballymaconaghy,Castlereagh,47,F,25,Wife,Presbyterian,Read and write,,Married,22,9,9,Belfast,,,231889
+681570,1911,Down,Gamble,Matha Winifred,Ballymaconaghy,Castlereagh,21,F,25,Daughter,Presbyterian,Read and write,,Single,,,,Belfast,,,231889
+681572,1911,Down,Gamble,William Johnston,Ballymaconaghy,Castlereagh,20,M,25,Son,Presbyterian,Read and write,Shut Metal Worker,Single,,,,Co Down,,,231889
+681573,1911,Down,Gamble,Arthur James,Ballymaconaghy,Castlereagh,18,M,25,Son,Presbyterian,Read and write,Shut Metal Worker,Single,,,,Belfast,,,231889
+681574,1911,Down,Gamble,David,Ballymaconaghy,Castlereagh,15,M,25,Son,Presbyterian,Read and write,Elictrical Engineer,Single,,,,Belfast,,,231889
+681575,1911,Down,Gamble,Samuel Melville,Ballymaconaghy,Castlereagh,13,M,25,Son,Presbyterian,Read and write,Scholar,Single,,,,Belfast,,,231889
+681576,1911,Down,Gamble,Margaret Rodger,Ballymaconaghy,Castlereagh,11,F,25,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,231889
+681577,1911,Down,Gamble,Marianne,Ballymaconaghy,Castlereagh,9,F,25,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,231889
+681578,1911,Down,Gamble,Kathleen Maud,Ballymaconaghy,Castlereagh,5,F,25,Daughter,Presbyterian,Cannot read or write,,Single,,,,Co Down,,,231889
+681579,1911,Down,Gamble,Grace,Ballymaconaghy,Castlereagh,3,F,25,Daughter,Presbyterian,Cannot read or write,,Single,,,,Co Down,,,231889
+687135,1911,Down,Gamble,James,Magheratimpany,Dunmore,52,M,2,Head of Family,Presbyterian,Read and write,General Labourer,Married,,,,Co Down,,,234450
+687136,1911,Down,Gamble,Mary,Magheratimpany,Dunmore,38,F,2,Wife,Presbyterian,Read and write,,Married,19,,,Co Down,,,234450
+699387,1911,Antrim,Gamble,James,Croagh More,Prolusk,86,M,14,Head of Family,Presbyterian,Read and write,Farmer,Widower,,,,Co Antrim,,,113792
+699399,1911,Antrim,Gamble,Andrew,Croagh More,Prolusk,41,M,14,Son,Presbyterian,Read and write,,Married,8,3,3,Co Antrim,,,113792
+699410,1911,Antrim,Gamble,Nancy J,Croagh More,Prolusk,28,F,14,Wife in Law,Presbyterian,Read and write,,Married,8,3,3,Co Antrim,,,113792
+699421,1911,Antrim,Gamble,Maggie,Croagh More,Prolusk,6,F,14,Grand Daughter,Presbyterian,Read only,Scholar,,,,,Co Antrim,,,113792
+699432,1911,Antrim,Gamble,Annie J,Croagh More,Prolusk,4,F,14,Grand Daughter,Presbyterian,Cannot read,Scholar,,,,,Co Antrim,,,113792
+699443,1911,Antrim,Gamble,Susan,Croagh More,Prolusk,1,F,14,Grand Daughter,Presbyterian,Cannot read,,,,,,Co Antrim,,,113792
+711216,1911,Antrim,Gamble,Thomas Jas,"Stranocum, Town",Stranocum,50,M,15,Head of Family,Presbyterian,Read and write,Ex Sergt R.I.C Pensioner,Widower,,,,Co Antrim,,,126909
+711217,1911,Antrim,Gamble,Annie Mary,"Stranocum, Town",Stranocum,20,F,15,Daughter,Presbyterian,Read and write,,Single,,,,Co Sligo,,,126909
+711218,1911,Antrim,Gamble,David,"Stranocum, Town",Stranocum,15,M,15,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Sligo,,,126909
+711219,1911,Antrim,Gamble,Thomas,"Stranocum, Town",Stranocum,13,M,15,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Sligo,,,126909
+711220,1911,Antrim,Gamble,George White,"Stranocum, Town",Stranocum,10,M,15,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Sligo,,,126909
+711221,1911,Antrim,Gamble,Alvina Jane,"Stranocum, Town",Stranocum,8,F,15,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Sligo,,,126909
+711222,1911,Antrim,Gamble,Florence,"Stranocum, Town",Stranocum,6,F,15,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Sligo,,,126909
+711223,1911,Antrim,Gamble,Anne,"Stranocum, Town",Stranocum,76,F,15,Mother,Presbyterian,Read and write,,Widow,56,5,4,Co Antrim,,,126909
+715819,1911,Antrim,Gamble,James,Mazes,Drumtullagh,73,M,7,Head of Family,Church of Ireland,Cannot read,Farmer,Married,,,,Co Antrim,,,114145
+715830,1911,Antrim,Gamble,Sarah,Mazes,Drumtullagh,71,F,7,Wife,Church of Ireland,Read only,,Married,47,8,7,Co Antrim,,,114145
+715841,1911,Antrim,Gamble,William,Mazes,Drumtullagh,42,M,7,Son,Church of Ireland,Read and write,Farmers Son,Single,,,,Co Antrim,,,114145
+715853,1911,Antrim,Gamble,Jane,Mazes,Drumtullagh,38,F,7,Daughter,Church of Ireland,Read and write,,Single,,,,Co Antrim,,,114145
+715864,1911,Antrim,Gamble,Charles,Mazes,Drumtullagh,24,M,7,Son,Church of Ireland,Read and write,Farmers Son,Single,,,,Co Antrim,,,114145
+717433,1911,Down,Gamble,Robert,Donegore Street,Pottinger (part of),47,M,2,Head of Family,Presbyterian,Read and write,Labourer,Married,12,1,1,Co Antrim,Irish,,219003
+717435,1911,Down,Gamble,Janie,Donegore Street,Pottinger (part of),43,F,2,Wife,Presbyterian,R and w,,Married,12,1,1,Co Antrim,Irish,,219003
+717436,1911,Down,Gamble,Samuel,Donegore Street,Pottinger (part of),21,M,2,Son,Presbyterian,R and w,Poultery,Single,,,,Co Antrim,Irish,,219003
+722319,1911,Down,Gamble,John,Chamberlain Street,Pottinger (part of),56,M,41,Head of Family,Methodist,Read and write,Engine Driver in Works,Married,20,,,Co Cavan,,,220525
+722320,1911,Down,Gamble,Elizabeth,Chamberlain Street,Pottinger (part of),52,F,41,Wife,Methodist,Read and write,,Married,20,2,1,Co Antrim,,,220525
+728105,1911,Down,Gamble,Mary Jane,Isoline Street,Pottinger (part of),53,F,29,Head of Family,Presbyterian,Cannot read,Linen Weaver,Widow,,,,Co Armagh,,,221593
+728106,1911,Down,Gamble,David,Isoline Street,Pottinger (part of),17,M,29,Son,Presbyterian,Read and write,Spinning Facotry Worker,Single,,,,Belfast,,,221593
+730554,1911,Down,Gamble,Catherine,Lowry Street,Pottinger (part of),42,F,5,Head of Family,Roman Catholic,Read and write,Linen Weaver,Married,24,2,2,County Down,,,222043
+730555,1911,Down,Gamble,Martha,Lowry Street,Pottinger (part of),23,F,5,Daughter,Roman Catholic,Read and write,Linen Weaver,Single,,,,County Down,,,222043
+730556,1911,Down,Gamble,Catherine,Lowry Street,Pottinger (part of),19,F,5,Daughter,Roman Catholic,Read and write,Linen Weaver,Single,,,,County Down,,,222043
+732422,1911,Down,Gamble,Eliza,Montrose Street,Pottinger (part of),63,F,38,Mother in Law,Church of Ireland,Cannot read,,Widow,,9,6,County Down,,,222356
+732423,1911,Down,Gamble,Louisa,Montrose Street,Pottinger (part of),22,F,38,Sister in Law,Church of Ireland,Read and write,Warper in Factory,Single,,,,City of Belfast,,,222356
+732424,1911,Down,Gamble,Wilfred,Montrose Street,Pottinger (part of),2,M,38,Nephew,Church of Ireland,Cannot read,,,,,,,,,222356
+734724,1911,Down,Gamble,Georgina,King's Road,Pottinger (part of),25,F,83,Boarder,Presbyterian,Read and write,Companion to Invalid,Single,,,,Co Derry,,,228654
+736383,1911,Down,Gamble,Mary,Knock Road,Pottinger (part of),54,F,32,Sister in Law,Presbyterian,Read and write,,Single,,,,"Newry, Co Down",,,229633
+748420,1911,Down,Gamble,Malcolm,High Street,Hollywood Urban,40,M,114,Head of Family,Freethinker,Read and write,Bootmaker,Married,11,,,Co Armagh,,,233243
+748421,1911,Down,Gamble,Sarah,High Street,Hollywood Urban,41,F,114,Wife,Presbyterian,Read and write,,Married,11,,,Co Down,,,233243
+765482,1911,Down,Gamble,Samuel,Ballyhafry,Bryansford,74,M,27,Head of Family,Church of Ireland,Read and write,General Labourer,Widower,48,8,6,Co Down,,,242668
+765483,1911,Down,Gamble,Samuel,Ballyhafry,Bryansford,45,M,27,Son,Church of Ireland,Read and write,General Labourer,Single,,,,Co Down,,,242668
+765485,1911,Down,Gamble,William J,Ballyhafry,Bryansford,36,M,27,Son,Church of Ireland,Read and write,General Labourer,Single,,,,Co Down,,,242668
+765486,1911,Down,Gamble,Sarah,Ballyhafry,Bryansford,30,F,27,Daughter,Church of Ireland,Read and write,,Single,,,,Co Down,,,242668
+765487,1911,Down,Gamble,John,Ballyhafry,Bryansford,10,M,27,Grand Son,Church of Ireland,Read and write,Scholar,Single,,,,Co Down,,,242668
+772711,1911,Down,Gamble,Joseph Wilson,Tower Street,Pottinger (part of),39,M,91,Head of Family,Presbyterian,Read and write,Blacksmith at Ship Yard,Married,17,8,8,Belfast,,,223677
+772712,1911,Down,Gamble,Sarah Ann,Tower Street,Pottinger (part of),39,F,91,Wife,Presbyterian,Read and write,,Married,17,7,7,Belfast,,,223677
+772713,1911,Down,Gamble,Minnie,Tower Street,Pottinger (part of),16,F,91,Daughter,Presbyterian,Read and write,Bookfolder,Single,,,,Belfast,,,223677
+772714,1911,Down,Gamble,James,Tower Street,Pottinger (part of),15,M,91,Son,Presbyterian,Read and write,Smiths Helper at Ship Yard,Single,,,,Belfast,,,223677
+772715,1911,Down,Gamble,Elizabeth,Tower Street,Pottinger (part of),13,F,91,Daughter,Presbyterian,Read and write,Seamstress,Single,,,,Belfast,,,223677
+772717,1911,Down,Gamble,Margaret,Tower Street,Pottinger (part of),11,F,91,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Belfast,,,223677
+772718,1911,Down,Gamble,John,Tower Street,Pottinger (part of),8,M,91,Son,Presbyterian,Read and write,Scholar,Single,,,,Belfast,,,223677
+772719,1911,Down,Gamble,Josephine,Tower Street,Pottinger (part of),3,F,91,Daughter,Presbyterian,Cannot read,,Single,,,,Belfast,,,223677
+772720,1911,Down,Gamble,William George,Tower Street,Pottinger (part of),1,M,91,Son,Presbyterian,Cannot read,,Single,,,,Belfast,,,223677
+772908,1911,Down,Gamble,Johns,Tower Street,Pottinger (part of),56,M,44,Head of Family,Presbyterian,Cannot read,Fireman on Steam Vessel,Married,25,,,Co Londonderry,Irish,,223705
+772909,1911,Down,Gamble,Mary,Tower Street,Pottinger (part of),66,F,44,Wife,Presbyterian,Read,Housekeeper,Married,25,,,Co Antrim,Irish,,223705
+797786,1911,Down,Gamble,Ann Jane,Dromore Town,Dromara,80,F,7,Head of Family,Reformed Presbyterian,Read and write,Grocer,Widow,,,,Co Down,,,247111
+797787,1911,Down,Gamble,James Garett,Dromore Town,Dromara,52,M,7,Son,Reformed Presbyterian,Read and write,Grocer,Single,,,,Co Down,,,247111
+797788,1911,Down,Gamble,Margaret,Dromore Town,Dromara,45,F,7,Daughter,Reformed Presbyterian,Read and write,Seamstress,Single,,,,Co Down,,,247111
+797789,1911,Down,Gamble,Mary Jane,Dromore Town,Dromara,42,F,7,Daughter,Reformed Presbyterian,Read and write,Seamstress,Single,,,,Co Down,,,247111
+797810,1911,Down,Gamble,John H,Dromore Town,Dromara,34,M,13,Head of Family,Reformed Presbyterian,Read and write,Merchant,Married,,,,Co Down,,,247117
+797811,1911,Down,Gamble,Margaret Victor,Dromore Town,Dromara,23,F,13,Wife,Reformed Presbyterian,Read and write,,Married,7,3,2,Co Down,,,247117
+797812,1911,Down,Gamble,Lely,Dromore Town,Dromara,6,F,13,Daughter,Reformed Presbyterian,Read only,Scholar,Single,,,,Co Down,,,247117
+797813,1911,Down,Gamble,Maud Edith,Dromore Town,Dromara,2,F,13,Daughter,Reformed Presbyterian,Cannot read,,Single,,,,Co Down,,,247117
+797884,1911,Down,Gamble,Hugh,Dromore Town,Dromara,33,M,30,Head of Family,Presbyterian,Read and write,Merchant and Mason,Married,9,,,Co Down,,,247134
+797885,1911,Down,Gamble,Eliza Jane,Dromore Town,Dromara,33,F,30,Wife,Presbyterian,Read and write,,Married,9,4,4,Co Down,,,247134
+797886,1911,Down,Gamble,Susan McKelvy,Dromore Town,Dromara,7,F,30,Daughter,Presbyterian,Read and write,Scholar,Single,,4,4,Co Down,,,247134
+797887,1911,Down,Gamble,John Henry,Dromore Town,Dromara,4,M,30,Son,Presbyterian,Cannot read,Scholar,Single,,,,Co Down,,,247134
+797888,1911,Down,Gamble,Hugh,Dromore Town,Dromara,2,M,30,Son,Presbyterian,Cannot read,,Single,,,,Co Down,,,247134
+797889,1911,Down,Gamble,Hilda,Dromore Town,Dromara,0,F,30,Daughter,Presbyterian,Cannot read,,Single,,,,Co Down,,,247134
+800781,1911,Antrim,Gamble,Isabella,Cushendall Road,Ballymena Town,24,F,11.1,Servant,Presbyterian,Read and write,Attendant Female Asylum,Single,,,,Co Derry,,,116520
+803334,1911,Down,Gamble,Nathaniel,Carnalbanagh West,Moira,40,M,24,Head of Family,Church of Ireland,Read and write,Boot Merchants,Married,,,,Co Down,,,252166
+803335,1911,Down,Gamble,Maggie,Carnalbanagh West,Moira,40,F,24,Wife,Church of Ireland,Read and write,,Married,13,1,1,Co Down,,,252166
+803336,1911,Down,Gamble,Albert W,Carnalbanagh West,Moira,7,M,24,Son,Church of Ireland,Read and write,Scholar,Single,,,,Co Down,,,252166
+811223,1911,Down,Gamble,Samuel,Drummiller,Glen,46,M,1,Head of Family,Presbyterian,Read and write,Farmer,Married,20,8,8,County Down,,,253791
+811224,1911,Down,Gamble,Mary,Drummiller,Glen,47,F,1,Wife,Presbyterian,Read and write,,Married,20,8,8,County Down,,,253791
+811225,1911,Down,Gamble,Annie,Drummiller,Glen,19,F,1,Daughter,Presbyterian,Read and write,,Single,,,,County Down,,,253791
+811226,1911,Down,Gamble,Samuel,Drummiller,Glen,17,M,1,Son,Presbyterian,Read and write,Farmers Son,Single,,,,County Down,,,253791
+811227,1911,Down,Gamble,Lizzie,Drummiller,Glen,15,F,1,Daughter,Presbyterian,Read and write,,Single,,,,County Down,,,253791
+811228,1911,Down,Gamble,Minnie,Drummiller,Glen,13,F,1,Daughter,Presbyterian,Read and write,Scholar,Single,,,,County Down,,,253791
+811229,1911,Down,Gamble,William,Drummiller,Glen,12,M,1,Son,Presbyterian,Read and write,Scholar,Single,,,,County Down,,,253791
+811230,1911,Down,Gamble,John,Drummiller,Glen,10,M,1,Son,Presbyterian,Read and write,Scholar,Single,,,,County Down,,,253791
+811232,1911,Down,Gamble,Tommy,Drummiller,Glen,8,M,1,Son,Presbyterian,Read only,Scholar,Single,,,,County Down,,,253791
+811233,1911,Down,Gamble,Patience,Drummiller,Glen,5,F,1,Daughter,Presbyterian,Cannot read,,Single,,,,County Down,,,253791
+811719,1911,Down,Gamble,John,Carnacally,Ouley,40,M,15,Head of Family,Presbyterian,Read and write,Farmer,Married,,,,Co Down,,,253888
+811721,1911,Down,Gamble,Tillie,Carnacally,Ouley,32,F,15,Wife,Presbyterian,Read and write,,Married,9,5,5,,,,253888
+811722,1911,Down,Gamble,Maud,Carnacally,Ouley,7,F,15,Daughter,Presbyterian,Read and write,Scholars,Single,,,,,,,253888
+811723,1911,Down,Gamble,Rhoda,Carnacally,Ouley,6,F,15,Daughter,Presbyterian,Read and write,Scholar,Single,,,,,,,253888
+811724,1911,Down,Gamble,Wm John,Carnacally,Ouley,4,M,15,Son,Presbyterian,Presbyterian,,Single,,,,,,,253888
+811725,1911,Down,Gamble,Enna,Carnacally,Ouley,3,F,15,Daughter,Presbyterian,Presbyterian,,Single,,,,,,,253888
+811726,1911,Down,Gamble,George,Carnacally,Ouley,0,M,15,Son,Presbyterian,Presbyterian,,Single,,,,,,,253888
+811727,1911,Down,Gamble,Maria,Carnacally,Ouley,26,F,15,Niece,Presbyterian,Read and write,,Single,,,,,,,253888
+811728,1911,Down,Gamble,William,Carnacally,Ouley,24,M,15,Nephew,Presbyterian,Read and write,Farmer,Single,,,,,,,253888
+811939,1911,Down,Gamble,Esther,Corcreeghy,Ouley,14,F,23,Servant,Presbyterian,Read and write,Domestic Servant,,,,,Co Down,,,253933
+818986,1911,Down,Gamble,Mary Ann,Sugar House Quay,Newry West Urban,69,F,4,Head of Family,Presbyterian Church,Read and write,,Widow,45,11,3,Cork City,English,,255213
+818987,1911,Down,Gamble,Mary,Sugar House Quay,Newry West Urban,34,F,4,Daughter,Presbyterian Church,Read and write,,Single,,,,Newry Co Armagh,English,,255213
+818988,1911,Down,Gamble,William,Sugar House Quay,Newry West Urban,32,M,4,Son,Presbyterian Church,Read and write,Millright,Single,,,,Newry Co Armagh,English,,255213
+818989,1911,Down,Gamble,George,Sugar House Quay,Newry West Urban,28,M,4,Son,Presbyterian Church,Read and write,Iron Fitter,Single,,,,Newry Co Armagh,English,,255213
+819450,1911,Down,Gamble,William H,Wilsons Row,Newry West Urban,26,M,4,Head of Family,Church of Ireland,Read and write,Labourer,Married,,,,Co Down,,,255285
+819451,1911,Down,Gamble,Sarah,Wilsons Row,Newry West Urban,28,F,4,Wife,Roman Catholic,Read and write,,Married,2,1,1,Co Down,,,255285
+819453,1911,Down,Gamble,Patrick,Wilsons Row,Newry West Urban,1,M,4,Son,Roman Catholic,Roman Catholic,,,,,,Co Down,,,255285
+819665,1911,Down,Gamble,Thomas,Benagh,Coobane,25,M,24,Head of Family,Presbyterian,Read and write,Farmer,Married,,,,Co Down,,,255325
+819666,1911,Down,Gamble,Elizabeth,Benagh,Coobane,25,F,24,Wife,Presbyterian,Read and write,,Married,1,1,1,Co Down,,,255325
+819667,1911,Down,Gamble,John,Benagh,Coobane,1,M,24,Son,Presbyterian,Cannot read,,Single,,,,Co Down,,,255325
+820584,1911,Down,Gamble,Abigial,Saval More,Coobane,73,F,14,Head of Family,Presbyterian,Read rite,,Widow,,9,8,Down,,,255538
+820585,1911,Down,Gamble,Abigial,Saval More,Coobane,28,F,14,Daughter,Presbyterian,Read rite,,,,,,Down,,,255538
+820586,1911,Down,Gamble,David,Saval More,Coobane,26,M,14,Son,Presbyterian,Read rite,Farmer,Widower,,,,Down,,,255538
+820588,1911,Down,Gamble,Maggie,Saval More,Coobane,11,F,14,Grand Daughter,Presbyterian,Read rite,,,,,,Down,,,255538
+820589,1911,Down,Gamble,Lizzie,Saval More,Coobane,8,F,14,Grand Daughter,Presbyterian,Read rite,,,,,,Down,,,255538
+820826,1911,Down,Gamble,Margaret,Turmore,Coobane,73,F,5,Head of Family,Presbyterian,Read and write,Farmer,Widow,,,,Co Down,,,255583
+820859,1911,Down,Gamble,Robert,Turmore,Coobane,47,M,15,Head of Family,Presbyterian,Read and write,Farmer,Married,,,,Co Down,,,255590
+820860,1911,Down,Gamble,Mary Anne,Turmore,Coobane,37,F,15,Wife,Presbyterian,Read and write,,Married,18,10,9,Co Cavan,,,255590
+820861,1911,Down,Gamble,Robert,Turmore,Coobane,17,M,15,Son,Presbyterian,Read and write,Farmer's Son,Single,,,,Co Down,,,255590
+820862,1911,Down,Gamble,Minnie,Turmore,Coobane,15,F,15,Daughter,Presbyterian,Read and write,Farmer's Son,Single,,,,Co Down,,,255590
+820863,1911,Down,Gamble,James,Turmore,Coobane,12,M,15,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,255590
+820865,1911,Down,Gamble,William,Turmore,Coobane,10,M,15,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,255590
+820866,1911,Down,Gamble,Margaret,Turmore,Coobane,9,F,15,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,255590
+820867,1911,Down,Gamble,Elizabeth,Turmore,Coobane,8,F,15,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,255590
+820868,1911,Down,Gamble,Alfred,Turmore,Coobane,6,M,15,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,255590
+820869,1911,Down,Gamble,Thomas,Turmore,Coobane,4,M,15,Son,Presbyterian,Read only,Scholar,Single,,,,Co Down,,,255590
+821947,1911,Down,Gamble,William,Arthur Street,Newry North Urban,56,M,9,Head of Family,Church of Ireland,Read and write,Tailor,Married,,,,Co Down,,,255801
+821948,1911,Down,Gamble,Margaret Jane,Arthur Street,Newry North Urban,42,F,9,Wife,Church of Ireland,Read and write,,Married,10,5,5,Co Armagh,,,255801
+821949,1911,Down,Gamble,James,Arthur Street,Newry North Urban,7,M,9,Son,Church of Ireland,Read and write,Scholar,Single,,,,Co Down,,,255801
+821950,1911,Down,Gamble,Elizabeth,Arthur Street,Newry North Urban,5,F,9,Daughter,Church of Ireland,Read and write,Scholar,Single,,,,Co Down,,,255801
+821951,1911,Down,Gamble,William,Arthur Street,Newry North Urban,4,M,9,Son,Church of Ireland,Cannot read,Scholar,Single,,,,Co Down,,,255801
+821952,1911,Down,Gamble,David,Arthur Street,Newry North Urban,3,M,9,Son,Church of Ireland,Cannot read,,Single,,,,Co Down,,,255801
+821954,1911,Down,Gamble,Margaret Jane,Arthur Street,Newry North Urban,1,F,9,Daughter,Church of Ireland,Cannot read,,Single,,,,Co Down,,,255801
+838253,1911,Down,Gamble,Jane,Aughnamoira,Warrenpoint Rural,67,F,26,Head of Family,Presbyterian,Read only,House Keeper,Widow,,,,Co Down,,,259189
+838254,1911,Down,Gamble,Elizabeth A,Aughnamoira,Warrenpoint Rural,36,F,26,Daughter,Presbyterian,Read write,Seamstress,Single,,,,Co Down,,,259189
+838255,1911,Down,Gamble,Fredrick G,Aughnamoira,Warrenpoint Rural,22,M,26,Son,Presbyterian,Read and write,Agricultural Labourer,Single,,,,Co Down,,,259189
+840300,1911,Down,Gamble,David,Church Street,Warrenpoint,55,M,41,Boarder,Methodist,Cannot Read and write,Gardener Domestic Ser,Widower,,,,County Down,English,,259614
+842761,1911,Down,Gamble,Robert,Ballyminetragh,Bangor,49,M,8,Head of Family,Presbyterian,Read and write,Farmer,Married,28,8,7,Co Down,,,260146
+842762,1911,Down,Gamble,Sarah Jane,Ballyminetragh,Bangor,48,F,8,Wife,Presbyterian,Read and write,,Married,28,8,7,Co Down,,,260146
+842763,1911,Down,Gamble,David,Ballyminetragh,Bangor,28,M,8,Son,Presbyterian,Read and write,Engine Driver (Threshing mill),Single,,,,Co Down,,,260146
+842764,1911,Down,Gamble,Thomas,Ballyminetragh,Bangor,25,M,8,Son,Presbyterian,Read and write,Farmer's Son,Single,,,,Co Down,,,260146
+842765,1911,Down,Gamble,Jane Warnoch,Ballyminetragh,Bangor,23,F,8,Daughter,Presbyterian,Read and write,Farmer's Daughter,Single,,,,Co Down,,,260146
+842768,1911,Down,Gamble,Mary Anna,Ballyminetragh,Bangor,21,F,8,Daughter,Presbyterian,Read and write,Farmer's Daughter,Single,,,,Co Down,,,260146
+842769,1911,Down,Gamble,Robert,Ballyminetragh,Bangor,18,M,8,Son,Presbyterian,Read and write,Draper's Assistant,Single,,,,Co Down,,,260146
+842770,1911,Down,Gamble,William John,Ballyminetragh,Bangor,15,M,8,Son,Presbyterian,Read and write,Farmer's Son,Single,,,,Co Down,,,260146
+842771,1911,Down,Gamble,Harry,Ballyminetragh,Bangor,13,M,8,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,260146
+844082,1911,Down,Gamble,David,Conlig Town,Bangor,58,M,10,Head of Family,Presbyterian,Read and write,Grocer,Married,,,,Co Down,,,260403
+844083,1911,Down,Gamble,Agnes,Conlig Town,Bangor,47,F,10,Wife,Presbyterian,Read and write,,,11,,,Co Down,,,260403
+844084,1911,Down,Gamble,Miriam,Conlig Town,Bangor,17,F,10,Daughter,Presbyterian,Read and write,Grocer Assistant,Single,,,,Co Down,,,260403
+844085,1911,Down,Gamble,Amye,Conlig Town,Bangor,15,F,10,Daughter,Presbyterian,Read and write,Apprentice Dressmaker,,,,,Co Down,,,260403
+844108,1911,Down,Gamble,Lilly,Conlig Town,Bangor,18,F,18,Grand Daughter,Presbyterian,Read and write,Dressmaker,Single,,,,Co Down,,,260409
+844138,1911,Down,Gamble,Rachiel,Conlig Town,Bangor,72,F,27,Head of Family,Presbyterian,Read and write,,Single,,,,Co Down,,,260416
+844219,1911,Down,Gamble,James,Conlig Town,Bangor,43,M,45,Head of Family,Presbyterian,Read and write,General Labourer,Married,,,,Co Down,,,260431
+844220,1911,Down,Gamble,Agnes,Conlig Town,Bangor,42,F,45,Wife,Presbyterian,Read and write,,Married,24,3,3,Co Down,,,260431
+844221,1911,Down,Gamble,Martha,Conlig Town,Bangor,20,F,45,Daughter,Presbyterian,Read and write,Hemstitcher,Single,,,,Co Down,,,260431
+844222,1911,Down,Gamble,Annie,Conlig Town,Bangor,18,F,45,Daughter,Presbyterian,Read and write,Hemstitcher,Single,,,,Co Down,,,260431
+844269,1911,Down,Gamble,James,Conlig Town,Bangor,24,M,59,Head of Family,Presbyterian,Read and write,General Labourer,Married,,,,Co Down,,,260442
+844270,1911,Down,Gamble,Eliza Jane,Conlig Town,Bangor,29,F,59,Wife,Presbyterian,Read and write,Embroiderer,Married,1,1,1,Co Down,,,260442
+844271,1911,Down,Gamble,Hugh,Conlig Town,Bangor,0,M,59,Son,Presbyterian,Presbyterian,,,,,,Co Down,,,260442
+844316,1911,Down,Gamble,Hugh,Conlig Town,Bangor,49,M,70,Head of Family,Church of Ireland,Cannot read,General Labourer,Married,,,,Co Down,,,260452
+844317,1911,Down,Gamble,Mary Anne,Conlig Town,Bangor,49,F,70,Wife,Church of Ireland,Read and write,Embroiderer,Married,28,3,3,Co Down,,,260452
+844318,1911,Down,Gamble,Hugh,Conlig Town,Bangor,23,M,70,Son,Church of Ireland,Read and write,General Labourer,Single,,,,Co Down,,,260452
+847511,1911,Down,Gamble,Jane,Main Street,Bangor,49,F,5,Head of Family,Presbyterian,Read and write,Dresser,Widow,,,,Co Armagh,Irish and E,,261087
+847512,1911,Down,Gamble,Ruby,Main Street,Bangor,24,F,5,Daughter,Presbyterian,Read and write,,Single,,,,Co Down,Irish and English,,261087
+852097,1911,Down,Gamble,Emily,Dufferin Avenue,Bangor,47,F,74,Widow,Presbyterian,Read and write,Income from Houses,Widow,26,3,1,Kings County,English,,262044
+854645,1911,Down,Gamble,John,Ballyhanwood,Ballymaglaff,56,M,14,Head of Family,Presbyterian,Read and write,Ex N E Teacher,Married,,,,Antrim,,,262552
+854646,1911,Down,Gamble,Jane,Ballyhanwood,Ballymaglaff,57,F,14,Wife,Presbyterian,Read and write,Wife,Married,35,7,5,Antrim,,,262552
+854647,1911,Down,Gamble,William,Ballyhanwood,Ballymaglaff,28,M,14,Son,Presbyterian,Read and write,Upholsterer,Single,,,,Antrim,,,262552
+854648,1911,Down,Gamble,John,Ballyhanwood,Ballymaglaff,26,M,14,Son,Presbyterian,Read and write,Carpenter,Single,,,,Antrim,,,262552
+854650,1911,Down,Gamble,Adam,Ballyhanwood,Ballymaglaff,23,M,14,Son,Presbyterian,Read and write,Cabinet Maker,Single,,,,Antrim,,,262552
+854651,1911,Down,Gamble,Jennie,Ballyhanwood,Ballymaglaff,20,F,14,Daughter,Presbyterian,Read and write,Damask designer,Single,,,,Antrim,,,262552
+855094,1911,Antrim,Gamble Millar,Lockhart,Larne Street,Ballymena No. 3 Urban,15,M,41,Son,Presbyterian,Read and write,Shoemaker,Single,,,,Co Antrim,,,118098
+856103,1911,Down,Gamble,Alexander,Ballynichol,Comber,37,M,8,Head of Family,Presbyterian,Read,Farm Labourer,Married,,,,Co Down,,,262816
+856104,1911,Down,Gamble,Mary,Ballynichol,Comber,35,F,8,Wife,Presbyterian,Read and write,,Married,15,1,1,Co Down,,,262816
+856105,1911,Down,Gamble,Lizzie,Ballynichol,Comber,14,F,8,Daughter,Presbyterian,Read and write,Dress Making,Single,,,,Co Down,,,262816
+856107,1911,Down,Gamble,Hugh,Ballynichol,Comber,77,M,8,Uncle,Presbyterian,Read,Labourer,Widower,,,,Co Down,,,262816
+856934,1911,Down,Gamble,Alexander,Town Parks,Comber,28,M,8,Head of Family,Presbyterian,Read and write,Farm Servant,Married,,,,Co Down,,,262967
+856935,1911,Down,Gamble,Annie,Town Parks,Comber,28,F,8,Wife,Presbyterian,Read and write,,Married,8,4,4,Co Down,,,262967
+856936,1911,Down,Gamble,William,Town Parks,Comber,6,M,8,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,262967
+856937,1911,Down,Gamble,Alexander,Town Parks,Comber,5,M,8,Son,Presbyterian,Cannot read,,Single,,,,Co Down,,,262967
+856938,1911,Down,Gamble,Annie,Town Parks,Comber,3,F,8,Daughter,Presbyterian,Cannot read,,Single,,,,Co Down,,,262967
+856939,1911,Down,Gamble,Catherine,Town Parks,Comber,0,F,8,Daughter,Presbyterian,Cannot read,,Single,,,,Co Down,,,262967
+857815,1911,Down,Gamble,John,Castle Street,Comber,12,M,31,Grand Son,Church of Ireland,Read and write,Scholar,Single,,,,County Down,English,,263126
+857816,1911,Down,Gamble,Jane,Castle Street,Comber,11,F,31,Grand Daughter,Church of Ireland,Read and write,Scholar,Single,,,,County Down,English,,263126
+859162,1911,Down,Gamble,Robert,Mill Street,Comber,37,M,47,Head of Family,Presbyterian,Read and write,Blacksmith,Married,,,,Co Down,,,263397
+859163,1911,Down,Gamble,Sarah,Mill Street,Comber,37,F,47,Wife,Presbyterian,Read and write,,Married,19,6,6,Co Down,,,263397
+859164,1911,Down,Gamble,James,Mill Street,Comber,18,M,47,Son,Presbyterian,Read and write,Doffer,Single,,,,Co Down,,,263397
+859165,1911,Down,Gamble,Jane,Mill Street,Comber,16,F,47,Daughter,Presbyterian,Read and write,Doffer,Single,,,,Co Down,,,263397
+859166,1911,Down,Gamble,Frances,Mill Street,Comber,15,F,47,Daughter,Presbyterian,Read and write,Doffer,Single,,,,Co Down,,,263397
+859167,1911,Down,Gamble,David John,Mill Street,Comber,12,M,47,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,263397
+859168,1911,Down,Gamble,Hugh,Mill Street,Comber,8,M,47,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Down,,,263397
+859170,1911,Down,Gamble,Samuel,Mill Street,Comber,2,M,47,Son,Presbyterian,Cannot read,,Single,,,,Co Down,,,263397
+863102,1911,Down,Gamble,Robert,Ballyhay,Donaghadee Rural,40,M,35,Head of Family,Presbyterian,Read and write,Farmer,Married,,,,County Down,,,264224
+863104,1911,Down,Gamble,Jemimah,Ballyhay,Donaghadee Rural,42,F,35,Wife,Presbyterian,Read and write,,Married,18,1,1,Co Down,,,264224
+863105,1911,Down,Gamble,Alexander,Ballyhay,Donaghadee Rural,18,M,35,Son,Presbyterian,Read and write,Labourer,Single,,,,Co Down,,,264224
+865175,1911,Antrim,Gamble,John Dunn,Cliftonville Road,Clifton,40,M,79,Head of Family,Presbyterian,Read and write,Manager Wholesale Teatrade,Married,5,,,Co Cavan,,,292544
+865176,1911,Antrim,Gamble,Isabella Jane,Cliftonville Road,Clifton,38,F,79,Wife,Presbyterian,Read and write,,Married,5,,,Co Cavan,,,292544
+873939,1911,Antrim,Gamble,Lockard,Railway Street,Ballymena No. 3 Urban,31,M,56,Head of Family,Presbyterian,Read and write,Railway Ticket Collector,Married,,,,County Antrim,,,118435
+873950,1911,Antrim,Gamble,Margaret,Railway Street,Ballymena No. 3 Urban,28,F,56,Wife,Presbyterian,Read and write,,Married,6,2,2,County Antrim,,,118435
+873961,1911,Antrim,Gamble,Samuel,Railway Street,Ballymena No. 3 Urban,6,M,56,Son,Presbyterian,Read and write,Scholar,Single,,,,County Antrim,,,118435
+873972,1911,Antrim,Gamble,John,Railway Street,Ballymena No. 3 Urban,3,M,56,Son,Presbyterian,Cannot read,,Single,,,,County Antrim,,,118435
+878982,1911,Antrim,Gamble,Margaret Sarah,Annalee Street,Clifton,46,F,47,Sister in Law,Baptist,Read and write,Seamstress,Single,,,,Belfast Garvegh County Derry,,,143789
+879101,1911,Antrim,Gamble,James Alexander,Ardmoulin Avenue (Belfast Urban No. 5),Wood Vale Ward,29,M,31,Head of Family,Baptist,Read and write,Brassfinisher,Married,,,,Belfast,,,293311
+879102,1911,Antrim,Gamble,Mary Ann,Ardmoulin Avenue (Belfast Urban No. 5),Wood Vale Ward,30,F,31,Wife,Baptist,Read and write,,Married,4,2,1,Co Antrim,,,293311
+879103,1911,Antrim,Gamble,William Cunningham,Ardmoulin Avenue (Belfast Urban No. 5),Wood Vale Ward,1,M,31,Son,,Cannot read,,Single,,,,Belfast,,,293311
+883642,1911,Down,Gamble,Willie,Ballykeel Lougherne,Annahilt,31,M,20,Servant,Reformed Presbyterian,Read and write,Farm Servant,Single,,,,Co Down,English,,246708
+885001,1911,Down,Gamble,David,Ballycowan,Breda,41,M,80,Head of Family,Presbysterian,Read and write,Engine Driver at [illegible] Station,Married,21,,,Down Co,English,,247572
+885002,1911,Down,Gamble,Margaret,Ballycowan,Breda,47,F,80,Wife,Presbyterian,Read and write,,Married,21,,,Antrim Co,English,,247572
+885029,1911,Down,Gamble,Emma Isabella,Ballycowan,Breda,26,F,82,Nurse,Presbyterian,Read and write,Nurse,Single,,,,Belfast,,,247574
+885876,1911,Down,Gamble,Hugh Miskelly,Ballylessan,Breda,24,M,46,Head of Family,Christian Known as Brethren,Read and write,Factory Clerk,Single,,,,"Co Down, Ireland",,,247644
+885877,1911,Down,Gamble,John Maxwell,Ballylessan,Breda,20,M,46,Brother,Presbyterian,Read and write,General Labourer,Single,,,,"Co Down, Ireland",,,247644
+885879,1911,Down,Gamble,Martha,Ballylessan,Breda,16,F,46,Sister,Presbyterian,Read and write,Warp Winder,Single,,,,"Co Down, Ireland",,,247644
+890371,1911,Down,Gamble,Robert,Backnamullagh,Ballykeel,42,M,5,Head of Family,Presbyterian,Read and write,Farmer,Married,,,,Co Down,,,249246
+890372,1911,Down,Gamble,Lizzie,Backnamullagh,Ballykeel,40,F,5,Wife,Presbyterian,Read and write,,Married,3,2,1,Co Down,,,249246
+890373,1911,Down,Gamble,Georgina,Backnamullagh,Ballykeel,2,F,5,Daughter,Presbyterian,Presbyterian,,,,,,Co Down,,,249246
+891330,1911,Down,Gamble,Thomas H,Edentrillick,Ballykeel,35,M,26,Head of Family,Presbyterian,Read and write,Farmer,Married,,5,5,Co Down,English,,249472
+891331,1911,Down,Gamble,Agnes,Edentrillick,Ballykeel,35,F,26,Wife,Presbyterian,Read and write,,Married,8,5,5,Co Down,,,249472
+891332,1911,Down,Gamble,Agnes,Edentrillick,Ballykeel,9,F,26,Daughter,Presbyterian,Read and write,Scolar,Single,,,,Co Down,,,249472
+891333,1911,Down,Gamble,Maggie J,Edentrillick,Ballykeel,7,F,26,Daughter,Presbyterian,Read and write,Scolar,Single,,,,Co Down,,,249472
+891335,1911,Down,Gamble,Wm J,Edentrillick,Ballykeel,5,M,26,Son,Presbyterian,Cannot read,,,,,,Co Down,,,249472
+891336,1911,Down,Gamble,Mary,Edentrillick,Ballykeel,3,F,26,Daughter,Presbyterian,Cannot read,,,,,,Co Down,,,249472
+891337,1911,Down,Gamble,Lizzie,Edentrillick,Ballykeel,0,F,26,Daughter,Presbyterian,Cannot read,,,,,,Co Down,,,249472
+891498,1911,Down,Gamble,William John,Lappoges,Ballykeel,31,M,5,Head of Family,Presbyterian,Cannot read,Farm Labouer,Married,,,,Co Down,,,249507
+891499,1911,Down,Gamble,Isabella,Lappoges,Ballykeel,27,F,5,Wife,Presbyterian,Read and write,,Married,6,2,2,Co Down,,,249507
+891501,1911,Down,Gamble,Wm James,Lappoges,Ballykeel,5,M,5,Son,Presbyterian,Cannot read,,Single,,,,Co Down,,,249507
+891502,1911,Down,Gamble,Agnes,Lappoges,Ballykeel,3,F,5,Daughter,Presbyterian,Cannot read,,Single,,,,Co Down,,,249507
+891504,1911,Down,Gamble,William,Lappoges,Ballykeel,61,M,7,Head of Family,Presbyterian,Read and write,Stone Mason,Widow,,8,6,Down,,,249509
+891505,1911,Down,Gamble,Elizabeth,Lappoges,Ballykeel,32,F,7,Daughter,Presbyterian,Read and write,,Single,,,,Down,,,249509
+891506,1911,Down,Gamble,Lydia,Lappoges,Ballykeel,21,F,7,Daughter,Presbyterian,Read and write,,Single,,,,Down,,,249509
+891507,1911,Down,Gamble,James Alexa,Lappoges,Ballykeel,19,M,7,Son,Presbyterian,Read and write,Labourer,Single,,,,Down,,,249509
+891508,1911,Down,Gamble,Mary Ellen,Lappoges,Ballykeel,14,F,7,Daughter,Presbyterian,Read and write,,Single,,,,Down,,,249509
+896010,1911,Down,Gamble,Ellen,Ouley,Ouley,42,F,28,Head of Family,Presbyterian,Read and write,Farmer,Single,,,,Co Down,,,250823
+896482,1911,Down,Gamble,William,Ballymakeonan,Magheralin,73,M,19,Head of Family,Church of Ireland,Cannot read,Damask Weaver,Widow,,,,Co Down,,,251563
+896483,1911,Down,Gamble,William John,Ballymakeonan,Magheralin,42,M,19,Son,Church of Ireland,Read and write,Damask Weaver,Single,,,,Co Down,,,251563
+906650,1911,Down,Gamble,Hugh,Magherascouse,Ballygowan,77,M,57,Head of Family,Presbyterian,Read and write,Farm Servant,Widower,,,,Down,,,266533
+912376,1911,Down,Gamble,John,Ballyrogan,Newtownards South,51,M,3,Head of Family,Presbyterian Church,Read and write,Farm Agricultural Labourer,Married,32,6,5,County Down,Irish,,267682
+912377,1911,Down,Gamble,Martha,Ballyrogan,Newtownards South,54,F,3,Wife,Presbyterian Church,Read and write,,Married,32,6,5,County Down,Irish,,267682
+912378,1911,Down,Gamble,William,Ballyrogan,Newtownards South,31,M,3,Son,Presbyterian Church,Read and write,Farm Agricultural Labourer,Married,6,,,County Down,Irish,,267682
+912379,1911,Down,Gamble,Sarah,Ballyrogan,Newtownards South,25,F,3,Daughter,Presbyterian Church,Read and write,[illegible],Single,,,,County Down,Irish,,267682
+912380,1911,Down,Gamble,Thomas,Ballyrogan,Newtownards South,24,M,3,Son,Presbyterian Church,Read and write,General Labourer,Single,,,,County Down,Irish,,267682
+912381,1911,Down,Gamble,Hugh,Ballyrogan,Newtownards South,22,M,3,Son,Presbyterian Church,Read and write,Farm Agricultural Labourer,Single,,,,County Down,Irish,,267682
+912382,1911,Down,Gamble,Mary,Ballyrogan,Newtownards South,20,F,3,Daughter,Presbyterian Church,Read and write,,Single,,,,County Down,Irish,,267682
+912383,1911,Down,Gamble,Samuel Frances,Ballyrogan,Newtownards South,0,M,3,Grand Son,Presbyterian Church,Presbyterian Church,,Single,,,,County Down,Irish,,267682
+912813,1911,Down,Gamble,William,Greengraves,Newtownards South,30,M,19,Father,Presbyterian,Read and write,Agricultural Labourer,Married,6,3,3,Co Down,Irish,,267764
+912814,1911,Down,Gamble,Agnes Margaret,Greengraves,Newtownards South,29,F,19,Wife,Presbyterian,Read and write,,Married,6,3,3,Co Down,Irish,,267764
+912815,1911,Down,Gamble,Anna Lowry,Greengraves,Newtownards South,5,F,19,Daughter,Presbyterian,No,,,,,,Co Down,Irish,,267764
+912816,1911,Down,Gamble,John,Greengraves,Newtownards South,3,M,19,Son,Presbyterian,No,,,,,,Co Down,Irish,,267764
+912817,1911,Down,Gamble,Martha Frame,Greengraves,Newtownards South,2,F,19,Daughter,Presbyterian,No,,,,,,Co Down,Irish,,267764
+914938,1911,Down,Gamble,David,East Street,Newtownards Urban,28,M,91,Head of Family,Presbyterian,Cannot read,Gl Labourer,Married,,,,Co Down,,,268191
+914939,1911,Down,Gamble,Jane,East Street,Newtownards Urban,29,F,91,Wife,Presbyterian,Cannot read,,Married,2,1,1,Co Down,,,268191
+914940,1911,Down,Gamble,Georgina,East Street,Newtownards Urban,12,F,91,Step Daughter,Presbyterian,Cannot read,Scholar,Single,,,,Co Down,,,268191
+914941,1911,Down,Gamble,David,East Street,Newtownards Urban,11,M,91,Step Son,Presbyterian,Cannot read,Scholar,Single,,,,Co Down,,,268191
+914943,1911,Down,Gamble,James,East Street,Newtownards Urban,0,M,91,Son,Presbyterian,Cannot read,,,,,,,,,268191
+917444,1911,Down,Gamble,Agnes,Movilla Street,Newtownards Urban,8,F,13,Niece,Presbyterian Church,Cannot read,Scholar,Single,,,,Co Down,,,268709
+920324,1911,Down,Gamble,Robert,Church Street,Newtownards Urban,48,M,21,Head of Family,Presbyterian,Read and write,Labourer,Married,,,,Down,,,269307
+920325,1911,Down,Gamble,Sarah,Church Street,Newtownards Urban,48,F,21,Wife,Presbyterian,Read and write,,Married,28,6,4,Down,,,269307
+920326,1911,Down,Gamble,John,Church Street,Newtownards Urban,22,M,21,Son,Presbyterian,Read and write,Labourers to Plasterer,Single,,,,Down,,,269307
+920327,1911,Down,Gamble,Robert,Church Street,Newtownards Urban,20,M,21,Son,Presbyterian,Read and write,Carter,Single,,,,Down,,,269307
+920328,1911,Down,Gamble,Sara Lizzie,Church Street,Newtownards Urban,17,F,21,Daughter,Presbyterian,Read and write,Stitcher in Factory,Single,,,,Down,,,269307
+920329,1911,Down,Gamble,Harry,Church Street,Newtownards Urban,11,M,21,Son,Presbyterian,Read and write,Scholar,Single,,,,Down,,,269307
+950021,1911,Antrim,Gamble,John,Crosscollyer Street,Duncairn,40,M,7,Head of Family,Church of Ireland,Read and write,Stone Cutter,Married,,,,Co Meath,English,,140018
+950032,1911,Antrim,Gamble,Florence Mary,Crosscollyer Street,Duncairn,27,F,7,Wife,Church of Ireland,Read and write,,Married,1,1,4,Co Meath,English,,140018
+950043,1911,Antrim,Gamble,Alicia,Crosscollyer Street,Duncairn,17,F,7,Daughter,Church of Ireland,Read and write,Reeler,Single,,,,Co Meath,English,,140018
+950054,1911,Antrim,Gamble,James,Crosscollyer Street,Duncairn,16,M,7,Son,Church of Ireland,Read and write,Stone Cutter,Single,,,,Co Meath,English,,140018
+950055,1911,Antrim,Gamble,Maria,Crosscollyer Street,Duncairn,14,F,7,Daughter,Church of Ireland,Read and write,Reeler,Single,,,,Co Meath,English,,140018
+950066,1911,Antrim,Gamble,Frederick John,Crosscollyer Street,Duncairn,0,M,7,Son,Church of Ireland,Cannot read or write,,Single,,,,Co Antrim,English,,140018
+971743,1911,Antrim,Gamble,David,Eureka Street,St. George's,38,M,23,Boarder,Church of Ireland,Read and write,General Labourer,Married,,,,Belfast,,,155187
+971744,1911,Antrim,Gamble,Annie,Eureka Street,St. George's,45,F,23,Boarder,Church of Ireland,Read and write,Winder in Factory,Married,9,,,England,,,155187
+973807,1911,Antrim,Gamble,John,Moores Place,St. George's,56,M,14,Head of Family,Presbyterians,Read and write,Labourer,Married,20,10,6,City Antrim,English,,156048
+973808,1911,Antrim,Gamble,Ellen Jane,Moores Place,St. George's,39,F,14,Wife,Presbyterians,Cannot read,,Married,20,10,6,Belfast,,,156048
+973809,1911,Antrim,Gamble,Stanfield,Moores Place,St. George's,18,M,14,Son,Presbyterians,Read and write,Messenger,Single,,,,Belfast,,,156048
+973810,1911,Antrim,Gamble,Hugh,Moores Place,St. George's,16,M,14,Son,Presbyterians,Read and write,Messenger,Single,,,,Belfast,,,156048
+973811,1911,Antrim,Gamble,John,Moores Place,St. George's,8,M,14,Son,Presbyterians,Read and write,Scholars,Single,,,,Belfast,,,156048
+973812,1911,Antrim,Gamble,Samuel,Moores Place,St. George's,6,M,14,Son,Presbyterians,Cannot read,Scholars,Single,,,,Belfast,,,156048
+973813,1911,Antrim,Gamble,William Brown,Moores Place,St. George's,5,M,14,Son,Presbyterians,Cannot read,Scholars,Single,,,,Belfast,,,156048
+973815,1911,Antrim,Gamble,Mabel,Moores Place,St. George's,4,F,14,Daughter,Presbyterians,Cannot read,,,,,,,,,156048
+975259,1911,Antrim,Gamble,Lizzie,Rowland Street,St. George's,20,F,12,Daughter,Prespyterian,Read and write,Smoother,Single,,,,Belfast,Irish,,156318
+978666,1911,Antrim,Gamble,Mary Ann,Windsor Street,St. George's,65,F,21,Head of Family,Presbyterian,Read and write,Small Shop Keeper,Single,,,,England,,,157007
+979725,1911,Antrim,Gamble,John,Chadwick Street,Windsor,50,M,78,Father,Presbyterian,Read and write,Lithographer,Married,23,5,3,City of Belfast,,,157224
+979727,1911,Antrim,Gamble,Ellen,Chadwick Street,Windsor,47,F,78,Wife,Presbyterian,Read and write,,Married,23,5,3,City of Belfast,,,157224
+979728,1911,Antrim,Gamble,Rackel,Chadwick Street,Windsor,22,F,78,Daughter,Presbyterian,Read write,Sticher,Single,,,,City of Belfast,,,157224
+979729,1911,Antrim,Gamble,William,Chadwick Street,Windsor,18,M,78,Son,Presbyterian,Read write,Hackel Setter,Single,,,,City of Belfast,,,157224
+979730,1911,Antrim,Gamble,Maggie,Chadwick Street,Windsor,15,F,78,Daughter,Presbyterian,Read and write,,Single,,,,City of Belfast,,,157224
+981396,1911,Antrim,Gamble,John,Townsend Street,Wood Vale Ward,47,M,17,Boarder,Presbyterian,Read and write,Shipwright,Widower,,,,Co Down,,,157542
+982149,1911,Antrim,Gamble,Joseph,Urney Street,Wood Vale Ward,38,M,43,Head of Family,Presbyterian,Read and write,Ship Wright Unemployed,Married,16,,,Co Down,,,157695
+982150,1911,Antrim,Gamble,Sarah,Urney Street,Wood Vale Ward,42,F,43,Wife,Presbyterian,Read,Engineer,Married,16,3,2,Co Antrim,,,157695
+982151,1911,Antrim,Gamble,Joseph,Urney Street,Wood Vale Ward,15,M,43,Son,Presbyterian,Read and write,Engineers Labourer,Single,,,,Belfast City,,,157695
+982152,1911,Antrim,Gamble,Sarah Jane,Urney Street,Wood Vale Ward,11,F,43,Daughter,Presbyterian,Read and write,Scholar,,,,,Belfast City,,,157695
+984118,1911,Down,Gamble,David Alexander,Kenlis Court,Banbridge West Urban,29,M,1,Head of Family,A Christian of no Denomation,Read and write,Oil Agent or Carter,Married,7,2,2,County Down,,,206722
+984130,1911,Down,Gamble,Maggie,Kenlis Court,Banbridge West Urban,29,F,1,Wife,,Read and write,,Married,7,2,2,Co Down,,,206722
+984141,1911,Down,Gamble,Robert James Hillis,Kenlis Court,Banbridge West Urban,4,M,1,Son,,,,,,,,Co Down,,,206722
+984152,1911,Down,Gamble,Hannah Elizzie,Kenlis Court,Banbridge West Urban,2,F,1,Daughter,,,,,,,,Co Down,,,206722
+985984,1911,Down,Gamble,Henry,Kenlis Street,Banbridge West Urban,60,M,26,Head of Family,Presbyterian,Read and write,General Labourer,Married,,,,Co Down,,,206757
+985995,1911,Down,Gamble,Maget Anne,Kenlis Street,Banbridge West Urban,55,F,26,Wife,Presbyterian,Can read,,Married,33,5,5,Co Down,,,206757
+986006,1911,Down,Gamble,James Henry,Kenlis Street,Banbridge West Urban,30,M,26,Son,Presbyterian,Read and write,Linen Weaver,Single,,,,Co Down,,,206757
+986019,1911,Down,Gamble,Elizabeth,Kenlis Street,Banbridge West Urban,21,F,26,Daughter,Presbyterian,Read and write,Linen Weaver,Single,,,,Co Down,,,206757
+986063,1911,Down,Gamble,William,Kenlis Street,Banbridge West Urban,29,M,27,Head of Family,Presbeterian,Read and write,Cloth Passer,Married,,,,Co Down,,,206758
+986074,1911,Down,Gamble,Margret,Kenlis Street,Banbridge West Urban,25,F,27,Wife,Presbeterian,Read and write,,Married,5,4,4,Co Down,,,206758
+986085,1911,Down,Gamble,Sarah Anne,Kenlis Street,Banbridge West Urban,4,F,27,Daughter,Presbeterian,Cannot read or write,,,,,,Co Down,,,206758
+986096,1911,Down,Gamble,Mita Margret,Kenlis Street,Banbridge West Urban,3,F,27,Daughter,Presbeterian,Cannot read or write,,,,,,Co Down,,,206758
+986107,1911,Down,Gamble,Thomas Henry,Kenlis Street,Banbridge West Urban,1,M,27,Son,Presbeterian,Cannot read or write,,,,,,Co Down,,,206758
+986118,1911,Down,Gamble,William James,Kenlis Street,Banbridge West Urban,0,M,27,Son,Presbeterian,Cannot read or write,,,,,,Co Down,,,206758
+993017,1911,Antrim,Gamble,John,Farnham Street,Cromac,24,M,9,Boarder,Free Thinker,Read and write,Electrician,Single,,,,Co Down,English,,159728
+994122,1911,Antrim,Gamble,Hugh,Gosford Street,Cromac,43,M,8,Head of Family,Presbyterians,Read and write,Carter,Married,10,,,Co Antrim,,,159923
+994123,1911,Antrim,Gamble,Elizabeth,Gosford Street,Cromac,37,F,8,Wife,Presbyterians,Read and write,,Married,10,5,5,Saltcoats,,,159923
+994124,1911,Antrim,Gamble,William,Gosford Street,Cromac,8,M,8,Son,Presbyterians,Read and write,Scholar,,,,,Glasgow,,,159923
+994126,1911,Antrim,Gamble,James C,Gosford Street,Cromac,7,M,8,Son,Presbyterians,Cannot read,Scholar,,,,,Dromore,,,159923
+994127,1911,Antrim,Gamble,Elizabeth,Gosford Street,Cromac,2,F,8,Daughter,Presbyterians,Cannot read,,,,,,Belfast,,,159923
+994128,1911,Antrim,Gamble,Hugh,Gosford Street,Cromac,0,M,8,Son,Presbyterians,Cannot read,,,,,,Belfast,,,159923
+994129,1911,Antrim,Gamble,Archibald,Gosford Street,Cromac,0,M,8,Son,Presbyterians,Cannot read,,,,,,Belfast,,,159923
+994765,1911,Antrim,Gamble,Jane,Tobergill Street,Shankill,17,F,7,Step Daughter,Presbyterian,Read and write,Linen Winder,Single,,,,Belfast Co Antrim,English,,160056
+994766,1911,Antrim,Gamble,Sarah,Tobergill Street,Shankill,16,F,7,Step Daughter,Presbyterian,Read and write,Linen Winder,Single,,,,Belfast Co Antrim,English,,160056
+994767,1911,Antrim,Gamble,Thomas,Tobergill Street,Shankill,11,M,7,Step Son,Presbyterian,Read and write,Scholar,Single,,,,Belfast Co Antrim,English,,160056
+1004347,1911,Antrim,Gamble,Robert,Blythe Street,St. George's,28,M,67,Head of Family,Church of Ireland,Read and write,Railway Porter,Married,3,2,2,Co Tyrone,English,,161708
+1004348,1911,Antrim,Gamble,Matilda,Blythe Street,St. George's,25,F,67,Wife,Church of Ireland,Read and write,,Married,3,2,2,Co Antrim,English,,161708
+1004349,1911,Antrim,Gamble,David,Blythe Street,St. George's,2,M,67,Son,Church of Ireland,Cannot read,,Single,,,,Belfast Antrim,English,,161708
+1004351,1911,Antrim,Gamble,Annie,Blythe Street,St. George's,0,F,67,Daughter,Church of Ireland,Cannot read,,Single,,,,Belfast Antrim,,,161708
+1005027,1911,Antrim,Gamble,Thomas,Boyne Square,St. George's,39,M,3,Head of Family,Presbyterian,Read and write,Hairdresser,Married,,,,Belfast Co Antrim,English,,161828
+1005029,1911,Antrim,Gamble,Margaret,Boyne Square,St. George's,35,F,3,Wife,Presbyterian,Read and write,Fancy Darner,Married,17,,,Newtownerd Co Down,English,,161828
+1005276,1911,Antrim,Gamble,Sarah,Boyne Square,St. George's,26,F,59,Niece,Presbyterian,Read and write,Linen Winder,Single,,,,Belfast,,,161883
+1005277,1911,Antrim,Gamble,William,Boyne Square,St. George's,24,M,59,Nephew,Presbyterian,Read and write,Carter,Single,,,,Belfast,,,161883
+1005278,1911,Antrim,Gamble,Margaret,Boyne Square,St. George's,21,F,59,Niece,Presbyterian,Read and write,Linen Winder,Single,,,,Belfast,,,161883
+1005279,1911,Antrim,Gamble,Henry,Boyne Square,St. George's,19,M,59,Nephew,Presbyterian,Read and write,Packing Case Maker,Single,,,,Belfast,,,161883
+1005280,1911,Antrim,Gamble,Hugh,Boyne Square,St. George's,17,M,59,Nephew,Presbyterian,Read and write,Packing Case Maker,Single,,,,Belfast,,,161883
+1005281,1911,Antrim,Gamble,Samuel,Boyne Square,St. George's,13,M,59,Nephew,Presbyterian,Read and write,Scholar,Single,,,,Belfast,,,161883
+1005282,1911,Antrim,Gamble,Hugh,Boyne Square,St. George's,56,M,60,Head of Family,Presbyterian,Read and write,Car Driver,Married,,,,Belfast City,,,161884
+1005284,1911,Antrim,Gamble,Mary,Boyne Square,St. George's,53,F,60,Wife,Presbyterian,Read and write,,Married,15,,,Belfast City,,,161884
+1009048,1911,Antrim,Gamble,Samuel,Donegall Road,St. George's,39,M,40,Head of Family,Presbyterian,Read and write,Bootmaker,Married,17,8,8,Co Down,,,162619
+1009050,1911,Antrim,Gamble,Sarah,Donegall Road,St. George's,40,F,40,Wife,Presbyterian,Read and write,,Married,17,8,8,Co Down,,,162619
+1009051,1911,Antrim,Gamble,Agnes Jane,Donegall Road,St. George's,16,F,40,Daughter,Presbyterian,Read and write,Machinest,Single,,,,Belfast City,,,162619
+1009052,1911,Antrim,Gamble,Maggie,Donegall Road,St. George's,14,F,40,Daughter,Presbyterian,Read and write,Machinest,Single,,,,Belfast City,,,162619
+1009053,1911,Antrim,Gamble,Wilhelmina,Donegall Road,St. George's,11,F,40,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Belfast City,,,162619
+1009054,1911,Antrim,Gamble,Sarah,Donegall Road,St. George's,9,F,40,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Belfast City,,,162619
+1009055,1911,Antrim,Gamble,Samuel,Donegall Road,St. George's,6,M,40,Son,Presbyterian,Read and write,Scholar,Single,,,,Belfast City,,,162619
+1009056,1911,Antrim,Gamble,Elizabeth,Donegall Road,St. George's,4,F,40,Daughter,Presbyterian,Cannot,Scholar,Single,,,,Belfast City,,,162619
+1009057,1911,Antrim,Gamble,Edith,Donegall Road,St. George's,3,F,40,Daughter,Presbyterian,Cannot,,Single,,,,Belfast City,,,162619
+1009058,1911,Antrim,Gamble,John,Donegall Road,St. George's,0,M,40,Son,Presbyterian,Cannot,,Single,,,,Belfast City,,,162619
+1009059,1911,Antrim,Gamble,Agnes,Donegall Road,St. George's,73,F,40,Mother,Presbyterian,Read and write,,Widow,,,,Co Down,,,162619
+1010916,1911,Down,Gamble,Mary,Scarva Street,Banbridge West Urban,17,F,70,General Servant Domestic,Presbyterian G Assmbly,Read and write,General Servant Domestic,Single,,,,Co Antrim,,,207254
+1013474,1911,Antrim,Gamble,Elizabeth,Conway Street,Wood Vale Ward,79,F,180,Head of Family,Church of Ireland,Read only,,Widow,,,,England,,,163489
+1014885,1911,Antrim,Gamble,John,Cumberland Street,Wood Vale Ward,28,M,72,Head of Family,Methodist,Read and write,Stockeeper in Linen Business,Married,1,,,City of Belfast,English,,163774
+1014886,1911,Antrim,Gamble,Letitia,Cumberland Street,Wood Vale Ward,26,F,72,Wife,Methodist,Read and write,,Married,1,,,City of Belfast,English,,163774
+1020498,1911,Down,Gamble,Jane,Ballynaris,Dromore Rural,65,F,38,Mother in Law,Church of Ireland,Read only,House Keeper,Widow,,,,Co Armagh,,,207462
+1020509,1911,Down,Gamble,Thomas,Ballynaris,Dromore Rural,25,M,38,Brother in Law,Church of Ireland,Read and write,Damask Weaver,Single,,,,Co Down,,,207462
+1020520,1911,Down,Gamble,Mary Jane,Ballynaris,Dromore Rural,24,F,38,Sister in Law,Church of Ireland,Read and write,Hemstitcher,Single,,,,Co Down,,,207462
+1021290,1911,Antrim,Gamble,Samuel,Seventh Street,Wood Vale Ward,44,M,40,Head of Family,Church of Ireland,Read and write,Upholsterer,Married,24,6,6,Co Donegal,English,,164927
+1021291,1911,Antrim,Gamble,Annie,Seventh Street,Wood Vale Ward,44,F,40,Wife,Church of Ireland,Read and write,,Married,24,6,6,City of Derry,,,164927
+1021292,1911,Antrim,Gamble,Samuel,Seventh Street,Wood Vale Ward,22,M,40,Son,Church of Ireland,Read and write,Upholsterer,Single,,,,City of Derry,,,164927
+1021293,1911,Antrim,Gamble,Maggie,Seventh Street,Wood Vale Ward,18,F,40,Daughter,Church of Ireland,Read and write,Spinner at Flax Spinning Mill,Single,,,,City of Derry,,,164927
+1021294,1911,Antrim,Gamble,Nellie,Seventh Street,Wood Vale Ward,16,F,40,Daughter,Church of Ireland,Read and write,Spinner at Flax Spinning Mill,Single,,,,Belfast,,,164927
+1021295,1911,Antrim,Gamble,Annie,Seventh Street,Wood Vale Ward,13,F,40,Daughter,Church of Ireland,Read and write,Scholar,Single,,,,Belfast,,,164927
+1021296,1911,Antrim,Gamble,Grace,Seventh Street,Wood Vale Ward,6,F,40,Daughter,Church of Ireland,Read only,Scholar,Single,,,,Belfast,,,164927
+1021298,1911,Antrim,Gamble,William John,Seventh Street,Wood Vale Ward,4,M,40,Son,Church of Ireland,Cannot read,Scholar,Single,,,,Belfast,,,164927
+1026983,1911,Down,Gamble,Robert H,Ballyvicknacally,Dromore Rural,17,M,51,Head of Family,Reformed Presbeterians,Read and write,Farmer,Single,,,,America,,,207585
+1026994,1911,Down,Gamble,Isabella,Ballyvicknacally,Dromore Rural,15,F,51,Sister,Reformed Presbeterians,Read and write,,Single,,,,Co Down,,,207585
+1027005,1911,Down,Gamble,Samuel J,Ballyvicknacally,Dromore Rural,12,M,51,Brother,Reformed Presbeterians,Read and write,Scholar,Single,,,,Co Down,,,207585
+1027016,1911,Down,Gamble,Joseph L,Ballyvicknacally,Dromore Rural,9,M,51,Brother,Reformed Presbeterians,Read and write,Scholar,Single,,,,Co Down,,,207585
+1027027,1911,Down,Gamble,Matilda,Ballyvicknacally,Dromore Rural,7,F,51,Sister,Reformed Presbeterians,Read and write,Scholar,Single,,,,Co Down,,,207585
+1027038,1911,Down,Gamble,John k,Ballyvicknacally,Dromore Rural,4,M,51,Brother,Reformed Presbeterians,Cannot read,Infant,Single,,,,Co Down,,,207585
+1027650,1911,Down,Gamble,Jane,Drumbroneth,Dromore Rural,34,F,3,Niece,Presbyterian Church,Read and write,Handkerchief Hemstitching,Single,,,,Co Down,,,207598
+1027661,1911,Down,Gamble,Isabella,Drumbroneth,Dromore Rural,32,F,3,Niece,Presbyterian Church,Read and write,Handkerchief Hemstitching,Single,,,,Scotland,,,207598
+1027672,1911,Down,Gamble,Martha,Drumbroneth,Dromore Rural,29,F,3,Niece,Presbyterian Church,Read and write,Handkerchief Hemstitching,Single,,,,Co Down,,,207598
+1027977,1911,Antrim,Gamble,Thos John,Pine Street,Cromac,41,M,33,Boarder,Church of Ireland,Read and write,General Labourer,Single,,,,Co Antrim,Irish,,166112
+1028127,1911,Down,Gamble,William James,Drumbroneth,Dromore Rural,32,M,18,Head of Family,Presbyterian,Read and write,Farmer,Married,,,,Co Down,English,,207608
+1028138,1911,Down,Gamble,Sarah Jane,Drumbroneth,Dromore Rural,43,F,18,Wife,Presbyterian,Read and write,House Work,Married,2,2,2,Co Down,English,,207608
+1028162,1911,Down,Gamble,Willie,Drumbroneth,Dromore Rural,0,M,18,Son,Presbyterian,Cannot read nor write,,Single,,,,Co Down,,,207608
+1030762,1911,Antrim,Gamble,Bella,Hamelton's Row,Larne,72,F,2,Boarder,Presbyterian,,,Single,,,,Co Antrim,,,195668
+1031681,1911,Down,Gamble,Maria,Gallows,Dromore Urban,58,F,47,Head of Family,Presbyterian,Read only,Houseduties,Widow,,,,Co Down,,,207693
+1031692,1911,Down,Gamble,Maria,Gallows,Dromore Urban,35,F,47,Daughter,Presbyterian,Read and write,Factory Worker,Single,,,,Co Down,,,207693
+1031703,1911,Down,Gamble,Sarah,Gallows,Dromore Urban,30,F,47,Daughter,Presbyterian,Red and write,Factory Worker,Single,,,,Co Down,,,207693
+1031715,1911,Down,Gamble,Annie,Gallows,Dromore Urban,28,F,47,Daughter,Presbyterian,Read and write,Factory Worker,Single,,,,Co Down,,,207693
+1034464,1911,Antrim,Gamble,John,Mill Street,Larne,6,M,27,Grand Son,Presbyterian,Cannot,Scholar,Single,,,,"Larne, Co Antrim",English,,196355
+1035302,1911,Antrim,Gamble,James,St. John's Place,Larne,34,M,33,Head of Family,Church of Eng,Read and write,Gr Labourer,Married,6,,,Belfast,,,196514
+1035303,1911,Antrim,Gamble,Maggie,St. John's Place,Larne,30,F,33,Wife,Church of Eng,Read and write,,Married,6,3,3,Co Antrim,,,196514
+1035306,1911,Antrim,Gamble,Mary,St. John's Place,Larne,8,F,33,Daughter,Church of Eng,Read and write,Scholar,Single,,,,Co Antrim,,,196514
+1035307,1911,Antrim,Gamble,Hugh,St. John's Place,Larne,5,M,33,Son,Church of Eng,,Scholar,Single,,,,Co Antrim,,,196514
+1035308,1911,Antrim,Gamble,James,St. John's Place,Larne,1,M,33,Son,Church of Eng,,,Single,,,,Co Antrim,,,196514
+1036212,1911,Down,Gamble,Rachel,Meeting Street,Dromore Urban,13,F,18,Friend,Presbyterian Church,Read and write,Scholar,Single,,,,County Down,,,207803
+1040666,1911,Down,Gamble,Birch,Mount Street,Dromore Urban,39,M,23,Head of Family,Irish Church,Read and write,General Servant,Married,,,,Co Down,,,207904
+1040677,1911,Down,Gamble,Elizabeth,Mount Street,Dromore Urban,27,F,23,Wife,Irish Church,Read and write,,,3,1,,Co Down,,,207904
+1040688,1911,Down,Gamble,Edith,Mount Street,Dromore Urban,10,F,23,Daughter,Irish Church,Read and write,Scholar,Single,,,,Co Down,,,207904
+1040699,1911,Down,Gamble,Mary,Mount Street,Dromore Urban,7,F,23,Step Daughter,Irish Church,Cannot read,Scholar,Single,,,,Co Down,,,207904
+1043583,1911,Antrim,Gamble,Mary Ellen,Dunmurry Town (part of) (b),Malone,24,F,27,Lodger,Church of Ireland,Read and write,Cotton Weaver,Single,,,,Belfast,Irish,,198333
+1043726,1911,Antrim,Gamble,James,Dunmurry Town (part of) (b),Malone,38,M,55,Head of Family,Church of Ireland,Read and write,National School Teacher,Married,,,,Belfast City,,,198360
+1043727,1911,Antrim,Gamble,Annie,Dunmurry Town (part of) (b),Malone,35,F,55,Wife,Church of Ireland,Read and write,,Married,13,5,4,Belfast City,,,198360
+1043728,1911,Antrim,Gamble,Clarence Rupert,Dunmurry Town (part of) (b),Malone,12,M,55,Son,Church of Ireland,Read and write,Scholar,Single,,,,Belfast City,,,198360
+1043729,1911,Antrim,Gamble,Sydney Loftus,Dunmurry Town (part of) (b),Malone,8,M,55,Son,Church of Ireland,Read and write,Scholar,Single,,,,Dunmurry Co Antrim,,,198360
+1043730,1911,Antrim,Gamble,Gladys Noreen,Dunmurry Town (part of) (b),Malone,5,F,55,Daughter,Church of Ireland,Cannot read,,Single,,,,Dunmurry Co Antrim,,,198360
+1043731,1911,Antrim,Gamble,Norman Eric,Dunmurry Town (part of) (b),Malone,3,M,55,Son,Church of Ireland,Cannot read,,Single,,,,Dunmurry Co Antrim,,,198360
+1048114,1911,Antrim,Gamble,Stewart,Clogher,Island Folly,46,M,8,Head of Family,Church Ireland,Read and write,Backer and Farmer,Married,22,8,8,Co Derry,English,,199311
+1048115,1911,Antrim,Gamble,Maria,Clogher,Island Folly,48,F,8,Wife,Church Ireland,Read and write,,Married,22,8,8,Co Antrim,English,,199311
+1048116,1911,Antrim,Gamble,Maria G,Clogher,Island Folly,20,F,8,Daughter,Church Ireland,Read and write,Dressmaker,Single,,,,Co Antrim,English,,199311
+1048117,1911,Antrim,Gamble,Annie Eva,Clogher,Island Folly,18,F,8,Daughter,Church Ireland,Read and write,Shop Assistant,Single,,,,Co Antrim,English,,199311
+1048118,1911,Antrim,Gamble,Isabella,Clogher,Island Folly,16,F,8,Daughter,Church Ireland,Read and write,Dressmaker,Single,,,,Co Antrim,English,,199311
+1048119,1911,Antrim,Gamble,Saml David,Clogher,Island Folly,16,M,8,Son,Church Ireland,Read and write,Farmer's Son,Single,,,,Co Antrim,English,,199311
+1048120,1911,Antrim,Gamble,Maggie Jane,Clogher,Island Folly,15,F,8,Daughter,Church Ireland,Read and write,Scholar,Single,,,,Co Antrim,English,,199311
+1048121,1911,Antrim,Gamble,Stewart,Clogher,Island Folly,11,M,8,Son,Church Ireland,Read and write,Scholar,Single,,,,Co Antrim,English,,199311
+1048122,1911,Antrim,Gamble,Jessie Elizabeth,Clogher,Island Folly,7,F,8,Daughter,Church Ireland,Read and write,Scholar,Single,,,,Co Antrim,English,,199311
+1048124,1911,Antrim,Gamble,Thomas Watter,Clogher,Island Folly,6,M,8,Son,Church Ireland,Cannot r or write,Scholar,Single,,,,Co Antrim,English,,199311
+1048316,1911,Antrim,Gamble,David,Magheralave,Island Folly,76,M,2,Head of Family,Presbyterian,Cannot read,,Married,50,8,5,Co Derry,English,,199350
+1048317,1911,Antrim,Gamble,Nancy,Magheralave,Island Folly,80,F,2,Wife,Presbyterian,Read and write,,Married,50,8,5,Co Derry,English,,199350
+1050717,1911,Antrim,Gamble,Ida M,Inisloughlin,Maheramesk,20,F,39.1,Servant,Unitarian,Read and write,Under House Keeper,Single,,,,Co Antrim,,,199857
+1061628,1911,Down,Gamble,Samuel George,Quilly,Quilly,35,M,58,Head of Family,Church of Ireland,Read and write,Car Driver and General Servant,Married,14,9,9,Co Down,,,208354
+1061640,1911,Down,Gamble,Eliza Jane,Quilly,Quilly,35,F,58,Wife,Church of Ireland,Read and write,,Married,14,9,9,Co Down,,,208354
+1061651,1911,Down,Gamble,Hugh Alexander,Quilly,Quilly,14,M,58,Son,Church of Ireland,Read and write,Embroiderer,Single,,,,Co Down,,,208354
+1061662,1911,Down,Gamble,Matthew Ernest,Quilly,Quilly,12,M,58,Son,Church of Ireland,Read and write,Scholar,Single,,,,Co Down,,,208354
+1061673,1911,Down,Gamble,Samuel David,Quilly,Quilly,11,M,58,Son,Church of Ireland,Read and write,Scholar,Single,,,,Co Down,,,208354
+1061684,1911,Down,Gamble,James Fredrick,Quilly,Quilly,9,M,58,Son,Church of Ireland,Read and write,Scholar,Single,,,,Co Down,,,208354
+1061695,1911,Down,Gamble,Robert Spratt,Quilly,Quilly,7,M,58,Son,Church of Ireland,Read and write,Scholar,Single,,,,Co Down,,,208354
+1061706,1911,Down,Gamble,Sarah Jane,Quilly,Quilly,6,F,58,Daughter,Church of Ireland,Cannot read or write,,Single,,,,Co Down,,,208354
+1061717,1911,Down,Gamble,Thomas,Quilly,Quilly,4,M,58,Son,Church of Ireland,Cannot read or write,,Single,,,,Co Down,,,208354
+1061728,1911,Down,Gamble,John Howard,Quilly,Quilly,2,M,58,Son,Church of Ireland,Cannot read or write,,Single,,,,Co Down,,,208354
+1061739,1911,Down,Gamble,George Douglas,Quilly,Quilly,0,M,58,Son,Church of Ireland,Cannot read or write,,Single,,,,Co Down,,,208354
+1076960,1911,Down,Gamble,Isabella,Shankhill,Glaskermore,46,F,19,Head of Family,Church of Ireland,Read and write,General Servant,Single,,,,Co Down,,,209389
+1094801,1911,Antrim,Gamble,Matilda M H,Turnarobert,Armoy,70,F,6,Widow,Presbyterian,Read and write,,Widow,,,,Co Antrim,,,112337
+1097652,1911,Antrim,Gamble,John,Rosevale Street,Clifton,60,M,51,Head of Family,Church of Ireland,Read and write,Iron Moulder,Married,,,,Belfast City,,,146912
+1097653,1911,Antrim,Gamble,Ellen,Rosevale Street,Clifton,58,F,51,Wife,Church of Ireland,Read and write,,Married,27,3,3,Co Armagh,,,146912
+1097654,1911,Antrim,Gamble,Sarah,Rosevale Street,Clifton,20,F,51,Daughter,Church of Ireland,Read and write,National School Teacher,Single,,,,Cork City,,,146912
+1098495,1911,Antrim,Gamble,David,Southport Street,Clifton,33,M,27,Head of Family,Presbyterian,Read and write,Bread Server,Married,,,,County Down,English,,147074
+1098497,1911,Antrim,Gamble,Mary Jane,Southport Street,Clifton,33,F,27,Wife,Presbyterian,Read and write,,Married,10,4,4,Co Antrim,,,147074
+1098498,1911,Antrim,Gamble,John Richardson,Southport Street,Clifton,10,M,27,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Antrim,,,147074
+1098499,1911,Antrim,Gamble,David,Southport Street,Clifton,7,M,27,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Antrim,,,147074
+1098500,1911,Antrim,Gamble,Basil,Southport Street,Clifton,4,M,27,Son,Presbyterian,Cannot read,,Single,,,,Co Antrim,,,147074
+1098501,1911,Antrim,Gamble,Violet Isabella,Southport Street,Clifton,1,F,27,Daughter,Presbyterian,Cannot read,,Single,,,,Co Antrim,,,147074
+1098545,1911,Antrim,Gamble,John,Southport Street,Clifton,66,M,35,Head of Family,Church of Ireland,Read and write,Linen Tenter,Married,36,9,8,County Armagh,,,147082
+1098546,1911,Antrim,Gamble,Jane,Southport Street,Clifton,63,F,35,Wife,Church of Ireland,Read and write,,Married,36,9,8,County Down,,,147082
+1098547,1911,Antrim,Gamble,William,Southport Street,Clifton,33,M,35,Son,Church of Ireland,Read and write,Sawyer Timber,Single,,,,Belfast City,,,147082
+1098548,1911,Antrim,Gamble,Joseph,Southport Street,Clifton,31,M,35,Son,Church of Ireland,Read and write,Ship Yard Fitter,Married,,,,Belfast City,,,147082
+1098549,1911,Antrim,Gamble,George,Southport Street,Clifton,28,M,35,Son,Church of Ireland,Read and write,Ship Yard Fitter,Single,,,,Belfast City,,,147082
+1098550,1911,Antrim,Gamble,Clara,Southport Street,Clifton,23,F,35,Daughter,Church of Ireland,Read and write,Seamstress,Single,,,,Belfast City,,,147082
+1101255,1911,Antrim,Gamble,William John,Arkwright Street,Court Ward,39,M,29,Head of Family,Church of Ireland,Read and write,Iron Turner,Married,13,6,5,County Down,,,147541
+1101256,1911,Antrim,Gamble,Annie,Arkwright Street,Court Ward,33,F,29,Wife,Church of Ireland,Read and write,Plain From Weaver Linen,Married,13,6,5,City of Belfast,,,147541
+1101257,1911,Antrim,Gamble,David,Arkwright Street,Court Ward,12,M,29,Son,Church of Ireland,Read and write,Scholar,Single,,,,City of Belfast,,,147541
+1101258,1911,Antrim,Gamble,Emma Beattie,Arkwright Street,Court Ward,9,F,29,Daughter,Church of Ireland,Read and write,Scholar,Single,,,,City of Belfast,,,147541
+1101259,1911,Antrim,Gamble,Hellen,Arkwright Street,Court Ward,7,F,29,Daughter,Church of Ireland,Read and write,Scholar,Single,,,,America U S,,,147541
+1101260,1911,Antrim,Gamble,Wilhelmina,Arkwright Street,Court Ward,4,F,29,Daughter,Church of Ireland,Cannot read,,Single,,,,City of Belfast,,,147541
+1101261,1911,Antrim,Gamble,Hazel,Arkwright Street,Court Ward,1,F,29,Daughter,Church of Ireland,Cannot read,,Single,,,,City of Belfast,,,147541
+1105289,1911,Antrim,Gamble,John,Denmark Street (part of),Court Ward,46,M,10,Head of Family,Presbyterian,Read and write,Clerk,Married,19,,,Co Down,,,148274
+1105290,1911,Antrim,Gamble,Margaret,Denmark Street (part of),Court Ward,47,F,10,Wife,Presbyterian,Read and write,,Married,19,2,2,Co Derry,,,148274
+1105291,1911,Antrim,Gamble,Etta,Denmark Street (part of),Court Ward,17,F,10,Daughter,Presbyterian,Read and write,Seamstress,Single,,,,Co Antrim,,,148274
+1105292,1911,Antrim,Gamble,Ferederick John,Denmark Street (part of),Court Ward,7,M,10,Son,Presbyterian,Read and write,Scholar,Single,,,,Co Antrim,,,148274
+1110116,1911,Antrim,Gamble,William James,Langford Street,Court Ward,18,M,19,Head of Family,Church of Ireland,Read only,General Labourer,Single,,,,Belfast,,,149175
+1110118,1911,Antrim,Gamble,Winnifred,Langford Street,Court Ward,37,F,19,Mother,Church of Ireland,Read and write,Carder,Married,20,8,3,Belfast,,,149175
+1110119,1911,Antrim,Gamble,Esther,Langford Street,Court Ward,8,F,19,Sister Daughter,Church of Ireland,Read only,Scholar,Single,,,,Belfast,,,149175
+1110120,1911,Antrim,Gamble,Charles,Langford Street,Court Ward,5,M,19,Brother Son,Church of Ireland,Read only,Scholar,Single,,,,Belfast,,,149175
+1110121,1911,Antrim,Gamble,William James,Langford Street,Court Ward,10,M,19,Brother Son,Church of Ireland,Read only,Scholar,Single,,,,Belfast,,,149175
+1123335,1911,Antrim,Gamble,John,Lyle Street,Shankill,34,M,3,Boarder,Church of Ireland,Yes Read and write,Engineer Locomotive,Widower,,,,Antrim,English,,152030
+1123336,1911,Antrim,Gamble,Ida May,Lyle Street,Shankill,6,F,3,Boarder,Church of Ireland,Cannot read,Scholar,Single,,,,Antrim,English,,152030
+1127116,1911,Antrim,Gamble,James,Burnaby Street,St. Anne's Ward,43,M,70,Head of Family,Presbyterian,Read and write,Linen Lapper,,22,7,6,Belfast,,,182287
+1127117,1911,Antrim,Gamble,Mary Jane,Burnaby Street,St. Anne's Ward,41,F,70,Wife,Presbyterian,Read and write,,,,,,Belfast,,,182287
+1127118,1911,Antrim,Gamble,Mary Jane,Burnaby Street,St. Anne's Ward,17,F,70,Daughter,Presbyterian,Read and write,Linen Weaver,,,,,Belfast,,,182287
+1127119,1911,Antrim,Gamble,Rachel,Burnaby Street,St. Anne's Ward,15,F,70,Daughter,Presbyterian,Read and write,Linen Weaver,,,,,Belfast,,,182287
+1127120,1911,Antrim,Gamble,James,Burnaby Street,St. Anne's Ward,11,M,70,Son,Presbyterian,Read,,,,,,Belfast,,,182287
+1127122,1911,Antrim,Gamble,Alexander,Burnaby Street,St. Anne's Ward,4,M,70,Son,Presbyterian,Scholar,,,,,,Belfast,,,182287
+1127123,1911,Antrim,Gamble,Robert,Burnaby Street,St. Anne's Ward,1,M,70,Son,Presbyterian,,,,,,,Belfast,,,182287
+1131276,1911,Antrim,Gamble,Anne,Inwell Street,St. Anne's Ward,62,F,8,Boarder,Presbyterian,Read and write,Linen Weaver,Single,,,,Belfast,,,182763
+1142694,1911,Antrim,Gamble,Matilda,Irish Hill,Ballynure,81,F,11,Head of Family,Congregationalist,Read and write,,Widow,,7,5,Antrim,English,,189529
+1142695,1911,Antrim,Gamble,Samuel,Irish Hill,Ballynure,42,M,11,Son,Congregationalist,Read and write,Farmers Son,Single,,,,Antrim,English,,189529
+1142696,1911,Antrim,Gamble,Matilda,Irish Hill,Ballynure,40,F,11,Daughter,Congregationalist,Read and write,,Single,,,,Antrim,English,,189529
+1143173,1911,Antrim,Gamble,Robert H,Straid,Ballynure,69,M,2,Head of Family,Congregationalist,Read and write,Farmer,Widower,,,,Co Antrim,English,,189610
+1143174,1911,Antrim,Gamble,Maggie,Straid,Ballynure,40,F,2,Daughter,Congregationalist,Read and write,Farmers Daughter,Single,,,,Co Antrim,English,,189610
+1143175,1911,Antrim,Gamble,Lizzie,Straid,Ballynure,27,F,2,Daughter,Congregationalist,Read and write,Farmers Daughter,Single,,,,Co Antrim,English,,189610
+1143178,1911,Antrim,Gamble,John,Straid,Ballynure,25,M,2,Son,Congregationalist,Read and write,Farmers Son,Single,,,,Co Antrim,English,,189610
+1143619,1911,Antrim,Gamble,William Hilditch,Straid Town,Ballynure,49,M,25,Head of Family,Presbytarian,Read and write,Boot and Shoe Maker,Married,,,,Co Antrim,,,189699
+1143620,1911,Antrim,Gamble,Maggie,Straid Town,Ballynure,46,F,25,Wife,Presbytarian,Read and write,,Married,23,7,6,Co Antrim,,,189699
+1143621,1911,Antrim,Gamble,Thomas Henderson,Straid Town,Ballynure,22,M,25,Son,Presbytarian,Read and write,Engner Fitter at Works Unemployed,Single,,,,Co Antrim,,,189699
+1143624,1911,Antrim,Gamble,Agnes,Straid Town,Ballynure,15,F,25,Daughter,Presbytarian,Read and write,Scholar,Single,,,,Co Antrim,,,189699
+1143625,1911,Antrim,Gamble,Jane,Straid Town,Ballynure,13,F,25,Daughter,Presbytarian,Read and write,Scholar,Single,,,,Co Antrim,,,189699
+1143626,1911,Antrim,Gamble,Mary,Straid Town,Ballynure,10,F,25,Daughter,Presbytarian,Read and write,Scholar,Single,,,,Co Antrim,,,189699
+1143627,1911,Antrim,Gamble,William Edward,Straid Town,Ballynure,6,M,25,Son,Presbytarian,Read,Scholar,Single,,,,Co Antrim,,,189699
+1147143,1911,Antrim,Gamble,John,Croghfern,Monkstown,32,M,29,Head of Family,Presbyterian,Can read and write,Vanman in Whteabbey Stores,Married,8,3,3,Co Down,,,190347
+1147144,1911,Antrim,Gamble,Agnes Rebecca,Croghfern,Monkstown,29,F,29,Wife,Presbyterian,Can read and write,,Married,8,3,3,Co Antrim,,,190347
+1147145,1911,Antrim,Gamble,Martha Jane,Croghfern,Monkstown,7,F,29,Daughter,Presbyterian,Cannot Read,Scholar,Single,,,,Co Antrim,,,190347
+1147146,1911,Antrim,Gamble,John William,Croghfern,Monkstown,5,M,29,Son,Presbyterian,Cannot Read,,Single,,,,Co Antrim,,,190347
+1147148,1911,Antrim,Gamble,Violet Mary,Croghfern,Monkstown,2,F,29,Daughter,Presbyterian,Cannot Read,,Single,,,,Co Antrim,,,190347
+1150796,1911,Antrim,Gamble,John Wm,Belsize Road,Lisburn,65,M,4,Head of Family,Presbyterian,Read and write,Clergyman,Married,,,,Co Cavan,,,200992
+1150797,1911,Antrim,Gamble,Mary Griffith,Belsize Road,Lisburn,66,F,4,Wife,Presbyterian,Read and write,,Married,40,8,5,Co Cavan,,,200992
+1150798,1911,Antrim,Gamble,Wm Alexander,Belsize Road,Lisburn,37,M,4,Son,Presbyterian,Read and write,Commission Agent,Single,,,,Co Cavan,,,200992
+1150799,1911,Antrim,Gamble,Jane Stuart,Belsize Road,Lisburn,34,F,4,Daughter,Presbyterian,Read and write,Teacher,Single,,,,Co Cavan,,,200992
+1150800,1911,Antrim,Gamble,Maud Mary,Belsize Road,Lisburn,30,F,4,Daughter,Presbyterian,Read and write,Teacher,Single,,,,Co Cavan,,,200992
+1150801,1911,Antrim,Gamble,Winifred,Belsize Road,Lisburn,27,F,4,Daughter,Presbyterian,Read and write,Teacher,Single,,,,Co Antrim,,,200992
+1155838,1911,Antrim,Gamble,Lizzie,Longstone Street,Lisburn,35,F,146,Half Sister,Church of Ireland,Read and write,Smoother in Faundry,Single,,,,Co Antrim,,,201875
+1166989,1911,Down,Gamble,John,Clogher,Ballyleny,63,M,1,Head of Family,Presbyterian,Read and write,Farmer,Married,,,,County Down,,,251171
+1166990,1911,Down,Gamble,Amelia,Clogher,Ballyleny,59,F,1,Wife,Presbyterian,Read and write,,Married,21,2,2,County Down,,,251171
+1166991,1911,Down,Gamble,James,Clogher,Ballyleny,20,M,1,Son,Presbyterian,Read and write,Domask Weaver,Single,,,,County Down,,,251171
+1166993,1911,Down,Gamble,George,Clogher,Ballyleny,18,M,1,Son,Presbyterian,Read and write,Farmers Son,Single,,,,County Down,,,251171
+1166994,1911,Down,Gamble,William,Clogher,Ballyleny,25,M,1,Son,Presbyterian,Cannot read,Farmers Son,Single,,,,County Down,,,251171
+1179352,1911,Antrim,Gamble,Jane,Kildowney,Galgorm,67,F,15,Head of Family,Presbyterian,Read and write,,Single,,,,Co Antrim,,,121153
+1179363,1911,Antrim,Gamble,Isabella,Kildowney,Galgorm,72,F,15,Sister,Presbyterian,Read and write,,Single,,,,Co Antrim,,,121153
+1210872,1911,Antrim,Gamble,William,Sancroft Street,Shankill,49,M,28,Head of Family,Presbyterian,Read and write,Paper Cutter,Widower,16,3,2,Belfast,,,152728
+1210873,1911,Antrim,Gamble,William J,Sancroft Street,Shankill,6,M,28,Son,Presbyterian,Cannot read,Attending School,Single,,,,Belfast,,,152728
+1210874,1911,Antrim,Gamble,Sarah,Sancroft Street,Shankill,15,F,28,Daughter,Presbyterian,Read and write,Textile Worker,Single,,,,Belfast,,,152728
+1214712,1911,Antrim,Gamble,Norah,Dunluce Avenue,Windsor,10,F,160,Niece,Presbyterian,Read and write,Scholar,Single,,,,Belfast City,,,153431
+1218200,1911,Antrim,Gamble,Mary A,Lisburn Road,St. George's,31,F,51.2,,Church of Ireland,Read and write,Cook,Widow,,,,Belfast,,,155678
+1218215,1911,Antrim,Gamble,Emma Isabella,Lisburn Road,St. George's,26,F,51.2,,Presbyterian,Yes both,Hosp Nurse,Single,,,,Belfast,,,155678
+1218474,1911,Antrim,Gamble,John,Lisnawhiggle,Kells,64,M,7,Head of Family,Presbyterian,Read and write,Woollen Warehouse Man,Married,,,,Antrim,,,121959
+1218485,1911,Antrim,Gamble,Elizabeth,Lisnawhiggle,Kells,51,F,7,Wife,Presbyterian,Read and write,,Married,33,10,10,Antrim,,,121959
+1218496,1911,Antrim,Gamble,Margaret,Lisnawhiggle,Kells,28,F,7,Daughter,Presbyterian,Read and write,Clerk,Single,,,,Antrim,,,121959
+1218507,1911,Antrim,Gamble,Sarah,Lisnawhiggle,Kells,20,F,7,Daughter,Presbyterian,Read and write,Woolen Weaver,Single,,,,Antrim,,,121959
+1218519,1911,Antrim,Gamble,Robert,Lisnawhiggle,Kells,25,M,7,Son,Presbyterian,Read and write,Finisher in Woolen Mill,Single,,,,Antrim,,,121959
+1218530,1911,Antrim,Gamble,Frank Dinsmore,Lisnawhiggle,Kells,15,M,7,Son,Presbyterian,Read and write,Tuner in Woolen Mill,Single,,,,Antrim,,,121959
+1218542,1911,Antrim,Gamble,Samuel,Lisnawhiggle,Kells,12,M,7,Son,Presbyterian,Read and write,Scholar,Single,,,,Antrim,,,121959
+1218553,1911,Antrim,Gamble,Andrew Stevenson,Lisnawhiggle,Kells,9,M,7,Son,Presbyterian,Read and write,Scholar,Single,,,,Antrim,,,121959
+1221453,1911,Antrim,Gamble,Robert,Rugby Parade,Cromac,34,M,5,Head of Family,Church of Ireland,Read and write,Insurance Clerk,Married,,,,Belfast,,,166569
+1221454,1911,Antrim,Gamble,Mary Anne,Rugby Parade,Cromac,37,F,5,Wife,Church of Ireland,Read and write,,Married,13,3,2,Belfast,,,166569
+1221455,1911,Antrim,Gamble,George Edwin,Rugby Parade,Cromac,11,M,5,Son,Church of Ireland,Read and write,Scholar,,,,,Belfast,,,166569
+1221457,1911,Antrim,Gamble,Muriel Helen,Rugby Parade,Cromac,0,F,5,Daughter,Church of Ireland,Cannot read,,,,,,Belfast,,,166569
+1221597,1911,Antrim,Gamble,Maisie,Rugby Road,Cromac,45,F,21,Sister in Law,Presbyterian,Read and write,,Single,,,,Co Cavan,,,166593
+1230053,1911,Antrim,Gamble,Samuel,Ashbourne Street,Windsor Ward,39,M,19,Husband Head of Family,Presyterian,Can read and write,Insurance Agent,Married,2,,,Co Down,English,,168219
+1230054,1911,Antrim,Gamble,Mary Jane,Ashbourne Street,Windsor Ward,23,F,19,Wife,Presyterian,Read and write,,Married,2,,,Co Monaghan,English,,168219
+1230055,1911,Antrim,Gamble,Isabella,Ashbourne Street,Windsor Ward,15,F,19,Daughter,Presyterian,Read and write,Stitcher,Single,,,,Belfast City,English,,168219
+1230131,1911,Antrim,Gamble,Robert,Kells Town,Kells,71,M,25,Head of Family,Presbyterian,Read and write,Bootmaker,Widower,,,,Co Antrim,English,,122188
+1230132,1911,Antrim,Gamble,Robert,Kells Town,Kells,42,M,25,Son,Presbyterian,Read and write,Bootmaker,Single,,,,Co Antrim,,,122188
+1231744,1911,Antrim,Gamble,Baptist,College Gardens,Windsor Ward,46,M,24,Head of Family,Methodist,Read and write,Railway Manager,Widower,,2,2,Co Fermanagh,,,168515
+1231746,1911,Antrim,Gamble,Baptist William,College Gardens,Windsor Ward,17,M,24,Son,Methodist,Read and write,Railway Clerk,Single,,,,Belfast City,,,168515
+1231747,1911,Antrim,Gamble,Alice Maud,College Gardens,Windsor Ward,14,F,24,Daughter,Methodist,Read and write,Scholar,Single,,,,Belfast City,,,168515
+1233069,1911,Antrim,Gamble,Agnes,Cussick Street,Windsor Ward,54,F,53,Head of Family,Church of Ireland,Cannot read or write,Charwoman,Married,34,5,1,City Belfast,,,168737
+1236675,1911,Antrim,Gamble,Jane,Lisburn Road,Windsor Ward,63,F,36,Head of Family,Presbyterian,Read and write,Dividends,Single,,,,Co Antrim,,,169419
+1236676,1911,Antrim,Gamble,Margaret,Lisburn Road,Windsor Ward,61,F,36,Sister,Presbyterian,Read and write,,Single,,,,Co Antrim,,,169419
+1246073,1911,Antrim,Gamble,James,Waterloo Gardens,Duncairn,37,M,7,Head of Family,Presbyterian,Read and write,Yarn Salesman,Widower,,,,Belfast,,,171148
+1246074,1911,Antrim,Gamble,Hester Roberta,Waterloo Gardens,Duncairn,9,F,7,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Belfast,,,171148
+1246075,1911,Antrim,Gamble,Mary Macdonald,Waterloo Gardens,Duncairn,7,F,7,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Belfast,,,171148
+1246076,1911,Antrim,Gamble,James,Waterloo Gardens,Duncairn,6,M,7,Son,Presbyterian,Cannot read or write,Scholar,Single,,,,Belfast,,,171148
+1246077,1911,Antrim,Gamble,Frederick Oscar,Waterloo Gardens,Duncairn,5,M,7,Son,Presbyterian,Cannot read or write,,Single,,,,Belfast,,,171148
+1246078,1911,Antrim,Gamble,Maria Marriett,Waterloo Gardens,Duncairn,30,F,7,Sister,Presbyterian,Read and write,National School Teacher,Single,,,,Belfast,,,171148
+1254977,1911,Antrim,Gamble,Emily,Cavendish Street,Falls,22,F,57,Boarder,Roman Catholic,Read and write,Hemstitcher Shirt,Single,,,,Scotland,,,172718
+1256039,1911,Antrim,Gamble,Adam,Glenwhirry,Glenwhirry,77,M,27,Head of Family,Presbyterian,Read only,Farmer,Married,,,,Co Antrim,,,122678
+1256050,1911,Antrim,Gamble,Mary,Glenwhirry,Glenwhirry,76,F,27,Wife,Presbyterian,Read only,,Married,50,5,5,Co Antrim,,,122678
+1256062,1911,Antrim,Gamble,John,Glenwhirry,Glenwhirry,47,M,27,Son,Presbyterian,Read and write,General Labourer,Single,,,,Co Antrim,,,122678
+1256073,1911,Antrim,Gamble,Adam,Glenwhirry,Glenwhirry,46,M,27,Son,Presbyterian,Read and write,General Labourer,Single,,,,Co Antrim,,,122678
+1276238,1911,Antrim,Gamble,James,Dewey Street,Shankill,59,M,9,Head of Family,Church of Ireland,Read and write,Van Driver,Married,35,10,6,Co Cavan,,,176480
+1276239,1911,Antrim,Gamble,Lizzie,Dewey Street,Shankill,59,F,9,Wife,Church of Ireland,Read and write,,Married,35,10,6,Co Cavan,,,176480
+1276240,1911,Antrim,Gamble,Alfred,Dewey Street,Shankill,21,M,9,Son,Church of Ireland,Read and write,Van Driver,Single,,,,Co Belfast,,,176480
+1276241,1911,Antrim,Gamble,Lizzie,Dewey Street,Shankill,16,F,9,Daughter,Church of Ireland,Read and write,Doffer Mill,Single,,,,Co Belfast,,,176480
+1279354,1911,Antrim,Gamble,Catherine,Leopold Street (part of),Shankill,45,F,138,Head of Family,Church Ireland,Read only,Damask Weaver,Widow,14,5,3,Belfast,English,,177023
+1279355,1911,Antrim,Gamble,Wm Hugh,Leopold Street (part of),Shankill,18,M,138,Son,Church Ireland,Read and write,Oiler in Mill,Single,,,,Belfast,English,,177023
+1279356,1911,Antrim,Gamble,Martha,Leopold Street (part of),Shankill,15,F,138,Daughter,Church Ireland,Read and write,Damask Weaver,Single,,,,Belfast,English,,177023
+1279357,1911,Antrim,Gamble,Elizabeth,Leopold Street (part of),Shankill,13,F,138,Daughter,Church Ireland,Read and write,Yarn Spinning,Single,,,,Belfast,English,,177023
+1283649,1911,Antrim,Gamble,John,Dunminning,Dunminning,65,M,41,Head of Family,Presbyterian,Read only,Farm Labourer,Married,36,,,Co Antrim,,,123200
+1283660,1911,Antrim,Gamble,Mary,Dunminning,Dunminning,60,F,41,Wife,Presbyterian,Read only,,Married,36,8,6,Co Antrim,,,123200
+1283671,1911,Antrim,Gamble,Thomas,Dunminning,Dunminning,32,M,41,Son,Presbyterian,Read and write,Agricultural Labourer,Single,,,,Co Antrim,,,123200
+1283682,1911,Antrim,Gamble,John,Dunminning,Dunminning,19,M,41,Son,Presbyterian,Read and write,Surfaceman,Single,,,,Co Antrim,,,123200
+1289158,1911,Antrim,Gamble,William,Cupar Street,Woodvale,38,M,229,Head of Family,Presbyterian,Read and write,Linen Lapper,Married,,,,Belfast,,,178809
+1289159,1911,Antrim,Gamble,Isabella,Cupar Street,Woodvale,35,F,229,Wife,Church of Ireland,Read and write,,Married,14,6,5,Belfast,,,178809
+1289161,1911,Antrim,Gamble,William,Cupar Street,Woodvale,13,M,229,Son,Church of Ireland,Read and write,Scholar,Single,,,,Belfast,,,178809
+1289162,1911,Antrim,Gamble,John,Cupar Street,Woodvale,11,M,229,Son,Church of Ireland,Read and write,Scholar,Single,,,,Belfast,,,178809
+1289163,1911,Antrim,Gamble,Mary Jane,Cupar Street,Woodvale,9,F,229,Daughter,Church of Ireland,Read and write,Scholar,Single,,,,Belfast,,,178809
+1289164,1911,Antrim,Gamble,Annie,Cupar Street,Woodvale,7,F,229,Daughter,Church of Ireland,Read and write,Scholar,Single,,,,Belfast,,,178809
+1289165,1911,Antrim,Gamble,James,Cupar Street,Woodvale,2,M,229,Son,Church of Ireland,Cannot read,,Single,,,,Belfast,,,178809
+1290215,1911,Antrim,Gamble,James,Glenwood Street,Woodvale,43,M,17,Head of Family,Church of Ireland,Read and write,Vandriver,Married,,,,Co Down,,,179007
+1290217,1911,Antrim,Gamble,Prudence,Glenwood Street,Woodvale,38,F,17,Wife,Church of Ireland,Read and write,,Married,12,3,2,Co Down,,,179007
+1290218,1911,Antrim,Gamble,Margaret,Glenwood Street,Woodvale,7,F,17,Daughter,Church of Ireland,Cannot read,Scholars,Single,,,,Belfast City,,,179007
+1290219,1911,Antrim,Gamble,Emma,Glenwood Street,Woodvale,6,F,17,Daughter,Church of Ireland,Cannot read,Scholar,Single,,,,Belfast City,,,179007
+1293842,1911,Antrim,Gamble,Louisa,Mountjoy Street,Woodvale,19,F,13,Sister in Law,Church of Ireland,Read and write,Apron Stitcher,Single,,,,Belfast City,,,179644
+1295317,1911,Antrim,Gamble,Jane,Sugarfield Street,Woodvale,23,F,41,Boarder,Church of Ireland,Read and write,Spinner Flax,Single,,,,Co Derry,,,179932
+1295726,1911,Antrim,Gamble,Sarah,Sugarfield Street,Woodvale,30,F,164,Head of Family,Methodist,Read and write,Yarn Linen Reeler,Widow,,,,Belfast,,,180005
+1295727,1911,Antrim,Gamble,Elizabeth,Sugarfield Street,Woodvale,11,F,164,Daughter,Methodist,Read and write,Scholar,Single,,,,Belfast,,,180005
+1295728,1911,Antrim,Gamble,Prescilla,Sugarfield Street,Woodvale,7,F,164,Daughter,Methodist,Read and write,Scholar,Single,,,,Belfast,,,180005
+1295729,1911,Antrim,Gamble,John,Sugarfield Street,Woodvale,4,M,164,Son,Methodist,Cannot read,Scholar,Single,,,,Belfast,,,180005
+1297501,1911,Antrim,Gamble,Thomas,Dunminning,Dunminning,36,M,25,Head of Family,Church of Ireland,Read and write,Labourer,Single,,,,Co Antrim,English,,123459
+1300928,1911,Antrim,Gamble,Maria,Grosvenor Road,Falls (Belfast),72,F,147,Cousin,Church of Ireland,Read and write,,Widow,,,,"Marahgall, Co Antrim",,,180990
+1301101,1911,Antrim,Gamble,Mary,Hertford St,Falls (Belfast),62,F,10.1,Head of Family,Presbyterian,Read write,Linen Weaver,Single,,,,Belfast,,,181026
+1319801,1911,Antrim,Gamble,Sarah,"Brumswick Street, Little",Windsor Ward,22,F,9,Boarder,Presbyterian,Read and write,Tailoress,Single,,,,County Antrim,English,,187176
+1320180,1911,Antrim,Gamble,Minnie,"Catherine Street, North",Windsor Ward,20,F,20,Lodger,Roman Catholic,Read write,Sticher,Single,,,,Belfast,,,187251
+1329516,1911,Antrim,Gamble,John,Railway Terrace,Templecorran,29,M,6,Head of Family,Presbyterian,Read and write,Railway Fireman,Married,7,5,4,County Antrim,,,189113
+1329517,1911,Antrim,Gamble,Maggie,Railway Terrace,Templecorran,30,F,6,Wife,Presbyterian,Read and write,,Married,7,5,4,County Antrim,,,189113
+1329518,1911,Antrim,Gamble,William,Railway Terrace,Templecorran,5,M,6,Son,Presbyterian,Cannot read,Scholar,,,,,County Antrim,,,189113
+1329519,1911,Antrim,Gamble,Hannah,Railway Terrace,Templecorran,3,F,6,Daughter,Presbyterian,Cannot read,,,,,,County Antrim,,,189113
+1329520,1911,Antrim,Gamble,Maggie,Railway Terrace,Templecorran,1,F,6,Daughter,Presbyterian,Cannot read,,,,,,County Antrim,,,189113
+1336491,1911,Antrim,Gamble,William G,Ballydownfine,Ballygomartin,23,M,11,Nephew,Presbyterian,Read and write,Ayer,Single,,,,Belfast,,,191740
+1338281,1911,Antrim,Gamble,William,"Molusk, Grange of",Ballysillan,23,M,25,Boarders,Presbyterian,Read and write,Joiner,Married,,,,Co Antrim,,,191980
+1338282,1911,Antrim,Gamble,Margaret,"Molusk, Grange of",Ballysillan,23,F,25,Boarders,Presbyterian,Read and write,Dressmaker,Married,0,,,Co Antrim,,,191980
+1345645,1911,Antrim,Gamble,David,Eden Town,Eden,33,M,60,Head of Family,Presbyterian,Read and write,Salt Miner,Married,10,4,4,Eden Antrim,,,193420
+1345646,1911,Antrim,Gamble,Lizzie,Eden Town,Eden,31,F,60,Wife,Presbyterian,Read and write,,,,,,County Antrim,,,193420
+1345647,1911,Antrim,Gamble,Samuel,Eden Town,Eden,9,M,60,Son,Presbyterian,Read and write,Scholars,,,,,,,,193420
+1345648,1911,Antrim,Gamble,Adam,Eden Town,Eden,6,M,60,Son,Presbyterian,Read and write,Scholars,,,,,,,,193420
+1345652,1911,Antrim,Gamble,Hugh,Eden Town,Eden,3,M,60,Son,Presbyterian,,Scholars,,,,,,,,193420
+1345653,1911,Antrim,Gamble,William J S,Eden Town,Eden,1,M,60,Son,Presbyterian,,,,,,,,,,193420
+1355285,1911,Down,Gamble,William,Ballysallagh,Skeagh,68,M,22,Head of Family,Presbyterian,Read and write,Weaver Cambric,Widower,,7,6,Co Down,,,208399
+1355286,1911,Down,Gamble,Kate,Ballysallagh,Skeagh,35,F,22,Daughter,Presbyterian,Read,Hemstitcher Handkerchief,Single,,,6,Co Down,,,208399
+1355287,1911,Down,Gamble,Mary,Ballysallagh,Skeagh,34,F,22,Daughter,Presbyterian,Read,Servant Domestic,Single,,,6,Co Down,,,208399
+1355686,1911,Down,Gamble,John,Kinallen,Skeagh,57,M,2,Head of Family,Reformed Presbyterian,Read and write,Bricklayer,Married,,,,Co Down,,,208496
+1355687,1911,Down,Gamble,Frances,Kinallen,Skeagh,45,F,2,Wife,Reformed Presbyterian,Read and write,,Married,19,2,1,Co Down,,,208496
+1355688,1911,Down,Gamble,Mary Jane,Kinallen,Skeagh,15,F,2,Daughter,Reformed Presbyterian,Read and write,Hemstitcher,Single,,,,Co Down,,,208496
+1355734,1911,Down,Gamble,Samuel John,Kinallen,Skeagh,47,M,13,Head of Family,Reformed Presbyterian,Read,Labourer,Married,23,,,County Down,,,208507
+1355736,1911,Down,Gamble,Agnes,Kinallen,Skeagh,61,F,13,Wife,Reformed Presbyterian,Read,,Married,23,2,2,County Down,,,208507
+1355737,1911,Down,Gamble,Catherine,Kinallen,Skeagh,22,F,13,Daughter,Reformed Presbyterian,Read and write,Hemsticher,Single,,,,County Down,,,208507
+1355738,1911,Down,Gamble,Martha,Kinallen,Skeagh,20,F,13,Daughter,Reformed Presbyterian,Read and write,Hemsticher,Single,,,,County Down,,,208507
+1355739,1911,Down,Gamble,Mary,Kinallen,Skeagh,53,F,13,Relative,Reformed Presbyterian,Read,,Single,,,,County Down,,,208507
+1355815,1911,Down,Gamble,Robert,Kinallen,Skeagh,38,M,29,Head of Family,Presbyterians,Read and write,General Labourer,Married,,3,3,County Down,English,,208521
+1355816,1911,Down,Gamble,Maggie,Kinallen,Skeagh,48,F,29,Wife,Presbyterians,Read,,Married,17,3,3,County Down,English,,208521
+1355817,1911,Down,Gamble,Hugh George,Kinallen,Skeagh,14,M,29,Son,Presbyterians,Read and write,Scholar,Single,,,,County Down,English,,208521
+1355818,1911,Down,Gamble,David John,Kinallen,Skeagh,12,M,29,Son,Presbyterians,Read and write,Scholar,Single,,,,County Down,English,,208521
+1355819,1911,Down,Gamble,Robert,Kinallen,Skeagh,8,M,29,Son,Presbyterians,Read and write,Scholar,Single,,,,County Down,English,,208521
+1355889,1911,Down,Gamble,Thomas,Kinallen,Skeagh,39,M,47,Head of Family,Presbyterian,Read and write,Coach Man,Married,18,8,7,Co Down,English,,208537
+1355890,1911,Down,Gamble,Jane,Kinallen,Skeagh,36,F,47,Wife,Presbyterian,Read and write,,Married,,,,,,,208537
+1355893,1911,Down,Gamble,Maggie,Kinallen,Skeagh,16,F,47,Daughter,Presbyterian,Read and write,,Single,,,,,,,208537
+1355894,1911,Down,Gamble,Georgina,Kinallen,Skeagh,18,F,47,Daughter,Presbyterian,Read and write,Seamester,,,,,,,,208537
+1355895,1911,Down,Gamble,Robert Henry,Kinallen,Skeagh,10,M,47,Son,Presbyterian,Read and write,Scholar,,,,,,,,208537
+1355896,1911,Down,Gamble,David Thomas,Kinallen,Skeagh,8,M,47,Son,Presbyterian,Read and write,Scholar,,,,,,,,208537
+1355897,1911,Down,Gamble,Sarah Jane,Kinallen,Skeagh,5,F,47,Daughter,Presbyterian,Presbyterian,,,,,,,,,208537
+1355898,1911,Down,Gamble,Mary Elizabeth,Kinallen,Skeagh,3,F,47,Daughter,Presbyterian,Presbyterian,,,,,,,,,208537
+1355899,1911,Down,Gamble,Agnes,Kinallen,Skeagh,1,F,47,Daughter,Presbyterian,Presbyterian,,,,,,,,,208537
+1355900,1911,Down,Gamble,Thomas,Kinallen,Skeagh,33,M,48,Head of Family,Presbyterian,Read and write,Stone Mason,Married,5,,,Down,,,208538
+1355901,1911,Down,Gamble,Elizabeth,Kinallen,Skeagh,35,F,48,Wife,Presbyterian,Read and write,,Married,5,,,Down,,,208538
+1355902,1911,Down,Gamble,David George,Kinallen,Skeagh,29,M,48,Relative,Presbyterian,Read and write,Labourer,Single,,,,Down,,,208538
+1355938,1911,Down,Gamble,Willilam John,Skeagh,Skeagh,39,M,3,Head of Family,Reformed Presbyterian,Read and write,Farmer,Married,,,,Co Down,English,,208547
+1355939,1911,Down,Gamble,Mary Ann,Skeagh,Skeagh,33,F,3,Wife,Reformed Presbyterian,Read and write,,Married,4,1,1,Co Down,,,208547
+1355940,1911,Down,Gamble,Willilam J C,Skeagh,Skeagh,1,M,3,Son,Reformed Presbyterian,Cannot read,,Single,,,,Co Down,,,208547
+1356084,1911,Down,Gamble,Samuel,Skeagh,Skeagh,29,M,37,Head of Family,Presbyterian Ch,Read write,Blacksmith,Married,,,,Co Down,English,,208577
+1356085,1911,Down,Gamble,Elizabeth Agnes,Skeagh,Skeagh,29,F,37,Wife,Presbyterian Ch,Read write,,Married,6,4,4,Co Down,English,,208577
+1356086,1911,Down,Gamble,David James,Skeagh,Skeagh,5,M,37,Son,Presbyterian Ch,Cannot read,,Single,,,,Co Down,,,208577
+1356087,1911,Down,Gamble,William T,Skeagh,Skeagh,4,M,37,Son,Presbyterian Ch,Cannot read,,Single,,,,Co Down,,,208577
+1356088,1911,Down,Gamble,Beterim,Skeagh,Skeagh,2,M,37,Son,Presbyterian Ch,Cannot read,,Single,,,,Co Down,,,208577
+1356089,1911,Down,Gamble,Mary Jane,Skeagh,Skeagh,0,F,37,Daughter,Presbyterian Ch,Cannot read,,Single,,,,Co Down,,,208577
+1356090,1911,Down,Gamble,Jane,Skeagh,Skeagh,60,F,38,Head of Family,Presbyterian Church,Read and write,,Widow,,,,Co Down,English,,208578
+1356092,1911,Down,Gamble,Agnes,Skeagh,Skeagh,25,F,38,Daughter,Presbyterian Church,Read and write,Seamstress,Single,,,,Co Down,English,,208578
+1361131,1911,Down,Gamble,Joseph,Taughlumny,Moira,56,M,2,Head of Family,Presbyterian,Read and write,Farmer,Married,,,,Down,,,251804
+1361132,1911,Down,Gamble,Elizabeth,Taughlumny,Moira,53,F,2,Wife,Presbyterian,Read and write,,Married,28,5,4,Down,,,251804
+1361133,1911,Down,Gamble,Ellen Elizabeth,Taughlumny,Moira,22,F,2,Daughter,Presbyterian,Read and write,Farmers Daughter,Single,,,,Down,,,251804
+1361134,1911,Down,Gamble,Amy Jane,Taughlumny,Moira,20,F,2,Daughter,Presbyterian,Read and write,Farmers Daughter,Single,,,,Down,,,251804
+1361135,1911,Down,Gamble,Alfred Joseph,Taughlumny,Moira,16,M,2,Son,Presbyterian,Read and write,Farmers Son,Single,,,,Down,,,251804
+1361136,1911,Down,Gamble,Sarah,Taughlumny,Moira,14,F,2,Daughter,Presbyterian,Read and write,Scholar,Single,,,,Down,,,251804
+1384276,1911,Antrim,Gamble,Robert,Charlotte Street,Ballymoney,48,M,25,Head of Family,Presbyterian,Read and write,Labourer General,Married,28,,,Co Antrim,,,125515
+1384287,1911,Antrim,Gamble,Jane,Charlotte Street,Ballymoney,47,F,25,Wife,Presbyterian,Read and write,,Married,28,1,1,Co Antrim,,,125515
+1384298,1911,Antrim,Gamble,William,Charlotte Street,Ballymoney,19,M,25,Son,Presbyterian,Read and write,,Single,,,,Co Antrim,,,125515
+1384666,1911,Antrim,Gamble,Wilson,Charlotte Street,Ballymoney,29,M,31,Head of Family,Presbyterian,Read and write,Hardwares Assistant,Married,1,1,1,Antrim,,,125521
+1384677,1911,Antrim,Gamble,Margraet,Charlotte Street,Ballymoney,32,F,31,Wife,Presbyterian,Read and write,,Married,1,1,1,Antrim,,,125521
+1384688,1911,Antrim,Gamble,James Ross,Charlotte Street,Ballymoney,0,M,31,Son,Presbyterian,,,Single,,,,Antrim,,,125521
+1386167,1911,Antrim,Gamble,Nancy,Charlotte Street,Ballymoney,69,F,65,Head of Family,Presbyterian,Read only,,Single,,,,Co Antrim,,,125551

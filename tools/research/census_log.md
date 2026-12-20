@@ -1,0 +1,64 @@
+# Census matching log
+
+Source CSVs, exported from the NAI census site by John McCarthy on 20 Dec 2026, are in `sources/census/` (the image-link column has been removed). They were matched against `data/tree.json` household by household on name, age (±3 years, ±7 for people over 50) and surname.
+
+## What the exports cover
+
+| File | Rows | Coverage |
+|---|---|---|
+| Kenningtons, Kickhams, Lyndon, Gubbins | all | complete for 1901 and 1911 |
+| Carr, Gamble | 1,000 (limit) | 1911 only; stops in Dublin, Down, Antrim, Donegal and Kerry. **No Kilkenny, Laois or Waterford, so they are no use yet.** |
+| Ahern | 1,000 (limit) | 1911 only; Cork, Kerry, Dublin. **Youghal is not reached.** |
+| McCarthy (Limerick) | 1,000 (limit) | 1911 only, 97 DEDs; Kilfinnane and Ardpatrick are included |
+| Fitzgerald (Limerick) | 30 | one page of Limerick city; **no use** |
+
+Re-export needed: Carr (Kilkenny + Laois), Gamble (Kilkenny + Waterford), Ahern (Cork, DED Youghal), Fitzgerald (Limerick, DEDs Kilfinnane / Ardpatrick / Particles / Kilflyn), and 1901 for all of these. The site caps an export at 1,000 rows, so filter by county or DED.
+
+## Findings
+
+### Kenningtons (Fiddown, Kilkenny)
+- **1901, Ballyglassoon:** Moses Kennington, 72, widower, farmer, with son **James, 27**. This is James "The Ripper" (direct, b. 1873), so it fills his 1901 gap. It also shows Moses was a widower by 1901 (Jane Gamble d. 1884). *Confident.*
+- **1911, Ballyglassoon:** **James, 37, Maggie, 33 (married 5 years, 2 children born, 1 living), and Moses, 4.** This is the direct-line couple; the tree had only "Fiddown". They married about 1906. *Confident.*
+- **1901, Corloughan:** Ralph, 62, and Margaret, 60 (direct), with Lizzie 27, James 25, Maggie 22, Ellie 22, Ralph 20, and grandson "Ralphie", 1. The tree already has this household. New points:
+  - **Lizzie was 27 in 1901 and 37 at Dowling in 1911, so she was born about 1874, not 1880 as in the tree.**
+  - "Ralphie", 1, is almost certainly Ralph (b. 1900), son of John Kennington and Anne Hannah Power, staying with his grandparents. He is back with his parents in 1911.
+- **1901, Ballygown:** John, 28, Hannah, 32, Margaret, 2, and Hannah, 0. Fills John and Anne Hannah Power's 1901 gap. *Confident.*
+- **1911, Ballygowan:** Hannah, 42, head (married 13 years, 9 born, 7 living), with Margaret 11, Ralph 10, Michael 9, Hannah 8, Roseanna 7, Robert 6 and Richard 5. John was away on census night. Fills 1911 for the whole family. *Confident.*
+- **1911, Corloughan:** James, 40, and Hannah, 26 (married 7 years, 4 born, 4 living), with **Ralph 6, Maggie 4, John 2 and Ellie 1**. This is James (son of Ralph) and Hannah Power. **Ralph (b. about 1905), Maggie (b. about 1907) and Ellie (b. about 1910) are not in the tree.** James's age of 40 doesn't fit his 1901 age of 25 (b. 1875); the census is the error here.
+- **1911, Dowling:** Ellen Kennington, 31, sister-in-law, in Richard Daniel's household. This is Ellie (b. 1877), eight years before her own Daniel marriage. Fills her 1911 gap.
+- **Unplaced Kennington households at Ballyglassoon**, the same townland as Moses:
+  - 1901: Ralph, 57, with sister Catherine, 52.
+  - 1901: Richard, 50, with son Ralph, 29.
+  - 1911: Ralph, "72" (the 57-year-old of 1901; 1911 ages were often inflated for the pension).
+  - 1911: Ralph, 40 (Richard's son).
+  - Neither the older Ralph (b. about 1844) nor Richard (b. about 1851) is in the tree. They are probably cousins of Moses (b. 1832) and Ralph (b. 1837), possibly via another son of Moses Kennington and Rose Deacon. Unproven.
+- Not found in Kilkenny in 1911: Ralph (b. 1878, son of Ralph). He may have emigrated.
+
+### Kickhams (Castlejohn, Newtown, Tipperary)
+- **1901:** John, 63, slate maker; Mary, 58, b. Kilkenny; Michael, 26; Mary, 19. Already in the tree.
+- **1911:** **Mary Kickham, 72, head, b. Kilkenny, alone at Castlejohn.** This is Mary Walsh Kickham (direct), widowed in 1907, which fills her 1911 gap. *Confident.*
+- **Next door, both years:** Catherine Kickham (56 in 1901, 69 in 1911), also b. Kilkenny, a widow, with son John (19, then 30). She is probably the widow of a brother of John Kickham. Kickham servants Thomas (36) and Martin (34) are at Castlejohn in 1911. Not in the tree.
+- **Patrick Joseph Kickham (direct, b. 1878) is not found in 1901.** He is not at Castlejohn, and the other Patrick Kickhams have the wrong ages. He was probably working away under a variant spelling.
+- **1911, Market Quay, Youghal:** Patrick, 32, son-in-law, book keeper, and Bridget, 28, daughter, married 0 years. Already in the tree. The head (an Ahern) is not in the Ahern export.
+
+### McCarthys (Limerick)
+- **1911, Main Street, Kilfinnane (house 29):** **Kate McCarthy, 73, widow, shopkeeper, b. Co. Limerick, head.** This is a strong candidate for Kate Dillon (direct, bap. 1836). She was "Mother" in the Kilfinnane household in 1901, and her son Thomas was a farmer and shopkeeper. *Probable*: the export lists only McCarthys, so anyone else in her house is not shown. The form image would settle it.
+- Also on Main Street, Kilfinnane: Mary Anne McCarthy, 50, widow, shopkeeper, with sons Henry 28, Thomas 19, Daniel 14 and Patrick 10. She is possibly the widow of a son of Kate's (Patrick Joseph McCarthy has no dates in the tree). Speculative.
+- **1911, Mortlestown:** Thomas and Nora's household is already in the tree. "Kate McCarthy, 64, mother-in-law, b. Cork" is Kate Byrane (Nora's mother), wrongly given the head's surname.
+- **Rejected:** Ballynatona, Kilbeheny (Catherine, 73, with children born in Co. Cork). The ages fit, but the children don't match Kate Dillon's.
+
+### Lyndons (Gortrush, Fiddown)
+- **1901:** John Lyndon, 44, alone (already in tree). Next door: William Lyndon, 80, with Edmond 45, Ellen 42 and Stasia 40.
+- **1911:** John, 54, and his sister Ann, 56 (already in tree). Next door: Edmond 60, Ellen 57 and Stasia 54. Also Sarah A. Lyndon, 67, "cousin", and John Lyndon, 67, lodger, both in Piltown.
+- William (b. about 1821) and his children are not in the tree. They are probably a brother's family of John Lyndon (b. about 1814, father of Margaret).
+- Ann Lyndon (b. 1855) is not found in 1901.
+
+### Gubbins
+- No confident match. None of the old generation (Robert, Fannie, Catherine, Edward, James Madden) appears in Limerick, Cork or Tipperary at the right ages. Joseph (b. 1863) may be the Joseph at Davis Street, Tipperary (35, boarder, 1901) and Nelson Street (46, 1911), but that is weak. The family was well off and may have been in Dublin or England.
+
+## Proposed tree changes (not yet made; site and Ancestry must match)
+1. Add 1901 and 1911 census residences for the confident matches above.
+2. James "The Ripper" Kennington and Maggie: 1911 residence Ballyglassoon; marriage about 1906.
+3. Elizabeth (Lizzie) Kennington: birth to about 1874 (from two censuses).
+4. Add children of James Kennington and Hannah Power: Ralph (about 1905), Margaret (about 1907), Ellen (about 1910).
+5. Kate Dillon: 1911 Main Street, Kilfinnane, as *probable*, pending the form image.

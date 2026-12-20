@@ -1,0 +1,101 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+378073,1911,Dublin,Kickham,Mary,St. Catherine's Avenue,Merchant's Quay,62,F,5,Head of Family,Roman Catholic,Can read and write,,Widow,,9,5,Co Kildare Ireland,,,67360
+378283,1911,Dublin,Kickham,Roderick,St. Catherine's Avenue,Merchant's Quay,32,M,5,Son,Roman Catholic,Can read and write,Clerk,Single,,,,Co Dublin Rathmenes,,,67360
+378340,1911,Dublin,Kickham,Anastatia,St. Catherine's Avenue,Merchant's Quay,30,F,5,Daughter,Roman Catholic,Can read and write,Typist,Single,,,,Co Dublin Rathmenes,,,67360
+378370,1911,Dublin,Kickham,Elizabeth,St. Catherine's Avenue,Merchant's Quay,26,F,5,Daughter,Roman Catholic,Can read and write,,Single,,,,Co Dublin Rathmenes,,,67360
+2088535,1911,Cork,Kickham,Patrick,Market Quay,Youghal Urban,32,M,4,Son in Law,Roman Catholic,Read and write,Book Keeper,Married,,,,Co Tipperary,Irish and English,,446808
+2088536,1911,Cork,Kickham,Bridget,Market Quay,Youghal Urban,28,F,4,Daughter,Roman Catholic,Read and write,,Married,0,,,Co Cork,Irish and English,,446808
+2206535,1911,Cork,Kickham,Mary,Grattan Street,Cork No. 7,32,F,14.6,Mother,Roman Catholic,Read and write,,Widow,,,4,Cork City,,,394672
+2206536,1911,Cork,Kickham,John,Grattan Street,Cork No. 7,13,M,14.6,Son,Roman Catholic,Read and write,,Single,,,,Cork City,,,394672
+2206537,1911,Cork,Kickham,Mary,Grattan Street,Cork No. 7,8,F,14.6,Daughter,Roman Catholic,Read and write,,,,,,Cork City,,,394672
+2206538,1911,Cork,Kickham,Charlie,Grattan Street,Cork No. 7,6,M,14.6,Son,Roman Catholic,Scholar,,,,,,Cork City,,,394672
+2206539,1911,Cork,Kickham,Christina,Grattan Street,Cork No. 7,4,F,14.6,Daughter,Roman Catholic,Scholar,,,,,,Cork City,,,394672
+2212396,1911,Cork,Kickham,Joseph,Cove Street,Cork No. 5 Urban (part of),35,M,7.5,Head of Family,Roman Catholic,Read and write,Waiter Hotel,Married,12,,,Cork City,English,,397781
+2212397,1911,Cork,Kickham,Margaret,Cove Street,Cork No. 5 Urban (part of),34,F,7.5,Wife,Roman Catholic,Read and write,,Married,12,6,5,Cork City,English,,397781
+2212398,1911,Cork,Kickham,Edward,Cove Street,Cork No. 5 Urban (part of),11,M,7.5,Son,Roman Catholic,Read and write,Scholar,,,,,Cork City,English,,397781
+2212399,1911,Cork,Kickham,John,Cove Street,Cork No. 5 Urban (part of),10,M,7.5,Son,Roman Catholic,Read and write,Scholar,,,,,Cork City,English,,397781
+2212400,1911,Cork,Kickham,Thomas,Cove Street,Cork No. 5 Urban (part of),8,M,7.5,Son,Roman Catholic,Read and write,Scholar,,,,,Cork City,English,,397781
+2212401,1911,Cork,Kickham,Margaret,Cove Street,Cork No. 5 Urban (part of),6,F,7.5,Daughter,Roman Catholic,,,,,,,Cork City,English,,397781
+2212402,1911,Cork,Kickham,Hannah,Cove Street,Cork No. 5 Urban (part of),0,F,7.5,Daughter,Roman Catholic,,,,,,,Cork City,English,,397781
+2394130,1911,Waterford,Kickham,Patrick,Kilnagrange,Kilmacthomas,71,M,23,Head of Family,Roman Catholic,Read and write,Carpenter,Married,,,,Co Waterford,Irish and English,,665971
+2394131,1911,Waterford,Kickham,Jane,Kilnagrange,Kilmacthomas,72,F,23,Wife,Roman Catholic,Cannot read,,Married,45,1,1,Co Waterford,Irish and English,,665971
+2394132,1911,Waterford,Kickham,Mary,Kilnagrange,Kilmacthomas,31,F,23,Daughter,Roman Catholic,Read and write,,Single,,,,Co Waterford,,,665971
+3391019,1911,Kilkenny,Kickham,John,Knockroe,Killamery,60,M,4,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Kilkenny,Irish and English,,563361
+3391021,1911,Kilkenny,Kickham,Mary Anne,Knockroe,Killamery,37,F,4,Wife,Roman Catholic,Read and write,,Married,7,4,2,Kilkenny,,,563361
+3391023,1911,Kilkenny,Kickham,Bridie,Knockroe,Killamery,4,F,4,Daughter,Roman Catholic,Cannot read or write,,Single,,,,Kilkenny,,,563361
+3391025,1911,Kilkenny,Kickham,James,Knockroe,Killamery,2,M,4,Son,Roman Catholic,Cannot read or write,,Single,,,,Kilkenny,,,563361
+3987559,1911,Tipperary,Kickham,Edmond,Tarsna,Crohane,75,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Widower,,,,Kilkenny,,,838149
+3987560,1911,Tipperary,Kickham,Laurence,Tarsna,Crohane,32,M,1,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Tipperary,,,838149
+3988919,1911,Tipperary,Kickham,Nicholas,Ballydavid,Kilvemnon,47,M,11,Head of Family,Roman Catholic,Read and write,Farmer and Shop Keeper,Married,,,,Co Tipperary,,,838432
+3989063,1911,Tipperary,Kickham,Philip,Kilvemnon,Kilvemnon,58,M,9,Head of Family,Roman Catholic,Read and write,Farmer and Relieving Officer,Married,,,,Co Tipperary,,,838466
+3989064,1911,Tipperary,Kickham,Catherine,Kilvemnon,Kilvemnon,68,F,9,Sister,Roman Catholic,Read and write,,Single,,,,Co Tipperary,,,838466
+3989297,1911,Tipperary,Kickham,Richard,Poulacapple West,Kilvemnon,55,M,14,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Tipperary,,,838517
+3989298,1911,Tipperary,Kickham,Ellen,Poulacapple West,Kilvemnon,55,F,14,Wife,Roman Catholic,Read and write,,Married,30,9,6,Co Tipperary,,,838517
+3989299,1911,Tipperary,Kickham,Margaret,Poulacapple West,Kilvemnon,27,F,14,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Tipperary,,,838517
+3989332,1911,Tipperary,Kickham,Charles,Poulacapple West,Kilvemnon,28,M,21,Servant,Roman Catholic,Read write,Farm Servant,Single,,,,Co Tipperary,,,838524
+3990335,1911,Tipperary,Kickham,Ellen,Chapel Street,Mullinahone,41,F,7,Sister,Roman Catholic,Read and write,Shop Assistant,Single,,,,Co Tipperary,,,838744
+3990448,1911,Tipperary,Kickham,Alice K,Chapel Street,Mullinahone,37,F,36,Head of Family,Roman Catholic,Read and write,Farmer and Shop Keeper,Married,19,8,7,Tipperary,,,838768
+3990450,1911,Tipperary,Kickham,Kathleen,Chapel Street,Mullinahone,18,F,36,Daughter,Roman Catholic,Read and write,Shop Assistant,Single,,,,Tipperary,Irish and English,,838768
+3990451,1911,Tipperary,Kickham,John Francis,Chapel Street,Mullinahone,17,M,36,Son,Roman Catholic,Read and write,Farm Assistant,Single,,,,Tipperary,Irish and English,,838768
+3990452,1911,Tipperary,Kickham,Jennie,Chapel Street,Mullinahone,15,F,36,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Tipperary,Irish and English,,838768
+3990453,1911,Tipperary,Kickham,Madeleine,Chapel Street,Mullinahone,12,F,36,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Tipperary,,,838768
+3990454,1911,Tipperary,Kickham,Eileen,Chapel Street,Mullinahone,6,F,36,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Tipperary,,,838768
+3990455,1911,Tipperary,Kickham,Elsie,Chapel Street,Mullinahone,4,F,36,Daughter,Roman Catholic,Cannot read,Scholar,Single,,,,Tipperary,,,838768
+3990456,1911,Tipperary,Kickham,Gett,Chapel Street,Mullinahone,2,F,36,Daughter,Roman Catholic,Cannot read,,Single,,,,Tipperary,,,838768
+3997064,1911,Tipperary,Kickham,Richard,Ballinvir,Garrangibbon,79,M,7,Head of Family,R Catholic,Cannot read,Agricultural Labourer,Widower,,,,Co Tipperary,,,840189
+3997463,1911,Tipperary,Kickham,Lawrence,Ballynamona,Kilmurry,62,M,17,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Co Tipperary,,,840278
+3998351,1911,Tipperary,Kickham,Thomas,Castlejohn,Newtown,36,M,3,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Tipperary,,,840473
+3998352,1911,Tipperary,Kickham,Martin,Castlejohn,Newtown,34,M,3,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Tipperary,,,840473
+3998353,1911,Tipperary,Kickham,Mary,Castlejohn,Newtown,72,F,4,Head of Family,Roman Catholic,Cannot read or write,Old Age Pensioner,Widow,,,,Co Kilkenny,,,840474
+3998423,1911,Tipperary,Kickham,Catherine,Castlejohn,Newtown,69,F,20,Head of Family,Roman Catholic,Cannot read,,Widow,,,,Co Kilkenny,,,840490
+3998424,1911,Tipperary,Kickham,John,Castlejohn,Newtown,30,M,20,Son,Roman Catholic,Read and write,Slate Miner,Single,,,,Co Tipperary,,,840490
+4075153,1911,Tipperary,Kickham,Philip,Barrack Street,Ballingarry,,,2,Head of Family,,,,,,,,,,,837783
+4075154,1911,Tipperary,Kickham,Alice,Barrack Street,Ballingarry,52,F,2,Wife,Roman Catholic,Read and write,Grocer and Draper,Married,26,,,Co Tipperary,,,837783
+5259345,1901,Dublin,Kickham,Kathleen,S.C. Road Portobello,Wood Quay,25,F,77,Daughter,R C,Read and write,Teacher of Music,Not Married,,,,Co Dublin,,,1347483
+5259346,1901,Dublin,Kickham,Anastatia,S.C. Road Portobello,Wood Quay,20,F,77,Daughter,R C,Read and write,School Teacher,Not Married,,,,Co Dublin,,,1347483
+5259347,1901,Dublin,Kickham,Mary,S.C. Road Portobello,Wood Quay,52,F,77,Head of Family,Roman Catholic,Read and write,None,Widow,,,,Co Kildare,,,1347483
+5259348,1901,Dublin,Kickham,Moderick,S.C. Road Portobello,Wood Quay,22,M,77,Son,R C,Read and write,Brewers Clerk,Not Married,,,,Co Dublin,,,1347483
+5259349,1901,Dublin,Kickham,Cherli Joseph,S.C. Road Portobello,Wood Quay,24,M,77,Son,R C,Read and write,Builders Clerk,Not Married,,,,Co Dublin,,,1347483
+5804308,1901,Cork,Kickham,Mary,Harpurs Lane,No. 2 Urban,24,F,19.3,Head of Family,Roman Catholic,Read only,Housekeeper,Married,,,,City of Cork,,,1107962
+5804309,1901,Cork,Kickham,John,Harpurs Lane,No. 2 Urban,2,M,19.3,Son,Roman Catholic,Cannot read,,Not Married,,,,City of Cork,,,1107962
+5823666,1901,Cork,Kickham,Joseph,High Street,Cork Urban No. 5,28,M,67,Head of Family,Roman Catholic,Read and write,Cooper,Married,,,,Cork City,,,1115109
+5823667,1901,Cork,Kickham,Margaret,High Street,Cork Urban No. 5,27,F,67,Wife,Roman Catholic,Read and write,,Married,,,,Cork City,,,1115109
+5823668,1901,Cork,Kickham,Edward,High Street,Cork Urban No. 5,1,M,67,Son,Roman Catholic,Cannot read,,Not Married,,,,Cork City,,,1115109
+5823669,1901,Cork,Kickham,John,High Street,Cork Urban No. 5,,M,67,Son,Roman Catholic,Cannot read,,Not Married,,,,Cork City,,,1115109
+6858240,1901,Kilkenny,Kickham,John,Knockroe,Killamery,50,M,4,Head of Family,Roman Catholic,Read only,Farmer,Married,,,,Kilkenny Co,Irish and English,,1445893
+6858241,1901,Kilkenny,Kickham,Anastasia,Knockroe,Killamery,60,F,4,Wife,Roman Catholic,Read and write,,Married,,,,Tipperary Co,Irish and English,,1445893
+6858242,1901,Kilkenny,Kickham,Kate,Knockroe,Killamery,25,F,4,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Not Married,,,,Kilkenny Co,,,1445893
+7171277,1901,Waterford,Kickham,Patrick,Kilnagrange,Kilmacthomas,58,M,10,Head of Family,Roman Catholic,Cannot read,Carpenter,Married,,,,Co Waterford,Irish and English,,1756227
+7171278,1901,Waterford,Kickham,Jane,Kilnagrange,Kilmacthomas,60,F,10,Wife,Roman Catholic,Cannot read,,Married,,,,Co Waterford,Irish and English,,1756227
+7171279,1901,Waterford,Kickham,Mary,Kilnagrange,Kilmacthomas,23,F,10,Daughter,Roman Catholic,Read and write,General Servant,Not Married,,,,Co Waterford,Irish and English,,1756227
+8136027,1901,Tipperary,Kickham,Philip,Barrack Street,Ballingarry,48,M,18,Head of Family,Roman Catholic,Read and write,Relieving Officer and Farmer,Married,,,,Co Tipperary,,,1692297
+8136028,1901,Tipperary,Kickham,Alice,Barrack Street,Ballingarry,39,F,18,Wife,Roman Catholic,Read and write,Grocer and Draper,Married,,,,Co Tipperary,,,1692297
+8137701,1901,Tipperary,Kickham,Edward,Tarsna,Crohane,62,M,1,Head of Family,Roman Catholick Church,Read and write,Farmer,Married,,,,Co Tippeary,,,1692735
+8137702,1901,Tipperary,Kickham,Margret,Tarsna,Crohane,57,F,1,Wife,R Catholick,Read and write,Farmer,Married,,,,C Tippeary,,,1692735
+8137703,1901,Tipperary,Kickham,Laurence,Tarsna,Crohane,22,M,1,Son,R Catholick,Read and write,Farmer Son,Not Married,,,,Co Tippeary,,,1692735
+8137704,1901,Tipperary,Kickham,Patrick,Tarsna,Crohane,18,M,1,Son,R Catholick,Read and write,Farmer Son,Not Married,,,,Co Tippeary,,,1692735
+8138865,1901,Tipperary,Kickham,Bessy,Ballycullin,Anner,19,F,19,Servant,R Catholic,Can read only,General Servant,Not Married,,,,Co Tipperary,,,1692969
+8139254,1901,Tipperary,Kickham,Edward,Kilvemnon,Kilvemnon,93,M,7,Head of Family,Roman Catholic,Read and write,Retired Farmer,Widower,,,,Co Tipperary,Irish and English,,1693060
+8139255,1901,Tipperary,Kickham,Catherine,Kilvemnon,Kilvemnon,56,F,7,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Not Married,,,,Co Tipperary,,,1693060
+8494649,1901,Tipperary,Kickham,John,Chapel Street,Mullinahone,75,M,2,Head of Family,Roman Catholic,Read and write,Hardware Dealer,Married,,,,Co Tipperary,,,1693358
+8494650,1901,Tipperary,Kickham,Catherine,Chapel Street,Mullinahone,63,F,2,Wife,Roman Catholic,Read and write,Housekeeper,Married,,,,Co Tipperary,,,1693358
+8494651,1901,Tipperary,Kickham,Katlee,Chapel Street,Mullinahone,22,F,2,Assistant,Roman Catholic,Read and write,Shop Assistant,Not Married,,,,Co Tipperary,,,1693358
+8494652,1901,Tipperary,Kickham,Josie,Chapel Street,Mullinahone,21,F,2,Assistant,Roman Catholic,Read and write,Shop Assistant,Not Married,,,,Co Tipperary,,,1693358
+8494656,1901,Tipperary,Kickham,Jannie,Chapel Street,Mullinahone,5,F,2,Grand Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Tipperary,,,1693358
+8494689,1901,Tipperary,Kickham,Ellen,Chapel Street,Mullinahone,27,F,9,Sister in Law,Roman Catholic,Can read and write,No Occupation,Not Married,,,,Co Tipperary,,,1693365
+8494827,1901,Tipperary,Kickham,Nicholas,Chapel Street,Mullinahone,35,M,37,Head of Family,Roman Catholic,Read and write,Merchant,Married,,,,Co Tipperary,,,1693393
+8494829,1901,Tipperary,Kickham,Alice K,Chapel Street,Mullinahone,27,F,37,Wife,Roman Catholic,Read and write,,Married,,,,Co Tipperary,,,1693393
+8494830,1901,Tipperary,Kickham,Kathleen,Chapel Street,Mullinahone,8,F,37,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Tipperary,,,1693393
+8494831,1901,Tipperary,Kickham,John,Chapel Street,Mullinahone,7,M,37,Son,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Tipperary,,,1693393
+8494832,1901,Tipperary,Kickham,Mary Madeline,Chapel Street,Mullinahone,2,F,37,Daughter,Roman Catholic,,,Not Married,,,,Co Tipperary,,,1693393
+8499001,1901,Tipperary,Kickham,Thomas,Heathview,Garrangibbon,26,M,8,Servant,Roman Catholic,Not read or write,,Not Married,,,,Co Tipperary,English,,1694338
+8499540,1901,Tipperary,Kickham,Edmond,Hardbog,Garrangibbon,66,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Tipperary,Irish and English,,1694452
+8499541,1901,Tipperary,Kickham,Catherine,Hardbog,Garrangibbon,70,F,1,Wife,Roman Catholic,Read and write,,Married,,,,Co Tipperary,Irish and English,,1694452
+8499542,1901,Tipperary,Kickham,Johanna,Hardbog,Garrangibbon,30,F,1,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Not Married,,,,Co Tipperary,,,1694452
+8499543,1901,Tipperary,Kickham,Mary,Hardbog,Garrangibbon,28,F,1,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Not Married,,,,Co Tipperary,,,1694452
+8500858,1901,Tipperary,Kickham,John,Castlejohn,Newtown,63,M,9,Head of Family,R Catholic,Read and write,Slate Maker,Married,,,,Co Tipperary,Irish and English,,1694744
+8500859,1901,Tipperary,Kickham,Mary,Castlejohn,Newtown,58,F,9,Wife,R Catholic,Read and write,,Married,,,,Co Kilkenny,Irish and English,,1694744
+8500860,1901,Tipperary,Kickham,Michael,Castlejohn,Newtown,26,M,9,Son,R Catholic,Read and write,Slate Maker,Not Married,,,,Co Tipperary,English,,1694744
+8500861,1901,Tipperary,Kickham,Mary,Castlejohn,Newtown,19,F,9,Daughter,R Catholic,Read and write,House Keeper,Not Married,,,,Co Tipperary,English,,1694744
+8500867,1901,Tipperary,Kickham,Catherine,Castlejohn,Newtown,56,F,11,Head of Family,Roman Catholic,Read and write,House Keeper,Widow,,,,Co Kilkenny,,,1694746
+8500868,1901,Tipperary,Kickham,John,Castlejohn,Newtown,19,M,11,Son,Roman Catholic,Read and write,Slate Maker,Not Married,,,,Co Tipperary,,,1694746

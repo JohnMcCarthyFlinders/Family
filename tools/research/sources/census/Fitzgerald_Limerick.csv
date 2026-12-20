@@ -1,0 +1,31 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+2323613,1911,Limerick,Fitzgerald,James,Emmet Place,Limerick No. 4 Urban,30,M,1,Head of Family,Roman Catholic,Read and write,Upholsterer,Married,,,,Limerick City,,,630751
+2323614,1911,Limerick,Fitzgerald,Ellan,Emmet Place,Limerick No. 4 Urban,27,F,1,Wife,Roman Catholic,Read and write,,Married,2,,,Scotland,,,630751
+2323633,1911,Limerick,Fitzgerald,Maryanne,Emmet Place,Limerick No. 4 Urban,50,F,7,Wife,Roman Catholic,Read and write,,Married,30,3,1,City Limerick,,,630757
+2323634,1911,Limerick,Fitzgerald,Elizabeth,Emmet Place,Limerick No. 4 Urban,22,F,7,Daughter,Roman Catholic,Read and write,Seamstress,Single,,,,City Limerick,,,630757
+2324144,1911,Limerick,Fitzgerald,Annie,Short Avenue,Limerick No. 4 Urban,22,F,3,Servant,Roman Catholic,Read and write,Nurse,Single,,,,Co Clare,,,631518
+2324256,1911,Limerick,Fitzgerald,Michael,Stoke's Lane,Limerick No. 4 Urban,38,M,14,Head of Family,Roman Catholic,Read write,Seam Presser,Married,,6,4,City Limerick,,,631540
+2324257,1911,Limerick,Fitzgerald,Catherine,Stoke's Lane,Limerick No. 4 Urban,36,F,14,Wife,Roman Catholic,Read write,Domestic,Married,15,6,4,City Limerick,,,631540
+2324259,1911,Limerick,Fitzgerald,John,Stoke's Lane,Limerick No. 4 Urban,14,M,14,Son,Roman Catholic,Read write,School,Single,,,,City Limerick,Irish and English,,631540
+2324260,1911,Limerick,Fitzgerald,Patrick,Stoke's Lane,Limerick No. 4 Urban,13,M,14,Son,Roman Catholic,Read write,School,Single,,,,City Limerick,,,631540
+2324261,1911,Limerick,Fitzgerald,Michael,Stoke's Lane,Limerick No. 4 Urban,10,M,14,Son,Roman Catholic,Read only,Scholar,Single,,,,City Limerick,,Broken Back,631540
+2324262,1911,Limerick,Fitzgerald,Mary,Stoke's Lane,Limerick No. 4 Urban,7,F,14,Daughter,Roman Catholic,Read only,School,Single,,,,City Limerick,,,631540
+2324655,1911,Limerick,Fitzgerald,Cornelius,Wellesley Place,Limerick No. 4 Urban,39,M,11,Head of Family,Roman Catholic,Read and write,Shop Assistant - Grocery Trade,Married,6,,,City Limerick,,,631625
+2324656,1911,Limerick,Fitzgerald,Elizabeth,Wellesley Place,Limerick No. 4 Urban,36,F,11,Wife,Roman Catholic,Read and write,,Married,6,,,City Limerick,,,631625
+2325062,1911,Limerick,Fitzgerald,Hannah,Windmill Street,Limerick No. 4 Urban,35,F,32.2,Head of Family,Roman Catholic,Read and write,Cook Domestic,Widow,9,2,2,Carrick on Suir,English,,631711
+2325063,1911,Limerick,Fitzgerald,Maude Evilyn,Windmill Street,Limerick No. 4 Urban,13,F,32.2,Daughter,Roman Catholic,Read and write,Scholar,,,,,Dublin City,Irish and English,,631711
+2325064,1911,Limerick,Fitzgerald,Gerrard,Windmill Street,Limerick No. 4 Urban,9,M,32.2,Son,Roman Catholic,Read and write,Scholar,,,,,Limerick City,Irish and English,,631711
+2325466,1911,Limerick,Fitzgerald,Terence,Ballydoole,Ballynacarriga,38,M,5,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Co Limerick,,,640652
+2325467,1911,Limerick,Fitzgerald,Catherine,Ballydoole,Ballynacarriga,32,F,5,Sister,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,640652
+2325468,1911,Limerick,Fitzgerald,Anne,Ballydoole,Ballynacarriga,26,F,5,Sister,Roman Catholic,Read and write,,Single,,,,Co Limerick,,,640652
+2325508,1911,Limerick,Fitzgerald,John,Ballynacarriga,Ballynacarriga,37,M,4,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Limerick,Irish and English,,640662
+2325509,1911,Limerick,Fitzgerald,Margaret,Ballynacarriga,Ballynacarriga,34,F,4,Sister,Roman Catholic,Read and write,,Single,,,,Limerick,English,,640662
+2325589,1911,Limerick,Fitzgerald,Patrick,Ballynacarriga,Ballynacarriga,15,M,21,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Limerick,,,640678
+2325627,1911,Limerick,Fitzgerald,Michael,Mellon,Ballynacarriga,42,M,7,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,,,Co Limerick,,,640689
+2325628,1911,Limerick,Fitzgerald,Mary,Mellon,Ballynacarriga,38,F,7,Wife,Roman Catholic,Read and write,,Married,17,10,10,Co Limerick,,,640689
+2325629,1911,Limerick,Fitzgerald,Mary,Mellon,Ballynacarriga,12,F,7,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,640689
+2325630,1911,Limerick,Fitzgerald,John,Mellon,Ballynacarriga,11,M,7,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,640689
+2325631,1911,Limerick,Fitzgerald,Michael,Mellon,Ballynacarriga,9,M,7,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,640689
+2325632,1911,Limerick,Fitzgerald,James,Mellon,Ballynacarriga,8,M,7,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,640689
+2325633,1911,Limerick,Fitzgerald,Thomas,Mellon,Ballynacarriga,6,M,7,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,640689
+2325634,1911,Limerick,Fitzgerald,Ellen,Mellon,Ballynacarriga,5,F,7,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Limerick,,,640689

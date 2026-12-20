@@ -1,0 +1,1001 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+1959,1911,Dublin,Carr,Ann,New Street,Skerries,52,F,2,Wife,Roman Catholic,Cannot read,,Married,31,10,8,County Dublin,,,1773
+1960,1911,Dublin,Carr,John,New Street,Skerries,26,M,2,Son,Roman Catholic,Read and write,Labourer (General),Single,,,,County Dublin,,,1773
+1961,1911,Dublin,Carr,James,New Street,Skerries,22,M,2,Son,Roman Catholic,Read and write,Labourer (General),Single,,,,County Dublin,,,1773
+1962,1911,Dublin,Carr,Laurence,New Street,Skerries,21,M,2,Son,Roman Catholic,Read and write,Labourer (General),Single,,,,County Dublin,,,1773
+1963,1911,Dublin,Carr,Ann,New Street,Skerries,12,F,2,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,County Dublin,,,1773
+1964,1911,Dublin,Carr,Patrick,New Street,Skerries,30,M,2,Son,Roman Catholic,Read and write,Labourer (General),Married,4,,3,County Dublin,,,1773
+1965,1911,Dublin,Carr,Rosanna,New Street,Skerries,28,F,2,Daughter in Law,Roman Catholic,Read and write,Charwoman,Married,4,3,3,County Dublin,,,1773
+1967,1911,Dublin,Carr,Ann,New Street,Skerries,3,F,2,Grand Daughter,Roman Catholic,Cannot read,,Single,,,,County Dublin,,,1773
+1969,1911,Dublin,Carr,Richard,New Street,Skerries,2,M,2,Grand Son,Roman Catholic,Cannot read,,Single,,,,County Dublin,,,1773
+1970,1911,Dublin,Carr,John,New Street,Skerries,0,M,2,Grand Son,Roman Catholic,Cannot read,,Single,,,,County Dublin,,,1773
+2473,1911,Dublin,Carr,Edward,"Loughtown, Lower",Newcastle,19,M,6,Servant,Roman Catholic,Read and write,Domestic General Servant,,,,,Dublin City,,,5755
+3780,1911,Dublin,Carr,Mary,Blanchardstown Town,Blanchardstown,13,F,26,Niece,Roman Catholic,Read write,Scholar,Single,,,,Co Dublin,,,4992
+6568,1911,Dublin,Carr,Lillie,Connaught Place,Pembroke West,53,F,2,Boarder,Church of England,Read and write,Independent Means,Widow,,4,3,Riverdale New York State,,,9585
+6569,1911,Dublin,Carr,Helen Ida,Connaught Place,Pembroke West,23,F,2,Boarder,Church of England,Read and write,No Profession,Single,,,,London,,,9585
+8064,1911,Dublin,Carr,George,Macetown South,Blanchardstown,40,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Co Dublin,,,5650
+8069,1911,Dublin,Carr,William,Macetown South,Blanchardstown,55,M,1,Brother,Roman Catholic,Read and write,,Single,,,,Co Dublin,,,5650
+8072,1911,Dublin,Carr,Kate,Macetown South,Blanchardstown,53,F,1,Sister,Roman Catholic,Read and write,,Single,,,,Co Dublin,,,5650
+8086,1911,Dublin,Carr,Ellen,Macetown South,Blanchardstown,51,F,1,Sister,Roman Catholic,Read and write,,Single,,,,Co Dublin,,,5650
+8100,1911,Dublin,Carr,Francis,Mooretown,Blanchardstown,39,M,1,Head of Family,Roman Catholic,Read and write,Publican,Married,,,,Co Dublin,,,5669
+8103,1911,Dublin,Carr,Mary Kate,Mooretown,Blanchardstown,25,F,1,Wife,Roman Catholic,Read and write,,Married,7,4,3,Co Dublin,,,5669
+8112,1911,Dublin,Carr,Frances Mary,Mooretown,Blanchardstown,6,F,1,Daughter,Roman Catholic,Cannot read,Scholar,Single,,,,Co Dublin,,,5669
+8115,1911,Dublin,Carr,Francis Joseph,Mooretown,Blanchardstown,5,M,1,Son,Roman Catholic,Cannot read,,Single,,,,Co Dublin,,,5669
+8120,1911,Dublin,Carr,William,Mooretown,Blanchardstown,4,M,1,Son,Roman Catholic,Cannot read,,Single,,,,Co Dublin,,,5669
+8127,1911,Dublin,Carr,John,Townparks,Skerries,48,M,8,Head of Family,Roman Catholic,Read and write,Farm Labourer,Married,,,,Co Dublin,,,290
+8131,1911,Dublin,Carr,Bridget,Townparks,Skerries,46,F,8,Wife,Roman Catholic,Read and write,,Married,22,7,5,Co Dublin,,,290
+8133,1911,Dublin,Carr,Thomas,Townparks,Skerries,20,M,8,Son,Roman Catholic,Read and write,Farm Labourer,Single,,,,Co Dublin,,,290
+8137,1911,Dublin,Carr,Maggie,Townparks,Skerries,18,F,8,Daughter,Roman Catholic,Read and write,Hosiery Embroiderer,Single,,,,Co Dublin,,,290
+8140,1911,Dublin,Carr,Mary Anne,Townparks,Skerries,15,F,8,Daughter,Roman Catholic,Read and write,Hosiery Embroiderer,Single,,,,Co Dublin,,,290
+8141,1911,Dublin,Carr,William,Parslickstown,Blanchardstown,44,M,1,Head of Family Son,Catholic,Read and write,Farmer,Single,,,,Dublin,,,5681
+8143,1911,Dublin,Carr,John,Townparks,Skerries,12,M,8,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Dublin,,,290
+8144,1911,Dublin,Carr,Patrick,Parslickstown,Blanchardstown,37,M,1,Brother,Catholic,Read and write,Farmer,Single,,,,Co Dublin,,,5681
+8146,1911,Dublin,Carr,Bridget,Townparks,Skerries,9,F,8,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Dublin,,,290
+8147,1911,Dublin,Carr,James,Parslickstown,Blanchardstown,35,M,1,Brother,Catholic,Read and write,Visitor,Single,,,,Co Dublin,,,5681
+8150,1911,Dublin,Carr,Michael,Parslickstown,Blanchardstown,34,M,1,Brother,Catholic,Read and write,Farm Keeper,Single,,,,Co Dublin,,,5681
+8153,1911,Dublin,Carr,Timothy,Parslickstown,Blanchardstown,25,M,1,Brother,Catholic,Read and write,Farmer,Single,,,,Co Dublin,,,5681
+10350,1911,Dublin,Carr,Maria,Hollybrook Road,Clontarf West,50,F,7,Visitor,Roman Catholic,Read and write,,Single,,,,"Howth, Co Dublin",English,,5422
+13389,1911,Dublin,Carr,Catherine,Chapel Street,Skerries,45,F,30,Head of Family,Roman Catholic,Read and write,,Widow,,,,Co Dublin,,,445
+13399,1911,Dublin,Carr,Thomas,Chapel Street,Skerries,20,M,30,Son,R Catholic,Read and write,Break Car Driver,Single,,,,Co Dublin,,,445
+13402,1911,Dublin,Carr,Jane Mary,Chapel Street,Skerries,16,F,30,Daughter,R Catholic,Read and write,Hosiery Embroider,Single,,,,Co Dublin,,,445
+13408,1911,Dublin,Carr,Luke,Chapel Street,Skerries,15,M,30,Son,R Catholic,Read and write,Tailor,Single,,,,Co Dublin,,,445
+18281,1911,Dublin,Carr,David,"Charleville Road, Circular Road North",Glasnevin,72,M,7,Head of Family,Bretherne,Read and write,Insurance Assessor,Married,27,8,5,Co Monaghan,,,8732
+18297,1911,Dublin,Carr,Emma,"Charleville Road, Circular Road North",Glasnevin,61,F,7,Wife,Church of Ireland,Read and write,,Married,37,8,5,King's Co,,,8732
+18304,1911,Dublin,Carr,James,"Charleville Road, Circular Road North",Glasnevin,35,M,7,Son,Bretherne,Read and write,House Agent,Single,,,,Dublin,,,8732
+18308,1911,Dublin,Carr,Emma Helen,"Charleville Road, Circular Road North",Glasnevin,27,F,7,Daughter,I C,Read and write,,Single,,,,Dublin,,,8732
+18313,1911,Dublin,Carr,Ellen,Blanchardstown,Blanchardstown,70,F,16,Head of Family,Roman Catholic,Read and write,Farmer,Married,45,7,5,Co Longford,English,,8153
+18316,1911,Dublin,Carr,Kate,Blanchardstown,Blanchardstown,42,F,16,Daughter,Roman Catholic,Read and write,Farmers Daughter,Single,,,,Co Dublin,English,,8153
+18318,1911,Dublin,Carr,William,Blanchardstown,Blanchardstown,40,M,16,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Dublin,English,,8153
+18319,1911,Dublin,Carr,Ada,"Charleville Road, Circular Road North",Glasnevin,22,F,7,Daughter,I C,Read and write,Musician,Single,,,,Dublin,,,8732
+18323,1911,Dublin,Carr,Mary,Blanchardstown,Blanchardstown,38,F,16,Daughter,Roman Catholic,Read and write,Farmers Daughter,Single,,,,Co Dublin,Irish and English,,8153
+18329,1911,Dublin,Carr,Patrick,Blanchardstown,Blanchardstown,27,M,16,Son,Roman Catholic,Read and write,Clerk,Single,,,,Co Dublin,Irish and English,,8153
+23860,1911,Dublin,Carr,Leo,"St. Vincent De Paul Orphanage, Prospect Road",Glasnevin,13,M,1.1,,Roman Catholic,Read and write,Pupil,,,,,Dublin City,Irish and English,,9234
+25098,1911,Dublin,Carr,Catherine,Yellow Walls,Malahide,69,F,5,Boarder,Roman Catholic,Read Only,,Single,,,,Co Dublin,,,2542
+26927,1911,Dublin,Carr,M,Cabragh,Castleknock,14,F,52.8,,,,,,,,,,,,4177
+29882,1911,Dublin,Carr,Michael,Blakestown,Clonsilla,81,M,3,Head of Family,Roman Catholic,Read and write,Farmer,Married,40,13,9,County Dublin,,,4292
+29889,1911,Dublin,Carr,Kate,Blakestown,Clonsilla,61,F,3,Wife,Roman Catholic,Read and write,,Married,40,13,9,County Dublin,,,4292
+29891,1911,Dublin,Carr,William,Blakestown,Clonsilla,39,M,3,Farmers Son,Roman Catholic,Read and write,Farmers Son,Single,,,,County Dublin,,,4292
+29892,1911,Dublin,Carr,George,Blakestown,Clonsilla,33,M,3,Farmers Son,Roman Catholic,Read and write,Farmers Son,Single,,,,County Dublin,,,4292
+29893,1911,Dublin,Carr,Matthew,Blakestown,Clonsilla,27,M,3,Farmers Son,Roman Catholic,Read and write,Farmers Son,Single,,,,County Dublin,,,4292
+29895,1911,Dublin,Carr,Anastatia,Blakestown,Clonsilla,19,F,3,Daughter,Roman Catholic,Read and write,Farmers Son,Single,,,,County Dublin,,,4292
+34696,1911,Dublin,Carr,James,Drumcondra Road Upper,Drumcondra,20,M,3.1,,Roman Catholic,Read and write,Student,Single,,,,Co Donegal,,,13728
+41749,1911,Dublin,Carr,Rose,"Iona Road, to Auburn",Glasnevin,45,F,34,Boarder,Roman Catholic,Read and write,Book Keeper,Single,,,,County Down,,,16363
+43421,1911,Dublin,Carr,Elizabeth,Hare Rock,Skerries,83,F,33,Head of Family,Catholic,Read and write,,Widow,,6,5,"Skerries, Co Dublin",,,1963
+44975,1911,Dublin,Carr,Elizabeth,Mater Hospital and Grounds,Inn's Quay,24,F,1.1,Servant,Roman Catholic,Read and write,Wards Maid Domestic Ser,Single,,,,Dublin City,English,,18145
+48171,1911,Dublin,Carr,John,Coolmine,Clonsilla,35,M,12,Head of Family,Roman Catholic,Read and write,Publican,Single,,,,Co Dublin,,,3268
+48172,1911,Dublin,Carr,Francis,Coolmine,Clonsilla,30,M,12,Brother,Roman Catholic,Read and write,Publican Assistant,Single,,,,Co Dublin,,,3268
+54279,1911,Dublin,Carr,Vera A H,Burrow South (covers all of Burrow Townland in Howth Parish),Howth,9,F,65,Visitor,Church of Ireland,Read and write,Scholar,Single,,,,Wicklow,,,19670
+56543,1911,Dublin,Carr,William,Gracepark Road,Drumcondra,73,M,9.2,,Roman Catholic,Read and write,General Domestic Servant,Single,,,,Co Dublin,,,14359
+57000,1911,Dublin,Carr,Mary,Millbourne Avenue,Drumcondra,79,F,13,Sister,Roman Catholic,Read and write,,Widow,,,,Queen's Co,,,14939
+58381,1911,Dublin,Carr,Elizabeth,Howth Hill,Howth,86,F,5,Wifes Mother,Church Ireland,Read and write,,Widow,69,,,Co Wexford,English,,20138
+59357,1911,Dublin,Carr,Ellen,Eccles Street North,Inn's Quay,22,F,32,Servant,Roman Catholic,Read and write,Housemaid Do-Servant,Single,,,,Dublin,,,19019
+63193,1911,Dublin,Carr,Matthew,Florinda Place,Inn's Quay,36,M,59,Head of Family,R Catholic,Read and write,Baker,Married,8,,,Fearn Co Wexford,,,19169
+63196,1911,Dublin,Carr,Bridget,Florinda Place,Inn's Quay,40,F,59,Wife,Roman Catholic,Read and write,,Married,8,,,Co Wexford,,,19169
+66491,1911,Dublin,Carr,Peter,Balgaddy,Balscadden,32,M,3,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Dublin,,,527
+66523,1911,Dublin,Carr,Kate,Blakestown,Clonsilla,28,F,3,,,,,,,,,,,,4292
+68428,1911,Dublin,Carr,Laurence,Grange,Balscadden,37,M,1,Head of Family,Roman Catholic,Read and write,Farm Servant,Married,,,,Co Dublin,,,639
+68432,1911,Dublin,Carr,Bridget,Grange,Balscadden,35,F,1,Wife,Roman Catholic,Read and write,,Married,16,9,8,Co Dublin,,,639
+68436,1911,Dublin,Carr,Mary,Grange,Balscadden,13,F,1,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Dublin,,,639
+68441,1911,Dublin,Carr,Bridget,Grange,Balscadden,12,F,1,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Dublin,,,639
+68446,1911,Dublin,Carr,Ann,Grange,Balscadden,9,F,1,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Dublin,,,639
+68451,1911,Dublin,Carr,Laurance,Grange,Balscadden,4,M,1,Son,Roman Catholic,Read,Scholar,Single,,,,Co Dublin,,,639
+68465,1911,Dublin,Carr,Richard,Grange,Balscadden,1,M,1,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Co Dublin,,,639
+68530,1911,Dublin,Carr,Catherine,Grange,Balscadden,15,F,2,Cook Domestic Servant,Roman Catholic,Read and write,Cook Domestic Servant,Single,,,,Co Dublin,,,642
+68849,1911,Dublin,Carr,Mary,Ring Commons (1st Division).,Holywood,71,F,6,Sister,Roman Catholic,Cannot read,,Widow,,,,Co Dublin,,,107
+69737,1911,Dublin,Carr,Josephine,"William Street, North",Mountjoy,12,F,44,Orphan,Roman Catholic,Read and write,Scholar,Single,,,,Dublin,,,17651
+71102,1911,Dublin,Carr,Edward,Balbriggan Urban,"Balbriggan Urban, Part of",34,M,127,Head of Family,Roman Catholic,Read and write,Bread Van Driver,Married,,,,Co Dublin,,,823
+71104,1911,Dublin,Carr,Johanna,Balbriggan Urban,"Balbriggan Urban, Part of",35,F,127,Wife,Roman Catholic,Read and write,,Married,3,1,1,Co Cork,,,823
+71105,1911,Dublin,Carr,Elizabeth,Balbriggan Urban,"Balbriggan Urban, Part of",1,F,127,Daughter,Roman Catholic,Cannot read or write,,Single,,,,Co Dublin,,,823
+71243,1911,Dublin,Carr,Mary,Castleknock,Castleknock,30,F,40.2,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Dublin City,,Deaf and Dumb,5129
+74843,1911,Dublin,Carr,Lucy,St. Vincent Street,Inn's Quay,20,F,2,Servant,Roman Catholic,Read and write,Domestic,Single,,,,Dublin,,,26192
+75370,1911,Dublin,Carr,Peter,Aldborough Square,Mountjoy,33,M,20,Nephew,Roman Catholic,Read and write,Railway Servant,Single,,,,Co Louth,,,21037
+77765,1911,Dublin,Carr,James,Artaine South,Drumcondra Rural,13,M,2.1,,Roman Catholic,Read and write,School Pupil,,,,,Dublin,,,12314
+77907,1911,Dublin,Carr,Thomas,Abbey St. Upper,North City,48,M,124.6,Head of Family,Catholick,Read and write,Laberer,Married,26,8,3,Dublin,,,16058
+77919,1911,Dublin,Carr,Elizabeth,Abbey St. Upper,North City,47,F,124.6,Wife,Catholick,Canot read or write,,Married,26,8,3,Dublin,,,16058
+77926,1911,Dublin,Carr,Thomas,Abbey St. Upper,North City,22,M,124.6,Son,Catholick,Read and write,Billard Maker,,,,,,,,16058
+77929,1911,Dublin,Carr,Bridget,Abbey St. Upper,North City,17,F,124.6,Daughter,Catholick,Read,,,,,,,,,16058
+77932,1911,Dublin,Carr,Patrick,Abbey St. Upper,North City,15,M,124.6,Son,Catholick,Read and write,At School,,,,,,,,16058
+78254,1911,Dublin,Carr,John,Amiens Street,North Dock,32,M,57,Visitor,Roman Catholic,Read and write,Reverend Clergyman,Single,,,,Tipperary Co,,,22193
+82106,1911,Dublin,Carr,Catherine,Lurgan Street,Inns Quay,60,F,1.2,Head of Family,Roman Catholic,Read and write,Charwoman,Widow,,,,Dublin City,,,13348
+82109,1911,Dublin,Carr,Christina,Lurgan Street,Inns Quay,24,F,1.2,Daughter,Roman Catholic,Read and write,Domestic Servant,Single,,,,Dublin City,,,13348
+92394,1911,Dublin,Carr,Thomas,Howth Town,Howth,42,M,35,Brother in Law,R C,Read and write,Car Owner,Single,,,,Co Dublin,,,21201
+92528,1911,Dublin,Carr,Rosanna,Spring Garden Street,Mountjoy,39,F,46.4,Head of Family,Roman Catholic,Can read and write,Domestic Cork,Widow,7,4,1,County Dublin,,,22021
+92541,1911,Dublin,Carr,Harry,Spring Garden Street,Mountjoy,9,M,46.4,Son,Roman Catholic,Read and write,Scholar,,,,,City Dublin,,,22021
+95454,1911,Dublin,Carr,William,Howth Town,Howth,67,M,8,Head of Family,Roman Catholic,Read and write,General Labourer,Single,,,,Co Dublin,,,20946
+96199,1911,Dublin,Carr,Robt William,Bayview Avenue,Mountjoy,13,M,55,Grand Son,Church of Ireland,Read and write,Scholar,Single,,,,Dublin,,,21768
+109308,1911,Dublin,Carr,Eugene,Donnybrook Road,Pembroke West,25,M,5,Boarder,Roman Catholic,Read and write,Domestic Servant,Married,,,,Co Dublin,,,10387
+111783,1911,Dublin,Carr,William,St. Columba's Road Upper,Drumcondra,82,M,31,Head of Family,Roman Catholic,Read and write,Income Derived From Property,Married,50,6,6,Co Dublin,,,27292
+111786,1911,Dublin,Carr,Margaret,St. Columba's Road Upper,Drumcondra,79,F,31,Wife,Roman Catholic,Read and write,,Married,50,6,6,Co Dublin,,,27292
+111790,1911,Dublin,Carr,Margaret A,St. Columba's Road Upper,Drumcondra,55,F,31,Daughter,Roman Catholic,Read and write,,Single,,,,Co Dublin,,,27292
+114098,1911,Dublin,Carr,Peter,"Tyrone Street, Lower",North Dock,29,M,17.2,Head of Family,Roman Catholic,Read and write,Labourer,Married,7,3,2,City of Dublin,English,,16976
+114099,1911,Dublin,Carr,Mary,"Tyrone Street, Lower",North Dock,28,F,17.2,Wife,R Catholic,Read write,Domestic,Married,7,3,2,City of Dublin,English,,16976
+114100,1911,Dublin,Carr,Kathleen,"Tyrone Street, Lower",North Dock,5,F,17.2,Daughter,R Catholic,Read write,,Single,,,,City of Dublin,English,,16976
+114101,1911,Dublin,Carr,Peter,"Tyrone Street, Lower",North Dock,2,M,17.2,Son,R Catholic,Cannot read,,Single,,,,City of Dublin,English,,16976
+130951,1911,Dublin,Carr,Eliza,St. Mary's Road,Pembroke West,48,F,11,General Domestic Servant,,Read and write,,Widow,,3,1,Cavan,,,9596
+132254,1911,Dublin,Carr,Richard,"Grand Canal Street, Upper",Pembroke West,68,M,45.2,Head of Family,Roman Catholic,Read and write,Pensioner from D M Police,Single,,,,Co Wicklow,,,10190
+133560,1911,Dublin,Carr,Robert,"Cumberland Street, North, Upper",Mountjoy,54,M,27,Lodgers,Church of Ireland,Read and write,Clerk,Single,,,,Co Tyrone,,,28696
+136381,1911,Dublin,Carr,Peter,Pembroke Cottages,Pembroke West,32,M,78,Head of Family,R Catholic,Read and write,Domestic Servant Gardener,Married,4,3,3,Co Wicklow,English,,10351
+136383,1911,Dublin,Carr,Bridget,Pembroke Cottages,Pembroke West,27,F,78,Wife,R Catholic,Read and write,,Married,4,3,3,Co Dublin,English,,10351
+136385,1911,Dublin,Carr,Patrick,Pembroke Cottages,Pembroke West,5,M,78,Son,R Catholic,Read and write,Scholar,Single,,,,Co Dublin,English,,10351
+136386,1911,Dublin,Carr,May,Pembroke Cottages,Pembroke West,4,F,78,Daughter,R Catholic,Cannot read,Scholar,Single,,,,Co Dublin,English,,10351
+136387,1911,Dublin,Carr,Peter,Pembroke Cottages,Pembroke West,2,M,78,Son,R Catholic,Cannot read,Scholar,Single,,,,Co Dublin,English,,10351
+137736,1911,Dublin,Carr,Nellie,Sandford Road,Pembroke West,25,F,132,Servant,Roman Catholic,Read and write,Cook Domestic Servant,Single,,,,Co Dublin,,,15664
+138183,1911,Dublin,Carr,Gustina,Sandford Road,Pembroke West,35,F,64,Boarder,Irish Protestant Church,Read and write,,Widow,,1,1,Co Dublin,English,,12148
+138193,1911,Dublin,Carr,Vera,Sandford Road,Pembroke West,9,F,64,Boarder,Irish Church Protestant,Read and write,Scholar,Single,,,,Co Dublin,English,,12148
+138824,1911,Dublin,Carr,Denis,Craig's Cottages,Pembroke West,50,M,3,Head of Family,Roman Catholic,Read and write,Baker,Married,,,,Balbriggan,,,12027
+138827,1911,Dublin,Carr,Annie,Craig's Cottages,Pembroke West,74,F,3,Wife,Roman Catholic,Read and write,,Married,8,,,Dublin,,,12027
+140676,1911,Dublin,Carr,James,Strong's Court,Mountjoy,52,M,2,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,,,City of Dublin,,,28913
+140685,1911,Dublin,Carr,Winfred,Strong's Court,Mountjoy,42,F,2,Wife,Roman Catholic,Cannot read or write,,Married,13,3,3,City of Dublin,,,28913
+140690,1911,Dublin,Carr,Winfred,Strong's Court,Mountjoy,12,F,2,Daughter,Roman Catholic,Read and write,Scholar,,,,,City of Dublin,,,28913
+140693,1911,Dublin,Carr,Kate,Strong's Court,Mountjoy,10,F,2,Daughter,Roman Catholic,Read and write,Scholar,,,,,City of Dublin,,,28913
+140695,1911,Dublin,Carr,Patrick,Strong's Court,Mountjoy,8,M,2,Son,Roman Catholic,Read and write,Scholar,,,,,City of Dublin,,,28913
+143674,1911,Dublin,Carr,Alice,Mountjoy Square,Mountjoy,45,F,34.7,Head of Family,Roman Catholice,Read and write,,Widow,25,9,9,City Dublin,,,31197
+143675,1911,Dublin,Carr,Henry,Mountjoy Square,Mountjoy,23,M,34.7,Son,R Catholice,Read write,Sawyer,Single,,,,City Dublin,,,31197
+143676,1911,Dublin,Carr,Elizabeth,Mountjoy Square,Mountjoy,21,F,34.7,Daughter,R Catholic,Read write,Dress Maker,Single,,,,City Dublin,,,31197
+143678,1911,Dublin,Carr,Susan,Mountjoy Square,Mountjoy,19,F,34.7,Daughter,R Catholic,Read write,Flower Maker,Single,,,,City Dublin,,,31197
+143682,1911,Dublin,Carr,Joseph,Mountjoy Square,Mountjoy,17,M,34.7,Son,R Catholic,Read write,Clerk,Single,,,,Glasgow,,,31197
+143685,1911,Dublin,Carr,Eileen,Mountjoy Square,Mountjoy,9,F,34.7,Daughter,R Catholic,Read write,Scholar,Single,,,,City Dublin,,,31197
+143690,1911,Dublin,Carr,Hubert,Mountjoy Square,Mountjoy,7,M,34.7,Son,R Catholic,,Scholar,Single,,,,City Dublin,,,31197
+145521,1911,Dublin,Carr,John,"Rutland Street, Lower",Mountjoy,39,M,3.4,Head of Family,Roman Catholic,Read and write,Builders Labourer,Married,19,,,City of Dublin,,,31024
+145523,1911,Dublin,Carr,Kate,"Rutland Street, Lower",Mountjoy,34,F,3.4,Wife,R Catholic,Read and write,,Married,19,5,2,City of Dublin,,,31024
+147542,1911,Dublin,Carr,Charles Roth,Foley Street,North Dock,60,M,118,Head of Family,Church of Ireland,Read and write,Land Agency Office Clerk,Single,,,,Dublin City,,,31483
+147548,1911,Dublin,Carr,Mary,Foley Street,North Dock,48,F,118,Sister,Church of Ireland,Read and write,[illegible] Retired Pensioner,Single,,,,Cork City,,,31483
+153645,1911,Dublin,Carr,Teresa,Gardiner's Place,Rotunda,32,F,15,Servant,R C,Read and write,Domestic Servant,Single,,,,America,,,31555
+153940,1911,Dublin,Carr,Patrick,Mountjoy Square,Rotunda,19,M,15,Boarder,R Catholic,Read and write,Scholar,Single,,,,Co Donegal,Irish and English,,32282
+154802,1911,Dublin,Carr,Ellen,Arran Street East,Inns Quay,22,F,50,Servant,Roman Catholic,Read and write,Domestic-Servant General,Single,,,,Wexford Enniscorthy,,,33275
+155003,1911,Dublin,Carr,Mary,Gardiner's Place,Rotunda,64,F,5.1,Head of Family,Roman Catholic,Read and write,,Single,,,,Dublin City,,,31520
+160839,1911,Dublin,Carr,Joseph,"Gardiner Street, Lower",North Dock,35,M,27.3,Head of Family,Roman Catholic,Read and write,Labourer,Married,,,,County Meath,,,31956
+160840,1911,Dublin,Carr,Ellen,"Gardiner Street, Lower",North Dock,20,F,27.3,Wife,Roman Catholic,Read and write,,Married,2,1,1,County Dublin,,,31956
+160842,1911,Dublin,Carr,Laurence,"Gardiner Street, Lower",North Dock,1,M,27.3,Son,Roman Catholic,,,Single,,,,County Dublin,,,31956
+163212,1911,Dublin,Carr,James,Jervis St.,North City,36,M,39.2,Head of Family,R Catholic,Read and write,Windsor Chair Maker,Married,20,2,2,Dublin City,English,,39187
+163217,1911,Dublin,Carr,Annie,Jervis St.,North City,36,F,39.2,Wife,R Catholic,Read and write,,Married,,,,Dublin City,English,,39187
+163219,1911,Dublin,Carr,Mary,Jervis St.,North City,10,F,39.2,Daughter,R Catholic,Read and write,Scholar,,,,,Dublin City,English,,39187
+163222,1911,Dublin,Carr,Annie,Jervis St.,North City,4,F,39.2,Daughter,R Catholic,Cannot read,,,,,,Dublin City,English,,39187
+163388,1911,Dublin,Carr,Mary,"Tyrone Street, Upper",North Dock,54,F,11.3,Boarder,R C,Read write,Vest Maker,Widow,,5,5,Dublin,,,29557
+164395,1911,Dublin,Carr,Patrick,Charles Street West,Inns Quay,34,M,34.3,Head of Family,Roman Catholic,Read and write,Carter,Married,2,1,1,Dublin City,,,34878
+164404,1911,Dublin,Carr,Catherine,Charles Street West,Inns Quay,36,F,34.3,Wife,Roman Catholic,Read write,,Married,2,1,1,Dublin City,,,34878
+164410,1911,Dublin,Carr,Thomas,Charles Street West,Inns Quay,1,M,34.3,Son,Roman Catholic,Cannot read,,Single,,,,Dublin City,,,34878
+168637,1911,Dublin,Carr,Alfred Joseph,"Dorset Street, Upper",Inns Quay,28,M,134.4,Head of Family,Catholic Roman,Read and write,Carpenter,Married,5,3,3,City of Dublin,,,39694
+168639,1911,Dublin,Carr,Anne Jane,"Dorset Street, Upper",Inns Quay,28,F,134.4,Wife,Catholic Roman,Read and write,,Married,5,3,3,Dublin City,,,39694
+168642,1911,Dublin,Carr,Alfred Patrick,"Dorset Street, Upper",Inns Quay,4,M,134.4,Son,Catholic Roman,Cannot read,,Single,,,,Dublin City,,,39694
+168647,1911,Dublin,Carr,Bertha Catherine,"Dorset Street, Upper",Inns Quay,2,F,134.4,Daughter,Catholic Roman,Cannot read,,Single,,,,Dublin City,,,39694
+168650,1911,Dublin,Carr,Esther Christina,"Dorset Street, Upper",Inns Quay,0,F,134.4,Daughter,Catholic Roman,Cannot read,,Single,,,,Dublin City,,,39694
+169078,1911,Dublin,Carr,Michael,Capel Street,Inns Quay,69,M,104.3,Head of Family,Roman Catcholic,Read and write,Pensioner Suffolk Regement,Married,,,,Co Wicklow,,,34577
+169083,1911,Dublin,Carr,Fanny,Capel Street,Inns Quay,67,F,104.3,Wife,Roman Catcholic,Cannot read,,Married,27,,,Dublin City,,,34577
+170772,1911,Dublin,Carr,Sarah,"Dominick Street, Upper",Inns Quay,64,F,47.8,Head of Family Wife,Church of Ireland,Read and write,,Widow,,3,3,Co Mayo,English,,33799
+170774,1911,Dublin,Carr,Fanny,"Dominick Street, Upper",Inns Quay,38,F,47.8,Daughter,Church of Ireland,Read and write,Stitcher,Single,,,,Co Mayo,English,,33799
+170775,1911,Dublin,Carr,Robert,"Dominick Street, Upper",Inns Quay,26,M,47.8,Son,Church of Ireland,Read and write,Packer,Single,,,,Dublin City,English,,33799
+170776,1911,Dublin,Carr,Benganin,"Dominick Street, Upper",Inns Quay,24,M,47.8,Son,Church of Ireland,Read and write,Painter,Single,,,,Dublin City,English,,33799
+171026,1911,Dublin,Carr,Patrick,"Dominick Street, Upper",Inns Quay,61,M,48.8,Head of Family,Roman Catholic,Read and write,Painter,Married,35,6,3,Maynooth,English,,33823
+171029,1911,Dublin,Carr,Elizabeth,"Dominick Street, Upper",Inns Quay,63,F,48.8,Wife,Roman Catholic,Read and write,,Married,35,6,3,Dublin,English,,33823
+171031,1911,Dublin,Carr,Mary,"Dominick Street, Upper",Inns Quay,29,F,48.8,Daughter,Roman Catholic,Read and write,,Single,,,,Maynooth,English,,33823
+171032,1911,Dublin,Carr,Patrick Joseph,"Dominick Street, Upper",Inns Quay,26,M,48.8,Son,Roman Catholic,Read and write,Postman,Single,,,,Lucan Co Dublin,Irish and English,,33823
+172211,1911,Dublin,Carr,George,Capel Street,Inns Quay,35,M,143.4,Head of Family,R Catholic,Read and write,Chair Maker,Married,9,5,2,City Dublin,,,34788
+172216,1911,Dublin,Carr,Alicia,Capel Street,Inns Quay,34,F,143.4,Wife,R Catholic,Read and write,,Married,9,5,2,City Dublin,,,34788
+172222,1911,Dublin,Carr,George,Capel Street,Inns Quay,9,M,143.4,Son,R Catholic,Read and write,Scholars,Single,,,,City Dublin,,,34788
+172224,1911,Dublin,Carr,James,Capel Street,Inns Quay,8,M,143.4,Son,R Catholic,Read,Scholars,Single,,,,City Dublin,,,34788
+174649,1911,Dublin,Carr,Annie,"Great Georges Street, North",Rotunda,25,F,47,General Servant Domestic,Roman Catholic,Read and write,General Servant Domestic,Single,,,,County Westmeath,,,33264
+175054,1911,Dublin,Carr,William Patrick,Ranelagh Road,Rathmines & Rathgar East,47,M,6.3,Head of Family,Roman Catholic,Read and write,Tailor,Married,25,6,5,Dublin City,English,,44915
+175059,1911,Dublin,Carr,Ellen,Ranelagh Road,Rathmines & Rathgar East,46,F,6.3,Wife,Roman Catholic,Read and write,,Married,25,6,5,Dublin City,English,,44915
+175061,1911,Dublin,Carr,William Joseph Patrick,Ranelagh Road,Rathmines & Rathgar East,20,M,6.3,Son,Roman Catholic,Read and write,Tailor,Single,,,,Dublin City,English,,44915
+175063,1911,Dublin,Carr,Margret Edith Marion,Ranelagh Road,Rathmines & Rathgar East,21,F,6.3,Daughter,Roman Catholic,Read and write,,Single,,,,Dublin City,English,,44915
+175064,1911,Dublin,Carr,Edward John Patrick,Ranelagh Road,Rathmines & Rathgar East,12,M,6.3,Son,Roman Catholic,Read and write,Scholar,Single,,,,Dublin City,English,,44915
+175088,1911,Dublin,Carr,Frederick Septimer,Ranelagh Road,Rathmines & Rathgar East,10,M,6.3,Son,Roman Catholic,Read and write,Scholar,Single,,,,Dublin City,English,,44915
+175089,1911,Dublin,Carr,Robert Raymond,Ranelagh Road,Rathmines & Rathgar East,8,M,6.3,Son,Roman Catholic,Read and write,Scholar,Single,,,,Dublin City,English,,44915
+185682,1911,Dublin,Carr,Lizzie Hawthorne,Northbrook Road,Rathmines & Rathgar East,55,F,6,Head of Family,Church of Ireland,Read and write,Hon Superindentent Secretary,Single,,,,Dublin Co,,,50868
+185702,1911,Dublin,Carr,Eunice,Northbrook Road,Rathmines & Rathgar East,29,F,6,Assistant,C of I,Read and write,Assistant,Single,,,,Dublin Co,,,50868
+188862,1911,Dublin,Carr,James,Observatory Lane,Rathmines & Rathgar East,39,M,4,Head of Family,R Catholic,Read and write,Tram Conductor,Married,20,4,4,Wicklow,,,51057
+188864,1911,Dublin,Carr,Maryanne,Observatory Lane,Rathmines & Rathgar East,42,F,4,Wife,R C,Read and write,,Married,20,4,4,Dublin City,,,51057
+188865,1911,Dublin,Carr,Maryanne,Observatory Lane,Rathmines & Rathgar East,19,F,4,Daughter,R C,Read and write,Mineral Water Worker,Single,,,,Dublin County,,,51057
+188867,1911,Dublin,Carr,Katie,Observatory Lane,Rathmines & Rathgar East,17,F,4,Daughter,R C,Read and write,Dressmaker,Single,,,,Dublin County,,,51057
+188872,1911,Dublin,Carr,John,Observatory Lane,Rathmines & Rathgar East,14,M,4,Son,R C,Read and write,Scholar,Single,,,,Dublin County,,,51057
+188878,1911,Dublin,Carr,Bridget,Observatory Lane,Rathmines & Rathgar East,12,F,4,Daughter,R C,Read and write,Scholar,Single,,,,Dublin County,,,51057
+190936,1911,Dublin,Carr,Selina,Jervis St.,North City,66,F,8.5,Wife,Church of Ireland,No,,Widow,45,8,6,England,,,51000
+190938,1911,Dublin,Carr,Thomas,Jervis St.,North City,29,M,8.5,Son,Church of Ireland,Read and write,Labour General,Single,,,,Dublin City,,,51000
+190939,1911,Dublin,Carr,Annie,Jervis St.,North City,26,F,8.5,Daughter,Church of Ireland,Read and write,Machinest,Single,,,,Dublin City,,,51000
+191785,1911,Dublin,Carr,Mary,"Dorset Street, Lower",Rotunda,50,F,9.4,Head of Family,Roman Catholic,Read only,Domestic Servant,Widow,,,,Co Dublin,,,30157
+191786,1911,Dublin,Carr,John,"Dorset Street, Lower",Rotunda,9,M,9.4,Son,Roman Catholic,Read and write,Scholar,Single,,,,City of Dublin,,,30157
+192205,1911,Dublin,Carr,Elizabeth,Grange,Balscadden,10,F,1,Daughter,Roman Catholic,Cannot read,Scholar,Single,,,,Co Dublin,,,639
+192206,1911,Dublin,Carr,Jane,Grange,Balscadden,7,F,1,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Dublin,,,639
+193431,1911,Dublin,Carr,William,Bride Road,Wood Quay,41,M,1,Boarder,C of I,Read and write,Goods Packer,Single,,,,Dublin City,No,,63222
+194513,1911,Dublin,Carr,Joseph,Tyndall's Cottages,Usher's Quay,27,M,3,Brother in Law,Roman Catholic,Read and write,Brewery Labourer,Single,,,,City Dublin,,,62973
+196895,1911,Dublin,Carr,James,Bride Street,Wood Quay,59,M,4.13,,,,,,,,,,,,68040
+196896,1911,Dublin,Carr,Bridget,Bride Street,Wood Quay,58,F,4.13,,,,,,,,,,,,68040
+200558,1911,Dublin,Carr,Peter,Charlemont Place,Fitzwilliam,24,M,4.1,Brother in Law,R C,Read write,Tailor,Single,,,,Dublin City,,Deaf Dumb,72530
+200560,1911,Dublin,Carr,Maggie,Charlemont Place,Fitzwilliam,19,F,4.1,Sister,R C,Read write,Vestmaker,Single,,,,Dublin City,,Deaf Dumb,72530
+202686,1911,Dublin,Carr,James F,Grantham Street,Fitzwilliam,28,M,11,Boarder,Roman Catholic,Read and Write,Clerk,Single,,,,Dublin City,,,73447
+205172,1911,Dublin,Carr,Nicholas,Bridgefoot St.,Usher's Quay,39,M,49.6,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,,,City Dublin,,,63214
+205175,1911,Dublin,Carr,Mary,Bridgefoot St.,Usher's Quay,40,F,49.6,Wife,Roman Catholic,Read and write,,Married,18,5,1,City Dublin,,,63214
+205180,1911,Dublin,Carr,Christopher,Bridgefoot St.,Usher's Quay,14,M,49.6,Son,Roman Catholic,Read and write,Scholar,Single,,,,City Dublin,,,63214
+210802,1911,Dublin,Carr,James,"King Street, North",Arran Quay,40,M,142.4,Head of Family,Roman Catholic,Read and write,Porter (Grocer),Married,18,,,City of Dublin,English,,59535
+210803,1911,Dublin,Carr,Annie,"King Street, North",Arran Quay,36,F,142.4,Wife,Roman Catholic,Read and write,House Wife,Married,18,6,6,In Dublin City,English,,59535
+210804,1911,Dublin,Carr,Patrick,"King Street, North",Arran Quay,17,M,142.4,Son,Roman Catholic,Read and write,Apprentice Sheet Iron worker,Single,,,,In Dublin City,English,,59535
+210805,1911,Dublin,Carr,James,"King Street, North",Arran Quay,14,M,142.4,Son,Roman Catholic,Read and write,Messenger in Iron Worker,Single,,,,In Dublin City,English,,59535
+210806,1911,Dublin,Carr,Robert,"King Street, North",Arran Quay,12,M,142.4,Son,Roman Catholic,Read and write,Attending School Scholar,Single,,,,In Dublin City,English,,59535
+210808,1911,Dublin,Carr,Margaret,"King Street, North",Arran Quay,9,F,142.4,Daughter,Roman Catholic,Cannot read,Attending School Scholar,Single,,,,In Dublin City,English,,59535
+210811,1911,Dublin,Carr,Michael,"King Street, North",Arran Quay,7,M,142.4,Son,Roman Catholic,Cannot read,Attending School Scholar,Single,,,,In Dublin City,English,,59535
+210812,1911,Dublin,Carr,John,"King Street, North",Arran Quay,2,M,142.4,Son,Roman Catholic,Cannot read,,Single,,,,In Dublin City,English,,59535
+211293,1911,Dublin,Carr,Anne,Charlemont Mall,Fitzwilliam,63,F,18.5,Head of Family,Roman Catholic,Cannot read,Laundress,Widow,,,,Kings Co,,,79145
+211298,1911,Dublin,Carr,Thomas,Charlemont Mall,Fitzwilliam,35,M,18.5,Son,Roman Catholic,Can read,Machinist in Box Factory,Single,,,,Dublin City,,,79145
+211301,1911,Dublin,Carr,Martin,Charlemont Mall,Fitzwilliam,32,M,18.5,Son,Roman Catholic,Can read,Unemployed,Single,,,,Dublin City,,,79145
+211307,1911,Dublin,Carr,Maria,Charlemont Mall,Fitzwilliam,25,F,18.5,Daughter,Roman Catholic,Can read,Laundress,Single,,,,Dublin City,,,79145
+213401,1911,Dublin,Carr,Liza,"Beresford Street, West Side",Arran Quay,23,F,42.4,Daughter,Roman Catholic,Cannot read,,Married,3,1,1,Dublin City,,,37287
+213407,1911,Dublin,Carr,William,"Beresford Street, West Side",Arran Quay,24,M,42.4,Son in Law,Roman Catholic,Cannot read,Slater,Married,,,,Dublin City,,,37287
+213414,1911,Dublin,Carr,John,"Beresford Street, West Side",Arran Quay,2,M,42.4,Grand Son,Roman Catholic,Cannot read,,Single,,,,Dublin City,,,37287
+215465,1911,Dublin,Carr,John,Oxmantown Road,Arran Quay,25,M,122,Boarder,Roman Catholic,Read and write,Tailor,Single,,,,Co Dublin,,,45781
+219019,1911,Dublin,Carr,Michael,Clarke's Cottages,Arran Quay,39,M,3.2,Head of Family,Roman Catholic,Read and write,Labourer,Married,11,3,3,City Dublin,English,,54886
+219022,1911,Dublin,Carr,Elizabeth,Clarke's Cottages,Arran Quay,35,F,3.2,Wife,Roman Catholic,Read and write,,Married,11,3,3,City Dublin,,,54886
+219024,1911,Dublin,Carr,Mary,Clarke's Cottages,Arran Quay,9,F,3.2,Daughter,Roman Catholic,Cannot read,,,,,,City Dublin,,,54886
+219025,1911,Dublin,Carr,Christina,Clarke's Cottages,Arran Quay,7,F,3.2,Daughter,Roman Catholic,Cannot read,,,,,,City Dublin,,,54886
+219028,1911,Dublin,Carr,Thomas,Clarke's Cottages,Arran Quay,0,M,3.2,Son,Roman Catholic,Cannot read,,,,,,City Dublin,,,54886
+219926,1911,Dublin,Carr,Charles,Malachi Road,Arran Quay,30,M,18,,,,,,,,,,,,44110
+219929,1911,Dublin,Carr,Alice,Malachi Road,Arran Quay,26,F,18,,,,,,,,,,,,44110
+219932,1911,Dublin,Carr,Mary,Malachi Road,Arran Quay,0,F,18,,,,,,,,,,,,44110
+224294,1911,Dublin,Carr,Charles,Kingsland Parade East Side.,Fitzwilliam,27,M,14,Boarder,Church of Ireland,Read and write,Clerk Timber Trade,Single,,,,City of Dublin,,,78481
+233628,1911,Dublin,Carr,Sarah,Bluebell,Clondalkin,9,F,31,Nurse Child,Roman Catholic,Read and write,Scholar,Single,,,,Dublin City,,,40169
+233630,1911,Dublin,Carr,Susan,Bluebell,Clondalkin,7,F,31,Nurse Child,Roman Catholic,Cannot read or write,,,,,,Dublin City,,,40169
+235456,1911,Dublin,Carr,John,King Street North,Arran Quay,34,M,119.1,Head of Family,R Catholic,Read and write,Dray Driver,Married,4,,,Co Dublin,English,,56669
+235459,1911,Dublin,Carr,Mary,King Street North,Arran Quay,28,F,119.1,Wife,R Catholic,Read and write,,Married,4,1,1,Co Dublin,English,,56669
+235462,1911,Dublin,Carr,Francis,King Street North,Arran Quay,1,M,119.1,Son,R Catholic,Cannot read,,Single,,,,City Dublin,,,56669
+244999,1911,Dublin,Carr,Maggie,Parkgate Street,Arran Quay,18,F,40,Servant,Roman Catholic,Read and write,Domestic General Servant,Single,,,,Dublin,,Deaf,57704
+247638,1911,Dublin,Carr,Thomas,Cuffe Street,Mansion House,42,M,12.3,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,,,Dublin Cy,English,,73665
+247648,1911,Dublin,Carr,Annie,Cuffe Street,Mansion House,33,F,12.3,Wife,Roman Catholic,Read and write,,Married,16,,,Co Dublin,English,,73665
+248553,1911,Dublin,Carr,Frederick,Palmerstown Town,Palmerstown,30,M,2,Head of Family,Roman Catholic,Can read and write,Commerchant's Clerk,Married,5,3,3,Co Dublin,,,41054
+248559,1911,Dublin,Carr,Catherine,Palmerstown Town,Palmerstown,27,F,2,Wife,Roman Catholic,Can read and write,,Married,5,3,3,Co Dublin,,,41054
+248566,1911,Dublin,Carr,Francis,Palmerstown Town,Palmerstown,4,M,2,Son,Roman Catholic,Cannot read or write,Scholar,,,,,Co Dublin,,,41054
+248578,1911,Dublin,Carr,Mary,Palmerstown Town,Palmerstown,3,F,2,Daughter,Roman Catholic,Cannot read or write,,,,,,Co Dublin,,,41054
+248593,1911,Dublin,Carr,Frederick,Palmerstown Town,Palmerstown,1,M,2,Son,Roman Catholic,Cannot read or write,,,,,,Co Dublin,,,41054
+249272,1911,Dublin,Carr,Jessie P,Harcourt Street,Mansion House,23,F,4,Boarder Pupil,R Catholic,Read and write,Scholar,Single,,,,Co Galway,Irish and English,,99641
+258926,1911,Dublin,Carr,Bridget,Church Street,Arran Quay,62,F,60.8,Head of Family,Roman Catholic,Read and write,General Dealer,Single,,,,Dublin City,,,60671
+261275,1911,Dublin,Carr,Mary,Mount Tallant Avenue,Terenure,69,F,17,Member of Community,Roman Catholic,Read and write,Roman Catholic Sister of Carmelits Order,Single,,,,Dublin Co,,,43112
+262570,1911,Dublin,Carr,James,Harold's Cross Road,Terenure,33,M,26.1,Head of Family,Roman Catholic,Read and write,Labourer in Iron Works,Married,6,,,Co Wicklow,,,47278
+262573,1911,Dublin,Carr,Margaret,Harold's Cross Road,Terenure,28,F,26.1,Wife,Roman Catholic,Read and write,,Married,6,,,Co Dublin,,,47278
+267512,1911,Dublin,Carr,Francis,Ballyboden Town,Whitechurch,4,F,27,Lodger,Roman Catholic,,,Single,,,,Dublin City,,,58398
+267921,1911,Dublin,Carr,John,Cuffe Street,Mansion House,42,M,52.2,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,,,Dublin City,,,99919
+267997,1911,Dublin,Carr,Briget,Cuffe Street,Mansion House,39,F,52.2,Wife,Roman Catholic,Cannot read,,Married,18,4,4,Dublin City,,,99919
+267999,1911,Dublin,Carr,George,Cuffe Street,Mansion House,17,M,52.2,Son,Roman Catholic,Read and write,Shop Messenger Girl,Single,,,,Dublin City,,,99919
+268024,1911,Dublin,Carr,Thomas,Cuffe Street,Mansion House,15,M,52.2,Son,Roman Catholic,Read and write,Scholar,Single,,,,Dublin City,,,99919
+268061,1911,Dublin,Carr,Hugh,Church Street,Arran Quay,61,M,73,Lodger,Roman Catholic,Read and write,Carpenter,Single,,,,Co Armagh,,,37204
+268071,1911,Dublin,Carr,James,Cuffe Street,Mansion House,6,M,52.2,Son,Roman Catholic,Cannot read,,Single,,,,Dublin City,,,99919
+268126,1911,Dublin,Carr,Paddy,Cuffe Street,Mansion House,2,M,52.2,Son,Roman Catholic,Cannot read,,Single,,,,Dublin City,,,99919
+275401,1911,Dublin,Carr,Denis,Sitric Road,Arran Quay,39,M,51,Head of Family,R Catholic,Read and write,Baker,Married,8,,2,Rush Co Dublin,,,47776
+275405,1911,Dublin,Carr,Mary,Sitric Road,Arran Quay,42,F,51,Wife,R Catholic,Read and write,,Married,8,,,Rush Co Dublin,,,47776
+275409,1911,Dublin,Carr,John,Sitric Road,Arran Quay,14,M,51,Son,R Catholic,S Standar,Messenger,,,,,Durdack Co Louth,,,47776
+275414,1911,Dublin,Carr,Bridget,Sitric Road,Arran Quay,13,F,51,Daughter,R Catholic,S Standar,Scholar,,,,,Durdack Co Louth,,,47776
+276134,1911,Dublin,Carr,James,Pembroke Cottages,Pembroke East,13,M,9,Grand Son,Protestant Church of Ireland,Can read and write,Scholar,Single,,,,"Seacombe, England",,,49011
+277523,1911,Dublin,Carr,Sarah Jane,Brighton Terrace,Pembroke West,61,F,1,Head of Family,Roman Catholic,Read and write,From House Property,Widow,,,,City of Dublin,,,47436
+279679,1911,Dublin,Carr,Thomas,Londonbridge Road,Pembroke East,62,M,8,Head of Family,Roman Catholic,Read and write,Stone Keeper,Married,37,,,Coy Wicklow,,,36943
+279680,1911,Dublin,Carr,Bridget,Londonbridge Road,Pembroke East,62,F,8,Wife,Roman Catholic,Read and write,,Married,37,5,5,Coy Wicklow,,,36943
+279681,1911,Dublin,Carr,George,Londonbridge Road,Pembroke East,36,M,8,Son,Roman Catholic,Read and write,Seen Clerk,Single,,,,City of Dublin,,,36943
+279683,1911,Dublin,Carr,James,Londonbridge Road,Pembroke East,34,M,8,Son,Roman Catholic,Read and write,Commercial Clerk,Single,,,,City of Dublin,,,36943
+279684,1911,Dublin,Carr,Mary,Londonbridge Road,Pembroke East,26,F,8,Daughter,Roman Catholic,Read and write,,Single,,,,City of Dublin,,,36943
+280673,1911,Dublin,Carr,Margaret,Garville Road,Rathmines & Rathgar West,25,F,13.1,Servant,Roman Catholic,Read and write,General Servant Domestic,Single,,,,Co Dublin,,,61338
+281162,1911,Dublin,Carr,Redmond,"Merrion Road, Part of",Pembroke East,18,M,10,Servant,Roman Catholic,Read and write,Grocers Apprentice,Single,,,,Co Tipperary,,,38317
+281392,1911,Dublin,Carr,Ellen,Dunville Avenue,Rathmines & Rathgar East,72,F,5,mother in law,Church of Ireland,,,,,,,,,,51636
+286574,1911,Dublin,Carr,Mary,Kenilworth Park,Rathmines & Rathgar West,55,F,21,Sister in Law,R Catholic,Read and write,,Single,,,,London,English,,66782
+293705,1911,Dublin,Carr,Henry Llewelyn,"Richmond Street, South (East Side)",Fitzwilliam,40,M,1,Head of Family,Catholic,Read and write,Accountant,Married,,,,Co Antrim,Irish and English,,83617
+293709,1911,Dublin,Carr,Alicia Teresa,"Richmond Street, South (East Side)",Fitzwilliam,44,F,1,Wife,Catholic,Read and write,,Married,20,,,Co Antrim,English,,83617
+293855,1911,Dublin,Carr,Henry E,"Richmond Street, South (East Side)",Fitzwilliam,,,1,,,,,,,,,,,,83617
+297281,1911,Dublin,Carr,Laurence,Mount Argus,Rathmines & Rathgar West,76,M,1.2,,Catholic,Read and write,Religious Lay Brother,Single,,,,Belfast,,,63987
+304602,1911,Dublin,Carr,Denis,Summer St.,Merchant's Quay,45,M,3.1,Husband,Catholic,Read and write,Carpenter,Married,18,5,5,Wicklow,,,71058
+304608,1911,Dublin,Carr,Mary,Summer St.,Merchant's Quay,41,F,3.1,Wife,Protestant Church of Ireland,Read and write,Seamstress,Married,18,5,5,Westmeath,,,71058
+304613,1911,Dublin,Carr,Nannie,Summer St.,Merchant's Quay,9,F,3.1,Daughter,Catholic,Read and write,Scholar,,,,,Dublin City,,,71058
+304626,1911,Dublin,Carr,Denis,Summer St.,Merchant's Quay,11,F,3.1,Son,Catholic,Write,Scholar,,,,,Dublin City,,,71058
+304630,1911,Dublin,Carr,Mary,Summer St.,Merchant's Quay,7,F,3.1,Daughter,Catholic,Read and write,Scholar,,,,,Dublin City,,,71058
+308225,1911,Dublin,Carr,Mary,Tenter Lane & Fields,Merchant's Quay,40,F,23,Head of Family,Roman Catholic,Read and write,,Widow,,,,City Dublin,,,71225
+308906,1911,Dublin,Carr,Charles,Storey's Cottages,Usher's Quay,30,M,3.2,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,,,Dublin City,,,74203
+308926,1911,Dublin,Carr,Sarah,Storey's Cottages,Usher's Quay,29,F,3.2,Wife,Roman Catholic,Read and write,,Married,8,4,3,Dublin City,,,74203
+308933,1911,Dublin,Carr,Patrick,Storey's Cottages,Usher's Quay,7,M,3.2,Son,Roman Catholic,Read and write,Scholar,Single,,,,Dublin City,,,74203
+308941,1911,Dublin,Carr,Laurence,Storey's Cottages,Usher's Quay,5,M,3.2,Son,Roman Catholic,Read and write,Scholar,Single,,,,Dublin City,,,74203
+308948,1911,Dublin,Carr,Charles,Storey's Cottages,Usher's Quay,1,M,3.2,Son,Roman Catholic,,,Single,,,,Dublin City,,,74203
+309467,1911,Dublin,Carr,William F,"Leeson Street, Upper",Rathmines & Rathgar East,39,M,93,Head of Family,Church of Ireland,Read and write,Clerk Council,Married,10,1,1,Co Galway,,,55299
+309470,1911,Dublin,Carr,Elizabeth S,"Leeson Street, Upper",Rathmines & Rathgar East,36,F,93,Wife,Church of Ireland,Read and write,,Married,10,1,1,City of Dublin,,,55299
+309475,1911,Dublin,Carr,Lilian,"Leeson Street, Upper",Rathmines & Rathgar East,8,F,93,Daughter,Church of Ireland,Read and write,Scholar,Single,,,,Dublin,,,55299
+314367,1911,Dublin,Carr,John,Wall's Lane,Wood Quay,43,M,14.1,Head of Family,Roman Catholic,Read and write,Boot Maker,Married,20,7,4,City Dublin,,,66391
+314404,1911,Dublin,Carr,Mary,Wall's Lane,Wood Quay,43,F,14.1,Wife,R Catholic,Read and write,,Married,20,7,4,City Dublin,,,66391
+314430,1911,Dublin,Carr,Jane,Wall's Lane,Wood Quay,16,F,14.1,Daughter,R Catholic,Read and write,,Single,,,,City Dublin,,,66391
+314434,1911,Dublin,Carr,Lizzie,Wall's Lane,Wood Quay,13,F,14.1,Daughter,R Catholic,Read and write,Scholar's,Single,,,,City Dublin,,,66391
+314442,1911,Dublin,Carr,Mary,Wall's Lane,Wood Quay,11,F,14.1,Daughter,R Catholic,Read and write,Scholar's,Single,,,,City Dublin,,,66391
+314443,1911,Dublin,Carr,John,Wall's Lane,Wood Quay,8,M,14.1,Son,R Catholic,Cannot read,,Single,,,,,,,66391
+320525,1911,Dublin,Carr,Josephin,Francis St.,Merchant's Quay,10,F,138.2,Boarder,Roman Catholic,Read and write,Scholar,Single,,,,City Dublin,,,70809
+322631,1911,Dublin,Carr,Ellen,St. James's Terrace,Merchant's Quay,73,F,17,Boarder,Roman Catholic,C read,,Widow,,,,City of Dublin,English,Deaf only,70028
+323756,1911,Dublin,Carr,William,Swift's Alley,Merchant's Quay,40,M,6,Lodger,R C,Read and write,Baker,Single,,,,Dublin City,,,71043
+323757,1911,Dublin,Carr,Thomas,Swift's Alley,Merchant's Quay,36,M,6,Lodger,R C,Read,General Labourer,Single,,,,Dublin City,,,71043
+324011,1911,Dublin,Carr,Mary,James's St.,Usher's Quay,38,F,12.1,Head of Family,Roman Catholic,Read and write,Catton Weaver,Single,,,,Dublin City High Street,English,,61290
+324040,1911,Dublin,Carr,Thomas,James's St.,Usher's Quay,28,M,12.1,Brother,Roman Catholic,Read and write,General Labourer,Single,,,,Dublin City [illegible],English,,61290
+324048,1911,Dublin,Carr,Nellie,James's St.,Usher's Quay,27,F,12.1,Sister,Roman Catholic,Read and write,Waiteress,Single,,,,Dublin City Upper Baron Lane,English,,61290
+325393,1911,Dublin,Carr,James,Swift's Alley,Merchant's Quay,24,M,6,Lodger,R C,Read and write,Confectioner,Single,,,,Dublin City,,,71043
+326356,1911,Dublin,Carr,John B,King's Inns Street,Rotunda,20,M,11,Boarder,Roman Catholic,Read and write,Civil Service,Single,,,,Maynooth,English,,43154
+328468,1911,Dublin,Carr,Simon,"Bridge Street, Lower",Merchant's Quay,17,M,11.2,Lodger,Roman Catholic,Read and write,News Vindor,Single,,,,Cy of Dublin,,,67279
+333621,1911,Dublin,Carr,Margaret,Mountainview Avenue,Rathmines & Rathgar West,65,F,3.2,Head of Family,Roman Catholic,Read and write,,Widow,,,,Dublin City,,,69915
+333628,1911,Dublin,Carr,Peter,Mountainview Avenue,Rathmines & Rathgar West,33,M,3.2,Son,Roman Catholic,Read and write,General Labourer,Single,,,,Co Wicklow,,,69915
+333632,1911,Dublin,Carr,Katie,Mountainview Avenue,Rathmines & Rathgar West,20,F,3.2,Daughter,Roman Catholic,Read and write,Ironer in Laundry,Single,,,,Co Dublin,,,69915
+334395,1911,Dublin,Carr,Richard,Basin St. Upper,Usher's Quay,50,M,21.2,Head of Family,Roman Catholic,Read and write,General Labourer,Widower,,,,Dublin City,,,73992
+334396,1911,Dublin,Carr,Richard,Basin St. Upper,Usher's Quay,19,M,21.2,Son,Roman Catholic,Read and write,General Labourer,Single,,,,Dublin City,,,73992
+337399,1911,Dublin,Carr,John,"Kilmainham, Old",Usher's Quay,46,M,28.1,Boarder,Roman Catholic,Read and write,Labourer,Single,,,,Dublin City,,,61909
+343413,1911,Dublin,Carr,Thomas,Rialto Cottages,Usher's Quay,34,M,98,Head of Family,Roman Catholic,Read and write,Labourer in Brewery,Married,4,,,Co Tipperary,,,58730
+343426,1911,Dublin,Carr,Margaret,Rialto Cottages,Usher's Quay,31,F,98,Wife,Roman Catholic,Read and write,,Married,4,1,1,Co Queens,,,58730
+343433,1911,Dublin,Carr,Caherine Mary,Rialto Cottages,Usher's Quay,0,F,98,Daughter,Roman Catholic,Cannot read,,Single,,,,Dublin City,,,58730
+345154,1911,Dublin,Carr,Annie,Harold's Cross Road,Rathmines & Rathgar West,21,F,21.1,Laundress,Roman Catholic,Read and write,Laundress,Single,,,,Co Kildare,,,66897
+345349,1911,Dublin,Carr,Patrick,Montague Court,Mansion House,24,M,10.3,Head of Family,R Catholic,Read and write,General Labourer,Married,,,,Dublin,,,75568
+345361,1911,Dublin,Carr,Allice,Montague Court,Mansion House,22,F,10.3,Wife,R Catholic,Read and write,,Married,2,1,1,Dublin,,,75568
+345365,1911,Dublin,Carr,Thomas,Montague Court,Mansion House,1,M,10.3,Son,R Catholic,Neither,,Single,,,,Dublin,,,75568
+345366,1911,Dublin,Carr,Benginam,Montague Court,Mansion House,54,M,10.3,Relative,R Catholic,Read and write,Gener Labourer,Widower,,,,Dublin,,,75568
+345387,1911,Dublin,Carr,Simon,Montague Court,Mansion House,16,M,10.3,Relative,R Catholic,Read and write,Scholar,Single,,,,Dublin,,,75568
+345392,1911,Dublin,Carr,Nicholas,Montague Court,Mansion House,14,M,10.3,Relative,R Catholic,Read and write,Scholar,Single,,,,Dublin,,,75568
+345397,1911,Dublin,Carr,Mary,Montague Court,Mansion House,12,F,10.3,Relative,R Catholic,Read and write,Scholar,Single,,,,Dublin,,,75568
+352096,1911,Dublin,Carr,Michael,"Kevin Street, Upper",Wood Quay (part of),37,M,42.16,Head of Family,R Catholic,Read write,General Labour,Married,11,5,5,Dublin City,,,81734
+352097,1911,Dublin,Carr,Ann,"Kevin Street, Upper",Wood Quay (part of),33,F,42.16,Wife,Catholic,Cannot read,,Married,11,5,5,Dublin City,,,81734
+352098,1911,Dublin,Carr,Margaret,"Kevin Street, Upper",Wood Quay (part of),8,F,42.16,Daughter,Catholic,Cannot read scholars,Scholar,Single,,,,Dublin City,,,81734
+352099,1911,Dublin,Carr,Bridget,"Kevin Street, Upper",Wood Quay (part of),7,F,42.16,Daughter,Catholic,Cannot read scholars,Scholar,Single,,,,Dublin City,,,81734
+352103,1911,Dublin,Carr,Ann,"Kevin Street, Upper",Wood Quay (part of),5,F,42.16,Daughter,Catholic,Scholars,Scholar,Single,,,,Dublin City,,,81734
+352104,1911,Dublin,Carr,May,"Kevin Street, Upper",Wood Quay (part of),3,F,42.16,Daughter,Catholic,Cannot read,,Single,,,,Dublin City,,,81734
+352106,1911,Dublin,Carr,Sarah,"Kevin Street, Upper",Wood Quay (part of),0,F,42.16,Daughter,Catholic,Cannot read,,Single,,,,Dublin City,,,81734
+352681,1911,Dublin,Carr,James,Westmoreland St.,South City,48,M,39,Head of Family,Roman Catholic,Read and write,Caretaker,Married,24,4,4,Co Wicklow,English,,88956
+352686,1911,Dublin,Carr,Julia,Westmoreland St.,South City,46,F,39,Wife,Roman Catholic,Read and write,,Married,24,4,4,Co Kildare,English,,88956
+352689,1911,Dublin,Carr,Mary Anne,Westmoreland St.,South City,22,F,39,Daughter,Roman Catholic,Read and write,Shop Assistant,Single,,,,Dublin City,English,,88956
+352699,1911,Dublin,Carr,Elizeabeth,Westmoreland St.,South City,20,F,39,Daughter,Roman Catholic,Read and write,Domestic Servant,Single,,,,Dublin City,English,,88956
+352703,1911,Dublin,Carr,Margeret,Westmoreland St.,South City,19,F,39,Daughter,Roman Catholic,Read and write,Shop Assistant,Single,,,,Dublin City,English,,88956
+352709,1911,Dublin,Carr,Chisthoper,Westmoreland St.,South City,16,M,39,Son,Roman Catholic,Read and write,Porter,Single,,,,Dublin City,English,,88956
+360584,1911,Dublin,Carr,Margoli?,"Corrigan's Court, Rere 48 Patrick Street",Wood Quay (part of),67,F,4.4,Boarder,Roman Catholic,Read and write,Dressmaker,Widow,,,,Dublin City,,,82343
+362169,1911,Dublin,Carr,Elizabeth,"Brunswick Street, Great",South Dock,61,F,148.1,Head of Family,R Catholic,Read and write,,Widow,30,1,1,Dublin City,,,100348
+362174,1911,Dublin,Carr,John W,"Brunswick Street, Great",South Dock,31,M,148.1,Son,R Catholic,Read and write,Engine Driver,Single,,,,Dublin City,,,100348
+362401,1911,Dublin,Carr,Alice,St. Kevin's Park,Rathmines & Rathgar West,56,F,23.2,Visitor,Irish Church,Read and write,,Married,27,5,5,Cambridge England,,,53234
+363877,1911,Dublin,Carr,Michael,Eblana Villas,South Dock,40,M,40,Father,Holy Roman Catholic,Cannot read,Gas Labourer,Married,11,5,2,Co Dublin,,,92697
+363881,1911,Dublin,Carr,Margaret,Eblana Villas,South Dock,38,F,40,Mother,Holy Roman Catholic,Can read and write,,Married,,,,Dublin City,,,92697
+363882,1911,Dublin,Carr,Mary F,Eblana Villas,South Dock,9,F,40,Daughter,Holy Roman Catholic,Read,Scholar,Single,,,,Dublin City,,,92697
+363887,1911,Dublin,Carr,Kathleen,Eblana Villas,South Dock,3,F,40,Daughter,Holy Roman Catholic,,,Single,,,,Dublin City,,,92697
+366048,1911,Dublin,Carr,Mary,Francis Street,Wood Quay (part of),26,F,71.3,Head of Family,Roman Catholic,Read and write,Domestic Servant,Single,,,,Dublin City,,,82654
+366063,1911,Dublin,Carr,Essie,Francis Street,Wood Quay (part of),24,F,71.3,Sister,Roman Catholic,Read and write,Factory Hand,Single,,,,Dublin City,,,82654
+366116,1911,Dublin,Carr,Patrick,Pembroke Row,Fitzwilliam,36,M,7,Head of Family,Roman Catholic,Read and write,Licensed Driver,Married,15,,,"Kingstown, Co Dublin",,,84402
+366119,1911,Dublin,Carr,Teresa,Pembroke Row,Fitzwilliam,36,F,7,Wife,Roman Catholic,Read and write,,Married,15,,,"Kingstown, Co Dublin",,,84402
+372176,1911,Dublin,Carr,Christopher,Greenore Terrace,South Dock,62,M,30,Head of Family,Roman Catholic,Read,Labourer General,Widower,42,10,4,Dublin,English,,75281
+379395,1911,Dublin,Carr,Agnes,Island Villas,South Dock,50,F,1,Mother,R Catholic,Read and write,,Widow,26,7,4,Dublin,English,,77241
+379397,1911,Dublin,Carr,Elizabeth,Island Villas,South Dock,23,F,1,Daughter,R C,Read and write,,Single,,,,,English,,77241
+379399,1911,Dublin,Carr,Florence,Island Villas,South Dock,20,F,1,Daughter,R C,Read and write,Machinest,Single,,,,,English,,77241
+379403,1911,Dublin,Carr,Alexander,Island Villas,South Dock,17,M,1,Son,R C,Read and write,General Labourer Worker,Single,,,,,English,,77241
+379405,1911,Dublin,Carr,William,Island Villas,South Dock,11,M,1,Son,R C,Read and write,Scholar,Single,,,,,English,,77241
+381178,1911,Dublin,Carr,William,Union Place,Rathmines & Rathgar West,30,M,9,Head of Family,Roman Catholic,Read and write,Carpenter,Married,2,1,1,Monterial Canada,,,54348
+381181,1911,Dublin,Carr,Mary Josephine,Union Place,Rathmines & Rathgar West,23,F,9,Wife,Roman Catholic,Read and write,,Married,1,1,1,Dublin City,,,54348
+381183,1911,Dublin,Carr,Adeline Mary,Union Place,Rathmines & Rathgar West,0,F,9,Daughter,Roman Catholic,,,,,,,Dublin City,,,54348
+381520,1911,Dublin,Carr,John,Malpas Street,Merchants Quay (part of),28,M,1.1,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,,,Dublin City,,,78261
+381524,1911,Dublin,Carr,Margaret,Malpas Street,Merchants Quay (part of),27,F,1.1,Wife,Roman Catholic,Read and write,,Married,13,5,3,Dublin City,,,78261
+381526,1911,Dublin,Carr,James,Malpas Street,Merchants Quay (part of),13,M,1.1,Son,Roman Catholic,Read and write,Schoolar,Single,,,,Dublin City,,,78261
+381528,1911,Dublin,Carr,Patrick,Malpas Street,Merchants Quay (part of),11,M,1.1,Son,Roman Catholic,Read and write,Schoolar,Single,,,,Dublin City,,,78261
+381531,1911,Dublin,Carr,Margaret,Malpas Street,Merchants Quay (part of),5,F,1.1,Daughter,Roman Catholic,Read and write,Schoolar,Single,,,,Dublin City,,,78261
+386132,1911,Dublin,Carr,Mary,Clarendon St.,Royal Exchange,26,F,30.4,Niece,Catholic,Cannot read,Tailoress,Single,,,,Dublin,,,89582
+386136,1911,Dublin,Carr,Elizabeth,Clarendon St.,Royal Exchange,24,F,30.4,Niece,Catholic,Read and write,Tailoress,Single,,,,Dublin,,,89582
+393339,1911,Dublin,Carr,Mary Francis,Harcourt Place,Trinity Ward,54,F,3.3,Head of Family,Roman Catholic,Can read and write,Dress Maker,Single,,,,City of Dublin,,,85948
+399782,1911,Dublin,Carr,Joseph,Tallaght Town,Tallagh,22,M,6,,Roman Catholic Church,Read and write,Student,Single,,,,"Belfast, Ireland",Irish and English,,87080
+401516,1911,Dublin,Carr,Peter,Townsend Street,Trinity Ward,50,M,78.3,Head of Family,Roman Catholic,Read and write,General Labourer,Married,24,4,2,Dublin City,,,83512
+401528,1911,Dublin,Carr,Catherine,Townsend Street,Trinity Ward,40,F,78.3,Wife,Roman Catholic,Read and write,,Married,24,4,2,Dublin City,,,83512
+401529,1911,Dublin,Carr,Peter,Townsend Street,Trinity Ward,16,M,78.3,Son,Roman Catholic,Read and write,,Single,,,,Dublin City,,,83512
+401642,1911,Dublin,Carr,Patrick,Townsend Street,Trinity Ward,20,M,78.6,Head of Family,R C,Read and write,Coal Labour,Married,3,2,2,Dublin City,,,83523
+401645,1911,Dublin,Carr,Margaret,Townsend Street,Trinity Ward,20,F,78.6,Wife,R C,Read and write,,Married,3,2,2,Dublin City,,,83523
+401650,1911,Dublin,Carr,Mary,Townsend Street,Trinity Ward,0,F,78.6,Daughter,R C,Cannot read,,Single,,,,Dublin City,,,83523
+401656,1911,Dublin,Carr,Peter,Townsend Street,Trinity Ward,2,M,78.6,Son,R C,Cannot read,,Single,,,,Dublin City,,,83523
+403602,1911,Dublin,Carr,Margaret,Denzille Lane,Trinity Ward,22,F,10,Relative,R C,Read and write,Tailoress,Single,,,,Dublin City,English,,84409
+406210,1911,Dublin,Carr,John,Temple Road,Blackrock No. 2,38,M,57.2,,Roman Catholic,Read and write,Professor Classics,Single,,,,Belfast City,,,90335
+409536,1911,Dublin,Carr,Harriett,Dundrum Town,Dundrum,30,F,4,Sister in Law,,Read and write,Laundry Worker,Single,,,,Dublin City,,,94524
+409912,1911,Dublin,Carr,Martin,Longford St.,Royal Exchange,9,M,6.2,Relative,R Catholic,Read and write,Scollar,Single,,,,Dublin,,,80359
+413295,1911,Dublin,Carr,Anne,Townsend Street,Trinity Ward,66,F,122.9,Head of Family,R C,Cannot read,Fish Dealer,Married,40,8,3,Co Carlow,,,84669
+417403,1911,Dublin,Carr,Ellen,Barnacullia,Glencullen,6,F,27,Boarder,Roman Catholic,,,,,,,Dublin City,,,94935
+424330,1911,Dublin,Carr,Charles,"Kill Lane, Part of",Stillorgan,50,M,14,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,,,Co Tyrone,,,91825
+424340,1911,Dublin,Carr,Mary,"Kill Lane, Part of",Stillorgan,50,F,14,Wife,Roman Catholic,Cannot Read,,Married,13,,,Co Dublin,,,91825
+428220,1911,Dublin,Carr,Anne,Crofton Road,Kingstown No. 3,77,F,12,Laundress,Roman Catholic,Read and write,Laundress,Single,,,,Co Wicklow,,,90825
+431043,1911,Dublin,Carr,Angela,Kilmacud East,Stillorgan,21,F,12.1,,Catholic,Read and write,Student,Single,,,,Limerick,Irish and English,,92218
+437499,1911,Dublin,Carr,John,"Carysfort Avenue, Part of",Blackrock No. 2,14,M,87.1,,Ch of Ireland,Read and write,Pupil,Single,,,,Dublin City,,,92141
+438691,1911,Dublin,Carr,Catherine,Annaville Avenue,Stillorgan,76,F,4,Head of Family,Roman Catholic,Read,Laundress,Single,,,,Co Dublin,,,93097
+438697,1911,Dublin,Carr,Anastasia,Annaville Avenue,Stillorgan,74,F,4,Sister,Roman Catholic,Read,Laundress,Single,,,,Co Dublin,,,93097
+439609,1911,Dublin,Carr,Christopher,Avondale,Kingstown No. 2,60,M,1,Head of Family,Roman Catholic,Read and write,General Labourer,Widower,,,,Liverpool,,,93499
+439610,1911,Dublin,Carr,Catherine,Avondale,Kingstown No. 2,29,F,1,Daughter,Roman Catholic,Read and write,,Single,,,,Co Dublin,,,93499
+439612,1911,Dublin,Carr,James,Avondale,Kingstown No. 2,18,M,1,Son,Roman Catholic,Read and write,General Labourer,Single,,,,Co Dublin,,,93499
+441848,1911,Dublin,Carr,Margaret,Abbey Road,Kingstown No. 3,39,F,1.1,Servant,Roman Catholic,Can read and write,Nurse Domestic Servant,Single,,,,Dublin,,,99278
+444259,1911,Dublin,Carr,Michael,Shankill,Rathmichael,40,M,40,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Co Dublin,,,93925
+444263,1911,Dublin,Carr,James,Shankill,Rathmichael,45,M,40,Brother,Roman Catholic,Read and write,Farmer,Single,,,,Co Dublin,,,93925
+444268,1911,Dublin,Carr,Margaret,Shankill,Rathmichael,43,F,40,Sister,Roman Catholic,Read and write,,Single,,,,Co Dublin,,,93925
+445752,1911,Dublin,Carr,Bridget,Tivoli Terrace East,Kingstown No. 3,16,F,37,Sister in Law,R C,Read and write,Domestic Unemployed,Single,,,,City Limerick,,,98904
+449242,1911,Dublin,Carr,Mary Meridith,Tivoli Terrace South,Kingstown No. 3,56,F,14,Head of Family,Church of Ireland,Read and write,Honary Superentendent Kingston Millers,Single,,,,City of Dublin,,,99018
+455208,1911,Dublin,Carr,John H,"York Road, Part of",Kingstown No. 3,37,M,61,Head of Family,Roman Catholic,Read and write,Follow of the Royal College of Veterinary Surgeons London,Married,14,,,Co Dublin,,,99464
+455210,1911,Dublin,Carr,Mary Teresa,"York Road, Part of",Kingstown No. 3,34,F,61,Wife,Roman Catholic,Read and write,,Married,14,,,Co Dublin,,,99464
+455214,1911,Dublin,Carr,John,"York Road, Part of",Kingstown No. 3,70,M,61,Father,Roman Catholic,Read and write,Retired Grocer,Married,43,,,Co Carlow,,,99464
+455218,1911,Dublin,Carr,Catherine,"York Road, Part of",Kingstown No. 3,73,F,61,Mother,Roman Catholic,Read and write,,Married,43,7,1,Co Clare,,,99464
+456124,1911,Dublin,Carr,Teresa,Albert Road,Kingstown No. 4,20,F,25.1,General Servant Domestic,Roman Catholic,Read and write,General Domestic Servant,Single,,,,Co Dublin,,,96499
+460642,1911,Dublin,Carr,Hannah,Roebuck,Dundrum,23,F,34,Servant,Roman Catholic,Read and write,Housemaid,Single,,,,Co Galway,,,94753
+462648,1911,Dublin,Carr,Peter,St. Paul's Street,Arran Quay,50,M,17,Head of Family,R Catholic,Can read and write,Labourer,Married,34,7,7,Co Meath,English,,100910
+462736,1911,Dublin,Carr,Kate,St. Paul's Street,Arran Quay,50,F,17,Wife,R Catholic,Can read and write,,Married,34,7,7,City Dublin,,,100910
+462737,1911,Dublin,Carr,Sarah,St. Paul's Street,Arran Quay,23,F,17,Daughter,R Catholic,Can read and write,Cop Maker,Single,,,,City Dublin,,,100910
+462738,1911,Dublin,Carr,James,St. Paul's Street,Arran Quay,15,M,17,Son,R Catholic,Can read and write,Serving Line,Single,,,,City Dublin,,,100910
+462977,1911,Dublin,Carr,George,St. Paul's Street,Arran Quay,41,M,22,Head of Family,Roman Catholic,Read and write,Labourer,Married,17,10,6,Dublin City,,,100918
+462996,1911,Dublin,Carr,Mary,St. Paul's Street,Arran Quay,39,F,22,Wife,Roman Catholic,Read and write,,Married,17,10,6,Dublin City,,,100918
+462997,1911,Dublin,Carr,Lizzie,St. Paul's Street,Arran Quay,15,F,22,Daughter,Roman Catholic,Read and write,Apprentice Bost Chemist,Single,,,,Dublin City,,,100918
+462998,1911,Dublin,Carr,Mary,St. Paul's Street,Arran Quay,13,F,22,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Dublin City,,,100918
+462999,1911,Dublin,Carr,Christina,St. Paul's Street,Arran Quay,11,F,22,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Dublin City,,,100918
+463000,1911,Dublin,Carr,Margaret,St. Paul's Street,Arran Quay,6,F,22,Daughter,Roman Catholic,Cannot read,Scholar,Single,,,,Dublin City,,,100918
+463002,1911,Dublin,Carr,Annie,St. Paul's Street,Arran Quay,4,F,22,Daughter,Roman Catholic,Cannot read,,Single,,,,Dublin City,,,100918
+463003,1911,Dublin,Carr,George,St. Paul's Street,Arran Quay,2,M,22,Son,Roman Catholic,Cannot read,,Single,,,,Dublin City,,,100918
+465381,1911,Dublin,Carr,Elizabeth,Albert Road,Kingstown No. 4,30,F,63,Servant Domestic,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Wexford,,,96902
+465731,1911,Dublin,Carr,Bridget,"Merrion Street, Upper",South Dock,25,F,27,Servant,Roman Catholic,Read and write,Parlour Maid,Single,,,,England,,,86805
+466662,1911,Dublin,Carr,Thomas,Red Cow Lane,Arran Quay,56,M,2,Head of Family,Roman Catholic,Cannot read,Carrier,Single,,,,Dublin,English,,101147
+466664,1911,Dublin,Carr,Mary Ann,Red Cow Lane,Arran Quay,86,F,2,Mother,R Catholic,Cannot read,,Widow,,,,Dublin,English,,101147
+466665,1911,Dublin,Carr,Catherine,Red Cow Lane,Arran Quay,38,F,2,Sister,R Catholic,Cannot read,,Single,,,,Dublin,English,,101147
+468119,1911,Dublin,Carr,Margaret,Churchtown Lower,Milltown,76,F,23,Widow,Church of Ireland,Read and write,,Widow,14,6,4,Dublin,,,97067
+468121,1911,Dublin,Carr,Sophia,Churchtown Lower,Milltown,38,F,23,Daughter,Church of Ireland,Read and write,Dressmaker,Single,,,,Co Dublin,,,97067
+471770,1911,Dublin,Carr,Sarah,Coldwell St.,Kingstown No. 4,68,F,30,Head of Family,Irish Church,Read write,Income from Lover Property,Single,,,,Co Wicklow,,,99551
+472839,1911,Dublin,Carr,Margaret,"Elmwood Avenue, Upper",Rathmines & Rathgar East,60,F,23,Head of Family,Roman Catholic,Read and write,,Single,,,,Co Dublin,,,51564
+474596,1911,Dublin,Carr,Bridget,"South Circular Road, South Side",Usher's Quay,87,F,47,Inmate,Roman Catholic,Read and write,Formerly Housekeeper,Single,,,,Co Dublin Dunboyne,,,64631
+474846,1911,Dublin,Carr,Jessie Beatrice,Elmgrove,Rathmines & Rathgar East,34,F,31.1,Head of Family,Church of Ireland,Read and write,Annuity,Widow,,,,Queen's Co,,,52225
+475869,1911,Dublin,Carr,Alice,Harold's Cross Road,Rathmines & Rathgar West,21,F,21.2,,,,,,,,,,,,66900
+476072,1911,Dublin,Carr,Eliza,"York Road, Part of",Kingstown No. 1,10,F,19.2,,Church of Ireland,Read and write,Inmate,Single,,,,Co Donegal,,,99200
+476130,1911,Dublin,Carr,Andrew,"York Road, Part of",Kingstown No. 1,6,M,19.2,,Church of Ireland,Read and write,Inmate,Single,,,,Co Donegal,,,99200
+477418,1911,Dublin,Carr,Annie,Brunswick St. North,Arran Quay,50,F,4.3,,,,,,,,,,,,61568
+499020,1911,Antrim,Carr,John Joseph,Fleet Street,Dock Ward (Belfast Clifton),67,M,37,Head of Family,Roman Catholic,Read and write,Coastguard Pensioner,Widower,,,,Wales,English,,131630
+499022,1911,Antrim,Carr,Anne Elizabeth,Fleet Street,Dock Ward (Belfast Clifton),26,F,37,Daughter,Roman Catholic,Read and write,Tobacco Packer,Single,,,,Co Antrim,English,,131630
+499023,1911,Antrim,Carr,Peter Joseph,Fleet Street,Dock Ward (Belfast Clifton),19,M,37,Son,Roman Catholic,Read and write,Apprentice Plater,Single,,,,Belfast,English,,131630
+510405,1911,Antrim,Carr,Catherine,Victoria Square,St. Anne's Ward,27,F,39.2,Boarder,Roman Catholic,Read and write,Painter,Single,,,,Belfast,,,133999
+510806,1911,Antrim,Carr,Bridget,Waring Street(part of),St. Anne's Ward,27,F,5,Servant,Roman Catholic,Read and write,Waitress Domestic Servant,Single,,,,Co Down,,,134014
+511573,1911,Antrim,Carr,Mary Agnes,Cavehill Road,"Clifton, Belfast Urban No. 2",27,F,28,Servant,R C,Read and write,Cook Domestic Servant,Single,,,,Co Antrim,English,,134153
+530248,1911,Antrim,Carr,Sarah,Ballycor Road,Ballyclare Urban,73,F,5,Boarder,Presbyterian,Yes read and write,Private,Widow,,,,Co Antrim,English,,109319
+530334,1911,Antrim,Carr,Francis,Strathaden Street,Dock Ward,28,M,64,Head of Family,Roman Catholic,Read and write,Electrical Engineer (Master),Married,3,,,Belfast,,,138657
+530335,1911,Antrim,Carr,Elizabeth,Strathaden Street,Dock Ward,28,F,64,Wife,Roman Catholic,Read and write,,Married,3,1,1,Belfast,,,138657
+530336,1911,Antrim,Carr,Francis,Strathaden Street,Dock Ward,,,64,Son,Roman Catholic,No,Scholar,Single,,,,Belfast,,,138657
+546825,1911,Antrim,Carr,James,Mountcollyer Road,Duncairn,27,M,38,Head of Family,Church of Ireland,Read and write,Ship Steward,Widower,,,,England,,,141938
+550540,1911,Antrim,Carr,Michael D,Ponsonby Avenue,Duncairn,60,M,31,Head of Family,Catholic,Read and write,Accountant,Married,,,,"Kilmacow, Co Kilkenny",,,142584
+550541,1911,Antrim,Carr,Annie M,Ponsonby Avenue,Duncairn,56,F,31,Wife,Catholic,Read and write,,Married,34,10,7,"Thurles, Co Tipperary",,,142584
+550542,1911,Antrim,Carr,Annie M,Ponsonby Avenue,Duncairn,27,F,31,Daughter,Catholic,Read and write,Stenographer,Single,,,,Limerick City,,,142584
+553725,1911,Antrim,Carr,Veronica,Tramway Street,Duncairn,30,F,7,Head of Family,Roman Catholic,Read and write,,Married,8,5,4,England,,,143141
+553726,1911,Antrim,Carr,Alice,Tramway Street,Duncairn,5,F,7,Daughter,Roman Catholic,Read and write,,Single,,,,England,,,143141
+553728,1911,Antrim,Carr,Cathleen,Tramway Street,Duncairn,4,F,7,Daughter,Roman Catholic,Cannot read,,Single,,,,England,,,143141
+553729,1911,Antrim,Carr,Mary P,Tramway Street,Duncairn,2,F,7,Daughter,Roman Catholic,Cannot read,,Single,,,,Belfast,,,143141
+553730,1911,Antrim,Carr,Veronica,Tramway Street,Duncairn,0,F,7,Daughter,Roman Catholic,Cannot read,,Single,,,,Belfast,,,143141
+562344,1911,Antrim,Carr,Michael,Cliftonville Road,Clifton,59,M,4,Head of Family,Roman Catholic,Read and write,Pawnbroker,Married,31,6,5,Co Down,,,144997
+562345,1911,Antrim,Carr,Alice,Cliftonville Road,Clifton,58,F,4,Wife,Roman Catholic,Read and write,,Married,31,6,5,Belfast,,,144997
+562346,1911,Antrim,Carr,Mary,Cliftonville Road,Clifton,19,F,4,Daughter,Roman Catholic,Read and write,,Single,1,,,Belfast,,,144997
+565384,1911,Antrim,Carr,Mary,Campbell's Row,Smithfield Ward,62,F,8,Head of Family,Roman Catholic,Cannot read,,Widow,,,,Co Dublin,,,154910
+565392,1911,Antrim,Carr,Sarah,Campbell's Row,Smithfield Ward,25,F,8,Daughter,Roman Catholic,Read and write,Spinner - Flax,Married,2,2,2,Co Dublin,,,154910
+565529,1911,Antrim,Carr,Joseph,Cargill Court,Smithfield Ward,0,M,8,Nephew,Church of Ireland,Cannot read,,Single,,,,Belfast,,,154941
+575165,1911,Down,Carr,Michael,Ballynafeigh,Ormeau,80,M,2.2,Inmate,Roman Catholic,Read and write,Tailor,Single,,,,Co Tyrone,,,209894
+575273,1911,Down,Carr,Mary,Ballynafeigh,Ormeau,60,F,7,Sister of Good Shepherd,Roman Catholic,Read and write,Religions of the Good Shepherd,Single,,,,Kerry,English,,209909
+578522,1911,Down,Carr,Robert John,Carrington Street,Ormeau,36,M,33,Head of Family,Church of Ireland,Read and write,Telephone Lines Man,Married,,,,Co Down,,,210867
+578523,1911,Down,Carr,Minnie,Carrington Street,Ormeau,32,F,33,Wife,Church of Ireland,Read and write,,Married,11,5,3,Co Down,,,210867
+578524,1911,Down,Carr,Annie,Carrington Street,Ormeau,5,F,33,Daughter,Church of Ireland,Cannot read,,Single,,,,Belfast,,,210867
+578525,1911,Down,Carr,Ellen,Carrington Street,Ormeau,3,F,33,Daughter,Church of Ireland,Cannot read,,Single,,,,Belfast,,,210867
+578526,1911,Down,Carr,Robert John,Carrington Street,Ormeau,1,M,33,Son,Church of Ireland,Cannot read,,Single,,,,Belfast,,,210867
+592189,1911,Down,Carr,Prudence,Carnew,Garvaghy,48,F,29,Servant,Presbyterian,Read and write,General Servant,Single,,,,Down,,,214037
+611696,1911,Antrim,Carr,Agnes,King Street (part of),St. Anne's Ward,78,F,16,Head of Family,Church of Ireland,Read and write,,Single,,,,Co Antrim,,,133678
+623722,1911,Antrim,Carr,Alexander,Rathdrum Street,Windsor,39,M,37,Head of Family,Church of Ireland,Read and write,Gardener,Married,,,,Co Antrim,,,154324
+623723,1911,Antrim,Carr,Mary Ann,Rathdrum Street,Windsor,34,F,37,Wife,Church of Ireland,Read and write,,Married,10,6,5,Co Antrim,,,154324
+623724,1911,Antrim,Carr,Joseph M,Rathdrum Street,Windsor,9,M,37,Son,Church of Ireland,Read and write,Scholar,Single,,,,Belfast City,,,154324
+623725,1911,Antrim,Carr,Alexander,Rathdrum Street,Windsor,8,M,37,Son,Church of Ireland,Read and write,Scholar,Single,,,,Belfast City,,,154324
+623726,1911,Antrim,Carr,Albert,Rathdrum Street,Windsor,7,M,37,Son,Church of Ireland,Read and write,Scholar,Single,,,,Belfast City,,,154324
+623727,1911,Antrim,Carr,Gwendoline M,Rathdrum Street,Windsor,5,F,37,Daughter,Church of Ireland,Cannot read,Scholar,Single,,,,Belfast City,,,154324
+623728,1911,Antrim,Carr,Margaretta,Rathdrum Street,Windsor,2,F,37,Daughter,Church of Ireland,Cannot read,,Single,,,,Belfast City,,,154324
+623729,1911,Antrim,Carr,Mary Jane,Rathdrum Street,Windsor,70,F,37,Mother,Church of Ireland,Cannot read,,Widow,,,,Co Antrim,,,154324
+624940,1911,Down,Carr,Nicholas,Ballyroney,Tirkelly,47,M,82,Head of Family,Roman Catholic,Read and write,Farmer,Married,4,,2,Co Down,,,205094
+624941,1911,Down,Carr,Mary,Ballyroney,Tirkelly,27,F,82,Wife,Roman Catholic,Read and write,,Married,4,2,2,Co Down,,,205094
+624942,1911,Down,Carr,Ellen,Ballyroney,Tirkelly,4,F,82,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Down,,,205094
+624943,1911,Down,Carr,Michael Charles,Ballyroney,Tirkelly,0,M,82,Son,Roman Catholic,Cannot read,,Single,,,,Co Down,,,205094
+624944,1911,Down,Carr,Michael,Ballyroney,Tirkelly,49,M,82,Brother,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Down,,,205094
+626319,1911,Down,Carr,Mary,Balloolymore,Balloolymore,67,F,23,Sister,Presbyterian Church,Cannot read,,Single,,,,County Down,,,205383
+638657,1911,Down,Carr,Maggie,Ravenhill Road,Ormeau,37,F,53.1,Visitor,Roman Catholic,Read and write,General Servant,Married,,,,Co Armagh,,,216613
+647390,1911,Down,Carr,Henry,Willowfield Street,Ormeau,66,M,69,Head of Family,Church of Ireland,Read and write,Brick Layer Labourer,Married,27,6,5,England,,,218255
+647391,1911,Down,Carr,Mary,Willowfield Street,Ormeau,53,F,69,Wife,Protestant,Read and write,,,,,,Co Cork,,,218255
+647392,1911,Down,Carr,Mary,Willowfield Street,Ormeau,24,F,69,Daughter,Protestant,Read and write,,Single,,,,England,,,218255
+647393,1911,Down,Carr,George,Willowfield Street,Ormeau,21,M,69,Son,Protestant,Read and write,Labourer,,,,,England,,,218255
+647394,1911,Down,Carr,Victoria,Willowfield Street,Ormeau,18,F,69,Daughter,Protestant,Read and write,,,,,,Belfast,,,218255
+647395,1911,Down,Carr,Ada,Willowfield Street,Ormeau,16,F,69,Daughter,Protestant,Read and write,,,,,,Belfast,,,218255
+647396,1911,Down,Carr,Lucy,Willowfield Street,Ormeau,4,F,69,Daughter,Protestant,Protestant,,,,,,"Belfast, Ireland",,,218255
+670407,1911,Down,Carr,Cuthbert,Bloomdale Street,Pottinger (part of),39,M,13,Head of Family,Non Sectarian,Read and write,Shipwright,Married,,,,Co Durham City,,,227562
+670408,1911,Down,Carr,Susanna,Bloomdale Street,Pottinger (part of),33,F,13,Wife,Non Sectarian,Read and write,,Married,1,1,1,City of Belfast,,,227562
+670409,1911,Down,Carr,Clementine,Bloomdale Street,Pottinger (part of),14,F,13,Daughter,Non Sectarian,Read and write,Scholar,Single,,,,Londonderry City,,,227562
+670410,1911,Down,Carr,Mary Stewart,Bloomdale Street,Pottinger (part of),10,F,13,Daughter,Non Sectarian,Read and write,Scholar,Single,,,,Londonderry City,,,227562
+670411,1911,Down,Carr,Margaret Moffett,Bloomdale Street,Pottinger (part of),0,F,13,Daughter,Non Sectarian,Cannot read,,Single,,,,City of Belfast,,,227562
+694582,1911,Down,Carr,George,Clough Town,Clough,59,M,28,Head of Family,Roman Catholic,Read and write,Blacksmith,Married,,,,Co Down,,,235998
+694583,1911,Down,Carr,Sarah,Clough Town,Clough,45,F,28,Wife,Roman Catholic,Cannot read,,Married,17,9,4,Co Down,,,235998
+694584,1911,Down,Carr,George,Clough Town,Clough,14,M,28,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Down,,,235998
+694585,1911,Down,Carr,Felix,Clough Town,Clough,12,M,28,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Down,,,235998
+694586,1911,Down,Carr,Rosina,Clough Town,Clough,11,F,28,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Down,,,235998
+694587,1911,Down,Carr,Mary Sarah,Clough Town,Clough,8,F,28,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Down,,,235998
+694592,1911,Down,Carr,Lizzie,Clough Town,Clough,17,F,29,Sister in Law,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Down,,,235999
+694782,1911,Down,Carr,John,Ballykinlar Middle,Clough,52,M,7,Head of Family,Catholic Roman,Read write,Farmer,Married,9,,,Co Down,English,,236050
+694783,1911,Down,Carr,Sarah,Ballykinlar Middle,Clough,41,F,7,Wife,Catholic Roman,Read write,Farmer Wife,Married,,6,5,Co Down,English,,236050
+694784,1911,Down,Carr,Willie,Ballykinlar Middle,Clough,8,M,7,Son,Catholic R,Read write,Farmer Son,Single,,,,Co Down,English,,236050
+694785,1911,Down,Carr,Annie,Ballykinlar Middle,Clough,6,F,7,Daughter,Catholic R,Read write,Farmer Daughter,Single,,,,Co Down,English,,236050
+694786,1911,Down,Carr,Mary,Ballykinlar Middle,Clough,4,F,7,Daughter,Catholic R,Catholic R,Farmers Daughter,Single,,,,Co Down,English,,236050
+694787,1911,Down,Carr,Sarah,Ballykinlar Middle,Clough,3,F,7,Daughter,Catholic R,Catholic R,Farmers Daughter,Single,,,,Co Down,English,,236050
+694788,1911,Down,Carr,Kathleen,Ballykinlar Middle,Clough,2,F,7,Daughter,Catholic R,Catholic R,Farmers Daughter,Single,,,,Co Down,English,,236050
+694798,1911,Down,Carr,Ann,Ballykinlar Middle,Clough,77,F,10,Head of Family,R Catholic,R Catholic,Farmer,Widow,50,10,7,Co Down,,,236053
+694799,1911,Down,Carr,Peter,Ballykinlar Middle,Clough,40,M,10,Son,R Catholic,Read and write,Farmers Son,Single,,,,Co Down,,,236053
+694800,1911,Down,Carr,William,Ballykinlar Middle,Clough,34,M,10,Son,R Catholic,Read and write,Farmers Son,Single,,,,Co Down,,,236053
+695871,1911,Down,Carr,Hugh,Moneylane,Dundrum,91,M,11,Head of Family,Roman Catholic,Cannot read,Labourer,Single,,,,Co Down,,,236274
+697141,1911,Down,Carr,Edward,Main Street,Dundrum,45,M,125,Head of Family,Roman Catholic,Read and write,Labourer General,Single,,,,Co Down,English,,236553
+697632,1911,Down,Carr,James,Drumonaghan,Seaforde,20,M,14,Servant,Catholic,Read and write,Farm Servant,Single,,,,Co Down,English,,236660
+697795,1911,Down,Carr,Marion,Drumaroad,Seaforde,34,F,27,Servant,Roman Catholic,Read and write,Servant Domestic,Single,,,,Co Down,,,236700
+698609,1911,Down,Carr,Mary,Ballymote Upper,Downpatrick Rural,23,F,5,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Down,,,236890
+699356,1911,Down,Carr,William,Russell's Quarter,Downpatrick Rural,33,M,5.1,,Roman Catholic,Read and write,Asylum Attendent,Married,,,,Co Down,,,236990
+703751,1911,Down,Carr,John,Ballinagross Upper,Ardglass,55,M,11,Head of Family,Roman Catholic,Cannot read,General Labourer,Married,,,,Down,,,238413
+703752,1911,Down,Carr,Catherine,Ballinagross Upper,Ardglass,52,F,11,Wife,Roman Catholic,Read and write,,Married,26,7,5,Down,,,238413
+703753,1911,Down,Carr,James,Ballinagross Upper,Ardglass,24,M,11,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Down,,,238413
+703754,1911,Down,Carr,Elizabeth,Ballinagross Upper,Ardglass,12,F,11,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Down,,,238413
+703891,1911,Down,Carr,Catherine Bridget,Dillon,Ardglass,16,F,11,Servant,Roman Catholic,Read and write,Ho Parlour Maid Domestic Servant,Single,,,,Co Down,,,238439
+704288,1911,Down,Carr,Bridget,Bright,Killough,3,F,18,Grand Daughter,Roman Catholic,Cannot read,,,,,,Belfast City,,,238526
+705749,1911,Down,Carr,George,Ballylucas,Tyrella,18,M,2,Servant,Catholic,Read and write,Farm Servant,Single,,,,Co Down,,,238877
+705772,1911,Down,Carr,David,Ballylucas,Tyrella,48,M,12,Head of Family,Roman Catholic,Read and write,Agricultural Labourer,Widow,,,,Co Down,English,,238886
+708697,1911,Down,Carr,Joseph,Corporation,Killyleagh,84,M,59,Head of Family,Presbyterian,Read and write,Farmer,Widower,38,3,2,Co Down,,,239831
+708703,1911,Down,Carr,William,Corporation,Killyleagh,33,M,61,Head of Family,Presbyterian,Read and write,No Profession,Married,3,,,Down,,,239833
+708705,1911,Down,Carr,Gwendoline Clare,Corporation,Killyleagh,30,F,61,Wife,Church of Ireland,Read and write,,Married,3,,,Limerick,,,239833
+710247,1911,Antrim,Carr,Flora,Agolagh,Cushendall,35,F,2,Head of Family,Roman Catholic,Read and write,Professor of Music,Widow,,,,Scotland,,,114387
+735700,1911,Down,Carr,William John,Woodcote Avenue,Pottinger (part of),48,M,10,Head of Family,Episcopalian,Read and write,Time Keeper,Married,17,,,Co Wicklow,,,229506
+735701,1911,Down,Carr,Annie Susan,Woodcote Avenue,Pottinger (part of),43,F,10,Wife,Episcopalian,Read and write,Dress Maker,Married,17,4,4,"Bymouth, England",,,229506
+735702,1911,Down,Carr,Samuel Wilfred,Woodcote Avenue,Pottinger (part of),15,M,10,Son,Episcopalian,Read and write,Printer,Single,,,,Belfast,,,229506
+735703,1911,Down,Carr,William Albert,Woodcote Avenue,Pottinger (part of),13,M,10,Son,Episcopalian,Read and write,Scholar,Single,,,,Belfast,,,229506
+735704,1911,Down,Carr,Elizabeth Eileen,Woodcote Avenue,Pottinger (part of),12,F,10,Daughter,Episcopalian,Read and write,Scholar,Single,,,,Belfast,,,229506
+735705,1911,Down,Carr,Hendy John,Woodcote Avenue,Pottinger (part of),8,M,10,Son,Episcopalian,Read and write,Scholar,Single,,,,Belfast,,,229506
+737160,1911,Down,Carr,Kathleen,Belmont Avenue,Victoria (part of),24,F,2,Boarder,Roman Catholic,Read and write,Dress Maker,Single,,,,Co Galway,Irish and English,,229784
+747933,1911,Down,Carr,Rose,High Street,Hollywood Urban,45,F,4,Servant,Roman Catholic,Read and write,General Servant Domestic,Married,10,,,Tyrone,,,233145
+753113,1911,Down,Carr,Margaret,Bridge Street,Downpatrick,74,F,66,Head of Family,Roman Catholic,Read and write,,Widow,,,,Co Down,English,,237067
+753350,1911,Down,Carr,Richard,Circular Road,Downpatrick,24,M,10,Boarder,Roman Catholic,Read and write,Clerk,Single,,,,County Down,,,237117
+753377,1911,Down,Carr,Mary Ann,Circular Road,Downpatrick,62,F,14,Head of Family,Roman Catholic,Read and write,Grocer Wine and Speirt Merchant,Widow,44,9,5,Co Down,,,237121
+753378,1911,Down,Carr,Richard Jno,Circular Road,Downpatrick,40,M,14,Son,Roman Catholic,Read and write,Mineral Water Man factor,Single,,,,Co Down,,,237121
+753379,1911,Down,Carr,Agnes,Circular Road,Downpatrick,28,F,14,Daughter,Roman Catholic,Read and write,,Single,,,,Co Down,,,237121
+753380,1911,Down,Carr,Mary L,Circular Road,Downpatrick,24,F,14,Daughter,Roman Catholic,Read and write,,Single,,,,Co Down,,,237121
+753466,1911,Down,Carr,Catherine,Circular Road,Downpatrick,13,F,34.1,Servant,R Catholic,Read and write,Servant Domestic,Single,,,,Co Down,,,237142
+753787,1911,Down,Carr,James,Fountain Street,Downpatrick,28,M,7,Head of Family,Roman Catholic,Read and write,Labourer,Married,,,,Co Down,,,237188
+753788,1911,Down,Carr,Annie,Fountain Street,Downpatrick,27,F,7,Wife,Roman Catholic,Read and write,,Married,4,2,2,Co Down,,,237188
+753789,1911,Down,Carr,Mary Ellen,Fountain Street,Downpatrick,3,F,7,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Down,,,237188
+753790,1911,Down,Carr,Catherine,Fountain Street,Downpatrick,1,F,7,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Down,,,237188
+754279,1911,Down,Carr,Annie,Inish Street,Downpatrick,13,F,52,Orphan,R C,Can read and write,Scholar,Single,,,,Co Down,,,237274
+754280,1911,Down,Carr,Tereas,Inish Street,Downpatrick,6,F,52,Orphan,R C,Can read and write,Scholar,Single,,,,Co Down,,,237274
+754281,1911,Down,Carr,Ellen,Inish Street,Downpatrick,12,F,52,Orphan,R C,Can read and write,Scholar,Single,,,,Co Down,,,237274
+754581,1911,Down,Carr,William,John Street,Downpatrick,55,M,9,Head of Family,Roman Catholic,Read and write,General Labourer,Widower,37,8,7,"Downpatrick, Co Down",English,,237333
+754582,1911,Down,Carr,Matthew,John Street,Downpatrick,27,M,9,Son,Roman Catholic,Read and write,Van Driver,Single,,,,"Downpatrick, Co Down",English,,237333
+754583,1911,Down,Carr,Annie,John Street,Downpatrick,20,F,9,Daughter,Roman Catholic,Read and write,,Single,,,,"Downpatrick, Co Down",English,,237333
+754584,1911,Down,Carr,Maggie,John Street,Downpatrick,24,F,9,Daughter,Roman Catholic,Read and write,,Single,,,,"Downpatrick, Co Down",English,,237333
+754688,1911,Down,Carr,Hugh,John Street,Downpatrick,34,M,35,Head of Family,Roman Catholic,Read and write,Coach Painter,Single,,,,"Downpatk, Down",,,237353
+754689,1911,Down,Carr,Mary,John Street,Downpatrick,69,F,35,Mother,Roman Catholic,Read and write,,Widow,,2,1,"Shirnagordda, Co Down",,,237353
+756207,1911,Down,Carr,Deborah,Scotch Street,Downpatrick,59,F,74,Wife,Roman Catholic,Read and write,,Married,31,6,5,Co Armagh,,,237645
+756209,1911,Down,Carr,Marion,Scotch Street,Downpatrick,22,F,74,Daughter,Roman Catholic,Read and write,,Single,,,,Co Down,,,237645
+756459,1911,Down,Carr,John,Rathmullan Upper,Tyrella,22,M,2,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Down,English,,238946
+756460,1911,Down,Carr,Edward,Rathmullan Upper,Tyrella,16,M,2,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Down,English,,238946
+756472,1911,Down,Carr,David,Rathmullan Upper,Tyrella,20,M,4,Servant,Romen Catholic,Read and write,Agricultural Labourer,Single,,,,"Ireland, Co Down",English,,238948
+756611,1911,Down,Carr,William,Commons of Clanmaghery,Tyrella,69,M,1,Brother in Law,Roman Catholic,Read and write,General Labour,Widower,,,,Co Down,,,238979
+756656,1911,Down,Carr,Henry,Glovet,Tyrella,24,M,5,Head of Family,Church of Ireland,Read and write,Blacksmith,Single,,,,Co Down,,,238989
+756762,1911,Down,Carr,Patrick,Tyrella North,Tyrella,64,M,21,Head of Family,Catholic,Read and write,Farmer,,,,,Co Down,,,239017
+756763,1911,Down,Carr,Margaret,Tyrella North,Tyrella,48,F,21,Wife,Catholic,Read,,Married,13,2,2,Co Down,,,239017
+756764,1911,Down,Carr,Mary,Tyrella North,Tyrella,9,F,21,Daughter,Catholic,Read and write,Scholar,Single,,,,Co Down,,,239017
+756765,1911,Down,Carr,Richard,Tyrella North,Tyrella,8,M,21,Son,Catholic,Read and write,Scholar,Single,,,,Co Down,,,239017
+757124,1911,Down,Carr,Mary,Crossgar,Crossgar,21,F,23,Daughter,Roman Catholic,Read and write,,Married,1,1,1,Co Down,,,239094
+757128,1911,Down,Carr,Thomas,Crossgar,Crossgar,0,M,23,Grand Son,Roman Catholic,Cannot read or write,,Single,,,,Co Down,,,239094
+764597,1911,Down,Carr,Elizabeth,Ballintogher,Raholp,50,F,22,Head of Family,Roman Catholic,Read only,,Single,,,,Down,,,242207
+780176,1911,Down,Carr,James,Ballykinlar Upper,Clough,54,M,1,Head of Family,Roman Catholic,Read and write,Farmer,Married,11,,,Co Down,,,243156
+780177,1911,Down,Carr,Maggie,Ballykinlar Upper,Clough,50,F,1,Wife,Roman Catholic,Read and write,,,,,,"Whitelane, England",,,243156
+780497,1911,Down,Carr,William,Drumee,Maghera,49,M,7,Head of Family,Roman Catholic,Read and write,Fisherman,Married,,,,Co Down,,,243240
+780498,1911,Down,Carr,Bridget,Drumee,Maghera,45,F,7,Wife,Roman Catholic,Read and write,,Married,22,8,4,Co Down,,,243240
+780499,1911,Down,Carr,John,Drumee,Maghera,12,M,7,Son,Roman Catholic,Read and write,Scholar,,,,,Co Down,,,243240
+780501,1911,Down,Carr,William,Drumee,Maghera,10,M,7,Son,Roman Catholic,Read and write,Scholar,,,,,Co Down,,,243240
+780502,1911,Down,Carr,Ellen,Drumee,Maghera,6,F,7,Daughter,Roman Catholic,Read and write,Scholar,,,,,Co Down,,,243240
+780503,1911,Down,Carr,Catherine,Drumee,Maghera,1,F,7,Daughter,,,,,,,,Co Down,,,243240
+781080,1911,Down,Carr,Mary Anne,Bryansford Road,Newcastle,31,F,5,General Domestic Servant,Church of Ireland,Read and write,Domestic - General Servant,Single,,,,Co Down,,,243367
+781452,1911,Down,Carr,Thomas,King Street,Newcastle,24,M,58,Head of Family,Church of Ireland,Read and write,Labourer (General),Single,,,,Co Down,,,243443
+781799,1911,Down,Carr,William,Main Street,Newcastle,38,M,76,Head of Family,Church of Ireland,Read and write,Gardener Domestic Servant,Married,0,,,"Newcastle, Co Down",,,243508
+781801,1911,Down,Carr,Susan,Main Street,Newcastle,30,F,76,Wife,Church of Ireland,Read and write,,Married,0,,,"Ballymena, Co Down",,,243508
+787075,1911,Down,Carr,Elizabeth,Glasdrumman,Mullartown,46,F,24,Head of Family,Roman Catholic,Read and right,Seamstress,Single,,,,Co Down,English,,244469
+787144,1911,Down,Carr,Sarah,Glasdrumman,Mullartown,88,F,38,Head of Family,Roman Catholic,Cannot read,Farmer,Widow,,,,Co Down,,,244482
+787145,1911,Down,Carr,John,Glasdrumman,Mullartown,50,M,38,Son,Roman Catholic,Cannot read,Farmers Son,Single,,,,Co Down,,,244482
+787169,1911,Down,Carr,Rose,Glasdrumman,Mullartown,56,F,43,Head of Family,Roman Catholic,Cannot read or write,House Keeper,Widow,,5,3,"Glassdrummond, Co Down",,,244486
+787170,1911,Down,Carr,Nicholas,Glasdrumman,Mullartown,24,M,43,Son,Roman Catholic,Read and write,Stone Cutter,Single,,,,"Glassdrummond, Co Down",,,244486
+787171,1911,Down,Carr,Hugh,Glasdrumman,Mullartown,19,M,43,Son,Roman Catholic,Read and write,Stone Cutter,Single,,,,"Glassdrummond, Co Down",,,244486
+787210,1911,Down,Carr,John Joseph,Glasdrumman,Mullartown,38,M,53,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Co Down,English and Irish,,244496
+787211,1911,Down,Carr,Hariet,Glasdrumman,Mullartown,40,F,53,Sister,Roman Catholic,Read and write,Embroidery Agent,Single,,,,Co Down,,,244496
+787213,1911,Down,Carr,Nicholas,Glasdrumman,Mullartown,49,M,55,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Down,English,,244498
+787214,1911,Down,Carr,Elizabeth,Glasdrumman,Mullartown,42,F,55,Wife,Roman Catholic,Read and write,,Married,20,,,Co Down,English,,244498
+787225,1911,Down,Carr,Daniel,Glasdrumman,Mullartown,48,M,59,Head of Family,Roman Catholic,Read and write,Seaman,Married,,,,Co Down,,,244502
+787226,1911,Down,Carr,Ellen,Glasdrumman,Mullartown,39,F,59,Wife,Roman Catholic,Read and write,,Married,3,1,1,Co Down,,,244502
+787227,1911,Down,Carr,Willie,Glasdrumman,Mullartown,2,M,59,Son,Roman Catholic,Cannot read,,,,,,,,,244502
+789208,1911,Down,Carr,Edward,Mullartown,Mullartown,46,M,102,Head of Family,Roman Catholic,Read and write,Stonecutter,Married,,,,Co Down,,,244882
+789209,1911,Down,Carr,Flora,Mullartown,Mullartown,39,F,102,Wife,Roman Catholic,Read and write,,Married,8,4,3,Co Down,,,244882
+789210,1911,Down,Carr,Edward,Mullartown,Mullartown,7,M,102,Son,Roman Catholic,Can read,Scholar,Single,,,,Co Down,,,244882
+789211,1911,Down,Carr,Mannie,Mullartown,Mullartown,5,F,102,Daughter,Roman Catholic,Can read,Scholar,Single,,,,Co Down,,,244882
+789212,1911,Down,Carr,John,Mullartown,Mullartown,3,M,102,Son,Roman Catholic,Cannot read,,Single,,,,Co Down,,,244882
+789334,1911,Down,Carr,Christopher,Mullartown,Mullartown,32,M,131,Head of Family,R Catholic,Read and rite,Farm Servant,Married,,,,Co Down,,,244906
+789335,1911,Down,Carr,Sraha,Mullartown,Mullartown,27,F,131,Wife,Roman Catholic,Read and rite,,Married,2,,,Co Down,,,244906
+792872,1911,Down,Carr,James,Newry Street,Kilkeel,91,M,46,Head of Family,Roman Catholic,Cannot read,,Married,,,,Co Down,,,245606
+792875,1911,Down,Carr,Susan,Newry Street,Kilkeel,68,F,46,Wife,Roman Catholic,Cannot read,,Married,24,1,1,Co Down,,,245606
+813509,1911,Down,Carr,Stephen,Grinan,Newry Rural,26,M,9,Head of Family,Roman Catholic,Read and write,Farmer,Married,4,,,Co Down,English,,254241
+813510,1911,Down,Carr,Lizzie,Grinan,Newry Rural,23,F,9,Wife,Roman Catholic,Read and write,Farmers Wife,Married,4,2,2,Co Down,English,,254241
+813511,1911,Down,Carr,Joseph,Grinan,Newry Rural,3,M,9,Son,Roman Catholic,Roman Catholic,Farmers Son,Single,,,,Co Down,English,,254241
+813512,1911,Down,Carr,Henry,Grinan,Newry Rural,1,M,9,Son,Roman Catholic,Roman Catholic,Farmers Son,Single,,,,Co Down,,,254241
+813618,1911,Antrim,Carr,Patrick J,Lawn View Place,Ballymena Town,33,M,5,Head of Family,Roman Catholic,Read and write,Policeman R. I. C.,Married,,,,Co Donegal,,,116765
+813629,1911,Antrim,Carr,Kathleen A,Lawn View Place,Ballymena Town,25,F,5,Wife,Roman Catholic,Read and write,,Married,1,,,Co Roscommon,,,116765
+815390,1911,Down,Carr,Elizabeth,Caulfield Place,Newry West Urban,43,F,14,Boarder,Roman Catholic,Read and write,Seamstress,Single,,,,County Down,,,254574
+815587,1911,Down,Carr,Michael,Cecil Street,Newry West Urban,44,M,46,Head of Family,R Catholic,Read write,Carpenter,Married,20,10,8,Co Down,,,254605
+815588,1911,Down,Carr,Mary,Cecil Street,Newry West Urban,40,F,46,Wife,R Catholic,Read write,,Married,20,10,8,Co Down,,,254605
+815590,1911,Down,Carr,Elizabith J,Cecil Street,Newry West Urban,17,F,46,Daughter,R Catholic,Read write,,Single,,,,Co Down,,,254605
+815591,1911,Down,Carr,Winefred,Cecil Street,Newry West Urban,15,F,46,Daughter,R Catholic,Read write,,Single,,,,Co Down,,,254605
+815592,1911,Down,Carr,Michael J,Cecil Street,Newry West Urban,9,M,46,Son,R Catholic,Read write,Scholar,Single,,,,Co Down,,,254605
+815593,1911,Down,Carr,Felix,Cecil Street,Newry West Urban,6,M,46,Son,R Catholic,R Catholic,,Single,,,,Co Down,,,254605
+815594,1911,Down,Carr,James,Cecil Street,Newry West Urban,3,M,46,Son,R Catholic,R Catholic,,Single,,,,Co Down,,,254605
+815595,1911,Down,Carr,Norah,Cecil Street,Newry West Urban,0,F,46,Daughter,R Catholic,R Catholic,,Single,,,,Co Down,,,254605
+823675,1911,Down,Carr,Mary an,The Mall,Newry North Urban,65,F,3,Boarder,Roman Catholic,Read and write,Seamstress,Single,,,,Co Armagh,,,256115
+825327,1911,Down,Carr,Elizabeth,Bridewell Row,Newry South,56,F,5,Head of Family,Roman Catholic,Cannot read,House Keeper,Widow,,,,Co Down,,,256433
+825328,1911,Down,Carr,John,Bridewell Row,Newry South,21,M,5,Son,Roman Catholic,Read write,Tailor,Single,,,,Liverpool,,,256433
+825329,1911,Down,Carr,Luke,Bridewell Row,Newry South,18,M,5,Son,Roman Catholic,Cannot read,[illegible] Labourer,Single,,,,Liverpool,,,256433
+826536,1911,Down,Carr,Eliza,Grants Yard,Newry South,74,F,2,Head of Family,Roman Catholic,Cannot read,Domestic Servant,Widow,40,8,1,Co Down,,,256668
+827810,1911,Down,Carr,William,Lower Water Street,Newry South,44,M,8,Head of Family,R Catholic,Read and write,Coachman,Married,,,,Co Down,,,256885
+827811,1911,Down,Carr,Mary Ann,Lower Water Street,Newry South,42,F,8,Wife,R Catholic,Read,,Married,22,18,11,Co Down,,,256885
+827812,1911,Down,Carr,William,Lower Water Street,Newry South,16,M,8,Son,R Catholic,Read and write,Shop Porter,Single,,,,Co Down,,,256885
+827813,1911,Down,Carr,Annie,Lower Water Street,Newry South,14,F,8,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Down,,,256885
+827814,1911,Down,Carr,Patrick,Lower Water Street,Newry South,11,M,8,Son,R Catholic,Read and write,Scholar,Single,,,,Co Down,,,256885
+827815,1911,Down,Carr,Thomas,Lower Water Street,Newry South,9,M,8,Son,R Catholic,Read and write,Scholar,Single,,,,Co Down,,,256885
+827816,1911,Down,Carr,Gertie,Lower Water Street,Newry South,7,F,8,Daughter,R Catholic,Read,Scholar,Single,,,,Co Down,,,256885
+827818,1911,Down,Carr,Susan,Lower Water Street,Newry South,4,F,8,Daughter,R Catholic,Cannot read,Scholar,Single,,,,Co Down,,,256885
+827819,1911,Down,Carr,Maud,Lower Water Street,Newry South,0,F,8,Daughter,R Catholic,Cannot read,,Single,,,,Co Down,,,256885
+829921,1911,Down,Carr,John,Ballynanny,Clonduff,48,M,27,Lodger,Roman Catholic,Cannot r nor w,Agl Labourer,Single,,,,Co Down,,Idiot,257315
+834411,1911,Down,Carr,Francis,Castle Lane,Rathfryland,5,F,32,Step Daughter,Presbyterian,Cannot read,,Single,,,,Co Down,,,258347
+834856,1911,Down,Carr,John,Dromore Street,Rathfryland,47,M,40,Head of Family,Catholic,Read and write,Plumber and Gasfitter,Married,20,,,Co Down,English,,258444
+834858,1911,Down,Carr,Mary Ann,Dromore Street,Rathfryland,47,F,40,Wife,Catholic,Read and write,,Married,20,4,4,Co Down,English,,258444
+834859,1911,Down,Carr,Patrick Joseph,Dromore Street,Rathfryland,18,M,40,Son,Catholic,Read and write,Farm Labourer,Single,,,,Co Down,English,,258444
+834860,1911,Down,Carr,James,Dromore Street,Rathfryland,16,M,40,Son,Catholic,Read and write,Farm Labourer,Single,,,,Co Down,English,,258444
+834861,1911,Down,Carr,Kathleen,Dromore Street,Rathfryland,13,F,40,Daughter,Catholic,Read and write,Scholar,Single,,,,Co Down,English,,258444
+834862,1911,Down,Carr,Sarah,Dromore Street,Rathfryland,11,F,40,Daughter,Catholic,Read and write,Scholar,Single,,,,Co Down,English,,258444
+835645,1911,Down,Carr,Patrick,Downpatrick Street,Rathfryland,35,M,10,Head of Family,Roman Catholic,Read and write,Coach Man,Single,,,,Co Down,English and Irish,,258613
+837536,1911,Down,Carr,John,Mayo,Clonallan Upper,32,M,59,Head of Family,Catholic Priest,Yes,Catholic Priest,[entry crossed out],,,,Co Down,Irish and English,,259046
+837537,1911,Down,Carr,Rose,Mayo,Clonallan Upper,45,F,59,Sister,Catholic,Yes,Private,Single,,,,Co Down,,,259046
+837551,1911,Down,Carr,Mary Anne,Mayo,Clonallan Upper,77,F,19,Head of Family,Roman Catholic,Cannot read,,Widow,,,,Co Down,,,259052
+837553,1911,Down,Carr,Patrick,Mayo,Clonallan Upper,24,M,21,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,England,,,259054
+837554,1911,Down,Carr,Rose,Mayo,Clonallan Upper,21,F,21,Wife,Roman Catholic,Read and write,,Married,0,,,Co Down,,,259054
+837557,1911,Down,Carr,Mary,Mayo,Clonallan Upper,67,F,21,Mother,Roman Catholic,Read and write,,Widow,,,,Co Down,,,259054
+837638,1911,Down,Carr,Mary,Mayo,Clonallan Upper,55,F,11,Head of Family,Roman Catholic,Cannot read,Taney Sewing,Single,,,,Co Down,,,259070
+837670,1911,Down,Carr,Maggie,Milltown,Clonallan Upper,15,F,2,Servant,Roman Catholic,Read and write,Servant,Single,,,,Co Armagh,,,259077
+838688,1911,Down,Carr,Christopher,Burren,Warrenpoint Rural,64,M,60,Head of Family,R Catholic,Cannot read,Farmer,Single,,,,Down,,Blind,259281
+839867,1911,Down,Carr,Eliza,Charlotte Street,Warrenpoint,72,F,9,Head of Family,The Roman Catholic Church,Cannot read,Old Age Pensioner,Widow,55,10,9,Co Down,,,259529
+839868,1911,Down,Carr,Mary,Charlotte Street,Warrenpoint,29,F,9,Daughter,The Roman Catholic Church,Read and write,General Domestic Servant,Single,,,,Co Down,,,259529
+839992,1911,Down,Carr,Thomas,Charlotte Street,Warrenpoint,40,M,35,Head of Family,Roman Catholic,Read and write,General Labourer,Married,11,4,3,Co Down,,,259554
+839993,1911,Down,Carr,Sarah,Charlotte Street,Warrenpoint,36,F,35,Wife,Roman Catholic,Read and write,,Married,11,,,Co Armagh,,,259554
+839994,1911,Down,Carr,Norah,Charlotte Street,Warrenpoint,9,F,35,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Down,,,259554
+839995,1911,Down,Carr,Kathleen,Charlotte Street,Warrenpoint,7,F,35,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Down,,,259554
+839996,1911,Down,Carr,Lizzie,Charlotte Street,Warrenpoint,3,F,35,Daughter,Roman Catholic,Roman Catholic,Scholar,Single,,,,Co Down,,,259554
+840602,1911,Down,Carr,Alice,Great George's Street,Warrenpoint,58,F,5,Boarder,Church of Ireland,Read and write,Share Holder Income From Dividends,Widow,,,,U S America,,,259679
+840752,1911,Down,Carr,Luke,Newry Street,Warrenpoint,80,M,8,Father in Law,Roman Catholic,Cannot read or write,Gardiner,Widower,,,,County Down,,,259716
+841059,1911,Down,Carr,Luke,Post Office Street,Warrenpoint,40,M,40,Boarder,Roman Catholic,Cannot read,Fireman [illegible],Widower,,,,Co Down,,,259786
+841620,1911,Down,Carr,John,Thomas Street,Warrenpoint,53,M,8,Head of Family,Roman Catholic,Read and write,Mason Stone,Married,28,,4,"Co Down, Warren-point",English,,259914
+841621,1911,Down,Carr,Ellen,Thomas Street,Warrenpoint,45,F,8,Wife,Roman Catholic,Read and write,,Married,28,10,4,England Liverpool,English,,259914
+841623,1911,Down,Carr,Hugh,Thomas Street,Warrenpoint,24,M,8,Son,Roman Catholic,Read and write,Stone Mason,Single,,,,"Co Down, Warren-point",English,,259914
+841624,1911,Down,Carr,John,Thomas Street,Warrenpoint,20,M,8,Son,Roman Catholic,Read and write,Carpenter,Single,,,,"Co Down, Warren-point",English,,259914
+841625,1911,Down,Carr,Bernard,Thomas Street,Warrenpoint,16,M,8,Son,Roman Catholic,Read and write,Scholar,Single,,,,"Co Down, Warren-point",English,,259914
+841626,1911,Down,Carr,James,Thomas Street,Warrenpoint,10,M,8,Son,Roman Catholic,Read and write,Scholar,Single,,,,"Co Down, Warren-point",English,,259914
+851153,1911,Down,Carr,Annie,Seacliffe Road,Bangor,24,F,166,Servant,Roman Catholic,Read and write,General Servant,Single,,,,Co Armagh,,,261839
+880020,1911,Antrim,Carr,Rose,Argyle Street (Belfast Urban No. 5),Wood Vale Ward,79,F,209,Head of Family,Roman Catholic,Read only,,Widow,,,,Co Monaghan,,,293503
+880022,1911,Antrim,Carr,Anne,Argyle Street (Belfast Urban No. 5),Wood Vale Ward,44,F,209,Daughter,Roman Catholic,Read and write,Flax Spinner,Single,,,,Co Monaghan,,,293503
+880023,1911,Antrim,Carr,Catherine,Argyle Street (Belfast Urban No. 5),Wood Vale Ward,40,F,209,Daughter,Roman Catholic,Read and write,Flax Spinner,Single,,,,Belfast City,,,293503
+882904,1911,Down,Carr,Thomas,Drumreagh,Rosstrevor,44,M,23,Head of Family,Roman Catholic,Read and write,National Teacher (Principle),Married,,,,County Down,,,246204
+882905,1911,Down,Carr,Catherine,Drumreagh,Rosstrevor,34,F,23,Wife,Roman Catholic,Read and write,,Married,12,2,2,Co Down,,,246204
+882906,1911,Down,Carr,Sarah Josephine,Drumreagh,Rosstrevor,11,F,23,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Down,,,246204
+882907,1911,Down,Carr,Mary Agnes,Drumreagh,Rosstrevor,3,F,23,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Down,,,246204
+890139,1911,Down,Carr,Margaret,Tullynacross Upper,Drumbeg,53,F,45,Head of Family,Church of Ireland,Read and write,,Widow,,,,Co Down,,,249207
+891229,1911,Down,Carr,Francis,Drumlough,Ballykeel,74,M,97,Head of Family,Presbyterian,Read only,Farmer and Old Age Pens,Married,,,,Co Down,,,249448
+891230,1911,Down,Carr,Ellen,Drumlough,Ballykeel,74,F,97,Wife,Presbyterian,Read and write,Old Age Penshioner,Married,44,,,Co Down,,,249448
+911630,1911,Down,Carr,Sarah Jane,Loughriscouse,Newtownards North,42,F,11,Head of Family,Presbyterian,Read and write,,Single,,2,2,Co Down,,,267537
+911631,1911,Down,Carr,William Brown,Loughriscouse,Newtownards North,14,M,11,Son,Presbyterian,Read and write,Farm Servant,,,,,Co Down,,,267537
+971380,1911,Antrim,Carr,Mary,Melbourne,Smithfield Ward,45,F,12,Head of Family,Church of Ireland,Read,,Widow,,,,Glasgow City,,,155117
+971381,1911,Antrim,Carr,Fanny,Melbourne,Smithfield Ward,22,F,12,Daughter,Church of Ireland,Read and write,Tobacco Spinner,Single,,,,Australia,,,155117
+971382,1911,Antrim,Carr,Mary,Melbourne,Smithfield Ward,20,F,12,Daughter,Church of Ireland,Read and write,Tobacco Spinner,Single,,,,Glasgow City,,,155117
+971383,1911,Antrim,Carr,Richard,Melbourne,Smithfield Ward,18,M,12,Son,Church of Ireland,Read and write,Boxmaker,Single,,,,Belfast,,,155117
+990807,1911,Antrim,Carr,Thomas James,Deramore Drive,Cromac,36,M,14,Head of Family,Unitarian,Read and write,Stork and Share Booker,Married,3,2,2,Belfast,,,159344
+990809,1911,Antrim,Carr,Mary,Deramore Drive,Cromac,28,F,14,Wife,Presbyterian,Read and write,,Married,3,2,2,Belfast,,,159344
+990810,1911,Antrim,Carr,John,Deramore Drive,Cromac,2,M,14,Son,Protestant Further Information Refused,Cannot read,,Single,,,,Belfast,,,159344
+990811,1911,Antrim,Carr,Thomas James,Deramore Drive,Cromac,1,M,14,Son,Protestant Further Information Refused,Cannot read,,Single,,,,Belfast,,,159344
+990927,1911,Antrim,Carr,Archibald Hamilton Rowan,Deramore Park,Cromac,41,M,4,Head of Family,Uniterian,Read and write,Stock Share Broker,Married,10,3,3,Belfast,,,159360
+990928,1911,Antrim,Carr,Hilda Carry,Deramore Park,Cromac,32,F,4,Wife,Church of Ireland,Read and write,,Married,10,3,3,Belfast,,,159360
+990929,1911,Antrim,Carr,James Rowan,Deramore Park,Cromac,8,M,4,Son,Uniterian,Read and write,Scholar,Single,,,,Belfast,,,159360
+990931,1911,Antrim,Carr,Margaret Betsy,Deramore Park,Cromac,7,F,4,Daughter,Uniterian,Read and write,Scholar,Single,,,,Belfast,,,159360
+990932,1911,Antrim,Carr,Archibald,Deramore Park,Cromac,1,M,4,Son,Uniterian,Cannot read or write,,Single,,,,Belfast,,,159360
+996620,1911,Antrim,Carr,Joseph,Malone Lower,St. Anne's Ward,17,M,8,,Church of Ireland,Yes,School Boy,Single,,,,Dublin,,,160379
+1008628,1911,Down,Carr,Daniel,Scarva Street,Banbridge West Urban,24,M,19,Head of Family,Roman Catholic,Read and write,Cloth Bleacher,Single,,,,Co Down,,,207206
+1008639,1911,Down,Carr,James,Scarva Street,Banbridge West Urban,21,M,19,Brother,Roman Catholic,Read and write,Labourer,Single,,,,Co Down,,,207206
+1008650,1911,Down,Carr,Edward,Scarva Street,Banbridge West Urban,15,M,19,Brother,Roman Catholic,Read and write,Mill Worker,Single,,,,Co Down,,,207206
+1008662,1911,Down,Carr,Edward,Scarva Street,Banbridge West Urban,38,M,19,Uncle,Roman Catholic,Cannot read or write,Butcher,Widower,,,,Co Down,,,207206
+1008673,1911,Down,Carr,Annie,Scarva Street,Banbridge West Urban,23,F,19,Sister,Roman Catholic,Read and write,,Single,,,,Co Down,,,207206
+1008684,1911,Down,Carr,Rose,Scarva Street,Banbridge West Urban,20,F,19,Sister,Roman Catholic,Read and write,Weaver,Single,,,,Co Down,,,207206
+1008695,1911,Down,Carr,Maggie,Scarva Street,Banbridge West Urban,17,F,19,Sister,Roman Catholic,Read and write,Weaver,Single,,,,Co Down,,,207206
+1008706,1911,Down,Carr,Maggie,Scarva Street,Banbridge West Urban,9,F,19,Niece,Roman Catholic,Read,Scolar,Single,,,,Co Down,,,207206
+1008717,1911,Down,Carr,Michael,Scarva Street,Banbridge West Urban,6,M,19,Nephew,Roman Catholic,Cannot read or write,Scolar,Single,,,,Co Down,,,207206
+1015589,1911,Antrim,Carr,Andrew,Dover Street (part of),Wood Vale Ward,49,M,30,Head of Family,Church of Ireland,Read and write,Watchmaker,Single,,,,Belfast,,,163882
+1015590,1911,Antrim,Carr,Sarah Ann,Dover Street (part of),Wood Vale Ward,46,F,30,Sister,Church of Ireland,Read and write,,Single,,,,Belfast,,,163882
+1023742,1911,Antrim,Carr,Anne,Lavina Street,Cromac,68,F,33,Wife,Church of Ireland,Read and write,,Widow,51,12,7,Co Wicklow,English,,165374
+1023743,1911,Antrim,Carr,Namurice,Lavina Street,Cromac,39,F,33,Daughter,Church of Ireland,Read and write,Stamper,Single,,,,Dublin,English,,165374
+1023744,1911,Antrim,Carr,James,Lavina Street,Cromac,37,M,33,Son,Church of Ireland,Read and write,Packer,Single,,,,Dublin,English,,165374
+1023745,1911,Antrim,Carr,Richard,Lavina Street,Cromac,32,M,33,Son,Church of Ireland,Read and write,Salesman,Single,,,,Belfast,English,,165374
+1023746,1911,Antrim,Carr,Louisa,Lavina Street,Cromac,30,F,33,Daughter,Church of Ireland,Read and write,Clerkess,Single,,,,Coy Down,English,,165374
+1023747,1911,Antrim,Carr,Robert,Lavina Street,Cromac,28,M,33,Son,Church of Ireland,Read and write,Compositor,Single,,,,Coy Down,English,,165374
+1023749,1911,Antrim,Carr,Nellie,Lavina Street,Cromac,25,F,33,Daughter,Church of Ireland,Read and write,Milliner,Single,,,,Coy Down,English,,165374
+1052772,1911,Antrim,Carr,Euphemia,Hancock,Lisburn,48,F,6,Head of Family,Church of Ireland,Read and write,Weaver Linen,Married,5,,,Co Down,,,200248
+1062668,1911,Kerry,Carr,James,Dawson's Lane,Tralee Urban (part of),39,M,9,Head of Family,Roman Catholice,Read and write,Engin Fitter,Married,12,7,7,Dublin,,,291720
+1062669,1911,Kerry,Carr,Mary,Dawson's Lane,Tralee Urban (part of),30,F,9,Wife,Roman Catholice,Read and write,,Married,12,7,7,"Aldershot, England",,,291720
+1062670,1911,Kerry,Carr,Bridget,Dawson's Lane,Tralee Urban (part of),11,F,9,Daughter,Roman Catholice,Read and write,Scholars,Single,,,,Co Kerry,,,291720
+1062671,1911,Kerry,Carr,Richard,Dawson's Lane,Tralee Urban (part of),10,M,9,Son,Roman Catholice,Read and write,Scholars,Single,,,,Co Kerry,,,291720
+1062672,1911,Kerry,Carr,Teresa,Dawson's Lane,Tralee Urban (part of),9,F,9,Daughter,Roman Catholice,Read and write,Scholars,Single,,,,Co Kerry,,,291720
+1062674,1911,Kerry,Carr,Christina,Dawson's Lane,Tralee Urban (part of),7,F,9,Daughter,Roman Catholice,Read and write,Scholars,Single,,,,Co Kerry,,,291720
+1062675,1911,Kerry,Carr,James,Dawson's Lane,Tralee Urban (part of),6,M,9,Son,Roman Catholice,Read and write,Scholars,Single,,,,Co Kerry,,,291720
+1062676,1911,Kerry,Carr,Kathleen,Dawson's Lane,Tralee Urban (part of),3,F,9,Daughter,Roman Catholice,,Scholars,Single,,,,Co Kerry,,,291720
+1062677,1911,Kerry,Carr,John Joe,Dawson's Lane,Tralee Urban (part of),1,M,9,Son,Roman Catholice,,,Single,,,,Co Kerry,,,291720
+1070435,1911,Down,Carr,Annie,Derrydramuck,Glaskermore,26,F,8,Servant,R Catholic,Read and write,Domestic Servant,Single,,,,Co Armagh,,,209251
+1074556,1911,Kerry,Carr,Bridget,Scarriff,Emlagh,35,F,11,House Keeper,Roman Catholic,Read and write,Housekeeper-Domestic,Single,,,,Co Kerry,,,103993
+1101389,1911,Antrim,Carr,John,Bedeque Street,Court Ward,47,M,7,Head of Family,Church of Ireland,Read and write,Book Keeper,Married,,,,Belfast City,,,147565
+1101390,1911,Antrim,Carr,Sarah,Bedeque Street,Court Ward,46,F,7,Wife,Church of Ireland,Read and write,,Married,25,3,3,Scotland,,,147565
+1101391,1911,Antrim,Carr,William,Bedeque Street,Court Ward,24,M,7,Son,Church of Ireland,Read and write,Clerk,Single,,,,Belfast City,,,147565
+1101392,1911,Antrim,Carr,Mary,Bedeque Street,Court Ward,22,F,7,Daughter,Church of Ireland,Read and write,Lady Clerk,Single,,,,Belfast City,,,147565
+1101393,1911,Antrim,Carr,Alfred,Bedeque Street,Court Ward,13,M,7,Son,Church of Ireland,Read and write,Clerk,Single,,,,Belfast City,,,147565
+1109628,1911,Antrim,Carr,Martha,Ballybollen,Cloghogue,15,F,32,Niece,Presbyterian,Read and rite,,Single,,,,Co Antrim,,,116060
+1116718,1911,Antrim,Carr,Catherine,Beresford Street,Shankill,54,F,62,Head of Family,Church of Ireland,Read and write,Cleaner in Factory,Widow,,,,Co Armagh,,,150437
+1139916,1911,Antrim,Carr,Margaret,"College Square, East, (part of)",St. Anne's Ward,26,F,7,Servant,Roman Catholic,Read and write,Waiteress,Single,,,,Co Armagh,,,184711
+1148254,1911,Antrim,Carr,Anne,Jordanstown (Main Street),Monkstown,60,F,30,Head of Family,Presbyterian,Cannot Read,Yarn Spinner,Single,,,,Co Antrim,,,190545
+1160276,1911,Antrim,Carr,Mary Alice,Teraghafeena or Lissue,Lissue,90,F,20,Mother in Law,Church of Ireland,Read and write,,Widow,,,,Queens,,,202719
+1162055,1911,Antrim,Carr,Minnie,Tiscallen,Aghagallon,8,F,1,Boarder,Roman Catholic,Read,Scholar,Single,,,,Co Antrim,,,203100
+1169276,1911,Kerry,Carr,Catherine,"Astee, East",Astee,59,F,5,Head of Family,Roman Catholic,Read and write,Farmer,Married,36,5,3,Kerry,,,273594
+1169277,1911,Kerry,Carr,John,"Astee, East",Astee,30,M,5,Son,Roman Catholic,Read and write,Farmer Son,Single,,,,Kerry,,,273594
+1169278,1911,Kerry,Carr,Michael,"Astee, East",Astee,28,M,5,Son,Roman Catholic,Read and write,Farmer Son,Single,,,,Kerry,,,273594
+1169279,1911,Kerry,Carr,Mary,"Astee, East",Astee,26,F,5,Daughter,Roman Catholic,Read and write,Farmer Daughter,Single,,,,Kerry,,,273594
+1171023,1911,Kerry,Carr,Timothy,"Guhard, North",Lisselton,16,M,8,Niece,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,274215
+1171024,1911,Kerry,Carr,Margaret,"Guhard, North",Lisselton,14,F,8,Niece,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,274215
+1171025,1911,Kerry,Carr,John,"Guhard, North",Lisselton,9,M,8,Niece,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,274215
+1171221,1911,Kerry,Carr,Thomas,Kilgarvan,Lisselton,40,M,10,Head of Family,Roman Catholic,Read and write,Farmer,Married,10,5,5,Co Kerry,,,274251
+1171223,1911,Kerry,Carr,Mary,Kilgarvan,Lisselton,36,F,10,Wife,Roman Catholic,Read and write,,Married,10,5,5,Co Kerry,,,274251
+1171224,1911,Kerry,Carr,Jimmy,Kilgarvan,Lisselton,8,M,10,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,274251
+1171225,1911,Kerry,Carr,Eddy,Kilgarvan,Lisselton,7,M,10,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Co Kerry,,,274251
+1171226,1911,Kerry,Carr,Patrick,Kilgarvan,Lisselton,5,M,10,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Co Kerry,,,274251
+1171227,1911,Kerry,Carr,Thomas,Kilgarvan,Lisselton,2,M,10,Son,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,274251
+1171228,1911,Kerry,Carr,Nellie,Kilgarvan,Lisselton,4,F,10,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,274251
+1186834,1911,Kerry,Carr,John W,Nelson Street,Tralee Urban (part of),40,M,50,Head of Family,R Catholic,Can read and write,Pharmaceutical Chemist,Widower,9,4,4,Co Kerry,,,282252
+1186835,1911,Kerry,Carr,Josephine,Nelson Street,Tralee Urban (part of),13,F,50,Daughter,R Catholic,Can read and write,Scholar,Single,,,,Co Kerry,Irish and English,,282252
+1186836,1911,Kerry,Carr,Richard,Nelson Street,Tralee Urban (part of),12,M,50,Son,R Catholic,Can read and write,Scholar,Single,,,,Co Kerry,Irish and English,,282252
+1186837,1911,Kerry,Carr,Brendena,Nelson Street,Tralee Urban (part of),9,F,50,Daughter,R Catholic,Can read and write,Scholar,Single,,,,Co Kerry,,,282252
+1186838,1911,Kerry,Carr,James,Nelson Street,Tralee Urban (part of),7,M,50,Son,R Catholic,Can read and write,Scholar,Single,,,,Co Kerry,,,282252
+1202016,1911,Kerry,Carr,Annie M,Kenmare Place,Killarney Urban,60,F,3,Head of Family,Roman Catholic,Read and write,Tobacconist,Single,,,,Co Wicklow,,,288029
+1210905,1911,Antrim,Carr,Edward Charles,Sancroft Street,Shankill,44,M,35,Head of Family,Church of Ireland,Read and write,Round Alow Proprietor,Married,18,,,Belfast,,,152734
+1210906,1911,Antrim,Carr,Annie,Sancroft Street,Shankill,39,F,35,Wife,Methodist,Read write,,Married,18,,,Belfast,,,152734
+1217448,1911,Antrim,Carr,[illegible],Lisburn Road,St. George's,15,F,51.1,,Roman Catholic,Cannot read or write,,Single,,,,Belfast,English,Blind,155677
+1218868,1911,Antrim,Carr,Robert,Majestic Street,St. George's,71,M,15,Head of Family,Church of Ireland,Read and write,,Widower,,,,Co Antrim,,,155776
+1218869,1911,Antrim,Carr,William,Majestic Street,St. George's,30,M,15,Son,Church of Ireland,Read and write,General Labourer,Single,,,,Belfast,,,155776
+1230281,1911,Antrim,Carr,Rosa A,Balmoral Avenue,Windsor Ward,14,F,76.1,,Ch of Ireland,Read and write,Pupil,Single,,,,Ireland,,,168237
+1242332,1911,Antrim,Carr,John,Wellington Park,Windsor Ward,42,M,23,Head of Family,Unitarian,Read and write,Banker,Married,9,2,2,Belfast,,,170486
+1242333,1911,Antrim,Carr,Caroline Sargent,Wellington Park,Windsor Ward,37,F,23,Wife,Presbyterian,Read and write,,Married,9,2,2,Co Down,,,170486
+1242334,1911,Antrim,Carr,Ellen Frances,Wellington Park,Windsor Ward,9,F,23,Daughter,Unitarian,Read and write,Scholar,Single,,,,Belfast,,,170486
+1242335,1911,Antrim,Carr,Caroline Christian,Wellington Park,Windsor Ward,6,F,23,Daughter,Unitarian,Read and write,Scholar,Single,,,,Belfast,,,170486
+1242860,1911,Antrim,Carr,James,Windsor Avenue,Windsor Ward,87,M,33,Head of Family,Unitarian,Read and write,Bank Director,Widower,44,10,8,County Down,,,170582
+1242861,1911,Antrim,Carr,Alice Maud,Windsor Avenue,Windsor Ward,49,F,33,Daughter,Unitarian,Read and write,,Single,,,,Belfast,,,170582
+1242863,1911,Antrim,Carr,Ethel,Windsor Avenue,Windsor Ward,45,F,33,Daughter,Unitarian,Read and write,,Single,,,,Belfast,,,170582
+1242864,1911,Antrim,Carr,S C Nelson,Windsor Avenue,Windsor Ward,39,M,33,Son,Unitarian,Read and write,Mecanical Engineer,Single,,,,Belfast,,,170582
+1255698,1911,Antrim,Carr,Alice,Cawnpore Street,Falls,26,F,39,Head of Family,Roman Catholic,Read and write,House Keeper,Single,,,,Co Down,English and Irish,No,172840
+1256989,1911,Antrim,Carr,William John,Dunmore Street,Falls,44,M,70,Head of Family,Roman Catholic,Read and write,Flax Carpenter Working,Married,,,,Belfast,,,173079
+1256990,1911,Antrim,Carr,James,Dunmore Street,Falls,17,M,70,Son,Roman Catholic,Read and write,Flax Carpenter Working,Single,,,,Belfast,,,173079
+1256991,1911,Antrim,Carr,Jane,Dunmore Street,Falls,42,F,70,Wife,Roman Catholic,Read and write,,Married,25,8,5,Belfast,,,173079
+1256992,1911,Antrim,Carr,Sarah,Dunmore Street,Falls,13,F,70,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Belfast,,,173079
+1256993,1911,Antrim,Carr,Joseph,Dunmore Street,Falls,11,M,70,Son,Roman Catholic,Read and write,Scholar,Single,,,,Belfast,,,173079
+1256994,1911,Antrim,Carr,Mary,Dunmore Street,Falls,4,F,70,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Belfast,,,173079
+1256995,1911,Antrim,Carr,Eliza,Dunmore Street,Falls,2,F,70,Daughter,Roman Catholic,,Scholar,Single,,,,Belfast,,,173079
+1262435,1911,Antrim,Carr,Patrick,Linden Street,Falls,49,M,12,Head of Family,Roman Catholic,Read and writ,Sheeting Weaver,Single,,,,Co Armagh,,,174008
+1262437,1911,Antrim,Carr,Annie,Linden Street,Falls,47,F,12,Sister,Roman Catholic,Cannot read,Linnen Weaver,Single,,,,Co Armagh,,,174008
+1265523,1911,Antrim,Carr,Mary,Spinner Street,Falls,19,F,21,Boarder,Roman Catholic,Read write,Laundress,Single,,,,"Rathfriland, Co Down",,,174559
+1267211,1911,Antrim,Carr,Francis,Springfield Street,Falls,32,M,20,Boarder,Roman Catholic,Read and write,General Labourer,Single,,,,Co Armagh,,,174825
+1301496,1911,Antrim,Carr,William,Lady St,Falls (Belfast),52,M,37,Head of Family,Roman Catholic,Read and write,Plasterer,Widower,,,,Tyrone City,,,181106
+1301498,1911,Antrim,Carr,Mary,Lady St,Falls (Belfast),22,F,37,Daughter,Roman Catholic,Read and write,Linen Weaver,Single,,,,Co Armagh,,,181106
+1301499,1911,Antrim,Carr,Maud,Lady St,Falls (Belfast),21,F,37,Daughter,Roman Catholic,Read and write,Linen Reeler,Single,,,,Newry,,,181106
+1301500,1911,Antrim,Carr,James,Lady St,Falls (Belfast),14,M,37,Son,Roman Catholic,Read and write,Tea Packer,Single,,,,Newry,,,181106
+1301501,1911,Antrim,Carr,William,Lady St,Falls (Belfast),13,M,37,Son,Roman Catholic,Read and write,Scholar,Single,,,,Belfast,,,181106
+1301502,1911,Antrim,Carr,Bridget,Lady St,Falls (Belfast),11,F,37,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Belfast,,,181106
+1304236,1911,Antrim,Carr,Lizzie,Plevna Street,Falls (Belfast),15,F,19,Boarder,R Catholic,Read and write,Seamstress,Single,,,,Co Armagh,English,,181630
+1305202,1911,Antrim,Carr,Patrick,Servia Street,Falls (Belfast),37,M,43.1,Head of Family,Roman Catholic,Read and write,General Labourer,Married,,,,Co Down,,,181821
+1305203,1911,Antrim,Carr,Mary Anne,Servia Street,Falls (Belfast),33,F,43.1,Wife,Roman Catholic,Read and write,Spinner in Linen Mill,Married,15,6,4,Belfast,,,181821
+1305204,1911,Antrim,Carr,Elizabeth,Servia Street,Falls (Belfast),10,F,43.1,Daughter,Roman Catholic,Cannot read,Scholar,Single,,,,Belfast,,,181821
+1305205,1911,Antrim,Carr,Annie,Servia Street,Falls (Belfast),8,F,43.1,Daughter,Roman Catholic,Cannot read,Scholar,Single,,,,Belfast,,,181821
+1305206,1911,Antrim,Carr,Patrick,Servia Street,Falls (Belfast),5,M,43.1,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Belfast,,,181821
+1305207,1911,Antrim,Carr,Bernard,Servia Street,Falls (Belfast),2,M,43.1,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Belfast,,,181821
+1310939,1911,Antrim,Carr,James,Bow Street,Smithfield,36,M,14.1,Son,Roman Catholic,Can Do neither,Labourer General,Single,,,,Belfast,,,185339
+1318716,1911,Antrim,Carr,Alice,Roumania,Smithfield,40,F,31.1,Head of Family,R Catholic,Cannot read,Housekeeper,Widow,,1,,Co Armagh,,,186955
+1318717,1911,Antrim,Carr,Edith,Roumania,Smithfield,21,F,31.1,Daughter,R Catholic,Read and write,Winder in Linen Mill,Single,,,,Co Armagh,,,186955
+1319741,1911,Antrim,Carr,Jessia,Brumswick Street,Windsor Ward,20,F,19.1,Boarder,Roman Catholic,Read and write,Laundress,Single,,,,Co Down,,,187168
+1320540,1911,Antrim,Carr,Mary Ann,Dublin Road (part of),Windsor Ward,31,F,75,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Belfast,,,187327
+1330092,1911,Antrim,Carr,Mary,White Abbey,White Abbey,30,F,52,,R Catholic,Read and write,Sister of Mercy,Single,,,,Co Limerick,,,190642
+1334403,1911,Antrim,Carr,Arthur,Plantation Street,Whitehouse,27,M,16,Head of Family,Roman Catholic,Read and write,Dlax Rougher,Married,5,3,3,Whitehouse Co Antrim,,,191373
+1334404,1911,Antrim,Carr,Bridget,Plantation Street,Whitehouse,27,F,16,Wife,Roman Catholic,Read and write,Linen Spinnir,Married,5,3,3,Belfast,,,191373
+1334405,1911,Antrim,Carr,Lissie,Plantation Street,Whitehouse,3,F,16,Daughter,Roman Catholic,Cannot read,,Single,,,,Whitehouse Co Antrim,,,191373
+1334406,1911,Antrim,Carr,Mary Catherine,Plantation Street,Whitehouse,1,F,16,Daughter,Roman Catholic,Cannot read,,Single,,,,Whitehouse Co Antrim,,,191373
+1334407,1911,Antrim,Carr,Patrick,Plantation Street,Whitehouse,0,M,16,Son,Roman Catholic,Cannot read,,Single,,,,Whitehouse Co Antrim,,,191373
+1337038,1911,Antrim,Carr,Edward,Ballygammon,Ballygomartin,12,M,2,,Ch of Ireland,Read and write,Pupil,Single,,,,Co Antrim,,,191820
+1350251,1911,Antrim,Carr,Agnes,Doonan,Glencloy,46,F,9,Servant,Presbyterian,Cannot read,General Domestic Servant,Single,,,,Co Antrim,,,194306
+1365307,1911,Kerry,Carr,Michael,Knockane,Listowel Rural,43,M,11,Head of Family,Roman Catholic,Read and write,Farmer,Married,12,,4,"Co Kerry, Ireland",English,,274920
+1365308,1911,Kerry,Carr,Bridget,Knockane,Listowel Rural,46,F,11,Wife,Roman Catholic,Read and write,House Keeper,Married,12,4,4,Co Kerry,English,,274920
+1365309,1911,Kerry,Carr,James,Knockane,Listowel Rural,18,M,11,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Kerry,English,,274920
+1365310,1911,Kerry,Carr,Mary,Knockane,Listowel Rural,16,F,11,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,English,,274920
+1365311,1911,Kerry,Carr,Daniel,Knockane,Listowel Rural,13,M,11,Son,Roman Catholic,Read and write,Scholar,Single,,,,,,,274920
+1369456,1911,Kerry,Carr,Patrick,Tarmon East,Tarmon,20,M,42,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Kerry,,,276701
+1370919,1911,Kerry,Carr,Patrick,Waterloo Lane,Tralee Urban (part of),41,M,4,Head of Family,R Catholic,Read and write,Carpenter,Married,,,,Co Down,,,292446
+1370920,1911,Kerry,Carr,Sarah,Waterloo Lane,Tralee Urban (part of),48,F,4,Wife,Church of Ireland,Read and write,,Married,14,5,2,England London,,,292446
+1370921,1911,Kerry,Carr,Christina,Waterloo Lane,Tralee Urban (part of),10,F,4,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,292446
+1370922,1911,Kerry,Carr,John,Waterloo Lane,Tralee Urban (part of),6,M,4,Son,R Catholic,Cannot read,Scholar,Single,,,,Co Kerry,,,292446
+1378684,1911,Kerry,Carr,Michael,Aughrim,Leitrim,58,M,17,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Kerry,English,,275900
+1378685,1911,Kerry,Carr,Mary,Aughrim,Leitrim,56,F,17,Wife,R Catholic,Read and write,,Married,31,16,12,Co Kerry,English,,275900
+1378686,1911,Kerry,Carr,Ellen,Aughrim,Leitrim,21,F,17,Daughter,R Catholic,Read and write,Farmer Daughter,Single,,,,Co Kerry,English,,275900
+1378687,1911,Kerry,Carr,Maggie,Aughrim,Leitrim,20,F,17,Daughter,R Catholic,Read and write,Farmer Daughter,Single,,,,Co Kerry,English,,275900
+1378688,1911,Kerry,Carr,Michael,Aughrim,Leitrim,19,M,17,Son,R Catholic,Read and write,Farmer Son,Single,,,,Co Kerry,English,,275900
+1378689,1911,Kerry,Carr,Hannie,Aughrim,Leitrim,16,F,17,Daughter,R Catholic,Read and write,Farmer Daughter,Single,,,,Co Kerry,English,,275900
+1378692,1911,Kerry,Carr,Bridget,Aughrim,Leitrim,14,F,17,Daughter,R Catholic,Read and write,Scholar,Single,,,,Co Kerry,English,,275900
+1378693,1911,Kerry,Carr,Con,Aughrim,Leitrim,12,M,17,Son,R Catholic,Read and write,Scholar,Single,,,,Co Kerry,English,,275900
+1378694,1911,Kerry,Carr,John,Aughrim,Leitrim,9,M,17,Son,R Catholic,Read and write,Scholar,Single,,,,Co Kerry,English,,275900
+1378701,1911,Kerry,Carr,Katie,Aughrim,Leitrim,17,F,18,Servant,R Catholic,Read and write,Farm Servant,Single,,,,Co Kerry,English,,275901
+1378939,1911,Kerry,Carr,Margaret,Bauragoogeen,Leitrim,29,F,5,Grand Daughter,Roman Catholic,Read and write,Farmers Daughter,Married,7,1,1,Co Kerry,,,275944
+1378940,1911,Kerry,Carr,Patrick,Bauragoogeen,Leitrim,6,M,5,Grand Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,275944
+1378948,1911,Kerry,Carr,Patrick,Bauragoogeen,Leitrim,45,M,7,Head of Family,Roman Catholic,Read and write,Labourer,Married,,,,Co Kerry,,,275946
+1378949,1911,Kerry,Carr,Fannie,Bauragoogeen,Leitrim,41,F,7,Wife,Roman Catholic,Read and write,,Married,19,10,10,Co Kerry,,,275946
+1378950,1911,Kerry,Carr,Annie,Bauragoogeen,Leitrim,12,F,7,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,275946
+1378951,1911,Kerry,Carr,Nora,Bauragoogeen,Leitrim,10,F,7,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,275946
+1378952,1911,Kerry,Carr,James,Bauragoogeen,Leitrim,8,M,7,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Kerry,,,275946
+1378953,1911,Kerry,Carr,John,Bauragoogeen,Leitrim,6,M,7,Son,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,275946
+1378954,1911,Kerry,Carr,Ellie,Bauragoogeen,Leitrim,2,F,7,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,275946
+1378955,1911,Kerry,Carr,Fannie,Bauragoogeen,Leitrim,0,F,7,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Kerry,,,275946
+1380180,1911,Kerry,Carr,Edmond,Ahalahana,Newtownsandes,58,M,15,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Kerry,,,276144
+1380181,1911,Kerry,Carr,Mary,Ahalahana,Newtownsandes,50,F,15,Wife,Roman Catholic,Read and write,,Married,14,1,,Co Kerry,,,276144
+1426398,1911,Donegal,Carr,John,Donegal Town: Bridge Street (part of),Donegal,53,M,7,Head of Family,Roman Catholic,Read and write,Insurance Agent,Married,,,,County Donegal,,,478373
+1426399,1911,Donegal,Carr,Mary Anne,Donegal Town: Bridge Street (part of),Donegal,58,F,7,Wife,Roman Catholic,Read and write,,Married,30,4,2,County Donegal,,,478373
+1426400,1911,Donegal,Carr,Charles Francis,Donegal Town: Bridge Street (part of),Donegal,19,M,7,Son,Roman Catholic,Read and write,Insurance Agent,Single,,,,County Donegal,,,478373
+1426401,1911,Donegal,Carr,Bridget,Donegal Town: Bridge Street (part of),Donegal,25,F,7,Daughter,Roman Catholic,Read and write,Rent Collector,Single,,,,County Donegal,,,478373
+1427091,1911,Donegal,Carr,James,Donegal Town: Quay Street (part of),Donegal,52,M,3,Head of Family,Roman Catholic,Read and write,Boarding House Keeper,Married,,,,Co Donegal,,,478521
+1427092,1911,Donegal,Carr,Mary,Donegal Town: Quay Street (part of),Donegal,72,F,3,Wife,Roman Catholic,Read and write,,Married,32,,,Co Donegal,,,478521
+1427128,1911,Donegal,Carr,Catherine,Donegal Town: Quay Street (part of),Donegal,48,F,13,Servant Cook,Roman Catholic,Read and write,Domestic Servant Cook,Spinster,,,,Co Donegal,,,478529
+1427323,1911,Donegal,Carr,Denis,Heneys,Haugh,44,M,6,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Donegal,Irish and English,,478575
+1427324,1911,Donegal,Carr,Margaret,Heneys,Haugh,38,F,6,Wife,Roman Catholic,Read and write,,Married,6,,,Co Donegal,Irish and English,,478575
+1427657,1911,Donegal,Carr,James,Burns Mountain,Lough Eask,17,M,1,Grand Son,R Catholic,Read and write,Farm Servant,Single,,,,Co Donegal,,,478640
+1427658,1911,Donegal,Carr,Mary,Burns Mountain,Lough Eask,14,F,1,Grand Daughter,R Catholic,Read and write,Scholar,Single,,,,"America, Ohioa",,,478640
+1427674,1911,Donegal,Carr,Margarett,Burns Mountain,Lough Eask,74,F,5,Head of Family,Roman Catholic,Read and write,,Widow,38,9,7,Co Donegal,Irish and English,,478644
+1427675,1911,Donegal,Carr,John,Burns Mountain,Lough Eask,36,M,5,Son,Roman Catholic,Read and write,Farm Servant,Married,4,3,3,Co Donegal,,,478644
+1427676,1911,Donegal,Carr,Susan,Burns Mountain,Lough Eask,26,F,5,Daughter in Law,Roman Catholic,Read and write,,Married,4,3,3,Co Donegal,Irish and English,,478644
+1427677,1911,Donegal,Carr,Maggie,Burns Mountain,Lough Eask,3,F,5,Grand Daughter,Roman Catholic,,,Single,,,,Co Donegal,,,478644
+1427678,1911,Donegal,Carr,Patrick,Burns Mountain,Lough Eask,2,M,5,Grand Son,Roman Catholic,,,Single,,,,Co Donegal,,,478644
+1427679,1911,Donegal,Carr,Dennis,Burns Mountain,Lough Eask,0,M,5,Grand Son,Roman Catholic,,,Single,,,,Co Donegal,,,478644
+1427921,1911,Donegal,Carr,James,Friary,Lough Eask,65,M,17,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Donegal,Irish and English,,478697
+1427922,1911,Donegal,Carr,Patrick,Friary,Lough Eask,29,M,17,Son,Roman Catholic,Read and write,Farm Labourer,Single,,,,Co Donegal,,,478697
+1427923,1911,Donegal,Carr,Catherine,Friary,Lough Eask,26,F,17,Daughter,Roman Catholic,Read and write,,Single,,,,Co Donegal,,,478697
+1427924,1911,Donegal,Carr,Maggie,Friary,Lough Eask,24,F,17,Daughter,Roman Catholic,Read only,,Single,,,,Co Donegal,,,478697
+1427925,1911,Donegal,Carr,Dennis,Friary,Lough Eask,21,M,17,Son,Roman Catholic,Read only,Farm Labourer,Single,,,,Co Donegal,,,478697
+1427960,1911,Donegal,Carr,Lawrence,Greenan,Lough Eask,63,M,10,Head of Family,Roman Catholic,Cannot read,Farmer,Single,,,,Co Donegal,Irish and English,,478707
+1427961,1911,Donegal,Carr,Edward,Greenan,Lough Eask,53,M,10,Brother,Roman Catholic,Cannot read,Farm Labourer,Single,,,,Co Donegal,Irish and English,,478707
+1427962,1911,Donegal,Carr,Annie,Greenan,Lough Eask,50,F,10,Sister,Roman Catholic,Read and write,,Single,,,,Co Donegal,Irish and English,,478707
+1428219,1911,Donegal,Carr,Denis,Ardinawark,Tawnawully,75,M,8,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Co Donegal,Irish and English,,478760
+1428220,1911,Donegal,Carr,Patrick,Ardinawark,Tawnawully,73,M,8,Brother,Roman Catholic,Read and write,Farmer,Married,,,,Co Donegal,Irish and English,,478760
+1428221,1911,Donegal,Carr,Mary,Ardinawark,Tawnawully,56,F,8,Sister in Law,Roman Catholic,Read and write,,Married,20,2,1,Co Donegal,Irish,,478760
+1428222,1911,Donegal,Carr,Joseph,Ardinawark,Tawnawully,16,M,8,Nephew,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Donegal,Irish and English,,478760
+1428619,1911,Donegal,Carr,Laurence,Milltown,Tawnawully,82,M,2,Head of Family,Roman Catholic,Cannot Read,Farmer,Widower,,,,Co Donegal,,,478833
+1428620,1911,Donegal,Carr,Francis,Milltown,Tawnawully,32,M,2,Son,Roman Catholic,Read and write,Farmers Son,Married,,,,Co Donegal,,,478833
+1428621,1911,Donegal,Carr,Mary Ellen,Milltown,Tawnawully,33,F,2,Daughter in Law,Roman Catholic,Read and write,,Married,7,4,4,Co Donegal,,,478833
+1428622,1911,Donegal,Carr,Mary Ellen,Milltown,Tawnawully,6,F,2,Grand Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Donegal,,,478833
+1428623,1911,Donegal,Carr,Bridget Josephine,Milltown,Tawnawully,5,F,2,Grand Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Donegal,,,478833
+1428624,1911,Donegal,Carr,Patrick Joseph,Milltown,Tawnawully,3,M,2,Grand Son,Roman Catholic,Cannot Read,,Single,,,,Co Donegal,,,478833
+1428625,1911,Donegal,Carr,Laurence,Milltown,Tawnawully,1,M,2,Grand Son,Roman Catholic,Cannot Read,,Single,,,,Co Donegal,,,478833
+1429442,1911,Donegal,Carr,Patrick,Multins,Corkermore,17,M,10,Servant,R Catholic,Read,,,,,,,,,479006
+1429663,1911,Donegal,Carr,Bernard,Urbal,Corkermore,15,M,5,Servant,Roman Catholic,Read and write,Farm Servant,Single,,,,Co Donegal,,,479050
+1429759,1911,Donegal,Carr,Mary,Ballycroy,Dunkineely,70,F,2,Head of Family,Roman Catholic,Cannot read,Farmer,Widow,,,,Co Donegal,Irish and English,,479071
+1429760,1911,Donegal,Carr,Hugh,Ballycroy,Dunkineely,30,M,2,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Donegal,,,479071
+1429761,1911,Donegal,Carr,Michael,Ballycroy,Dunkineely,28,M,2,Son,Roman Catholic,Read and write,Fisherman,Married,,,,Co Donegal,,,479071
+1429762,1911,Donegal,Carr,Catherine,Ballycroy,Dunkineely,21,F,2,Daughter in Law,Roman Catholic,Read and write,Sprigger,Married,1,1,1,Co Donegal,,,479071
+1429763,1911,Donegal,Carr,Patrick,Ballycroy,Dunkineely,0,M,2,Grand Son,Roman Catholic,Cannot read,,Single,,,,Co Donegal,,,479071
+1430410,1911,Donegal,Carr,Catherine,Gilbertstown,Dunkineely,64,F,8,Sister,Roman Catholic,Read and write,,Widow,,,,Co Donegal,,,479211
+1430601,1911,Donegal,Carr,Daniel,Killultan,Dunkineely,26,M,19,Head of Family,Roman Catholic,Read and write,Fisherman,Married,,,,Co Donegal,Irish and English,,479252
+1430602,1911,Donegal,Carr,Mary A,Killultan,Dunkineely,26,F,19,Wife,Roman Catholic,Cannot read,Sprigger,Married,3,2,2,Co Donegal,,,479252
+1430603,1911,Donegal,Carr,Bridget,Killultan,Dunkineely,2,F,19,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Donegal,,,479252
+1430604,1911,Donegal,Carr,Patrick,Killultan,Dunkineely,1,M,19,Son,Roman Catholic,Cannot read,,Single,,,,Co Donegal,,,479252
+1431226,1911,Donegal,Carr,Mary,Casheloogary,Dunkineely,64,F,12,Head of Family,Roman Catholic,Cannot Read or write,Farmer,Single,,,,Co Donegal,English,,479386
+1431227,1911,Donegal,Carr,Nellie,Casheloogary,Dunkineely,62,F,12,Sister,Roman Catholic,Cannot read,,Single,,,,Co Donegal,English,,479386
+1431228,1911,Donegal,Carr,Bridget,Casheloogary,Dunkineely,61,F,12,Sister,Roman Catholic,Can Read,,Single,,,,Co Donegal,English,,479386
+1431407,1911,Donegal,Carr,John,Crumlin,Dunkineely,74,M,1,Head of Family,Roman Catholic,Cannot read,Farmer,Widower,45,7,5,Co Donegal,English and Irish,,479426
+1431408,1911,Donegal,Carr,Patrick,Crumlin,Dunkineely,42,M,1,Son,Roman Catholic,Cannot read,Farmers Son,Single,,,,Co Donegal,Irish and English,,479426
+1431409,1911,Donegal,Carr,Mary,Crumlin,Dunkineely,37,F,1,Daughter,Roman Catholic,Read,,Single,,,,Co Donegal,,,479426
+1431410,1911,Donegal,Carr,Madge,Crumlin,Dunkineely,30,F,1,Daughter,Roman Catholic,Read and write,,Single,,,,Co Donegal,,,479426
+1432346,1911,Donegal,Carr,John,Tievedooly,Dunkineely,27,M,2,Head of Family,Roman Catholic,Cannot Read and write,Farmer,Married,4,2,1,Co Donegal,Irish and English,,479636
+1432347,1911,Donegal,Carr,Cassie,Tievedooly,Dunkineely,27,F,2,Wife,Roman Catholic,Read and write,,Married,4,2,1,Co Donegal,Irish and English,,479636
+1432348,1911,Donegal,Carr,Annie,Tievedooly,Dunkineely,1,F,2,Daughter,Roman Catholic,Cannot Read and write,,Single,,,,Co Donegal,,,479636
+1432349,1911,Donegal,Carr,Patrick,Tievedooly,Dunkineely,63,M,3,Head of Family,Roman Catholic,Cannot read,Farmer,Married,,,,Co Donegal,Irish and English,,479637
+1432350,1911,Donegal,Carr,Bridget,Tievedooly,Dunkineely,58,F,3,Wife,Roman Catholic,Read and write,,Married,34,10,9,Co Donegal,Irish and English,,479637
+1432351,1911,Donegal,Carr,Francis,Tievedooly,Dunkineely,14,M,3,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Donegal,Irish and English,,479637
+1432352,1911,Donegal,Carr,Rose,Tievedooly,Dunkineely,9,F,3,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Donegal,,,479637
+1432354,1911,Donegal,Carr,James,Tievedooly,Dunkineely,44,M,4,Head of Family,Roman Catholic,Cannot read,Farmer,Married,,,,Co Donegal,Irish and English,,479638
+1432355,1911,Donegal,Carr,Anne,Tievedooly,Dunkineely,55,F,4,Wife,Roman Catholic,Read only,,Married,17,3,3,Co Donegal,Irish and English,,479638
+1432356,1911,Donegal,Carr,Michael,Tievedooly,Dunkineely,14,M,4,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Donegal,English,,479638
+1432357,1911,Donegal,Carr,Patrick Joseph,Tievedooly,Dunkineely,12,M,4,Son,Roman Catholic,Cannot read,Scholar,Single,,,,Co Donegal,English,,479638
+1432358,1911,Donegal,Carr,Annie Maria,Tievedooly,Dunkineely,16,F,4,Daughter,Roman Catholic,Read and write,Seamstress,Single,,,,Co Donegal,English,,479638
+1440138,1911,Donegal,Carr,Anne,Cormullin,Laghy,62,F,12,Head of Family,Roman Catholic,Cannot read,Farmer,Widow,,,,Co Donegal,,,479970
+1440139,1911,Donegal,Carr,Bridget,Cormullin,Laghy,18,F,12,Daughter,Roman Catholic,Read and write,,Single,,,,Co Donegal,,,479970
+1441070,1911,Donegal,Carr,Catherine,Aghlem,Tullynaught,74,F,1,Head of Family,Roman Catholic,Cannot read,,Single,,,,Co Donegal,,,480184
+1442661,1911,Donegal,Carr,Sarah,Meentacor,Binbane,76,F,1,Head of Family,Roman Catholic,Read,Farmer,Widow,45,9,8,Co Donegal,Irish and English,,480530
+1442662,1911,Donegal,Carr,Alice,Meentacor,Binbane,39,F,1,Daughter,Roman Catholic,Read and write,,Single,,,,Co Donegal,Irish and English,,480530
+1442884,1911,Donegal,Carr,Edward,Sallows,Binbane,24,M,45,Servant,Roman Catholic,Cannot read,Farm Servant,Single,,,,Co Donegal,Irish and English,,480579
+1443700,1911,Donegal,Carr,Rose,Killin,Bonnyglen,71,F,9,Head of Family,Roman Catholic,Read,Farmer,Widow,,,,Co Donegal,Irish and English,,480752
+1444591,1911,Donegal,Carr,Francis,Gargrim,Eanymore,47,M,14,Head of Family,Roman Catholic,Read and write,Farmer,Married,3,,,Co Donegal,English Irish,,480939
+1444592,1911,Donegal,Carr,Mary,Gargrim,Eanymore,35,F,14,Wife,Roman Catholic,Read and write,,Married,3,2,2,Co Donegal,English Irish,,480939
+1444593,1911,Donegal,Carr,Francis,Gargrim,Eanymore,23,M,14,Son,Roman Catholic,Read and write,Farmer's Son,Single,,,,Co Donegal,English,,480939
+1444594,1911,Donegal,Carr,Michael,Gargrim,Eanymore,2,M,14,Son,Roman Catholic,Cannot read,,Single,,,,Co Donegal,English,,480939
+1444595,1911,Donegal,Carr,Daniel,Gargrim,Eanymore,1,M,14,Son,Roman Catholic,Cannot read,,Single,,,,Co Donegal,English,,480939
+1445937,1911,Donegal,Carr,Simon,Drumgorman,Mountcharles,44,M,5,Head of Family,R Catholic,Read and write,Farmer,Married,,,,Co Donegal,,,481214
+1445938,1911,Donegal,Carr,Sarah,Drumgorman,Mountcharles,43,F,5,Wife,R Catholic,Read and write,,Married,2,,,Co Donegal,,,481214
+1445939,1911,Donegal,Carr,Bridget,Drumgorman,Mountcharles,85,F,6,Head of Family,Roman Catholic,Cannot read,,Widow,,,,Co Donegal,Irish and English,,481215
+1445940,1911,Donegal,Carr,Bridget,Drumgorman,Mountcharles,51,F,6,Daughter,Roman Catholic,Read and write,,Single,,,,Co Donegal,,,481215
+1445941,1911,Donegal,Carr,Bernard,Drumgorman,Mountcharles,49,M,6,Son,Roman Catholic,Read and write,,Single,,,,Co Donegal,,,481215
+1445942,1911,Donegal,Carr,Patrick,Drumgorman,Mountcharles,60,M,7,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Donegal,,,481216
+1445943,1911,Donegal,Carr,Ellen,Drumgorman,Mountcharles,55,F,7,Wife,Roman Catholic,Read Only,,Married,18,6,5,Co Donegal,,,481216
+1445944,1911,Donegal,Carr,John,Drumgorman,Mountcharles,16,M,7,Son,Roman Catholic,Read and write,,Single,,,,Co Donegal,,,481216
+1445945,1911,Donegal,Carr,Patrick,Drumgorman,Mountcharles,15,M,7,Son,Roman Catholic,Read and write,,Single,,,,Co Donegal,,,481216
+1445946,1911,Donegal,Carr,Bridget,Drumgorman,Mountcharles,13,F,7,Daughter,Roman Catholic,Read and write,,Single,,,,Co Donegal,,,481216
+1445947,1911,Donegal,Carr,Fannie Jane,Drumgorman,Mountcharles,12,F,7,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Donegal,,,481216
+1445948,1911,Donegal,Carr,Thomas,Drumgorman,Mountcharles,10,M,7,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Donegal,,,481216
+1446998,1911,Donegal,Carr,Patrick,Tullyvoos,Mountcharles,31,M,8,Head of Family,Roman Catholic,Read and write,Farmer,Married,,,,Co Donegal,,,481441
+1446999,1911,Donegal,Carr,Mary,Tullyvoos,Mountcharles,27,F,8,Wife,Roman Catholic,Read and write,,Married,4,3,2,Co Donegal,,,481441
+1447000,1911,Donegal,Carr,James,Tullyvoos,Mountcharles,3,M,8,Son,Roman Catholic,Cannot read,,,,,,Co Donegal,,,481441
+1447001,1911,Donegal,Carr,Edward Joseph,Tullyvoos,Mountcharles,0,M,8,Son,Roman Catholic,Cannot read,,,,,,Co Donegal,,,481441
+1447952,1911,Donegal,Carr,Thomas,Ballymacavany,Pettigoe,28,M,5,Head of Family,R Cathlicks,Read and write,Farmer,Married,,,,Co Donegal,,,481653
+1447953,1911,Donegal,Carr,Cathran,Ballymacavany,Pettigoe,30,F,5,Wife,Roman Catholic,Read and write,,Married,9,5,4,Co Donegal,,,481653
+1447954,1911,Donegal,Carr,Simmon,Ballymacavany,Pettigoe,5,M,5,Son,Roman Catholic,Read and write,Scholar,Single,,,,Co Donegal,,,481653
+1447955,1911,Donegal,Carr,Mary Ann,Ballymacavany,Pettigoe,6,F,5,Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Donegal,,,481653
+1447956,1911,Donegal,Carr,Maggie Ellen,Ballymacavany,Pettigoe,3,F,5,Daughter,Roman Catholic,,,Single,,,,Co Donegal,,,481653
+1447957,1911,Donegal,Carr,Cathren Agnus,Ballymacavany,Pettigoe,0,F,5,Daughter,Roman Catholic,,,Single,,,,Co Donegal,,,481653
+1448822,1911,Donegal,Carr,Hugh,Meenshefin,Templecarn,73,M,2,Head of Family,Roman Catholic,Read,Farmer,Married,,,,Co Donegal,,,481964
+1448823,1911,Donegal,Carr,Susanne,Meenshefin,Templecarn,68,F,2,Wife,Roman Catholic,Cannot read,,Married,32,5,4,Co Donegal,,,481964
+1448824,1911,Donegal,Carr,Thomas,Meenshefin,Templecarn,28,M,2,Son,Roman Catholic,Read and write,Farmers Son,Single,,,,Co Donegal,,,481964
+1448825,1911,Donegal,Carr,Patrick,Meenshefin,Templecarn,26,M,2,Son,Roman Catholic,Cannot read,Farmers Son,Single,,,,Co Donegal,,,481964
+1448826,1911,Donegal,Carr,Simon,Meenshefin,Templecarn,24,M,2,Son,Roman Catholic,Read and write,Farmers son,Single,,,,Co Donegal,,,481964
+1448827,1911,Donegal,Carr,Bridget,Meenshefin,Templecarn,22,F,2,Daughter,Roman Catholic,Read and write,,Single,,,,Co Donegal,,,481964
+1450915,1911,Donegal,Carr,Ellen,Ray,Cross Roads,73,F,34,Boarder,,Cannot read,,Single,,,,Co Donegal,Irish and English,,482293
+1456903,1911,Donegal,Carr,William,Drumnacarry,Creeslough,52,M,2,Head of Family,,Read and write,Shoe Maker,Married,,,,Co Donegal,Irish and English,,483457
+1456904,1911,Donegal,Carr,Sarah,Drumnacarry,Creeslough,40,F,2,Wife,,Read,,Married,23,11,10,Co Donegal,Irish and English,,483457
+1456905,1911,Donegal,Carr,Mary,Drumnacarry,Creeslough,22,F,2,Daughter,,Read and write,,Single,,,,Co Donegal,Irish and English,,483457
+1456906,1911,Donegal,Carr,Michael,Drumnacarry,Creeslough,14,M,2,Son,,Read and write,Scholar,Single,,,,Co Donegal,Irish and English,,483457
+1456907,1911,Donegal,Carr,Hugh,Drumnacarry,Creeslough,12,M,2,Son,,Read and write,Scholar,Single,,,,Co Donegal,Irish and English,,483457
+1456908,1911,Donegal,Carr,Daniel,Drumnacarry,Creeslough,10,M,2,Son,,Read and write,Scholar,Single,,,,Co Donegal,Irish and English,,483457
+1456909,1911,Donegal,Carr,Sarah,Drumnacarry,Creeslough,5,F,2,Daughter,,Cannot read,,Single,,,,Co Donegal,,,483457
+1456910,1911,Donegal,Carr,Domnick,Drumnacarry,Creeslough,2,M,2,Son,,Cannot read,,Single,,,,Co Donegal,,,483457
+1456911,1911,Donegal,Carr,Bernard,Drumnacarry,Creeslough,0,M,2,Son,,Cannot read,,Single,,,,Co Donegal,,,483457
+1468700,1911,Donegal,Carr,James,Meenateia,Glengesh,6,M,4,Grand son,,Cannot read,Scholar,Single,,,,Co Donegal,,,485794
+1469296,1911,Donegal,Carr,Patrick,Lergynasearhagh,Innishkeel,18,M,1,,,Read and write,Farm Labourer,Single,,,,Co Donegal,Irish and English,,485909
+1469412,1911,Donegal,Carr,Anne,Meenacurrin,Innishkeel,68,F,1,Head of Family,,Cannot read,Farmer,Widow,,,,Co Donegal,Irish,,485929
+1469413,1911,Donegal,Carr,Patk,Meenacurrin,Innishkeel,40,M,1,Son,,Cannot read,Farmers Son,Single,,,,Co Donegal,Irish,,485929
+1469414,1911,Donegal,Carr,Ned,Meenacurrin,Innishkeel,38,M,1,Son,,Cannot read,Farmers Son,Single,,,,Co Donegal,Irish,,485929
+1469415,1911,Donegal,Carr,Bryan,Meenacurrin,Innishkeel,37,M,1,Son,,Cannot read,Farmers Son,Single,,,,Co Donegal,Irish,,485929
+1469418,1911,Donegal,Carr,Bridget,Meenacurrin,Innishkeel,30,F,1,Visitor,,Read and write,,Married,7,4,4,Co Donegal,Irish,,485929
+1469627,1911,Donegal,Carr,Francis,Meengilcarry,Mulmoseg,38,M,4,Head of Family,,Cannot read,Farmer,Married,,5,4,Co Donegal,Irish and English,,485964
+1469628,1911,Donegal,Carr,Catherine,Meengilcarry,Mulmoseg,48,F,4,Wife,,Read and write,,Married,19,5,4,Co Donegal,Irish and English,,485964
+1469629,1911,Donegal,Carr,Joseph,Meengilcarry,Mulmoseg,18,M,4,Son,,Read and write,Farmers Son,Single,,,,Co Donegal,Irish and English,,485964
+1469630,1911,Donegal,Carr,Daniel,Meengilcarry,Mulmoseg,14,M,4,Son,,Read and write,Farmers Son,Single,,,,Co Donegal,Irish and English,,485964
+1469631,1911,Donegal,Carr,Mary Anne,Meengilcarry,Mulmoseg,12,F,4,Daughter,,Read and write,Scholar,Single,,,,Co Donegal,Irish and English,,485964
+1469632,1911,Donegal,Carr,Bridget Agnes,Meengilcarry,Mulmoseg,8,F,4,Daughter,,Read and write,Scholar,Single,,,,Co Donegal,Irish and English,,485964
+1470036,1911,Donegal,Carr,PETER,Coguish,Crowkeeragh,51,M,3,Head of Family,,Read and write,Farmer,Widower,,,,Co Donegal,Irish and English,,486044
+1470037,1911,Donegal,Carr,Mary,Coguish,Crowkeeragh,19,F,3,Daughter,,Read and write,,Single,,5,5,Co Donegal,Irish and English,,486044
+1470038,1911,Donegal,Carr,Francis,Coguish,Crowkeeragh,16,M,3,Son,,Read and write,Farmers Son,Single,,,,Co Donegal,Irish and English,,486044
+1470039,1911,Donegal,Carr,Hugh,Coguish,Crowkeeragh,14,M,3,Son,,Read and write,Scholar,Single,,,,Co Donegal,Irish and English,,486044
+1470040,1911,Donegal,Carr,Bridget,Coguish,Crowkeeragh,12,F,3,Daughter,,Read and write,Scholar,Single,,,,Co Donegal,Irish and English,,486044
+1470048,1911,Donegal,Carr,Denis,Coguish,Crowkeeragh,48,M,7,Head of Family,,Read and write,Farmer,Married,,,,Co Donegal,Irish and English,,486047
+1470049,1911,Donegal,Carr,Bridget,Coguish,Crowkeeragh,45,F,7,Wife,,Cannot read,,Married,21,11,7,Co Donegal,Irish and English,,486047
+1470050,1911,Donegal,Carr,Peter,Coguish,Crowkeeragh,20,M,7,Son,,Read and write,Wool Weaver,Single,,,,Co Donegal,Irish and English,,486047
+1470051,1911,Donegal,Carr,Pat,Coguish,Crowkeeragh,19,M,7,Son,,Read and write,Farmers Son,Single,,,,Co Donegal,Irish and English,,486047
+1470052,1911,Donegal,Carr,Con,Coguish,Crowkeeragh,12,M,7,Son,,Read and write,Scholar,Single,,,,Co Donegal,Irish and English,,486047
+1470053,1911,Donegal,Carr,Catherine,Coguish,Crowkeeragh,9,F,7,Daughter,,Read and write,Scholar,Single,,,,Co Donegal,Irish and English,,486047
+1470054,1911,Donegal,Carr,John,Coguish,Crowkeeragh,7,M,7,Son,,Read and write,Scholar,Single,,,,Co Donegal,Irish and English,,486047
+1470055,1911,Donegal,Carr,Denis Joseph,Coguish,Crowkeeragh,5,M,7,Son,,Read Only,Scholar,Single,,,,Co Donegal,Irish and English,,486047
+1470056,1911,Donegal,Carr,Bridget,Coguish,Crowkeeragh,2,F,7,Daughter,,,,Single,,,,Co Donegal,,,486047
+1470058,1911,Donegal,Carr,John,Coguish,Crowkeeragh,43,M,9,Head of Family,,Read and write,Farmer,Married,15,7,7,Co Donegal,Irish and English,,486049
+1470059,1911,Donegal,Carr,Hannah,Coguish,Crowkeeragh,35,F,9,Wife,,Read and write,,Married,15,7,7,Co Donegal,Irish and English,,486049
+1470060,1911,Donegal,Carr,Bridget,Coguish,Crowkeeragh,14,F,9,Daughter,,Read and write,Scholar,Single,,,,Co Donegal,Irish and English,,486049
+1470061,1911,Donegal,Carr,Mary,Coguish,Crowkeeragh,13,F,9,Daughter,,Read and write,Scholar,Single,,,,Co Donegal,Irish and English,,486049
+1470062,1911,Donegal,Carr,Micheal,Coguish,Crowkeeragh,10,M,9,Son,,Read and write,Scholar,,,,,Co Donegal,Irish and English,,486049
+1470063,1911,Donegal,Carr,Annie,Coguish,Crowkeeragh,7,F,9,Daughter,,Read and write,Scholar,,,,,Co Donegal,Irish and English,,486049
+1470064,1911,Donegal,Carr,Maggie,Coguish,Crowkeeragh,5,F,9,Daughter,,Read and write,Scholar,,,,,Co Donegal,Irish and English,,486049
+1470065,1911,Donegal,Carr,Edward,Coguish,Crowkeeragh,4,M,9,Son,,Read,Scholar,,,,,Co Donegal,Irish and English,,486049
+1470066,1911,Donegal,Carr,John,Coguish,Crowkeeragh,1,M,9,Son,,,,,,,,Co Donegal,,,486049
+1470067,1911,Donegal,Carr,Hannah,Coguish,Crowkeeragh,51,F,9,Sister,,Read,,Single,,,,Co Donegal,Irish and English,Paralysed,486049
+1470075,1911,Donegal,Carr,Ellen,Coguish,Crowkeeragh,53,F,13,Head of Family,,Read and write,Farmer,Single,,,,Co Donegal,Irish and English,,486053
+1470156,1911,Donegal,Carr,James,Crowbane,Crowkeeragh,14,M,1,Servant,,Read and write,Farm Servant,Single,,,,Ireland,Irish and English,,486067
+1470706,1911,Donegal,Carr,Dennis,Braade Upper,Glencolumbkille,80,M,5,Head of Family,,Cannot read,Farmer,Widower,,,,Co Donegal,Irish,,486169
+1470707,1911,Donegal,Carr,Patk,Braade Upper,Glencolumbkille,31,M,5,Son,,Read and write,Farmer,Widower,,,,Co Donegal,Irish and English,,486169
+1470708,1911,Donegal,Carr,Kate,Braade Upper,Glencolumbkille,35,F,5,Daughter,,Read and write,,Single,,,,Co Donegal,Ir and English,,486169
+1470709,1911,Donegal,Carr,Mary Ann,Braade Upper,Glencolumbkille,7,F,5,Grand Daughter,,,Scholar,Single,,,,Co Donegal,Ir and English,,486169
+1470710,1911,Donegal,Carr,Denis,Braade Upper,Glencolumbkille,9,M,5,Grand Son,,,Scholar,Single,,,,Co Donegal,Ir and English,,486169
+1470711,1911,Donegal,Carr,Thomas,Braade Upper,Glencolumbkille,6,M,5,Grand Son,,,Scholar,Single,,,,Co Donegal,Ir and English,,486169
+1471338,1911,Donegal,Carr,Margaret,Meenaneary,Glencolumbkille,61,F,13,Head of Family,,Cannot read,Farmer,Widow,34,12,8,Co Donegal,Irish and English,,486288

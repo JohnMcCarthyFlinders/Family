@@ -1,0 +1,157 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+190760,1911,Dublin,Lyndon,Thomas,"Denmark Street, Great",Rotunda,18,M,1,Boarder,R Catholic,Read and write,Student of Medicine N U S,Single,,,,England,Irish and English,,30099
+305580,1911,Dublin,Lyndon,Charles,Ballyboden,Whitechurch,56,M,29,Head of Family,Church of Ireland,Read and write,"Magistrate, Wine Merchant",Married,27,6,6,County Cavan,,,50423
+305606,1911,Dublin,Lyndon,Susan,Ballyboden,Whitechurch,51,F,29,Wife,Church of Ireland,Read and write,,Married,27,6,6,County Dublin,,,50423
+305634,1911,Dublin,Lyndon,Harriet Violet Jane,Ballyboden,Whitechurch,26,F,29,Daughter,Church of Ireland,Read and write,,,,,,County Dublin,,,50423
+305781,1911,Dublin,Lyndon,Catherine Evelyn,Ballyboden,Whitechurch,24,F,29,Daughter,Church of Ireland,Read and write,,,,,,County Dublin,,,50423
+305823,1911,Dublin,Lyndon,Charles Cecil,Ballyboden,Whitechurch,19,M,29,Son,Church of Ireland,Read and write,Scholar,,,,,County Dublin,,,50423
+305836,1911,Dublin,Lyndon,Ruby Clare,Ballyboden,Whitechurch,17,F,29,Daughter,Church of Ireland,Read and write,Scholar,,,,,County Dublin,,,50423
+305893,1911,Dublin,Lyndon,James Eric,Ballyboden,Whitechurch,15,M,29,Son,Church of Ireland,Read and write,Scholar,,,,,County Dublin,,,50423
+305907,1911,Dublin,Lyndon,James,Ballyboden,Whitechurch,50,M,29,Brother,Church of Ireland,Read and write,Tea Agent,,,,,County Dublin,,,50423
+383092,1911,Dublin,Lyndon,Harry Claud,Poolbeg Street,Trinity Ward,49,M,52,Boarder,Church of England,Read write,Mason,Widower,,,,England,,,82925
+412745,1911,Dublin,Lyndon,Elizabeth,Mount Salus Road,Dalkey,51,F,5,Head of Family,Church of Ireland,Read and write,Income Derived From Dividends,Widow,26,8,8,England,,,95261
+412758,1911,Dublin,Lyndon,Irene Mabel,Mount Salus Road,Dalkey,23,F,5,Daughter,Church of Ireland,Read and write,Income Derived From Dividends,Single,,,,Co Longford,,,95261
+412778,1911,Dublin,Lyndon,Daisy Marion Gardner,Mount Salus Road,Dalkey,17,F,5,Daughter,Church of Ireland,Read and write,Scholar At Alexander College,Single,,,,Co Westmeath,,,95261
+432937,1911,Dublin,Lyndon,John,"George's Street, Upper, Part of.",Kingstown No. 2,22,M,22.1,,Roman Catholic,Read and write,Drapers Assistant,Single,,,,Co Wexford,,,95162
+446210,1911,Dublin,Lyndon,Jno J,Clarinda Park East,Kingstown No. 2,45,M,50,Head of Family,Roman Catholic,Read and write,Retired Wine Merchant,Married,9,,,Dublin City,,,94217
+446215,1911,Dublin,Lyndon,Jane E,Clarinda Park East,Kingstown No. 2,40,F,50,Wife,Roman Catholic,Read and write,,Married,9,,,Dublin City,,,94217
+456769,1911,Dublin,Lyndon,Charles H P,Roebuck,Dundrum,21,M,117.1,,Church of Ireland,Read and write,Teacher,Single,,,,Longford,,,94638
+475426,1911,Dublin,Lyndon,Surain Nina,Ballyboden,Whitechurch,22,F,29,Daughter,Church of Ireland,Read and write,,,,,,County Dublin,,,50423
+996665,1911,Antrim,Lyndon,Henry,Malone Lower,St. Anne's Ward,16,M,8,,Church of Ireland,Yes,School Boy,Single,,,,Dublin,,,160379
+1381704,1911,Kerry,Lyndon,Thomas,Kilpaddoge,Tarbert,65,M,8,Head of Family,R Catholic,Cannot read,Farmer,Married,,,,County Kerry,,,276400
+1381705,1911,Kerry,Lyndon,Johanna,Kilpaddoge,Tarbert,57,F,8,Wife,R Catholic,Cannot read,,Married,33,10,10,Co Limerick,,,276400
+1381706,1911,Kerry,Lyndon,Patrick,Kilpaddoge,Tarbert,19,M,8,Son,R Catholic,Read and write,Farmers Son,Single,,,,County Kerry,,,276400
+1381707,1911,Kerry,Lyndon,Johanna,Kilpaddoge,Tarbert,16,F,8,Daughter,R Catholic,Read and write,,Single,,,,County Kerry,,,276400
+1381708,1911,Kerry,Lyndon,Thomas,Kilpaddoge,Tarbert,14,M,8,Son,R Catholic,Read and write,Scholar,Single,,,,County Kerry,,,276400
+1381709,1911,Kerry,Lyndon,Michael,Kilpaddoge,Tarbert,13,M,8,Son,R Catholic,Read and write,Scholar,Single,,,,County Kerry,,,276400
+1732194,1911,Wexford,Lyndon,Mary,Ballyadam,Killincooly,28,F,7,Niece,Roman Catholic,Read and write,,Single,,,,Co Wexford,,,686232
+1733550,1911,Wexford,Lyndon,Barbara,"Raheennaskeagh, Lower",Wells,50,F,2,Head of Family,R C,Read and write,Farmer,Widow,,8,5,Co Wexford,,,686543
+1733551,1911,Wexford,Lyndon,Wm,"Raheennaskeagh, Lower",Wells,28,M,2,Son,R C,Read and write,Farmers Son,Single,,,,Co Wexford,,,686543
+1733552,1911,Wexford,Lyndon,Barbara,"Raheennaskeagh, Lower",Wells,20,F,2,Daughter,R C,Read and write,Farmers Daughter,Single,,,,Co Wexford,,,686543
+1733553,1911,Wexford,Lyndon,John P,"Raheennaskeagh, Lower",Wells,19,M,2,Son,R C,Read and write,Farmers Son,Single,,,,Co Wexford,,,686543
+1765435,1911,King's Co.,Lyndon,Elizabeth Francis,Drumakeenan,Ettagh,63,F,1,Visitor,Roman Catholic,Read and write,Companion Keeper,Single,,,,Co Dublin,,,556841
+1848794,1911,Cork,Lyndon,Nora,Dyke Parade,Cork No. 7 Urban (part of),50,F,5,Head of Family,Catholic,Read and write,,Widow,30,6,5,Co Cork,Irish and English,,396261
+1848795,1911,Cork,Lyndon,Gertrude,Dyke Parade,Cork No. 7 Urban (part of),25,F,5,Daughter,Catholic,Read and write,Teacher Secondary,Single,,,,,Irish and English,,396261
+1848796,1911,Cork,Lyndon,Kathleen,Dyke Parade,Cork No. 7 Urban (part of),18,F,5,Daughter,Catholic,Read and write,Teacher Secondary,Single,,,,,Irish and English,,396261
+1939689,1911,Cork,Lyndon,Elizabeth,Peafield,Templebodan,24,F,8,Visitor,Roman Catholic,Read and write,Nurse Domestic Servant,Single,,,,Co Cork,,,435649
+2133272,1911,Wexford,Lyndon,John,Cookstown,Ballygarrett,19,M,3,Nephew,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Wexford,,,685814
+2277465,1911,Wexford,Lyndon,James,Slaney Street,Enniscorthy Urban,17,M,28,Boarder,R C,Read and write,Draper Assistant,Single,,,,Co Wexford,,,680677
+2381601,1911,Waterford,Lyndon,Mary,Fallagh,Ballydurn,18,F,1,Servant,Roman Catholic,Read and write,General Servt Domestic,Single,,,,Co Waterford,,,909937
+2394127,1911,Waterford,Lyndon,Bridget,Kilnagrange,Kilmacthomas,9,F,21,Step Daughter,Roman Catholic,Read and write,Scholar,Single,,,,Co Waterford,,,665969
+2554584,1911,Carlow,Glyndon,Timothy,Castle Hill,Carlow Urban,87,M,8,Father,Roman Catholic,Read,Labourer,Married,,,,Carlow,English,,310936
+2554585,1911,Carlow,Glyndon,Mary,Castle Hill,Carlow Urban,71,F,8,Mother,Roman Catholic,,Domestic,Married,30,1,,Queens Co,English,,310936
+2926823,1911,Cavan,Lyndon,Kate,Clonagonnell,Killykeen,55,F,1,Head of Family,Church of Ireland,Read and write,,Single,,,,Cavan,English,,340012
+2926824,1911,Cavan,Lyndon,Ruby,Clonagonnell,Killykeen,39,F,1,Sister,Church of Ireland,Read and write,,Single,,,,Cavan,English,,340012
+2926825,1911,Cavan,Lyndon,Harriet Violet Jane,Clonagonnell,Killykeen,25,F,1,Niece,Church of Ireland,Read and write,,Single,,,,Dublin,,,340012
+2961979,1911,Waterford,Lyndon,Margret,Ardeenlone West,Newcastle,13,F,2,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Waterford,English,,911336
+3082703,1911,Cavan,Lyndon,Charles,"Monnery, Lower",Crossdoney,53,M,2,Head of Family,Church of Ireland,Read and write,Farmer,Single,,,,Co Cavan,,,337574
+3082704,1911,Cavan,Lyndon,Jane,"Monnery, Lower",Crossdoney,51,F,2,Sister,Church of Ireland,Read and write,,Single,,,,Co Cavan,,,337574
+3257187,1911,Limerick,Lyndon,Ellen,Lickadoon,Roxborough,49,F,13,Servant,Roman Catholic,Read and write,Domestic Servant,Single,,,,Co Limerick,,,624524
+3370626,1911,Londonderry,Lyndon,Basil McElvin,Muff or Eglinton Town,Eglinton,19,F,24,Servant,Church of Ireland,Read and write,Grooms,Single,,,,Co Dublin,,,598813
+3395005,1911,Kilkenny,Lyndon,Edmond,Gurtrush,Fiddown,60,M,9,Head of Family,Roman Catholic,Read and write,Farmer,Single,,,,Co Kilkenny,,,563800
+3395007,1911,Kilkenny,Lyndon,Ellen,Gurtrush,Fiddown,57,F,9,Sister,Roman Catholic,Read and write,,Single,,,,Co Kilkenny,,,563800
+3395009,1911,Kilkenny,Lyndon,Stasia,Gurtrush,Fiddown,54,F,9,Sister,Roman Catholic,Read and write,,Single,,,,Co Kilkenny,,,563800
+3395011,1911,Kilkenny,Lyndon,John,Gurtrush,Fiddown,54,M,10,Head of Family,Church of Ireland,Read and write,Farmer,Single,,,,Co Kilkenny,,,563801
+3395013,1911,Kilkenny,Lyndon,Ann,Gurtrush,Fiddown,56,F,10,Sister,Church of Ireland,Read and write,,Single,,,,Co Kilkenny,,,563801
+3397151,1911,Kilkenny,Lyndon,Sarah A,Piltown Town,Piltown,67,F,14,Cousin,Church of Ireland,Read and write,,Single,,,,Co Kilkenny,,,564037
+3397439,1911,Kilkenny,Lyndon,John,Piltown Town,Piltown,67,M,55,Lodger,Roman Catholic,Read and write,Customs Pensioner,Widower,,,,Co Kilkenny,,,564078
+3540229,1911,Louth,Lyndon,John,St. Laurence Street,St. Laurence Gate,24,M,46,Boarder,Church of Ireland,Read and write,Bank Official,,,,,Dublin,English,,570934
+3587033,1911,Louth,Lyndon,Mary,Louth Town (a),Louth,69,F,33,Servant,Roman Catholic,Read only,General Servant Domestic,Single,,,,County Louth,,,577252
+3733329,1911,Monaghan,Lyndon,Hugh,Main Street,Ballybary Urban,28,M,109,Head of Family,Roman Catholic,Read and write,Cattle Dealer,Married,0,,,Co Monaghan,,,800361
+3733330,1911,Monaghan,Lyndon,Mary Anne,Main Street,Ballybary Urban,21,F,109,Wife,Roman Catholic,Read and write,,Married,0,,,Co Monaghan,,,800361
+3733368,1911,Monaghan,Lyndon,John,Main Street,Ballybary Urban,64,M,121,Head of Family,Roman Catholic,Cannot read,Cattle Dealer,Married,38,8,6,Co Monaghan,,,800371
+3733369,1911,Monaghan,Lyndon,Anne,Main Street,Ballybary Urban,63,F,121,Wife,Roman Catholic,Cannot read,Cattle Dealer,Married,38,8,6,Co Monaghan,,,800371
+3733370,1911,Monaghan,Lyndon,John,Main Street,Ballybary Urban,34,M,121,Son,Roman Catholic,Read and write,Cattle Dealer,Single,,,,Co Monaghan,,Bad Foot,800371
+3733371,1911,Monaghan,Lyndon,Owen,Main Street,Ballybary Urban,32,M,121,Son,Roman Catholic,Read and write,Cattle Dealer,Single,,,,Co Monaghan,,,800371
+3733483,1911,Monaghan,Lyndon,Patrick,Main Street,Ballybary Urban,55,M,155,,Roman Catholic,Cannot read,Cattle Dealer,Single,,,,Co Monaghan,,,800405
+3733484,1911,Monaghan,Lyndon,James,Main Street,Ballybary Urban,53,M,155,,Roman Catholic,Cannot read,Cattle Dealer,Single,,,,Co Monaghan,,,800405
+3733485,1911,Monaghan,Lyndon,Patrick,Main Street,Ballybary Urban,41,M,156,Head of Family,Roman Catholic,Read and write,Cattle Dealer,Married,10,7,6,Co Monaghan,,,800406
+3733486,1911,Monaghan,Lyndon,Bridget,Main Street,Ballybary Urban,29,F,156,Wife,Roman Catholic,Read and write,,Married,,,,Co Monaghan,,,800406
+3733487,1911,Monaghan,Lyndon,John,Main Street,Ballybary Urban,9,M,156,Son,Roman Catholic,Read and write,Scholars,Single,,,,Co Monaghan,,,800406
+3733488,1911,Monaghan,Lyndon,Mary,Main Street,Ballybary Urban,7,F,156,Daughter,Roman Catholic,Read and write,Scholars,Single,,,,Co Monaghan,,,800406
+3733489,1911,Monaghan,Lyndon,Annie,Main Street,Ballybary Urban,6,F,156,Daughter,Roman Catholic,Read and write,Scholars,Single,,,,Co Monaghan,,,800406
+3733490,1911,Monaghan,Lyndon,Martha,Main Street,Ballybary Urban,3,F,156,Daughter,Roman Catholic,Cannot read,Scholars,Single,,,,Co Monaghan,,,800406
+3733491,1911,Monaghan,Lyndon,Bernard,Main Street,Ballybary Urban,2,M,156,Son,Roman Catholic,Cannot read,Scholars,Single,,,,Co Monaghan,,,800406
+3733492,1911,Monaghan,Lyndon,Veronica,Main Street,Ballybary Urban,0,F,156,Daughter,Roman Catholic,Cannot read,,Single,,,,Co Monaghan,,,800406
+3920497,1911,Sligo,Lyndon,Robert Preston,Rathquarter,Sligo North (Urban),16,M,4.2,,Church of Ireland,Read and write,Student,Single,,,,Co Longford,,,756395
+3961583,1911,Sligo,Lyndon,George Beresford,Finisklin (Urban),Sligo West Urban,21,M,23,Boarder,Irish Church,Read and write,Tea Traveller,Single,,,,Mullingar,,,757991
+4377515,1911,Wicklow,Lyndon,Thomas,Wentworth Street,Wicklow Urban,49,M,7,Head of Family,Church of Ireland,Read and write,Medical Doctor,Single,,,,Co Cavan,English,,899017
+5180889,1901,Dublin,Lyndon,Annie,Greenville Street,Rotunda,17,F,14.3,Daughter,Protestant,Read and write,General Servant,Not Married,,,,Ireland,,,1330807
+5180890,1901,Dublin,Lyndon,Henry,Greenville Street,Rotunda,44,M,14.3,Father,Church of Ireland Protestant,Read and write,General Labourer,Married,,,,England,,,1330807
+5180891,1901,Dublin,Lyndon,Ernest,Greenville Street,Rotunda,19,M,14.3,Son,Protestant,Read and write,General Labourer,Not Married,,,,Ireland,,,1330807
+5180892,1901,Dublin,Lyndon,Henery,Greenville Street,Rotunda,10,M,14.3,Son,Protestant,Read and write,Scholar,Not Married,,,,Ireland,,,1330807
+5180893,1901,Dublin,Lyndon,Rose,Greenville Street,Rotunda,46,F,14.3,Wife,Protestant,Read and write,Dress Maker,Married,,,,England,,,1330807
+5312318,1901,Dublin,Lyndon,Harriet Y J,Castle Ave.,Clontarf East,16,F,23,Daughter,Church of Ireland,Read and write,Scholar,Not Married,,,,County Dublin,,,1269492
+5312319,1901,Dublin,Lyndon,Ruby C,Castle Ave.,Clontarf East,7,F,23,Daughter,Church of Ireland,Read and write,Scholar,Not Married,,,,County Dublin,,,1269492
+5312320,1901,Dublin,Lyndon,Susan V,Castle Ave.,Clontarf East,12,F,23,Daughter,Church of Ireland,Read and write,Scholar,Not Married,,,,County Dublin,,,1269492
+5312321,1901,Dublin,Lyndon,Catherine E,Castle Ave.,Clontarf East,14,F,23,Daughter,Church of Ireland,Read and write,Scholar,Not Married,,,,County Dublin,,,1269492
+5312322,1901,Dublin,Lyndon,Charles,Castle Ave.,Clontarf East,46,M,23,Head of Family,Church of Ireland,Read and write,Magistrate Wine Merchant,Married,,,,County Cavan,,,1269492
+5312324,1901,Dublin,Lyndon,Charles C,Castle Ave.,Clontarf East,9,M,23,Son,Church of Ireland,Read and write,Scholar,Not Married,,,,County Dublin,,,1269492
+5312325,1901,Dublin,Lyndon,James E,Castle Ave.,Clontarf East,5,M,23,Son,Church of Ireland,Cannot read,Scholar,Not Married,,,,County Dublin,,,1269492
+5312326,1901,Dublin,Lyndon,Susan,Castle Ave.,Clontarf East,40,F,23,Wife,Church of Ireland,Read and write,,Married,,,,County Dublin,,,1269492
+5395323,1901,Dublin,Lyndon,Ruby,Simmons Court Road,Pembroke East & Donnybrook,15,F,1.1,,Church of Ireland,Read and write,Pupil,,,,,Longford,,,1286079
+5485109,1901,Dublin,Lyndon,Ellen,Thomas Street,Ushers Quay,25,F,7,Servant,Roman C,Read and write,Servant,Not Married,,,,Dublin,English,,1303250
+5545572,1901,Dublin,Lyndon,John W,Roebuck (Part of),Dundrum,14,M,41.2,,Episcopalian,Read and write,Pupil,Not Married,,,,Longford,,,1315952
+5545613,1901,Dublin,Lyndon,George,Roebuck (Part of),Dundrum,11,M,41.2,,Episcopalian,Read and write,Pupil,Not Married,,,,Longford,,,1315952
+5545614,1901,Dublin,Lyndon,Charles H P,Roebuck (Part of),Dundrum,11,M,41.2,,Episcopalian,Read and write,Pupil,Not Married,,,,Longford,,,1315952
+5564372,1901,Dublin,Lyndon,Lizzie F,Corrig Avenue,Kingstown,22,F,31,Daughter,Roman Catholic,Read and write,No Occupation,Not Married,,,,Ireland,,,1320076
+5564373,1901,Dublin,Lyndon,Frances,Corrig Avenue,Kingstown,10,F,31,Grand Daughter,Roman Catholic,Read and write,Scholar,,,,,U S A,,,1320076
+5564374,1901,Dublin,Lyndon,Irine,Corrig Avenue,Kingstown,8,F,31,Grand Daughter,Roman Catholic,Read and write,Scholar,,,,,U S A,,,1320076
+5564375,1901,Dublin,Lyndon,Thomas C,Corrig Avenue,Kingstown,15,M,31,Grand Son,Roman Catholic,Read and write,Scholar,[illegible],,,,U S A,,,1320076
+5564376,1901,Dublin,Lyndon,William J,Corrig Avenue,Kingstown,12,M,31,Grand Son,Roman Catholic,Read and write,Scholar,,,,,U S A,,,1320076
+5564377,1901,Dublin,Lyndon,Patrick,Corrig Avenue,Kingstown,79,M,31,Head of Family,Roman Catholic,Read and write,Land Agent,Widower,,,,Ireland,Irish and English,,1320076
+5564380,1901,Dublin,Lyndon,John J,Corrig Avenue,Kingstown,32,M,31,Son,Roman Catholic,Read and write,Visitor,Widower,,,,Ireland,,,1320076
+5677216,1901,Kerry,Lyndon,Mary,Kilpaddoge,Tarbert,15,F,7,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Kerry,,,1424711
+5677217,1901,Kerry,Lyndon,Johanna,Kilpaddoge,Tarbert,7,F,7,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Kerry,,,1424711
+5677218,1901,Kerry,Lyndon,Maggie,Kilpaddoge,Tarbert,10,F,7,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Kerry,,,1424711
+5677219,1901,Kerry,Lyndon,Tom,Kilpaddoge,Tarbert,53,M,7,Head of Family,Roman Catholic,Read,Farmer,Married,,,,Kerry,,,1424711
+5677220,1901,Kerry,Lyndon,Hanoria,Kilpaddoge,Tarbert,82,F,7,Mother,Roman Catholic,Read,,Widow,,,,Kerry,Irish and English,,1424711
+5677221,1901,Kerry,Lyndon,James,Kilpaddoge,Tarbert,17,M,7,Son,Roman Catholic,Read and write,Farmers Son,Not Married,,,,Kerry,,,1424711
+5677222,1901,Kerry,Lyndon,Cornelius,Kilpaddoge,Tarbert,19,M,7,Son,Roman Catholic,Read and write,Farmers Son,Not Married,,,,Kerry,,,1424711
+5677223,1901,Kerry,Lyndon,Tom,Kilpaddoge,Tarbert,6,M,7,Son,Roman Catholic,Read and write,Scholar,Not Married,,,,Kerry,,,1424711
+5677224,1901,Kerry,Lyndon,Michael,Kilpaddoge,Tarbert,4,M,7,Son,Roman Catholic,,Scholar,Not Married,,,,Kerry,,,1424711
+5677225,1901,Kerry,Lyndon,Patrick,Kilpaddoge,Tarbert,12,M,7,Son,Roman Catholic,Read and write,Scholar,Not Married,,,,Kerry,,,1424711
+5677226,1901,Kerry,Lyndon,Johanna,Kilpaddoge,Tarbert,50,F,7,Wife,Roman Catholic,Read,Housekeeper,Married,,,,Limerick,,,1424711
+6288862,1901,Wexford,Lyndon,John,Cookstown,Ballygarrett,9,M,3,Nephew,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Wexford,,,1795139
+6290694,1901,Wexford,Lyndon,Mary,Ballyadam,Killincooly,19,F,4,Niece,Catholic,Read and write,,Not Married,,,,Co Wexford,,,1795563
+6292182,1901,Wexford,Lyndon,Barbara,Raheennaskeagh Lower,Wells,44,F,3,Head of Family,Roman Catholic,Read and write,Farmer,Widow,,,,Co Wexford,,,1795892
+6292183,1901,Wexford,Lyndon,William,Raheennaskeagh Lower,Wells,18,M,3,Son,Roman Catholic,Read and write,Farmer's Son,Not Married,,,,Co Wexford,,,1795892
+6292184,1901,Wexford,Lyndon,Maggie E,Raheennaskeagh Lower,Wells,14,F,3,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Not Married,,,,Co Wexford,,,1795892
+6292185,1901,Wexford,Lyndon,Barbara,Raheennaskeagh Lower,Wells,13,F,3,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Not Married,,,,Co Wexford,,,1795892
+6292186,1901,Wexford,Lyndon,John,Raheennaskeagh Lower,Wells,11,M,3,Son,Roman Catholic,Read and write,Farmer's Son,Not Married,,,,Co Wexford,,,1795892
+6327183,1901,Cork,Lyndon,Nora,Georges Street (part of),"No. 1 Urban, Centre Ward, Cork City",45,F,106,Head of Family,Roman Catholic,Read and write,Fruiterer,Widow,,,,Co Cork,Irish and English,,1109579
+6327184,1901,Cork,Lyndon,Mary,Georges Street (part of),"No. 1 Urban, Centre Ward, Cork City",23,F,106,Daughter,Roman Catholic,Read and write,Teacher Secondary,Not Married,,,,Co Cork,Irish and English,,1109579
+6327185,1901,Cork,Lyndon,Lily,Georges Street (part of),"No. 1 Urban, Centre Ward, Cork City",21,F,106,Daughter,Roman Catholic,Read and write,Assistant Fruiterer,Not Married,,,,Co Cork,Irish and English,,1109579
+6327186,1901,Cork,Lyndon,Kathleen,Georges Street (part of),"No. 1 Urban, Centre Ward, Cork City",15,F,106,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Kerry,Irish and English,,1109579
+6615779,1901,Wexford,Lyndon,William,Glenbough,Ardcolm,17,M,1,Nephew,Roman Catholic,Read and write,Farmers Son,Not Married,,,,Co Wexford,,,1803162
+6860354,1901,Kilkenny,Lyndon,John,Gortrush,Fiddown,44,M,6,Head of Family,Church of Ireland,Read and write,Farmer,Not Married,,,,Co Kilkenny,English,,1446353
+6860381,1901,Kilkenny,Lyndon,William,Gortrush,Fiddown,80,M,12,Head of Family,Roman Catholic,Read and write,Farmer,Widower,,,,Co Kilkenny,English,,1446359
+6860382,1901,Kilkenny,Lyndon,Edmond,Gortrush,Fiddown,45,M,12,Son,Roman Catholic,Read and write,Farmer's Son,Not Married,,,,Co Kilkenny,English,,1446359
+6860383,1901,Kilkenny,Lyndon,Ellen,Gortrush,Fiddown,42,F,12,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Not Married,,,,Co Kilkenny,English,,1446359
+6860384,1901,Kilkenny,Lyndon,Stasia,Gortrush,Fiddown,40,F,12,Daughter,Roman Catholic,Read and write,Farmer's Daughter,Not Married,,,,Co Kilkenny,English,,1446359
+7041174,1901,Mayo,Lyndon,William H,Killerduff,Ballycastle,,M,9.1,Head of Family,,,,,,,,,,,1591759
+7041175,1901,Mayo,Lyndon,Emma J,Killerduff,Ballycastle,36,F,9.1,Wife,Church of Ireland,Read and write,,Married,,,,England,English,,1591759
+7201502,1901,Waterford,Lyndon,Sarah Anne,Newtown Road Lr.,Waterford Urban No. 4,53,F,36,Visitor,Irish Church,Read and write,Dividends,Not Married,,,,"Gortrush, Co Kilkenny",,,1762512
+7202516,1901,Waterford,Lyndon,James,South Parade,Waterford Urban No. 4,40,M,27,Boarder,C of Ireland,Read and write,Tea Agent,Not Married,,,,County of Cavan,,,1762636
+7226334,1901,Waterford,Lyndon,William,Ballyeelinan,Glenwilliam,27,M,4,Servant,R Catholic,Read and write,Coachman,Not Married,,,,Waterford,Irish and English,,1767293
+7226391,1901,Waterford,Lyndon,James,Tonteeheige,Glenwilliam,86,M,1,Head of Family,R Catholic,Read and write,Farmer,Married,,,,Co Waterford,Irish and English,,1767305
+7226392,1901,Waterford,Lyndon,Bridget,Tonteeheige,Glenwilliam,58,F,1,Wife,R Catholic,Read and write,,Married,,,,Co Waterford,Irish and English,,1767305
+7226393,1901,Waterford,Lyndon,Patrick,Tonteeheige,Glenwilliam,27,M,1,Son,R Catholic,Read and write,Farmer Son,Not Married,,,,Co Waterford,Irish and English,,1767305
+7226394,1901,Waterford,Lyndon,Nellie,Tonteeheige,Glenwilliam,29,F,1,Daughter,R Catholic,Read and write,Farmer Daughter,Not Married,,,,Co Waterford,Irish and English,,1767305
+7226395,1901,Waterford,Lyndon,Annie,Tonteeheige,Glenwilliam,19,F,1,Daughter,R Catholic,Read and write,Farmer Daugh,Not Married,,,,Co Waterford,Irish and English,,1767305
+7241572,1901,Waterford,Lyndon,Mary,Buttery Lane,Dungarvan No. 1,50,F,7,Head of Family,Roman Catholic,Read,,Not Married,,,,Co Waterford,Irish and English,,1770313
+7241573,1901,Waterford,Lyndon,Catherine,Buttery Lane,Dungarvan No. 1,52,F,7,Sister,Roman Catholic,Read and write,,Not Married,,,,Co Waterford,,,1770313
+7241574,1901,Waterford,Lyndon,Anne,Buttery Lane,Dungarvan No. 1,19,F,7,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Waterford,,,1770313
+7241575,1901,Waterford,Lyndon,Margaret,Buttery Lane,Dungarvan No. 1,3,F,7,Daughter,Roman Catholic,Cannot read,,Not Married,,,,Co Waterford,,,1770313
+7241576,1901,Waterford,Lyndon,Mary,Buttery Lane,Dungarvan No. 1,9,F,7,Daughter,Roman Catholic,Read and write,Sholar,Not Married,,,,Co Waterford,,,1770313
+7241577,1901,Waterford,Lyndon,Anne,Buttery Lane,Dungarvan No. 1,28,F,7,Sister in law,Roman Catholic,Read and write,General Servant-Domestic,Widow,,,,Co Waterford,,,1770313
+7579466,1901,Cavan,Lyndon,Charles,Neonery Lower,Crossdoney,40,M,1,Head of Family,Church of Ireland,Read and write,Farmer,Not Married,,,,Cavan,,,1061052
+7579467,1901,Cavan,Lyndon,Jane,Neonery Lower,Crossdoney,38,F,1,Sister,Church of Ireland,Read and write,,Not Married,,,,Cavan,,,1061052
+7582013,1901,Cavan,Lyndon,Kate,Clonagonnell,Killykeen,50,F,1,Daughter,Church of Ireland,Read and write,Farmer,Not Married,,,,Ireland,Irish and English,,1063524
+7582014,1901,Cavan,Lyndon,Ruby,Clonagonnell,Killykeen,30,F,1,Daughter,Church of Ireland,Read and write,Farmer,Not Married,,,,Ireland,English,,1063524
+7863771,1901,Louth,Lyndon,Anne,Rickard Taafe's Holding,Louth,55,F,15,Head of Family,Roman Catholic,Cannot read,,Widow,,,,Co Louth,,,1559273
+7863772,1901,Louth,Lyndon,Owen,Rickard Taafe's Holding,Louth,25,M,15,Son,Roman Catholic,Read only,Farm Labour,Not Married,,,,Co Louth,,,1559273
+8500186,1901,Tipperary,Lyndon,Tom,Macreary,Newtown,8,M,5,Nephew,Roman Catholic,Read and write,Scholar,Not Married,,,,"South Hockney, London",,,1694598
+8672584,1901,Westmeath,Lyndon,E,Military Barrack,Mullingar North Urban,,M,7,Head of Family,,,,,,,,,,,1783254
+8672585,1901,Westmeath,Lyndon,Ellen,Military Barrack,Mullingar North Urban,31,F,7,Wife,C of E,Can read and write,,Married,,,,England,,,1783254
+8716542,1901,Wicklow,Lyndon,Thomas,Wentworth Place,Wicklow Town,39,M,7,Head of Family,Church of Ireland,Read and write,M D T C D Medical Gen Practitioner,Not Married,,,,Cavan,,,1817957

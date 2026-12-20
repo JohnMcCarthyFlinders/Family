@@ -1,0 +1,71 @@
+id,census_year,county,surname,firstname,townland,ded,age,sex,house_number,relation_to_head,religion,education,occupation,marriage_status,marriage_years,children_born,children_living,birthplace,language,deafdumb,image_group
+867156,1911,Kerry,Kennington,John,Anascaul Town,Ballinvoher,74,M,6,Head of Family,Roman Catholic,Cannot read,Labourer,Married,,,,Co Kerry,Irish and English,,294107
+867157,1911,Kerry,Kennington,Ellen,Anascaul Town,Ballinvoher,76,F,6,Wife,Roman Catholic,Cannot read,,Married,42,3,3,Co Kerry,Irish and English,,294107
+1181329,1911,Kerry,Kennington,Joseph,"Knockawaddra, West",Ratass,75,M,2,Head of Family,Roman Catholic,Cannot read,Agricultural Labourer,Married,40,8,7,Co Kerry,Irish and English,,281391
+1181331,1911,Kerry,Kennington,Mary,"Knockawaddra, West",Ratass,69,F,2,Wife,Roman Catholic,Cannot read,,Married,40,8,7,Co Kerry,Irish and English,,281391
+1181332,1911,Kerry,Kennington,Edward,"Knockawaddra, West",Ratass,32,M,2,Son,Roman Catholic,Read and write,Agricultural Labourer,Single,,,,Co Kerry,,,281391
+1181333,1911,Kerry,Kennington,Thomas,"Knockawaddra, West",Ratass,28,M,2,Son,Roman Catholic,Read and write,Merchants Clerk,Single,,,,Co Kerry,,,281391
+1181334,1911,Kerry,Kennington,Daniel,"Knockawaddra, West",Ratass,23,M,2,Son,Roman Catholic,Read and write,Carpenter,Single,,,,Co Kerry,,,281391
+1181757,1911,Kerry,Kennington,James,Cloonmore,Tralee Rural,36,M,8,Head of Family,R Catholic,Read and write,Gardener,Married,2,2,2,Ireland Kerry,English,,281460
+1181758,1911,Kerry,Kennington,Margaret,Cloonmore,Tralee Rural,30,F,8,Wife,R Catholic,Read and write,,Married,2,2,2,Ireland C Clare,English,,281460
+1181759,1911,Kerry,Kennington,Joseph,Cloonmore,Tralee Rural,17,M,8,Son,R Catholic,Cannot read,Scholar,Single,,,,Ireland C Kerry,,,281460
+1181760,1911,Kerry,Kennington,Hannah Mary,Cloonmore,Tralee Rural,0,F,8,Daughter,R Catholic,Cannot read,,Single,,,,Ireland C Kerry,,,281460
+2779941,1911,Limerick,Kennington,Julia,Creagh Street,Glin,73,F,1.2,Head of Family,Roman Catholic,Cannot read,,Widow,,,,County Kerry,Irish and English,,633874
+3394423,1911,Kilkenny,Kennington,Ralph,Ballyglassoon,Fiddown,72,M,3,Head of Family,Church of Ireland,Read and write,Farmer,Single,,,,County Kilkenny,,,563733
+3394429,1911,Kilkenny,Kennington,James,Ballyglassoon,Fiddown,37,M,4,Head of Family,Church of Ireland,Read and write,Farmer,Married,,,,Co Kilkenny,English,,563734
+3394431,1911,Kilkenny,Kennington,Maggie,Ballyglassoon,Fiddown,33,F,4,Wife,Church of Ireland,Read and write,,Married,5,2,1,Co Kilkenny,,,563734
+3394433,1911,Kilkenny,Kennington,Moses,Ballyglassoon,Fiddown,4,M,4,Son,Church of Ireland,Cannot Read,Farmer,Single,,,,Co Kilkenny,,,563734
+3394437,1911,Kilkenny,Kennington,Ralph,Ballyglassoon,Fiddown,40,M,5,Head of Family,Church of Ireland,Read and write,Black Smith,Single,,,,Co Kilkenny,,,563735
+3394545,1911,Kilkenny,Kennington,Hannaha,Ballygowan,Fiddown,42,F,14,Head of Family,C of Ireland,Read and write,Farmers Wife,Married,13,9,7,Co Kilkenny,,,563750
+3394549,1911,Kilkenny,Kennington,Margaret,Ballygowan,Fiddown,11,F,14,Daughter,C of Ireland,Read and write,Scholar,Single,,,,Co Kilkenny,,,563750
+3394551,1911,Kilkenny,Kennington,Ralph,Ballygowan,Fiddown,10,M,14,Son,C of Ireland,Read and write,Scholar,Single,,,,Co Kilkenny,,,563750
+3394553,1911,Kilkenny,Kennington,Michael,Ballygowan,Fiddown,9,M,14,Son,C of Ireland,Read and write,Scholar,Single,,,,Co Kilkenny,,,563750
+3394555,1911,Kilkenny,Kennington,Roseanna,Ballygowan,Fiddown,7,F,14,Daughter,C of Ireland,Read and write,Scholar,Single,,,,Co Kilkenny,,,563750
+3394557,1911,Kilkenny,Kennington,Hannaha,Ballygowan,Fiddown,8,F,14,Daughter,C of Ireland,Read and write,Scholar,Single,,,,Co Kilkenny,,,563750
+3394559,1911,Kilkenny,Kennington,Robert,Ballygowan,Fiddown,6,M,14,Son,C of Ireland,Read Only,Scholar,Single,,,,Co Kilkenny,,,563750
+3394561,1911,Kilkenny,Kennington,Richard,Ballygowan,Fiddown,5,M,14,Son,C of Ireland,Cannot Read,,Single,,,,Co Kilkenny,,,563750
+3394659,1911,Kilkenny,Kennington,James,Corloughan,Fiddown,40,M,6,Head of Family,Church of England,Read and write,Farmer,Married,,,,Co Kilkenny,,,563760
+3394661,1911,Kilkenny,Kennington,Hannah,Corloughan,Fiddown,26,F,6,Wife,Church of England,Read and write,,Married,7,4,4,Co Kilkenny,,,563760
+3394663,1911,Kilkenny,Kennington,Ralph,Corloughan,Fiddown,6,M,6,Son,Church of England,Read,Scholar,Single,,,,Co Kilkenny,,,563760
+3394665,1911,Kilkenny,Kennington,Maggie,Corloughan,Fiddown,4,F,6,Daughter,Church of England,Cannot Read,,Single,,,,Co Kilkenny,,,563760
+3394667,1911,Kilkenny,Kennington,John,Corloughan,Fiddown,2,M,6,Son,Church of England,Cannot Read,,Single,,,,Co Kilkenny,,,563760
+3394669,1911,Kilkenny,Kennington,Ellie,Corloughan,Fiddown,1,F,6,Daughter,Church of England,Cannot Read,,Single,,,,Co Kilkenny,,,563760
+3394783,1911,Kilkenny,Kennington,Ellen,Dowling,Fiddown,31,F,2,Sister in Law,Church of Ireland,Read and write,,Single,,,,Co Kilkenny,,,563771
+5590841,1901,Kerry,Kennington,Mary,Anascaul,Ballinvoher,24,F,44,Daughter,Roman Catholic,Can read and write,Servant,Not Married,,,,County Kerry,Irish and English,,1407416
+5590842,1901,Kerry,Kennington,Ellie,Anascaul,Ballinvoher,20,F,44,Daughter,Roman Catholic,Can read and write,Dressmaker,Not Married,,,,County Kerry,Irish and English,,1407416
+5590843,1901,Kerry,Kennington,John,Anascaul,Ballinvoher,58,M,44,Head of Family,Roman Catholic,Cannot read or write,Labourer General,Married,,,,County Kerry,Irish and English,,1407416
+5590844,1901,Kerry,Kennington,Ellen,Anascaul,Ballinvoher,57,F,44,Wife,Roman Catholic,Cannot read or write,,Married,,,,County Kerry,Irish and English,,1407416
+5612958,1901,Kerry,Kennington,Mary,Moneyflugh,Castlecove,80,F,13,Mother in Law,Roman Catholic,Cannot read,No Occupation,Widow,,,,Co Kerry,Irish and English,Blind,1411555
+5701050,1901,Kerry,Kennington,Norah,Knockawaddra West,Rathass,16,F,1,Daughter,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Kerry,,,1429819
+5701051,1901,Kerry,Kennington,Mary,Knockawaddra West,Rathass,23,F,1,Daughter,Roman Catholic,Read and write,House Keeper,Not Married,,,,Co Kerry,,,1429819
+5701052,1901,Kerry,Kennington,Joseph,Knockawaddra West,Rathass,60,M,1,Head of Family,Roman Catholic,Cannot read,Farm Labourer,Married,,,,Co Kerry,Irish and English,,1429819
+5701053,1901,Kerry,Kennington,James,Knockawaddra West,Rathass,26,M,1,Son,Roman Catholic,Read and write,Farm Labourer,Not Married,,,,Co Kerry,,,1429819
+5701054,1901,Kerry,Kennington,Edward,Knockawaddra West,Rathass,21,M,1,Son,Roman Catholic,Read and write,Farm Labourer,Not Married,,,,Co Kerry,,,1429819
+5701055,1901,Kerry,Kennington,Thomas,Knockawaddra West,Rathass,18,M,1,Son,Roman Catholic,Read and write,Farm Labourer,Not Married,,,,Co Kerry,,,1429819
+5701056,1901,Kerry,Kennington,Daniel,Knockawaddra West,Rathass,11,M,1,Son,Roman Catholic,Read and write,Scholar,Not Married,,,,Co Kerry,,,1429819
+5701057,1901,Kerry,Kennington,Mary,Knockawaddra West,Rathass,55,F,1,Wife,Roman Catholic,Cannot read,,Married,,,,Co Kerry,Irish and English,,1429819
+6859997,1901,Kilkenny,Kennington,Richard,Ballyglassoon,Fiddown,50,M,2,Head of Family,Church of Ireland Protestant,Can read and write,Black Smith,Married,,,,Kilkenny,,,1446281
+6859998,1901,Kilkenny,Kennington,Ralph,Ballyglassoon,Fiddown,29,M,2,Son,Church of Ireland Protestant,Can read and write,Black Smith,Not Married,,,,Co Kilkenny,,,1446281
+6860000,1901,Kilkenny,Kennington,Moses,Ballyglassoon,Fiddown,72,M,3,Head of Family,Church of Ireland,Read and write,Farmer,Widower,,,,Co Kilkenny,,,1446282
+6860001,1901,Kilkenny,Kennington,James,Ballyglassoon,Fiddown,27,M,3,Son,Church of Ireland,Read and write,Farmer's Son,Not Married,,,,Co Kilkenny,,,1446282
+6860004,1901,Kilkenny,Kennington,Ralph,Ballyglassoon,Fiddown,57,M,4,Head of Family,Church of Ireland,Read and write,Farmer,Not Married,,,,Co Kilkenny,,,1446283
+6860005,1901,Kilkenny,Kennington,Catherine,Ballyglassoon,Fiddown,52,F,4,Sister,Church of Ireland,Read and write,Farmer's Daughter,Not Married,,,,Co Kilkenny,,,1446283
+6860067,1901,Kilkenny,Kennington,John,Ballygown,Fiddown,28,M,12,Head of Family,Church of Ireland,Read and write,Farmer,Married,,,,Co Kilkenny,,,1446298
+6860068,1901,Kilkenny,Kennington,Hannah,Ballygown,Fiddown,32,F,12,Wife,Church of Ireland,Read and write,Farmer,Married,,,,Co Kilkenny,,,1446298
+6860069,1901,Kilkenny,Kennington,Margaret,Ballygown,Fiddown,2,F,12,Daughter,Church of Ireland,Cannot read,,Not Married,,,,Co Kilkenny,,,1446298
+6860070,1901,Kilkenny,Kennington,Hannah,Ballygown,Fiddown,0,F,12,Daughter,Church of Ireland,Cannot read,,Not Married,,,,Co Kilkenny,,,1446298
+6860151,1901,Kilkenny,Kennington,Ralph,Corloughan,Fiddown,62,M,11,Head of Family,Church of Ireland,Read and write,Farmer,Married,,,,Co Kilkenny,English,,1446315
+6860152,1901,Kilkenny,Kennington,Margaret,Corloughan,Fiddown,60,F,11,Wife,C of Ireland,Read and write,Farmer's Wife,Married,,,,Co Kilkenny,English,,1446315
+6860153,1901,Kilkenny,Kennington,Lizzie,Corloughan,Fiddown,27,F,11,Daughter,C of Ireland,Read and write,Farmer's Daughter,Not Married,,,,Co Kilkenny,English,,1446315
+6860154,1901,Kilkenny,Kennington,James,Corloughan,Fiddown,25,M,11,Son,C of Ireland,Read and write,Farmers Son,Not Married,,,,Co Kilkenny,English,,1446315
+6860155,1901,Kilkenny,Kennington,Maggie,Corloughan,Fiddown,22,F,11,Daughter,C of Ireland,Read and write,Farmer's Daughter,Not Married,,,,Co Kilkenny,English,,1446315
+6860156,1901,Kilkenny,Kennington,Ellie,Corloughan,Fiddown,22,F,11,Daughter,C of Ireland,Read and write,Farmer's Daughter,Not Married,,,,Co Kilkenny,English,,1446315
+6860157,1901,Kilkenny,Kennington,Ralph,Corloughan,Fiddown,20,M,11,Son,C of Ireland,Read and write,Farmer's Son,Not Married,,,,Co Kilkenny,English,,1446315
+6860158,1901,Kilkenny,Kennington,Ralphie,Corloughan,Fiddown,1,M,11,Grand Son,C of Ireland,Cannot read,Farmer's Grandson,Not Married,,,,Co Kilkenny,English,,1446315
+6861197,1901,Kilkenny,Kennington,Moses,Belline or Rogerstown,Pilltown,2,M,14,Servants Child,Roman Catholic,Cannot read,,Not Married,,,,Co Waterford,,,1446531
+7126678,1901,Limerick,Kennington,William,Glin Village,Glin,65,M,71,Head of Family,R Catholic,Read and write,Tailor (Master),Married,,,,Co Limerick,Irish and English,,1505195
+7126679,1901,Limerick,Kennington,Julia,Glin Village,Glin,64,F,71,Wife,R Catholic,Read and write,,Married,,,,Co Limerick,Irish and English,,1505195
+7126680,1901,Limerick,Kennington,William,Glin Village,Glin,20,M,71,Son,R Catholic,Read and write,Tailor,Not Married,,,,Co Limerick,English,,1505195
+7126681,1901,Limerick,Kennington,Jas,Glin Village,Glin,19,M,71,Son,R Catholic,Read and write,Tailor,Not Married,,,,Co Limerick,English,,1505195
+8804925,1901,Kerry,Kennington,Patrick,Ankail,Tahilla,70,M,11,Head of Family,Roman Catholic,Cannot read,Farmer,Married,,,,Kerry,Irish and English,,1411952
+8804926,1901,Kerry,Kennington,Bridget,Ankail,Tahilla,80,F,11,Wife,Roman Catholic,Cannot read,Farmer's Wife,Married,,,,Kerry,Irish and English,,1411952
