@@ -265,3 +265,33 @@ Both men were born before civil registration began in 1864, so **no birth entrie
 8. `deaths_returns/deaths_1920/05120/4408685.pdf` and `deaths_returns/deaths_1922/05070/4390243.pdf` — the two Kate McCarthy candidates.
 
 Prefix each with `https://www.irishgenealogy.ie/files/civil/`.
+
+# Four marriage register images read (21 Dec 2026)
+John supplied the images; they are saved in `tools/research/sources/registers/`. Applied in `registers_read_21dec2026()` with certainty overrides in `certainty.py`.
+
+## 1904 Carrick-on-Suir register, page 205 — two entries, four fathers
+Both at Piltown Church, parish of Fiddown.
+- **Entry 17, 6 October 1904.** Richard Daniel, full age, bachelor, farmer, of **Dowling, Piltown**, son of **Richard Daniel, farmer**; Eliza Kennington, full age, spinster, of Corloughan, daughter of **Ralph Kennington, farmer**. Witnesses James and Maggie Kennington.
+  - **Richard Daniel junior is PROVEN the son of Richard Daniel of Dowling.** His age is given only as "full", so his birth year is still open.
+- **Entry 18, 27 October 1904.** James Kennington, full age, bachelor, farmer, of Corloughan, son of **Ralph Kennington, farmer**; Hannah Power, **aged 20**, spinster, of Tobernabrone, daughter of **JOHN POWER, farmer**. Witnesses John Lyndon and Ellie Kennington.
+  - **Hannah Power was JOHN's daughter, not William's.** William Power, the 76-year-old head of the 1901 Tobernabrone house, was her grandfather. The enumerator's "daughter" column was the thing that misled us. Her age of 20 fits her birth on 13 July 1884 exactly.
+  - John Power and Margaret, William Power, and a probable sister Annie have been added.
+
+## 1919, Piltown — Robert Daniel
+Entry 31, **26 November 1919** (a day earlier than the tree had): Robert Daniel, full age, bachelor, farmer, of **Blackbog**, son of **Thos. Daniel, farmer**; Ellen Kennington, of The Avenue, Piltown, daughter of Ralph Kennington. Witnesses **Henry H. Daniels** and M. G. Kennington.
+- **Robert is PROVEN the son of Thomas Daniel of Blackbog.** The Henry H. Daniels witness is very probably George's son Henry A. of Raheenarran, so the two Daniel branches were still close.
+
+## 1891, Ballingarry, Co. Tipperary (Callan district) — George Daniel
+Entry 26, 15 October 1891: George Daniel, full age, bachelor, farmer, of **Kilmoganny**, son of **HENRY DANIEL, farmer**; Annie E. Switzer, spinster, daughter of **Philip Switzer, farmer**. Witnesses Thomas H. Brown and Hannah Switzer.
+- **This overturns the working theory.** George of Raheenarran was **not** a son of James Daniel. He was a son of a Henry Daniel, and the only Henry of that generation in the tree is **Henry Daniel junior (b. about 1810, m. Eliza Deacon 1832, d. 1896)**, who had no children recorded. George is attached to that couple as probable.
+- So the Raheenarran Daniels are a **separate branch farming beside James's daughter Sarah**, which fits the Henry Daniel junior DNA already noted on John Daniel of Raheen.
+- William Prior Daniel and his brother Michael (b. about 1838) are now likely Henry's sons too, but no register has been read for them.
+- Philip Switzer added. The Jane Switzer who visited in 1911 and died in Callan in 1912 aged 80 is probably his widow.
+
+## The fourth image was the wrong entry
+`marriages_1908/10048/5654774.pdf` showed **John Quigley and Elizabeth Jane Ruck, 16 January 1908**, not William Daniel and Hannah Quigley (25 March 1908, cima-2031445). Still useful: John Quigley, gardener of **Ballyquin, Carrick-on-Suir**, was a son of **James Quigley, farmer**, and a **Hannah Quigley witnessed**. Ballyquin is in Co. Waterford, matching Hannah's census birthplace, and her brother at Raheenarran was a William Quigley. So her father was probably James Quigley of Ballyquin.
+
+## Still wanted
+1. **William Daniel and Hannah Quigley, 25 March 1908, Callan** — the right entry on that page. Would confirm William's father as Henry and settle the third Raheenarran brother.
+2. `birth_returns/births_1873/03194/2170975.pdf` — Richard Daniel born 1873, Carrick-on-Suir. Would fix Richard junior's birth year.
+3. The two Kate McCarthy death images, 1920 and 1922, Kilmallock.

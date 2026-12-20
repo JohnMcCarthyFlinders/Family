@@ -1056,6 +1056,7 @@ def apply(d):
     census_sweep_20dec2026(d)
     census1926_20dec2026(d)
     registers_20dec2026(d)
+    registers_read_21dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2202,3 +2203,102 @@ def registers_20dec2026(d):
     note("IDANIELROBERT1919", "His marriage entry in the civil index is cima-1683203: Robert Daniel and Ellen Kennington, Carrick-on-Suir, dated 26 November 1919, a day earlier than the 27 November in the tree. The image (marriage_returns/marriages_1919/09697/5517520.pdf) has not been read; it names his father and would turn the Thomas Daniel link from probable into proven.")
     note("IDANIELRICHARD1904", "A birth was registered for a Richard Daniel in the Carrick-on-Suir district in 1873 (cibi-10721001; image birth_returns/births_1873/03194/2170975.pdf, not yet read). If that image names Richard Daniel of Dowling as the father it fixes this Richard's birth year, which the censuses leave between about 1873 and 1878.")
     LOG.append("Civil register index searches (20 Dec 2026): George Daniel m. Annie Switzer 1891 and William Prior Daniel m. Dora Millar 1897 and Hannah Quigley 1908, all registering in CALLAN or Carlow, not Carrick-on-Suir; Arthur Carr m. Mary McCarthy 1923; Jane Switzer d. 1912; two candidates for Kate Dillon's death. Eleven people added; no register images read yet.")
+
+
+def registers_read_21dec2026(d):
+    """21 Dec 2026: four civil marriage register images read (supplied by John McCarthy, saved in
+    tools/research/sources/registers/). They settle Richard Daniel junior's father, Hannah Power's father,
+    Robert Daniel's father, and George Daniel of Raheenarran's father. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IPOWERJOHN1859" in P or "I262567801132" not in P:
+        return
+    SRC = "Civil marriage register (image read 21 Dec 2026)"
+    def e(t, label, date, sort, place=None, note_=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if note_: x["note"] = note_
+        return x
+    def person(pid, given, surname, sex, events):
+        P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": [], "fams": [],
+                  "events": events, "media": [], "aka": [], "cites": []}
+    def kid(fid, pid):
+        if fid in F and pid not in F[fid]["chil"]:
+            F[fid]["chil"].append(pid)
+            if fid not in P[pid]["famc"]: P[pid]["famc"].append(fid)
+    def setmarr(fid, date, sort, note_):
+        if fid not in F: return
+        for x in F[fid].get("events", []):
+            if x["type"] == "MARR":
+                x["date"] = date; x["sort"] = sort
+                x["note"] = (x.get("note", "") + "; " if x.get("note") else "") + note_
+                return
+        F[fid].setdefault("events", []).append(e("MARR", "Marriage", date, sort, None, note_))
+
+    PIL = "Piltown Church, Fiddown, Kilkenny, Ireland"
+    # ---------- Page 205 of the 1904 Carrick-on-Suir register: entries 17 and 18 ----------
+    setmarr("FDANIEL1904", "6 Oct 1904", [1904, 10, 6],
+            SRC + ", Piltown Church, parish of Fiddown, Co. Kilkenny, entry 17, 6 October 1904: Richard Daniel, full age, "
+            "bachelor, farmer, of Dowling, Piltown, son of Richard Daniel, farmer; Eliza Kennington, full age, spinster, of "
+            "Corloughan, Piltown, daughter of Ralph Kennington, farmer. By licence. Witnesses James Kennington and Maggie Kennington")
+    setmarr("F23", "27 Oct 1904", [1904, 10, 27],
+            SRC + ", Piltown Church, parish of Fiddown, Co. Kilkenny, entry 18, 27 October 1904: James Kennington, full age, "
+            "bachelor, farmer, of Corloughan, Piltown, son of Ralph Kennington, farmer; Hannah Power, aged 20, spinster, of "
+            "Tobernabrone, Piltown, daughter of JOHN POWER, farmer. By licence. Witnesses John Lyndon and Ellie Kennington")
+    note("IDANIELRICHARD1904", "PROVEN 21 Dec 2026. His marriage register of 6 October 1904 names his father as Richard Daniel, farmer, and gives his own residence as Dowling, Piltown. That settles him as the son of Richard Daniel of Dowling who died there in 1908, and matches the informant at that death being 'Lizzie Daniel, daughter-in-law'. The register gives his age only as 'full', so his birth year is still open between about 1873 and 1878.")
+    note("I262557103919", "Her marriage register of 6 October 1904 names her father as Ralph Kennington, farmer, and her residence as Corloughan. Her brother James and his future wife's sister-in-law Maggie Kennington were the witnesses; James married Hannah Power on the next entry of the same page three weeks later.")
+
+    # ---------- Hannah Power's parents ----------
+    TOB = "Tobernabrone, Fiddown, Kilkenny, Ireland"
+    person("IPOWERJOHN1859", "John", "Power", "M", [
+        e("BIRT", "Birth", "abt 1859", [1859, 0, 0], "Co. Kilkenny, Ireland", "Aged 42 in the 1901 census"),
+        e("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], TOB,
+          "Census 1901 (Tobernabrone house 3): John Power, 42, farmer, in his widowed father William's household, with his wife Margaret, 43")])
+    person("IPOWERMARGARET1858", "Margaret", "Power", "F", [
+        e("BIRT", "Birth", "abt 1858", [1858, 0, 0], None, "Aged 43 in the 1901 census"),
+        e("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], TOB, "Census 1901: Margaret Power, 43, daughter-in-law in William Power's household at Tobernabrone")])
+    F["FPOWERJOHN"] = {"id": "FPOWERJOHN", "husb": "IPOWERJOHN1859", "wife": "IPOWERMARGARET1858", "chil": [], "events": []}
+    P["IPOWERJOHN1859"]["fams"].append("FPOWERJOHN"); P["IPOWERMARGARET1858"]["fams"].append("FPOWERJOHN")
+    kid("FPOWERJOHN", "I262567801132")
+    person("IPOWERANNIE1889", "Annie", "Power", "F", [
+        e("BIRT", "Birth", "abt 1889", [1889, 0, 0], TOB, "Aged 12 in the 1901 census"),
+        e("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], TOB, "Census 1901: Annie Power, 12, at Tobernabrone")])
+    kid("FPOWERJOHN", "IPOWERANNIE1889")
+    person("IPOWERWILLIAM1825", "William", "Power", "M", [
+        e("BIRT", "Birth", "abt 1825", [1825, 0, 0], "Co. Kilkenny, Ireland", "Aged 76 in the 1901 census"),
+        e("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], TOB,
+          "Census 1901 (Tobernabrone house 3): William Power, 76, widower, farmer, head, with his son John, John's wife Margaret, "
+          "two daughters, four grandchildren and his brother Richard, 60. Church of Ireland")])
+    F["FPOWERWILLIAM"] = {"id": "FPOWERWILLIAM", "husb": "IPOWERWILLIAM1825", "wife": None, "chil": [], "events": []}
+    P["IPOWERWILLIAM1825"]["fams"].append("FPOWERWILLIAM")
+    kid("FPOWERWILLIAM", "IPOWERJOHN1859")
+    note("I262567801132", "ANSWERED 21 Dec 2026. Her marriage register of 27 October 1904 gives her age as 20 and names her father as JOHN Power, farmer, of Tobernabrone, not the William Power who headed the house. So she was the daughter of John Power (42 in 1901) and Margaret, and William Power (76) was her grandfather. The 1901 enumerator wrote 'daughter' against her in a three-generation household, which is what made it ambiguous. Her age of 20 in October 1904 fits her birth on 13 July 1884 exactly. A John Power signed as a witness.")
+    note("IPOWERJOHN1859", "Added 21 Dec 2026 from his daughter Hannah's 1904 marriage register, which names her father as John Power, farmer, of Tobernabrone, and from the 1901 census, where he is 42 and living in his widowed father William's house at Tobernabrone with his wife Margaret. His own parentage beyond William has not been looked for.")
+    note("IPOWERWILLIAM1825", "Added 21 Dec 2026. Head of the Tobernabrone household in 1901, aged 76 and a widower, with his son John, John's wife and children, and his own brother Richard, 60. He was Hannah Power's grandfather, not her father, as her 1904 marriage register shows.")
+    note("IPOWERANNIE1889", "Added 21 Dec 2026 from the 1901 census, where she is 12 at Tobernabrone, most likely Hannah's younger sister. The relationship is from the census column alone.")
+
+    # ---------- Robert Daniel's father ----------
+    setmarr("FDANIEL1919", "26 Nov 1919", [1919, 11, 26],
+            SRC + ", Piltown Church, parish of Fiddown, Co. Kilkenny, entry 31, 26 November 1919: Robert Daniel, full age, "
+            "bachelor, farmer, of Blackbog, son of Thos. Daniel, farmer; Ellen Kennington, full age, spinster, of The Avenue, "
+            "Piltown, daughter of Ralph Kennington, farmer. By licence, by R. M. Boyd. Witnesses Henry H. Daniels and M. G. "
+            "Kennington. Certified by R. M. Killett, Rector of Piltown, 8 January 1920")
+    note("IDANIELROBERT1919", "PROVEN 21 Dec 2026. His marriage register of 26 November 1919 names his father as 'Thos. Daniel, farmer' and his own residence as Blackbog, which settles him as the son of Thomas Daniel and Eliza Norwood of Blackbog. The date in the register is the 26th, a day earlier than the 27th previously held. One witness was Henry H. Daniels, very probably Henry A. Daniel of Raheenarran, George's son; the other was M. G. Kennington, the bride's niece Margaret Gertrude.")
+
+    # ---------- George Daniel of Raheenarran: his father was HENRY, not James ----------
+    setmarr("FDANIELGEORGE1891", "15 Oct 1891", [1891, 10, 15],
+            SRC + ", Parish Church, parish of Ballingarry, Co. Tipperary, Callan registrar's district, entry 26, 15 October 1891: "
+            "George Daniel, full age, bachelor, farmer, of Kilmoganny, son of HENRY DANIEL, farmer; Annie E. Switzer, full age, "
+            "spinster, of Lisnamrock(?), daughter of Philip Switzer, farmer. Church of Ireland, by licence, by N. J. Warner, "
+            "curate of the parish. Witnesses Thomas H. Brown and Hannah Switzer")
+    kid("FDANHENJR", "IDANIELGEORGE1852")
+    person("ISWITZERPHILIP", "Philip", "Switzer", "M", [
+        e("OCCU", "Occupation", "15 Oct 1891", [1891, 10, 15], "Co. Tipperary, Ireland", "Farmer, named in his daughter Annie's marriage register")])
+    F["FSWITZERPHILIP"] = {"id": "FSWITZERPHILIP", "husb": "ISWITZERPHILIP", "wife": None, "chil": [], "events": []}
+    P["ISWITZERPHILIP"]["fams"].append("FSWITZERPHILIP")
+    kid("FSWITZERPHILIP", "ISWITZERANNIE1870")
+    note("IDANIELGEORGE1852", "ANSWERED 21 Dec 2026, and not as expected. His marriage register of 15 October 1891 names his father as HENRY Daniel, farmer, and gives George's own residence as Kilmoganny. He was therefore NOT a son of James Daniel of Raheenarran, as the Carr household next door had suggested. The only Henry Daniel of the right generation in the tree is Henry Daniel junior (born about 1810, married Eliza Deacon in 1832, died 1896 in the Carrick-on-Suir district), who had no children recorded; George fits him as a son, and the register implies Henry was still living in October 1891. Attached to that couple as probable. It also means the Raheenarran Daniels were a separate branch farming beside James's daughter Sarah, which fits the Henry Daniel junior DNA already noted on John Daniel of Raheen.")
+    note("ISWITZERANNIE1870", "Her marriage register of 15 October 1891 names her father as Philip Switzer, farmer, and gives her as Annie E. Switzer of Lisnamrock(?). The marriage was at Ballingarry parish church, Co. Tipperary, which was probably her home parish, and a Hannah Switzer was a witness. The Jane Switzer, 79, born Co. Tipperary, staying with the family at Raheenarran in 1911 and dying in the Callan district in 1912 aged 80 is most likely Philip's widow.")
+    note("IDANIELWILLIAMP1858", "George Daniel of the neighbouring Raheenarran house turned out to be a son of Henry Daniel, not James (marriage register, 15 Oct 1891, read 21 Dec 2026). William and his brother Michael, born about 1838, are therefore likely to be Henry's sons too, which would make all three brothers, but no register has yet been read for William. His own marriage entry of 25 March 1908 in the Callan district (cima-2031445) has still not been seen: the image supplied on 21 Dec 2026 turned out to show a different entry on that page, the marriage of John Quigley and Elizabeth Jane Ruck on 16 January 1908.")
+    note("IQUIGLEYHANNAH1875", "A lead from the image supplied on 21 Dec 2026, which showed the wrong entry: John Quigley, gardener, of Ballyquin, Carrick-on-Suir, son of James Quigley, farmer, married Elizabeth Jane Ruck at Owning church in the parish of Fiddown on 16 January 1908, with a Hannah Quigley as witness. Ballyquin is in Co. Waterford, which matches Hannah's birthplace in the 1911 census, and the brother who lived with her at Raheenarran was a William Quigley. So her father was probably James Quigley of Ballyquin, with John as a brother. Her own marriage entry has still to be read.")
+    note("IDANHENRYJR", "His son George was identified on 21 Dec 2026 from George's 1891 marriage register, which names the father as Henry Daniel, farmer. Until then this couple had no children recorded. George farmed at Raheenarran, beside James Daniel's family, and William Prior Daniel and his brother Michael (born about 1838) are likely to be Henry's sons as well.")
+    LOG.append("Four marriage register images read (21 Dec 2026): Richard Daniel junior proven son of Richard Daniel of Dowling; Hannah Power proven daughter of JOHN Power of Tobernabrone, not William; Robert Daniel proven son of Thomas Daniel of Blackbog; George Daniel of Raheenarran shown to be a son of HENRY Daniel, not James, and attached to Henry Daniel junior and Eliza Deacon. Five people added.")

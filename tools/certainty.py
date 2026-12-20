@@ -22,6 +22,20 @@ D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 
 # ---- Hand decisions. Key "child>parent", or "child>*" for both parents. ----
 OVERRIDES = {
+    # ---- Civil marriage registers read 21 Dec 2026 (images in tools/research/sources/registers/) ----
+    "IDANIELRICHARD1904>IDANIELRICHARDSR": ("proven", "His marriage register (Piltown, 6 Oct 1904) names his father as Richard Daniel, farmer, and his residence as Dowling, Piltown. Richard Daniel of Dowling died there in 1908 and the informant was 'Lizzie Daniel, daughter-in-law', this Richard's wife."),
+    "IDANIELROBERT1919>I262555174523": ("proven", "His marriage register (Piltown, 26 Nov 1919) names his father as 'Thos. Daniel, farmer' and his own residence as Blackbog, where Thomas Daniel farmed."),
+    "IDANIELROBERT1919>INORWOODELIZA": ("probable", "The register names only his father. Eliza Norwood was Thomas Daniel's wife from 1866 and was still at Blackbog with Robert in the 1901 and 1911 censuses, so she was almost certainly his mother; no record says so outright."),
+    "I262567801132>IPOWERJOHN1859": ("proven", "Her marriage register (Piltown, 27 Oct 1904) gives her age as 20 and names her father as John Power, farmer, of Tobernabrone. That rules out William Power, the 76-year-old head of the house in 1901, who was her grandfather."),
+    "I262567801132>IPOWERMARGARET1858": ("probable", "The register names only her father. Margaret was John Power's wife in the 1901 census at Tobernabrone and of the right age, but no record names her as Hannah's mother."),
+    "IPOWERJOHN1859>IPOWERWILLIAM1825": ("probable", "The 1901 census of Tobernabrone makes John, 42, a son in William Power's household. A census relationship, not a register."),
+    "IPOWERANNIE1889>*": ("tentative", "Entered as a 'daughter' in the three-generation Tobernabrone household of 1901, the same loose label the enumerator used for Hannah, who turned out to be John's daughter. Placed with John and Margaret on that basis alone."),
+    "IDANIELGEORGE1852>IDANHENRYJR": ("probable", "His marriage register (Ballingarry, Co. Tipperary, 15 Oct 1891) names his father as Henry Daniel, farmer. Henry Daniel junior, who married Eliza Deacon in 1832 and died in 1896, is the only Henry of that generation in the tree and fits George's birth about 1852, but the register gives no townland and Henry is a common name in this family."),
+    "IDANIELGEORGE1852>IDEACONELIZA": ("probable", "The register names only his father. Eliza Deacon was Henry Daniel junior's wife from 1832, so she was probably George's mother; nothing says so directly."),
+    "ISWITZERANNIE1870>ISWITZERPHILIP": ("proven", "Her marriage register (Ballingarry, 15 Oct 1891) names her father as Philip Switzer, farmer."),
+    "IDANIELHENRYR1899>*": ("probable", "Children of William Prior Daniel and Dora Millar by age and household: both appear with William at Raheenarran in 1901, 1911 and 1926, and William married Dora in 1897 and Hannah Quigley only in 1908."),
+    "IDANIELELIZP1900>*": ("probable", "As for her brother Harry: born about 1900, between William Daniel's marriage to Dora Millar in 1897 and his second marriage in 1908."),
+
     # ---- The Gambles of Cullinagh and the Achesons of Comeragh (Cullinagh Cottage bible, 15 Dec 2026) ----
     "I262557103200>I262558740398": ("probable", "Richard Gamble wrote in the family bible on 1 May 1889: 'I, Richard Gamble of Cullinagh, Kilmeaden, Co. Waterford, am the only son of my father George and his wife Anne Power.' A man's own statement about his parents, but it survives only in a transcription made in 1936; the original bible has not been seen."),
     "I262557103200>I262558740401": ("probable", "The same 1889 statement names his mother as Anne Power. Known from the 1936 transcription only."),
