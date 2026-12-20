@@ -1054,6 +1054,7 @@ def apply(d):
     census_daniel_ship_20dec2026(d)
     census_api_20dec2026(d)
     census_sweep_20dec2026(d)
+    census1926_20dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1934,3 +1935,177 @@ def census_sweep_20dec2026(d):
     note(SL, "In 1901 she was back at Gortrush in her brother John's house, entered as a married woman, along with another married sister, Annie Keeffe (46), and a nephew, Joseph Doherty. Annie Keeffe is not in the tree and is probably another daughter of John Lyndon and Ellen; the Doherty nephew suggests a third married sister.")
     note("ILYNDONJOHN1857", "His 1901 household at Gortrush held two married sisters, Sarah Williams (48) and Annie Keeffe (46), and a nephew Joseph Doherty (20). By 1911 only his sister Ann was with him.")
     LOG.append("Census sweep (20 Dec 2026): residences added for Sarah Gamble/Thompson at Kealfoun, Abraham Daniel on Palmerston Road, James Daniel and his mother Anne Boyle at Newtown Kilculliheen, Rebecca Daniel and John William Power at Coolfin, Robert James Cumming and Sarah Kennington at Knocklofty, William Coman at Clareen, Mary Lyndon Proctor at Ballytobin and Sarah Lyndon Williams at Gortrush.")
+
+
+def census1926_20dec2026(d):
+    """The 1926 Census of the Irish Free State, taken 18 April 1926 and released by the National Archives on
+    18 April 2026, queried through its own endpoint (c26-api.nationalarchives.ie) in John McCarthy's Chrome,
+    20 Dec 2026. Household returns for the Kenningtons, Carrs, Daniels, Gambles, Cummings, Comans, Lyndons,
+    McCarthys, Fitzgeralds and Kickhams. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IKENPHYLLIS1926" in P or "I262552727415" not in P:
+        return
+    C26 = "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926"
+    def e(t, label, date, sort, place=None, note_=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if note_: x["note"] = note_
+        return x
+    def res(pid, place, how, probable=False):
+        if pid not in P: return
+        txt = ("PROBABLE. " if probable else "") + C26 + ": " + how
+        for x in P[pid]["events"]:
+            if x["type"] == "RESI" and x.get("date") == "18 Apr 1926":
+                x["place"] = place
+                if txt not in (x.get("note") or ""): x["note"] = (x.get("note", "") + "; " if x.get("note") else "") + txt
+                return
+        for x in P[pid]["events"]:
+            if x["type"] == "RESI" and x.get("date") == "1926":
+                x.update(date="18 Apr 1926", sort=[1926, 4, 18], place=place)
+                x["note"] = (x.get("note", "") + "; " if x.get("note") else "") + txt
+                return
+        P[pid]["events"].append(e("RESI", "Residence", "18 Apr 1926", [1926, 4, 18], place, txt))
+    def person(pid, given, surname, sex, yr, place, why):
+        P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": [], "fams": [], "media": [],
+                  "aka": [], "cites": [], "events": [e("BIRT", "Birth", "abt %d" % yr, [yr, 0, 0], place, why)]}
+    def kid(fid, pid):
+        if fid in F and pid not in F[fid]["chil"]:
+            F[fid]["chil"].append(pid); P[pid]["famc"].append(fid)
+
+    FID = "Fiddown, Kilkenny, Ireland"
+    # --- James "The Ripper" Kennington and Maggie, Ballyglassoon ---
+    hh = ("James Kennington, 54, farmer, head; Margaret, 48, wife, married 20 years; Moses 19, assisting on his father's farm; "
+          "Richard P. 13; 'Jamie' 11 (a daughter); Margaret 10; Ellen 7. Church of Ireland")
+    for pid in ("I262552727415", "I262552727468", "I262557654412", "I262552053010", "IKENMARGARETNEWMAN"):
+        res(pid, "Ballyglassoon, Fiddown, Kilkenny, Ireland", hh)
+    for pid, g, yr in (("IKENJAMIE1915", "Jamie", 1915), ("IKENELLEN1919", "Ellen", 1919)):
+        person(pid, g, "Kennington", "F", yr, "Ballyglassoon, Fiddown, Kilkenny, Ireland", "Estimated from the 1926 census age")
+        res(pid, "Ballyglassoon, Fiddown, Kilkenny, Ireland", hh); kid("F4", pid)
+        note(pid, "Added 20 Dec 2026 from the 1926 census of Ballyglassoon, Fiddown, where she is a daughter in James and Margaret Kennington's house. Her birth register entry has not been looked for, and 'Jamie' may be a nickname or a mistranscription.")
+    note("I262552727415", "In 1926 he farmed at Ballyglassoon with Margaret and five children at home: Moses (19), Richard P. (13, who is Percy), 'Jamie' (11), Margaret (10) and Ellen (7). The return gives 20 years of marriage, which matches July 1906.")
+
+    # --- Ralph Kennington the blacksmith, Ballyglassoon ---
+    rb = ("Ralph Kennington, 56, blacksmith, head, married 11 years, 6 children born and 6 living; Maria, 32, wife; "
+          "Ethel Jane 10, William Henry 9, Margret Alice 7, Emily 6, John 5, Phyllis 0. Church of Ireland")
+    person("IKENRALPH1870_BG", "Ralph", "Kennington", "M", 1870, "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+           "Aged 40 in the 1911 census and 56 in 1926")
+    res("IKENRALPH1870_BG", "Ballyglassoon, Fiddown, Kilkenny, Ireland", rb)
+    note("IKENRALPH1870_BG", "Added 20 Dec 2026, NOT yet attached to the tree. The blacksmith of Ballyglassoon, Fiddown: aged 29 in 1901 as a son in Richard Kennington's house, 40 and head in 1911, and 56 in 1926, by then married 11 years to Maria (32) with six children, Ethel Jane, William Henry, Margret Alice, Emily, John and Phyllis. Richard (aged 50 in 1901) and the elder Ralph (57 in 1901, with his sister Catherine) are the Ballyglassoon Kenningtons who are not yet placed; they are probably cousins of Moses (b. 1832) and Ralph (b. 1837) through another son of Moses Kennington and Rose Deacon.")
+    person("IKENPHYLLIS1926", "Phyllis", "Kennington", "F", 1926, "Ballyglassoon, Fiddown, Kilkenny, Ireland", "An infant in the 1926 census")
+    note("IKENPHYLLIS1926", "Added 20 Dec 2026 from the 1926 census as the infant daughter of Ralph Kennington, blacksmith, of Ballyglassoon. Not attached to the tree, because Ralph himself is not yet placed.")
+
+    # --- Hannah Power, widow, Corloughan: James (b. 1875) had died ---
+    hp = ("Hannah Kennington, 40, widow, farmer, head; John 17, assisting on his mother's farm; Eily 16, home duties. Church of Ireland")
+    for pid in ("I262567801132", "I262566991156", "IKENELLEN1910"):
+        res(pid, "Corloughan, Fiddown, Kilkenny, Ireland", hp)
+    note("I262557103918", "Dead by April 1926: his wife Hannah was a widow and head of the farm at Corloughan in the 1926 census, aged 40, with John (17) and Eily (16) at home. So he died between 1911 and 1926; the civil death index for Carrick-on-Suir should give the year.")
+    note("I262567801132", "A widow farming at Corloughan in 1926, aged 40, with two of her children at home. A granddaughter of the Powers, May Kennington, 14, 'father is dead', was living at Tobernabrone the same night; she is very probably another of Hannah's children, staying with her own Power relatives.")
+    person("IKENMAY1912", "May", "Kennington", "F", 1912, FID, "Aged 14 in the 1926 census")
+    res("IKENMAY1912", "Tobernabrone, Fiddown, Kilkenny, Ireland",
+        "May Kennington, 14, granddaughter, 'father is dead', at school, in a household at Tobernabrone, Fiddown")
+    kid("F23", "IKENMAY1912")
+    note("IKENMAY1912", "Added 20 Dec 2026 as a PROBABLE daughter of James Kennington and Hannah Power. In the 1926 census she is 14, a granddaughter whose father is dead, living at Tobernabrone, Fiddown. Tobernabrone is where Hannah Power's own family farmed in 1901, and James was dead by 1926, so she fits. Her birth register entry would confirm it.")
+
+    # --- John Kennington and Anne Hannah Power, Ballygowan ---
+    jg = ("John Kennington, 53, farmer, head, married 28 years; Hannah, 57, wife; Robert 19, carpenter; Richard 18, assisting on his father's farm")
+    for pid in ("I262557103933", "IPOWERANNEHANNAH", "IKENROBERT1906", "IKENRICHARD1908"):
+        res(pid, "Ballygowan, Fiddown, Kilkenny, Ireland", jg)
+
+    # --- Sarah Daniel, widow, Raheenarran ---
+    cr = ("Sarah Carr, 57, widow, farmer, head; Arthur 27, married, assisting on his mother's farm; 'Mary' 26, married, "
+          "assisting (she is Arthur's wife, entered as a daughter); William 21; Olivia 18; grandchildren William 2, Sarah 2 and Bridget 1. Church of Ireland")
+    for pid in ("I262552053123", "I262552053399", "I262552053401", "I262552053008"):
+        res(pid, "Raheenarran, Boolyglass, Kilkenny, Ireland", cr)
+    note("I262552053123", "A widow of four years running the Raheenarran farm in the 1926 census, with her sons Arthur (27, married) and William (21), her daughter Olivia (18) and three small grandchildren at home. The 'Mary Carr, 26, daughter, married' of the return is almost certainly Arthur's wife, written in the wrong column.")
+    note("I262552053008", "At home at Raheenarran, aged 18, in the 1926 census, nine years before she married Percy Kennington.")
+
+    # --- Daniels ---
+    dw = ("Richard Daniels, 52, farmer, head, married 21 years; Elizabeth, 52, wife; Charlotte, 48, his sister, assisting on his farm; "
+          "Margaret B. 19, assisting; Rose Ana 15 and Louisa M. 14, at school. Church of Ireland")
+    for pid in ("IDANIELRICHARD1904", "I262557103919", "IDANIELCHARLOTTE1881", "IDANIELMARGARET1882"):
+        res(pid, "Dowling, Fiddown, Kilkenny, Ireland", dw)
+    for pid, g, yr in (("IDANIELROSEANNA1911", "Rose Anna", 1911), ("IDANIELLOUISA1912", "Louisa M", 1912)):
+        person(pid, g, "Daniel", "F", yr, "Dowling, Fiddown, Kilkenny, Ireland", "Estimated from the 1926 census age")
+        res(pid, "Dowling, Fiddown, Kilkenny, Ireland", dw); kid("FDANIEL1904", pid)
+        note(pid, "Added 20 Dec 2026 from the 1926 census of Dowling, Fiddown, a daughter in Richard and Lizzie Daniel's house.")
+    kid("FDANIEL1904", "IDANIELMARGARET1882")
+    note("IDANIELRICHARD1904", "In 1926 he was 52 and farming at Dowling, married 21 years (he married Lizzie Kennington in October 1904), with his unmarried sister Charlotte keeping house and three daughters at home: Margaret B. (19), Rose Ana (15) and Louisa M. (14). Lizzie had 3 children born and living in 1911, so the three daughters are probably all of them, and the Margaret of 1911, aged 4, is the Margaret B. of 1926.")
+    rb2 = "Robert Daniels, 52, farmer, head, married 6 years; Ellen, 48, wife. Church of Ireland. No children recorded"
+    for pid in ("IDANIELROBERT1919", "I262557103920"):
+        res(pid, "Blackbog, Boolyglass, Kilkenny, Ireland", rb2)
+    note("IDANIELROBERT1919", "Farming at Blackbog in 1926, aged 52, married 6 years to Ellen (48), with no children in the house. The six years match his marriage to Ellie Kennington in November 1919, and Blackbog is where his father Thomas Daniel farmed; this all but settles that he was Thomas and Eliza Norwood's son.")
+    rn = ("George Daniels, 74, farmer, head, married 34 years, 8 children born; Annie E., 56, wife; Henry A. 33, John W. 30, "
+          "Elizabeth J. 29, George D. 27 (assisting on a cousin's farm) and Joseph 23 at home. Church of Ireland")
+    note("I262552729491", "1926 census of Raheenarran: George Daniels, 74, was still farming there, married 34 years to Annie E. (56), with Henry A., John W., Elizabeth J., George D. and Joseph at home; and William Daniel, 68, a widower, now Presbyterian, with Harry (28) and Elizabeth (26). The two households run straight through from 1901 and 1911, so the ages are consistent: George born about 1852 and William about 1858.")
+
+    # --- Gambles of Cullenagh ---
+    CU = "Cullenagh, Kilmeaden, Waterford, Ireland"
+    g1 = ("Richard Gamble, 65, farmer, head, married 16 years; Margaret Louisa, 49, wife; Marjorie Christina, 8, daughter. Church of Ireland")
+    res("I262558740405", CU, g1)
+    person("IGAMBLEMARJORIE1918", "Marjorie Christina", "Gamble", "F", 1918, CU, "Aged 8 in the 1926 census")
+    res("IGAMBLEMARJORIE1918", CU, g1)
+    for f in P["I262558740405"]["fams"]:
+        kid(f, "IGAMBLEMARJORIE1918")
+    note("I262558740405", "In 1926, aged 65, he was farming at Cullenagh with his wife Margaret Louisa (49) and their daughter Marjorie Christina (8). The return gives 16 years of marriage, so they married about 1910, which matches the 1911 census entry of 'married 1 year'.")
+    note("IGAMBLEMARJORIE1918", "Added 20 Dec 2026 from the 1926 census, the only child in Richard and Margaret Louisa Gamble's house at Cullenagh. In 1911 they had had 1 child born, so there may be an older one who died or had left.")
+    g2 = ("Richard Gamble, 48, single, farmer, head; his brother George 38, sister Annie 32 and brother Joseph 27, all single. Church of Ireland")
+    note("IGAMBLEGEORGE1839", "His children were still at Cullenagh in 1926, fourteen years after his death: Richard (48), George (38), Annie (32) and Joseph (27), all unmarried, with Richard as head. A third Cullenagh household in 1926 was William Gamble, 76, a widower, with John (34) and Sarah (33) - the Thomas/Stephen branch of the 1889 bible statement. None of these cousins is in the tree yet.")
+    note("I262557103200", "By 1926 the Cullenagh land was divided between three Gamble households: his son Richard (65) with Margaret Louisa and Marjorie; his late son George's unmarried children Richard, George, Annie and Joseph; and William Gamble (76), a widower, with John and Sarah.")
+    note("I262558570926", "Dead by the 1926 census: Kealfoun was then held by Richard Thompson, 61, single, with his brother Francis, 54, who are very probably her sons. She died in 1925.")
+
+    # --- Cummings of Knocklofty ---
+    KN = "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland"
+    kc = ("Robert J. Cumming, 63, farmer, head, married 29 years; Sarah, 50, wife, born Co. Kilkenny; Jane E. 26; "
+          "William John 14 and James Joe 10, at school. Church of Ireland. Next door, his brother Edward (52) with his wife Rebecca "
+          "and their niece Ann Caroline Cumming, 20")
+    for pid in ("ICUMMINGROBJ1863", "I262553185319"):
+        res(pid, KN, kc)
+    for pid, g, yr, sx in (("ICUMMINGWILLIAMJ1912", "William John", 1912, "M"), ("ICUMMINGJAMESJOE1916", "James Joe", 1916, "M")):
+        person(pid, g, "Cumming", sx, yr, KN, "Estimated from the 1926 census age")
+        res(pid, KN, kc); kid("FCUMMING1897", pid)
+        note(pid, "Added 20 Dec 2026 from the 1926 census of Knocklofty Demesne, a son in Robert James Cumming and Sarah Kennington's house.")
+    note("I262553185319", "By 1926 Robert James was at last head of the Knocklofty farm, his mother Jane having died. Sarah was 50 and the return gives 29 years of marriage, matching 1897. Six of her children appear across the 1901, 1911 and 1926 returns: Robert (about 1898), Jane Elizabeth (1900), Rosanna Sarah (1902), Ann Caroline (1906, living next door with her uncle Edward in 1926), William John (1912) and James Joe (1916).")
+
+    # --- William Coman, Clareen ---
+    res("ICOMANWILLIAM1862", "Clareen, Ardmayle, Tipperary, Ireland",
+        "William Coman, 64, farmer, head, married 21 years; Johanna, 55, wife; Margaret 20, Daniel 19, Johanna 17 and Timothy 13 at home")
+
+    # --- Lyndons of Gortrush ---
+    res("ILYNDONJOHN1857", "Gortrush, Fiddown, Kilkenny, Ireland",
+        "John Lyndon, 70, single, farmer, head, Church of Ireland, living alone. Next door, Edward Lyndon, 79, with his sister Ellen, 77 (Roman Catholic)")
+    note("ILYNDONANN", "Not in the 1926 census at Gortrush, where her brother John was living alone, so she had probably died between 1911 and 1926.")
+
+    # --- McCarthys: the family split between the Kilfinnane shop and the Mortlestown farm ---
+    MO = "Mortlestown, Ardpatrick, Limerick, Ireland"
+    mo = ("Thomas McCarthy, 20, head, 'assisting in mother's shop'; Patrick J., 18, law student; Robert G., 17. "
+          "The three brothers were alone in the house on census night")
+    for pid in ("I262552337659", "I262553183440", "I262552053082"):
+        res(pid, MO, mo)
+    kf = ("Nora McCarthy, 53, widow, farmer, head, Main Street, Kilfinnane; Nora, 15, and Mary, 14, daughters, both at school")
+    for pid in ("I262552335782", "I262552337662", "I262553183444"):
+        res(pid, "Main Street, Kilfinnane, Limerick, Ireland", kf)
+    note("I262552335782", "Thirteen years a widow by 1926, she was keeping the family on two places at once: she is head of a household on Main Street, Kilfinnane, described as a farmer, with her two youngest daughters Nora (15) and Mary (14); and her three teenage sons Thomas (20), Patrick J. (18, a law student) and Robert G. (17) were on their own in the house at Mortlestown. Thomas is entered as 'assisting in mother's shop', so the Kilfinnane shop that Thomas Patrick and his mother Kate had run in 1901 was still going.")
+    note("I262553183440", "A law student at 18 in the 1926 census, living at Mortlestown with his brothers Thomas and Robert.")
+    note("I262552053082", "Aged 17 in the 1926 census, at Mortlestown with his elder brothers Thomas and Patrick J. while his mother and younger sisters were at the shop on Main Street, Kilfinnane.")
+    note("I262552335905", "Not in the 1926 census at Kilfinnane: she had died by then. She was 73 in 1911, so she would have been about 88.")
+
+    # --- Fitzgeralds of Mortlestown: Maurice the doctor and Eily ---
+    for i, p in P.items():
+        if p.get("surname") == "Fitzgerald" and (p.get("given") or "").startswith("Maurice M"):
+            res(i, MO, "Maurice Michael Fitzgerald, 44, single, Physician and Surgeon, head, at Mortlestown, with his sister Eily, 45")
+            note(i, "A physician and surgeon at Mortlestown in the 1926 census, aged 44 and unmarried, keeping house with his sister Eily. He is Norah Fitzgerald's nephew, and was living a few doors from her sons.")
+        if p.get("surname") == "Fitzgerald" and (p.get("given") or "").startswith("Ellen (Eily)"):
+            res(i, MO, "Eily Fitzgerald, 45, single, home duties, in her brother Maurice Michael Fitzgerald's house at Mortlestown")
+            note(i, "Keeping house for her brother Maurice, the Mortlestown doctor, in 1926. She never married and died at Mortlestown in 1959.")
+
+    # --- Patrick Joseph Kickham at Enniscorthy ---
+    EN = "Templeshannon, Enniscorthy, Wexford, Ireland"
+    pk = ("Patrick J. Kickham, 48, head, married 15 years; Bridgid, 43, wife, born Co. Cork; Ellen Nora 12, Lawrence 10 and Mary 9. "
+          "Roman Catholic. Their eldest, Catherine, was not in the house on census night")
+    for pid in ("I262552054140", "I262552054143", "I262552054144", "I262552054146"):
+        res(pid, EN, pk)
+    note("I262552054140", "The family had moved to Templeshannon, Enniscorthy, by 1926, where he was 48 and the return gives 15 years of marriage (he married in 1911). At home were Ellen Nora (12), Lawrence (10) and 'Mary' (9). Catherine, the eldest, was elsewhere that night, and the Mary of 9 may be Rosemary, born 1913. He was a book-keeper at Youghal in 1911 and a merchant at Enniscorthy by 1941.")
+    for i, p in P.items():
+        if p.get("surname") == "Kickham" and (p.get("given") or "").startswith("Rosemary"):
+            res(i, EN, "PROBABLE: the 'Mary Kickham, 9' in her father's house at Templeshannon, Enniscorthy")
+    LOG.append("1926 Census of the Irish Free State (20 Dec 2026): households found for the Kenningtons of Ballyglassoon, Corloughan and Ballygowan, Sarah Carr at Raheenarran, the Daniels of Dowling, Blackbog and Raheenarran, three Gamble households at Cullenagh, the Cummings of Knocklofty, William Coman at Clareen, John Lyndon at Gortrush, Norah Fitzgerald's split household at Kilfinnane and Mortlestown, Maurice Fitzgerald the Mortlestown doctor, and Patrick Joseph Kickham at Enniscorthy. Nine people added.")

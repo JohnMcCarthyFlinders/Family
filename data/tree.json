@@ -215,13 +215,14 @@
     {
      "type": "RESI",
      "label": "Residence",
-     "date": "1926",
+     "date": "18 Apr 1926",
      "sort": [
       1926,
       4,
       18
      ],
-     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland"
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Sarah Carr, 57, widow, farmer, head; Arthur 27, married, assisting on his mother's farm; 'Mary' 26, married, assisting (she is Arthur's wife, entered as a daughter); William 21; Olivia 18; grandchildren William 2, Sarah 2 and Bridget 1. Church of Ireland"
     }
    ],
    "media": [],
@@ -306,6 +307,18 @@
       6,
       16
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: James Kennington, 54, farmer, head; Margaret, 48, wife, married 20 years; Moses 19, assisting on his father's farm; Richard P. 13; 'Jamie' 11 (a daughter); Margaret 10; Ellen 7. Church of Ireland"
     }
    ],
    "media": [],
@@ -513,14 +526,14 @@
     {
      "type": "RESI",
      "label": "Residence",
-     "date": "1926",
+     "date": "18 Apr 1926",
      "sort": [
       1926,
       4,
       18
      ],
      "place": "Mortlestown, Ardpatrick, Limerick, Ireland",
-     "note": "Ireland, 1926 Census of the Irish Free State (Ancestry): Robert G McCarthy, 17, single, born Limerick, brother of the head of household, Mortlestown, Ardpatrick electoral division; Roman Catholic; speaks English."
+     "note": "Ireland, 1926 Census of the Irish Free State (Ancestry): Robert G McCarthy, 17, single, born Limerick, brother of the head of household, Mortlestown, Ardpatrick electoral division; Roman Catholic; speaks English.; Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Thomas McCarthy, 20, head, 'assisting in mother's shop'; Patrick J., 18, law student; Robert G., 17. The three brothers were alone in the house on census night"
     }
    ],
    "media": [
@@ -658,13 +671,14 @@
     {
      "type": "RESI",
      "label": "Residence",
-     "date": "1926",
+     "date": "18 Apr 1926",
      "sort": [
       1926,
       4,
       18
      ],
-     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland"
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Sarah Carr, 57, widow, farmer, head; Arthur 27, married, assisting on his mother's farm; 'Mary' 26, married, assisting (she is Arthur's wife, entered as a daughter); William 21; Olivia 18; grandchildren William 2, Sarah 2 and Bridget 1. Church of Ireland"
     }
    ],
    "media": [
@@ -969,13 +983,14 @@
     {
      "type": "RESI",
      "label": "Residence",
-     "date": "1926",
+     "date": "18 Apr 1926",
      "sort": [
       1926,
       4,
       18
      ],
-     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland"
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Sarah Carr, 57, widow, farmer, head; Arthur 27, married, assisting on his mother's farm; 'Mary' 26, married, assisting (she is Arthur's wife, entered as a daughter); William 21; Olivia 18; grandchildren William 2, Sarah 2 and Bridget 1. Church of Ireland"
     }
    ],
    "media": [
@@ -1160,6 +1175,18 @@
       25
      ],
      "place": "Raheenarran, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Sarah Carr, 57, widow, farmer, head; Arthur 27, married, assisting on his mother's farm; 'Mary' 26, married, assisting (she is Arthur's wife, entered as a daughter); William 21; Olivia 18; grandchildren William 2, Sarah 2 and Bridget 1. Church of Ireland"
     }
    ],
    "media": [],
@@ -1757,6 +1784,18 @@
       2
      ],
      "place": "Enniscorthy, Wexford, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Templeshannon, Enniscorthy, Wexford, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Patrick J. Kickham, 48, head, married 15 years; Bridgid, 43, wife, born Co. Cork; Ellen Nora 12, Lawrence 10 and Mary 9. Roman Catholic. Their eldest, Catherine, was not in the house on census night"
     }
    ],
    "media": [
@@ -1859,6 +1898,18 @@
      ],
      "place": "Market Quay, Youghal, Cork, Ireland",
      "note": "Census 1901 (Market Quay house 4): Michael Ahern, 63, draper, head; Eleanor, 56, wife; Mary, 18, and Bridget, 18, daughters, both drapers. 'Eleanor' is Catherine (Kate) O'Neill under another name, or a second wife; the twins Mary and Bridget were born 24 Apr 1882"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Templeshannon, Enniscorthy, Wexford, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Patrick J. Kickham, 48, head, married 15 years; Bridgid, 43, wife, born Co. Cork; Ellen Nora 12, Lawrence 10 and Mary 9. Roman Catholic. Their eldest, Catherine, was not in the house on census night"
     }
    ],
    "media": [
@@ -1921,6 +1972,18 @@
        "s": "S908220251"
       }
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Templeshannon, Enniscorthy, Wexford, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Patrick J. Kickham, 48, head, married 15 years; Bridgid, 43, wife, born Co. Cork; Ellen Nora 12, Lawrence 10 and Mary 9. Roman Catholic. Their eldest, Catherine, was not in the house on census night"
     }
    ],
    "media": [
@@ -1972,6 +2035,18 @@
       13
      ],
      "place": "Enniscorthy, Wexford, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Templeshannon, Enniscorthy, Wexford, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Patrick J. Kickham, 48, head, married 15 years; Bridgid, 43, wife, born Co. Cork; Ellen Nora 12, Lawrence 10 and Mary 9. Roman Catholic. Their eldest, Catherine, was not in the house on census night"
     }
    ],
    "media": [],
@@ -2002,6 +2077,18 @@
       31
      ],
      "place": "Youghal, Co Cork, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Templeshannon, Enniscorthy, Wexford, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: PROBABLE: the 'Mary Kickham, 9' in her father's house at Templeshannon, Enniscorthy"
     }
    ],
    "media": [],
@@ -2842,6 +2929,18 @@
      ],
      "place": "Glasnevin Cemetery, Dublin, Ireland",
      "note": "Removed from St Joseph's Church, Berkeley Street; funeral private (death notice)"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Main Street, Kilfinnane, Limerick, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Nora McCarthy, 53, widow, farmer, head, Main Street, Kilfinnane; Nora, 15, and Mary, 14, daughters, both at school"
     }
    ],
    "media": [
@@ -3264,6 +3363,18 @@
      "date": "",
      "sort": null,
      "note": "Limerick: All-Ireland medals 1934 and 1936; Munster 1933-36; five National Leagues 1934-38; four Railway Cups. In New York he reorganised the Limerick team in 1951 and managed it to the 1962 New York championship"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Mortlestown, Ardpatrick, Limerick, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Thomas McCarthy, 20, head, 'assisting in mother's shop'; Patrick J., 18, law student; Robert G., 17. The three brothers were alone in the house on census night"
     }
    ],
    "media": [
@@ -3362,6 +3473,18 @@
      ],
      "place": "Mainham Cemetery, Clane, Kildare, Ireland",
      "note": "Died at the Presentation Convent, Kilcock (formerly Clane)"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Main Street, Kilfinnane, Limerick, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Nora McCarthy, 53, widow, farmer, head, Main Street, Kilfinnane; Nora, 15, and Mary, 14, daughters, both at school"
     }
    ],
    "media": [],
@@ -4183,6 +4306,18 @@
      ],
      "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: James Kennington, 27, son, unmarried, farmer's son, in his widowed father Moses's household"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: James Kennington, 54, farmer, head; Margaret, 48, wife, married 20 years; Moses 19, assisting on his father's farm; Richard P. 13; 'Jamie' 11 (a daughter); Margaret 10; Ellen 7. Church of Ireland"
     }
    ],
    "media": [],
@@ -4299,6 +4434,18 @@
       5,
       2
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: James Kennington, 54, farmer, head; Margaret, 48, wife, married 20 years; Moses 19, assisting on his father's farm; Richard P. 13; 'Jamie' 11 (a daughter); Margaret 10; Ellen 7. Church of Ireland"
     }
    ],
    "media": [],
@@ -4479,6 +4626,18 @@
      ],
      "place": "Kilfinane, Limerick, Ireland",
      "note": "Kilfinane Cemetery, after Mass at St Patrick's, Ardpatrick; removal from John McCarthy & Sons Funeral Home, Kilfinane; of Sycamore House, Ardpatrick"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Mortlestown, Ardpatrick, Limerick, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Thomas McCarthy, 20, head, 'assisting in mother's shop'; Patrick J., 18, law student; Robert G., 17. The three brothers were alone in the house on census night"
     }
    ],
    "media": [],
@@ -4606,6 +4765,18 @@
       12
      ],
      "place": "Clane, Co Kildare, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Main Street, Kilfinnane, Limerick, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Nora McCarthy, 53, widow, farmer, head, Main Street, Kilfinnane; Nora, 15, and Mary, 14, daughters, both at school"
     }
    ],
    "media": [
@@ -5242,6 +5413,18 @@
      ],
      "place": "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland",
      "note": "Census 1911 (Knocklofty Demesne, Tullaghmelan, house 5): Jane Cumming, 74, widow, farmer, head; sons Robert James 48, Edward 37, Ernest 29; Sarah, 34, daughter-in-law, married 13 years, 6 children born and 4 living; grandchildren Robert 13, Jane Elizabeth 11, Rosanna Sarah 9 and Ann Caroline 5; a niece, an uncle and a servant"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Robert J. Cumming, 63, farmer, head, married 29 years; Sarah, 50, wife, born Co. Kilkenny; Jane E. 26; William John 14 and James Joe 10, at school. Church of Ireland. Next door, his brother Edward (52) with his wife Rebecca and their niece Ann Caroline Cumming, 20"
     }
    ],
    "media": [],
@@ -8671,6 +8854,18 @@
      ],
      "place": "Dowling, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Lizzie Daniel, 37, wife (married 6 years, 3 children born, 3 living), in Richard Daniel's household, with daughter Margaret, 4"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Richard Daniels, 52, farmer, head, married 21 years; Elizabeth, 52, wife; Charlotte, 48, his sister, assisting on his farm; Margaret B. 19, assisting; Rose Ana 15 and Louisa M. 14, at school. Church of Ireland"
     }
    ],
    "media": [],
@@ -8760,6 +8955,18 @@
      ],
      "place": "Dowling, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Ellen Kennington, 31, sister-in-law, unmarried, in the household of Richard and Lizzie Daniel"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Robert Daniels, 52, farmer, head, married 6 years; Ellen, 48, wife. Church of Ireland. No children recorded"
     }
    ],
    "media": [],
@@ -9113,6 +9320,18 @@
      ],
      "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: John Kennington, 28, farmer, head; Hannah, 32, wife; Margaret, 2; Hannah, 0 (townland spelt Ballygown)"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: John Kennington, 53, farmer, head, married 28 years; Hannah, 57, wife; Robert 19, carpenter; Richard 18, assisting on his father's farm"
     }
    ],
    "media": [],
@@ -11068,6 +11287,18 @@
       5,
       20
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: James Kennington, 54, farmer, head; Margaret, 48, wife, married 20 years; Moses 19, assisting on his father's farm; Richard P. 13; 'Jamie' 11 (a daughter); Margaret 10; Ellen 7. Church of Ireland"
     }
    ],
    "media": [],
@@ -14794,6 +15025,18 @@
      ],
      "place": "Cullenagh, Kilmeaden, Waterford, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Richard Gamble, farmer, head (age misread in the index); Margaret Louisa, 34, wife, married 1 year, 1 child born"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Cullenagh, Kilmeaden, Waterford, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Richard Gamble, 65, farmer, head, married 16 years; Margaret Louisa, 49, wife; Marjorie Christina, 8, daughter. Church of Ireland"
     }
    ],
    "media": [],
@@ -15157,6 +15400,18 @@
      ],
      "place": "Corloughan, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: James Kennington, 40, farmer, head; Hannah, 26, wife (married 7 years, 4 children born, 4 living); Ralph 6, Maggie 4, John 2, Ellie 1"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Hannah Kennington, 40, widow, farmer, head; John 17, assisting on his mother's farm; Eily 16, home duties. Church of Ireland"
     }
    ],
    "media": []
@@ -15226,6 +15481,18 @@
      ],
      "place": "Tobernabrone, Fiddown, Kilkenny, Ireland",
      "note": "PROBABLE. Census 1901 (Tobernabrone house 3): William Power, 76, widower, farmer, head; his son John, 42, and John's wife Margaret, 43; Hannah, 16, and Annie, 12, daughters; grandchildren Michael 10, Maria 8, Elizzia 6 and Kathleen 1; and William's brother Richard, 60. All Church of Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Hannah Kennington, 40, widow, farmer, head; John 17, assisting on his mother's farm; Eily 16, home duties. Church of Ireland"
     }
    ],
    "media": [
@@ -16837,6 +17104,18 @@
       2
      ],
      "place": "Gortrush, Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: John Lyndon, 70, single, farmer, head, Church of Ireland, living alone. Next door, Edward Lyndon, 79, with his sister Ellen, 77 (Roman Catholic)"
     }
    ],
    "media": [],
@@ -17097,6 +17376,18 @@
      ],
      "place": "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland",
      "note": "Census 1911 (Knocklofty Demesne, Tullaghmelan, house 5): Jane Cumming, 74, widow, farmer, head; sons Robert James 48, Edward 37, Ernest 29; Sarah, 34, daughter-in-law, married 13 years, 6 children born and 4 living; grandchildren Robert 13, Jane Elizabeth 11, Rosanna Sarah 9 and Ann Caroline 5; a niece, an uncle and a servant"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Robert J. Cumming, 63, farmer, head, married 29 years; Sarah, 50, wife, born Co. Kilkenny; Jane E. 26; William John 14 and James Joe 10, at school. Church of Ireland. Next door, his brother Edward (52) with his wife Rebecca and their niece Ann Caroline Cumming, 20"
     }
    ],
    "media": [],
@@ -17157,6 +17448,18 @@
      ],
      "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Hannah Kennington, 42, head, farmer's wife (married 13 years, 9 children born, 7 living); Margaret 11, Ralph 10, Michael 9, Hannah 8, Roseanna 7, Robert 6, Richard 5. Her husband John was away on census night"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: John Kennington, 53, farmer, head, married 28 years; Hannah, 57, wife; Robert 19, carpenter; Richard 18, assisting on his father's farm"
     }
    ],
    "media": [],
@@ -17550,6 +17853,18 @@
      ],
      "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Hannah Kennington, 42, head, farmer's wife (married 13 years, 9 children born, 7 living); Margaret 11, Ralph 10, Michael 9, Hannah 8, Roseanna 7, Robert 6, Richard 5. Her husband John was away on census night"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: John Kennington, 53, farmer, head, married 28 years; Hannah, 57, wife; Robert 19, carpenter; Richard 18, assisting on his father's farm"
     }
    ],
    "media": [],
@@ -17598,6 +17913,18 @@
      ],
      "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Hannah Kennington, 42, head, farmer's wife (married 13 years, 9 children born, 7 living); Margaret 11, Ralph 10, Michael 9, Hannah 8, Roseanna 7, Robert 6, Richard 5. Her husband John was away on census night"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: John Kennington, 53, farmer, head, married 28 years; Hannah, 57, wife; Robert 19, carpenter; Richard 18, assisting on his father's farm"
     }
    ],
    "media": [],
@@ -17662,6 +17989,18 @@
      ],
      "place": "Dowling, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Richard Daniel, 60, farmer, Church of Ireland, head; Margaret, 50, wife, born Co. Tipperary; Richard, 23, son; Charlotte, 20, daughter; Margaret, 19, daughter"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Richard Daniels, 52, farmer, head, married 21 years; Elizabeth, 52, wife; Charlotte, 48, his sister, assisting on his farm; Margaret B. 19, assisting; Rose Ana 15 and Louisa M. 14, at school. Church of Ireland"
     }
    ],
    "media": [],
@@ -17726,6 +18065,18 @@
      ],
      "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Elizabeth Daniel, 70, widow, head; with her children Robert, Alice and John"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Robert Daniels, 52, farmer, head, married 6 years; Ellen, 48, wife. Church of Ireland. No children recorded"
     }
    ],
    "media": [],
@@ -17771,7 +18122,20 @@
    "fams": [
     "FNEWMAN1954"
    ],
-   "events": [],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: James Kennington, 54, farmer, head; Margaret, 48, wife, married 20 years; Moses 19, assisting on his father's farm; Richard P. 13; 'Jamie' 11 (a daughter); Margaret 10; Ellen 7. Church of Ireland"
+    }
+   ],
    "media": [],
    "aka": [],
    "cites": []
@@ -18585,6 +18949,18 @@
      ],
      "place": "Clareen, Ardmayle, Tipperary, Ireland",
      "note": "Census 1911 (Clareen, Ardmoyle, house 4): William Coman, 50, farmer, head; Johanna, 45, wife, married 6 years, 3 children all living; Margaret 5, Daniel 4, Johanna 2; three Maher visitors and a servant"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Clareen, Ardmayle, Tipperary, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: William Coman, 64, farmer, head, married 21 years; Johanna, 55, wife; Margaret 20, Daniel 19, Johanna 17 and Timothy 13 at home"
     }
    ]
   },
@@ -19003,6 +19379,18 @@
       22
      ],
      "place": "The Abbey, Ballyorgan, Limerick, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Mortlestown, Ardpatrick, Limerick, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Maurice Michael Fitzgerald, 44, single, Physician and Surgeon, head, at Mortlestown, with his sister Eily, 45"
     }
    ],
    "media": [],
@@ -19055,6 +19443,18 @@
       27
      ],
      "place": "The Abbey, Ballyorgan, Limerick, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Mortlestown, Ardpatrick, Limerick, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Eily Fitzgerald, 45, single, home duties, in her brother Maurice Michael Fitzgerald's house at Mortlestown"
     }
    ],
    "media": [],
@@ -19743,6 +20143,18 @@
      ],
      "place": "Corloughan, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: James Kennington, 40, farmer, head; Hannah, 26, wife (married 7 years, 4 children born, 4 living); Ralph 6, Maggie 4, John 2, Ellie 1"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Hannah Kennington, 40, widow, farmer, head; John 17, assisting on his mother's farm; Eily 16, home duties. Church of Ireland"
     }
    ]
   },
@@ -19972,6 +20384,18 @@
      ],
      "place": "Dowling, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Richard Daniel, 60, farmer, Church of Ireland, head; Margaret, 50, wife, born Co. Tipperary; Richard, 23, son; Charlotte, 20, daughter; Margaret, 19, daughter"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Richard Daniels, 52, farmer, head, married 21 years; Elizabeth, 52, wife; Charlotte, 48, his sister, assisting on his farm; Margaret B. 19, assisting; Rose Ana 15 and Louisa M. 14, at school. Church of Ireland"
     }
    ],
    "media": [],
@@ -19984,7 +20408,8 @@
    "surname": "Daniel",
    "sex": "F",
    "famc": [
-    "FDANIEL_DOWLING"
+    "FDANIEL_DOWLING",
+    "FDANIEL1904"
    ],
    "fams": [],
    "events": [
@@ -20011,6 +20436,18 @@
      ],
      "place": "Dowling, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Richard Daniel, 60, farmer, Church of Ireland, head; Margaret, 50, wife, born Co. Tipperary; Richard, 23, son; Charlotte, 20, daughter; Margaret, 19, daughter"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Richard Daniels, 52, farmer, head, married 21 years; Elizabeth, 52, wife; Charlotte, 48, his sister, assisting on his farm; Margaret B. 19, assisting; Rose Ana 15 and Louisa M. 14, at school. Church of Ireland"
     }
    ],
    "media": [],
@@ -20118,6 +20555,378 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "IKENJAMIE1915": {
+   "id": "IKENJAMIE1915",
+   "given": "Jamie",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "F4"
+   ],
+   "fams": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1915",
+     "sort": [
+      1915,
+      0,
+      0
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Estimated from the 1926 census age"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: James Kennington, 54, farmer, head; Margaret, 48, wife, married 20 years; Moses 19, assisting on his father's farm; Richard P. 13; 'Jamie' 11 (a daughter); Margaret 10; Ellen 7. Church of Ireland"
+    }
+   ]
+  },
+  "IKENELLEN1919": {
+   "id": "IKENELLEN1919",
+   "given": "Ellen",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "F4"
+   ],
+   "fams": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1919",
+     "sort": [
+      1919,
+      0,
+      0
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Estimated from the 1926 census age"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: James Kennington, 54, farmer, head; Margaret, 48, wife, married 20 years; Moses 19, assisting on his father's farm; Richard P. 13; 'Jamie' 11 (a daughter); Margaret 10; Ellen 7. Church of Ireland"
+    }
+   ]
+  },
+  "IKENRALPH1870_BG": {
+   "id": "IKENRALPH1870_BG",
+   "given": "Ralph",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [],
+   "fams": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1870",
+     "sort": [
+      1870,
+      0,
+      0
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Aged 40 in the 1911 census and 56 in 1926"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Ralph Kennington, 56, blacksmith, head, married 11 years, 6 children born and 6 living; Maria, 32, wife; Ethel Jane 10, William Henry 9, Margret Alice 7, Emily 6, John 5, Phyllis 0. Church of Ireland"
+    }
+   ]
+  },
+  "IKENPHYLLIS1926": {
+   "id": "IKENPHYLLIS1926",
+   "given": "Phyllis",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [],
+   "fams": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1926",
+     "sort": [
+      1926,
+      0,
+      0
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "An infant in the 1926 census"
+    }
+   ]
+  },
+  "IKENMAY1912": {
+   "id": "IKENMAY1912",
+   "given": "May",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "F23"
+   ],
+   "fams": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1912",
+     "sort": [
+      1912,
+      0,
+      0
+     ],
+     "place": "Fiddown, Kilkenny, Ireland",
+     "note": "Aged 14 in the 1926 census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: May Kennington, 14, granddaughter, 'father is dead', at school, in a household at Tobernabrone, Fiddown"
+    }
+   ]
+  },
+  "IDANIELROSEANNA1911": {
+   "id": "IDANIELROSEANNA1911",
+   "given": "Rose Anna",
+   "surname": "Daniel",
+   "sex": "F",
+   "famc": [
+    "FDANIEL1904"
+   ],
+   "fams": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1911",
+     "sort": [
+      1911,
+      0,
+      0
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Estimated from the 1926 census age"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Richard Daniels, 52, farmer, head, married 21 years; Elizabeth, 52, wife; Charlotte, 48, his sister, assisting on his farm; Margaret B. 19, assisting; Rose Ana 15 and Louisa M. 14, at school. Church of Ireland"
+    }
+   ]
+  },
+  "IDANIELLOUISA1912": {
+   "id": "IDANIELLOUISA1912",
+   "given": "Louisa M",
+   "surname": "Daniel",
+   "sex": "F",
+   "famc": [
+    "FDANIEL1904"
+   ],
+   "fams": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1912",
+     "sort": [
+      1912,
+      0,
+      0
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Estimated from the 1926 census age"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Richard Daniels, 52, farmer, head, married 21 years; Elizabeth, 52, wife; Charlotte, 48, his sister, assisting on his farm; Margaret B. 19, assisting; Rose Ana 15 and Louisa M. 14, at school. Church of Ireland"
+    }
+   ]
+  },
+  "IGAMBLEMARJORIE1918": {
+   "id": "IGAMBLEMARJORIE1918",
+   "given": "Marjorie Christina",
+   "surname": "Gamble",
+   "sex": "F",
+   "famc": [],
+   "fams": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1918",
+     "sort": [
+      1918,
+      0,
+      0
+     ],
+     "place": "Cullenagh, Kilmeaden, Waterford, Ireland",
+     "note": "Aged 8 in the 1926 census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Cullenagh, Kilmeaden, Waterford, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Richard Gamble, 65, farmer, head, married 16 years; Margaret Louisa, 49, wife; Marjorie Christina, 8, daughter. Church of Ireland"
+    }
+   ]
+  },
+  "ICUMMINGWILLIAMJ1912": {
+   "id": "ICUMMINGWILLIAMJ1912",
+   "given": "William John",
+   "surname": "Cumming",
+   "sex": "M",
+   "famc": [
+    "FCUMMING1897"
+   ],
+   "fams": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1912",
+     "sort": [
+      1912,
+      0,
+      0
+     ],
+     "place": "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland",
+     "note": "Estimated from the 1926 census age"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Robert J. Cumming, 63, farmer, head, married 29 years; Sarah, 50, wife, born Co. Kilkenny; Jane E. 26; William John 14 and James Joe 10, at school. Church of Ireland. Next door, his brother Edward (52) with his wife Rebecca and their niece Ann Caroline Cumming, 20"
+    }
+   ]
+  },
+  "ICUMMINGJAMESJOE1916": {
+   "id": "ICUMMINGJAMESJOE1916",
+   "given": "James Joe",
+   "surname": "Cumming",
+   "sex": "M",
+   "famc": [
+    "FCUMMING1897"
+   ],
+   "fams": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1916",
+     "sort": [
+      1916,
+      0,
+      0
+     ],
+     "place": "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland",
+     "note": "Estimated from the 1926 census age"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Robert J. Cumming, 63, farmer, head, married 29 years; Sarah, 50, wife, born Co. Kilkenny; Jane E. 26; William John 14 and James Joe 10, at school. Church of Ireland. Next door, his brother Edward (52) with his wife Rebecca and their niece Ann Caroline Cumming, 20"
+    }
+   ]
   }
  },
  "families": {
@@ -20184,7 +20993,9 @@
    "chil": [
     "I262557654412",
     "I262552053010",
-    "IKENMARGARETNEWMAN"
+    "IKENMARGARETNEWMAN",
+    "IKENJAMIE1915",
+    "IKENELLEN1919"
    ],
    "events": [
     {
@@ -20521,7 +21332,8 @@
     "IKENMARGARET1907",
     "I262566991156",
     "IKENELLEN1910",
-    "IKENELIZESTHER1913"
+    "IKENELIZESTHER1913",
+    "IKENMAY1912"
    ],
    "events": [
     {
@@ -21865,7 +22677,10 @@
    "id": "FCUMMING1897",
    "husb": "ICUMMINGROBJ1863",
    "wife": "I262553185319",
-   "chil": [],
+   "chil": [
+    "ICUMMINGWILLIAMJ1912",
+    "ICUMMINGJAMESJOE1916"
+   ],
    "events": [
     {
      "type": "MARR",
@@ -21912,7 +22727,11 @@
    "id": "FDANIEL1904",
    "husb": "IDANIELRICHARD1904",
    "wife": "I262557103919",
-   "chil": [],
+   "chil": [
+    "IDANIELROSEANNA1911",
+    "IDANIELLOUISA1912",
+    "IDANIELMARGARET1882"
+   ],
    "events": [
     {
      "type": "MARR",
@@ -22481,11 +23300,13 @@
    "Two copies of Kate McCarthy, drawn from the same 1901 census entry, were merged.",
    "Maiden name found: Catherine (Kate) Dillon. John McCarthy married Catherine Dillon at Kilfinane on 26 January 1856 (Catholic parish register), and the same couple had Maria baptised in 1857, Thomas on 21 October 1867 and Ellen born in 1871. Birth moved from 'about 1846' (from her age of 55 in 1901) to about 1835, since she married in 1856.",
    "PROBABLE parents added: John Dillon and Ellen Quaid of Kilfinane. Catherine, daughter of John Dillane and Ellen [Quaid?], was baptised at Kilfinane on 18 March 1836 (sponsors William Brien and Johanna Dillon). She is the only Catherine Dillon baptised in the Kilfinane registers in the 1830s, and her sister Ellen (1834) and brother Patrick (1840) were baptised to John Dillon and Ellen Quaid. Kate named a daughter Ellen. Not proven: no record names Kate's parents.",
-   "Living with her son Thomas Patrick at Kilfinnane in 1901, aged 55 and described as a merchant like him. By 1911 she was 73 and head of her own household at 29 Main Street, Kilfinnane, a widowed shopkeeper, with three young clerks and a servant (no family of her own in the house). The age of 55 in 1901 does not fit a baptism of 1836, which would make her 65; the 1911 age of 73 is closer."
+   "Living with her son Thomas Patrick at Kilfinnane in 1901, aged 55 and described as a merchant like him. By 1911 she was 73 and head of her own household at 29 Main Street, Kilfinnane, a widowed shopkeeper, with three young clerks and a servant (no family of her own in the house). The age of 55 in 1901 does not fit a baptism of 1836, which would make her 65; the 1911 age of 73 is closer.",
+   "Not in the 1926 census at Kilfinnane: she had died by then. She was 73 in 1911, so she would have been about 88."
   ],
   "I262553183440": [
    "A second Patrick (\"born about 1908, died 1904\") was the 1911 census entry for this Patrick (aged 3) with an unsourced 1904 death added. The census details were moved here and the impossible death dropped.",
-   "Removed an unsourced 1904 death that conflicted with his 1907 birth."
+   "Removed an unsourced 1904 death that conflicted with his 1907 birth.",
+   "A law student at 18 in the 1926 census, living at Mortlestown with his brothers Thomas and Robert."
   ],
   "I262552326856": [
    "Two Maurice Fitzgeralds of Mortlestown/Ardpatrick, both born 1840–41 and both died 7 May 1895, were one man and have been merged."
@@ -22497,7 +23318,8 @@
   "I262552335782": [
    "A numbered duplicate (\"44. Norah Fitzgerald\") with the same birth date was merged.",
    "Norah was also attached as a child of John Fitzgerald and Johanna Walsh. Her parents are Maurice Fitzgerald and Kate Byrane, so that link was removed.",
-   "Commemorated with her husband Thomas P. McCarthy on the McCarthy headstone in Kilfinane Old graveyard: 'his beloved wife Nora (nee Fitzgerald) died March 29 1945'."
+   "Commemorated with her husband Thomas P. McCarthy on the McCarthy headstone in Kilfinane Old graveyard: 'his beloved wife Nora (nee Fitzgerald) died March 29 1945'.",
+   "Thirteen years a widow by 1926, she was keeping the family on two places at once: she is head of a household on Main Street, Kilfinnane, described as a farmer, with her two youngest daughters Nora (15) and Mary (14); and her three teenage sons Thomas (20), Patrick J. (18, a law student) and Robert G. (17) were on their own in the house at Mortlestown. Thomas is entered as 'assisting in mother's shop', so the Kilfinnane shop that Thomas Patrick and his mother Kate had run in 1901 was still going."
   ],
   "I262553311972": [
    "\"Maurice Fitzgerald\" (husband of Maria Gubbins) and \"Mauritius Fitzgerald\" (husband of Mary Teresa Gubbins) were the same man — Mauritius is the Latin form used in Catholic registers."
@@ -22522,7 +23344,8 @@
   "I262557103200": [
    "Australian records (Sydney Anglican registers, Australian death index) were detached: this couple lived and died in Co. Waterford, so those records belong to another Gamble family.",
    "The Cullinagh Cottage bible, read 15 Dec 2026. Richard Gamble wrote on 1 May 1889: 'I, Richard Gamble of Cullinagh, Kilmeaden, Co. Waterford, am the only son of my father George and his wife Anne Power. I was baptized in Kilmeaden church on the 17th of June, 1812, by Rev. Henry Archdale. I was married on January 28, 1834, to Catherine, second daughter of Robert Acheson of Comragh. She was born Sept. 19, 1817.' He then listed twelve children: Anne (died young), Sarah (16 Sep 1836), Ann (8 Mar 1838), George (30 Dec 1839), Robert (7 Nov 1841), Thomas (6 Feb 1844), Jane (19 May 1845), Susan (21 Mar 1847), Maria (15 Mar 1850, died 11 Oct 1851), John (18 Aug 1853), and the twins Catherine Elizabeth and Richard (19 Jul 1860). In November 1889 he added that he held five and a half acres he had bought, that his eldest son George had the forty plantation acres he had given him, and that he had since bought 'Dillon field' of an acre and a quarter for seventy pounds; both places were rent free for ever. After Catherine died on 3 June 1896 he wrote that they had been married sixty-two and a half years and that she was buried in their tomb in Kilmeaden graveyard, 'where when I die I hope to be with her'.",
-   "His 1889 statement also gives the male line: he was the only son of George, who was the eldest son of Richard, who was the eldest son of Richard, who was the only son of Thomas, who was the eldest son of Richard, who was the eldest son of Thomas of Cullinagh, 'having got a lease of Cullinagh from John Otterington, dated 1695, and that forever'. The 1695 lease is confirmed independently: the Landed Estates database (NUI Galway, estate 3429) records that 'the 1695 original lease was between John Otterington and Thomas Gamble'. Five generations above George were added on that statement alone, as tentative."
+   "His 1889 statement also gives the male line: he was the only son of George, who was the eldest son of Richard, who was the eldest son of Richard, who was the only son of Thomas, who was the eldest son of Richard, who was the eldest son of Thomas of Cullinagh, 'having got a lease of Cullinagh from John Otterington, dated 1695, and that forever'. The 1695 lease is confirmed independently: the Landed Estates database (NUI Galway, estate 3429) records that 'the 1695 original lease was between John Otterington and Thomas Gamble'. Five generations above George were added on that statement alone, as tentative.",
+   "By 1926 the Cullenagh land was divided between three Gamble households: his son Richard (65) with Margaret Louisa and Marjorie; his late son George's unmarried children Richard, George, Annie and Joseph; and William Gamble (76), a widower, with John and Sarah."
   ],
   "I262557103201": [
    "Australian records (Sydney Anglican registers, Australian death index) were detached: this couple lived and died in Co. Waterford, so those records belong to another Gamble family.",
@@ -22572,7 +23395,8 @@
   "I262552727415": [
    "A second James Kennington (born about 1874, from the 1911 census) was the same man and has been merged.",
    "Marriage of James and Maggie Kennington: 11 Jul 1906, Piltown.",
-   "Buried 26 July 1961, aged 88, from Ballyglassoon (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
+   "Buried 26 July 1961, aged 88, from Ballyglassoon (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
+   "In 1926 he farmed at Ballyglassoon with Margaret and five children at home: Moses (19), Richard P. (13, who is Percy), 'Jamie' (11), Margaret (10) and Ellen (7). The return gives 20 years of marriage, which matches July 1906."
   ],
   "I262557654412": [
    "Duplicate Moses Kennington (born about 1907) merged.",
@@ -22619,7 +23443,8 @@
   ],
   "I262557103918": [
    "Death place changed from the cemetery (Graigavine) to his home, Corloughan; the cemetery is now his burial place.",
-   "Marriage of James Kennington and Hannah Power: 27 Oct 1904, Piltown Church."
+   "Marriage of James Kennington and Hannah Power: 27 Oct 1904, Piltown Church.",
+   "Dead by April 1926: his wife Hannah was a widow and head of the farm at Corloughan in the 1926 census, aged 40, with John (17) and Eily (16) at home. So he died between 1911 and 1926; the civil death index for Carrick-on-Suir should give the year."
   ],
   "I262557103920": [
    "Twins Ellen and Margaret were born and baptised on the same day, 3 Mar 1877 (Piltown register).",
@@ -22628,7 +23453,8 @@
   "I262567801132": [
    "Marriage of James Kennington and Hannah Power: 27 Oct 1904, Piltown Church.",
    "Buried 8 July 1939, aged 54, from Corlohan (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
-   "PROBABLE 1901 household (20 Dec 2026): Hannah Power, 16, Church of Ireland, farmer's daughter, at Tobernabrone, Fiddown, in the house of William Power (76) and his son John (42) and John's wife Margaret. Her age fits (26 in 1911, married 7 years), and Tobernabrone is in Fiddown, where she married James Kennington in 1904. It is not proven: the return lists her as 'daughter' in a three-generation house, so whether her father was William or John needs the marriage register, which names the father."
+   "PROBABLE 1901 household (20 Dec 2026): Hannah Power, 16, Church of Ireland, farmer's daughter, at Tobernabrone, Fiddown, in the house of William Power (76) and his son John (42) and John's wife Margaret. Her age fits (26 in 1911, married 7 years), and Tobernabrone is in Fiddown, where she married James Kennington in 1904. It is not proven: the return lists her as 'daughter' in a three-generation house, so whether her father was William or John needs the marriage register, which names the father.",
+   "A widow farming at Corloughan in 1926, aged 40, with two of her children at home. A granddaughter of the Powers, May Kennington, 14, 'father is dead', was living at Tobernabrone the same night; she is very probably another of Hannah's children, staying with her own Power relatives."
   ],
   "I262553185318": [
    "Death corrected from 30 Oct 1883 at Cullinagh to September 1883 at The Avenue: 'Katy' Kennington, 16, was buried at Graigavine on 2 Sep 1883."
@@ -22638,7 +23464,8 @@
   ],
   "I262552729491": [
    "Death corrected from December 1893 at Carrick-on-Suir to 26 Oct 1893 at Raheenarran, from Valerie Daniels' notes on the Daniel family (2023).",
-   "1901 census, Raheenarran (Boolyglass DED, found 20 Dec 2026): next to his daughter Sarah Carr were George Daniel, 45, farmer, with Annie (31, born Tipperary) and six children, and William Prior Daniel, 43, farmer, with Dora (29, born Carlow), children Henry R. (2) and Elizabeth P. (1), and his BROTHER Michael Daniel, 63, retired farmer, married. A brother born about 1838 makes it unlikely that William (born about 1858) was a son of James (born 1824), so the earlier suggestion that George and William were James's missing sons is weakened. Their parentage is open. By 1911 William had married again, to Hannah (probably Quigley, from Waterford)."
+   "1901 census, Raheenarran (Boolyglass DED, found 20 Dec 2026): next to his daughter Sarah Carr were George Daniel, 45, farmer, with Annie (31, born Tipperary) and six children, and William Prior Daniel, 43, farmer, with Dora (29, born Carlow), children Henry R. (2) and Elizabeth P. (1), and his BROTHER Michael Daniel, 63, retired farmer, married. A brother born about 1838 makes it unlikely that William (born about 1858) was a son of James (born 1824), so the earlier suggestion that George and William were James's missing sons is weakened. Their parentage is open. By 1911 William had married again, to Hannah (probably Quigley, from Waterford).",
+   "1926 census of Raheenarran: George Daniels, 74, was still farming there, married 34 years to Annie E. (56), with Henry A., John W., Elizabeth J., George D. and Joseph at home; and William Daniel, 68, a widower, now Presbyterian, with Harry (28) and Elizabeth (26). The two households run straight through from 1901 and 1911, so the ages are consistent: George born about 1852 and William about 1858."
   ],
   "I262553836810": [
    "Death and burial added from Valerie Daniels' notes on the Daniel family (2023).",
@@ -22655,7 +23482,8 @@
   "I262552053123": [
    "Marriage of William Warren Carr and Sarah Daniel: 9 Nov 1891 in Kilmoganny Church (Callan was the registration district).",
    "Death corrected from June 1931 at Thomastown to 1 Feb 1931 at Raheenarran, from Valerie Daniels' notes on the Daniel family (2023).",
-   "Added the two daughters named Eveline who died young (born 1902 and 1905), from the Carrick-on-Suir civil registers, making the ten children Sarah reported in 1911."
+   "Added the two daughters named Eveline who died young (born 1902 and 1905), from the Carrick-on-Suir civil registers, making the ten children Sarah reported in 1911.",
+   "A widow of four years running the Raheenarran farm in the 1926 census, with her sons Arthur (27, married) and William (21), her daughter Olivia (18) and three small grandchildren at home. The 'Mary Carr, 26, daughter, married' of the return is almost certainly Arthur's wife, written in the wrong column."
   ],
   "I262552326770": [
    "Dates added from Valerie Daniels' notes on the Daniel family (2023).",
@@ -22676,7 +23504,8 @@
   ],
   "I262552053008": [
    "Birth date (26 Jun 1906) from Valerie Daniels' notes on the Daniel family (2023).",
-   "The burial list gives her age as 62 at her burial on 10 July 1970, from Blackbog, which would put her birth about 1908, two years later than the 26 June 1906 in Valerie Daniels' notes; her civil birth registration would settle it (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
+   "The burial list gives her age as 62 at her burial on 10 July 1970, from Blackbog, which would put her birth about 1908, two years later than the 26 June 1906 in Valerie Daniels' notes; her civil birth registration would settle it (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
+   "At home at Raheenarran, aged 18, in the 1926 census, nine years before she married Percy Kennington."
   ],
   "I262556942324": [
    "Laurence's mother is Ellen (Ellenor) Neill, not Joan Cleary: so says the Mullinahone Catholic baptism register (Laurence, 8 May 1816: 'Thos Kickham and Ellenor Neill'). The second set of parents was removed."
@@ -22710,7 +23539,8 @@
    "The 1901 census puts him at Market Quay, Youghal, aged 63, a draper, with a wife entered as 'Eleanor', 56, and the twin daughters Mary and Bridget, both 18 and both drapers. In 1911 he was 74, a widowed shopkeeper, still at Market Quay. The wife's name needs checking: the tree has him married to Catherine (Kate) O'Neill, and separately to Helena (Eleanor) Loughlin, and the 1901 return may belong to either."
   ],
   "I262552054140": [
-   "Marriage added from the civil register (Youghal, 1910, no. 242): married Bridget Ahern in the Catholic church of Youghal on 6 September 1910. Both of full age and living in Youghal; he an accountant, bachelor, son of John Kickham, shopkeeper; she a spinster, daughter of Michael Ahern, shopkeeper. Witnesses Michael Hennessy and Mary Ahern; officiant D. Keller, P.P."
+   "Marriage added from the civil register (Youghal, 1910, no. 242): married Bridget Ahern in the Catholic church of Youghal on 6 September 1910. Both of full age and living in Youghal; he an accountant, bachelor, son of John Kickham, shopkeeper; she a spinster, daughter of Michael Ahern, shopkeeper. Witnesses Michael Hennessy and Mary Ahern; officiant D. Keller, P.P.",
+   "The family had moved to Templeshannon, Enniscorthy, by 1926, where he was 48 and the return gives 15 years of marriage (he married in 1911). At home were Ellen Nora (12), Lawrence (10) and 'Mary' (9). Catherine, the eldest, was elsewhere that night, and the Mary of 9 may be Rosemary, born 1913. He was a book-keeper at Youghal in 1911 and a merchant at Enniscorthy by 1941."
   ],
   "I262552054143": [
    "Birth and mother proven by her civil birth entry (Youghal, 1882, cibi-11905252): father Michael Aherne, ship carpenter, Strand Street; mother Kate Ahern formerly O'Neill. Born 24 April 1882 in Strand Street, Youghal; birth moved from 'about 1883, Co. Cork'."
@@ -22784,7 +23614,8 @@
    "His 1901 household at Gortrush held two married sisters, Sarah Williams (48) and Annie Keeffe (46), and a nephew Joseph Doherty (20). By 1911 only his sister Ann was with him."
   ],
   "ILYNDONANN": [
-   "Witness, as Anne Lyndon, to her sister Sarah's marriage in 1877; living with her brother John at Gortrush in 1911, aged 56, single. The 'Annie Keeffe', 46, married, listed as John's sister in 1901 may be her under a mistaken surname, or another sister."
+   "Witness, as Anne Lyndon, to her sister Sarah's marriage in 1877; living with her brother John at Gortrush in 1911, aged 56, single. The 'Annie Keeffe', 46, married, listed as John's sister in 1901 may be her under a mistaken surname, or another sister.",
+   "Not in the 1926 census at Gortrush, where her brother John was living alone, so she had probably died between 1911 and 1926."
   ],
   "I262557482036": [
    "Born before April 1790: she is named as a daughter of Charles Kickham in his lease of 24 Apr 1790. The tree's earlier date (1800) did not fit."
@@ -22806,7 +23637,8 @@
   ],
   "I262553185319": [
    "Married Robert James Cumming (34), farmer of Annstown, Tramore, son of Robert Cumming, under-agent and farmer, at Piltown Church on 10 August 1897; she was 21, of The Avenue. Witnesses Edward Cumming and Lizzie Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
-   "After marrying Robert James Cumming in 1897 she lived in his widowed mother Jane's house at Knocklofty Demesne, Tullaghmelan, Co. Tipperary, in both 1901 and 1911; Robert was still 'farmer's son' at 48. Four children appear in the returns and are not yet in the tree: Robert (b. about 1898, born Co. Waterford, so probably at Annstown, Tramore, where the couple were in 1897), Jane Elizabeth (about 1900), Rosanna Sarah (about 1902) and Ann Caroline (about 1906). In 1911 she had had 6 children, 4 living. 'Rosanna' is her own mother's name on the Kennington side."
+   "After marrying Robert James Cumming in 1897 she lived in his widowed mother Jane's house at Knocklofty Demesne, Tullaghmelan, Co. Tipperary, in both 1901 and 1911; Robert was still 'farmer's son' at 48. Four children appear in the returns and are not yet in the tree: Robert (b. about 1898, born Co. Waterford, so probably at Annstown, Tramore, where the couple were in 1897), Jane Elizabeth (about 1900), Rosanna Sarah (about 1902) and Ann Caroline (about 1906). In 1911 she had had 6 children, 4 living. 'Rosanna' is her own mother's name on the Kennington side.",
+   "By 1926 Robert James was at last head of the Knocklofty farm, his mother Jane having died. Sarah was 50 and the return gives 29 years of marriage, matching 1897. Six of her children appear across the 1901, 1911 and 1926 returns: Robert (about 1898), Jane Elizabeth (1900), Rosanna Sarah (1902), Ann Caroline (1906, living next door with her uncle Edward in 1926), William John (1912) and James Joe (1916)."
   ],
   "I262557103923": [
    "Married Henry Taylor, farmer of Clonora, son of John Taylor, at Piltown Church on 12 April 1888; witnesses Ralph Kennington and John Smyth (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
@@ -22867,7 +23699,8 @@
   ],
   "I262552053082": [
    "Married Catherine Mary Kickham at St Mary's, Cahir, on 2 September 1941 (civil register). NOTE: the register names his father as 'John McCarthy, banker', not Thomas Patrick McCarthy, farmer and shopkeeper, who had died in 1913. The 1911 census puts Robert, aged 2, in Thomas Patrick's household at Mortlestown, so this is probably a slip (Thomas Patrick's own father was a John McCarthy), but it needs checking: Robert's civil birth entry (Kilmallock district, 1909) names his parents.",
-   "His civil birth register (Kilfinane, 13 February 1909) names his parents as Thomas McCarthy, merchant, and Nora McCarthy formerly Fitzgerald. So 'John McCarthy, banker' in his 1941 marriage register was a slip: John was his grandfather. He died at 66 Main Street, Cashel (not Clonmel, as the tree had), on 1 May 1967, a bank manager."
+   "His civil birth register (Kilfinane, 13 February 1909) names his parents as Thomas McCarthy, merchant, and Nora McCarthy formerly Fitzgerald. So 'John McCarthy, banker' in his 1941 marriage register was a slip: John was his grandfather. He died at 66 Main Street, Cashel (not Clonmel, as the tree had), on 1 May 1967, a bank manager.",
+   "Aged 17 in the 1926 census, at Mortlestown with his elder brothers Thomas and Patrick J. while his mother and younger sisters were at the shop on Main Street, Kilfinnane."
   ],
   "IMCCMARYTERESA1861": [
    "Daughter of John McCarthy, merchant of Kilfinane, and his wife Kate: her marriage register names her father, and her mother's headstone at Kilfinane calls her 'her daughter Mary S. Coman' (the carver's or the recorder's 'S' for 'T'). Married William Coman, merchant of Tipperary, in Kilfinane chapel on 12 January 1887, and died at Main Street, Tipperary, on 1 October 1892, aged 31 (the stone says 21 October, aged 32). Not the same as her sister Maria, baptised in 1857."
@@ -22960,7 +23793,8 @@
   ],
   "I262558570926": [
    "The bible gives her birth as 16 September 1836, a day later than the date in the tree; the tree's source for 15 September is not recorded. She married Joseph Thompson in the Waterford district on 25 July 1863 (civil index), which fits her death at Kealfoun in 1925 as Sarah Thompson, aged 88.",
-   "A widow farming at Kealfoun, Fews, Co. Waterford, in both the 1901 and 1911 censuses, which fits her death there in 1925 aged 88. Her husband Joseph Thompson, whom she married in 1863, was dead by 1901."
+   "A widow farming at Kealfoun, Fews, Co. Waterford, in both the 1901 and 1911 censuses, which fits her death there in 1925 aged 88. Her husband Joseph Thompson, whom she married in 1863, was dead by 1901.",
+   "Dead by the 1926 census: Kealfoun was then held by Richard Thompson, 61, single, with his brother Francis, 54, who are very probably her sons. She died in 1925."
   ],
   "IGAMBLESUSAN1847": [
    "The 1936 transcription has 'Grandmother Johnston' pencilled against her name, and the copy was described as coming 'from the Johnstons on Harstone'. She married Edward Johnston in the Waterford district on 7 January 1874 (civil index), so the bible came down through her family."
@@ -22978,10 +23812,12 @@
    "Added 20 Dec 2026 from the 1911 census of Corloughan, Fiddown, where this child is listed with James and Hannah Kennington. Birth register entry not yet looked for."
   ],
   "I262558740405": [
-   "Married about 1910: the 1911 census at Cullenagh lists his wife Margaret Louisa, 34, married 1 year. Her surname and the marriage entry have not been looked for."
+   "Married about 1910: the 1911 census at Cullenagh lists his wife Margaret Louisa, 34, married 1 year. Her surname and the marriage entry have not been looked for.",
+   "In 1926, aged 65, he was farming at Cullenagh with his wife Margaret Louisa (49) and their daughter Marjorie Christina (8). The return gives 16 years of marriage, so they married about 1910, which matches the 1911 census entry of 'married 1 year'."
   ],
   "IGAMBLEGEORGE1839": [
-   "In the 1901 and 1911 censuses at Cullenagh, next to his father, with his wife Anne (born Co. Tipperary about 1853; married about 1874; 14 children, 9 living in 1911). Children named in the returns: Richard (about 1877), Jane (1882), Thomas (1885), George (1886), Sarah (1890), Anne (1893), Charles (1895) and Joseph Arthur (1899). Not yet added to the tree."
+   "In the 1901 and 1911 censuses at Cullenagh, next to his father, with his wife Anne (born Co. Tipperary about 1853; married about 1874; 14 children, 9 living in 1911). Children named in the returns: Richard (about 1877), Jane (1882), Thomas (1885), George (1886), Sarah (1890), Anne (1893), Charles (1895) and Joseph Arthur (1899). Not yet added to the tree.",
+   "His children were still at Cullenagh in 1926, fourteen years after his death: Richard (48), George (38), Annie (32) and Joseph (27), all unmarried, with Richard as head. A third Cullenagh household in 1926 was William Gamble, 76, a widower, with John (34) and Sarah (33) - the Thomas/Stephen branch of the 1889 bible statement. None of these cousins is in the tree yet."
   ],
   "ICARRGEORGE1868": [
    "Probably the George A. Carr, 33, at Haywood Demesne, Ballinakill (the parish of Lisbigney, where his brother William Warren Carr was born) in the 1901 census, with Henrietta R. (33, born Dublin) and children Francis L. (8, born Westmeath) and Mary Alice R. (7). In 1911 Henrietta R. (41), Frank (18) and Mary (16) were still at Haywood Demesne, without George. The age and place fit; the form image would confirm it and give his occupation."
@@ -22990,7 +23826,8 @@
    "Added 20 Dec 2026. Richard Daniel, farmer, of Dowling, Fiddown. Three records tie the family together: the 1893 marriage of his daughter Rebecca Elizabeth (16) to John William Power names him as her father; the 1901 census lists him with his wife Margaret (born Tipperary) and children Richard, Charlotte and Margaret; and at his death in 1908 the informant was 'Lizzie Daniel, daughter-in-law', who is Lizzie Kennington, wife of his son Richard. Probably a son of Patrick Daniel of Dowling (d. 1894, aged 84), whose death was registered by his granddaughter Margaret Daniel, but that is not proven, so Patrick is not added."
   ],
   "IDANIELRICHARD1904": [
-   "Son of Richard Daniel and Margaret of Dowling: he is 'son' in their 1901 census household, and his wife Lizzie registered his father's death in 1908 as daughter-in-law."
+   "Son of Richard Daniel and Margaret of Dowling: he is 'son' in their 1901 census household, and his wife Lizzie registered his father's death in 1908 as daughter-in-law.",
+   "In 1926 he was 52 and farming at Dowling, married 21 years (he married Lizzie Kennington in October 1904), with his unmarried sister Charlotte keeping house and three daughters at home: Margaret B. (19), Rose Ana (15) and Louisa M. (14). Lizzie had 3 children born and living in 1911, so the three daughters are probably all of them, and the Margaret of 1911, aged 4, is the Margaret B. of 1926."
   ],
   "IDANIELREBECCA1877": [
    "Added 20 Dec 2026 from her civil marriage entry (1893): Rebecca Elizabeth Daniel, aged 16, of Dowling, father Richard Daniel, farmer; husband John William Power, son of John Gamble Power. The Gambles and Powers are also in John McCarthy's own ancestry, which matters for reading DNA matches through this family.",
@@ -23004,7 +23841,8 @@
    "Possibly the 'granddaughter Margaret Daniel' who registered Patrick Daniel's death at Dowling in January 1895, though she would then have been only about 12."
   ],
   "IDANIELROBERT1919": [
-   "PROBABLE parents added 20 Dec 2026: Thomas Daniel and Eliza Norwood of Blackbog. Robert, 27, is their son in the 1901 census at Blackbog; in 1911 he is still there with his widowed mother; and he gave Blackbog as his residence when he married Ellie Kennington in 1919. The marriage register should name his father and would make it certain."
+   "PROBABLE parents added 20 Dec 2026: Thomas Daniel and Eliza Norwood of Blackbog. Robert, 27, is their son in the 1901 census at Blackbog; in 1911 he is still there with his widowed mother; and he gave Blackbog as his residence when he married Ellie Kennington in 1919. The marriage register should name his father and would make it certain.",
+   "Farming at Blackbog in 1926, aged 52, married 6 years to Ellen (48), with no children in the house. The six years match his marriage to Ellie Kennington in November 1919, and Blackbog is where his father Thomas Daniel farmed; this all but settles that he was Thomas and Eliza Norwood's son."
   ],
   "I262553312189": [
    "Possibly the 'Helena Fitzgerald, 62, Sister of Mercy', born Co. Limerick, at Tyone, Nenagh East Urban, Co. Tipperary, in the 1901 census: the tree has her living and dying in Co. Tipperary, and the age fits a birth about 1839 rather than 1855, so this is a guess only. A Grace Mary Evangelist Fitzgerald, 50, a Sister of Mercy and hospital nurse born Co. Limerick, was at Clogheen, Co. Tipperary, in 1911; the tree also has a Grace Agnes Fitzgerald (1839-1900), so the religious sisters in this family need untangling."
@@ -23014,6 +23852,42 @@
   ],
   "ICUMMINGROBJ1863": [
    "Son of Jane Cumming (born Co. Wicklow), a widow farming Knocklofty Demesne, Tullaghmelan, Co. Tipperary. He was living in her house with his wife and children in both 1901 and 1911 and was still entered as 'farmer's son' at 48. His brothers Edward, Thomas Christopher and Ernest were there too."
+  ],
+  "IKENJAMIE1915": [
+   "Added 20 Dec 2026 from the 1926 census of Ballyglassoon, Fiddown, where she is a daughter in James and Margaret Kennington's house. Her birth register entry has not been looked for, and 'Jamie' may be a nickname or a mistranscription."
+  ],
+  "IKENELLEN1919": [
+   "Added 20 Dec 2026 from the 1926 census of Ballyglassoon, Fiddown, where she is a daughter in James and Margaret Kennington's house. Her birth register entry has not been looked for, and 'Jamie' may be a nickname or a mistranscription."
+  ],
+  "IKENRALPH1870_BG": [
+   "Added 20 Dec 2026, NOT yet attached to the tree. The blacksmith of Ballyglassoon, Fiddown: aged 29 in 1901 as a son in Richard Kennington's house, 40 and head in 1911, and 56 in 1926, by then married 11 years to Maria (32) with six children, Ethel Jane, William Henry, Margret Alice, Emily, John and Phyllis. Richard (aged 50 in 1901) and the elder Ralph (57 in 1901, with his sister Catherine) are the Ballyglassoon Kenningtons who are not yet placed; they are probably cousins of Moses (b. 1832) and Ralph (b. 1837) through another son of Moses Kennington and Rose Deacon."
+  ],
+  "IKENPHYLLIS1926": [
+   "Added 20 Dec 2026 from the 1926 census as the infant daughter of Ralph Kennington, blacksmith, of Ballyglassoon. Not attached to the tree, because Ralph himself is not yet placed."
+  ],
+  "IKENMAY1912": [
+   "Added 20 Dec 2026 as a PROBABLE daughter of James Kennington and Hannah Power. In the 1926 census she is 14, a granddaughter whose father is dead, living at Tobernabrone, Fiddown. Tobernabrone is where Hannah Power's own family farmed in 1901, and James was dead by 1926, so she fits. Her birth register entry would confirm it."
+  ],
+  "IDANIELROSEANNA1911": [
+   "Added 20 Dec 2026 from the 1926 census of Dowling, Fiddown, a daughter in Richard and Lizzie Daniel's house."
+  ],
+  "IDANIELLOUISA1912": [
+   "Added 20 Dec 2026 from the 1926 census of Dowling, Fiddown, a daughter in Richard and Lizzie Daniel's house."
+  ],
+  "IGAMBLEMARJORIE1918": [
+   "Added 20 Dec 2026 from the 1926 census, the only child in Richard and Margaret Louisa Gamble's house at Cullenagh. In 1911 they had had 1 child born, so there may be an older one who died or had left."
+  ],
+  "ICUMMINGWILLIAMJ1912": [
+   "Added 20 Dec 2026 from the 1926 census of Knocklofty Demesne, a son in Robert James Cumming and Sarah Kennington's house."
+  ],
+  "ICUMMINGJAMESJOE1916": [
+   "Added 20 Dec 2026 from the 1926 census of Knocklofty Demesne, a son in Robert James Cumming and Sarah Kennington's house."
+  ],
+  "IFITZMAURICEDR": [
+   "A physician and surgeon at Mortlestown in the 1926 census, aged 44 and unmarried, keeping house with his sister Eily. He is Norah Fitzgerald's nephew, and was living a few doors from her sons."
+  ],
+  "IFITZELLENEILY": [
+   "Keeping house for her brother Maurice, the Mortlestown doctor, in 1926. She never married and died at Mortlestown in 1959."
   ]
  },
  "corrections": [
@@ -23105,7 +23979,8 @@
   "George Carr (b. 1868): probable 1901 census household at Haywood Demesne, Ballinakill, Queen's County (20 Dec 2026).",
   "1901 census, third batch (20 Dec 2026): Richard Daniel of Dowling (d. 1908), his wife Margaret and their children Rebecca Elizabeth (m. John William Power, 1893), Richard, Charlotte and Margaret added; John, Robert (probable; husband of Ellie Kennington) and Alice added as children of Thomas Daniel and Eliza Norwood of Blackbog; Michael Ahern named on the 1901 Youghal Harbour shipping return (ketch Skylark; possible).",
   "Census search queried directly (20 Dec 2026): Thomas Patrick McCarthy's 1901 household found under 'MacCarthy' at Kilfinnane; Kate Dillon confirmed at 29 Main Street in 1911; Kate Byrane and her sister Bridget Byrne at Mortlestown in 1901, with granddaughter Kathleen; Michael Ahern at Market Quay in 1901 and 1911; Hannah Power probably at Tobernabrone in 1901; Robert Fitzgerald identified as parish priest of Kilkee.",
-  "Census sweep (20 Dec 2026): residences added for Sarah Gamble/Thompson at Kealfoun, Abraham Daniel on Palmerston Road, James Daniel and his mother Anne Boyle at Newtown Kilculliheen, Rebecca Daniel and John William Power at Coolfin, Robert James Cumming and Sarah Kennington at Knocklofty, William Coman at Clareen, Mary Lyndon Proctor at Ballytobin and Sarah Lyndon Williams at Gortrush."
+  "Census sweep (20 Dec 2026): residences added for Sarah Gamble/Thompson at Kealfoun, Abraham Daniel on Palmerston Road, James Daniel and his mother Anne Boyle at Newtown Kilculliheen, Rebecca Daniel and John William Power at Coolfin, Robert James Cumming and Sarah Kennington at Knocklofty, William Coman at Clareen, Mary Lyndon Proctor at Ballytobin and Sarah Lyndon Williams at Gortrush.",
+  "1926 Census of the Irish Free State (20 Dec 2026): households found for the Kenningtons of Ballyglassoon, Corloughan and Ballygowan, Sarah Carr at Raheenarran, the Daniels of Dowling, Blackbog and Raheenarran, three Gamble households at Cullenagh, the Cummings of Knocklofty, William Coman at Clareen, John Lyndon at Gortrush, Norah Fitzgerald's split household at Kilfinnane and Mortlestown, Maurice Fitzgerald the Mortlestown doctor, and Patrick Joseph Kickham at Enniscorthy. Nine people added."
  ],
  "merged": {
   "I262552335896": "I262552335905",

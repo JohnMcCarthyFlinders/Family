@@ -192,3 +192,38 @@ Every person in the tree who should have been alive and in Ireland at a census b
 Patrick Joseph Kickham (1901); Michael and Mary Kickham (1911, outside Castlejohn); James, Margaret, Catherine Kickham; Bridget Kickham (both); John Kickham (1901, aged 87); Richard Kennington (b. 1869); Ralph Kennington (b. 1878); John Kennington (1911, he was away from home); Anna Maria Daniel; Henry Daniel (1901); John Daniel (1911); Robert, Francis "Fannie", Catherine and Edward Gubbins; Joseph and Robert Gubbins; John Gamble; Ann, Thomas and Catherine Elizabeth Gamble; Susan Gamble/Johnston; Sarah Acheson; John Thomas Carr; George Carr (1911); James William Carr (1911); Ellen McCarthy; Ailey/Helen and Grace Fitzgerald; the Fitzgerald children of William and Mary Anne Reardon (1901 found, 1911 already held).
 
 Several of these are likely in England or further afield, or married under names the tree does not hold. The remaining Gubbins and Gamble blanks are the most striking: both families had money and may have been away from home on census night.
+
+# 1926 Census of the Irish Free State (20 Dec 2026)
+Taken 18 April 1926 and released by the National Archives on 18 April 2026. It is a **separate database** from 1901/1911, with its own endpoint:
+
+```
+https://c26-api.nationalarchives.ie/api/census/query_c26a?<filters>&limit=100&offset=<n>
+```
+
+Page: `/collections/search-the-1926-census/search-results/#<filters>`. Filters: `surname__icontains`, `first_name__icontains`, `county__icontains`, `townland__icontains`, `ded__icontains`, `image_group`. **`image_group` again returns the whole household.**
+
+Field names differ from 1901/1911: `first_name`, `updated_age`, `updated_sex`, `updated_marriage`, `updated_religion`, `relationship_to_head`, `years_married`, `children_born_alive`, `children_living`, `birthplace_county`, `categorised_personal_occupation`, `categorised_employment`, `irish_or_english`, `aform_name`. The transcription is rougher than 1901/1911: `years_married` and the children columns are often garbled ("3636", "YEURS", "88"), so read them with care. There is no street-level address beyond townland, and no exact ages for some people.
+
+Applied in `census1926_20dec2026()`.
+
+## Found
+- **James "The Ripper" and Maggie Kennington, Ballyglassoon.** Married 20 years (1906 ✓), with Moses 19, Richard P. 13 (Percy), **"Jamie" 11 and Ellen 7 — both new**, and Margaret 10.
+- **James Kennington (b. 1875) was dead by 1926.** His widow Hannah Power, 40, was head of the Corloughan farm with John (17) and Eily (16). **A May Kennington, 14, "father is dead", was at Tobernabrone that night** — probably another of their children, with her Power relatives. Added as probable.
+- **John Kennington and Anne Hannah Power, Ballygowan**, married 28 years, with Robert (19, carpenter) and Richard (18).
+- **Ralph Kennington the blacksmith, 56, of Ballyglassoon**, married 11 years to Maria with six children. Added but **not attached**: he is the Ralph of 1901 (29) and 1911 (40), son of the unplaced Richard.
+- **Sarah Daniel, widow, running Raheenarran** with Arthur (27, married), William (21), **Olivia (18)** and three grandchildren.
+- **Richard Daniel and Lizzie Kennington, Dowling.** Married 21 years, his sister Charlotte keeping house, and three daughters: Margaret B. 19, **Rose Ana 15 and Louisa M. 14, both new**.
+- **Robert Daniel and Ellie Kennington, Blackbog**, married 6 years, no children. Blackbog was his father Thomas's farm, which all but settles his parentage.
+- **George Daniels (74) and William Daniel (68) still at Raheenarran**, their households running straight through from 1901.
+- **Three Gamble households at Cullenagh:** Richard jr (65) with Margaret Louisa and **a daughter Marjorie Christina, 8 — new**; the late George's four unmarried children Richard, George, Annie and Joseph; and William (76) with John and Sarah.
+- **Sarah Gamble/Thompson had died** (1925). Kealfoun was held by Richard Thompson (61) and Francis (54), very probably her sons.
+- **Robert James Cumming and Sarah Kennington, Knocklofty**, at last heads of the farm. **Two more children: William John 14 and James Joe 10.** Ann Caroline (20) was next door with her uncle Edward.
+- **William Coman, Clareen**, married 21 years to Johanna, with four children.
+- **John Lyndon, 70, alone at Gortrush.** His sister Ann had died.
+- **Norah Fitzgerald kept two places going.** She is head on Main Street, Kilfinnane, with her daughters Nora (15) and Mary (14), while **her sons Thomas (20), Patrick J. (18, a law student) and Robert G. (17) were alone at Mortlestown**. Thomas is "assisting in mother's shop", so the Kilfinnane shop of 1901 was still running.
+- **Maurice Michael Fitzgerald, 44, Physician and Surgeon, at Mortlestown**, with his sister Eily (45) keeping house. Norah's nephew, living beside her sons.
+- **Patrick Joseph Kickham at Templeshannon, Enniscorthy**, 48, married 15 years (1911 ✓), with Ellen Nora 12, Lawrence 10 and "Mary" 9 (probably Rosemary).
+- **Kate Dillon had died** before 1926.
+
+## Not found in 1926
+The Gubbins; the Carr brothers John Thomas and George; James William Carr; Ellen McCarthy; Anna Maria Daniel (but she has a 1926 residence at Mount Oliver, Rathsaran, from Ancestry); the Kickham siblings of Castlejohn apart from John (49, single, still there).
