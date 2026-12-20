@@ -903,7 +903,9 @@
    "famc": [
     "F64"
    ],
-   "fams": [],
+   "fams": [
+    "FCARRARTHUR1923"
+   ],
    "events": [
     {
      "type": "RESI",
@@ -15480,7 +15482,7 @@
       31
      ],
      "place": "Tobernabrone, Fiddown, Kilkenny, Ireland",
-     "note": "PROBABLE. Census 1901 (Tobernabrone house 3): William Power, 76, widower, farmer, head; his son John, 42, and John's wife Margaret, 43; Hannah, 16, and Annie, 12, daughters; grandchildren Michael 10, Maria 8, Elizzia 6 and Kathleen 1; and William's brother Richard, 60. All Church of Ireland"
+     "note": "Census 1901 (Tobernabrone house 3): William Power, 76, widower, farmer, head; his son John, 42, and John's wife Margaret, 43; Hannah, 16, and Annie, 12, daughters; grandchildren Michael 10, Maria 8, Elizzia 6 and Kathleen 1; and William's brother Richard, 60. All Church of Ireland"
     },
     {
      "type": "RESI",
@@ -20927,6 +20929,387 @@
      "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Robert J. Cumming, 63, farmer, head, married 29 years; Sarah, 50, wife, born Co. Kilkenny; Jane E. 26; William John 14 and James Joe 10, at school. Church of Ireland. Next door, his brother Edward (52) with his wife Rebecca and their niece Ann Caroline Cumming, 20"
     }
    ]
+  },
+  "IDANIELGEORGE1852": {
+   "id": "IDANIELGEORGE1852",
+   "given": "George",
+   "surname": "Daniel",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FDANIELGEORGE1891"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1852",
+     "sort": [
+      1852,
+      0,
+      0
+     ],
+     "place": "Co. Kilkenny, Ireland",
+     "note": "Aged 45 in 1901, 59 in 1911 and 74 in 1926; born before civil registration began in 1864, so there is no birth entry"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Census 1901: George Daniel, 45, farmer, head, Irish and English speaker"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Census 1911: George Daniel, 59, farmer, head"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Census 1926: George Daniels, 74, farmer, head, married 34 years, 8 children born"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "ISWITZERANNIE1870": {
+   "id": "ISWITZERANNIE1870",
+   "given": "Annie",
+   "surname": "Switzer",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FDANIELGEORGE1891"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1870",
+     "sort": [
+      1870,
+      0,
+      0
+     ],
+     "place": "Co. Tipperary, Ireland",
+     "note": "Aged 31 in 1901, 41 in 1911 and 56 in 1926, born Co. Tipperary"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IDANIELWILLIAMP1858": {
+   "id": "IDANIELWILLIAMP1858",
+   "given": "William Prior",
+   "surname": "Daniel",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FDANIELWILL1897",
+    "FDANIELWILL1908"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1858",
+     "sort": [
+      1858,
+      0,
+      0
+     ],
+     "place": "Co. Kilkenny, Ireland",
+     "note": "Aged 43 in 1901, 44 in 1911 (understated) and 68 in 1926; born before civil registration began in 1864"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Census 1901: William Prior Daniel, 43, farmer, head; Dora, 29, wife, born Co. Carlow; Henry R. 2; Elizabeth P. 1; and his BROTHER Michael, 63, retired farmer"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Census 1911: William Daniel, 44, farmer, head; Hannah, 36, wife, born Co. Waterford; Elizabeth 11 and Harry 12; and her brother William Quigley, 34"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Census 1926: William Daniel, 68, widower, Presbyterian, farm labourer, with Harry (28) and Elizabeth (26)"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IMILLARDORA1872": {
+   "id": "IMILLARDORA1872",
+   "given": "Dora",
+   "surname": "Millar",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FDANIELWILL1897"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1872",
+     "sort": [
+      1872,
+      0,
+      0
+     ],
+     "place": "Co. Carlow, Ireland",
+     "note": "Aged 29 in the 1901 census, born Co. Carlow"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "between 1901 and 1908",
+     "sort": [
+      1904,
+      0,
+      0
+     ],
+     "note": "She was alive in the 1901 census and William married again in March 1908"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IQUIGLEYHANNAH1875": {
+   "id": "IQUIGLEYHANNAH1875",
+   "given": "Hannah",
+   "surname": "Quigley",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FDANIELWILL1908"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1875",
+     "sort": [
+      1875,
+      0,
+      0
+     ],
+     "place": "Co. Waterford, Ireland",
+     "note": "Aged 36 in the 1911 census, born Co. Waterford"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IDANIELHENRYR1899": {
+   "id": "IDANIELHENRYR1899",
+   "given": "Henry R (Harry)",
+   "surname": "Daniel",
+   "sex": "M",
+   "famc": [
+    "FDANIELWILL1897"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1899",
+     "sort": [
+      1899,
+      0,
+      0
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Estimated from the 1901, 1911 and 1926 census ages"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IDANIELELIZP1900": {
+   "id": "IDANIELELIZP1900",
+   "given": "Elizabeth P",
+   "surname": "Daniel",
+   "sex": "F",
+   "famc": [
+    "FDANIELWILL1897"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1900",
+     "sort": [
+      1900,
+      0,
+      0
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Estimated from the 1901, 1911 and 1926 census ages"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IMCCARTHYMARY1900": {
+   "id": "IMCCARTHYMARY1900",
+   "given": "Mary",
+   "surname": "McCarthy",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FCARRARTHUR1923"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1900",
+     "sort": [
+      1900,
+      0,
+      0
+     ],
+     "place": "Co. Kilkenny, Ireland",
+     "note": "Aged 26 in the 1926 census"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "ICARRWILLIAM1924": {
+   "id": "ICARRWILLIAM1924",
+   "given": "William",
+   "surname": "Carr",
+   "sex": "M",
+   "famc": [
+    "FCARRARTHUR1923"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1924",
+     "sort": [
+      1924,
+      0,
+      0
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Estimated from the 1926 census age"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "ICARRSARAH1924": {
+   "id": "ICARRSARAH1924",
+   "given": "Sarah",
+   "surname": "Carr",
+   "sex": "F",
+   "famc": [
+    "FCARRARTHUR1923"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1924",
+     "sort": [
+      1924,
+      0,
+      0
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Estimated from the 1926 census age"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "ICARRBRIDGET1925": {
+   "id": "ICARRBRIDGET1925",
+   "given": "Bridget",
+   "surname": "Carr",
+   "sex": "F",
+   "famc": [
+    "FCARRARTHUR1923"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1925",
+     "sort": [
+      1925,
+      0,
+      0
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Estimated from the 1926 census age"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -23107,6 +23490,93 @@
      "note": "Civil marriage register, Carrick-on-Suir district, 1893 (register image read by John McCarthy): John William Power, son of John Gamble Power, and Rebecca Elizabeth Daniel, 16, of Dowling, daughter of Richard Daniel, farmer"
     }
    ]
+  },
+  "FDANIELGEORGE1891": {
+   "id": "FDANIELGEORGE1891",
+   "husb": "IDANIELGEORGE1852",
+   "wife": "ISWITZERANNIE1870",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "15 Oct 1891",
+     "sort": [
+      1891,
+      10,
+      15
+     ],
+     "place": "Callan district, Kilkenny, Ireland",
+     "note": "Civil register index, irishgenealogy.ie, Callan district, 15 October 1891 (cima-2574805; image marriage_returns/marriages_1891/10687/5894988.pdf, NOT YET READ). The image will name both fathers and should settle whether George was a son of James Daniel of Raheenarran."
+    }
+   ]
+  },
+  "FDANIELWILL1897": {
+   "id": "FDANIELWILL1897",
+   "husb": "IDANIELWILLIAMP1858",
+   "wife": "IMILLARDORA1872",
+   "chil": [
+    "IDANIELHENRYR1899",
+    "IDANIELELIZP1900"
+   ],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "25 Nov 1897",
+     "sort": [
+      1897,
+      11,
+      25
+     ],
+     "place": "Carlow district, Ireland",
+     "note": "Civil register index, irishgenealogy.ie, Carlow district, 25 November 1897 (cima-2146387; image marriage_returns/marriages_1898/10408/5790108a.pdf, NOT YET READ)"
+    }
+   ]
+  },
+  "FDANIELWILL1908": {
+   "id": "FDANIELWILL1908",
+   "husb": "IDANIELWILLIAMP1858",
+   "wife": "IQUIGLEYHANNAH1875",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "25 Mar 1908",
+     "sort": [
+      1908,
+      3,
+      25
+     ],
+     "place": "Callan district, Kilkenny, Ireland",
+     "note": "Civil register index, irishgenealogy.ie, Callan district, 25 March 1908 (cima-2031445; image marriage_returns/marriages_1908/10048/5654774.pdf, NOT YET READ)"
+    }
+   ]
+  },
+  "FCARRARTHUR1923": {
+   "id": "FCARRARTHUR1923",
+   "husb": "I262552053399",
+   "wife": "IMCCARTHYMARY1900",
+   "chil": [
+    "ICARRWILLIAM1924",
+    "ICARRSARAH1924",
+    "ICARRBRIDGET1925"
+   ],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "9 Jul 1923",
+     "sort": [
+      1923,
+      7,
+      9
+     ],
+     "place": "Kilkenny district, Ireland",
+     "note": "Civil register index, irishgenealogy.ie, Kilkenny district, 9 July 1923 (cima-1199566; image marriage_returns/marriages_1923/09186/5322889.pdf, NOT YET READ)"
+    }
+   ]
   }
  },
  "sources": {
@@ -23301,7 +23771,8 @@
    "Maiden name found: Catherine (Kate) Dillon. John McCarthy married Catherine Dillon at Kilfinane on 26 January 1856 (Catholic parish register), and the same couple had Maria baptised in 1857, Thomas on 21 October 1867 and Ellen born in 1871. Birth moved from 'about 1846' (from her age of 55 in 1901) to about 1835, since she married in 1856.",
    "PROBABLE parents added: John Dillon and Ellen Quaid of Kilfinane. Catherine, daughter of John Dillane and Ellen [Quaid?], was baptised at Kilfinane on 18 March 1836 (sponsors William Brien and Johanna Dillon). She is the only Catherine Dillon baptised in the Kilfinane registers in the 1830s, and her sister Ellen (1834) and brother Patrick (1840) were baptised to John Dillon and Ellen Quaid. Kate named a daughter Ellen. Not proven: no record names Kate's parents.",
    "Living with her son Thomas Patrick at Kilfinnane in 1901, aged 55 and described as a merchant like him. By 1911 she was 73 and head of her own household at 29 Main Street, Kilfinnane, a widowed shopkeeper, with three young clerks and a servant (no family of her own in the house). The age of 55 in 1901 does not fit a baptism of 1836, which would make her 65; the 1911 age of 73 is closer.",
-   "Not in the 1926 census at Kilfinnane: she had died by then. She was 73 in 1911, so she would have been about 88."
+   "Not in the 1926 census at Kilfinnane: she had died by then. She was 73 in 1911, so she would have been about 88.",
+   "Her death has not been settled. She was head of a shop household on Main Street, Kilfinnane, in 1911 aged 73, and was gone by the 1926 census. Two candidates in the Kilmallock district (civil index, 20 Dec 2026): Kate McCarthy, 1920, aged 83 (cide-5771080; image deaths_returns/deaths_1920/05120/4408685.pdf), which fits a birth about 1837 and so the 1836 baptism and the 1911 age; and Kate McCarthy, 1922, aged 80 (cide-3343910; image deaths_returns/deaths_1922/05070/4390243.pdf). Neither image has been read. Note that her age of 55 in the 1901 census does not fit either, and is probably understated."
   ],
   "I262553183440": [
    "A second Patrick (\"born about 1908, died 1904\") was the 1911 census entry for this Patrick (aged 3) with an unsourced 1904 death added. The census details were moved here and the impossible death dropped.",
@@ -23444,7 +23915,7 @@
   "I262557103918": [
    "Death place changed from the cemetery (Graigavine) to his home, Corloughan; the cemetery is now his burial place.",
    "Marriage of James Kennington and Hannah Power: 27 Oct 1904, Piltown Church.",
-   "Dead by April 1926: his wife Hannah was a widow and head of the farm at Corloughan in the 1926 census, aged 40, with John (17) and Eily (16) at home. So he died between 1911 and 1926; the civil death index for Carrick-on-Suir should give the year."
+   "His widow Hannah was head of the Corloughan farm in the 1926 census, aged 40, with John (17) and Eily (16) at home. He had died on 6 November 1916, so she ran the place for at least ten years."
   ],
   "I262557103920": [
    "Twins Ellen and Margaret were born and baptised on the same day, 3 Mar 1877 (Piltown register).",
@@ -23453,8 +23924,9 @@
   "I262567801132": [
    "Marriage of James Kennington and Hannah Power: 27 Oct 1904, Piltown Church.",
    "Buried 8 July 1939, aged 54, from Corlohan (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
-   "PROBABLE 1901 household (20 Dec 2026): Hannah Power, 16, Church of Ireland, farmer's daughter, at Tobernabrone, Fiddown, in the house of William Power (76) and his son John (42) and John's wife Margaret. Her age fits (26 in 1911, married 7 years), and Tobernabrone is in Fiddown, where she married James Kennington in 1904. It is not proven: the return lists her as 'daughter' in a three-generation house, so whether her father was William or John needs the marriage register, which names the father.",
-   "A widow farming at Corloughan in 1926, aged 40, with two of her children at home. A granddaughter of the Powers, May Kennington, 14, 'father is dead', was living at Tobernabrone the same night; she is very probably another of Hannah's children, staying with her own Power relatives."
+   "Her 1901 household, found 20 Dec 2026: Hannah Power, 16, Church of Ireland, farmer's daughter, at Tobernabrone, Fiddown, with William Power (76, a widower), his son John (42), John's wife Margaret, her sister Annie (12), four grandchildren and William's brother Richard (60). The tree already gives her birth as 13 July 1884 at Tobernabrone, so the household is certainly hers. One thing the return does not settle: she is entered as 'daughter' in a three-generation house, so her father could be William or John. Her 1904 marriage register names him.",
+   "A widow farming at Corloughan in 1926, aged 40, with two of her children at home. A granddaughter of the Powers, May Kennington, 14, 'father is dead', was living at Tobernabrone the same night; she is very probably another of Hannah's children, staying with her own Power relatives.",
+   "Her marriage entry is cima-1902997, Carrick-on-Suir, 27 October 1904, on the same register page as Lizzie Kennington's marriage to Richard Daniel three weeks earlier (image marriage_returns/marriages_1904/10218/5719615.pdf, not yet read). That image names her father and would settle whether he was the William Power (76) or the John Power (42) of the 1901 Tobernabrone household."
   ],
   "I262553185318": [
    "Death corrected from 30 Oct 1883 at Cullinagh to September 1883 at The Avenue: 'Katy' Kennington, 16, was buried at Graigavine on 2 Sep 1883."
@@ -23483,7 +23955,8 @@
    "Marriage of William Warren Carr and Sarah Daniel: 9 Nov 1891 in Kilmoganny Church (Callan was the registration district).",
    "Death corrected from June 1931 at Thomastown to 1 Feb 1931 at Raheenarran, from Valerie Daniels' notes on the Daniel family (2023).",
    "Added the two daughters named Eveline who died young (born 1902 and 1905), from the Carrick-on-Suir civil registers, making the ten children Sarah reported in 1911.",
-   "A widow of four years running the Raheenarran farm in the 1926 census, with her sons Arthur (27, married) and William (21), her daughter Olivia (18) and three small grandchildren at home. The 'Mary Carr, 26, daughter, married' of the return is almost certainly Arthur's wife, written in the wrong column."
+   "A widow of four years running the Raheenarran farm in the 1926 census, with her sons Arthur (27, married) and William (21), her daughter Olivia (18) and three small grandchildren at home. The 'Mary Carr, 26, daughter, married' of the return is almost certainly Arthur's wife, written in the wrong column.",
+   "The three grandchildren in her house in 1926 were the children of her son Arthur, who had married Mary McCarthy in July 1923."
   ],
   "I262552326770": [
    "Dates added from Valerie Daniels' notes on the Daniel family (2023).",
@@ -23494,7 +23967,8 @@
    "Death added: Cecil Townsend Carr, born 10 July 1896, died 1974 at Pembroke, Wales (England and Wales death index). The birth date differs by a year from the Irish registration; the unusual name makes the match likely but not certain."
   ],
   "I262552053399": [
-   "Birth date from Valerie Daniels' notes on the Daniel family (2023)."
+   "Birth date from Valerie Daniels' notes on the Daniel family (2023).",
+   "He married Mary McCarthy in the Kilkenny district on 9 July 1923 (civil index, found 20 Dec 2026). That identifies the 'Mary Carr, 26, daughter, married' of the 1926 census at Raheenarran as his wife, entered in the wrong column, and the three small grandchildren in that household - William (2), Sarah (2) and Bridget (1) - as their children. He died at Fiddown in 1969."
   ],
   "I262552053400": [
    "Full name and birth date from Valerie Daniels' notes on the Daniel family (2023)."
@@ -23657,7 +24131,8 @@
   ],
   "I262557103919": [
    "Married (as Eliza Kennington of Corlohan) Richard Daniel, farmer of Dowling, son of Richard Daniel, farmer, at Piltown Church on 6 October 1904; witnesses James and Maggie Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
-   "Birth year corrected from 1880 to about 1874 (20 Dec 2026): she was 27 at Corloughan in 1901 and 37 at Dowling in 1911."
+   "Birth year corrected from 1880 to about 1874 (20 Dec 2026): she was 27 at Corloughan in 1901 and 37 at Dowling in 1911.",
+   "Her marriage to Richard Daniel on 6 October 1904 and her sister-in-law Hannah Power's marriage to her brother James on 27 October 1904 were entered on the SAME page of the Carrick-on-Suir register (cima-1950444 and cima-1902997 both point to image marriage_returns/marriages_1904/10218/5719615.pdf). One image therefore gives the fathers of both brides and both grooms, which would settle Richard Daniel's parentage and whether Hannah Power's father was the William or the John of the Tobernabrone household."
   ],
   "I262553185315": [
    "Married John Newman, farmer of Rogerstown, son of Daniel Newman, veterinary surgeon, at Fiddown Church on 4 March 1854; she was of The Avenue, daughter of Moses Kennington, shoemaker. Witnesses Dan Newman and Moses Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
@@ -23827,7 +24302,8 @@
   ],
   "IDANIELRICHARD1904": [
    "Son of Richard Daniel and Margaret of Dowling: he is 'son' in their 1901 census household, and his wife Lizzie registered his father's death in 1908 as daughter-in-law.",
-   "In 1926 he was 52 and farming at Dowling, married 21 years (he married Lizzie Kennington in October 1904), with his unmarried sister Charlotte keeping house and three daughters at home: Margaret B. (19), Rose Ana (15) and Louisa M. (14). Lizzie had 3 children born and living in 1911, so the three daughters are probably all of them, and the Margaret of 1911, aged 4, is the Margaret B. of 1926."
+   "In 1926 he was 52 and farming at Dowling, married 21 years (he married Lizzie Kennington in October 1904), with his unmarried sister Charlotte keeping house and three daughters at home: Margaret B. (19), Rose Ana (15) and Louisa M. (14). Lizzie had 3 children born and living in 1911, so the three daughters are probably all of them, and the Margaret of 1911, aged 4, is the Margaret B. of 1926.",
+   "A birth was registered for a Richard Daniel in the Carrick-on-Suir district in 1873 (cibi-10721001; image birth_returns/births_1873/03194/2170975.pdf, not yet read). If that image names Richard Daniel of Dowling as the father it fixes this Richard's birth year, which the censuses leave between about 1873 and 1878."
   ],
   "IDANIELREBECCA1877": [
    "Added 20 Dec 2026 from her civil marriage entry (1893): Rebecca Elizabeth Daniel, aged 16, of Dowling, father Richard Daniel, farmer; husband John William Power, son of John Gamble Power. The Gambles and Powers are also in John McCarthy's own ancestry, which matters for reading DNA matches through this family.",
@@ -23842,7 +24318,8 @@
   ],
   "IDANIELROBERT1919": [
    "PROBABLE parents added 20 Dec 2026: Thomas Daniel and Eliza Norwood of Blackbog. Robert, 27, is their son in the 1901 census at Blackbog; in 1911 he is still there with his widowed mother; and he gave Blackbog as his residence when he married Ellie Kennington in 1919. The marriage register should name his father and would make it certain.",
-   "Farming at Blackbog in 1926, aged 52, married 6 years to Ellen (48), with no children in the house. The six years match his marriage to Ellie Kennington in November 1919, and Blackbog is where his father Thomas Daniel farmed; this all but settles that he was Thomas and Eliza Norwood's son."
+   "Farming at Blackbog in 1926, aged 52, married 6 years to Ellen (48), with no children in the house. The six years match his marriage to Ellie Kennington in November 1919, and Blackbog is where his father Thomas Daniel farmed; this all but settles that he was Thomas and Eliza Norwood's son.",
+   "His marriage entry in the civil index is cima-1683203: Robert Daniel and Ellen Kennington, Carrick-on-Suir, dated 26 November 1919, a day earlier than the 27 November in the tree. The image (marriage_returns/marriages_1919/09697/5517520.pdf) has not been read; it names his father and would turn the Thomas Daniel link from probable into proven."
   ],
   "I262553312189": [
    "Possibly the 'Helena Fitzgerald, 62, Sister of Mercy', born Co. Limerick, at Tyone, Nenagh East Urban, Co. Tipperary, in the 1901 census: the tree has her living and dying in Co. Tipperary, and the age fits a birth about 1839 rather than 1855, so this is a guess only. A Grace Mary Evangelist Fitzgerald, 50, a Sister of Mercy and hospital nurse born Co. Limerick, was at Clogheen, Co. Tipperary, in 1911; the tree also has a Grace Agnes Fitzgerald (1839-1900), so the religious sisters in this family need untangling."
@@ -23888,6 +24365,18 @@
   ],
   "IFITZELLENEILY": [
    "Keeping house for her brother Maurice, the Mortlestown doctor, in 1926. She never married and died at Mortlestown in 1959."
+  ],
+  "IDANIELGEORGE1852": [
+   "Added 20 Dec 2026, NOT attached to parents. The George Daniel who farmed at Raheenarran, Boolyglass, beside Sarah Daniel Carr, through all three censuses. His marriage to Annie Switzer on 15 October 1891 in the CALLAN district was found in the civil index; nineteen years of marriage in 1911 and thirty-four in 1926 both point back to 1891. He was born about 1852, before civil registration began in 1864, so no birth entry exists and the marriage register image is the only route to his father's name. He was once thought to be a missing son of James Daniel (1824-1893), whose daughter Sarah lived next door, but the 1901 return gives William Prior Daniel a brother Michael aged 63, which makes that doubtful."
+  ],
+  "ISWITZERANNIE1870": [
+   "Added 20 Dec 2026 from her marriage entry (Callan, 15 Oct 1891) and the censuses, which give her birth as Co. Tipperary about 1870. A Jane Switzer, 79, a widow born in Tipperary, was staying in the house at Raheenarran on census night 1911 and is very probably her mother; a Jane Switzer died in the Callan district in 1912 aged 80 (cide-5233239)."
+  ],
+  "IDANIELWILLIAMP1858": [
+   "Added 20 Dec 2026, NOT attached to parents. The William Daniel who farmed at Raheenarran beside George. Two marriages found in the civil index on 20 Dec 2026: Dora Millar in the Carlow district on 25 November 1897, and, after Dora's death, Hannah Quigley in the Callan district on 25 March 1908. Hannah's brother William Quigley was living with them in 1911, which confirms the identification. His two children, Harry and Elizabeth, were born to Dora about 1899 and 1900 and were still at home, unmarried, in 1926, by which time he was a widower again and returned as Presbyterian rather than Church of Ireland. The 1901 return gives him a BROTHER Michael, aged 63, so Michael was born about 1838: too early for both to be sons of James Daniel (born 1824). Their father is unknown, and as both were born before 1864 the marriage register images are the only route to his name."
+  ],
+  "IQUIGLEYHANNAH1875": [
+   "Added 20 Dec 2026. Her surname was confirmed by the civil marriage index (Callan, 25 March 1908) and by the 1911 census, where her brother William Quigley, 34, born Co. Waterford, was living in the house at Raheenarran."
   ]
  },
  "corrections": [
@@ -23980,7 +24469,8 @@
   "1901 census, third batch (20 Dec 2026): Richard Daniel of Dowling (d. 1908), his wife Margaret and their children Rebecca Elizabeth (m. John William Power, 1893), Richard, Charlotte and Margaret added; John, Robert (probable; husband of Ellie Kennington) and Alice added as children of Thomas Daniel and Eliza Norwood of Blackbog; Michael Ahern named on the 1901 Youghal Harbour shipping return (ketch Skylark; possible).",
   "Census search queried directly (20 Dec 2026): Thomas Patrick McCarthy's 1901 household found under 'MacCarthy' at Kilfinnane; Kate Dillon confirmed at 29 Main Street in 1911; Kate Byrane and her sister Bridget Byrne at Mortlestown in 1901, with granddaughter Kathleen; Michael Ahern at Market Quay in 1901 and 1911; Hannah Power probably at Tobernabrone in 1901; Robert Fitzgerald identified as parish priest of Kilkee.",
   "Census sweep (20 Dec 2026): residences added for Sarah Gamble/Thompson at Kealfoun, Abraham Daniel on Palmerston Road, James Daniel and his mother Anne Boyle at Newtown Kilculliheen, Rebecca Daniel and John William Power at Coolfin, Robert James Cumming and Sarah Kennington at Knocklofty, William Coman at Clareen, Mary Lyndon Proctor at Ballytobin and Sarah Lyndon Williams at Gortrush.",
-  "1926 Census of the Irish Free State (20 Dec 2026): households found for the Kenningtons of Ballyglassoon, Corloughan and Ballygowan, Sarah Carr at Raheenarran, the Daniels of Dowling, Blackbog and Raheenarran, three Gamble households at Cullenagh, the Cummings of Knocklofty, William Coman at Clareen, John Lyndon at Gortrush, Norah Fitzgerald's split household at Kilfinnane and Mortlestown, Maurice Fitzgerald the Mortlestown doctor, and Patrick Joseph Kickham at Enniscorthy. Nine people added."
+  "1926 Census of the Irish Free State (20 Dec 2026): households found for the Kenningtons of Ballyglassoon, Corloughan and Ballygowan, Sarah Carr at Raheenarran, the Daniels of Dowling, Blackbog and Raheenarran, three Gamble households at Cullenagh, the Cummings of Knocklofty, William Coman at Clareen, John Lyndon at Gortrush, Norah Fitzgerald's split household at Kilfinnane and Mortlestown, Maurice Fitzgerald the Mortlestown doctor, and Patrick Joseph Kickham at Enniscorthy. Nine people added.",
+  "Civil register index searches (20 Dec 2026): George Daniel m. Annie Switzer 1891 and William Prior Daniel m. Dora Millar 1897 and Hannah Quigley 1908, all registering in CALLAN or Carlow, not Carrick-on-Suir; Arthur Carr m. Mary McCarthy 1923; Jane Switzer d. 1912; two candidates for Kate Dillon's death. Eleven people added; no register images read yet."
  ],
  "merged": {
   "I262552335896": "I262552335905",

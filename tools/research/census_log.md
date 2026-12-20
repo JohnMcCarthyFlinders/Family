@@ -227,3 +227,41 @@ Applied in `census1926_20dec2026()`.
 
 ## Not found in 1926
 The Gubbins; the Carr brothers John Thomas and George; James William Carr; Ellen McCarthy; Anna Maria Daniel (but she has a 1926 residence at Mount Oliver, Rathsaran, from Ancestry); the Kickham siblings of Castlejohn apart from John (49, single, still there).
+
+# Civil registers, following the census work (20 Dec 2026)
+Searched through irishgenealogy.ie in Chrome (the workspace cannot reach the host). The search URL that works is:
+
+```
+https://www.irishgenealogy.ie/search?church-or-civil=civil&lastname=X&firstname=Y&event-marriage=1&yearStart=&yearEnd=&location=
+```
+Other fields: `event-birth`, `event-death`, `age-at-death`, `mothers-surname`, `exact-matches-only=1`. Results link to `/view?record_id=<id>`, and that page gives the image path under `/files/civil/...pdf`.
+
+**Register images still have to be read by John.** Chrome renders these CCITT PDFs blank, and the auto-mode classifier blocked loading a PDF renderer into the page, so no image has been read in this session.
+
+## The key unlock: the Raheenarran Daniels register in CALLAN
+Earlier searches drew a blank because they were aimed at Carrick-on-Suir. Raheenarran is in the **Callan** district.
+- **George Daniel m. Annie Switzer, 15 Oct 1891, Callan** (cima-2574805). Matches "19 years married" in 1911 and "34" in 1926.
+  - The **Jane Switzer, 79, widow, b. Tipperary**, visiting George's house in 1911 is very probably Annie's mother. A **Jane Switzer died in Callan in 1912, aged 80** (cide-5233239).
+- **William Prior Daniel m. Dora Millar, 25 Nov 1897, Carlow** (cima-2146387). Dora was born in Carlow; their children Harry and Elizabeth followed in 1899 and 1900.
+- **William Daniel m. Hannah Quigley, 25 Mar 1908, Callan** (cima-2031445). Confirms the guess from the 1911 census, where her brother William Quigley lived with them.
+
+Both men were born before civil registration began in 1864, so **no birth entries exist** and these marriage images are the only route to their father's name.
+
+## Other finds
+- **Arthur Carr m. Mary McCarthy, 9 Jul 1923, Kilkenny** (cima-1199566). This identifies the "Mary Carr, 26, daughter, married" of the 1926 Raheenarran return as his wife, and the three grandchildren as theirs.
+- **Robert Daniel and Ellen Kennington are dated 26 November 1919** in the register (cima-1683203), a day before the 27th in the tree.
+- **The two 1904 Kennington marriages share one register page.** Lizzie Kennington to Richard Daniel (6 Oct, cima-1950444) and Hannah Power to James Kennington (27 Oct, cima-1902997) both resolve to `marriages_1904/10218/5719615.pdf`. **One image gives four fathers.**
+- **Kate Dillon**, two candidates in Kilmallock: 1920 aged 83 (cide-5771080) and 1922 aged 80 (cide-3343910). The 1920 one fits the 1836 baptism and her 1911 age of 73 best.
+- **Ann Lyndon**: no death found in Carrick-on-Suir 1911-1932. An Anastasia Lyndon died there in 1923 aged 72, but that is more likely the Stasia of the neighbouring house.
+
+## Images for John to read, in priority order
+1. `marriage_returns/marriages_1904/10218/5719615.pdf` — **four fathers at once**: Richard Daniel, Lizzie Kennington, James Kennington, Hannah Power. Settles Hannah Power's father (William or John of Tobernabrone) and Richard Daniel's.
+2. `marriage_returns/marriages_1891/10687/5894988.pdf` — George Daniel and Annie Switzer, 1891. Gives George's father.
+3. `marriage_returns/marriages_1908/10048/5654774.pdf` — William Daniel and Hannah Quigley, 1908. Gives William's father.
+4. `marriage_returns/marriages_1919/09697/5517520.pdf` — Robert Daniel and Ellen Kennington, 1919. Would make the Thomas Daniel link proven.
+5. `birth_returns/births_1873/03194/2170975.pdf` — Richard Daniel, born 1873 Carrick-on-Suir. Fixes his birth year if the father is Richard of Dowling.
+6. `marriage_returns/marriages_1898/10408/5790108a.pdf` — William Daniel and Dora Millar, 1897.
+7. `marriage_returns/marriages_1923/09186/5322889.pdf` — Arthur Carr and Mary McCarthy, 1923.
+8. `deaths_returns/deaths_1920/05120/4408685.pdf` and `deaths_returns/deaths_1922/05070/4390243.pdf` — the two Kate McCarthy candidates.
+
+Prefix each with `https://www.irishgenealogy.ie/files/civil/`.
