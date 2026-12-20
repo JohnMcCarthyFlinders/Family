@@ -5218,6 +5218,30 @@
       6,
       0
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland",
+     "note": "Census 1901 (Knocklofty Demesne, Tullaghmelan, house 8): Jane Cumming, 64, widow, farmer, born Co. Wicklow, head; her sons Robert James 38 (married), Edward 27, Thomas Christopher 23, Ernest 19; Sarah Anne, 25, daughter-in-law, born Co. Kilkenny; grandchildren Robert 2 (born Co. Waterford) and Jane Elizabeth 1; two farm servants"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland",
+     "note": "Census 1911 (Knocklofty Demesne, Tullaghmelan, house 5): Jane Cumming, 74, widow, farmer, head; sons Robert James 48, Edward 37, Ernest 29; Sarah, 34, daughter-in-law, married 13 years, 6 children born and 4 living; grandchildren Robert 13, Jane Elizabeth 11, Rosanna Sarah 9 and Ann Caroline 5; a niece, an uncle and a servant"
     }
    ],
    "media": [],
@@ -7220,7 +7244,8 @@
       3,
       31
      ],
-     "place": "Newtown, Kilculliheen, Kilkenny, Ireland"
+     "place": "Newtown, Kilculliheen, Kilkenny, Ireland",
+     "note": "Census 1901 (Newtown, Kilculliheen, house 1): Anne Daniel, 70, widow, in the household of her son James Daniel, cashier in the Bank of Ireland, with his wife Amy and their daughter Annie Eliza"
     }
    ],
    "media": [
@@ -7499,6 +7524,30 @@
       0
      ],
      "place": "Taney, Dundrum, Dublin, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Palmerston Road, Rathmines, Dublin, Ireland",
+     "note": "Census 1901 (Palmerston Road, house 350): Abraham Daniel, 43, born Co. Kilkenny, Staff Officer in the Deeds Registry Office, head; Melinda, 42, wife, born Manchester; Herbert 10, Annie 9, Eileen 6; her sister Olivia Robinson, 29; a servant"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Palmerston Road, Rathmines, Dublin, Ireland",
+     "note": "Census 1911 (Palmerston Road, house 28): Abraham Daniel, 53, civil servant, head; Melinda L., 52, wife, married 22 years, 3 children all living; Herbert McW., 20, medical student; Annie 19; Eileen I. 17; Olivia Robinson, 41, sister-in-law, milliner; a servant"
     }
    ],
    "media": [],
@@ -7570,6 +7619,18 @@
       23
      ],
      "place": "Whitechurch, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Newtown, Kilculliheen, Kilkenny, Ireland",
+     "note": "Census 1901 (Newtown, Kilculliheen, house 1): James Daniel, 31, cashier in the Bank of Ireland, head; Amy, 27, wife, born Waterford City; Annie Eliza, 1, daughter; and his mother Anne, 70, widow, born Co. Kilkenny"
     }
    ],
    "media": [],
@@ -14169,6 +14230,30 @@
       23
      ],
      "place": "Kealfoun, Kilmacthomas, Waterford, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Kealfoun, Fews, Waterford, Ireland",
+     "note": "Census 1901 (Kealfoun, Fews, house 3): Sarah Thompson, 64, widow, farmer, head"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Kealfoun, Fews, Waterford, Ireland",
+     "note": "Census 1911 (Kealfoun, Fews, house 13): Sarah Thompson, 74, widow, farmer, head"
     }
    ],
    "media": [],
@@ -16584,6 +16669,18 @@
       2
      ],
      "place": "Ballytobin, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballytobin, Mallardstown, Kilkenny, Ireland",
+     "note": "Census 1911 (Ballytobin, Mallardstown, house 2): William Proctor, 72, farmer, head; Maria, 65, wife, married 31 years, 11 children born and 8 living; Simon 28, John 26, William 23, Hannie 22 and Maggie 20 at home. Church of Ireland"
     }
    ],
    "media": [],
@@ -16663,7 +16760,8 @@
       3,
       31
      ],
-     "place": "Gortrush, Fiddown, Kilkenny, Ireland"
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Census 1901 (Gortrush, Fiddown, house 6): John Lyndon, 44, unmarried farmer, head; his sisters Sarah Williams, 48, and Annie Keeffe, 46, both married; Joseph Doherty, 20, nephew"
     }
    ],
    "media": [],
@@ -16975,6 +17073,30 @@
       10
      ],
      "place": "Annstown, Tramore, Waterford, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland",
+     "note": "Census 1901 (Knocklofty Demesne, Tullaghmelan, house 8): Jane Cumming, 64, widow, farmer, born Co. Wicklow, head; her sons Robert James 38 (married), Edward 27, Thomas Christopher 23, Ernest 19; Sarah Anne, 25, daughter-in-law, born Co. Kilkenny; grandchildren Robert 2 (born Co. Waterford) and Jane Elizabeth 1; two farm servants"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland",
+     "note": "Census 1911 (Knocklofty Demesne, Tullaghmelan, house 5): Jane Cumming, 74, widow, farmer, head; sons Robert James 48, Edward 37, Ernest 29; Sarah, 34, daughter-in-law, married 13 years, 6 children born and 4 living; grandchildren Robert 13, Jane Elizabeth 11, Rosanna Sarah 9 and Ann Caroline 5; a niece, an uncle and a servant"
     }
    ],
    "media": [],
@@ -18439,6 +18561,30 @@
       1
      ],
      "place": "Main Street, Tipperary, Tipperary, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Clareen, Ardmayle, Tipperary, Ireland",
+     "note": "Census 1901 (Clareen, Ardmayle, house 6): Daniel Coman, 65, widower, farmer, head; William, 40, son; Margaret, 32, daughter; John, 25, son; a servant"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Clareen, Ardmayle, Tipperary, Ireland",
+     "note": "Census 1911 (Clareen, Ardmoyle, house 4): William Coman, 50, farmer, head; Johanna, 45, wife, married 6 years, 3 children all living; Margaret 5, Daniel 4, Johanna 2; three Maher visitors and a servant"
     }
    ]
   },
@@ -19724,6 +19870,30 @@
      ],
      "place": "Dowling, Fiddown, Kilkenny, Ireland",
      "note": "Aged 16 at her marriage in April 1893"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Coolfin, Kilmeaden, Waterford, Ireland",
+     "note": "Census 1901 (Coollin, Kilmeadan, house 9): John Wm Power, 33, farmer, head; Rebecca E., 24, wife, born Co. Kilkenny; John Wm, 6, son; Alice M., 19, his sister. Church of Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Coolfin, Kilmeaden, Waterford, Ireland",
+     "note": "Census 1911 (Coolfin, Kilmeaden, house 14): John William Power, 43, farmer, head; Rebecca E., 34, wife, married 18 years, 4 children born and 2 living; Frederick G., 8, son; Alice M. M., 29, his sister"
     }
    ],
    "media": [],
@@ -19739,7 +19909,32 @@
    "fams": [
     "FPOWERDANIEL1893"
    ],
-   "events": [],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Coolfin, Kilmeaden, Waterford, Ireland",
+     "note": "Census 1901 (Coollin, Kilmeadan, house 9): John Wm Power, 33, farmer, head; Rebecca E., 24, wife, born Co. Kilkenny; John Wm, 6, son; Alice M., 19, his sister. Church of Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Coolfin, Kilmeaden, Waterford, Ireland",
+     "note": "Census 1911 (Coolfin, Kilmeaden, house 14): John William Power, 43, farmer, head; Rebecca E., 34, wife, married 18 years, 4 children born and 2 living; Frederick G., 8, son; Alice M. M., 29, his sister"
+    }
+   ],
    "media": [],
    "aka": [],
    "cites": []
@@ -22446,7 +22641,8 @@
    "1901 census, Raheenarran (Boolyglass DED, found 20 Dec 2026): next to his daughter Sarah Carr were George Daniel, 45, farmer, with Annie (31, born Tipperary) and six children, and William Prior Daniel, 43, farmer, with Dora (29, born Carlow), children Henry R. (2) and Elizabeth P. (1), and his BROTHER Michael Daniel, 63, retired farmer, married. A brother born about 1838 makes it unlikely that William (born about 1858) was a son of James (born 1824), so the earlier suggestion that George and William were James's missing sons is weakened. Their parentage is open. By 1911 William had married again, to Hannah (probably Quigley, from Waterford)."
   ],
   "I262553836810": [
-   "Death and burial added from Valerie Daniels' notes on the Daniel family (2023)."
+   "Death and burial added from Valerie Daniels' notes on the Daniel family (2023).",
+   "In 1901, eight years after her husband James died at Raheenarran, she was living at Newtown, Kilculliheen (beside Waterford city) with her youngest son James, a cashier in the Bank of Ireland, his wife Amy and their baby daughter."
   ],
   "I262553955274": [
    "Death and burial added from Valerie Daniels' notes on the Daniel family (2023)."
@@ -22530,7 +22726,8 @@
    "Death added: William Edward Daniel died at Alberton, Victoria, on 26 July 1898; the Victorian death index names his parents as James Daniel and (Anne) Boyle. Probate was granted on 3 October 1898."
   ],
   "I262553955285": [
-   "Birth date corrected from 3 May to 23 May 1869, as in the Kilmoganny baptism index (RootsIreland, via Ancestry) and Valerie Daniels' notes."
+   "Birth date corrected from 3 May to 23 May 1869, as in the Kilmoganny baptism index (RootsIreland, via Ancestry) and Valerie Daniels' notes.",
+   "A cashier in the Bank of Ireland at Newtown, Kilculliheen, in 1901, aged 31, with his wife Amy (born Waterford City; they married about 1899) and their daughter Annie Eliza. His widowed mother Anne Boyle lived with them. Not found in 1911; the Bank moved its staff about, so he may be anywhere."
   ],
   "I262552053401": [
    "Added from English and Welsh indexes: married Alice M. James at Haverfordwest in the April–June quarter of 1939; living at Pembroke in 1945; died 1 December 1981 (registered at Pembroke, born 25 February 1904) and buried 7 December 1981.",
@@ -22570,18 +22767,21 @@
    "Probable parents: Richard Lyndon, cabinet maker, and Sarah Taylor, who made marriage articles in 1811 when Richard's father Thomas handed over the Gurtrush farm. Not proven: no record names John's parents. For: he was born about 1814 at or near Gurtrush and farmed there; Richard's daughter Catherine (born about 1820) lived at Gurtrush; the four Linden holdings of 1850 (William, Charles, John, George) look like a farm divided among brothers, and George witnessed Catherine's wedding; John named a daughter Sarah."
   ],
   "ILYNDONMARY1845": [
-   "Married William Proctor, 29, son of John Proctor, in Fiddown Church on 19 Feb 1868; she was 23, daughter of John Lynden (civil marriage, Carrick-on-Suir district; FamilySearch transcription QGV8-RBJK). Their children, from civil births and the FamilySearch shared tree: John (1868), Robert (1870), Sarah Agnes (1873), Simon (1873), Richard (1875), Frances (1877) and Margaret (1880). Robert and Sarah later married in Ontario. She was living at Ballytobin, Co. Kilkenny, in 1911 (FamilySearch tree GC3W-QYT)."
+   "Married William Proctor, 29, son of John Proctor, in Fiddown Church on 19 Feb 1868; she was 23, daughter of John Lynden (civil marriage, Carrick-on-Suir district; FamilySearch transcription QGV8-RBJK). Their children, from civil births and the FamilySearch shared tree: John (1868), Robert (1870), Sarah Agnes (1873), Simon (1873), Richard (1875), Frances (1877) and Margaret (1880). Robert and Sarah later married in Ontario. She was living at Ballytobin, Co. Kilkenny, in 1911 (FamilySearch tree GC3W-QYT).",
+   "Entered as Maria Proctor in the 1911 census at Ballytobin, Mallardstown, with her husband William (72, a farmer). They had been married 31 years, so about 1880, and had 11 children, 8 of them living; five were still at home. Not found in 1901 under this name."
   ],
   "ILYNDONELLEN": [
    "Wife of John Lyndon of Gortrush: she registered his death in 1878 as 'Ellen Lynden', present at death, signing with her mark; he was then married. Her maiden name is not known, and she is taken to be the mother of his children (Margaret about 1839 to John about 1857) though no record yet says so.",
    "Probably born Eleanor James: the Diocese of Ossory marriage licence index lists 'Eleanor James and John Lynden' in 1834. Probable, not proven: the bond itself, which would give her residence, was destroyed in 1922."
   ],
   "ILYNDONSARAH": [
-   "Married John Henry Williams in Piltown Church (parish of Fiddown) by licence on 19 Dec 1877 (civil register, Carrick-on-Suir district, no. 86; read by John McCarthy): both of full age; he a bachelor and gardener of Knocktopher, son of John Williams, farmer; she a spinster of Gortrush, daughter of John Lyndon, farmer. Witnesses Alexander McKinley and Anne Lyndon. In 1901 she was 48, married, living at Gortrush with her brother John."
+   "Married John Henry Williams in Piltown Church (parish of Fiddown) by licence on 19 Dec 1877 (civil register, Carrick-on-Suir district, no. 86; read by John McCarthy): both of full age; he a bachelor and gardener of Knocktopher, son of John Williams, farmer; she a spinster of Gortrush, daughter of John Lyndon, farmer. Witnesses Alexander McKinley and Anne Lyndon. In 1901 she was 48, married, living at Gortrush with her brother John.",
+   "In 1901 she was back at Gortrush in her brother John's house, entered as a married woman, along with another married sister, Annie Keeffe (46), and a nephew, Joseph Doherty. Annie Keeffe is not in the tree and is probably another daughter of John Lyndon and Ellen; the Doherty nephew suggests a third married sister."
   ],
   "ILYNDONJOHN1857": [
    "Farmer at Gortrush, single, Church of Ireland: head of the house in 1901 (44, with his sisters Sarah Williams and Annie Keeffe and his nephew Joseph Doherty) and in 1911 (54, with his sister Ann). Very probably the John Lyndon who witnessed the Kennington weddings of 1904.",
-   "Next door at Gortrush in 1901 was William Lyndon, 80, with his children Edmond (45), Ellen (42) and Stasia (40); in 1911 Edmond, Ellen and Stasia were still there. Not yet placed; perhaps the family of a brother of John Lyndon senior."
+   "Next door at Gortrush in 1901 was William Lyndon, 80, with his children Edmond (45), Ellen (42) and Stasia (40); in 1911 Edmond, Ellen and Stasia were still there. Not yet placed; perhaps the family of a brother of John Lyndon senior.",
+   "His 1901 household at Gortrush held two married sisters, Sarah Williams (48) and Annie Keeffe (46), and a nephew Joseph Doherty (20). By 1911 only his sister Ann was with him."
   ],
   "ILYNDONANN": [
    "Witness, as Anne Lyndon, to her sister Sarah's marriage in 1877; living with her brother John at Gortrush in 1911, aged 56, single. The 'Annie Keeffe', 46, married, listed as John's sister in 1901 may be her under a mistaken surname, or another sister."
@@ -22605,7 +22805,8 @@
    "Married William Norwood, 26, bachelor, farmer of Gurtrush, son of John Norwood, farmer, by licence in Fiddown Church on 14 Feb 1846. She was 26, of Gurtrush, daughter of Richard Lynden, cabinet maker. Witnesses John Norwood and George Lynden (register read by Claude from John McCarthy's download)."
   ],
   "I262553185319": [
-   "Married Robert James Cumming (34), farmer of Annstown, Tramore, son of Robert Cumming, under-agent and farmer, at Piltown Church on 10 August 1897; she was 21, of The Avenue. Witnesses Edward Cumming and Lizzie Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
+   "Married Robert James Cumming (34), farmer of Annstown, Tramore, son of Robert Cumming, under-agent and farmer, at Piltown Church on 10 August 1897; she was 21, of The Avenue. Witnesses Edward Cumming and Lizzie Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
+   "After marrying Robert James Cumming in 1897 she lived in his widowed mother Jane's house at Knocklofty Demesne, Tullaghmelan, Co. Tipperary, in both 1901 and 1911; Robert was still 'farmer's son' at 48. Four children appear in the returns and are not yet in the tree: Robert (b. about 1898, born Co. Waterford, so probably at Annstown, Tramore, where the couple were in 1897), Jane Elizabeth (about 1900), Rosanna Sarah (about 1902) and Ann Caroline (about 1906). In 1911 she had had 6 children, 4 living. 'Rosanna' is her own mother's name on the Kennington side."
   ],
   "I262557103923": [
    "Married Henry Taylor, farmer of Clonora, son of John Taylor, at Piltown Church on 12 April 1888; witnesses Ralph Kennington and John Smyth (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
@@ -22672,7 +22873,8 @@
    "Daughter of John McCarthy, merchant of Kilfinane, and his wife Kate: her marriage register names her father, and her mother's headstone at Kilfinane calls her 'her daughter Mary S. Coman' (the carver's or the recorder's 'S' for 'T'). Married William Coman, merchant of Tipperary, in Kilfinane chapel on 12 January 1887, and died at Main Street, Tipperary, on 1 October 1892, aged 31 (the stone says 21 October, aged 32). Not the same as her sister Maria, baptised in 1857."
   ],
   "ICOMANWILLIAM1862": [
-   "William Coman, merchant of Tipperary, son of Patrick Coman, merchant, married Mary Teresa McCarthy at Kilfinane on 12 January 1887. In 1892 he was a hardware merchant on Main Street, Tipperary, where she died. Only his marriage to her is traced here."
+   "William Coman, merchant of Tipperary, son of Patrick Coman, merchant, married Mary Teresa McCarthy at Kilfinane on 12 January 1887. In 1892 he was a hardware merchant on Main Street, Tipperary, where she died. Only his marriage to her is traced here.",
+   "He farmed at Clareen, Ardmayle, Co. Tipperary. In 1901 he was 40 and unmarried in his widowed father Daniel's house. By 1911 he was head of it, married about 1905 to Johanna, with three young children. That matters for the tree: he had married Mary Teresa McCarthy in 1887, and she died in 1892, so Johanna is a second wife and the 1911 children are not Mary Teresa's."
   ],
   "I262552336254": [
    "Commemorated on the family headstone in Kilfinane Old graveyard, put up by his widow Kate: 'John McCarthy who departed this life on the 4th Sept 1887 aged 61 years' (Historic Graves LI-KLFN-0078). The same stone names their daughter Mary Teresa Coman, their son Thomas P. and his wife Nora."
@@ -22757,7 +22959,8 @@
    "Robert Acheson's civil death entry was found on 15 Dec 2026: Kilmacthomas district, 1864, aged 75, which fits a birth about 1789 (irishgenealogy.ie cide-8534824). His wife Sarah died at the same house, Briska, in 1871 aged 76 (cide-7226839). Note for searching: Kilrossanty and Briska are in the KILMACTHOMAS registration district, not Waterford, and irishgenealogy's location filter is by district."
   ],
   "I262558570926": [
-   "The bible gives her birth as 16 September 1836, a day later than the date in the tree; the tree's source for 15 September is not recorded. She married Joseph Thompson in the Waterford district on 25 July 1863 (civil index), which fits her death at Kealfoun in 1925 as Sarah Thompson, aged 88."
+   "The bible gives her birth as 16 September 1836, a day later than the date in the tree; the tree's source for 15 September is not recorded. She married Joseph Thompson in the Waterford district on 25 July 1863 (civil index), which fits her death at Kealfoun in 1925 as Sarah Thompson, aged 88.",
+   "A widow farming at Kealfoun, Fews, Co. Waterford, in both the 1901 and 1911 censuses, which fits her death there in 1925 aged 88. Her husband Joseph Thompson, whom she married in 1863, was dead by 1901."
   ],
   "IGAMBLESUSAN1847": [
    "The 1936 transcription has 'Grandmother Johnston' pencilled against her name, and the copy was described as coming 'from the Johnstons on Harstone'. She married Edward Johnston in the Waterford district on 7 January 1874 (civil index), so the bible came down through her family."
@@ -22790,10 +22993,12 @@
    "Son of Richard Daniel and Margaret of Dowling: he is 'son' in their 1901 census household, and his wife Lizzie registered his father's death in 1908 as daughter-in-law."
   ],
   "IDANIELREBECCA1877": [
-   "Added 20 Dec 2026 from her civil marriage entry (1893): Rebecca Elizabeth Daniel, aged 16, of Dowling, father Richard Daniel, farmer; husband John William Power, son of John Gamble Power. The Gambles and Powers are also in John McCarthy's own ancestry, which matters for reading DNA matches through this family."
+   "Added 20 Dec 2026 from her civil marriage entry (1893): Rebecca Elizabeth Daniel, aged 16, of Dowling, father Richard Daniel, farmer; husband John William Power, son of John Gamble Power. The Gambles and Powers are also in John McCarthy's own ancestry, which matters for reading DNA matches through this family.",
+   "After her marriage in 1893 she lived at Coolfin (spelt Coollin in 1901), Kilmeaden, Co. Waterford, a few miles from the Gambles of Cullenagh in the same parish. The 1911 return records 18 years of marriage, which matches 1893 exactly, and four children born with two living. Her son John William was 6 in 1901, so he was born about 1894, when she was about 17."
   ],
   "IPOWERJOHNWILLIAM": [
-   "Son of John Gamble Power (civil marriage entry, 1893). Not yet linked to the Powers already in the tree."
+   "Son of John Gamble Power (civil marriage entry, 1893). Not yet linked to the Powers already in the tree.",
+   "A farmer at Coolfin, Kilmeaden, Co. Waterford, in 1901 and 1911, with his unmarried sister Alice M. living with him. Kilmeaden is the Gambles' parish, which is worth keeping in mind when reading DNA matches through the Powers."
   ],
   "IDANIELMARGARET1882": [
    "Possibly the 'granddaughter Margaret Daniel' who registered Patrick Daniel's death at Dowling in January 1895, though she would then have been only about 12."
@@ -22803,6 +23008,12 @@
   ],
   "I262553312189": [
    "Possibly the 'Helena Fitzgerald, 62, Sister of Mercy', born Co. Limerick, at Tyone, Nenagh East Urban, Co. Tipperary, in the 1901 census: the tree has her living and dying in Co. Tipperary, and the age fits a birth about 1839 rather than 1855, so this is a guess only. A Grace Mary Evangelist Fitzgerald, 50, a Sister of Mercy and hospital nurse born Co. Limerick, was at Clogheen, Co. Tipperary, in 1911; the tree also has a Grace Agnes Fitzgerald (1839-1900), so the religious sisters in this family need untangling."
+  ],
+  "I262553955280": [
+   "He left Kilkenny for the civil service in Dublin: a Staff Officer in the Deeds Registry Office in 1901 and a civil servant in 1911, living on Palmerston Road, Rathmines. His wife Melinda L. was born in Manchester; they married about 1889 and had three children, Herbert McWilliam (b. about 1891, a medical student in 1911), Annie and Eileen. Her sister Olivia Robinson lived with them in both years. Note the middle name 'McW.' (McWilliam): his sister Sarah's son Herbert Carr, born at Raheenarran in 1900, also carried 'McWilliam', so the name was in the family and probably comes from the Daniels' own kin, not the Carrs'."
+  ],
+  "ICUMMINGROBJ1863": [
+   "Son of Jane Cumming (born Co. Wicklow), a widow farming Knocklofty Demesne, Tullaghmelan, Co. Tipperary. He was living in her house with his wife and children in both 1901 and 1911 and was still entered as 'farmer's son' at 48. His brothers Edward, Thomas Christopher and Ernest were there too."
   ]
  },
  "corrections": [
@@ -22893,7 +23104,8 @@
   "1901 and 1911 censuses (20 Dec 2026): residences added for the Kenningtons of Ballyglassoon, Corloughan, Ballygowan and Dowling, the Kickhams of Castlejohn, the Gambles of Cullenagh and (probable) Kate Dillon at Kilfinnane; Lizzie Kennington's birth corrected to about 1874; three children of James Kennington and Hannah Power added (Ralph, Maggie, Ellie).",
   "George Carr (b. 1868): probable 1901 census household at Haywood Demesne, Ballinakill, Queen's County (20 Dec 2026).",
   "1901 census, third batch (20 Dec 2026): Richard Daniel of Dowling (d. 1908), his wife Margaret and their children Rebecca Elizabeth (m. John William Power, 1893), Richard, Charlotte and Margaret added; John, Robert (probable; husband of Ellie Kennington) and Alice added as children of Thomas Daniel and Eliza Norwood of Blackbog; Michael Ahern named on the 1901 Youghal Harbour shipping return (ketch Skylark; possible).",
-  "Census search queried directly (20 Dec 2026): Thomas Patrick McCarthy's 1901 household found under 'MacCarthy' at Kilfinnane; Kate Dillon confirmed at 29 Main Street in 1911; Kate Byrane and her sister Bridget Byrne at Mortlestown in 1901, with granddaughter Kathleen; Michael Ahern at Market Quay in 1901 and 1911; Hannah Power probably at Tobernabrone in 1901; Robert Fitzgerald identified as parish priest of Kilkee."
+  "Census search queried directly (20 Dec 2026): Thomas Patrick McCarthy's 1901 household found under 'MacCarthy' at Kilfinnane; Kate Dillon confirmed at 29 Main Street in 1911; Kate Byrane and her sister Bridget Byrne at Mortlestown in 1901, with granddaughter Kathleen; Michael Ahern at Market Quay in 1901 and 1911; Hannah Power probably at Tobernabrone in 1901; Robert Fitzgerald identified as parish priest of Kilkee.",
+  "Census sweep (20 Dec 2026): residences added for Sarah Gamble/Thompson at Kealfoun, Abraham Daniel on Palmerston Road, James Daniel and his mother Anne Boyle at Newtown Kilculliheen, Rebecca Daniel and John William Power at Coolfin, Robert James Cumming and Sarah Kennington at Knocklofty, William Coman at Clareen, Mary Lyndon Proctor at Ballytobin and Sarah Lyndon Williams at Gortrush."
  ],
  "merged": {
   "I262552335896": "I262552335905",

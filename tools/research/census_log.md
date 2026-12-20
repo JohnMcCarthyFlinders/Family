@@ -173,3 +173,22 @@ Filters are the same as the page's hash parameters (`surname__icontains`, `first
 - John Thomas Carr (b. 1865).
 - Edward Fitzgerald (b. 1848) in Dublin; no fit for a Limerick birth.
 - Ailey/Helen Fitzgerald: two Sisters of Mercy born in Co. Limerick are in Tipperary (Helena, 62, Nenagh 1901; Grace Mary Evangelist, 50, Clogheen 1911). Noted as guesses only; the religious sisters in this family need untangling.
+
+## Systematic sweep of the gap list (20 Dec 2026)
+Every person in the tree who should have been alive and in Ireland at a census but had no residence recorded was run through the endpoint (112 person-year targets), matching on surname stem, first three letters of the forename and age within 4 years (8 for the over-55s). Applied in `census_sweep_20dec2026()`.
+
+### Added
+- **Sarah (Sally) Gamble, Mrs Thompson:** a widow farming at Kealfoun, Fews, Co. Waterford, in 1901 (64) and 1911 (74).
+- **Abraham Daniel (1857-1945):** Palmerston Road, Rathmines, Dublin. A Staff Officer in the Deeds Registry Office in 1901 and a civil servant in 1911, with his Manchester-born wife Melinda L., three children and her sister Olivia Robinson.
+  - His son is **"Herbert McW."**, so the "McWilliam" in Herbert Carr's name comes from the Daniel side, not the Carrs.
+- **James Daniel (b. 1869):** a cashier in the Bank of Ireland at Newtown, Kilculliheen, in 1901, with his wife Amy (b. Waterford City) and daughter Annie Eliza. **His widowed mother Anne Boyle, 70, was living with him**, which fills her 1901 gap too.
+- **Rebecca Daniel and John William Power:** Coolfin (spelt Coollin in 1901), Kilmeaden, Co. Waterford, in both years. 1911 gives 18 years married, which matches the 1893 marriage exactly, and 4 children born with 2 living. Kilmeaden is the Gambles' own parish.
+- **Robert James Cumming and Sarah Kennington:** Knocklofty Demesne, Tullaghmelan, Co. Tipperary, in both years, in his widowed mother Jane's house. **Four children not in the tree:** Robert (about 1898, b. Co. Waterford), Jane Elizabeth (1900), Rosanna Sarah (1902) and Ann Caroline (1906).
+- **William Coman:** Clareen, Ardmayle, Co. Tipperary. Unmarried in his father's house in 1901; by 1911 head, with a **second wife Johanna** (married about 1905) and three children. Mary Teresa McCarthy died in 1892.
+- **Mary Lyndon, Mrs Proctor:** "Maria", 65, at Ballytobin, Mallardstown, in 1911, married 31 years, 11 children born and 8 living.
+- **Sarah Lyndon, Mrs Williams:** back at Gortrush in 1901 in her brother John's house, with **another married sister, Annie Keeffe, 46, who is not in the tree**, and a nephew Joseph Doherty.
+
+### Searched and not found (1901 and 1911 both, unless noted)
+Patrick Joseph Kickham (1901); Michael and Mary Kickham (1911, outside Castlejohn); James, Margaret, Catherine Kickham; Bridget Kickham (both); John Kickham (1901, aged 87); Richard Kennington (b. 1869); Ralph Kennington (b. 1878); John Kennington (1911, he was away from home); Anna Maria Daniel; Henry Daniel (1901); John Daniel (1911); Robert, Francis "Fannie", Catherine and Edward Gubbins; Joseph and Robert Gubbins; John Gamble; Ann, Thomas and Catherine Elizabeth Gamble; Susan Gamble/Johnston; Sarah Acheson; John Thomas Carr; George Carr (1911); James William Carr (1911); Ellen McCarthy; Ailey/Helen and Grace Fitzgerald; the Fitzgerald children of William and Mary Anne Reardon (1901 found, 1911 already held).
+
+Several of these are likely in England or further afield, or married under names the tree does not hold. The remaining Gubbins and Gamble blanks are the most striking: both families had money and may have been away from home on census night.

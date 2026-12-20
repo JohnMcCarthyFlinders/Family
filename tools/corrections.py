@@ -1053,6 +1053,7 @@ def apply(d):
     census_carr_20dec2026(d)
     census_daniel_ship_20dec2026(d)
     census_api_20dec2026(d)
+    census_sweep_20dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1832,3 +1833,104 @@ def census_api_20dec2026(d):
         if p.get("surname") == "Fitzgerald" and p.get("given", "").startswith("Ailey"):
             note(i, "Possibly the 'Helena Fitzgerald, 62, Sister of Mercy', born Co. Limerick, at Tyone, Nenagh East Urban, Co. Tipperary, in the 1901 census: the tree has her living and dying in Co. Tipperary, and the age fits a birth about 1839 rather than 1855, so this is a guess only. A Grace Mary Evangelist Fitzgerald, 50, a Sister of Mercy and hospital nurse born Co. Limerick, was at Clogheen, Co. Tipperary, in 1911; the tree also has a Grace Agnes Fitzgerald (1839-1900), so the religious sisters in this family need untangling.")
     LOG.append("Census search queried directly (20 Dec 2026): Thomas Patrick McCarthy's 1901 household found under 'MacCarthy' at Kilfinnane; Kate Dillon confirmed at 29 Main Street in 1911; Kate Byrane and her sister Bridget Byrne at Mortlestown in 1901, with granddaughter Kathleen; Michael Ahern at Market Quay in 1901 and 1911; Hannah Power probably at Tobernabrone in 1901; Robert Fitzgerald identified as parish priest of Kilkee.")
+
+
+def census_sweep_20dec2026(d):
+    """20 Dec 2026, fifth census batch: a systematic sweep of everyone in the tree who should have been alive
+    and in Ireland in 1901 or 1911 but had no census residence, run through the National Archives census search
+    endpoint. Runs once."""
+    P, F = d["people"], d["families"]
+    if "I262558570926" not in P or any(e.get("note", "").startswith("Census 1901 (Kealfoun") for e in P["I262558570926"]["events"]):
+        return
+    def res(pid, year, place, how, probable=False):
+        if pid not in P: return
+        date, sort = ("31 Mar 1901", [1901, 3, 31]) if year == 1901 else ("2 Apr 1911", [1911, 4, 2])
+        txt = ("PROBABLE. " if probable else "") + how
+        for x in P[pid]["events"]:
+            if x["type"] == "RESI" and x.get("date") == date:
+                x["place"] = place
+                if txt not in (x.get("note") or ""): x["note"] = (x.get("note", "") + "; " if x.get("note") else "") + txt
+                return
+        P[pid]["events"].append({"type": "RESI", "label": "Residence", "date": date, "sort": sort, "place": place, "note": txt})
+
+    # Sarah (Sally) Gamble, Mrs Joseph Thompson, of Kealfoun
+    T = "I262558570926"
+    res(T, 1901, "Kealfoun, Fews, Waterford, Ireland", "Census 1901 (Kealfoun, Fews, house 3): Sarah Thompson, 64, widow, farmer, head")
+    res(T, 1911, "Kealfoun, Fews, Waterford, Ireland", "Census 1911 (Kealfoun, Fews, house 13): Sarah Thompson, 74, widow, farmer, head")
+    note(T, "A widow farming at Kealfoun, Fews, Co. Waterford, in both the 1901 and 1911 censuses, which fits her death there in 1925 aged 88. Her husband Joseph Thompson, whom she married in 1863, was dead by 1901.")
+
+    # Abraham Daniel (1857-1945), Palmerston Road, Dublin
+    A = "I262553955280"
+    res(A, 1901, "Palmerston Road, Rathmines, Dublin, Ireland",
+        "Census 1901 (Palmerston Road, house 350): Abraham Daniel, 43, born Co. Kilkenny, Staff Officer in the Deeds Registry Office, head; "
+        "Melinda, 42, wife, born Manchester; Herbert 10, Annie 9, Eileen 6; her sister Olivia Robinson, 29; a servant")
+    res(A, 1911, "Palmerston Road, Rathmines, Dublin, Ireland",
+        "Census 1911 (Palmerston Road, house 28): Abraham Daniel, 53, civil servant, head; Melinda L., 52, wife, married 22 years, 3 children all living; "
+        "Herbert McW., 20, medical student; Annie 19; Eileen I. 17; Olivia Robinson, 41, sister-in-law, milliner; a servant")
+    note(A, "He left Kilkenny for the civil service in Dublin: a Staff Officer in the Deeds Registry Office in 1901 and a civil servant in 1911, living on Palmerston Road, Rathmines. His wife Melinda L. was born in Manchester; they married about 1889 and had three children, Herbert McWilliam (b. about 1891, a medical student in 1911), Annie and Eileen. Her sister Olivia Robinson lived with them in both years. Note the middle name 'McW.' (McWilliam): his sister Sarah's son Herbert Carr, born at Raheenarran in 1900, also carried 'McWilliam', so the name was in the family and probably comes from the Daniels' own kin, not the Carrs'.")
+
+    # James Daniel (b. 1869), bank cashier at Newtown, with his mother Anne Boyle
+    J = "I262553955285"
+    res(J, 1901, "Newtown, Kilculliheen, Kilkenny, Ireland",
+        "Census 1901 (Newtown, Kilculliheen, house 1): James Daniel, 31, cashier in the Bank of Ireland, head; Amy, 27, wife, born Waterford City; "
+        "Annie Eliza, 1, daughter; and his mother Anne, 70, widow, born Co. Kilkenny")
+    res("I262552729492", 1901, "Newtown, Kilculliheen, Kilkenny, Ireland",
+        "Census 1901: living with her son James Daniel, a bank cashier, at Newtown, Kilculliheen, aged 70")
+    for i, p in P.items():
+        if p.get("surname") == "Boyle" and p.get("given") == "Anne":
+            res(i, 1901, "Newtown, Kilculliheen, Kilkenny, Ireland",
+                "Census 1901 (Newtown, Kilculliheen, house 1): Anne Daniel, 70, widow, in the household of her son James Daniel, cashier in the Bank of Ireland, with his wife Amy and their daughter Annie Eliza")
+            note(i, "In 1901, eight years after her husband James died at Raheenarran, she was living at Newtown, Kilculliheen (beside Waterford city) with her youngest son James, a cashier in the Bank of Ireland, his wife Amy and their baby daughter.")
+    note(J, "A cashier in the Bank of Ireland at Newtown, Kilculliheen, in 1901, aged 31, with his wife Amy (born Waterford City; they married about 1899) and their daughter Annie Eliza. His widowed mother Anne Boyle lived with them. Not found in 1911; the Bank moved its staff about, so he may be anywhere.")
+
+    # Rebecca Elizabeth Daniel and John William Power at Coolfin, Kilmeaden
+    RB = "IDANIELREBECCA1877"
+    for pid in (RB, "IPOWERJOHNWILLIAM"):
+        res(pid, 1901, "Coolfin, Kilmeaden, Waterford, Ireland",
+            "Census 1901 (Coollin, Kilmeadan, house 9): John Wm Power, 33, farmer, head; Rebecca E., 24, wife, born Co. Kilkenny; "
+            "John Wm, 6, son; Alice M., 19, his sister. Church of Ireland")
+        res(pid, 1911, "Coolfin, Kilmeaden, Waterford, Ireland",
+            "Census 1911 (Coolfin, Kilmeaden, house 14): John William Power, 43, farmer, head; Rebecca E., 34, wife, married 18 years, "
+            "4 children born and 2 living; Frederick G., 8, son; Alice M. M., 29, his sister")
+    note(RB, "After her marriage in 1893 she lived at Coolfin (spelt Coollin in 1901), Kilmeaden, Co. Waterford, a few miles from the Gambles of Cullenagh in the same parish. The 1911 return records 18 years of marriage, which matches 1893 exactly, and four children born with two living. Her son John William was 6 in 1901, so he was born about 1894, when she was about 17.")
+    note("IPOWERJOHNWILLIAM", "A farmer at Coolfin, Kilmeaden, Co. Waterford, in 1901 and 1911, with his unmarried sister Alice M. living with him. Kilmeaden is the Gambles' parish, which is worth keeping in mind when reading DNA matches through the Powers.")
+
+    # Robert James Cumming and Sarah Kennington at Knocklofty
+    C, SK = "ICUMMINGROBJ1863", "I262553185319"
+    k01 = ("Census 1901 (Knocklofty Demesne, Tullaghmelan, house 8): Jane Cumming, 64, widow, farmer, born Co. Wicklow, head; her sons "
+           "Robert James 38 (married), Edward 27, Thomas Christopher 23, Ernest 19; Sarah Anne, 25, daughter-in-law, born Co. Kilkenny; "
+           "grandchildren Robert 2 (born Co. Waterford) and Jane Elizabeth 1; two farm servants")
+    k11 = ("Census 1911 (Knocklofty Demesne, Tullaghmelan, house 5): Jane Cumming, 74, widow, farmer, head; sons Robert James 48, Edward 37, "
+           "Ernest 29; Sarah, 34, daughter-in-law, married 13 years, 6 children born and 4 living; grandchildren Robert 13, Jane Elizabeth 11, "
+           "Rosanna Sarah 9 and Ann Caroline 5; a niece, an uncle and a servant")
+    res(C, 1901, "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland", k01)
+    res(C, 1911, "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland", k11)
+    res(SK, 1901, "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland", k01)
+    res(SK, 1911, "Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland", k11)
+    note(SK, "After marrying Robert James Cumming in 1897 she lived in his widowed mother Jane's house at Knocklofty Demesne, Tullaghmelan, Co. Tipperary, in both 1901 and 1911; Robert was still 'farmer's son' at 48. Four children appear in the returns and are not yet in the tree: Robert (b. about 1898, born Co. Waterford, so probably at Annstown, Tramore, where the couple were in 1897), Jane Elizabeth (about 1900), Rosanna Sarah (about 1902) and Ann Caroline (about 1906). In 1911 she had had 6 children, 4 living. 'Rosanna' is her own mother's name on the Kennington side.")
+    note(C, "Son of Jane Cumming (born Co. Wicklow), a widow farming Knocklofty Demesne, Tullaghmelan, Co. Tipperary. He was living in her house with his wife and children in both 1901 and 1911 and was still entered as 'farmer's son' at 48. His brothers Edward, Thomas Christopher and Ernest were there too.")
+
+    # William Coman and Mary Teresa McCarthy
+    W = "ICOMANWILLIAM1862"
+    res(W, 1901, "Clareen, Ardmayle, Tipperary, Ireland",
+        "Census 1901 (Clareen, Ardmayle, house 6): Daniel Coman, 65, widower, farmer, head; William, 40, son; Margaret, 32, daughter; John, 25, son; a servant")
+    res(W, 1911, "Clareen, Ardmayle, Tipperary, Ireland",
+        "Census 1911 (Clareen, Ardmoyle, house 4): William Coman, 50, farmer, head; Johanna, 45, wife, married 6 years, 3 children all living; "
+        "Margaret 5, Daniel 4, Johanna 2; three Maher visitors and a servant")
+    note(W, "He farmed at Clareen, Ardmayle, Co. Tipperary. In 1901 he was 40 and unmarried in his widowed father Daniel's house. By 1911 he was head of it, married about 1905 to Johanna, with three young children. That matters for the tree: he had married Mary Teresa McCarthy in 1887, and she died in 1892, so Johanna is a second wife and the 1911 children are not Mary Teresa's.")
+
+    # Mary Lyndon, Mrs Proctor, of Ballytobin
+    MP = "ILYNDONMARY1845"
+    res(MP, 1911, "Ballytobin, Mallardstown, Kilkenny, Ireland",
+        "Census 1911 (Ballytobin, Mallardstown, house 2): William Proctor, 72, farmer, head; Maria, 65, wife, married 31 years, 11 children born "
+        "and 8 living; Simon 28, John 26, William 23, Hannie 22 and Maggie 20 at home. Church of Ireland")
+    note(MP, "Entered as Maria Proctor in the 1911 census at Ballytobin, Mallardstown, with her husband William (72, a farmer). They had been married 31 years, so about 1880, and had 11 children, 8 of them living; five were still at home. Not found in 1901 under this name.")
+
+    # Sarah Lyndon, Mrs Williams, at Gortrush in 1901
+    SL = "ILYNDONSARAH"
+    res(SL, 1901, "Gortrush, Fiddown, Kilkenny, Ireland",
+        "Census 1901 (Gortrush, Fiddown, house 6): John Lyndon, 44, unmarried farmer, head; his sisters Sarah Williams, 48, and Annie Keeffe, 46, "
+        "both married; Joseph Doherty, 20, nephew")
+    note(SL, "In 1901 she was back at Gortrush in her brother John's house, entered as a married woman, along with another married sister, Annie Keeffe (46), and a nephew, Joseph Doherty. Annie Keeffe is not in the tree and is probably another daughter of John Lyndon and Ellen; the Doherty nephew suggests a third married sister.")
+    note("ILYNDONJOHN1857", "His 1901 household at Gortrush held two married sisters, Sarah Williams (48) and Annie Keeffe (46), and a nephew Joseph Doherty (20). By 1911 only his sister Ann was with him.")
+    LOG.append("Census sweep (20 Dec 2026): residences added for Sarah Gamble/Thompson at Kealfoun, Abraham Daniel on Palmerston Road, James Daniel and his mother Anne Boyle at Newtown Kilculliheen, Rebecca Daniel and John William Power at Coolfin, Robert James Cumming and Sarah Kennington at Knocklofty, William Coman at Clareen, Mary Lyndon Proctor at Ballytobin and Sarah Lyndon Williams at Gortrush.")
