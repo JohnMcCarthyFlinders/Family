@@ -15139,6 +15139,18 @@
       21
      ],
      "place": "Abbeyleix district, Laois, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Haywood Demesne, Ballinakill, Laois, Ireland",
+     "note": "PROBABLE. Census of Ireland 1901 (National Archives of Ireland): George A. Carr, 33, born Queen's Co.; Henrietta R. Carr, 33, born Dublin; Francis L., 8, born Westmeath; Mary Alice R., 7, born Queen's Co. Relationships and occupation not seen (results list only)."
     }
    ],
    "media": [],
@@ -22198,6 +22210,9 @@
   ],
   "IGAMBLEGEORGE1839": [
    "In the 1901 and 1911 censuses at Cullenagh, next to his father, with his wife Anne (born Co. Tipperary about 1853; married about 1874; 14 children, 9 living in 1911). Children named in the returns: Richard (about 1877), Jane (1882), Thomas (1885), George (1886), Sarah (1890), Anne (1893), Charles (1895) and Joseph Arthur (1899). Not yet added to the tree."
+  ],
+  "ICARRGEORGE1868": [
+   "Probably the George A. Carr, 33, at Haywood Demesne, Ballinakill (the parish of Lisbigney, where his brother William Warren Carr was born) in the 1901 census, with Henrietta R. (33, born Dublin) and children Francis L. (8, born Westmeath) and Mary Alice R. (7). In 1911 Henrietta R. (41), Frank (18) and Mary (16) were still at Haywood Demesne, without George. The age and place fit; the form image would confirm it and give his occupation."
   ]
  },
  "corrections": [
@@ -22285,7 +22300,8 @@
   "Rose, wife of Moses Kennington (b. 1787): surname Deacon from the 1825 Ossory/Ferns marriage licence index.",
   "Robert Gerald McCarthy: 1926 census residence at Mortlestown (Ancestry hint accepted).",
   "The Cullinagh Cottage bible (15 Dec 2026): Richard Gamble's 1889 statement added seven children (Ann 1838, George 1839, Robert 1841, Thomas 1844, Susan 1847, Maria 1850, Catherine Elizabeth 1860), two marriages (Sarah to Joseph Thompson 1863, Susan to Edward Johnston 1874), corrected Jane's birth to 19 May 1845 and Richard junior's to 19 July 1860, and carried the male line back five generations to Thomas Gamble, who leased Cullinagh in 1695 (tentative).",
-  "1901 and 1911 censuses (20 Dec 2026): residences added for the Kenningtons of Ballyglassoon, Corloughan, Ballygowan and Dowling, the Kickhams of Castlejohn, the Gambles of Cullenagh and (probable) Kate Dillon at Kilfinnane; Lizzie Kennington's birth corrected to about 1874; three children of James Kennington and Hannah Power added (Ralph, Maggie, Ellie)."
+  "1901 and 1911 censuses (20 Dec 2026): residences added for the Kenningtons of Ballyglassoon, Corloughan, Ballygowan and Dowling, the Kickhams of Castlejohn, the Gambles of Cullenagh and (probable) Kate Dillon at Kilfinnane; Lizzie Kennington's birth corrected to about 1874; three children of James Kennington and Hannah Power added (Ralph, Maggie, Ellie).",
+  "George Carr (b. 1868): probable 1901 census household at Haywood Demesne, Ballinakill, Queen's County (20 Dec 2026)."
  ],
  "merged": {
   "I262552335896": "I262552335905",

@@ -107,3 +107,18 @@ Next searches, worked out from where the tree places each person:
 - Tipperary, Ballygorteen: Ailey/Helen (b. 1855) and Mary Teresa (b. 1845).
 - Dublin: Edward (b. 1848, d. Dublin South 1919).
 - James Gubbins Fitzgerald died in Surrey in 1926, so he is probably in the English censuses, not the Irish ones.
+
+### Carr, Queen's County (results page read by John; the export failed, 20 Dec 2026)
+- **Haywood Demesne, Ballinakill** (the parish of Lisbigney):
+  - 1901: George A. Carr, 33, b. Queen's Co.; Henrietta R., 33, b. Dublin; Francis L., 8, b. Westmeath; Mary Alice R., 7.
+  - 1911: Henrietta R. (41), Frank (18) and Mary (16), with no George.
+  - **Probably George Carr (b. 1868, Abbeyleix district), brother of William Warren Carr.** Applied as PROBABLE (`census_carr_20dec2026()`). The form image would confirm it and give his occupation.
+- Julia Carr, 12, at Kilnashane, Ballinakill (1911). Possibly connected.
+- Not ours or not placed:
+  - Mountrath: Patrick 72, Michael and Anastasia.
+  - Ballyduff, Kilmurry: William 46/63 and Jane.
+  - Rathsaran Glebe: Elliott 82, b. Wexford, and family.
+  - Abbeyleix: James 30, b. Dublin.
+  - Mountmellick: Arthur Fredk, b. Cork.
+  - Clonaslee: Lawrence, b. Meath.
+- **John Thomas Carr (b. 1865): not found.**

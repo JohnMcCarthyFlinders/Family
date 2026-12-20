@@ -1050,6 +1050,7 @@ def apply(d):
     census1926_14dec2026(d)
     gamble_15dec2026(d)
     census_20dec2026(d)
+    census_carr_20dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1629,3 +1630,16 @@ def census_20dec2026(d):
     note("I262553184620", "Two more Kennington households lived at Ballyglassoon: in 1901 Ralph, 57, with his sister Catherine, 52, and Richard, 50, with his son Ralph, 29; in 1911 the elder Ralph (given as 72) and the younger Ralph (40). Neither the older Ralph (born about 1844) nor Richard (about 1851) is in the tree; probably cousins.")
     note("ILYNDONJOHN1857", "Next door at Gortrush in 1901 was William Lyndon, 80, with his children Edmond (45), Ellen (42) and Stasia (40); in 1911 Edmond, Ellen and Stasia were still there. Not yet placed; perhaps the family of a brother of John Lyndon senior.")
     LOG.append("1901 and 1911 censuses (20 Dec 2026): residences added for the Kenningtons of Ballyglassoon, Corloughan, Ballygowan and Dowling, the Kickhams of Castlejohn, the Gambles of Cullenagh and (probable) Kate Dillon at Kilfinnane; Lizzie Kennington's birth corrected to about 1874; three children of James Kennington and Hannah Power added (Ralph, Maggie, Ellie).")
+
+
+def census_carr_20dec2026(d):
+    """Queen's County Carrs in the 1901/1911 census (results page read by John McCarthy, 20 Dec 2026; the CSV export
+    failed). George Carr (b. 1868, Abbeyleix district) is probably the George A. Carr of Haywood Demesne, Ballinakill,
+    the parish of Lisbigney. Runs once."""
+    P = d["people"]; G = "ICARRGEORGE1868"
+    if G not in P or any(e["type"] == "RESI" and e.get("date") == "31 Mar 1901" for e in P[G]["events"]): return
+    P[G]["events"].append({"type": "RESI", "label": "Residence", "date": "31 Mar 1901", "sort": [1901, 3, 31],
+        "place": "Haywood Demesne, Ballinakill, Laois, Ireland",
+        "note": "PROBABLE. Census of Ireland 1901 (National Archives of Ireland): George A. Carr, 33, born Queen's Co.; Henrietta R. Carr, 33, born Dublin; Francis L., 8, born Westmeath; Mary Alice R., 7, born Queen's Co. Relationships and occupation not seen (results list only)."})
+    note(G, "Probably the George A. Carr, 33, at Haywood Demesne, Ballinakill (the parish of Lisbigney, where his brother William Warren Carr was born) in the 1901 census, with Henrietta R. (33, born Dublin) and children Francis L. (8, born Westmeath) and Mary Alice R. (7). In 1911 Henrietta R. (41), Frank (18) and Mary (16) were still at Haywood Demesne, without George. The age and place fit; the form image would confirm it and give his occupation.")
+    LOG.append("George Carr (b. 1868): probable 1901 census household at Haywood Demesne, Ballinakill, Queen's County (20 Dec 2026).")
