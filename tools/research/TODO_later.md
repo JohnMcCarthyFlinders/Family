@@ -87,3 +87,5 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 - **John Daniel of Raheen, d. 2 Jun 1908 aged 67** (Piltown register p. 316, no. 337; same page as Richard of Dowling): find his wife and children and the 1901/1911 census household at Raheen; he may be a grandson of John of Raheen (d. 1864) or a son of Henry junior. Richard's death image is now read (done).
 
 - **Raheenarran Daniels, 1911 (George 59, William 44), unplaced:** find their baptisms/births (about 1852 and 1867) and parents; look in 1901 census at Raheenarran. Also Richard Daniel b. about 1873 (cibi-10721001): read the birth register image for father (Richard) and mother maiden name. Patrick Daniel of Dowling is still not tied to a father.
+
+- **1901 Daniels of Raheenarran:** George (b. about 1852) and William (b. about 1867) do not appear at Raheenarran in 1901. Try the 1901 census with townland spellings Raheenaran, Rahenarran, Boolyglass, and by first name George/William Daniel in Kilkenny. Then George marriage about 1892 (Annie, Tipperary, maybe Switzer) and William marriage about 1906-08 (Hannah Quigley, Waterford) in the civil index.
