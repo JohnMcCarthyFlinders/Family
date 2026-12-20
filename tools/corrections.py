@@ -1052,6 +1052,7 @@ def apply(d):
     census_20dec2026(d)
     census_carr_20dec2026(d)
     census_daniel_ship_20dec2026(d)
+    census_api_20dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -1748,3 +1749,86 @@ def census_daniel_ship_20dec2026(d):
         note(M, "1901 shipping return for Youghal Harbour (Form B3, census night 31 March 1901; form image supplied by John McCarthy, 20 Dec 2026). The enumerator listed eleven vessels in the harbour. Michael Ahern's name is written in the column for 'Captain or Master of Vessel, or Owner of Boat' against row 10: the ketch SKYLARK, official number 92012, 28 tons, in the home trade, belonging to the port of Youghal, with nobody on board and two of her crew ashore. The next line, row 11, is the ketch GIPSY, official number 618 (faint), 70 tons, also home trade and of Youghal; her master's column is blank, so the census does not say who had her, although the online index attaches Michael's name to this return as a whole. A note across the foot of the form says that three yachts, eleven pleasure boats and fifty salmon fishing boats were also in the harbour, and that their crews were enumerated at their own homes. Whether this is the same Michael Ahern as the shopkeeper of Market Quay (then 64) is not proven: Youghal had more than one Michael Ahern, and a shopkeeper on the quay owning a coasting ketch would not be unusual. Next steps: the Mercantile Navy List or the Youghal ship registers for ON 92012 and ON 618 would name the registered owners. The index also lists a Patrick Ahern, 26, unmarried mate, born Co. Cork, on this return; the Form A crew pages (nai000600292-98) would show which vessel he was on.")
 
     LOG.append("1901 census, third batch (20 Dec 2026): Richard Daniel of Dowling (d. 1908), his wife Margaret and their children Rebecca Elizabeth (m. John William Power, 1893), Richard, Charlotte and Margaret added; John, Robert (probable; husband of Ellie Kennington) and Alice added as children of Thomas Daniel and Eliza Norwood of Blackbog; Michael Ahern named on the 1901 Youghal Harbour shipping return (ketch Skylark; possible).")
+
+
+def census_api_20dec2026(d):
+    """20 Dec 2026, fourth census batch. The National Archives census search was queried directly through its
+    own data endpoint (api-census.nationalarchives.ie) in John McCarthy's Chrome, which let whole households be
+    pulled by image group. Fills the 1901 and 1911 gaps for the McCarthys of Kilfinnane (indexed 'MacCarthy'),
+    the Fitzgeralds and Byrnes of Mortlestown, Michael Ahern of Market Quay, and Hannah Power of Tobernabrone.
+    Runs once."""
+    P, F = d["people"], d["families"]
+    if "I262552053966" not in P or any(e.get("note", "").startswith("Census 1901 (MacCarthy") for e in P["I262552053966"]["events"]):
+        return
+    def res(pid, year, place, how, probable=False):
+        if pid not in P: return
+        date, sort = ("31 Mar 1901", [1901, 3, 31]) if year == 1901 else ("2 Apr 1911", [1911, 4, 2])
+        txt = ("PROBABLE. " if probable else "") + how
+        for x in P[pid]["events"]:
+            if x["type"] == "RESI" and x.get("date") == date:
+                x["place"] = place
+                if txt not in (x.get("note") or ""):
+                    x["note"] = (x.get("note", "") + "; " if x.get("note") else "") + txt
+                return
+        P[pid]["events"].append({"type": "RESI", "label": "Residence", "date": date, "sort": sort, "place": place, "note": txt})
+
+    # ---- Thomas Patrick McCarthy's household, Kilfinnane town, 1901 (house 109, indexed "MacCarthy") ----
+    KT = "Kilfinnane Town, Kilfinnane, Limerick, Ireland"
+    h = ("Census 1901 (MacCarthy, Kilfinnane town house 109): Thomas P. MacCarthy, 33, merchant, head; Nora, 28, wife, merchant; "
+         "Kate, 55, his widowed mother, merchant; John 4, 'Kitty E' 3, Maurice G. 1, Mary J. 0; a nurse, a general servant and two "
+         "young women clerks. The family kept a shop and employed clerks")
+    for pid in ("I262552053966", "I262552335782", "I262552335905", "I262552326992",
+                "I262552335783", "I262552326995", "I262552335898"):
+        res(pid, 1901, KT, h)
+    note("I262552053966", "His 1901 household was indexed under 'MacCarthy', not 'McCarthy', which is why earlier searches missed it: Thomas P. MacCarthy, 33, merchant, of Kilfinnane town (house 109), with his wife Nora, his widowed mother Kate, four young children and four staff. Two other McCarthy merchant families lived in the same street (Patrick J. at house 184 and Patrick H. with his mother Ellen at house 186); they are not yet linked to this family.")
+    note("I262552335783", "Entered in the 1901 census as 'Kitty E', aged 3, and recorded as a son in error; the enumerator wrote 'Son' down the whole column.")
+    note("I262552335905", "Living with her son Thomas Patrick at Kilfinnane in 1901, aged 55 and described as a merchant like him. By 1911 she was 73 and head of her own household at 29 Main Street, Kilfinnane, a widowed shopkeeper, with three young clerks and a servant (no family of her own in the house). The age of 55 in 1901 does not fit a baptism of 1836, which would make her 65; the 1911 age of 73 is closer.")
+    res("I262552335905", 1911, "Main Street, Kilfinnane, Limerick, Ireland",
+        "Census 1911: Kate McCarthy, 73, widow, shopkeeper, head of 29 Main Street, with clerks James Teahy, James Cordon and David O'Brien and a servant, Hannah Clifford. CONFIRMED as her household by the full return")
+
+    # ---- Mortlestown, 1901 ----
+    MT = "Mortlestown, Ardpatrick, Limerick, Ireland"
+    wf = ("Census 1901 (Mortlestown house 3): William Fitzgerald, 50, farmer, head; Maryanne, 45, wife; Mary Teresa 21, Eileen 20 and "
+          "Maggie May 15, daughters; Willie, 15, nephew, born Co. Clare; two farm servants")
+    for pid, nmx in (("I262553312197", None),):
+        pass
+    for pid in [i for i, p in P.items() if p.get("surname") == "Fitzgerald" and p.get("given") == "William"
+                and any(e.get("place") == MT for e in p["events"])]:
+        res(pid, 1901, MT, wf)
+    for pid in ("I262553312199", "I262553312200"):
+        pass
+    kb = "I262552326857"
+    res(kb, 1901, MT, "Census 1901 (Mortlestown house 17): Catherine Fitzgerald, 50, widow, annuitant, born Co. Cork, head; "
+                      "Catherine McCarthy, 3, granddaughter; Bridget Byrne, 42, her sister, annuitant, born Co. Cork")
+    note(kb, "The 1901 census return for Mortlestown house 17 gives her as 'Catherine Fitzgerald', 50, a widowed annuitant born in Co. Cork, with her sister Bridget Byrne (42, also born Co. Cork) and a granddaughter Catherine McCarthy, aged 3. That granddaughter is Kathleen, daughter of Thomas Patrick McCarthy and Norah, who was staying with her grandmother while her own family were at Kilfinnane; she appears in both returns.")
+    for pid in [i for i, p in P.items() if p.get("surname") == "Byrne" and p.get("given") == "Bridget"]:
+        res(pid, 1901, MT, "Census 1901 (Mortlestown house 17): Bridget Byrne, 42, sister, annuitant, born Co. Cork, in her sister Catherine Fitzgerald's household")
+
+    # ---- Michael Ahern, Market Quay ----
+    MQ = "Market Quay, Youghal, Cork, Ireland"
+    a01 = ("Census 1901 (Market Quay house 4): Michael Ahern, 63, draper, head; Eleanor, 56, wife; Mary, 18, and Bridget, 18, daughters, "
+           "both drapers. 'Eleanor' is Catherine (Kate) O'Neill under another name, or a second wife; the twins Mary and Bridget were born 24 Apr 1882")
+    for pid in ("I262553312930", "I262552054143", "IAHERNMARY1883"):
+        res(pid, 1901, MQ, a01)
+    res("I262553312930", 1911, MQ, "Census 1911 (Market Quay house 4): Michael Ahern, 74, widower, shopkeeper, head")
+    note("I262553312930", "The 1901 census puts him at Market Quay, Youghal, aged 63, a draper, with a wife entered as 'Eleanor', 56, and the twin daughters Mary and Bridget, both 18 and both drapers. In 1911 he was 74, a widowed shopkeeper, still at Market Quay. The wife's name needs checking: the tree has him married to Catherine (Kate) O'Neill, and separately to Helena (Eleanor) Loughlin, and the 1901 return may belong to either.")
+
+    # ---- Hannah Power of Tobernabrone ----
+    HP = "I262567801132"
+    if HP in P:
+        res(HP, 1901, "Tobernabrone, Fiddown, Kilkenny, Ireland",
+            "Census 1901 (Tobernabrone house 3): William Power, 76, widower, farmer, head; his son John, 42, and John's wife Margaret, 43; "
+            "Hannah, 16, and Annie, 12, daughters; grandchildren Michael 10, Maria 8, Elizzia 6 and Kathleen 1; and William's brother Richard, 60. "
+            "All Church of Ireland", probable=True)
+        note(HP, "PROBABLE 1901 household (20 Dec 2026): Hannah Power, 16, Church of Ireland, farmer's daughter, at Tobernabrone, Fiddown, in the house of William Power (76) and his son John (42) and John's wife Margaret. Her age fits (26 in 1911, married 7 years), and Tobernabrone is in Fiddown, where she married James Kennington in 1904. It is not proven: the return lists her as 'daughter' in a three-generation house, so whether her father was William or John needs the marriage register, which names the father.")
+
+    # ---- Fitzgerald uncles and aunts found through the search ----
+    RB = "I262553312191"
+    if RB in P:
+        res(RB, 1901, "Kilkee, Clare, Ireland", "Census 1901 (Albert Road and Dough, Kilkee, house 103): Robert Fitzgerald, 64, Roman Catholic parish priest, head, unmarried")
+        res(RB, 1911, "Chapel Street, Kilkee, Clare, Ireland", "Census 1911 (Chapel Street, Kilkee, house 1): 'Robert Canon Fitzgerald', 74, parish priest, single, born Co. Limerick, with a housekeeper and a parlour maid")
+        note(RB, "He was a Roman Catholic priest: parish priest of Kilkee, Co. Clare, in both the 1901 and 1911 censuses, and a canon by 1911. That explains why he was unmarried, why he died at Kilkee in 1912, and why his sister Eliza Anne also died there in 1915; she was probably keeping house for him or living nearby. Earlier census searches missed him because he is indexed at Kilkee, not in Limerick.")
+    for i, p in P.items():
+        if p.get("surname") == "Fitzgerald" and p.get("given", "").startswith("Ailey"):
+            note(i, "Possibly the 'Helena Fitzgerald, 62, Sister of Mercy', born Co. Limerick, at Tyone, Nenagh East Urban, Co. Tipperary, in the 1901 census: the tree has her living and dying in Co. Tipperary, and the age fits a birth about 1839 rather than 1855, so this is a guess only. A Grace Mary Evangelist Fitzgerald, 50, a Sister of Mercy and hospital nurse born Co. Limerick, was at Clogheen, Co. Tipperary, in 1911; the tree also has a Grace Agnes Fitzgerald (1839-1900), so the religious sisters in this family need untangling.")
+    LOG.append("Census search queried directly (20 Dec 2026): Thomas Patrick McCarthy's 1901 household found under 'MacCarthy' at Kilfinnane; Kate Dillon confirmed at 29 Main Street in 1911; Kate Byrane and her sister Bridget Byrne at Mortlestown in 1901, with granddaughter Kathleen; Michael Ahern at Market Quay in 1901 and 1911; Hannah Power probably at Tobernabrone in 1901; Robert Fitzgerald identified as parish priest of Kilkee.")

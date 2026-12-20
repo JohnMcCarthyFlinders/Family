@@ -144,3 +144,32 @@ Next searches, worked out from where the tree places each person:
   - Ardpatrick townland: no Fitzgeralds. Kilkee: no results.
   - Edward in Dublin: no fit for a man born 1848 in Limerick. The nearest are a butler of 58 b. Kildare and a solicitor of 59 b. Co. Dublin.
   - William Fitzgerald's 1911 Mortlestown household was already in the tree (house 3). **1901 is still needed: search townland Mortlestown with no surname.**
+
+## Direct access to the census search (20 Dec 2026)
+The results page calls its own data endpoint:
+
+```
+https://api-census.nationalarchives.ie/census/query?<filters>&limit=100&offset=<n>
+```
+
+Filters are the same as the page's hash parameters (`surname__icontains`, `firstname__icontains`, `townland__icontains`, `ded__icontains`, `county`, `census_year`, `age__gte`, `birthplace__icontains`, `relation_to_head__icontains`, `image_group`). **`image_group=<n>` returns the whole household**, which the CSV export cannot do, and there is no 1,000-row cap. It must be called from a tab already on nationalarchives.ie (same origin). The workspace cannot reach the site; it works through Claude in Chrome.
+
+### Found this way
+- **Thomas Patrick McCarthy, 1901:** indexed as **MacCarthy**, Kilfinnane town house 109. Thomas P., 33, merchant; Nora, 28; **Kate, 55, his widowed mother**; John 4, "Kitty E" 3 (Kathleen, entered as a son in error), Maurice G. 1, Mary J. 0; a nurse, a servant and two women clerks.
+- **Kate Dillon, 1911: confirmed.** 29 Main Street, Kilfinnane, 73, widow, shopkeeper, with three clerks and a servant. No longer "probable".
+  - Her age of 55 in 1901 does not fit the 1836 baptism (she would be 65). Worth a look.
+- **Mortlestown 1901, house 17:** "Catherine Fitzgerald", 50, widow, annuitant, b. Co. Cork = **Kate Byrane**, with her sister **Bridget Byrne, 42**, and granddaughter **Catherine (Kathleen) McCarthy, 3**, who appears in two households.
+- **Mortlestown 1901, house 3:** William Fitzgerald, 50; Maryanne, 45; Mary Teresa 21, Eileen 20, Maggie May 15; **Willie, 15, nephew, b. Co. Clare**; two servants.
+- **Michael Ahern:** Market Quay house 4 in both years. 1901: 63, draper, with wife **"Eleanor", 56**, and the twins Mary and Bridget, both 18, both drapers. 1911: 74, widower, shopkeeper. **The wife's name needs checking** against Catherine (Kate) O'Neill and Helena (Eleanor) Loughlin.
+- **Robert Fitzgerald (b. 1834) was a priest:** parish priest of Kilkee, Co. Clare, in 1901 (64) and 1911 ("Robert Canon Fitzgerald", 74). That explains his death at Kilkee in 1912 and his sister Eliza Anne's there in 1915.
+- **Hannah Power, 1901 (probable):** 16, Church of Ireland, at Tobernabrone, Fiddown, in a three-generation Power house (William 76, his son John 42 and John's wife Margaret). Whether her father was William or John needs her 1904 marriage register.
+- **Ralph Kennington (b. 1878) is not the Ballyglassoon Ralph of 1911**, who is 40 and a blacksmith (= Richard's son).
+- **Mary Walsh Kickham, 1911:** confirmed alone at Castlejohn house 4, "old age pensioner". Catherine Kickham, 69, is at house 20.
+
+### Searched and not found
+- Patrick Joseph Kickham in 1901, under any Kic- spelling.
+- James William Carr (b. 1893) in 1911, outside Ulster.
+- Ann Lyndon (b. 1855) in 1901.
+- John Thomas Carr (b. 1865).
+- Edward Fitzgerald (b. 1848) in Dublin; no fit for a Limerick birth.
+- Ailey/Helen Fitzgerald: two Sisters of Mercy born in Co. Limerick are in Tipperary (Helena, 62, Nenagh 1901; Grace Mary Evangelist, 50, Clogheen 1911). Noted as guesses only; the religious sisters in this family need untangling.

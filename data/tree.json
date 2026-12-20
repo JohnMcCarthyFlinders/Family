@@ -1511,8 +1511,8 @@
       3,
       31
      ],
-     "place": "Kilfinnane, Limerick, Ireland",
-     "note": "Marital Status: Married; Relation to Head: Head of Family",
+     "place": "Kilfinnane Town, Kilfinnane, Limerick, Ireland",
+     "note": "Marital Status: Married; Relation to Head: Head of Family; Census 1901 (MacCarthy, Kilfinnane town house 109): Thomas P. MacCarthy, 33, merchant, head; Nora, 28, wife, merchant; Kate, 55, his widowed mother, merchant; John 4, 'Kitty E' 3, Maurice G. 1, Mary J. 0; a nurse, a general servant and two young women clerks. The family kept a shop and employed clerks",
      "cites": [
       {
        "s": "S908238036"
@@ -1847,6 +1847,18 @@
       20
      ],
      "place": "Enniscorthy, Co Wexford, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Market Quay, Youghal, Cork, Ireland",
+     "note": "Census 1901 (Market Quay house 4): Michael Ahern, 63, draper, head; Eleanor, 56, wife; Mary, 18, and Bridget, 18, daughters, both drapers. 'Eleanor' is Catherine (Kate) O'Neill under another name, or a second wife; the twins Mary and Bridget were born 24 Apr 1882"
     }
    ],
    "media": [
@@ -2405,7 +2417,8 @@
       3,
       31
      ],
-     "place": "Mortlestown, Ardpatrick, Limerick, Ireland"
+     "place": "Mortlestown, Ardpatrick, Limerick, Ireland",
+     "note": "Census 1901 (Mortlestown house 17): Catherine Fitzgerald, 50, widow, annuitant, born Co. Cork, head; Catherine McCarthy, 3, granddaughter; Bridget Byrne, 42, her sister, annuitant, born Co. Cork"
     },
     {
      "type": "BAPM",
@@ -2475,8 +2488,8 @@
       3,
       31
      ],
-     "place": "Kilfinnane, Limerick, Ireland",
-     "note": "Marital Status: Single; Relation to Head: Son",
+     "place": "Kilfinnane Town, Kilfinnane, Limerick, Ireland",
+     "note": "Marital Status: Single; Relation to Head: Son; Census 1901 (MacCarthy, Kilfinnane town house 109): Thomas P. MacCarthy, 33, merchant, head; Nora, 28, wife, merchant; Kate, 55, his widowed mother, merchant; John 4, 'Kitty E' 3, Maurice G. 1, Mary J. 0; a nurse, a general servant and two young women clerks. The family kept a shop and employed clerks",
      "cites": [
       {
        "s": "S908238036"
@@ -2580,8 +2593,8 @@
       3,
       31
      ],
-     "place": "Kilfinnane, Limerick, Ireland",
-     "note": "Marital Status: Single; Relation to Head: Daughter",
+     "place": "Kilfinnane Town, Kilfinnane, Limerick, Ireland",
+     "note": "Marital Status: Single; Relation to Head: Daughter; Census 1901 (MacCarthy, Kilfinnane town house 109): Thomas P. MacCarthy, 33, merchant, head; Nora, 28, wife, merchant; Kate, 55, his widowed mother, merchant; John 4, 'Kitty E' 3, Maurice G. 1, Mary J. 0; a nurse, a general servant and two young women clerks. The family kept a shop and employed clerks",
      "cites": [
       {
        "s": "S908238036"
@@ -2782,8 +2795,8 @@
       3,
       31
      ],
-     "place": "Kilfinnane, Limerick, Ireland",
-     "note": "Marital Status: Married; Relation to Head: Wife",
+     "place": "Kilfinnane Town, Kilfinnane, Limerick, Ireland",
+     "note": "Marital Status: Married; Relation to Head: Wife; Census 1901 (MacCarthy, Kilfinnane town house 109): Thomas P. MacCarthy, 33, merchant, head; Nora, 28, wife, merchant; Kate, 55, his widowed mother, merchant; John 4, 'Kitty E' 3, Maurice G. 1, Mary J. 0; a nurse, a general servant and two young women clerks. The family kept a shop and employed clerks",
      "cites": [
       {
        "s": "S908238036"
@@ -2902,8 +2915,8 @@
       3,
       31
      ],
-     "place": "Kilfinnane, Limerick, Ireland",
-     "note": "Marital Status: Single; Relation to Head: Son",
+     "place": "Kilfinnane Town, Kilfinnane, Limerick, Ireland",
+     "note": "Marital Status: Single; Relation to Head: Son; Census 1901 (MacCarthy, Kilfinnane town house 109): Thomas P. MacCarthy, 33, merchant, head; Nora, 28, wife, merchant; Kate, 55, his widowed mother, merchant; John 4, 'Kitty E' 3, Maurice G. 1, Mary J. 0; a nurse, a general servant and two young women clerks. The family kept a shop and employed clerks",
      "cites": [
       {
        "s": "S908238036"
@@ -3020,8 +3033,8 @@
       3,
       31
      ],
-     "place": "Kilfinnane, Limerick, Ireland",
-     "note": "Marital Status: Single; Relation to Head: Son",
+     "place": "Kilfinnane Town, Kilfinnane, Limerick, Ireland",
+     "note": "Marital Status: Single; Relation to Head: Son; Census 1901 (MacCarthy, Kilfinnane town house 109): Thomas P. MacCarthy, 33, merchant, head; Nora, 28, wife, merchant; Kate, 55, his widowed mother, merchant; John 4, 'Kitty E' 3, Maurice G. 1, Mary J. 0; a nurse, a general servant and two young women clerks. The family kept a shop and employed clerks",
      "cites": [
       {
        "s": "S908238036"
@@ -3087,8 +3100,8 @@
       3,
       31
      ],
-     "place": "Kilfinnane, Limerick, Ireland",
-     "note": "Marital Status: Widower; Relation to Head: Mother",
+     "place": "Kilfinnane Town, Kilfinnane, Limerick, Ireland",
+     "note": "Marital Status: Widower; Relation to Head: Mother; Census 1901 (MacCarthy, Kilfinnane town house 109): Thomas P. MacCarthy, 33, merchant, head; Nora, 28, wife, merchant; Kate, 55, his widowed mother, merchant; John 4, 'Kitty E' 3, Maurice G. 1, Mary J. 0; a nurse, a general servant and two young women clerks. The family kept a shop and employed clerks",
      "cites": [
       {
        "s": "S908238036"
@@ -3117,7 +3130,7 @@
       2
      ],
      "place": "Main Street, Kilfinnane, Limerick, Ireland",
-     "note": "PROBABLE. Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Kate McCarthy, 73, widow, shopkeeper, born Co. Limerick, head (house 29). The export lists only McCarthys, so others in the house are not shown; the form image would settle it"
+     "note": "PROBABLE. Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Kate McCarthy, 73, widow, shopkeeper, born Co. Limerick, head (house 29). The export lists only McCarthys, so others in the house are not shown; the form image would settle it; Census 1911: Kate McCarthy, 73, widow, shopkeeper, head of 29 Main Street, with clerks James Teahy, James Cordon and David O'Brien and a servant, Hannah Clifford. CONFIRMED as her household by the full return"
     }
    ],
    "media": [],
@@ -6197,6 +6210,18 @@
      ],
      "place": "Mortlestown, Ardpatrick, Limerick, Ireland",
      "note": "Head of Mortlestown house no. 3, aged 60, with his wife Mary Anne, children Maurice, Maria, Ellen and Margaret M., and a nephew, William Fitzgerald, 26"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Mortlestown, Ardpatrick, Limerick, Ireland",
+     "note": "Census 1901 (Mortlestown house 3): William Fitzgerald, 50, farmer, head; Maryanne, 45, wife; Mary Teresa 21, Eileen 20 and Maggie May 15, daughters; Willie, 15, nephew, born Co. Clare; two farm servants"
     }
    ],
    "media": [],
@@ -6355,6 +6380,30 @@
        "s": "S908238623"
       }
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Kilkee, Clare, Ireland",
+     "note": "Census 1901 (Albert Road and Dough, Kilkee, house 103): Robert Fitzgerald, 64, Roman Catholic parish priest, head, unmarried"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Chapel Street, Kilkee, Clare, Ireland",
+     "note": "Census 1911 (Chapel Street, Kilkee, house 1): 'Robert Canon Fitzgerald', 74, parish priest, single, born Co. Limerick, with a housekeeper and a parlour maid"
     }
    ],
    "media": [],
@@ -7031,6 +7080,30 @@
      ],
      "place": "Youghal Harbour, Cork, Ireland",
      "note": "POSSIBLE. Census of Ireland 1901, Form B3 (shipping return), Harbour of Youghal, parish of St Mary's, Youghal Urban DED: row 10, ketch 'Skylark' (read 'Shylark' in places), official no. 92012, 28 tons, home trade, Ireland, port of Youghal; 'Name of Captain or Master of Vessel, or Owner of Boat': Michael Ahern; no crew on board, 2 men of the crew on shore. Row 11 below it, ketch 'Gipsy', official no. 618 (faint), 70 tons, home trade, Youghal, has no master's name entered."
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Market Quay, Youghal, Cork, Ireland",
+     "note": "Census 1901 (Market Quay house 4): Michael Ahern, 63, draper, head; Eleanor, 56, wife; Mary, 18, and Bridget, 18, daughters, both drapers. 'Eleanor' is Catherine (Kate) O'Neill under another name, or a second wife; the twins Mary and Bridget were born 24 Apr 1882"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Market Quay, Youghal, Cork, Ireland",
+     "note": "Census 1911 (Market Quay house 4): Michael Ahern, 74, widower, shopkeeper, head"
     }
    ],
    "media": [],
@@ -15056,6 +15129,18 @@
      ],
      "place": "Corloughan, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: James Kennington, 40, farmer, head; Hannah, 26, wife (married 7 years, 4 children born, 4 living); Ralph 6, Maggie 4, John 2, Ellie 1"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland",
+     "note": "PROBABLE. Census 1901 (Tobernabrone house 3): William Power, 76, widower, farmer, head; his son John, 42, and John's wife Margaret, 43; Hannah, 16, and Annie, 12, daughters; grandchildren Michael 10, Maria 8, Elizzia 6 and Kathleen 1; and William's brother Richard, 60. All Church of Ireland"
     }
    ],
    "media": [
@@ -15562,7 +15647,8 @@
       3,
       31
      ],
-     "place": "Market Quay, Youghal, Cork, Ireland"
+     "place": "Market Quay, Youghal, Cork, Ireland",
+     "note": "Census 1901 (Market Quay house 4): Michael Ahern, 63, draper, head; Eleanor, 56, wife; Mary, 18, and Bridget, 18, daughters, both drapers. 'Eleanor' is Catherine (Kate) O'Neill under another name, or a second wife; the twins Mary and Bridget were born 24 Apr 1882"
     }
    ],
    "media": [],
@@ -15967,7 +16053,8 @@
       3,
       31
      ],
-     "place": "Mortlestown, Ardpatrick, Limerick, Ireland"
+     "place": "Mortlestown, Ardpatrick, Limerick, Ireland",
+     "note": "Census 1901 (Mortlestown house 17): Bridget Byrne, 42, sister, annuitant, born Co. Cork, in her sister Catherine Fitzgerald's household"
     },
     {
      "type": "DEAT",
@@ -22198,7 +22285,8 @@
   "I262552335905": [
    "Two copies of Kate McCarthy, drawn from the same 1901 census entry, were merged.",
    "Maiden name found: Catherine (Kate) Dillon. John McCarthy married Catherine Dillon at Kilfinane on 26 January 1856 (Catholic parish register), and the same couple had Maria baptised in 1857, Thomas on 21 October 1867 and Ellen born in 1871. Birth moved from 'about 1846' (from her age of 55 in 1901) to about 1835, since she married in 1856.",
-   "PROBABLE parents added: John Dillon and Ellen Quaid of Kilfinane. Catherine, daughter of John Dillane and Ellen [Quaid?], was baptised at Kilfinane on 18 March 1836 (sponsors William Brien and Johanna Dillon). She is the only Catherine Dillon baptised in the Kilfinane registers in the 1830s, and her sister Ellen (1834) and brother Patrick (1840) were baptised to John Dillon and Ellen Quaid. Kate named a daughter Ellen. Not proven: no record names Kate's parents."
+   "PROBABLE parents added: John Dillon and Ellen Quaid of Kilfinane. Catherine, daughter of John Dillane and Ellen [Quaid?], was baptised at Kilfinane on 18 March 1836 (sponsors William Brien and Johanna Dillon). She is the only Catherine Dillon baptised in the Kilfinane registers in the 1830s, and her sister Ellen (1834) and brother Patrick (1840) were baptised to John Dillon and Ellen Quaid. Kate named a daughter Ellen. Not proven: no record names Kate's parents.",
+   "Living with her son Thomas Patrick at Kilfinnane in 1901, aged 55 and described as a merchant like him. By 1911 she was 73 and head of her own household at 29 Main Street, Kilfinnane, a widowed shopkeeper, with three young clerks and a servant (no family of her own in the house). The age of 55 in 1901 does not fit a baptism of 1836, which would make her 65; the 1911 age of 73 is closer."
   ],
   "I262553183440": [
    "A second Patrick (\"born about 1908, died 1904\") was the 1911 census entry for this Patrick (aged 3) with an unsourced 1904 death added. The census details were moved here and the impossible death dropped.",
@@ -22208,7 +22296,8 @@
    "Two Maurice Fitzgeralds of Mortlestown/Ardpatrick, both born 1840–41 and both died 7 May 1895, were one man and have been merged."
   ],
   "I262552326857": [
-   "Two copies of Kate Byrane, wife of Maurice Fitzgerald, were merged."
+   "Two copies of Kate Byrane, wife of Maurice Fitzgerald, were merged.",
+   "The 1901 census return for Mortlestown house 17 gives her as 'Catherine Fitzgerald', 50, a widowed annuitant born in Co. Cork, with her sister Bridget Byrne (42, also born Co. Cork) and a granddaughter Catherine McCarthy, aged 3. That granddaughter is Kathleen, daughter of Thomas Patrick McCarthy and Norah, who was staying with her grandmother while her own family were at Kilfinnane; she appears in both returns."
   ],
   "I262552335782": [
    "A numbered duplicate (\"44. Norah Fitzgerald\") with the same birth date was merged.",
@@ -22270,7 +22359,8 @@
    "Thomas Kickham of Kilvemnon (born about 1735) was detached from 'Charles Kirkham Kickham' (born 1694) and Judith McDaniel. That generation, and the Kirkhams of Poulton-le-Fylde, Lancashire, above it, come only from online trees that join two different surnames; nothing supports them, so they have been rejected."
   ],
   "I262553312191": [
-   "Duplicate sibling created by the two copies of Mauritius Fitzgerald's family; merged."
+   "Duplicate sibling created by the two copies of Mauritius Fitzgerald's family; merged.",
+   "He was a Roman Catholic priest: parish priest of Kilkee, Co. Clare, in both the 1901 and 1911 censuses, and a canon by 1911. That explains why he was unmarried, why he died at Kilkee in 1912, and why his sister Eliza Anne also died there in 1915; she was probably keeping house for him or living nearby. Earlier census searches missed him because he is indexed at Kilkee, not in Limerick."
   ],
   "I262553312192": [
    "Duplicate sibling created by the two copies of Mauritius Fitzgerald's family; merged."
@@ -22342,7 +22432,8 @@
   ],
   "I262567801132": [
    "Marriage of James Kennington and Hannah Power: 27 Oct 1904, Piltown Church.",
-   "Buried 8 July 1939, aged 54, from Corlohan (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
+   "Buried 8 July 1939, aged 54, from Corlohan (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
+   "PROBABLE 1901 household (20 Dec 2026): Hannah Power, 16, Church of Ireland, farmer's daughter, at Tobernabrone, Fiddown, in the house of William Power (76) and his son John (42) and John's wife Margaret. Her age fits (26 in 1911, married 7 years), and Tobernabrone is in Fiddown, where she married James Kennington in 1904. It is not proven: the return lists her as 'daughter' in a three-generation house, so whether her father was William or John needs the marriage register, which names the father."
   ],
   "I262553185318": [
    "Death corrected from 30 Oct 1883 at Cullinagh to September 1883 at The Avenue: 'Katy' Kennington, 16, was buried at Graigavine on 2 Sep 1883."
@@ -22419,7 +22510,8 @@
   "I262553312930": [
    "Wife added: Eleanor, 56, a draper like her husband, in the 1901 census at Market Quay, Youghal, with their daughters Bridget and Mary, both 18. Her maiden name is not yet known.",
    "Married twice, both times in the Catholic chapel at Youghal: to Kate O'Neill in January 1868 (as a bachelor, son of Michael Ahern, farmer), and to Helena Bracken alias Loughlin, a widow and shopkeeper, on 26 October 1893 (as a widower, son of Michael Ahern, deceased). Helena is the 'Eleanor' of the 1901 census, so Bridget and Mary, born about 1882-83, were very probably Kate's daughters and Helena their stepmother. Register entries read by John McCarthy.",
-   "1901 shipping return for Youghal Harbour (Form B3, census night 31 March 1901; form image supplied by John McCarthy, 20 Dec 2026). The enumerator listed eleven vessels in the harbour. Michael Ahern's name is written in the column for 'Captain or Master of Vessel, or Owner of Boat' against row 10: the ketch SKYLARK, official number 92012, 28 tons, in the home trade, belonging to the port of Youghal, with nobody on board and two of her crew ashore. The next line, row 11, is the ketch GIPSY, official number 618 (faint), 70 tons, also home trade and of Youghal; her master's column is blank, so the census does not say who had her, although the online index attaches Michael's name to this return as a whole. A note across the foot of the form says that three yachts, eleven pleasure boats and fifty salmon fishing boats were also in the harbour, and that their crews were enumerated at their own homes. Whether this is the same Michael Ahern as the shopkeeper of Market Quay (then 64) is not proven: Youghal had more than one Michael Ahern, and a shopkeeper on the quay owning a coasting ketch would not be unusual. Next steps: the Mercantile Navy List or the Youghal ship registers for ON 92012 and ON 618 would name the registered owners. The index also lists a Patrick Ahern, 26, unmarried mate, born Co. Cork, on this return; the Form A crew pages (nai000600292-98) would show which vessel he was on."
+   "1901 shipping return for Youghal Harbour (Form B3, census night 31 March 1901; form image supplied by John McCarthy, 20 Dec 2026). The enumerator listed eleven vessels in the harbour. Michael Ahern's name is written in the column for 'Captain or Master of Vessel, or Owner of Boat' against row 10: the ketch SKYLARK, official number 92012, 28 tons, in the home trade, belonging to the port of Youghal, with nobody on board and two of her crew ashore. The next line, row 11, is the ketch GIPSY, official number 618 (faint), 70 tons, also home trade and of Youghal; her master's column is blank, so the census does not say who had her, although the online index attaches Michael's name to this return as a whole. A note across the foot of the form says that three yachts, eleven pleasure boats and fifty salmon fishing boats were also in the harbour, and that their crews were enumerated at their own homes. Whether this is the same Michael Ahern as the shopkeeper of Market Quay (then 64) is not proven: Youghal had more than one Michael Ahern, and a shopkeeper on the quay owning a coasting ketch would not be unusual. Next steps: the Mercantile Navy List or the Youghal ship registers for ON 92012 and ON 618 would name the registered owners. The index also lists a Patrick Ahern, 26, unmarried mate, born Co. Cork, on this return; the Form A crew pages (nai000600292-98) would show which vessel he was on.",
+   "The 1901 census puts him at Market Quay, Youghal, aged 63, a draper, with a wife entered as 'Eleanor', 56, and the twin daughters Mary and Bridget, both 18 and both drapers. In 1911 he was 74, a widowed shopkeeper, still at Market Quay. The wife's name needs checking: the tree has him married to Catherine (Kate) O'Neill, and separately to Helena (Eleanor) Loughlin, and the 1901 return may belong to either."
   ],
   "I262552054140": [
    "Marriage added from the civil register (Youghal, 1910, no. 242): married Bridget Ahern in the Catholic church of Youghal on 6 September 1910. Both of full age and living in Youghal; he an accountant, bachelor, son of John Kickham, shopkeeper; she a spinster, daughter of Michael Ahern, shopkeeper. Witnesses Michael Hennessy and Mary Ahern; officiant D. Keller, P.P."
@@ -22587,7 +22679,8 @@
   ],
   "I262552053966": [
    "Commemorated on his parents' headstone in Kilfinane Old graveyard: 'Thomas P. McCarthy who died on the 9th Oct 1913 ... his beloved wife Nora (nee Fitzgerald) died March 29 1945' (Historic Graves LI-KLFN-0078).",
-   "From the Kilfinane Coshlea Historical Society (1911 Census Project, Mortlestown house no. 2): married Norah Fitzgerald on 5 February 1896; manager and treasurer of the Kilfinane hurling club that won Limerick's first All-Ireland title (1897); buried in Kilfinane Old Cemetery; his effects (£2,960) went to his widow in February 1914."
+   "From the Kilfinane Coshlea Historical Society (1911 Census Project, Mortlestown house no. 2): married Norah Fitzgerald on 5 February 1896; manager and treasurer of the Kilfinane hurling club that won Limerick's first All-Ireland title (1897); buried in Kilfinane Old Cemetery; his effects (£2,960) went to his widow in February 1914.",
+   "His 1901 household was indexed under 'MacCarthy', not 'McCarthy', which is why earlier searches missed it: Thomas P. MacCarthy, 33, merchant, of Kilfinnane town (house 109), with his wife Nora, his widowed mother Kate, four young children and four staff. Two other McCarthy merchant families lived in the same street (Patrick J. at house 184 and Patrick H. with his mother Ellen at house 186); they are not yet linked to this family."
   ],
   "IUNK_AHERN_M": [
    "Placeholder for an unknown ancestor: the mother of Michael Ahern (born about 1837), shipwright of Youghal. Her name is not yet known. This page keeps the research done so far, so that it is not repeated."
@@ -22614,7 +22707,8 @@
    "Added from the Kilfinane Coshlea Historical Society's biography of his brother Thomas Patrick: 'his elder brother Patrick Joseph' emigrated to the US in 1888, leaving Thomas to run the shop and funeral business. His baptism (Kilfinane, about 1858-1866) is not yet found."
   ],
   "I262552335783": [
-   "Married David Barry, secretary and later chief executive of the Irish Tourist Association (later Bord Fáilte). Died at Finchley, London, on 6 March 1963, aged 64, and was buried at Glasnevin (Kilfinane Coshlea Historical Society, Mortlestown house no. 2)."
+   "Married David Barry, secretary and later chief executive of the Irish Tourist Association (later Bord Fáilte). Died at Finchley, London, on 6 March 1963, aged 64, and was buried at Glasnevin (Kilfinane Coshlea Historical Society, Mortlestown house no. 2).",
+   "Entered in the 1901 census as 'Kitty E', aged 3, and recorded as a son in error; the enumerator wrote 'Son' down the whole column."
   ],
   "I262553312187": [
    "His family at Mortlestown house no. 3 in 1911 (Kilfinane Coshlea Historical Society, 1911 Census Project): wife Mary Anne (Reardon), sons and daughters Maurice (Dr Maurice Fitzgerald, 1881-1940), Maria (Mary T. Roche), Ellen (Eily) and Margaret M., and a nephew William Fitzgerald, 26, whose parents are not known."
@@ -22706,6 +22800,9 @@
   ],
   "IDANIELROBERT1919": [
    "PROBABLE parents added 20 Dec 2026: Thomas Daniel and Eliza Norwood of Blackbog. Robert, 27, is their son in the 1901 census at Blackbog; in 1911 he is still there with his widowed mother; and he gave Blackbog as his residence when he married Ellie Kennington in 1919. The marriage register should name his father and would make it certain."
+  ],
+  "I262553312189": [
+   "Possibly the 'Helena Fitzgerald, 62, Sister of Mercy', born Co. Limerick, at Tyone, Nenagh East Urban, Co. Tipperary, in the 1901 census: the tree has her living and dying in Co. Tipperary, and the age fits a birth about 1839 rather than 1855, so this is a guess only. A Grace Mary Evangelist Fitzgerald, 50, a Sister of Mercy and hospital nurse born Co. Limerick, was at Clogheen, Co. Tipperary, in 1911; the tree also has a Grace Agnes Fitzgerald (1839-1900), so the religious sisters in this family need untangling."
   ]
  },
  "corrections": [
@@ -22795,7 +22892,8 @@
   "The Cullinagh Cottage bible (15 Dec 2026): Richard Gamble's 1889 statement added seven children (Ann 1838, George 1839, Robert 1841, Thomas 1844, Susan 1847, Maria 1850, Catherine Elizabeth 1860), two marriages (Sarah to Joseph Thompson 1863, Susan to Edward Johnston 1874), corrected Jane's birth to 19 May 1845 and Richard junior's to 19 July 1860, and carried the male line back five generations to Thomas Gamble, who leased Cullinagh in 1695 (tentative).",
   "1901 and 1911 censuses (20 Dec 2026): residences added for the Kenningtons of Ballyglassoon, Corloughan, Ballygowan and Dowling, the Kickhams of Castlejohn, the Gambles of Cullenagh and (probable) Kate Dillon at Kilfinnane; Lizzie Kennington's birth corrected to about 1874; three children of James Kennington and Hannah Power added (Ralph, Maggie, Ellie).",
   "George Carr (b. 1868): probable 1901 census household at Haywood Demesne, Ballinakill, Queen's County (20 Dec 2026).",
-  "1901 census, third batch (20 Dec 2026): Richard Daniel of Dowling (d. 1908), his wife Margaret and their children Rebecca Elizabeth (m. John William Power, 1893), Richard, Charlotte and Margaret added; John, Robert (probable; husband of Ellie Kennington) and Alice added as children of Thomas Daniel and Eliza Norwood of Blackbog; Michael Ahern named on the 1901 Youghal Harbour shipping return (ketch Skylark; possible)."
+  "1901 census, third batch (20 Dec 2026): Richard Daniel of Dowling (d. 1908), his wife Margaret and their children Rebecca Elizabeth (m. John William Power, 1893), Richard, Charlotte and Margaret added; John, Robert (probable; husband of Ellie Kennington) and Alice added as children of Thomas Daniel and Eliza Norwood of Blackbog; Michael Ahern named on the 1901 Youghal Harbour shipping return (ketch Skylark; possible).",
+  "Census search queried directly (20 Dec 2026): Thomas Patrick McCarthy's 1901 household found under 'MacCarthy' at Kilfinnane; Kate Dillon confirmed at 29 Main Street in 1911; Kate Byrane and her sister Bridget Byrne at Mortlestown in 1901, with granddaughter Kathleen; Michael Ahern at Market Quay in 1901 and 1911; Hannah Power probably at Tobernabrone in 1901; Robert Fitzgerald identified as parish priest of Kilkee."
  ],
  "merged": {
   "I262552335896": "I262552335905",
