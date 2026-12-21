@@ -312,4 +312,4 @@ Unknown mothers (Carr, Warren, Boyle) are on Ancestry as "Unknown", joined to th
 - [x] Moses c.1812–1894 262823388281 (son of Ralph 262557289520); Ralph c.1840–1917 262823388333; Catherine 262823388342
 - [x] Mary Jane 262553185320: birth description gives 1 Nov 1878 (date field still 31 Oct)
 - [x] Images uploaded: Richard 1910 death (Richard), Moses 1894 death (Moses)
-- [ ] Link secondary people on the images: Ralph 1870 on Richard's death; Ralph 1840 on Moses's death
+- [x] Secondary people linked on images: Ralph 1870 (Richard 1910), Ralph 1840 (Moses 1894), Phyllis (Ralph 1947), Mary Warren (Henry Carr 1894)
