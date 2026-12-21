@@ -19809,7 +19809,9 @@
    "famc": [
     "F60"
    ],
-   "fams": [],
+   "fams": [
+    "FGAMBLETHOMAS1884"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -19831,7 +19833,32 @@
       8,
       17
      ],
-     "note": "From a later hand in the 1936 transcription: 'DIED AUG 17, 1923'."
+     "note": "From a later hand in the 1936 transcription: 'DIED AUG 17, 1923'. Australian death index: Thomas Gamble, 1923, Campbelltown, New South Wales, father Richard, mother Kathleen [sic, for Catherine]. Find a Grave: born 1844, Ireland; died 17 August 1923, City of Campbelltown; buried St Peter's Anglican Church cemetery, Campbelltown.",
+     "place": "Campbelltown, New South Wales, Australia"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "Aug 1923",
+     "sort": [
+      1923,
+      8,
+      0
+     ],
+     "place": "St Peter's Anglican Church Cemetery, Campbelltown, New South Wales, Australia",
+     "note": "Find a Grave memorial 182473261 (via Ancestry index)"
+    },
+    {
+     "type": "EMIG",
+     "label": "Emigration",
+     "date": "Sep 1872",
+     "sort": [
+      1872,
+      9,
+      0
+     ],
+     "place": "Melbourne, Victoria, Australia",
+     "note": "PROBABLE: Victoria passenger lists, a Thomas Gamble, about 28 (born about 1844), sailed from Liverpool and arrived at Melbourne in September 1872. Not confirmed as him."
     }
    ],
    "media": [],
@@ -22474,6 +22501,62 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "IWEBSTERMATILDA": {
+   "id": "IWEBSTERMATILDA",
+   "given": "Matilda Emily",
+   "surname": "Webster",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FGAMBLETHOMAS1884"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IGAMBLENORMAN": {
+   "id": "IGAMBLENORMAN",
+   "given": "Norman John Webster",
+   "surname": "Gamble",
+   "sex": "M",
+   "famc": [
+    "FGAMBLETHOMAS1884"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IGAMBLERICHARDM": {
+   "id": "IGAMBLERICHARDM",
+   "given": "Richard Minto",
+   "surname": "Gamble",
+   "sex": "M",
+   "famc": [
+    "FGAMBLETHOMAS1884"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IGAMBLEROY": {
+   "id": "IGAMBLEROY",
+   "given": "Roy L.",
+   "surname": "Gamble",
+   "sex": "M",
+   "famc": [
+    "FGAMBLETHOMAS1884"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -24976,6 +25059,30 @@
      "note": "Civil marriage register (image read 21 Dec 2026), Abbeyleix district, 1889, entry 21: married 24 June 1889 at All Saints, Ballinakill, parish of Dysartgalen, Church of Ireland, by licence; George Andrew Carr, full age, bachelor, steward, of Lisbigney, son of Henry Carr, farmer; Henrietta Johnstone, full age, spinster, organist, of Ballinakill, daughter of John Johnstone, agent; witnesses Catherine S. Johnstone and Jno. T. Carr (irishgenealogy.ie cima-2156102)."
     }
    ]
+  },
+  "FGAMBLETHOMAS1884": {
+   "id": "FGAMBLETHOMAS1884",
+   "husb": "IGAMBLETHOMAS1844",
+   "wife": "IWEBSTERMATILDA",
+   "chil": [
+    "IGAMBLENORMAN",
+    "IGAMBLERICHARDM",
+    "IGAMBLEROY"
+   ],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "24 Mar 1884",
+     "sort": [
+      1884,
+      3,
+      24
+     ],
+     "place": "Liverpool, New South Wales, Australia",
+     "note": "NSW marriage index 1884 (Liverpool district): Thomas Gamble and Matilda E. Webster. Newspaper marriage notice (Australian newspaper vital notices index): Thomas, son of Mr R. Gamble of Kilmeaden, Co. Waterford, Ireland, married Matilda Emily Webster on 24 March 1884."
+    }
+   ]
   }
  },
  "sources": {
@@ -25881,6 +25988,18 @@
   ],
   "I262558356155": [
    "Probably this Josias: a 'Josias Kennington' is one of about 60 defendants in a bill in the Irish Court of Chancery entered 18 February 1697 (1697/8). The plaintiff was Thomas Phillips, Esq.; the first defendants named are Elizabeth, Countess Dowager of Anglesey, William, Lord Viscount Charlemont, and Robert Pooley, Esq., followed by a long list of what look like tenants or occupiers. Answers were filed by several defendants in 1699–1700. The bill book does not say which lands were in dispute; the bill itself (National Archives of Ireland, Chancery bills) would. Source: Chancery Bill Books, NAI, via Ancestry, Ireland Court of Chancery Records 1633–1851, image 61 of 911 (pages 145–146)."
+  ],
+  "IGAMBLENORMAN": [
+   "Named as the son of Thomas Gamble in Australian World War I service records. Dates not yet looked up."
+  ],
+  "IGAMBLERICHARDM": [
+   "Named as the son of Thomas Gamble and Emma Matilda [sic] Webster Gamble in the Sydney Anglican parish registers. Dates not yet looked up."
+  ],
+  "IGAMBLEROY": [
+   "NSW birth index: Roy L. Gamble, son of Thomas and Matilda E. Gamble. A family tree on Ancestry gives his name as Roy Linwood. Dates not yet looked up."
+  ],
+  "IGAMBLETHOMAS1844": [
+   "Emigrated to Australia (probably arriving at Melbourne in 1872) and settled in New South Wales. He married Matilda Emily Webster in 1884 — the newspaper notice names him as the son of Mr R. Gamble of Kilmeaden, Co. Waterford, which ties him to this family — and died at Campbelltown in 1923. Found through Ancestry record hints, 21 Dec 2026."
   ]
  },
  "corrections": [
@@ -25986,7 +26105,8 @@
   "Death registers read 21 Dec 2026: Kate (Catherine) Kennington 1902, Ralph Kennington the blacksmith 1947 (informant his daughter Phyllis), Henry Carr 1894. WikiTree's Scottish origin for Henry Carr noted as an unsourced lead; Fr Roger Kickham (Vincentian, b. c.1807) noted.",
   "Carr family (21 Dec 2026): Evelyn Alice Carr (m. John Richard Ashe 1884) and George Andrew Carr's marriage to Henrietta Johnstone (1889) added from registers; Aghaboe Carrs and Griffith's Henry Carr of Ballyroan noted as leads on Henry Carr's origin.",
   "Ancestry record hints reviewed for John's direct ancestors (generations 2–4), 21 Dec 2026: matching records accepted as citations only; wrong-person hints ignored; new details added for Catherine Kickham (cremation, Mount Merrion).",
-  "Josias Kennington found as a defendant in a 1697/8 Chancery bill (Thomas Phillips v. the Countess Dowager of Anglesey and others), 21 Dec 2026."
+  "Josias Kennington found as a defendant in a 1697/8 Chancery bill (Thomas Phillips v. the Countess Dowager of Anglesey and others), 21 Dec 2026.",
+  "Thomas Gamble (1844–1923) traced to New South Wales: marriage to Matilda Emily Webster (1884), three sons, death and burial at Campbelltown (21 Dec 2026)."
  ],
  "merged": {
   "I262552335896": "I262552335905",

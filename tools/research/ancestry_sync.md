@@ -313,3 +313,7 @@ Unknown mothers (Carr, Warren, Boyle) are on Ancestry as "Unknown", joined to th
 - [x] Mary Jane 262553185320: birth description gives 1 Nov 1878 (date field still 31 Oct)
 - [x] Images uploaded: Richard 1910 death (Richard), Moses 1894 death (Moses)
 - [x] Secondary people linked on images: Ralph 1870 (Richard 1910), Ralph 1840 (Moses 1894), Phyllis (Ralph 1947), Mary Warren (Henry Carr 1894)
+
+## To mirror on Ancestry (site changes of 21 Dec 2026, evening)
+- [ ] Thomas Gamble (262822247363): accept his record hints (Find a Grave, Australian marriage index, WWI record, newspaper notice, Anglican register, death index, birth index, Victoria passenger list, newspaper marriage index), including spouse Matilda Emily Webster and sons Norman John Webster, Richard Minto, Roy L.; add burial at St Peter's, Campbelltown. Ignore the Leicestershire probate (Thomas Arthur Gamble).
+- [ ] Josias Kennington: the uploaded image is titled "kennington-josias-1697-chancery"; give it the proper title and description.

@@ -1068,6 +1068,7 @@ def apply(d):
     carr_aghaboe_21dec2026(d)
     hints_review_21dec2026(d)
     josias_chancery_21dec2026(d)
+    thomas_gamble_nsw_21dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2653,6 +2654,34 @@ def josias_chancery_21dec2026(d):
         return
     note("I262558356155", "Probably this Josias: a 'Josias Kennington' is one of about 60 defendants in a bill in the Irish Court of Chancery entered 18 February 1697 (1697/8). The plaintiff was Thomas Phillips, Esq.; the first defendants named are Elizabeth, Countess Dowager of Anglesey, William, Lord Viscount Charlemont, and Robert Pooley, Esq., followed by a long list of what look like tenants or occupiers. Answers were filed by several defendants in 1699\u20131700. The bill book does not say which lands were in dispute; the bill itself (National Archives of Ireland, Chancery bills) would. Source: Chancery Bill Books, NAI, via Ancestry, Ireland Court of Chancery Records 1633\u20131851, image 61 of 911 (pages 145\u2013146).")
     LOG.append("Josias Kennington found as a defendant in a 1697/8 Chancery bill (Thomas Phillips v. the Countess Dowager of Anglesey and others), 21 Dec 2026.")
+
+
+def thomas_gamble_nsw_21dec2026(d):
+    """21 Dec 2026: Thomas Gamble (b. 1844, son of Richard Gamble of Cullenagh) traced to New South Wales from
+    Ancestry record hints (marriage index, newspaper notice, death index, Find a Grave, birth index, WWI record). Runs once."""
+    P, F = d["people"], d["families"]
+    t = P.get("IGAMBLETHOMAS1844")
+    if not t or "IWEBSTERMATILDA" in P:
+        return
+    NSW = "New South Wales, Australia"
+    for x in t["events"]:
+        if x["type"] == "DEAT":
+            x["place"] = "Campbelltown, New South Wales, Australia"
+            x["note"] = (x.get("note") or "") + " Australian death index: Thomas Gamble, 1923, Campbelltown, New South Wales, father Richard, mother Kathleen [sic, for Catherine]. Find a Grave: born 1844, Ireland; died 17 August 1923, City of Campbelltown; buried St Peter's Anglican Church cemetery, Campbelltown."
+    t["events"].append({"type": "BURI", "label": "Burial", "date": "Aug 1923", "sort": [1923, 8, 0], "place": "St Peter's Anglican Church Cemetery, Campbelltown, New South Wales, Australia", "note": "Find a Grave memorial 182473261 (via Ancestry index)"})
+    t["events"].append({"type": "EMIG", "label": "Emigration", "date": "Sep 1872", "sort": [1872, 9, 0], "place": "Melbourne, Victoria, Australia", "note": "PROBABLE: Victoria passenger lists, a Thomas Gamble, about 28 (born about 1844), sailed from Liverpool and arrived at Melbourne in September 1872. Not confirmed as him."})
+    P["IWEBSTERMATILDA"] = {"id": "IWEBSTERMATILDA", "given": "Matilda Emily", "surname": "Webster", "sex": "F", "famc": [], "fams": ["FGAMBLETHOMAS1884"], "events": [], "media": [], "aka": [], "cites": []}
+    t["fams"].append("FGAMBLETHOMAS1884")
+    F["FGAMBLETHOMAS1884"] = {"id": "FGAMBLETHOMAS1884", "husb": "IGAMBLETHOMAS1844", "wife": "IWEBSTERMATILDA", "chil": [], "events": [{"type": "MARR", "label": "Marriage", "date": "24 Mar 1884", "sort": [1884, 3, 24], "place": "Liverpool, New South Wales, Australia",
+        "note": "NSW marriage index 1884 (Liverpool district): Thomas Gamble and Matilda E. Webster. Newspaper marriage notice (Australian newspaper vital notices index): Thomas, son of Mr R. Gamble of Kilmeaden, Co. Waterford, Ireland, married Matilda Emily Webster on 24 March 1884."}]}
+    for pid, g, txt in [("IGAMBLENORMAN", "Norman John Webster", "Named as the son of Thomas Gamble in Australian World War I service records."),
+                        ("IGAMBLERICHARDM", "Richard Minto", "Named as the son of Thomas Gamble and Emma Matilda [sic] Webster Gamble in the Sydney Anglican parish registers."),
+                        ("IGAMBLEROY", "Roy L.", "NSW birth index: Roy L. Gamble, son of Thomas and Matilda E. Gamble. A family tree on Ancestry gives his name as Roy Linwood.")]:
+        P[pid] = {"id": pid, "given": g, "surname": "Gamble", "sex": "M", "famc": ["FGAMBLETHOMAS1884"], "fams": [], "events": [], "media": [], "aka": [], "cites": []}
+        F["FGAMBLETHOMAS1884"]["chil"].append(pid)
+        note(pid, txt + " Dates not yet looked up.")
+    note("IGAMBLETHOMAS1844", "Emigrated to Australia (probably arriving at Melbourne in 1872) and settled in New South Wales. He married Matilda Emily Webster in 1884 \u2014 the newspaper notice names him as the son of Mr R. Gamble of Kilmeaden, Co. Waterford, which ties him to this family \u2014 and died at Campbelltown in 1923. Found through Ancestry record hints, 21 Dec 2026.")
+    LOG.append("Thomas Gamble (1844\u20131923) traced to New South Wales: marriage to Matilda Emily Webster (1884), three sons, death and burial at Campbelltown (21 Dec 2026).")
 
 def lizzie_birth_21dec2026(d):
     """21 Dec 2026: Lizzie (Eliza) Kennington's civil birth register read: 11 April 1871 at Corlahan. Runs once."""
