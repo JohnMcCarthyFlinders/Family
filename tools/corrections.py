@@ -1064,6 +1064,7 @@ def apply(d):
     margaret_daniel_split_21dec2026(d)
     lizzie_birth_21dec2026(d)
     ballyglassoon_kenningtons_21dec2026(d)
+    kennington_carr_deaths_21dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2560,6 +2561,34 @@ def ballyglassoon_kenningtons_21dec2026(d):
     note("IGAMBLEELIZA1845", "No death found for her 1868\u20131925 under Kennington or Kenington. She was the informant at her son Ralph's birth in 1870. Her father Francis Gamble of Cullenagh is probably connected to the Gambles of Cullenagh already in the tree (Richard Gamble, 1812\u20131907), but this has not been checked.")
     note("IKENRALPH1870_BG", "Placed 21 Dec 2026: son of Richard Kennington, blacksmith, and Eliza Gamble. He found his father drowned in Clover Pond, Bessborough Park, in September 1910. In 1915 he married Maria Power; all six children in the 1926 census have been matched to civil birth entries.")
     LOG.append("Ballyglassoon Kenningtons placed (21 Dec 2026): Moses (d. 1894) proven father of the bachelor Ralph; Richard Kennington and Eliza Gamble (m. 1867) proven parents of Ralph the blacksmith (b. 1870), whose 1915 marriage to Maria Power and six children were added.")
+
+
+def kennington_carr_deaths_21dec2026(d):
+    """21 Dec 2026: three death registers read (Kate Kennington 1902, Ralph Kennington 1947, Henry Carr 1894),
+    plus notes on WikiTree's Carr lead and Fr Roger Kickham. Runs once."""
+    P = d["people"]
+    if "IKENCATHERINE1849" not in P or any(x["type"] == "DEAT" for x in P["IKENCATHERINE1849"]["events"]):
+        return
+    BG = "Ballyglassoon, Fiddown, Kilkenny, Ireland"
+    P["IKENCATHERINE1849"]["events"].append({"type": "DEAT", "label": "Death", "date": "25 Mar 1902", "sort": [1902, 3, 25], "place": BG,
+        "note": "Civil death register (image read 21 Dec 2026), Piltown district, Carrick-on-Suir union, 1902, entry 364: Kate Kennington died 25 March 1902 at Ballyglassoon; female, spinster, 54, daughter of a farmer; chronic disease of liver, 4 years, certified; informant Margaret McGrath, present at death, Ballyglassoon; registered 4 April 1902 (irishgenealogy.ie cide-4561709)."})
+    note("IKENCATHERINE1849", "Her death is the 'Kate Kennington' of Ballyglassoon, spinster, 54, a farmer's daughter, who died 25 March 1902: the same age and place as Catherine, sister of the bachelor Ralph, in the 1901 census. Identification probable.")
+    r = P.get("IKENRALPH1870_BG")
+    if r:
+        r["events"] = [x for x in r["events"] if x["type"] != "DEAT"]
+        r["events"].append({"type": "DEAT", "label": "Death", "date": "26 Nov 1947", "sort": [1947, 11, 26], "place": BG,
+            "note": "Civil death register (image read 21 Dec 2026), Piltown district, Thomastown superintendent registrar's district, 1947, entry 69: Ralph Kennington died 26 November 1947 at Ballyglassoon; male, married, 78, blacksmith; senile decay, cardiac failure, certified; informant Phyllis Kennington, daughter of deceased, present at death, Ballyglassoon; registered 29 November 1947 (irishgenealogy.ie cide-2596801)."})
+    h = P.get("ICARRHENRY1828")
+    if h:
+        h["events"] = [x for x in h["events"] if x["type"] != "DEAT"]
+        h["events"].append({"type": "DEAT", "label": "Death", "date": "30 Sep 1894", "sort": [1894, 9, 30], "place": "Lisbigney, Ballinakill, Laois, Ireland",
+            "note": "Civil death register (image read 21 Dec 2026), Abbeyleix district, 1894, entry 257: Henry Carr died 30 September 1894 at Lisbigney; male, married, 66, farmer; heart disease, 3 months, uncertified, no medical attendant; informant Mary Carr, widow, present at death, Lisbigney; registered 26 November 1894."})
+        note("ICARRHENRY1828", "Origin lead (21 Dec 2026): WikiTree (Carr-17143, Carr-17144, Warren-22051, profile manager D Sparrow) gives Henry's birthplace as Scotland and Mary Warren's as England, and lists possible Scottish births of a Henry Carr in 1824 and 1827 on FamilySearch. No source is given for either birthplace, and his death entry does not name one (Irish death registers never do). Not adopted; to check: the FamilySearch candidates, a Scottish Presbyterian or Church of Scotland link at Abbeyleix, and Rebecca Carr, a witness at his 1855 marriage. WikiTree also suggests further children: James (1872, Dublin \u2013 1905, Abbeyleix), Evelyn Alice (married 1884) and Annie Maria.")
+    if "ICARRJOHNT1865" in P:
+        note("ICARRJOHNT1865", "WikiTree (Carr-17144) says he married Catherine Susannah Johnstone at Belfast about 1889, was in Tasmania before 1903, and died in 1935, and that his sons Frederic Ambrose and Warren Henry Carr both became clergy, one in New South Wales and the other in NSW and then Tasmania. Unsourced there apart from his birth; not yet checked.")
+    if "I262557482027" in P:
+        note("I262557482027", "A separate man, or a possible correction: Mark Humphrys' Kickham pages describe a Fr Roger Kickham, born about 1807, who matriculated at Maynooth on 25 August 1827, was ordained on 24 May 1834, taught at Castleknock College from its opening in 1835 and was one of the founding Irish Vincentians (C.M.). He was in Cork city in 1855\u201356, when he and other clergy leased the Mansion House on Henry Street that became the Mercy Hospital. His parents are not given. This tree's Roger, son of Charles of Mullinahone, is given as born 1795 and dead in 1842, neither date sourced; if those dates are wrong he could be the priest. https://humphrysfamilytree.com/Kickham/fr.roger.html")
+    LOG.append("Death registers read 21 Dec 2026: Kate (Catherine) Kennington 1902, Ralph Kennington the blacksmith 1947 (informant his daughter Phyllis), Henry Carr 1894. WikiTree's Scottish origin for Henry Carr noted as an unsourced lead; Fr Roger Kickham (Vincentian, b. c.1807) noted.")
 
 def lizzie_birth_21dec2026(d):
     """21 Dec 2026: Lizzie (Eliza) Kennington's civil birth register read: 11 April 1871 at Corlahan. Runs once."""

@@ -3331,5 +3331,64 @@
   "h": 306,
   "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4003396",
   "via": "irishgenealogy.ie civil death register (image read 21 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-kate-1902-death",
+  "file": "media/evidence/kennington-kate-1902-death.jpg",
+  "thumb": "media/evidence/thumb/kennington-kate-1902-death.jpg",
+  "title": "Kate Kennington: civil death register, Ballyglassoon, 25 March 1902",
+  "cat": "record",
+  "date": "25 Mar 1902",
+  "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+  "desc": "Civil death register (image read 21 Dec 2026), Piltown district, Carrick-on-Suir union, 1902, entry 364: Kate Kennington died 25 March 1902 at Ballyglassoon; female, spinster, 54, daughter of a farmer; chronic disease of liver, 4 years, certified; informant Margaret McGrath, present at death, Ballyglassoon; registered 4 April 1902 (irishgenealogy.ie cide-4561709).",
+  "year": 1902,
+  "people": [
+   "IKENCATHERINE1849"
+  ],
+  "prim": [],
+  "w": 1445,
+  "h": 274,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4561709",
+  "via": "irishgenealogy.ie civil death register (image read 21 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-ralph-1947-death",
+  "file": "media/evidence/kennington-ralph-1947-death.jpg",
+  "thumb": "media/evidence/thumb/kennington-ralph-1947-death.jpg",
+  "title": "Ralph Kennington: civil death register, Ballyglassoon, 26 November 1947",
+  "cat": "record",
+  "date": "26 Nov 1947",
+  "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+  "desc": "Civil death register (image read 21 Dec 2026), Piltown district, Thomastown superintendent registrar's district, 1947, entry 69: Ralph Kennington died 26 November 1947 at Ballyglassoon; male, married, 78, blacksmith; senile decay, cardiac failure, certified; informant Phyllis Kennington, daughter of deceased, present at death, Ballyglassoon; registered 29 November 1947 (irishgenealogy.ie cide-2596801).",
+  "year": 1947,
+  "people": [
+   "IKENRALPH1870_BG",
+   "IKENPHYLLIS1926"
+  ],
+  "prim": [],
+  "w": 1542,
+  "h": 274,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-2596801",
+  "via": "irishgenealogy.ie civil death register (image read 21 Dec 2026)"
+ },
+ {
+  "id": "ev-carr-henry-1894-death",
+  "file": "media/evidence/carr-henry-1894-death.jpg",
+  "thumb": "media/evidence/thumb/carr-henry-1894-death.jpg",
+  "title": "Henry Carr: civil death register, Lisbigney, 30 September 1894",
+  "cat": "record",
+  "date": "30 Sep 1894",
+  "place": "Lisbigney, Ballinakill, Laois, Ireland",
+  "desc": "Civil death register (image read 21 Dec 2026), Abbeyleix district, 1894, entry 257: Henry Carr died 30 September 1894 at Lisbigney; male, married, 66, farmer; heart disease, 3 months, uncertified, no medical attendant; informant Mary Carr, widow, present at death, Lisbigney; registered 26 November 1894.",
+  "year": 1894,
+  "people": [
+   "ICARRHENRY1828",
+   "ICARRMARYW"
+  ],
+  "prim": [],
+  "w": 1517,
+  "h": 274,
+  "url": "https://civilrecords.irishgenealogy.ie/churchrecords/images/deaths_returns/deaths_1894/05949/4690401.pdf",
+  "via": "irishgenealogy.ie civil death register (image read 21 Dec 2026)"
  }
 ]

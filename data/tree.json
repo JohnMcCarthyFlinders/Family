@@ -15541,13 +15541,14 @@
     {
      "type": "DEAT",
      "label": "Death",
-     "date": "1894",
+     "date": "30 Sep 1894",
      "sort": [
       1894,
-      10,
-      0
+      9,
+      30
      ],
-     "place": "Abbeyleix district, Laois, Ireland"
+     "place": "Lisbigney, Ballinakill, Laois, Ireland",
+     "note": "Civil death register (image read 21 Dec 2026), Abbeyleix district, 1894, entry 257: Henry Carr died 30 September 1894 at Lisbigney; male, married, 66, farmer; heart disease, 3 months, uncertified, no medical attendant; informant Mary Carr, widow, present at death, Lisbigney; registered 26 November 1894."
     }
    ],
    "media": [],
@@ -20697,13 +20698,14 @@
     {
      "type": "DEAT",
      "label": "Death",
-     "date": "1947",
+     "date": "26 Nov 1947",
      "sort": [
       1947,
-      0,
-      0
+      11,
+      26
      ],
-     "note": "Year from the Kennington family chronology; register not yet read"
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Civil death register (image read 21 Dec 2026), Piltown district, Thomastown superintendent registrar's district, 1947, entry 69: Ralph Kennington died 26 November 1947 at Ballyglassoon; male, married, 78, blacksmith; senile decay, cardiac failure, certified; informant Phyllis Kennington, daughter of deceased, present at death, Ballyglassoon; registered 29 November 1947 (irishgenealogy.ie cide-2596801)."
     }
    ]
   },
@@ -21979,6 +21981,18 @@
      ],
      "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
      "note": "1901 census: sister of the head, Ralph Kennington, unmarried"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "25 Mar 1902",
+     "sort": [
+      1902,
+      3,
+      25
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Civil death register (image read 21 Dec 2026), Piltown district, Carrick-on-Suir union, 1902, entry 364: Kate Kennington died 25 March 1902 at Ballyglassoon; female, spinster, 54, daughter of a farmer; chronic disease of liver, 4 years, certified; informant Margaret McGrath, present at death, Ballyglassoon; registered 4 April 1902 (irishgenealogy.ie cide-4561709)."
     }
    ],
    "media": [],
@@ -25238,7 +25252,8 @@
    "Laurence's mother is Ellen (Ellenor) Neill, not Joan Cleary: so says the Mullinahone Catholic baptism register (Laurence, 8 May 1816: 'Thos Kickham and Ellenor Neill'). The second set of parents was removed."
   ],
   "ICARRHENRY1828": [
-   "Father added: Henry Carr, named as the groom's father in the civil register of Henry's marriage at Abbeyleix on 6 December 1855."
+   "Father added: Henry Carr, named as the groom's father in the civil register of Henry's marriage at Abbeyleix on 6 December 1855.",
+   "Origin lead (21 Dec 2026): WikiTree (Carr-17143, Carr-17144, Warren-22051, profile manager D Sparrow) gives Henry's birthplace as Scotland and Mary Warren's as England, and lists possible Scottish births of a Henry Carr in 1824 and 1827 on FamilySearch. No source is given for either birthplace, and his death entry does not name one (Irish death registers never do). Not adopted; to check: the FamilySearch candidates, a Scottish Presbyterian or Church of Scotland link at Abbeyleix, and Rebecca Carr, a witness at his 1855 marriage. WikiTree also suggests further children: James (1872, Dublin – 1905, Abbeyleix), Evelyn Alice (married 1884) and Annie Maria."
   ],
   "ICARRMARYW": [
    "Father added: William Warren, named as the bride's father in the civil register of Mary's marriage at Abbeyleix on 6 December 1855."
@@ -25697,7 +25712,8 @@
    "His birth entry has been read: Piltown (Whitechurch) register 1867, entry 483, a son of Ralph Kennington, Corlahan, farmer, and Margaret formerly Lyndon (cibi-7704139)."
   ],
   "IKENCATHERINE1849": [
-   "Possibly the Kate Kennington who died in the Carrick-on-Suir district in 1902 aged 54 (cide-4561709); not yet read."
+   "Possibly the Kate Kennington who died in the Carrick-on-Suir district in 1902 aged 54 (cide-4561709); not yet read.",
+   "Her death is the 'Kate Kennington' of Ballyglassoon, spinster, 54, a farmer's daughter, who died 25 March 1902: the same age and place as Catherine, sister of the bachelor Ralph, in the 1901 census. Identification probable."
   ],
   "IGAMBLEELIZA1845": [
    "Searched 21 Dec 2026: no death 1868–1945 under Kennington, Kenington or Kinnington in Carrick-on-Suir, Waterford, Thomastown, Kilkenny, Callan, Clonmel or Dungarvan, and not found in the 1901 or 1911 census. Richard was 'married' in 1901 but she was not in his house. Her father Francis is not yet placed among the Cullenagh Gambles; a son of George Gamble (d. 1813), and so a brother of Richard Gamble (1812–1907), would fit, but this is unproven.",
@@ -25709,6 +25725,12 @@
   "IKENRICHARD1843": [
    "Son of John Kennington, blacksmith of The Avenue (d. 1865): the Fiddown gravestone to John was put up by his son Richard, and the family chronology names Richard, blacksmith and farmer at The Avenue, as the husband of Eliza Gamble. John was dead by 1867, which is why the marriage entry leaves the father's first name blank. He worked beside his cousin Ralph, the bachelor farmer, at Ballyglassoon.",
    "Children found in the Piltown birth registers (images read 21 Dec 2026), all born at the Avenue to Richard Kennington and Eliza formerly Gamble: an unnamed son 9 July 1868 (entry 180, indexed as Richard), Ralph 15 July 1870, Robert 5 December 1871, Mary Anne 2 November 1873 (father first written 'Kennedy', corrected), Elizabeth 13 March 1876 and Susan 9 March 1880 (informant Eliza, mother)."
+  ],
+  "ICARRJOHNT1865": [
+   "WikiTree (Carr-17144) says he married Catherine Susannah Johnstone at Belfast about 1889, was in Tasmania before 1903, and died in 1935, and that his sons Frederic Ambrose and Warren Henry Carr both became clergy, one in New South Wales and the other in NSW and then Tasmania. Unsourced there apart from his birth; not yet checked."
+  ],
+  "I262557482027": [
+   "A separate man, or a possible correction: Mark Humphrys' Kickham pages describe a Fr Roger Kickham, born about 1807, who matriculated at Maynooth on 25 August 1827, was ordained on 24 May 1834, taught at Castleknock College from its opening in 1835 and was one of the founding Irish Vincentians (C.M.). He was in Cork city in 1855–56, when he and other clergy leased the Mansion House on Henry Street that became the Mercy Hospital. His parents are not given. This tree's Roger, son of Charles of Mullinahone, is given as born 1795 and dead in 1842, neither date sourced; if those dates are wrong he could be the priest. https://humphrysfamilytree.com/Kickham/fr.roger.html"
   ]
  },
  "corrections": [
@@ -25810,7 +25832,8 @@
   "Four more register images read (21 Dec 2026): Richard Daniel junior born 22 July 1875 at Dowling; his parents Richard Daniel and Margaret LEADER married 8 January 1872 at Fiddown; Richard senior proven a son of PATRICK Daniel of Dowling (d. 19 Dec 1894, aged 84), who is added; and Michael Daniel of Raheenarran proven a son of HENRY Daniel from his 1860 marriage to Sarah Richardson.",
   "Margaret Daniel split (21 Dec 2026): Margaret (b. about 1882), daughter of Richard Daniel and Margaret Leader, and her niece Margaret B. (b. about 1907), daughter of Richard Daniel junior and Lizzie Kennington, had been merged into one person with two sets of parents.",
   "Lizzie Kennington's birth read from the register (21 Dec 2026): 11 April 1871 at Corlahan, daughter of Ralph Kennington and Margaret Lyndon; informant her grandmother Ellen Lyndon of Gurtrush.",
-  "Ballyglassoon Kenningtons placed (21 Dec 2026): Moses (d. 1894) proven father of the bachelor Ralph; Richard Kennington and Eliza Gamble (m. 1867) proven parents of Ralph the blacksmith (b. 1870), whose 1915 marriage to Maria Power and six children were added."
+  "Ballyglassoon Kenningtons placed (21 Dec 2026): Moses (d. 1894) proven father of the bachelor Ralph; Richard Kennington and Eliza Gamble (m. 1867) proven parents of Ralph the blacksmith (b. 1870), whose 1915 marriage to Maria Power and six children were added.",
+  "Death registers read 21 Dec 2026: Kate (Catherine) Kennington 1902, Ralph Kennington the blacksmith 1947 (informant his daughter Phyllis), Henry Carr 1894. WikiTree's Scottish origin for Henry Carr noted as an unsourced lead; Fr Roger Kickham (Vincentian, b. c.1807) noted."
  ],
  "merged": {
   "I262552335896": "I262552335905",

@@ -95,3 +95,5 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 - **Census gaps:** see `census_gaps.md` (43 households, 171 person-census gaps, 20 Dec 2026). Work through by surname + county CSV exports.
 
 - Lead (21 Dec 2026): Richard Kenington, smith, of the Avenue, Piltown, married to Eliza GAMBLE; daughter Elizabeth born 13 March 1876 (irishgenealogy.ie cibi-9192612, image births_1876/03053/2119249.pdf, entry 279). Not in the tree. The Avenue and the Gamble marriage both point to Moses Kennington and Jane Gamble's circle: find his parents and the marriage.
+
+- Henry Carr (c.1828–1894, Lisbigney): WikiTree Carr-17143 claims a Scottish birth (unsourced). Check FamilySearch candidates 1:1:CMWZ-1X2M (1827), 1:1:XY9B-1P8 and 1:1:XT1B-WH1 (1824) when signed in, and Rebecca Carr (witness, 1855 marriage).
