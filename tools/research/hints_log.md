@@ -50,3 +50,10 @@ Exception: the first three (Percy's birth and marriage index, Robert Gerald's ma
 - Siblings of direct ancestors (record hints only).
 - The 'left' items above.
 - The English Kennington generations, if wanted.
+
+## Paused, 21 Dec 2026, 21:15
+Ancestry's hints pages started freezing the browser tab: the page stops responding as it loads, even after a fresh tab and on people with few hints. Other Ancestry pages (facts) still loaded, slowly.
+Next on resuming:
+- Josias Kennington (262558356155): open the Court of Chancery hint.
+- Thomas Gamble (b. 1844, Ancestry 262822247363): his own hints, and the Australian newspaper marriage notice naming "Mr R Gamble, Kilmeaden".
+- Then siblings of direct ancestors.
