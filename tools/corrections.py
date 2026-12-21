@@ -1071,6 +1071,8 @@ def apply(d):
     thomas_gamble_nsw_21dec2026(d)
     hints_siblings_22dec2026(d)
     hints_siblings2_22dec2026(d)
+    hints_siblings3_22dec2026(d)
+    newman_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2786,6 +2788,39 @@ def hints_siblings2_22dec2026(d):
         p["events"].append(e)
     NOTES.setdefault("_done", []).append("hints_sib2")
     LOG.append("Ancestry record hints for siblings of John's direct ancestors (hints_sib2): details and notes added.")
+
+
+HINTS_HINTS_SIB3 = [['I262553185315', 'NOTE', None, None, 'Married John Newman on 4 March 1854 at Fiddown; the entry names her father as Moses Kennington (Ancestry, Ireland Select Marriages). John Newman added as her husband, 22 Dec 2026.'], ['I262553311262', 'MARR', '22 Oct 1865', 'Kilworth, Cork, Ireland', 'Married Timothy Barry (Ancestry, Ireland Select Marriages: Hannah Byrne, father Eugene Byrne, 22 Oct 1865, Kilworth). Baptisms of children Edmund and Eugene Barry name Timothy Barry and Hannah/Johanna Byrne; a son Richard B. Barry died in Missouri (death certificate names his parents). In 1911 she was Hannah Barry, about 70, at Ballylegan, Glanworth West, Co. Cork.'], ['I262553312187', 'MARR', 'Mar 1878', 'Limerick, Ireland', 'Civil marriage index, March quarter 1878, Limerick district; a baptism of their daughter Maria Teresa names his wife as Mary Anne Riordan. Baptised 20 Dec 1846 (Catholic register).'], ['I262553312188', 'NOTE', None, None, 'Became a doctor in London (Ancestry hints, 22 Dec 2026): in the UK Medical Registers at 108 Milkwood Road, Brixton, in 1877; married in the July quarter of 1876 (St George district); listed in directories from 1878 and on the Surrey electoral register in 1906; there are records of a divorce case (England and Wales Civil Divorce Records, 1858–1918) and a probate entry. Died 7 May 1926 at Beddington, Surrey. The divorce file and the marriage entry have not yet been read.']]
+
+def hints_siblings3_22dec2026(d):
+    """Details from Ancestry record hints (hints_sib3). Runs once."""
+    P = d["people"]
+    if any(e.get("src") == "hints_sib3" for p in P.values() for e in p["events"]) or any("hints_sib3" in n for n in NOTES.get("_done", [])):
+        return
+    LAB = {"BURI": "Burial", "RESI": "Residence", "MARR": "Marriage", "DEAT": "Death", "IMMI": "Immigration", "BIRT": "Birth"}
+    for pid, typ, date, place, txt in HINTS_HINTS_SIB3:
+        p = P.get(pid)
+        if not p:
+            continue
+        if typ == "NOTE":
+            note(pid, txt)
+            continue
+        y = int(date[-4:]) if date and date[-4:].isdigit() else 0
+        e = {"type": typ, "label": LAB[typ], "date": date, "sort": [y, 0, 0], "note": txt, "src": "hints_sib3"}
+        if place: e["place"] = place
+        p["events"].append(e)
+    NOTES.setdefault("_done", []).append("hints_sib3")
+    LOG.append("Ancestry record hints for siblings of John's direct ancestors (hints_sib3): details and notes added.")
+
+
+def newman_22dec2026(d):
+    """Mary Kennington (b. 1833) married John Newman, 1854. Runs once."""
+    P, F = d["people"], d["families"]
+    if "INEWMANJOHN" in P or "I262553185315" not in P:
+        return
+    P["INEWMANJOHN"] = {"id": "INEWMANJOHN", "given": "John", "surname": "Newman", "sex": "M", "famc": [], "fams": ["FNEWMAN1854"], "events": [], "media": [], "aka": [], "cites": []}
+    F["FNEWMAN1854"] = {"id": "FNEWMAN1854", "husb": "INEWMANJOHN", "wife": "I262553185315", "chil": [], "events": [{"type": "MARR", "label": "Marriage", "date": "4 Mar 1854", "sort": [1854, 3, 4], "place": "Fiddown, Kilkenny, Ireland", "note": "Ireland, Select Marriages (Ancestry): Mary Kennington, father Moses Kennington, and John Newman."}]}
+    P["I262553185315"]["fams"].append("FNEWMAN1854")
 
 def lizzie_birth_21dec2026(d):
     """21 Dec 2026: Lizzie (Eliza) Kennington's civil birth register read: 11 April 1871 at Corlahan. Runs once."""

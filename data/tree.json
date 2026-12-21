@@ -5300,6 +5300,7 @@
     "F41"
    ],
    "fams": [
+    "FNEWMAN1854",
     "FNEWMAN1854"
    ],
    "events": [
@@ -5788,7 +5789,21 @@
    "fams": [
     "FBARRYBYRNE"
    ],
-   "events": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "22 Oct 1865",
+     "sort": [
+      1865,
+      0,
+      0
+     ],
+     "note": "Married Timothy Barry (Ancestry, Ireland Select Marriages: Hannah Byrne, father Eugene Byrne, 22 Oct 1865, Kilworth). Baptisms of children Edmund and Eugene Barry name Timothy Barry and Hannah/Johanna Byrne; a son Richard B. Barry died in Missouri (death certificate names his parents). In 1911 she was Hannah Barry, about 70, at Ballylegan, Glanworth West, Co. Cork.",
+     "src": "hints_sib3",
+     "place": "Kilworth, Cork, Ireland"
+    }
+   ],
    "media": [],
    "cites": [
     {
@@ -6546,6 +6561,19 @@
      ],
      "place": "Mortlestown, Ardpatrick, Limerick, Ireland",
      "note": "Census 1901 (Mortlestown house 3): William Fitzgerald, 50, farmer, head; Maryanne, 45, wife; Mary Teresa 21, Eileen 20 and Maggie May 15, daughters; Willie, 15, nephew, born Co. Clare; two farm servants"
+    },
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "Mar 1878",
+     "sort": [
+      1878,
+      0,
+      0
+     ],
+     "note": "Civil marriage index, March quarter 1878, Limerick district; a baptism of their daughter Maria Teresa names his wife as Mary Anne Riordan. Baptised 20 Dec 1846 (Catholic register).",
+     "src": "hints_sib3",
+     "place": "Limerick, Ireland"
     }
    ],
    "media": [],
@@ -22773,6 +22801,20 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "INEWMANJOHN": {
+   "id": "INEWMANJOHN",
+   "given": "John",
+   "surname": "Newman",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FNEWMAN1854"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -24621,7 +24663,7 @@
   },
   "FNEWMAN1854": {
    "id": "FNEWMAN1854",
-   "husb": "INEWMANJOHN1854",
+   "husb": "INEWMANJOHN",
    "wife": "I262553185315",
    "chil": [],
    "events": [
@@ -24634,7 +24676,8 @@
       3,
       4
      ],
-     "place": "Fiddown Church, Fiddown, Kilkenny, Ireland"
+     "place": "Fiddown, Kilkenny, Ireland",
+     "note": "Ireland, Select Marriages (Ancestry): Mary Kennington, father Moses Kennington, and John Newman."
     }
    ]
   },
@@ -25875,7 +25918,8 @@
    "Checked 21 Dec 2026 whether the 1871 Eliza could have died and her name been reused for a later child: there is no Kennington (or Kenington) death of an Eliza or Elizabeth anywhere in Ireland 1871-1882, and no second Eliza born to Ralph and Margaret. The only other Elizabeth of the district, born 13 March 1876 at the Avenue, was the daughter of Richard Kenington, smith, and Eliza Gamble. Lizzie's own birth is therefore the 1871 one. A Church of Ireland baptism (Fiddown or Piltown) would confirm it beyond doubt."
   ],
   "I262553185315": [
-   "Married John Newman, farmer of Rogerstown, son of Daniel Newman, veterinary surgeon, at Fiddown Church on 4 March 1854; she was of The Avenue, daughter of Moses Kennington, shoemaker. Witnesses Dan Newman and Moses Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
+   "Married John Newman, farmer of Rogerstown, son of Daniel Newman, veterinary surgeon, at Fiddown Church on 4 March 1854; she was of The Avenue, daughter of Moses Kennington, shoemaker. Witnesses Dan Newman and Moses Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
+   "Married John Newman on 4 March 1854 at Fiddown; the entry names her father as Moses Kennington (Ancestry, Ireland Select Marriages). John Newman added as her husband, 22 Dec 2026."
   ],
   "IKENMARGARETNEWMAN": [
    "PROBABLE daughter of James and Maggie Kennington: 'Margaret Kennington, Ballyglassoon, Piltown, daughter of James Kennington' married Robert Edward Newman, sexton of Abbey Church Lodge, Waterford, son of Edward Newman, sexton, at Piltown on 28 April 1954; witnesses Abby Holmes and Jennie Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers). James 'the Ripper' was the James Kennington of Ballyglassoon then. To confirm: her birth registration (Carrick-on-Suir district, after 1912) or family knowledge."
@@ -26223,6 +26267,9 @@
   ],
   "I262552337659": [
    "US records via Ancestry hints (22 Dec 2026): Thomas Patrick McCarthy, born 10 August 1905 in Limerick (Social Security Death Index and his 1940 WWII draft card), arrived in the US in 1926 (1930 census, Manhattan); in Kings County, New York, in 1950; married Christine M. Rogers (Social Security claims index, which names a son Anthony); died June 1968, living at Hempstead/Levittown, Nassau County, Long Island (death record gives 13 June 1968)."
+  ],
+  "I262553312188": [
+   "Became a doctor in London (Ancestry hints, 22 Dec 2026): in the UK Medical Registers at 108 Milkwood Road, Brixton, in 1877; married in the July quarter of 1876 (St George district); listed in directories from 1878 and on the Surrey electoral register in 1906; there are records of a divorce case (England and Wales Civil Divorce Records, 1858–1918) and a probate entry. Died 7 May 1926 at Beddington, Surrey. The divorce file and the marriage entry have not yet been read."
   ]
  },
  "corrections": [
@@ -26331,7 +26378,8 @@
   "Josias Kennington found as a defendant in a 1697/8 Chancery bill (Thomas Phillips v. the Countess Dowager of Anglesey and others), 21 Dec 2026.",
   "Thomas Gamble (1844–1923) traced to New South Wales: marriage to Matilda Emily Webster (1884), three sons, death and burial at Campbelltown (21 Dec 2026).",
   "Ancestry record hints for siblings of John's direct ancestors (22 Dec 2026): new burials, residences, a marriage and notes added.",
-  "Ancestry record hints for siblings of John's direct ancestors (hints_sib2): details and notes added."
+  "Ancestry record hints for siblings of John's direct ancestors (hints_sib2): details and notes added.",
+  "Ancestry record hints for siblings of John's direct ancestors (hints_sib3): details and notes added."
  ],
  "merged": {
   "I262552335896": "I262552335905",
