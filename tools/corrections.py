@@ -1067,6 +1067,7 @@ def apply(d):
     kennington_carr_deaths_21dec2026(d)
     carr_aghaboe_21dec2026(d)
     hints_review_21dec2026(d)
+    josias_chancery_21dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2644,6 +2645,14 @@ def hints_review_21dec2026(d):
     note("I262552053082", "Ancestry hints for a Reginald McCarthy at Burslem (1911 England census) and a Gerald McCarthy at Garrane More, Grean (1901 census, parents Patrick and Hanaria) were checked and ignored: neither fits his Kilfinane birth or his parents.")
     note("I262557081310", "The 1911 census hint for 'Ralph Kennington, 72, Ballyglassoon' belongs to his cousin the bachelor Ralph (c.1840\u20131917); this Ralph died in 1905. Ignored on Ancestry.")
     LOG.append("Ancestry record hints reviewed for John's direct ancestors (generations 2\u20134), 21 Dec 2026: matching records accepted as citations only; wrong-person hints ignored; new details added for Catherine Kickham (cremation, Mount Merrion).")
+
+
+def josias_chancery_21dec2026(d):
+    """21 Dec 2026: Irish Chancery bill book entry naming Josias Kennington (1697/8). Runs once."""
+    if "I262558356155" not in d["people"] or any("Chancery" in n for n in NOTES.get("I262558356155", [])):
+        return
+    note("I262558356155", "Probably this Josias: a 'Josias Kennington' is one of about 60 defendants in a bill in the Irish Court of Chancery entered 18 February 1697 (1697/8). The plaintiff was Thomas Phillips, Esq.; the first defendants named are Elizabeth, Countess Dowager of Anglesey, William, Lord Viscount Charlemont, and Robert Pooley, Esq., followed by a long list of what look like tenants or occupiers. Answers were filed by several defendants in 1699\u20131700. The bill book does not say which lands were in dispute; the bill itself (National Archives of Ireland, Chancery bills) would. Source: Chancery Bill Books, NAI, via Ancestry, Ireland Court of Chancery Records 1633\u20131851, image 61 of 911 (pages 145\u2013146).")
+    LOG.append("Josias Kennington found as a defendant in a 1697/8 Chancery bill (Thomas Phillips v. the Countess Dowager of Anglesey and others), 21 Dec 2026.")
 
 def lizzie_birth_21dec2026(d):
     """21 Dec 2026: Lizzie (Eliza) Kennington's civil birth register read: 11 April 1871 at Corlahan. Runs once."""
