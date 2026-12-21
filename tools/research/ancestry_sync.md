@@ -2,7 +2,7 @@
 
 Site people not on Ancestry tree 195534832, in an order where each has an already-present relative to attach to. Tick when added; then add the facts. `[new]` = also on this list.
 
-- [ ] 1. **Robert James Cumming** `ICUMMINGROBJ1863`
+- [x] 1. **Robert James Cumming** (added 21 Dec as Sarah's spouse, birth abt 1863; residences still to add) `ICUMMINGROBJ1863`
   - Events: Birth abt 1863; Occupation 10 Aug 1897 Annstown, Tramore, Waterford, Ireland; Residence 31 Mar 1901 Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland; Residence 2 Apr 1911 Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland; Residence 18 Apr 1926 Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland
   - Links: spouse Sarah Kennington (anc 262553185319); child William John Cumming [new]; child James Joe Cumming [new]
 - [ ] 2. **Anne Hannah Power** `IPOWERANNEHANNAH`
@@ -281,3 +281,8 @@ Site people not on Ancestry tree 195534832, in an order where each has an alread
 - [ ] 93. **Marjorie Christina Gamble** `IGAMBLEMARJORIE1918`
   - Events: Birth abt 1918 Cullenagh, Kilmeaden, Waterford, Ireland; Residence 18 Apr 1926 Cullenagh, Kilmeaden, Waterford, Ireland
   - Links: 
+
+## Other differences found
+- Five site ids are not on Ancestry under the same id; they are duplicates merged there: Maurice Fitzgerald 1840 (`I262552326856`, Ancestry 2515920), Patrick McCarthy 1907 (`I262553183440`, Ancestry 262552337660), Laurence Kickham 1770 (`I262557481717`, Ancestry 262557482014), Grace and Eliza Fitzgerald (`I262562601902`, `I262562602028`). Nothing to add.
+- Ancestry still holds people the site dropped (the rejected Kirkham/Poulton line, Charles and James Kirkham Kickham, Judith McDaniel and others). Deleting them there is John's call.
+- Facts and record images added to people already on Ancestry since 15 Dec (the last Ancestry edit) are a second pass, after the people.
