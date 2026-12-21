@@ -2733,15 +2733,15 @@ HINTS_SIBLINGS_22DEC = [
  [
   "I262552337659",
   "NOTE",
-  null,
-  null,
+  None,
+  None,
   "US records via Ancestry hints (22 Dec 2026): Thomas Patrick McCarthy, born 10 August 1905 in Limerick (Social Security Death Index and his 1940 WWII draft card), arrived in the US in 1926 (1930 census, Manhattan); in Kings County, New York, in 1950; married Christine M. Rogers (Social Security claims index, which names a son Anthony); died June 1968, living at Hempstead/Levittown, Nassau County, Long Island (death record gives 13 June 1968)."
  ],
  [
   "I262552335783",
   "NOTE",
-  null,
-  null,
+  None,
+  None,
   "Lead from Ancestry hints (22 Dec 2026, not yet checked): an Irish birth index entry for a Thomas P. K. Barry whose mother's surname was MacCarthy, and a marriage of a Catherine Barry in the Kilmallock district in December quarter 1926, suggest Kathleen may have married a Barry. Needs the register entries."
  ]
 ]
@@ -2749,7 +2749,7 @@ HINTS_SIBLINGS_22DEC = [
 def hints_siblings_22dec2026(d):
     """22 Dec 2026: details from Ancestry record hints for siblings of John's direct ancestors. Runs once."""
     P = d["people"]
-    if any("hints_sib_22dec" in json.dumps(P.get(a[0], {})) for a in HINTS_SIBLINGS_22DEC[:1]):
+    if any(e.get("src") == "hints_sib_22dec" for e in P.get("I262552053397", {}).get("events", [])):
         return
     LAB = {"BURI": "Burial", "RESI": "Residence", "MARR": "Marriage"}
     for pid, typ, date, place, txt in HINTS_SIBLINGS_22DEC:

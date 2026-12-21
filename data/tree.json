@@ -808,6 +808,19 @@
       19
      ],
      "place": "France"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "Jan 1918",
+     "sort": [
+      1918,
+      0,
+      0
+     ],
+     "place": "Rouen, Seine-Maritime, France",
+     "note": "Find a Grave (Ancestry index): Pvt Albert Edward Carr, buried at Rouen. WWI pension ledger names his mother as Sarah Carr; Soldiers Died in the Great War: born and resident Kilmoganny, died 19 Jan 1918, France and Flanders. Find a Grave gives his birth as 17 March 1896 (the tree has 17 May).",
+     "src": "hints_sib_22dec"
     }
    ],
    "media": [],
@@ -2073,6 +2086,19 @@
      ],
      "place": "Templeshannon, Enniscorthy, Wexford, Ireland",
      "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Patrick J. Kickham, 48, head, married 15 years; Bridgid, 43, wife, born Co. Cork; Ellen Nora 12, Lawrence 10 and Mary 9. Roman Catholic. Their eldest, Catherine, was not in the house on census night"
+    },
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "Jun 1936",
+     "sort": [
+      1936,
+      0,
+      0
+     ],
+     "place": "Dublin South, Ireland",
+     "note": "Civil marriage index: John Laurence Kickham, June quarter 1936, Dublin South district. Spouse not named in the index.",
+     "src": "hints_sib_22dec"
     }
    ],
    "media": [],
@@ -2115,6 +2141,19 @@
      ],
      "place": "Templeshannon, Enniscorthy, Wexford, Ireland",
      "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: PROBABLE: the 'Mary Kickham, 9' in her father's house at Templeshannon, Enniscorthy"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      0,
+      0
+     ],
+     "place": "St Mary's Terrace (Marlborough Terrace), Wicklow, Ireland",
+     "note": "1926 census (Ancestry index): Rosemarie Kickham, about 13, born Cork, at St Mary's Terrace, Wicklow, away from the family home in Enniscorthy (probably at school).",
+     "src": "hints_sib_22dec"
     }
    ],
    "media": [],
@@ -2243,6 +2282,19 @@
       25
      ],
      "place": "Barnadown, Hugginstown, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      0,
+      0
+     ],
+     "place": "Barnadown, Kilkenny, Ireland",
+     "note": "1926 census (Ancestry index): James Carr, about 31, at Barnadown, with his wife Teresa and a son William.",
+     "src": "hints_sib_22dec"
     }
    ],
    "media": [],
@@ -2650,6 +2702,19 @@
      ],
      "place": "Glasnevin Cemetery, Dublin, Ireland",
      "note": "From the Church of the Most Precious Blood, Cabra West"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      0,
+      0
+     ],
+     "place": "Curragh Camp, Kildare, Ireland",
+     "note": "1926 census (Ancestry index): John Maurice McCarthy, about 29, at the Curragh Camp.",
+     "src": "hints_sib_22dec"
     }
    ],
    "media": [
@@ -25801,7 +25866,8 @@
   ],
   "I262552335783": [
    "Married David Barry, secretary and later chief executive of the Irish Tourist Association (later Bord Fáilte). Died at Finchley, London, on 6 March 1963, aged 64, and was buried at Glasnevin (Kilfinane Coshlea Historical Society, Mortlestown house no. 2).",
-   "Entered in the 1901 census as 'Kitty E', aged 3, and recorded as a son in error; the enumerator wrote 'Son' down the whole column."
+   "Entered in the 1901 census as 'Kitty E', aged 3, and recorded as a son in error; the enumerator wrote 'Son' down the whole column.",
+   "Lead from Ancestry hints (22 Dec 2026, not yet checked): an Irish birth index entry for a Thomas P. K. Barry whose mother's surname was MacCarthy, and a marriage of a Catherine Barry in the Kilmallock district in December quarter 1926, suggest Kathleen may have married a Barry. Needs the register entries."
   ],
   "I262553312187": [
    "His family at Mortlestown house no. 3 in 1911 (Kilfinane Coshlea Historical Society, 1911 Census Project): wife Mary Anne (Reardon), sons and daughters Maurice (Dr Maurice Fitzgerald, 1881-1940), Maria (Mary T. Roche), Ellen (Eily) and Margaret M., and a nephew William Fitzgerald, 26, whose parents are not known."
@@ -26060,6 +26126,9 @@
   ],
   "IGAMBLETHOMAS1844": [
    "Emigrated to Australia (probably arriving at Melbourne in 1872) and settled in New South Wales. He married Matilda Emily Webster in 1884 — the newspaper notice names him as the son of Mr R. Gamble of Kilmeaden, Co. Waterford, which ties him to this family — and died at Campbelltown in 1923. Found through Ancestry record hints, 21 Dec 2026."
+  ],
+  "I262552337659": [
+   "US records via Ancestry hints (22 Dec 2026): Thomas Patrick McCarthy, born 10 August 1905 in Limerick (Social Security Death Index and his 1940 WWII draft card), arrived in the US in 1926 (1930 census, Manhattan); in Kings County, New York, in 1950; married Christine M. Rogers (Social Security claims index, which names a son Anthony); died June 1968, living at Hempstead/Levittown, Nassau County, Long Island (death record gives 13 June 1968)."
   ]
  },
  "corrections": [
@@ -26166,7 +26235,8 @@
   "Carr family (21 Dec 2026): Evelyn Alice Carr (m. John Richard Ashe 1884) and George Andrew Carr's marriage to Henrietta Johnstone (1889) added from registers; Aghaboe Carrs and Griffith's Henry Carr of Ballyroan noted as leads on Henry Carr's origin.",
   "Ancestry record hints reviewed for John's direct ancestors (generations 2–4), 21 Dec 2026: matching records accepted as citations only; wrong-person hints ignored; new details added for Catherine Kickham (cremation, Mount Merrion).",
   "Josias Kennington found as a defendant in a 1697/8 Chancery bill (Thomas Phillips v. the Countess Dowager of Anglesey and others), 21 Dec 2026.",
-  "Thomas Gamble (1844–1923) traced to New South Wales: marriage to Matilda Emily Webster (1884), three sons, death and burial at Campbelltown (21 Dec 2026)."
+  "Thomas Gamble (1844–1923) traced to New South Wales: marriage to Matilda Emily Webster (1884), three sons, death and burial at Campbelltown (21 Dec 2026).",
+  "Ancestry record hints for siblings of John's direct ancestors (22 Dec 2026): new burials, residences, a marriage and notes added."
  ],
  "merged": {
   "I262552335896": "I262552335905",
