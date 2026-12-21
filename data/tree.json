@@ -22525,7 +22525,43 @@
     "FGAMBLETHOMAS1884"
    ],
    "fams": [],
-   "events": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "1892",
+     "sort": [
+      1892,
+      0,
+      0
+     ],
+     "note": "Find a Grave index",
+     "place": "Campbelltown, New South Wales, Australia"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "21 Nov 1960",
+     "sort": [
+      1960,
+      11,
+      21
+     ],
+     "note": "Find a Grave index"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "1960",
+     "sort": [
+      1960,
+      0,
+      0
+     ],
+     "note": "Find a Grave index",
+     "place": "North Ryde, New South Wales, Australia"
+    }
+   ],
    "media": [],
    "aka": [],
    "cites": []
@@ -22539,7 +22575,19 @@
     "FGAMBLETHOMAS1884"
    ],
    "fams": [],
-   "events": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "1885",
+     "sort": [
+      1885,
+      0,
+      0
+     ],
+     "note": "Year from the Sydney Anglican register entry on Ancestry"
+    }
+   ],
    "media": [],
    "aka": [],
    "cites": []
@@ -22553,7 +22601,19 @@
     "FGAMBLETHOMAS1884"
    ],
    "fams": [],
-   "events": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "1890",
+     "sort": [
+      1890,
+      0,
+      0
+     ],
+     "note": "NSW birth index, 1890"
+    }
+   ],
    "media": [],
    "aka": [],
    "cites": []

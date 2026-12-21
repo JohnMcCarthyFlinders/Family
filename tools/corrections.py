@@ -2679,7 +2679,16 @@ def thomas_gamble_nsw_21dec2026(d):
                         ("IGAMBLEROY", "Roy L.", "NSW birth index: Roy L. Gamble, son of Thomas and Matilda E. Gamble. A family tree on Ancestry gives his name as Roy Linwood.")]:
         P[pid] = {"id": pid, "given": g, "surname": "Gamble", "sex": "M", "famc": ["FGAMBLETHOMAS1884"], "fams": [], "events": [], "media": [], "aka": [], "cites": []}
         F["FGAMBLETHOMAS1884"]["chil"].append(pid)
-        note(pid, txt + " Dates not yet looked up.")
+        note(pid, txt)
+    for pid, evs in [("IGAMBLERICHARDM", [("BIRT", "Birth", "1885", [1885, 0, 0], None, "Year from the Sydney Anglican register entry on Ancestry")]),
+                     ("IGAMBLEROY", [("BIRT", "Birth", "1890", [1890, 0, 0], None, "NSW birth index, 1890")]),
+                     ("IGAMBLENORMAN", [("BIRT", "Birth", "1892", [1892, 0, 0], "Campbelltown, New South Wales, Australia", "Find a Grave index"),
+                                        ("DEAT", "Death", "21 Nov 1960", [1960, 11, 21], None, "Find a Grave index"),
+                                        ("BURI", "Burial", "1960", [1960, 0, 0], "North Ryde, New South Wales, Australia", "Find a Grave index")])]:
+        for t, lab, dt, so, pl, n in evs:
+            e = {"type": t, "label": lab, "date": dt, "sort": so, "note": n}
+            if pl: e["place"] = pl
+            P[pid]["events"].append(e)
     note("IGAMBLETHOMAS1844", "Emigrated to Australia (probably arriving at Melbourne in 1872) and settled in New South Wales. He married Matilda Emily Webster in 1884 \u2014 the newspaper notice names him as the son of Mr R. Gamble of Kilmeaden, Co. Waterford, which ties him to this family \u2014 and died at Campbelltown in 1923. Found through Ancestry record hints, 21 Dec 2026.")
     LOG.append("Thomas Gamble (1844\u20131923) traced to New South Wales: marriage to Matilda Emily Webster (1884), three sons, death and burial at Campbelltown (21 Dec 2026).")
 
