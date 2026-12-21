@@ -335,9 +335,37 @@ Entry 375, Piltown register: born **20 March 1873 at Avenue**, son of **Moses Ke
 ### The 1873 Richard Daniel is NOT ours
 Entry 379 on the same page: Richard, born 15 April 1873 at **Graigavine**, son of **Patrick Daniel, labourer**, and **Kate Daniel formerly Dwyer** — a Roman Catholic labouring family, not the Church of Ireland farmers of Dowling. **Candidate cibi-10721001 is eliminated.** Richard junior's birth is still unfound; the censuses leave it between about 1873 and 1878.
 
+## The Dowling Daniels, and Michael of Raheenarran (21 Dec 2026)
+A second reading session, using the same pdf.js method, answered both of the questions left over. The index search that made it possible: there is no GET pagination on irishgenealogy.ie, so sweep **one year at a time** — each year returns under the ten-result page limit.
+
+### Richard Daniel junior: born 22 July 1875 at Dowling
+Entry 192, page 587 of the Piltown register. Father **Richard Daniel of Dowling, farmer**; mother **Margaret Daniel formerly LEADER**; informant Ellen Morchan (reading uncertain), her mark, present at birth, Rogerstown; registered 10 August.
+- He was entered as 38 in 1911 when he was 35.
+- Both other Carrick-on-Suir Richard Daniels of these years have now been read and ruled out: **1873** is the son of Patrick Daniel, labourer, of Graigavine; **1878** (cibi-11257628) the son of Samuel Daniel, labourer, of Avenue.
+
+### Their marriage, and a whole new generation
+**Richard Daniel and Margaret Leader, 8 January 1872, Church of Fiddown**, by licence, Church of Ireland, by William Gregory, Rector. Entry 76, page 649.
+- Richard, **28** (so born about 1843), bachelor, farmer, of Dowling — **son of PATRICK DANIEL, farmer**.
+- Margaret, full age, spinster, of Dowling — **daughter of JOHN NICHOLAS LEADER, DOCTOR**.
+- Witnesses **Michael Power and Charlotte Power** — the Power family again, into which Rebecca married in 1893, and whose name Richard gave his daughter Charlotte.
+
+**Patrick Daniel is therefore proven and added.** His death confirms him: entry 294, page 406 — died **19 December 1894 at Dowling, aged 84**, a widower and farmer, of decay and debility; informant **Margaret Daniel, granddaughter**, present at death. That granddaughter is Richard's youngest, born about 1882, so she was twelve. The age that had made the link look doubtful turns out to be exactly what happened.
+
+**John Nicholas Leader, doctor**, is a lead worth following: a doctor's daughter marrying a Dowling farmer cuts across the social grain here, and Leader is a well-recorded Cork and Limerick name. Medical registers, Griffith's Valuation and the Fiddown vestry books are the next places to look.
+
+### Michael Daniel of Raheenarran: the Henry attribution is now closed
+**Michael Daniel and Sarah Richardson, 17 November 1860, Church of Fiddown**, entry 50, page 289.
+- Michael, full age, bachelor, farmer, of **Raheenarran, parish of Kilmoganny** — **son of HENRY DANIEL, farmer**.
+- Sarah, full age, **widow**, of Piltown — daughter of James Clayton, farmer.
+- Witnesses **Ralph DEACON** and William Clayton.
+
+All three Raheenarran brothers are now shown by original records to be Henry's sons, and the old idea that they were James Daniel's (1824–1893) can be dropped for good. The Deacon witness also puts that connection in place by 1860, before Henry junior's wife Eliza Deacon appears elsewhere in the tree.
+
 ## Still wanted
 1. ~~William Daniel and Hannah Quigley~~ — **done 21 Dec 2026.** Would confirm William's father as Henry and settle the third Raheenarran brother.
-1. Richard Daniel junior's real birth entry: search the Piltown register for Church of Ireland Daniel births at Dowling, 1873-78.
-2. Michael Daniel (b. about 1838), the third Raheenarran brother: a marriage or death entry naming Henry as his father would put the Henry Daniel attribution beyond doubt.
+1. **John Nicholas Leader, doctor** — Margaret's father. Medical registers, Griffith's Valuation, Fiddown vestry books.
+2. **Patrick Daniel's wife**, who died before December 1894 and is not yet identified. His own marriage would predate civil registration (he was born about 1810), so the Fiddown parish registers are the route.
+3. **Rebecca, Charlotte and Margaret Daniel's births** — none appears under Daniel at Carrick-on-Suir in the year-by-year sweep, so they may be registered under another spelling or in a neighbouring district.
+4. **Sarah Richardson's first marriage**, and whether Michael and Sarah had children.
 
 **Note on image URLs:** only the full file path works. The directory on its own, such as `.../marriages_1898/10408/`, returns 403; there is no index page.

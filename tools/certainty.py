@@ -23,6 +23,20 @@ D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 # ---- Hand decisions. Key "child>parent", or "child>*" for both parents. ----
 OVERRIDES = {
     # ---- Civil marriage registers read 21 Dec 2026 (images in tools/research/sources/registers/) ----
+    "IDANIELRICHARD1904>IDANIELMARGARET_DW": ("proven",
+        "His 1875 birth entry names his mother as Margaret Daniel formerly Leader (image read 21 Dec 2026)"),
+    "IDANIELRICHARDSR>IDANIELPATRICK_DW": ("proven",
+        "His 1872 marriage entry names his father as Patrick Daniel, farmer (image read 21 Dec 2026)"),
+    "IDANIELMARGARET_DW>ILEADERJOHNNICHOLAS": ("proven",
+        "Her 1872 marriage entry names her father as John Nicholas Leader, doctor (image read 21 Dec 2026)"),
+    "IDANIELMICHAEL_RAH>IDANHENRYJR": ("probable",
+        "His 1860 marriage entry proves his father was a Henry Daniel, farmer; that this is Henry junior rests on the "
+        "1901 census, which enters him as brother of William Prior Daniel, a proven son of Henry junior"),
+    "IDANIELMICHAEL_RAH>IDEACONELIZA": ("tentative",
+        "Assumed from his brothers, but he was born about 1838 and nothing yet shows Eliza was his mother rather than an "
+        "earlier wife of Henry junior"),
+    "IRICHARDSONSARAH>ICLAYTONJAMES": ("proven",
+        "Her 1860 marriage entry names her father as James Clayton, farmer (image read 21 Dec 2026)"),
     "IDANIELRICHARD1904>IDANIELRICHARDSR": ("proven", "His marriage register (Piltown, 6 Oct 1904) names his father as Richard Daniel, farmer, and his residence as Dowling, Piltown. Richard Daniel of Dowling died there in 1908 and the informant was 'Lizzie Daniel, daughter-in-law', this Richard's wife."),
     "IDANIELROBERT1919>I262555174523": ("proven", "His marriage register (Piltown, 26 Nov 1919) names his father as 'Thos. Daniel, farmer' and his own residence as Blackbog, where Thomas Daniel farmed."),
     "IDANIELROBERT1919>INORWOODELIZA": ("probable", "The register names only his father. Eliza Norwood was Thomas Daniel's wife from 1866 and was still at Blackbog with Robert in the 1901 and 1911 censuses, so she was almost certainly his mother; no record says so outright."),

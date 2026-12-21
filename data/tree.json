@@ -17960,6 +17960,18 @@
    ],
    "events": [
     {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "22 Jul 1875",
+     "sort": [
+      1875,
+      7,
+      22
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Civil birth register (image read 21 Dec 2026), Piltown registrar's district, Carrick-on-Suir union, Co. Kilkenny, page 587, entry 192: born 22 July 1875 at Dowling; father Richard Daniel of Dowling, farmer; mother Margaret Daniel formerly Leader; informant Ellen Morchan (reading uncertain), her mark, present at birth, Rogerstown; registered 10 August 1875."
+    },
+    {
      "type": "RESI",
      "label": "Residence",
      "date": "6 Oct 1904",
@@ -17981,18 +17993,6 @@
      ],
      "place": "Dowling, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Richard Daniel, 38, farmer, Church of Ireland, head; Lizzie, 37, wife; Margaret, 4, daughter; Ellen Kennington, 31, sister-in-law"
-    },
-    {
-     "type": "BIRT",
-     "label": "Birth",
-     "date": "abt 1873-1878",
-     "sort": [
-      1875,
-      0,
-      0
-     ],
-     "place": "Dowling, Fiddown, Kilkenny, Ireland",
-     "note": "Aged 23 in 1901 but 38 in 1911. A Richard Daniel's birth was registered in Carrick-on-Suir district in 1873 (irishgenealogy.ie cibi-10721001; image not read)"
     },
     {
      "type": "RESI",
@@ -20179,7 +20179,9 @@
    "given": "Richard",
    "surname": "Daniel",
    "sex": "M",
-   "famc": [],
+   "famc": [
+    "FDANIEL_PATRICK"
+   ],
    "fams": [
     "FDANIEL_DOWLING"
    ],
@@ -20187,14 +20189,14 @@
     {
      "type": "BIRT",
      "label": "Birth",
-     "date": "abt 1840",
+     "date": "abt 1843",
      "sort": [
-      1840,
+      1843,
       0,
       0
      ],
      "place": "Co. Kilkenny, Ireland",
-     "note": "Aged 60 in 1901 and 68 at his death in 1908"
+     "note": "Aged 28 at his marriage on 8 January 1872, so born about 1843 or 1844"
     },
     {
      "type": "DEAT",
@@ -20228,9 +20230,11 @@
   "IDANIELMARGARET_DW": {
    "id": "IDANIELMARGARET_DW",
    "given": "Margaret",
-   "surname": "Daniel",
+   "surname": "Leader",
    "sex": "F",
-   "famc": [],
+   "famc": [
+    "FLEADER"
+   ],
    "fams": [
     "FDANIEL_DOWLING"
    ],
@@ -20272,7 +20276,9 @@
     }
    ],
    "media": [],
-   "aka": [],
+   "aka": [
+    "Margaret Daniel"
+   ],
    "cites": []
   },
   "IDANIELREBECCA1877": {
@@ -21574,6 +21580,190 @@
      "note": "Farmer of Dunleckney parish, named in his daughter Dora's marriage register, which he also witnessed"
     }
    ]
+  },
+  "IDANIELPATRICK_DW": {
+   "id": "IDANIELPATRICK_DW",
+   "given": "Patrick",
+   "surname": "Daniel",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FDANIEL_PATRICK"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1810",
+     "sort": [
+      1810,
+      0,
+      0
+     ],
+     "place": "Co. Kilkenny, Ireland",
+     "note": "Aged 84 at his death in December 1894"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "19 Dec 1894",
+     "sort": [
+      1894,
+      12,
+      19
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Civil death register (image read 21 Dec 2026), Piltown registrar's district, Carrick-on-Suir union, page 406, entry 294: died 19 December 1894 at Dowling, parish of Fiddown, aged 84, a widower, farmer; cause decay and debility, six months, no medical attendant; informant Margaret Daniel, granddaughter, present at death, Dowling; registered 8 January 1895."
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IDANIELMICHAEL_RAH": {
+   "id": "IDANIELMICHAEL_RAH",
+   "given": "Michael",
+   "surname": "Daniel",
+   "sex": "M",
+   "famc": [
+    "FDANHENJR"
+   ],
+   "fams": [
+    "FDANIELMICHAEL1860"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1838",
+     "sort": [
+      1838,
+      0,
+      0
+     ],
+     "place": "Co. Kilkenny, Ireland",
+     "note": "Aged 63 in the 1901 census; 'full age' at his marriage in 1860. Born before civil registration began in 1864"
+    },
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "17 Nov 1860",
+     "sort": [
+      1860,
+      11,
+      17
+     ],
+     "place": "Church of Fiddown, Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Census 1901: Michael Daniel, 63, retired farmer, entered as BROTHER of the head William Prior Daniel"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IRICHARDSONSARAH": {
+   "id": "IRICHARDSONSARAH",
+   "given": "Sarah",
+   "surname": "Richardson",
+   "sex": "F",
+   "famc": [
+    "FCLAYTON"
+   ],
+   "fams": [
+    "FDANIELMICHAEL1860"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1835",
+     "sort": [
+      1835,
+      0,
+      0
+     ],
+     "note": "'Full age' at her marriage in 1860"
+    },
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "17 Nov 1860",
+     "sort": [
+      1860,
+      11,
+      17
+     ],
+     "place": "Church of Fiddown, Fiddown, Kilkenny, Ireland"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Sarah Clayton"
+   ],
+   "cites": []
+  },
+  "ICLAYTONJAMES": {
+   "id": "ICLAYTONJAMES",
+   "given": "James",
+   "surname": "Clayton",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FCLAYTON"
+   ],
+   "events": [
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": null,
+     "sort": [
+      1860,
+      0,
+      0
+     ],
+     "note": "Farmer, named in his daughter's 1860 marriage entry"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "ILEADERJOHNNICHOLAS": {
+   "id": "ILEADERJOHNNICHOLAS",
+   "given": "John Nicholas",
+   "surname": "Leader",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FLEADER"
+   ],
+   "events": [
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": null,
+     "sort": [
+      1872,
+      0,
+      0
+     ],
+     "note": "Doctor, named in his daughter's 1872 marriage entry"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -23047,6 +23237,7 @@
    "husb": "IDANHENRYJR",
    "wife": "IDEACONELIZA",
    "chil": [
+    "IDANIELMICHAEL_RAH",
     "IDANIELGEORGE1852",
     "IDANIELWILLIAMP1858"
    ],
@@ -23734,12 +23925,25 @@
    "husb": "IDANIELRICHARDSR",
    "wife": "IDANIELMARGARET_DW",
    "chil": [
-    "IDANIELREBECCA1877",
     "IDANIELRICHARD1904",
+    "IDANIELREBECCA1877",
     "IDANIELCHARLOTTE1881",
     "IDANIELMARGARET1882"
    ],
-   "events": []
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "8 Jan 1872",
+     "sort": [
+      1872,
+      1,
+      8
+     ],
+     "place": "Church of Fiddown, Fiddown, Kilkenny, Ireland",
+     "note": "Civil marriage register (image read 21 Dec 2026), Carrick-on-Suir registrar's district, page 649, entry 76: married 8 January 1872 in the Church of Fiddown, parish of Fiddown, Co. Kilkenny, by licence, according to the rites of the Church of Ireland, by William Gregory, Rector. Richard Daniel, 28, bachelor, farmer, of Dowling, son of Patrick Daniel, farmer; Margaret Leader, full age, spinster, of Dowling, daughter of John Nicholas Leader, DOCTOR. Witnesses Michael Power and Charlotte Power."
+    }
+   ]
   },
   "FPOWERDANIEL1893": {
    "id": "FPOWERDANIEL1893",
@@ -23891,6 +24095,53 @@
    "wife": null,
    "chil": [
     "IMILLARDORA1872"
+   ],
+   "events": []
+  },
+  "FDANIEL_PATRICK": {
+   "id": "FDANIEL_PATRICK",
+   "husb": "IDANIELPATRICK_DW",
+   "wife": null,
+   "chil": [
+    "IDANIELRICHARDSR"
+   ],
+   "events": []
+  },
+  "FDANIELMICHAEL1860": {
+   "id": "FDANIELMICHAEL1860",
+   "husb": "IDANIELMICHAEL_RAH",
+   "wife": "IRICHARDSONSARAH",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "17 Nov 1860",
+     "sort": [
+      1860,
+      11,
+      17
+     ],
+     "place": "Church of Fiddown, Fiddown, Kilkenny, Ireland",
+     "note": "Civil marriage register (image read 21 Dec 2026), Carrick-on-Suir registrar's district, page 289, entry 50: married 17 November 1860 in the Church of Fiddown, parish of Fiddown, Co. Kilkenny, by licence, by William Gregory, Rector. Michael Daniel, full age, bachelor, farmer, of RAHEENARRAN, parish of Kilmoganny, son of HENRY DANIEL, farmer; Sarah Richardson, full age, WIDOW, of Piltown, daughter of James Clayton, farmer. Witnesses Ralph DEACON and William Clayton."
+    }
+   ]
+  },
+  "FCLAYTON": {
+   "id": "FCLAYTON",
+   "husb": "ICLAYTONJAMES",
+   "wife": null,
+   "chil": [
+    "IRICHARDSONSARAH"
+   ],
+   "events": []
+  },
+  "FLEADER": {
+   "id": "FLEADER",
+   "husb": "ILEADERJOHNNICHOLAS",
+   "wife": null,
+   "chil": [
+    "IDANIELMARGARET_DW"
    ],
    "events": []
   }
@@ -24618,14 +24869,16 @@
    "Probably the George A. Carr, 33, at Haywood Demesne, Ballinakill (the parish of Lisbigney, where his brother William Warren Carr was born) in the 1901 census, with Henrietta R. (33, born Dublin) and children Francis L. (8, born Westmeath) and Mary Alice R. (7). In 1911 Henrietta R. (41), Frank (18) and Mary (16) were still at Haywood Demesne, without George. The age and place fit; the form image would confirm it and give his occupation."
   ],
   "IDANIELRICHARDSR": [
-   "Added 20 Dec 2026. Richard Daniel, farmer, of Dowling, Fiddown. Three records tie the family together: the 1893 marriage of his daughter Rebecca Elizabeth (16) to John William Power names him as her father; the 1901 census lists him with his wife Margaret (born Tipperary) and children Richard, Charlotte and Margaret; and at his death in 1908 the informant was 'Lizzie Daniel, daughter-in-law', who is Lizzie Kennington, wife of his son Richard. Probably a son of Patrick Daniel of Dowling (d. 1894, aged 84), whose death was registered by his granddaughter Margaret Daniel, but that is not proven, so Patrick is not added."
+   "Added 20 Dec 2026. Richard Daniel, farmer, of Dowling, Fiddown. Three records tie the family together: the 1893 marriage of his daughter Rebecca Elizabeth (16) to John William Power names him as her father; the 1901 census lists him with his wife Margaret (born Tipperary) and children Richard, Charlotte and Margaret; and at his death in 1908 the informant was 'Lizzie Daniel, daughter-in-law', who is Lizzie Kennington, wife of his son Richard. Probably a son of Patrick Daniel of Dowling (d. 1894, aged 84), whose death was registered by his granddaughter Margaret Daniel, but that is not proven, so Patrick is not added.",
+   "PROVEN 21 Dec 2026. The marriage register of 8 January 1872 names his father as Patrick Daniel, farmer, and gives his own age as 28, putting his birth about 1843. The earlier note's doubt about Patrick can be set aside."
   ],
   "IDANIELRICHARD1904": [
    "Son of Richard Daniel and Margaret of Dowling: he is 'son' in their 1901 census household, and his wife Lizzie registered his father's death in 1908 as daughter-in-law.",
    "In 1926 he was 52 and farming at Dowling, married 21 years (he married Lizzie Kennington in October 1904), with his unmarried sister Charlotte keeping house and three daughters at home: Margaret B. (19), Rose Ana (15) and Louisa M. (14). Lizzie had 3 children born and living in 1911, so the three daughters are probably all of them, and the Margaret of 1911, aged 4, is the Margaret B. of 1926.",
    "A birth was registered for a Richard Daniel in the Carrick-on-Suir district in 1873 (cibi-10721001; image birth_returns/births_1873/03194/2170975.pdf, not yet read). If that image names Richard Daniel of Dowling as the father it fixes this Richard's birth year, which the censuses leave between about 1873 and 1878.",
    "PROVEN 21 Dec 2026. His marriage register of 6 October 1904 names his father as Richard Daniel, farmer, and gives his own residence as Dowling, Piltown. That settles him as the son of Richard Daniel of Dowling who died there in 1908, and matches the informant at that death being 'Lizzie Daniel, daughter-in-law'. The register gives his age only as 'full', so his birth year is still open between about 1873 and 1878.",
-   "The 1873 Carrick-on-Suir birth once offered as his (cibi-10721001) has been read and is NOT him: entry 379 of the Piltown register is Richard, born 15 April 1873 at Graigavine, son of Patrick Daniel, labourer, of Graigavine, and Kate Daniel formerly Dwyer, a Roman Catholic labouring family. His own birth is therefore still unfound; the censuses leave it between about 1873 and 1878, and the Church of Ireland family at Dowling should be looked for in other years of the Piltown register."
+   "The 1873 Carrick-on-Suir birth once offered as his (cibi-10721001) has been read and is NOT him: entry 379 of the Piltown register is Richard, born 15 April 1873 at Graigavine, son of Patrick Daniel, labourer, of Graigavine, and Kate Daniel formerly Dwyer, a Roman Catholic labouring family. His own birth is therefore still unfound; the censuses leave it between about 1873 and 1878, and the Church of Ireland family at Dowling should be looked for in other years of the Piltown register.",
+   "His birth is settled, 21 Dec 2026: 22 July 1875 at Dowling, son of Richard Daniel, farmer, and Margaret formerly Leader. The censuses had put it anywhere between 1873 and 1878, and he was entered as 38 in 1911 when he was in fact 35. Two other Richard Daniels registered at Carrick-on-Suir in these years have been read and ruled out: the 1873 entry is the son of Patrick Daniel, a labourer of Graigavine, and the 1878 entry the son of Samuel Daniel, a labourer of Avenue. Neither is a Church of Ireland farming family at Dowling."
   ],
   "IDANIELREBECCA1877": [
    "Added 20 Dec 2026 from her civil marriage entry (1893): Rebecca Elizabeth Daniel, aged 16, of Dowling, father Richard Daniel, farmer; husband John William Power, son of John Gamble Power. The Gambles and Powers are also in John McCarthy's own ancestry, which matters for reading DNA matches through this family.",
@@ -24731,6 +24984,21 @@
   ],
   "IMILLERDAVID": [
    "Added 21 Dec 2026 from his daughter Dora's marriage register (Bagenalstown, 25 November 1897), which names him as David Miller, farmer, and which he witnessed."
+  ],
+  "IDANIELMARGARET_DW": [
+   "Her maiden name is now known, 21 Dec 2026: she was Margaret LEADER, of Dowling, who married Richard Daniel in the Church of Fiddown on 8 January 1872. Her father was John Nicholas Leader, a DOCTOR -- a notably higher social footing than the farming families around her, and a distinctive enough name to be worth tracing. She is entered as 'full age' rather than a number, so the marriage gives no birth year; the 1901 census puts her birth about 1851 in Co. Tipperary."
+  ],
+  "IDANIELPATRICK_DW": [
+   "Added 21 Dec 2026, and the link is PROVEN. The 1872 marriage entry names Richard Daniel of Dowling, farmer, as the son of Patrick Daniel, farmer; the 1894 death entry has Patrick dying at Dowling aged 84, a widower and farmer, with his granddaughter Margaret Daniel at his side. Margaret is Richard's youngest daughter, born about 1882, so she was only twelve when she registered the death -- the point that had made this link look doubtful before the images were read, and which turns out to be exactly what happened. Patrick was born about 1810 and his wife died before him; she is not yet identified."
+  ],
+  "IDANIELMICHAEL_RAH": [
+   "Added 21 Dec 2026. The third Raheenarran brother, and the one who closes the argument about whose sons they were. His marriage entry of 17 November 1860 names his father as HENRY DANIEL, farmer, exactly as the 1891 and 1897/1908 entries do for George and William Prior, and the 1901 census enters him in William Prior's house as the head's brother. The old idea that the Raheenarran Daniels were sons of James Daniel (1824-1893) can now be dropped altogether. He married Sarah Richardson, a widow, daughter of James Clayton, farmer, and by 1901 he was a retired farmer of 63 living with his brother. One of the witnesses was Ralph DEACON, which is the surname of Henry junior's wife Eliza, so the Deacon connection was already in place by 1860."
+  ],
+  "IRICHARDSONSARAH": [
+   "Added 21 Dec 2026 from her marriage entry. Richardson was her married name: she was already a widow in November 1860, and her father was James Clayton, a farmer. Her first husband has not been identified, and no children of either marriage are known. A William Clayton, probably her brother, witnessed the wedding."
+  ],
+  "ILEADERJOHNNICHOLAS": [
+   "Added 21 Dec 2026, PROVEN from his daughter's marriage entry of 8 January 1872, which names him as John Nicholas Leader, DOCTOR. A doctor's daughter marrying a Dowling farmer is a step across the social grain of this part of the tree, and the name is distinctive enough to be traceable: Leader is a well-recorded Co. Cork and Co. Limerick family, and medical registers, Griffith's Valuation and the Fiddown vestry books are the obvious places to look for him next."
   ]
  },
  "corrections": [
@@ -24828,7 +25096,8 @@
   "Four marriage register images read (21 Dec 2026): Richard Daniel junior proven son of Richard Daniel of Dowling; Hannah Power proven daughter of JOHN Power of Tobernabrone, not William; Robert Daniel proven son of Thomas Daniel of Blackbog; George Daniel of Raheenarran shown to be a son of HENRY Daniel, not James, and attached to Henry Daniel junior and Eliza Deacon. Five people added.",
   "William Prior Daniel's 1908 marriage register read (21 Dec 2026): his father was Henry Daniel, the same as George Daniel's, so the two Raheenarran farmers were brothers; Hannah Quigley proven daughter of James Quigley of Ballyquin.",
   "William Prior Daniel's first marriage register read (21 Dec 2026): Bagenalstown, 25 Nov 1897, a bachelor of Raheenarran, son of Henry Daniel; Dora's surname corrected to Miller and her father David Miller added.",
-  "Register images read directly in the browser (21 Dec 2026): Kate Dillon died 10 April 1920 at Kilfinane aged 83, a shopkeeper widow; James Kennington's 1873 birth confirmed from the original; the 1873 Richard Daniel birth ruled out as a different family."
+  "Register images read directly in the browser (21 Dec 2026): Kate Dillon died 10 April 1920 at Kilfinane aged 83, a shopkeeper widow; James Kennington's 1873 birth confirmed from the original; the 1873 Richard Daniel birth ruled out as a different family.",
+  "Four more register images read (21 Dec 2026): Richard Daniel junior born 22 July 1875 at Dowling; his parents Richard Daniel and Margaret LEADER married 8 January 1872 at Fiddown; Richard senior proven a son of PATRICK Daniel of Dowling (d. 19 Dec 1894, aged 84), who is added; and Michael Daniel of Raheenarran proven a son of HENRY Daniel from his 1860 marriage to Sarah Richardson."
  ],
  "merged": {
   "I262552335896": "I262552335905",

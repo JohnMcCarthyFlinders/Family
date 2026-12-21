@@ -1060,6 +1060,7 @@ def apply(d):
     register_william_prior_21dec2026(d)
     register_dora_miller_21dec2026(d)
     registers_read2_21dec2026(d)
+    registers_dowling_21dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2394,3 +2395,125 @@ def registers_read2_21dec2026(d):
             "formerly Dwyer, a Roman Catholic labouring family. His own birth is therefore still unfound; the censuses leave it between about "
             "1873 and 1878, and the Church of Ireland family at Dowling should be looked for in other years of the Piltown register.")
     LOG.append("Register images read directly in the browser (21 Dec 2026): Kate Dillon died 10 April 1920 at Kilfinane aged 83, a shopkeeper widow; James Kennington's 1873 birth confirmed from the original; the 1873 Richard Daniel birth ruled out as a different family.")
+
+
+def registers_dowling_21dec2026(d):
+    """21 Dec 2026, third reading session. Four register images read directly: Richard Daniel junior's birth at
+    Dowling in 1875, his parents' marriage in 1872, Patrick Daniel's death in 1894, and Michael Daniel of
+    Raheenarran's marriage in 1860. Adds a generation to the Dowling Daniels and proves Michael's father.
+    Runs once."""
+    P, F = d["people"], d["families"]
+    if "IDANIELPATRICK_DW" in P or "IDANIELRICHARDSR" not in P:
+        return
+    DOW = "Dowling, Fiddown, Kilkenny, Ireland"
+    RAH = "Raheenarran, Boolyglass, Kilkenny, Ireland"
+    FID = "Church of Fiddown, Fiddown, Kilkenny, Ireland"
+
+    def e(t, label, date, sort, place=None, note_=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if note_: x["note"] = note_
+        return x
+
+    def person(pid, given, surname, sex, events, aka=None):
+        P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": [], "fams": [],
+                  "events": events, "media": [], "aka": aka or [], "cites": []}
+
+    def fam(fid, h, w, date, sort, place, note_):
+        F[fid] = {"id": fid, "husb": h, "wife": w, "chil": [],
+                  "events": [e("MARR", "Marriage", date, sort, place, note_)] if date else []}
+        if h: P[h]["fams"].append(fid)
+        if w: P[w]["fams"].append(fid)
+
+    def child(fid, pid):
+        F[fid]["chil"].append(pid)
+        if fid not in P[pid]["famc"]: P[pid]["famc"].append(fid)
+
+    # --- 1. Richard Daniel junior: birth found ---
+    rj = P["IDANIELRICHARD1904"]
+    rj["events"] = [x for x in rj["events"] if x["type"] != "BIRT"]
+    rj["events"].insert(0, e("BIRT", "Birth", "22 Jul 1875", [1875, 7, 22], DOW,
+        "Civil birth register (image read 21 Dec 2026), Piltown registrar's district, Carrick-on-Suir union, Co. Kilkenny, "
+        "page 587, entry 192: born 22 July 1875 at Dowling; father Richard Daniel of Dowling, farmer; mother Margaret Daniel "
+        "formerly Leader; informant Ellen Morchan (reading uncertain), her mark, present at birth, Rogerstown; registered 10 August 1875."))
+    note("IDANIELRICHARD1904", "His birth is settled, 21 Dec 2026: 22 July 1875 at Dowling, son of Richard Daniel, farmer, and "
+        "Margaret formerly Leader. The censuses had put it anywhere between 1873 and 1878, and he was entered as 38 in 1911 when he "
+        "was in fact 35. Two other Richard Daniels registered at Carrick-on-Suir in these years have been read and ruled out: the "
+        "1873 entry is the son of Patrick Daniel, a labourer of Graigavine, and the 1878 entry the son of Samuel Daniel, a labourer "
+        "of Avenue. Neither is a Church of Ireland farming family at Dowling.")
+
+    # --- 2. The 1872 marriage: Richard Daniel and Margaret Leader ---
+    mg = P["IDANIELMARGARET_DW"]
+    mg["surname"] = "Leader"
+    mg["aka"] = (mg.get("aka") or []) + ["Margaret Daniel"]
+    F["FDANIEL_DOWLING"]["events"] = [e("MARR", "Marriage", "8 Jan 1872", [1872, 1, 8], FID,
+        "Civil marriage register (image read 21 Dec 2026), Carrick-on-Suir registrar's district, page 649, entry 76: married "
+        "8 January 1872 in the Church of Fiddown, parish of Fiddown, Co. Kilkenny, by licence, according to the rites of the Church "
+        "of Ireland, by William Gregory, Rector. Richard Daniel, 28, bachelor, farmer, of Dowling, son of Patrick Daniel, farmer; "
+        "Margaret Leader, full age, spinster, of Dowling, daughter of John Nicholas Leader, DOCTOR. Witnesses Michael Power and "
+        "Charlotte Power.")]
+    rs = P["IDANIELRICHARDSR"]
+    rs["events"] = [x for x in rs["events"] if x["type"] != "BIRT"]
+    rs["events"].insert(0, e("BIRT", "Birth", "abt 1843", [1843, 0, 0], "Co. Kilkenny, Ireland",
+        "Aged 28 at his marriage on 8 January 1872, so born about 1843 or 1844"))
+    note("IDANIELMARGARET_DW", "Her maiden name is now known, 21 Dec 2026: she was Margaret LEADER, of Dowling, who married Richard "
+        "Daniel in the Church of Fiddown on 8 January 1872. Her father was John Nicholas Leader, a DOCTOR -- a notably higher social "
+        "footing than the farming families around her, and a distinctive enough name to be worth tracing. She is entered as 'full age' "
+        "rather than a number, so the marriage gives no birth year; the 1901 census puts her birth about 1851 in Co. Tipperary.")
+
+    # --- 3. Patrick Daniel of Dowling, proven father of Richard senior ---
+    person("IDANIELPATRICK_DW", "Patrick", "Daniel", "M", [
+        e("BIRT", "Birth", "abt 1810", [1810, 0, 0], "Co. Kilkenny, Ireland", "Aged 84 at his death in December 1894"),
+        e("DEAT", "Death", "19 Dec 1894", [1894, 12, 19], DOW,
+          "Civil death register (image read 21 Dec 2026), Piltown registrar's district, Carrick-on-Suir union, page 406, entry 294: "
+          "died 19 December 1894 at Dowling, parish of Fiddown, aged 84, a widower, farmer; cause decay and debility, six months, no "
+          "medical attendant; informant Margaret Daniel, granddaughter, present at death, Dowling; registered 8 January 1895.")])
+    fam("FDANIEL_PATRICK", "IDANIELPATRICK_DW", None, None, None, None, None)
+    child("FDANIEL_PATRICK", "IDANIELRICHARDSR")
+    note("IDANIELPATRICK_DW", "Added 21 Dec 2026, and the link is PROVEN. The 1872 marriage entry names Richard Daniel of Dowling, "
+        "farmer, as the son of Patrick Daniel, farmer; the 1894 death entry has Patrick dying at Dowling aged 84, a widower and farmer, "
+        "with his granddaughter Margaret Daniel at his side. Margaret is Richard's youngest daughter, born about 1882, so she was only "
+        "twelve when she registered the death -- the point that had made this link look doubtful before the images were read, and which "
+        "turns out to be exactly what happened. Patrick was born about 1810 and his wife died before him; she is not yet identified.")
+    note("IDANIELRICHARDSR", "PROVEN 21 Dec 2026. The marriage register of 8 January 1872 names his father as Patrick Daniel, farmer, "
+        "and gives his own age as 28, putting his birth about 1843. The earlier note's doubt about Patrick can be set aside.")
+
+    # --- 4. Michael Daniel of Raheenarran ---
+    person("IDANIELMICHAEL_RAH", "Michael", "Daniel", "M", [
+        e("BIRT", "Birth", "abt 1838", [1838, 0, 0], "Co. Kilkenny, Ireland",
+          "Aged 63 in the 1901 census; 'full age' at his marriage in 1860. Born before civil registration began in 1864"),
+        e("MARR", "Marriage", "17 Nov 1860", [1860, 11, 17], FID, None),
+        e("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], RAH,
+          "Census 1901: Michael Daniel, 63, retired farmer, entered as BROTHER of the head William Prior Daniel")])
+    person("IRICHARDSONSARAH", "Sarah", "Richardson", "F", [
+        e("BIRT", "Birth", "abt 1835", [1835, 0, 0], None, "'Full age' at her marriage in 1860"),
+        e("MARR", "Marriage", "17 Nov 1860", [1860, 11, 17], FID, None)], aka=["Sarah Clayton"])
+    person("ICLAYTONJAMES", "James", "Clayton", "M", [
+        e("OCCU", "Occupation", None, [1860, 0, 0], None, "Farmer, named in his daughter's 1860 marriage entry")])
+    fam("FDANIELMICHAEL1860", "IDANIELMICHAEL_RAH", "IRICHARDSONSARAH", "17 Nov 1860", [1860, 11, 17], FID,
+        "Civil marriage register (image read 21 Dec 2026), Carrick-on-Suir registrar's district, page 289, entry 50: married "
+        "17 November 1860 in the Church of Fiddown, parish of Fiddown, Co. Kilkenny, by licence, by William Gregory, Rector. "
+        "Michael Daniel, full age, bachelor, farmer, of RAHEENARRAN, parish of Kilmoganny, son of HENRY DANIEL, farmer; "
+        "Sarah Richardson, full age, WIDOW, of Piltown, daughter of James Clayton, farmer. Witnesses Ralph DEACON and William Clayton.")
+    fam("FCLAYTON", "ICLAYTONJAMES", None, None, None, None, None)
+    child("FCLAYTON", "IRICHARDSONSARAH")
+    child("FDANHENJR", "IDANIELMICHAEL_RAH")
+    note("IDANIELMICHAEL_RAH", "Added 21 Dec 2026. The third Raheenarran brother, and the one who closes the argument about whose sons "
+        "they were. His marriage entry of 17 November 1860 names his father as HENRY DANIEL, farmer, exactly as the 1891 and 1897/1908 "
+        "entries do for George and William Prior, and the 1901 census enters him in William Prior's house as the head's brother. The "
+        "old idea that the Raheenarran Daniels were sons of James Daniel (1824-1893) can now be dropped altogether. He married Sarah "
+        "Richardson, a widow, daughter of James Clayton, farmer, and by 1901 he was a retired farmer of 63 living with his brother. "
+        "One of the witnesses was Ralph DEACON, which is the surname of Henry junior's wife Eliza, so the Deacon connection was already "
+        "in place by 1860.")
+    note("IRICHARDSONSARAH", "Added 21 Dec 2026 from her marriage entry. Richardson was her married name: she was already a widow in "
+        "November 1860, and her father was James Clayton, a farmer. Her first husband has not been identified, and no children of either "
+        "marriage are known. A William Clayton, probably her brother, witnessed the wedding.")
+    person("ILEADERJOHNNICHOLAS", "John Nicholas", "Leader", "M", [
+        e("OCCU", "Occupation", None, [1872, 0, 0], None, "Doctor, named in his daughter's 1872 marriage entry")])
+    fam("FLEADER", "ILEADERJOHNNICHOLAS", None, None, None, None, None)
+    child("FLEADER", "IDANIELMARGARET_DW")
+    note("ILEADERJOHNNICHOLAS", "Added 21 Dec 2026, PROVEN from his daughter's marriage entry of 8 January 1872, which names him as "
+        "John Nicholas Leader, DOCTOR. A doctor's daughter marrying a Dowling farmer is a step across the social grain of this part of "
+        "the tree, and the name is distinctive enough to be traceable: Leader is a well-recorded Co. Cork and Co. Limerick family, and "
+        "medical registers, Griffith's Valuation and the Fiddown vestry books are the obvious places to look for him next.")
+    LOG.append("Four more register images read (21 Dec 2026): Richard Daniel junior born 22 July 1875 at Dowling; his parents Richard Daniel and Margaret LEADER married 8 January 1872 at Fiddown; Richard senior proven a son of PATRICK Daniel of Dowling (d. 19 Dec 1894, aged 84), who is added; and Michael Daniel of Raheenarran proven a son of HENRY Daniel from his 1860 marriage to Sarah Richardson.")

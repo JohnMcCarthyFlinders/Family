@@ -3184,5 +3184,90 @@
   "h": 167,
   "url": "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1920/05120/4408685.pdf",
   "via": "irishgenealogy.ie"
+ },
+ {
+  "id": "ev-daniel-richard-1875-birth",
+  "file": "media/evidence/daniel-richard-1875-birth.jpg",
+  "thumb": "media/evidence/thumb/daniel-richard-1875-birth.jpg",
+  "title": "Richard Daniel: birth, Dowling, 22 July 1875",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 192, page 587 of the Piltown register, Carrick-on-Suir union, Co. Kilkenny. Born 22 July 1875 at Dowling; father Richard Daniel of Dowling, farmer; mother Margaret Daniel formerly Leader; informant Ellen Morchan (reading uncertain), her mark, present at birth, Rogerstown; registered 10 August 1875. This settles a birth the censuses had left anywhere between 1873 and 1878, and gives his mother's maiden name.",
+  "year": 1875,
+  "people": [
+   "IDANIELRICHARD1904",
+   "IDANIELRICHARDSR",
+   "IDANIELMARGARET_DW"
+  ],
+  "prim": [],
+  "w": 1568,
+  "h": 198,
+  "url": "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1875/03088/2131984.pdf",
+  "via": "irishgenealogy.ie"
+ },
+ {
+  "id": "ev-daniel-leader-1872-marriage",
+  "file": "media/evidence/daniel-leader-1872-marriage.jpg",
+  "thumb": "media/evidence/thumb/daniel-leader-1872-marriage.jpg",
+  "title": "Richard Daniel and Margaret Leader: marriage, Fiddown, 8 January 1872",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 76, page 649, Carrick-on-Suir registrar's district. Married 8 January 1872 in the Church of Fiddown by licence, Church of Ireland rites, by William Gregory, Rector. Richard Daniel, 28, bachelor, farmer, of Dowling, son of Patrick Daniel, farmer; Margaret Leader, full age, spinster, of Dowling, daughter of John Nicholas Leader, doctor. Witnesses Michael Power and Charlotte Power. This proves Patrick Daniel of Dowling as Richard's father and adds a generation.",
+  "year": 1872,
+  "people": [
+   "IDANIELRICHARDSR",
+   "IDANIELMARGARET_DW",
+   "IDANIELPATRICK_DW",
+   "ILEADERJOHNNICHOLAS"
+  ],
+  "prim": [],
+  "w": 1568,
+  "h": 491,
+  "url": "https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1872/11301/8146078.pdf",
+  "via": "irishgenealogy.ie"
+ },
+ {
+  "id": "ev-daniel-patrick-1894-death",
+  "file": "media/evidence/daniel-patrick-1894-death.jpg",
+  "thumb": "media/evidence/thumb/daniel-patrick-1894-death.jpg",
+  "title": "Patrick Daniel: death, Dowling, 19 December 1894",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 294, page 406 of the Piltown register, Carrick-on-Suir union. Died 19 December 1894 at Dowling, parish of Fiddown, aged 84, a widower, farmer; cause decay and debility over six months, no medical attendant; informant Margaret Daniel, granddaughter, present at death, Dowling; registered 8 January 1895. The granddaughter is Richard's youngest daughter, who was twelve.",
+  "year": 1894,
+  "people": [
+   "IDANIELPATRICK_DW",
+   "IDANIELMARGARET1882"
+  ],
+  "prim": [],
+  "w": 1568,
+  "h": 182,
+  "url": "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1895/05938/4686791.pdf",
+  "via": "irishgenealogy.ie"
+ },
+ {
+  "id": "ev-daniel-richardson-1860-marriage",
+  "file": "media/evidence/daniel-richardson-1860-marriage.jpg",
+  "thumb": "media/evidence/thumb/daniel-richardson-1860-marriage.jpg",
+  "title": "Michael Daniel and Sarah Richardson: marriage, Fiddown, 17 November 1860",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 50, page 289, Carrick-on-Suir registrar's district. Married 17 November 1860 in the Church of Fiddown by licence, by William Gregory, Rector. Michael Daniel, full age, bachelor, farmer, of Raheenarran, parish of Kilmoganny, son of Henry Daniel, farmer; Sarah Richardson, full age, widow, of Piltown, daughter of James Clayton, farmer. Witnesses Ralph Deacon and William Clayton. This proves the third Raheenarran brother was also a son of Henry Daniel.",
+  "year": 1860,
+  "people": [
+   "IDANIELMICHAEL_RAH",
+   "IRICHARDSONSARAH",
+   "IDANHENRYJR",
+   "ICLAYTONJAMES"
+  ],
+  "prim": [],
+  "w": 1568,
+  "h": 503,
+  "url": "https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1860/09585/5475753.pdf",
+  "via": "irishgenealogy.ie"
  }
 ]
