@@ -8,7 +8,7 @@ Read `tools/research/README.md` first (pipeline, John's rules, row tracker, Ance
 
 **1. Ancestry is well behind the site.** John's instruction: *"We will carry on with updating the 1901 and 1911 until we've covered everything then you will be asked to update ancestry but don't do that for now."* That moment has arrived and passed — the census work finished, and three register-reading sessions have run since. The site now holds a large body of people, events, notes and record images that are not on Ancestry. The standing rule is that the two must carry the same entries, so **ask John whether to start the Ancestry catch-up** early in the next chat. It is a big job; scope it with him rather than beginning unprompted.
 
-**2. The publish workflow has not yet had a successful run.** See "Publishing" below.
+**2.** Nothing else blocking — the publish workflow is working and the live site is current.
 
 ## Standing rules (John's, unchanged)
 - Commit as John McCarthy: `git -c user.name="John McCarthy" -c user.email="john.mccarthy@flinders.edu.au"`. `git pull --rebase` before pushing to main (`git -c push.negotiate=true push -q origin HEAD:main`). The "repository moved" remote message is harmless.
@@ -81,12 +81,12 @@ window.PDFSHOW=async(path,scale)=>{
 7. Long-standing blocked mothers: Carr (Abbeyleix CoI register), Warren, Boyle.
 8. Y-DNA and GEDmatch remain John's decision, not started.
 
-## Publishing (new, and not yet proven working)
+## Publishing (working)
 John has nothing on his own machine — no repo, no Git, no Python. So publishing now runs on GitHub: **Actions → Publish family site → Run workflow**. He has stored the family password as the `SITE_PASSWORD` repository secret.
 
 - `.github/workflows/publish.yml` — manual trigger only, checks out `main`, never writes to `main`, force-pushes `gh-pages` only. `gh-pages` holds nothing that is not regenerated, so a bad run is fixed by running it again.
 - `.github/scripts/preflight.py` — refuses to publish if any data file is invalid JSON, if the tree has collapsed, if an `evidence.json` image is missing from the repo, or if the site is much smaller than the live one (overridable by a tick-box). All four were tested against deliberately broken data.
-- **Run #1 failed**, at the push step only: `publish.py` builds the site as a fresh repo in a scratch folder with no credentials. Fixed by adding a step that sets `url.insteadOf` with `GITHUB_TOKEN`. **That fix has not yet been exercised** — ask John whether his re-run succeeded, and read the log with `gh run view <id> --log-failed` if not.
+- The first run failed at the push step only: `publish.py` builds the site as a fresh repo in a scratch folder with no credentials. Fixed by a step that sets `url.insteadOf` with `GITHUB_TOKEN`; the next run went green in 33 seconds and published 532 files. If a future run fails, read the log with `gh run view <id> --log-failed`.
 - `publish.py` warned that the family password is **under 12 characters**. The encrypted files are public, so guesses can be tested offline at speed. Raised with John once; his call, do not nag.
 
 ## Practical notes
