@@ -3306,11 +3306,11 @@
    "IKENRICHARD1843",
    "IKENRALPH1870_BG"
   ],
-  "prim": "IKENRICHARD1843",
+  "prim": [],
   "w": 1540,
   "h": 306,
   "url": "https://www.irishgenealogy.ie/view/?record_id=cide-5132642",
-  "via": "irishgenealogy.ie civil birth register (image read 21 Dec 2026)"
+  "via": "irishgenealogy.ie civil death register (image read 21 Dec 2026)"
  },
  {
   "id": "ev-kennington-moses-1894-death",
@@ -3326,10 +3326,10 @@
    "IKENMOSES1812",
    "IKENRALPH1839"
   ],
-  "prim": "IKENMOSES1812",
+  "prim": [],
   "w": 1474,
   "h": 306,
   "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4003396",
-  "via": "irishgenealogy.ie civil birth register (image read 21 Dec 2026)"
+  "via": "irishgenealogy.ie civil death register (image read 21 Dec 2026)"
  }
 ]
