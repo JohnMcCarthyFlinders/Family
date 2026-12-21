@@ -2498,7 +2498,9 @@ def ballyglassoon_kenningtons_21dec2026(d):
           "Civil marriage register (image read 21 Dec 2026), Church of Ireland, by licence: Richard Kennington, full age, bachelor, farmer, of "
           "Bessborough, Co. Kilkenny, father ... Kennington (first name left blank), farmer; Eliza Gamble, spinster, of Cullenagh, daughter of "
           "Francis Gamble, farmer. Witnesses Edward Blackmore and Joseph Thompson (irishgenealogy.ie cima-3127000)."))
-    child("FKENMOSES1812", "IKENRICHARD1843")
+    if "I262557289516" in P:
+        fam("FKENJOHN1785", "I262557289516", None)
+        child("FKENJOHN1785", "IKENRICHARD1843")
     r = P["IKENRALPH1870_BG"]
     r["events"] = [x for x in r["events"] if x["type"] != "BIRT"]
     r["events"].insert(0, e("BIRT", "Birth", "15 Jul 1870", [1870, 7, 15], AV,
@@ -2510,6 +2512,26 @@ def ballyglassoon_kenningtons_21dec2026(d):
         e("BIRT", "Birth", "13 Mar 1876", [1876, 3, 13], AV, "Civil birth register: born 13 March 1876 at the Avenue; father Richard Kenington, smith; mother Eliza formerly Gamble (cibi-9192612, entry 279)"),
         e("DEAT", "Death", "1894", [1894, 0, 0], None, "Elizabeth Kennington, aged 18, Carrick-on-Suir district (cide-3964772); identification probable")])
     child("FKENRICHARD1867", "IKENELIZABETH1876")
+
+    AVB = "Civil birth register, Piltown district, Carrick-on-Suir union (image read 21 Dec 2026): "
+    for pid, g, s, dt, so, txt in [
+            ("IKENSON1868", "(unnamed son)", "M", "9 Jul 1868", [1868, 7, 9], "1868, entry 180: male, no name entered, born 9 July 1868 at the Avenue; father Richard Kennington, Avenue, farmer; mother Eliza formerly Gamble. Indexed as Richard (cibi-7388389)."),
+            ("IKENROBERT1871", "Robert", "M", "5 Dec 1871", [1871, 12, 5], "1871: Robert, born 5 December 1871 at the Avenue; father Richard Kennington, Avenue, farmer; mother Eliza formerly Gamble; informant Eliza Kennington, her mark, mother (cibi-10743929)."),
+            ("IKENMARYANNE1873", "Mary Anne", "F", "2 Nov 1873", [1873, 11, 2], "1873, entry 465: Mary Anne, born 2 November 1873 at the Avenue; father Richard Kennedy [sic, corrected to Kennington], Avenue, smith; mother Eliza Kennington formerly Gamble (cibi-8750103, amendment cibi-10271979)."),
+            ("IKENSUSAN1880", "Susan", "F", "9 Mar 1880", [1880, 3, 9], "1880: Susan, born 9 March 1880 at the Avenue; father Richard Kennington, Avenue, farmer; mother Eliza Kennington formerly Gamble; informant Eliza Kennington, mother; registered 30 April 1880 (cibi-8788460).")]:
+        person(pid, g, "Kennington", s, [e("BIRT", "Birth", dt, so, AV, AVB + txt)])
+        child("FKENRICHARD1867", pid)
+    F["FKENRICHARD1867"]["chil"].sort(key=lambda c: P[c]["events"][0]["sort"] if P[c]["events"] else [9999])
+    mj = P.get("I262553185320")
+    if mj:
+        for x in mj["events"]:
+            if x["type"] == "BIRT":
+                x["date"], x["sort"] = "1 Nov 1878", [1878, 11, 1]
+                x["note"] = AVB + "1878, entry 166: Mary Jane, born 1 November 1878 at the Avenue; father Moses Kennington, Avenue; mother Jane Kennington formerly Gamble (cibi-9278301)."
+    note("I262553185316", "Her maiden name Gamble is confirmed by the Piltown birth registers: Mary Jane (1 November 1878) and a cancelled 1869 entry (a son born 11 December 1869 at the Avenue, father Moses Kennington, mother Jane formerly Gamble) both name her. Eliza Gamble, who married Richard Kennington of the Avenue in 1867, was a daughter of Francis Gamble of Cullenagh, so the two Kennington wives were Cullenagh Gambles, probably cousins.")
+    note("I262557103932", "His birth entry has been read: Piltown (Whitechurch) register 1867, entry 483, a son of Ralph Kennington, Corlahan, farmer, and Margaret formerly Lyndon (cibi-7704139).")
+    note("IKENCATHERINE1849", "Possibly the Kate Kennington who died in the Carrick-on-Suir district in 1902 aged 54 (cide-4561709); not yet read.")
+    note("IGAMBLEELIZA1845", "Searched 21 Dec 2026: no death 1868\u20131945 under Kennington, Kenington or Kinnington in Carrick-on-Suir, Waterford, Thomastown, Kilkenny, Callan, Clonmel or Dungarvan, and not found in the 1901 or 1911 census. Richard was 'married' in 1901 but she was not in his house. Her father Francis is not yet placed among the Cullenagh Gambles; a son of George Gamble (d. 1813), and so a brother of Richard Gamble (1812\u20131907), would fit, but this is unproven.")
 
     # Ralph the blacksmith and Maria Power
     person("IPOWERMARIA1894", "Maria", "Power", "F", [
@@ -2532,8 +2554,8 @@ def ballyglassoon_kenningtons_21dec2026(d):
         child("FKENRALPH1915", "IKENPHYLLIS1926")
 
     note("IKENMOSES1812", "Proven 21 Dec 2026 to be the father of Ralph Kennington, the bachelor farmer of Ballyglassoon: Ralph registered his death as \"son, present at death\". Probably \"Moses Kennington (Ralph)\" of Griffith's Valuation, so a son of Ralph Kennington (b. about 1789); that link is probable, not proven. Not the Piltown shoemaker Moses.")
-    note("IKENRICHARD1843", "Probably a son of Moses Kennington of Ballyglassoon (d. 1894): he was a Church of Ireland Kennington of the right age, his son lived and worked next to the bachelor Ralph at Ballyglassoon in 1901, and he named his eldest known son Ralph. His marriage entry leaves his father's first name blank, so this is not yet proven.")
-    note("IKENRICHARD1843", "Possible further children, read only in the index so far (all Carrick-on-Suir, father unconfirmed): Richard 1867\u201369 (cibi-7704139, 7388389, 8211229), Robert 1871 (cibi-10743929), Mary 1873 and 1878, Susan 1880 (cibi-8788460).")
+    note("IKENRICHARD1843", "Son of John Kennington, blacksmith of The Avenue (d. 1865): the Fiddown gravestone to John was put up by his son Richard, and the family chronology names Richard, blacksmith and farmer at The Avenue, as the husband of Eliza Gamble. John was dead by 1867, which is why the marriage entry leaves the father's first name blank. He worked beside his cousin Ralph, the bachelor farmer, at Ballyglassoon.")
+    note("IKENRICHARD1843", "Children found in the Piltown birth registers (images read 21 Dec 2026), all born at the Avenue to Richard Kennington and Eliza formerly Gamble: an unnamed son 9 July 1868 (entry 180, indexed as Richard), Ralph 15 July 1870, Robert 5 December 1871, Mary Anne 2 November 1873 (father first written 'Kennedy', corrected), Elizabeth 13 March 1876 and Susan 9 March 1880 (informant Eliza, mother).")
     note("IGAMBLEELIZA1845", "No death found for her 1868\u20131925 under Kennington or Kenington. She was the informant at her son Ralph's birth in 1870. Her father Francis Gamble of Cullenagh is probably connected to the Gambles of Cullenagh already in the tree (Richard Gamble, 1812\u20131907), but this has not been checked.")
     note("IKENRALPH1870_BG", "Placed 21 Dec 2026: son of Richard Kennington, blacksmith, and Eliza Gamble. He found his father drowned in Clover Pond, Bessborough Park, in September 1910. In 1915 he married Maria Power; all six children in the 1926 census have been matched to civil birth entries.")
     LOG.append("Ballyglassoon Kenningtons placed (21 Dec 2026): Moses (d. 1894) proven father of the bachelor Ralph; Richard Kennington and Eliza Gamble (m. 1867) proven parents of Ralph the blacksmith (b. 1870), whose 1915 marriage to Maria Power and six children were added.")

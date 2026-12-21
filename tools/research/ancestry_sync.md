@@ -308,7 +308,8 @@ Unknown mothers (Carr, Warren, Boyle) are on Ancestry as "Unknown", joined to th
 ## Ballyglassoon Kenningtons (added to site 21 Dec 2026) — to mirror on Ancestry
 - [ ] Moses Kennington c.1812–6 Oct 1894 (IKENMOSES1812), son of Ralph b.1789 (probable)
 - [ ] Ralph c.1840–10 Apr 1917 (IKENRALPH1839), Catherine c.1849 (IKENCATHERINE1849): children of Moses
-- [ ] Richard c.1843–11 Sep 1910 (IKENRICHARD1843) m. 24 Jul 1867 Eliza Gamble (IGAMBLEELIZA1845)
-- [ ] Children: Ralph 15 Jul 1870 (IKENRALPH1870_BG), Elizabeth 13 Mar 1876 (IKENELIZABETH1876)
+- [ ] Richard c.1843–11 Sep 1910 (IKENRICHARD1843), son of John the blacksmith (Ancestry 262557289516), m. 24 Jul 1867 Eliza Gamble (IGAMBLEELIZA1845)
+- [ ] Children: unnamed son 9 Jul 1868, Ralph 15 Jul 1870, Robert 5 Dec 1871, Mary Anne 2 Nov 1873, Elizabeth 13 Mar 1876, Susan 9 Mar 1880
+- [ ] Mary Jane (Moses & Jane) birth → 1 Nov 1878; Jane Gamble note
 - [ ] Ralph m. 10 Apr 1915 Maria Power (IPOWERMARIA1894); children Ethel Jane, William Henry, Margaret Alice, Emily, John, Phyllis
 - [ ] Images: ev-kennington-richard-1910-death, ev-kennington-moses-1894-death

@@ -5462,12 +5462,13 @@
     {
      "type": "BIRT",
      "label": "Birth",
-     "date": "31 Oct 1878",
+     "date": "1 Nov 1878",
      "sort": [
       1878,
-      10,
-      31
-     ]
+      11,
+      1
+     ],
+     "note": "Civil birth register, Piltown district, Carrick-on-Suir union (image read 21 Dec 2026): 1878, entry 166: Mary Jane, born 1 November 1878 at the Avenue; father Moses Kennington, Avenue; mother Jane Kennington formerly Gamble (cibi-9278301)."
     },
     {
      "type": "DEAT",
@@ -9446,7 +9447,9 @@
    "famc": [
     "F56"
    ],
-   "fams": [],
+   "fams": [
+    "FKENJOHN1785"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -21977,7 +21980,7 @@
    "surname": "Kennington",
    "sex": "M",
    "famc": [
-    "FKENMOSES1812"
+    "FKENJOHN1785"
    ],
    "fams": [
     "FKENRICHARD1867"
@@ -22082,6 +22085,114 @@
       0
      ],
      "note": "Elizabeth Kennington, aged 18, Carrick-on-Suir district (cide-3964772); identification probable"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENSON1868": {
+   "id": "IKENSON1868",
+   "given": "(unnamed son)",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENRICHARD1867"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "9 Jul 1868",
+     "sort": [
+      1868,
+      7,
+      9
+     ],
+     "place": "The Avenue, Bessborough, Piltown, Kilkenny, Ireland",
+     "note": "Civil birth register, Piltown district, Carrick-on-Suir union (image read 21 Dec 2026): 1868, entry 180: male, no name entered, born 9 July 1868 at the Avenue; father Richard Kennington, Avenue, farmer; mother Eliza formerly Gamble. Indexed as Richard (cibi-7388389)."
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENROBERT1871": {
+   "id": "IKENROBERT1871",
+   "given": "Robert",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENRICHARD1867"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "5 Dec 1871",
+     "sort": [
+      1871,
+      12,
+      5
+     ],
+     "place": "The Avenue, Bessborough, Piltown, Kilkenny, Ireland",
+     "note": "Civil birth register, Piltown district, Carrick-on-Suir union (image read 21 Dec 2026): 1871: Robert, born 5 December 1871 at the Avenue; father Richard Kennington, Avenue, farmer; mother Eliza formerly Gamble; informant Eliza Kennington, her mark, mother (cibi-10743929)."
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENMARYANNE1873": {
+   "id": "IKENMARYANNE1873",
+   "given": "Mary Anne",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENRICHARD1867"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "2 Nov 1873",
+     "sort": [
+      1873,
+      11,
+      2
+     ],
+     "place": "The Avenue, Bessborough, Piltown, Kilkenny, Ireland",
+     "note": "Civil birth register, Piltown district, Carrick-on-Suir union (image read 21 Dec 2026): 1873, entry 465: Mary Anne, born 2 November 1873 at the Avenue; father Richard Kennedy [sic, corrected to Kennington], Avenue, smith; mother Eliza Kennington formerly Gamble (cibi-8750103, amendment cibi-10271979)."
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENSUSAN1880": {
+   "id": "IKENSUSAN1880",
+   "given": "Susan",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENRICHARD1867"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "9 Mar 1880",
+     "sort": [
+      1880,
+      3,
+      9
+     ],
+     "place": "The Avenue, Bessborough, Piltown, Kilkenny, Ireland",
+     "note": "Civil birth register, Piltown district, Carrick-on-Suir union (image read 21 Dec 2026): 1880: Susan, born 9 March 1880 at the Avenue; father Richard Kennington, Avenue, farmer; mother Eliza Kennington formerly Gamble; informant Eliza Kennington, mother; registered 30 April 1880 (cibi-8788460)."
     }
    ],
    "media": [],
@@ -24630,8 +24741,7 @@
    "wife": null,
    "chil": [
     "IKENRALPH1839",
-    "IKENCATHERINE1849",
-    "IKENRICHARD1843"
+    "IKENCATHERINE1849"
    ],
    "events": []
   },
@@ -24649,8 +24759,12 @@
    "husb": "IKENRICHARD1843",
    "wife": "IGAMBLEELIZA1845",
    "chil": [
+    "IKENSON1868",
     "IKENRALPH1870_BG",
-    "IKENELIZABETH1876"
+    "IKENROBERT1871",
+    "IKENMARYANNE1873",
+    "IKENELIZABETH1876",
+    "IKENSUSAN1880"
    ],
    "events": [
     {
@@ -24666,6 +24780,15 @@
      "note": "Civil marriage register (image read 21 Dec 2026), Church of Ireland, by licence: Richard Kennington, full age, bachelor, farmer, of Bessborough, Co. Kilkenny, father ... Kennington (first name left blank), farmer; Eliza Gamble, spinster, of Cullenagh, daughter of Francis Gamble, farmer. Witnesses Edward Blackmore and Joseph Thompson (irishgenealogy.ie cima-3127000)."
     }
    ]
+  },
+  "FKENJOHN1785": {
+   "id": "FKENJOHN1785",
+   "husb": "I262557289516",
+   "wife": null,
+   "chil": [
+    "IKENRICHARD1843"
+   ],
+   "events": []
   },
   "FKENRALPH1915": {
    "id": "FKENRALPH1915",
@@ -24926,7 +25049,8 @@
    "Birthplace corrected to the Avenue, Piltown (civil birth register, Piltown district, entry 6, 1912: 'Richard Percy', father James Kennington, farmer, the Avenue; mother Margaret Kennington formerly Kennington; informant Ellie Kennington, present at birth). Ellie was probably Maggie's sister Ellen."
   ],
   "I262553185316": [
-   "A 1858 marriage to William Godby was attached to this Jane, who was 13 at the time. It belongs to a different Jane Gamble and was detached."
+   "A 1858 marriage to William Godby was attached to this Jane, who was 13 at the time. It belongs to a different Jane Gamble and was detached.",
+   "Her maiden name Gamble is confirmed by the Piltown birth registers: Mary Jane (1 November 1878) and a cancelled 1869 entry (a son born 11 December 1869 at the Avenue, father Moses Kennington, mother Jane formerly Gamble) both name her. Eliza Gamble, who married Richard Kennington of the Avenue in 1867, was a daughter of Francis Gamble of Cullenagh, so the two Kennington wives were Cullenagh Gambles, probably cousins."
   ],
   "I262557103200": [
    "Australian records (Sydney Anglican registers, Australian death index) were detached: this couple lived and died in Co. Waterford, so those records belong to another Gamble family.",
@@ -25558,15 +25682,22 @@
   "IDANIELMARGARETB1907": [
    "Split off 21 Dec 2026 from her aunt Margaret (born about 1882), with whom she had been merged. She is the Margaret aged 4 in Richard and Lizzie Daniel's house in 1911 and 'Margaret B.', 19, assisting on the farm in 1926, so born about 1907, the eldest of their three daughters."
   ],
+  "I262557103932": [
+   "His birth entry has been read: Piltown (Whitechurch) register 1867, entry 483, a son of Ralph Kennington, Corlahan, farmer, and Margaret formerly Lyndon (cibi-7704139)."
+  ],
+  "IKENCATHERINE1849": [
+   "Possibly the Kate Kennington who died in the Carrick-on-Suir district in 1902 aged 54 (cide-4561709); not yet read."
+  ],
+  "IGAMBLEELIZA1845": [
+   "Searched 21 Dec 2026: no death 1868–1945 under Kennington, Kenington or Kinnington in Carrick-on-Suir, Waterford, Thomastown, Kilkenny, Callan, Clonmel or Dungarvan, and not found in the 1901 or 1911 census. Richard was 'married' in 1901 but she was not in his house. Her father Francis is not yet placed among the Cullenagh Gambles; a son of George Gamble (d. 1813), and so a brother of Richard Gamble (1812–1907), would fit, but this is unproven.",
+   "No death found for her 1868–1925 under Kennington or Kenington. She was the informant at her son Ralph's birth in 1870. Her father Francis Gamble of Cullenagh is probably connected to the Gambles of Cullenagh already in the tree (Richard Gamble, 1812–1907), but this has not been checked."
+  ],
   "IKENMOSES1812": [
    "Proven 21 Dec 2026 to be the father of Ralph Kennington, the bachelor farmer of Ballyglassoon: Ralph registered his death as \"son, present at death\". Probably \"Moses Kennington (Ralph)\" of Griffith's Valuation, so a son of Ralph Kennington (b. about 1789); that link is probable, not proven. Not the Piltown shoemaker Moses."
   ],
   "IKENRICHARD1843": [
-   "Probably a son of Moses Kennington of Ballyglassoon (d. 1894): he was a Church of Ireland Kennington of the right age, his son lived and worked next to the bachelor Ralph at Ballyglassoon in 1901, and he named his eldest known son Ralph. His marriage entry leaves his father's first name blank, so this is not yet proven.",
-   "Possible further children, read only in the index so far (all Carrick-on-Suir, father unconfirmed): Richard 1867–69 (cibi-7704139, 7388389, 8211229), Robert 1871 (cibi-10743929), Mary 1873 and 1878, Susan 1880 (cibi-8788460)."
-  ],
-  "IGAMBLEELIZA1845": [
-   "No death found for her 1868–1925 under Kennington or Kenington. She was the informant at her son Ralph's birth in 1870. Her father Francis Gamble of Cullenagh is probably connected to the Gambles of Cullenagh already in the tree (Richard Gamble, 1812–1907), but this has not been checked."
+   "Son of John Kennington, blacksmith of The Avenue (d. 1865): the Fiddown gravestone to John was put up by his son Richard, and the family chronology names Richard, blacksmith and farmer at The Avenue, as the husband of Eliza Gamble. John was dead by 1867, which is why the marriage entry leaves the father's first name blank. He worked beside his cousin Ralph, the bachelor farmer, at Ballyglassoon.",
+   "Children found in the Piltown birth registers (images read 21 Dec 2026), all born at the Avenue to Richard Kennington and Eliza formerly Gamble: an unnamed son 9 July 1868 (entry 180, indexed as Richard), Ralph 15 July 1870, Robert 5 December 1871, Mary Anne 2 November 1873 (father first written 'Kennedy', corrected), Elizabeth 13 March 1876 and Susan 9 March 1880 (informant Eliza, mother)."
   ]
  },
  "corrections": [
