@@ -2507,6 +2507,7 @@ def ballyglassoon_kenningtons_21dec2026(d):
         "Civil birth register (image read 21 Dec 2026), Carrick-on-Suir district, 1870, entry 474: Ralph, born 15 July 1870 at the Avenue; "
         "father Richard Kennington, Avenue, farmer; mother Eliza Kennington formerly Gamble; informant the mother; registered 2 September 1870 (cibi-8211432)."))
     r["events"].append(e("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], BG, "1911 census: Ralph Kennington 40, blacksmith"))
+    r["events"].append(e("DEAT", "Death", "1947", [1947, 0, 0], None, "Year from the Kennington family chronology; register not yet read"))
     child("FKENRICHARD1867", "IKENRALPH1870_BG")
     person("IKENELIZABETH1876", "Elizabeth", "Kennington", "F", [
         e("BIRT", "Birth", "13 Mar 1876", [1876, 3, 13], AV, "Civil birth register: born 13 March 1876 at the Avenue; father Richard Kenington, smith; mother Eliza formerly Gamble (cibi-9192612, entry 279)"),
@@ -2515,7 +2516,7 @@ def ballyglassoon_kenningtons_21dec2026(d):
 
     AVB = "Civil birth register, Piltown district, Carrick-on-Suir union (image read 21 Dec 2026): "
     for pid, g, s, dt, so, txt in [
-            ("IKENSON1868", "(unnamed son)", "M", "9 Jul 1868", [1868, 7, 9], "1868, entry 180: male, no name entered, born 9 July 1868 at the Avenue; father Richard Kennington, Avenue, farmer; mother Eliza formerly Gamble. Indexed as Richard (cibi-7388389)."),
+            ("IKENSON1868", "Richard", "M", "9 Jul 1868", [1868, 7, 9], "1868, entry 180: male, no name entered, born 9 July 1868 at the Avenue; father Richard Kennington, Avenue, farmer; mother Eliza formerly Gamble. Indexed as Richard (cibi-7388389)."),
             ("IKENROBERT1871", "Robert", "M", "5 Dec 1871", [1871, 12, 5], "1871: Robert, born 5 December 1871 at the Avenue; father Richard Kennington, Avenue, farmer; mother Eliza formerly Gamble; informant Eliza Kennington, her mark, mother (cibi-10743929)."),
             ("IKENMARYANNE1873", "Mary Anne", "F", "2 Nov 1873", [1873, 11, 2], "1873, entry 465: Mary Anne, born 2 November 1873 at the Avenue; father Richard Kennedy [sic, corrected to Kennington], Avenue, smith; mother Eliza Kennington formerly Gamble (cibi-8750103, amendment cibi-10271979)."),
             ("IKENSUSAN1880", "Susan", "F", "9 Mar 1880", [1880, 3, 9], "1880: Susan, born 9 March 1880 at the Avenue; father Richard Kennington, Avenue, farmer; mother Eliza Kennington formerly Gamble; informant Eliza Kennington, mother; registered 30 April 1880 (cibi-8788460).")]:

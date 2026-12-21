@@ -305,11 +305,11 @@ Unknown mothers (Carr, Warren, Boyle) are on Ancestry as "Unknown", joined to th
 - The 23 missing person links on uploaded images were all added and checked image by image (Ancestry's suggestion list only responds to real keyboard selection, not scripted clicks).
 - Lizzie Kennington's Ancestry birth changed from 1880 to Abt. 1874, with the census evidence in the description; site biography and notes updated to match. Lead: Eliza Kennington, Carrick-on-Suir birth 1871 (cibi-10742709), register image not yet read.
 
-## Ballyglassoon Kenningtons (added to site 21 Dec 2026) — to mirror on Ancestry
-- [ ] Moses Kennington c.1812–6 Oct 1894 (IKENMOSES1812), son of Ralph b.1789 (probable)
-- [ ] Ralph c.1840–10 Apr 1917 (IKENRALPH1839), Catherine c.1849 (IKENCATHERINE1849): children of Moses
-- [ ] Richard c.1843–11 Sep 1910 (IKENRICHARD1843), son of John the blacksmith (Ancestry 262557289516), m. 24 Jul 1867 Eliza Gamble (IGAMBLEELIZA1845)
-- [ ] Children: unnamed son 9 Jul 1868, Ralph 15 Jul 1870, Robert 5 Dec 1871, Mary Anne 2 Nov 1873, Elizabeth 13 Mar 1876, Susan 9 Mar 1880
-- [ ] Mary Jane (Moses & Jane) birth → 1 Nov 1878; Jane Gamble note
-- [ ] Ralph m. 10 Apr 1915 Maria Power (IPOWERMARIA1894); children Ethel Jane, William Henry, Margaret Alice, Emily, John, Phyllis
-- [ ] Images: ev-kennington-richard-1910-death, ev-kennington-moses-1894-death
+## Ballyglassoon Kenningtons (site and Ancestry, 21 Dec 2026)
+- [x] Richard 262823388087 (son of John 262557289516) m. Eliza Gamble 262823388097 (marriage fact, death transcription, 1901 residence)
+- [x] Children: Richard 262823388106, Ralph 262823388115, Robert 262823388125, Mary Anne 262823388132, Elizabeth 262823388140, Susan 262823388147 (birth transcriptions)
+- [x] Ralph m. Maria Power 262823388208 (1915); Ethel Jane 262823388216, William Henry 262823388223, Margaret Alice 262823388241, Emily 262823388255, John 262823388261, Phyllis 262823388268; residences 1901/1911/1926
+- [x] Moses c.1812–1894 262823388281 (son of Ralph 262557289520); Ralph c.1840–1917 262823388333; Catherine 262823388342
+- [x] Mary Jane 262553185320: birth description gives 1 Nov 1878 (date field still 31 Oct)
+- [x] Images uploaded: Richard 1910 death (Richard), Moses 1894 death (Moses)
+- [ ] Link secondary people on the images: Ralph 1870 on Richard's death; Ralph 1840 on Moses's death

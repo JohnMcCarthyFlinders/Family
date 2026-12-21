@@ -20693,6 +20693,17 @@
      ],
      "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
      "note": "1911 census: Ralph Kennington 40, blacksmith"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1947",
+     "sort": [
+      1947,
+      0,
+      0
+     ],
+     "note": "Year from the Kennington family chronology; register not yet read"
     }
    ]
   },
@@ -22093,7 +22104,7 @@
   },
   "IKENSON1868": {
    "id": "IKENSON1868",
-   "given": "(unnamed son)",
+   "given": "Richard",
    "surname": "Kennington",
    "sex": "M",
    "famc": [
