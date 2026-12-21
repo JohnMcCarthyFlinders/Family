@@ -21095,9 +21095,11 @@
   "IMILLARDORA1872": {
    "id": "IMILLARDORA1872",
    "given": "Dora",
-   "surname": "Millar",
+   "surname": "Miller",
    "sex": "F",
-   "famc": [],
+   "famc": [
+    "FMILLERDAVID"
+   ],
    "fams": [
     "FDANIELWILL1897"
    ],
@@ -21127,7 +21129,9 @@
     }
    ],
    "media": [],
-   "aka": [],
+   "aka": [
+    "Dora Millar"
+   ],
    "cites": []
   },
   "IQUIGLEYHANNAH1875": {
@@ -21529,6 +21533,33 @@
      ],
      "place": "Ballyquin, Portlaw, Waterford, Ireland",
      "note": "Farmer of Ballyquin, Portlaw, named in his daughter Hannah's marriage register and in John Quigley's two months earlier"
+    }
+   ]
+  },
+  "IMILLERDAVID": {
+   "id": "IMILLERDAVID",
+   "given": "David",
+   "surname": "Miller",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FMILLERDAVID"
+   ],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "25 Nov 1897",
+     "sort": [
+      1897,
+      11,
+      25
+     ],
+     "place": "Dunleckney, Carlow, Ireland",
+     "note": "Farmer of Dunleckney parish, named in his daughter Dora's marriage register, which he also witnessed"
     }
    ]
   }
@@ -23756,8 +23787,8 @@
       11,
       25
      ],
-     "place": "Carlow district, Ireland",
-     "note": "Civil register index, irishgenealogy.ie, Carlow district, 25 November 1897 (cima-2146387; image marriage_returns/marriages_1898/10408/5790108a.pdf, NOT YET READ)"
+     "place": "Bagenalstown, Dunleckney, Carlow, Ireland",
+     "note": "Civil marriage register (image read 21 Dec 2026), Bagenalstown, parish of Dunleckney, Co. Carlow, entry 20, 25 November 1897: Wm Prior Daniel, full age, bachelor, farmer, of Raheenarran, Kilmoganny, son of Henry Daniel, farmer; Dora Miller, full age, spinster, of Dunleckney parish, daughter of David Miller, farmer. Church of Ireland, by licence. Witnesses David Miller and Gertr. Eaton Brown"
     }
    ]
   },
@@ -23839,6 +23870,15 @@
    "wife": null,
    "chil": [
     "IQUIGLEYHANNAH1875"
+   ],
+   "events": []
+  },
+  "FMILLERDAVID": {
+   "id": "FMILLERDAVID",
+   "husb": "IMILLERDAVID",
+   "wife": null,
+   "chil": [
+    "IMILLARDORA1872"
    ],
    "events": []
   }
@@ -24645,7 +24685,8 @@
   "IDANIELWILLIAMP1858": [
    "Added 20 Dec 2026, NOT attached to parents. The William Daniel who farmed at Raheenarran beside George. Two marriages found in the civil index on 20 Dec 2026: Dora Millar in the Carlow district on 25 November 1897, and, after Dora's death, Hannah Quigley in the Callan district on 25 March 1908. Hannah's brother William Quigley was living with them in 1911, which confirms the identification. His two children, Harry and Elizabeth, were born to Dora about 1899 and 1900 and were still at home, unmarried, in 1926, by which time he was a widower again and returned as Presbyterian rather than Church of Ireland. The 1901 return gives him a BROTHER Michael, aged 63, so Michael was born about 1838: too early for both to be sons of James Daniel (born 1824). Their father is unknown, and as both were born before 1864 the marriage register images are the only route to his name.",
    "George Daniel of the neighbouring Raheenarran house turned out to be a son of Henry Daniel, not James (marriage register, 15 Oct 1891, read 21 Dec 2026). William and his brother Michael, born about 1838, are therefore likely to be Henry's sons too, which would make all three brothers, but no register has yet been read for William. His own marriage entry of 25 March 1908 in the Callan district (cima-2031445) has still not been seen. That record carries TWO images, 5654774.pdf and 5654772.pdf; 5654774 was read on 21 Dec 2026 and holds a different entry (John Quigley and Elizabeth Jane Ruck, 16 January 1908), so the entry wanted is on 5654772.pdf.",
-   "PROVEN 21 Dec 2026. His marriage register of 25 March 1908 names his father as Henry Daniel, farmer, and his own residence as Raheenarran, Kilmaganny. That is the same father named in George Daniel's 1891 marriage, so George and William were brothers, both sons of Henry Daniel, and the brother Michael (aged 63 in 1901) was a third. The entry also calls him a widower, which confirms that Dora Millar died between the 1901 census and March 1908. The marriage was at Clonegam, Co. Waterford, Hannah's own parish, not in Kilkenny, which is why earlier searches of the Carrick-on-Suir and Kilkenny registers missed it."
+   "PROVEN 21 Dec 2026. His marriage register of 25 March 1908 names his father as Henry Daniel, farmer, and his own residence as Raheenarran, Kilmaganny. That is the same father named in George Daniel's 1891 marriage, so George and William were brothers, both sons of Henry Daniel, and the brother Michael (aged 63 in 1901) was a third. The entry also calls him a widower, which confirms that Dora Millar died between the 1901 census and March 1908. The marriage was at Clonegam, Co. Waterford, Hannah's own parish, not in Kilkenny, which is why earlier searches of the Carrick-on-Suir and Kilkenny registers missed it.",
+   "His first marriage register (Bagenalstown, Co. Carlow, 25 November 1897) calls him a bachelor of Raheenarran, Kilmoganny, and names his father as Henry Daniel, farmer. That is the third register to give Henry as the father of the Raheenarran brothers, after George's in 1891 and William's own second marriage in 1908, so the identification no longer rests on one entry."
   ],
   "IQUIGLEYHANNAH1875": [
    "Added 20 Dec 2026. Her surname was confirmed by the civil marriage index (Callan, 25 March 1908) and by the 1911 census, where her brother William Quigley, 34, born Co. Waterford, was living in the house at Raheenarran.",
@@ -24663,13 +24704,18 @@
   ],
   "IDANHENRYJR": [
    "His son George was identified on 21 Dec 2026 from George's 1891 marriage register, which names the father as Henry Daniel, farmer. Until then this couple had no children recorded. George farmed at Raheenarran, beside James Daniel's family, and William Prior Daniel and his brother Michael (born about 1838) are likely to be Henry's sons as well.",
-   "Two of his sons are now identified from their marriage registers: George (1891) and William Prior (1908), both of Raheenarran. A third brother, Michael, born about 1838, was living with William in 1901. Henry himself was still being described as a farmer in 1891 and died in 1896 in the Carrick-on-Suir district."
+   "Two of his sons are now identified from their marriage registers: George (1891) and William Prior (1908), both of Raheenarran. A third brother, Michael, born about 1838, was living with William in 1901. Henry himself was still being described as a farmer in 1891 and died in 1896 in the Carrick-on-Suir district.",
+   "Three marriage registers now name a Henry Daniel, farmer, as the father of the Raheenarran brothers: George's in 1891 and William Prior's in 1897 and 1908. None gives a townland, so the link to this Henry still rests on his being the only Henry of that generation in the tree."
   ],
   "IMILLARDORA1872": [
-   "Dead by 25 March 1908: her husband William was entered as a widower in the register when he married Hannah Quigley that day."
+   "Dead by 25 March 1908: her husband William was entered as a widower in the register when he married Hannah Quigley that day.",
+   "Her surname is written Miller, not Millar, in her marriage register of 25 November 1897, both for her and for her father David Miller, farmer, of Dunleckney parish, Co. Carlow; the civil index spells it Millar. She was living in Dunleckney parish at the marriage and died between the 1901 census and March 1908, when William remarried as a widower."
   ],
   "IQUIGLEYJAMES": [
    "Added 21 Dec 2026 from the marriage registers of his daughter Hannah (Clonegam, 25 March 1908) and of John Quigley (Owning, 16 January 1908), both of which name James Quigley, farmer, of Ballyquin, Portlaw, Co. Waterford, as father. A William Quigley, 34, born Co. Waterford, was living with Hannah and William Daniel at Raheenarran in 1911 and is likely another son."
+  ],
+  "IMILLERDAVID": [
+   "Added 21 Dec 2026 from his daughter Dora's marriage register (Bagenalstown, 25 November 1897), which names him as David Miller, farmer, and which he witnessed."
   ]
  },
  "corrections": [
@@ -24765,7 +24811,8 @@
   "1926 Census of the Irish Free State (20 Dec 2026): households found for the Kenningtons of Ballyglassoon, Corloughan and Ballygowan, Sarah Carr at Raheenarran, the Daniels of Dowling, Blackbog and Raheenarran, three Gamble households at Cullenagh, the Cummings of Knocklofty, William Coman at Clareen, John Lyndon at Gortrush, Norah Fitzgerald's split household at Kilfinnane and Mortlestown, Maurice Fitzgerald the Mortlestown doctor, and Patrick Joseph Kickham at Enniscorthy. Nine people added.",
   "Civil register index searches (20 Dec 2026): George Daniel m. Annie Switzer 1891 and William Prior Daniel m. Dora Millar 1897 and Hannah Quigley 1908, all registering in CALLAN or Carlow, not Carrick-on-Suir; Arthur Carr m. Mary McCarthy 1923; Jane Switzer d. 1912; two candidates for Kate Dillon's death. Eleven people added; no register images read yet.",
   "Four marriage register images read (21 Dec 2026): Richard Daniel junior proven son of Richard Daniel of Dowling; Hannah Power proven daughter of JOHN Power of Tobernabrone, not William; Robert Daniel proven son of Thomas Daniel of Blackbog; George Daniel of Raheenarran shown to be a son of HENRY Daniel, not James, and attached to Henry Daniel junior and Eliza Deacon. Five people added.",
-  "William Prior Daniel's 1908 marriage register read (21 Dec 2026): his father was Henry Daniel, the same as George Daniel's, so the two Raheenarran farmers were brothers; Hannah Quigley proven daughter of James Quigley of Ballyquin."
+  "William Prior Daniel's 1908 marriage register read (21 Dec 2026): his father was Henry Daniel, the same as George Daniel's, so the two Raheenarran farmers were brothers; Hannah Quigley proven daughter of James Quigley of Ballyquin.",
+  "William Prior Daniel's first marriage register read (21 Dec 2026): Bagenalstown, 25 Nov 1897, a bachelor of Raheenarran, son of Henry Daniel; Dora's surname corrected to Miller and her father David Miller added."
  ],
  "merged": {
   "I262552335896": "I262552335905",

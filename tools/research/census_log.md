@@ -296,7 +296,7 @@ Full image lists, re-checked 21 Dec 2026:
 | Record | Images |
 |---|---|
 | cima-2031445 William Daniel & Hannah Quigley 1908 | `marriages_1908/10048/5654774.pdf` (John Quigley entry), `marriages_1908/10048/5654772.pdf` (the right one; both read) |
-| cima-2146387 William Daniel & Dora Millar 1897 | `marriages_1898/10408/5790108a.pdf`, `5790112.pdf`, `5790108.pdf`, `5790110.pdf` (four) |
+| cima-2146387 William Daniel & Dora Miller 1897 | four images; the entry is on **`marriages_1898/10408/5790112.pdf`** (read 21 Dec 2026) |
 | cibi-10721001 Richard Daniel birth 1873 | `birth_returns/births_1873/03194/2170975.pdf` |
 | cide-5771080 Kate McCarthy d. 1920 | `deaths_returns/deaths_1920/05120/4408685.pdf` |
 | cide-3343910 Kate McCarthy d. 1922 | `deaths_returns/deaths_1922/05070/4390243.pdf` |
@@ -314,9 +314,16 @@ Entry 86, 25 March 1908, the parish church of Clonegam: **William Prior Daniel, 
 ## Register images are now on the site
 All five are in `data/evidence.json` with the images under `media/evidence/`, each linked to the original PDF on irishgenealogy.ie, and attached to the people they name. `certainty.py` reads evidence.json, so they also feed the proven/probable levels.
 
+## 1897, Bagenalstown, Co. Carlow — William Prior Daniel's first marriage (read 21 Dec 2026)
+Entry 20, 25 November 1897, parish of Dunleckney: **Wm Prior Daniel, full age, BACHELOR**, farmer, of Raheenarran, Kilmoganny, son of **Henry Daniel, farmer**; **Dora Miller**, spinster, of Dunleckney parish, daughter of **David Miller, farmer**. By licence. Witnesses David Miller and Gertr. Eaton Brown.
+- **A third register naming Henry Daniel**, after George's 1891 and William's 1908. The Henry identification no longer rests on a single entry.
+- **Her surname is Miller in the register**, for both her and her father; the civil index spells it Millar. Corrected in the tree, with Millar kept as an alternative.
+- **David Miller added**, proven as her father.
+- William is a **bachelor** here, so 1897 was his first marriage and Dora his first wife.
+
 ## Still wanted
 1. ~~William Daniel and Hannah Quigley~~ — **done 21 Dec 2026.** Would confirm William's father as Henry and settle the third Raheenarran brother.
-2. `birth_returns/births_1873/03194/2170975.pdf` — Richard Daniel born 1873, Carrick-on-Suir. Would fix Richard junior's birth year.
+1. `birth_returns/births_1873/03194/2170975.pdf` — Richard Daniel born 1873, Carrick-on-Suir. Would fix Richard junior's birth year.
 3. The two Kate McCarthy death images, 1920 and 1922, Kilmallock.
 
 **Note on image URLs:** only the full file path works. The directory on its own, such as `.../marriages_1898/10408/`, returns 403; there is no index page.

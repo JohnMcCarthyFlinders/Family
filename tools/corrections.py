@@ -1058,6 +1058,7 @@ def apply(d):
     registers_20dec2026(d)
     registers_read_21dec2026(d)
     register_william_prior_21dec2026(d)
+    register_dora_miller_21dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2333,3 +2334,34 @@ def register_william_prior_21dec2026(d):
     note("IMILLARDORA1872", "Dead by 25 March 1908: her husband William was entered as a widower in the register when he married Hannah Quigley that day.")
     person_name = P[W]
     LOG.append("William Prior Daniel's 1908 marriage register read (21 Dec 2026): his father was Henry Daniel, the same as George Daniel's, so the two Raheenarran farmers were brothers; Hannah Quigley proven daughter of James Quigley of Ballyquin.")
+
+
+def register_dora_miller_21dec2026(d):
+    """21 Dec 2026: William Prior Daniel's first marriage register (Bagenalstown, 25 Nov 1897) read. It names
+    Henry Daniel as his father a third time and gives Dora's father as David Miller. Runs once."""
+    P, F = d["people"], d["families"]
+    DO = "IMILLARDORA1872"
+    if DO not in P or "IMILLERDAVID" in P:
+        return
+    P[DO]["surname"] = "Miller"
+    P[DO].setdefault("aka", [])
+    if "Dora Millar" not in P[DO]["aka"]: P[DO]["aka"].append("Dora Millar")
+    P["IMILLERDAVID"] = {"id": "IMILLERDAVID", "given": "David", "surname": "Miller", "sex": "M",
+        "famc": [], "fams": ["FMILLERDAVID"], "media": [], "aka": [], "cites": [],
+        "events": [{"type": "OCCU", "label": "Occupation", "date": "25 Nov 1897", "sort": [1897, 11, 25],
+                    "place": "Dunleckney, Carlow, Ireland",
+                    "note": "Farmer of Dunleckney parish, named in his daughter Dora's marriage register, which he also witnessed"}]}
+    F["FMILLERDAVID"] = {"id": "FMILLERDAVID", "husb": "IMILLERDAVID", "wife": None, "chil": [DO], "events": []}
+    if "FMILLERDAVID" not in P[DO]["famc"]: P[DO]["famc"].append("FMILLERDAVID")
+    for x in F.get("FDANIELWILL1897", {}).get("events", []):
+        if x["type"] == "MARR":
+            x["place"] = "Bagenalstown, Dunleckney, Carlow, Ireland"
+            x["note"] = ("Civil marriage register (image read 21 Dec 2026), Bagenalstown, parish of Dunleckney, Co. Carlow, "
+                         "entry 20, 25 November 1897: Wm Prior Daniel, full age, bachelor, farmer, of Raheenarran, Kilmoganny, "
+                         "son of Henry Daniel, farmer; Dora Miller, full age, spinster, of Dunleckney parish, daughter of "
+                         "David Miller, farmer. Church of Ireland, by licence. Witnesses David Miller and Gertr. Eaton Brown")
+    note(DO, "Her surname is written Miller, not Millar, in her marriage register of 25 November 1897, both for her and for her father David Miller, farmer, of Dunleckney parish, Co. Carlow; the civil index spells it Millar. She was living in Dunleckney parish at the marriage and died between the 1901 census and March 1908, when William remarried as a widower.")
+    note("IMILLERDAVID", "Added 21 Dec 2026 from his daughter Dora's marriage register (Bagenalstown, 25 November 1897), which names him as David Miller, farmer, and which he witnessed.")
+    note("IDANIELWILLIAMP1858", "His first marriage register (Bagenalstown, Co. Carlow, 25 November 1897) calls him a bachelor of Raheenarran, Kilmoganny, and names his father as Henry Daniel, farmer. That is the third register to give Henry as the father of the Raheenarran brothers, after George's in 1891 and William's own second marriage in 1908, so the identification no longer rests on one entry.")
+    note("IDANHENRYJR", "Three marriage registers now name a Henry Daniel, farmer, as the father of the Raheenarran brothers: George's in 1891 and William Prior's in 1897 and 1908. None gives a townland, so the link to this Henry still rests on his being the only Henry of that generation in the tree.")
+    LOG.append("William Prior Daniel's first marriage register read (21 Dec 2026): Bagenalstown, 25 Nov 1897, a bachelor of Raheenarran, son of Henry Daniel; Dora's surname corrected to Miller and her father David Miller added.")
