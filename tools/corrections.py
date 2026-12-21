@@ -1066,6 +1066,7 @@ def apply(d):
     ballyglassoon_kenningtons_21dec2026(d)
     kennington_carr_deaths_21dec2026(d)
     carr_aghaboe_21dec2026(d)
+    hints_review_21dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2625,6 +2626,24 @@ def carr_aghaboe_21dec2026(d):
     note("ICARREVELYN", "Placed as a daughter of Henry Carr and Mary Warren: her 1884 marriage names her father as Henry Carr, farmer, of Abbeyleix, and he was a witness. Her birth was before civil registration (1864), so it is not yet confirmed. WikiTree suggested her as a possible daughter.")
     note("ICARRHENRY1828", "Local leads on his origin, 21 Dec 2026. (1) The Carrs were an established Church of Ireland gentry and clerical family at Aghaboe, where Henry was a steward in 1855: Thomas Carr was vicar of Aghaboe in 1744; Aghaboe House was the seat of 'Rev. Dr Carr' in 1777; Thomas Carr held 593 acres around Aghaboe in 1797; Rev. Thomas Carpenter Carr of Aghaboe married Frances Susanna Mongan in 1812; a George Carr is named at Aghaboe in 1841; and in Griffith's Valuation (Queen's County, about 1850) Thomas Carr was still lessor of the Keelough and Farraneglish glebe lands in Aghaboe (laoishouses.wordpress.com, 'More Minor than Major'). (2) Griffith's also lists a Henry Carr occupying land at Ballyroan, parish of Ballyroan, barony of Cullenagh, leased from Wm. N. Guinness, a few miles from Abbeyleix. That Henry is a candidate for the father, 'Henry Carr, farmer', named in the 1855 marriage. Neither link is proven, but together they point to an Irish Carr family in Queen's County rather than a Scottish one. Ruled out: Henry Kerr, who died at Abbeyleix on 23 December 1881 aged 74 (no occupation; informant Mary Kate Kerr); John Carr, a labourer who died in Abbeyleix workhouse in 1878; and Maudlin Carr, a foundling who died in 1872.")
     LOG.append("Carr family (21 Dec 2026): Evelyn Alice Carr (m. John Richard Ashe 1884) and George Andrew Carr's marriage to Henrietta Johnstone (1889) added from registers; Aghaboe Carrs and Griffith's Henry Carr of Ballyroan noted as leads on Henry Carr's origin.")
+
+
+def hints_review_21dec2026(d):
+    """21 Dec 2026: Ancestry record hints for John's direct ancestors (generations 2 to 4) reviewed.
+    Matching records were accepted on Ancestry as citations; new details are added here. Runs once."""
+    P = d["people"]
+    c = P.get("I262552053080")
+    if not c or any(e.get("place") == "Mount Jerome Crematorium, Dublin, Ireland" for e in c["events"]):
+        return
+    c["events"].append({"type": "CREM", "label": "Cremation", "date": "Jun 2001", "sort": [2001, 6, 0], "place": "Mount Jerome Crematorium, Dublin, Ireland",
+        "note": "Irish Independent obituaries index (Ancestry): Catherine Kickham McCarthy, of Mount Merrion, Co. Dublin, wife of Robert; cremated at Mount Jerome."})
+    c["events"].append({"type": "RESI", "label": "Residence", "date": "2001", "sort": [2001, 0, 0], "place": "Mount Merrion, Dublin, Ireland",
+        "note": "Irish Independent obituaries index (Ancestry), 2001."})
+    note("I262552727468", "Find a Grave (Ancestry index) gives her death as 30 April 1930, buried at Turkstown; the tree has 2 May 1930, the date of her burial in Jim Kennington's register notes. The civil index puts the death in the June quarter of 1930 (Thomastown district). The register entry would settle the day.")
+    note("I262552326857", "Her marriage to Maurice Fitzgerald is dated 22 February 1870 in the Catholic parish register (Ancestry, Ireland Catholic Parish Registers) and 23 February 1870 in the tree. In the 1851 Co. Cork census collection she is Catherine Byrnes, about 5, at Graig, with her parents Eugene and Bridget Byrnes, which agrees with the tree's parents.")
+    note("I262552053082", "Ancestry hints for a Reginald McCarthy at Burslem (1911 England census) and a Gerald McCarthy at Garrane More, Grean (1901 census, parents Patrick and Hanaria) were checked and ignored: neither fits his Kilfinane birth or his parents.")
+    note("I262557081310", "The 1911 census hint for 'Ralph Kennington, 72, Ballyglassoon' belongs to his cousin the bachelor Ralph (c.1840\u20131917); this Ralph died in 1905. Ignored on Ancestry.")
+    LOG.append("Ancestry record hints reviewed for John's direct ancestors (generations 2\u20134), 21 Dec 2026: matching records accepted as citations only; wrong-person hints ignored; new details added for Catherine Kickham (cremation, Mount Merrion).")
 
 def lizzie_birth_21dec2026(d):
     """21 Dec 2026: Lizzie (Eliza) Kennington's civil birth register read: 11 April 1871 at Corlahan. Runs once."""

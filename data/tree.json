@@ -378,6 +378,30 @@
       2
      ],
      "place": "Abbey House, Enniscorthy, Wexford, Ireland"
+    },
+    {
+     "type": "CREM",
+     "label": "Cremation",
+     "date": "Jun 2001",
+     "sort": [
+      2001,
+      6,
+      0
+     ],
+     "place": "Mount Jerome Crematorium, Dublin, Ireland",
+     "note": "Irish Independent obituaries index (Ancestry): Catherine Kickham McCarthy, of Mount Merrion, Co. Dublin, wife of Robert; cremated at Mount Jerome."
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2001",
+     "sort": [
+      2001,
+      0,
+      0
+     ],
+     "place": "Mount Merrion, Dublin, Ireland",
+     "note": "Irish Independent obituaries index (Ancestry), 2001."
     }
    ],
    "media": [
@@ -25160,7 +25184,8 @@
   ],
   "I262552326857": [
    "Two copies of Kate Byrane, wife of Maurice Fitzgerald, were merged.",
-   "The 1901 census return for Mortlestown house 17 gives her as 'Catherine Fitzgerald', 50, a widowed annuitant born in Co. Cork, with her sister Bridget Byrne (42, also born Co. Cork) and a granddaughter Catherine McCarthy, aged 3. That granddaughter is Kathleen, daughter of Thomas Patrick McCarthy and Norah, who was staying with her grandmother while her own family were at Kilfinnane; she appears in both returns."
+   "The 1901 census return for Mortlestown house 17 gives her as 'Catherine Fitzgerald', 50, a widowed annuitant born in Co. Cork, with her sister Bridget Byrne (42, also born Co. Cork) and a granddaughter Catherine McCarthy, aged 3. That granddaughter is Kathleen, daughter of Thomas Patrick McCarthy and Norah, who was staying with her grandmother while her own family were at Kilfinnane; she appears in both returns.",
+   "Her marriage to Maurice Fitzgerald is dated 22 February 1870 in the Catholic parish register (Ancestry, Ireland Catholic Parish Registers) and 23 February 1870 in the tree. In the 1851 Co. Cork census collection she is Catherine Byrnes, about 5, at Graig, with her parents Eugene and Bridget Byrnes, which agrees with the tree's parents."
   ],
   "I262552335782": [
    "A numbered duplicate (\"44. Norah Fitzgerald\") with the same birth date was merged.",
@@ -25178,7 +25203,8 @@
    "A second \"Maggie Kennington\", wife of James and mother of Moses, was the same woman as Margaret (Maggie) Kennington of Corloughan and has been merged.",
    "Twins Ellen and Margaret were born and baptised on the same day, 3 Mar 1877 (Piltown register).",
    "Marriage of James and Maggie Kennington: 11 Jul 1906, Piltown.",
-   "Buried 2 May 1930, aged 52 (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
+   "Buried 2 May 1930, aged 52 (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
+   "Find a Grave (Ancestry index) gives her death as 30 April 1930, buried at Turkstown; the tree has 2 May 1930, the date of her burial in Jim Kennington's register notes. The civil index puts the death in the June quarter of 1930 (Thomastown district). The register entry would settle the day."
   ],
   "I262552053010": [
    "His parents' family was split in two in the tree (one with James only, one with Maggie only); it was rejoined to James and Maggie's family.",
@@ -25532,7 +25558,8 @@
    "Daughter of James Kennington and Hannah Power of Corlohan, the youngest of their six children; buried 3 May 1914 aged 13 months, from Corlohan (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
   ],
   "I262557081310": [
-   "Buried 23 September 1905, aged 68, from Corlohan (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
+   "Buried 23 September 1905, aged 68, from Corlohan (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
+   "The 1911 census hint for 'Ralph Kennington, 72, Ballyglassoon' belongs to his cousin the bachelor Ralph (c.1840–1917); this Ralph died in 1905. Ignored on Ancestry."
   ],
   "I262557103916": [
    "Buried 17 March 1905, aged 66, from Corlohan (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
@@ -25563,7 +25590,8 @@
   "I262552053082": [
    "Married Catherine Mary Kickham at St Mary's, Cahir, on 2 September 1941 (civil register). NOTE: the register names his father as 'John McCarthy, banker', not Thomas Patrick McCarthy, farmer and shopkeeper, who had died in 1913. The 1911 census puts Robert, aged 2, in Thomas Patrick's household at Mortlestown, so this is probably a slip (Thomas Patrick's own father was a John McCarthy), but it needs checking: Robert's civil birth entry (Kilmallock district, 1909) names his parents.",
    "His civil birth register (Kilfinane, 13 February 1909) names his parents as Thomas McCarthy, merchant, and Nora McCarthy formerly Fitzgerald. So 'John McCarthy, banker' in his 1941 marriage register was a slip: John was his grandfather. He died at 66 Main Street, Cashel (not Clonmel, as the tree had), on 1 May 1967, a bank manager.",
-   "Aged 17 in the 1926 census, at Mortlestown with his elder brothers Thomas and Patrick J. while his mother and younger sisters were at the shop on Main Street, Kilfinnane."
+   "Aged 17 in the 1926 census, at Mortlestown with his elder brothers Thomas and Patrick J. while his mother and younger sisters were at the shop on Main Street, Kilfinnane.",
+   "Ancestry hints for a Reginald McCarthy at Burslem (1911 England census) and a Gerald McCarthy at Garrane More, Grean (1901 census, parents Patrick and Hanaria) were checked and ignored: neither fits his Kilfinane birth or his parents."
   ],
   "IMCCMARYTERESA1861": [
    "Daughter of John McCarthy, merchant of Kilfinane, and his wife Kate: her marriage register names her father, and her mother's headstone at Kilfinane calls her 'her daughter Mary S. Coman' (the carver's or the recorder's 'S' for 'T'). Married William Coman, merchant of Tipperary, in Kilfinane chapel on 12 January 1887, and died at Main Street, Tipperary, on 1 October 1892, aged 31 (the stone says 21 October, aged 32). Not the same as her sister Maria, baptised in 1857."
@@ -25953,7 +25981,8 @@
   "Lizzie Kennington's birth read from the register (21 Dec 2026): 11 April 1871 at Corlahan, daughter of Ralph Kennington and Margaret Lyndon; informant her grandmother Ellen Lyndon of Gurtrush.",
   "Ballyglassoon Kenningtons placed (21 Dec 2026): Moses (d. 1894) proven father of the bachelor Ralph; Richard Kennington and Eliza Gamble (m. 1867) proven parents of Ralph the blacksmith (b. 1870), whose 1915 marriage to Maria Power and six children were added.",
   "Death registers read 21 Dec 2026: Kate (Catherine) Kennington 1902, Ralph Kennington the blacksmith 1947 (informant his daughter Phyllis), Henry Carr 1894. WikiTree's Scottish origin for Henry Carr noted as an unsourced lead; Fr Roger Kickham (Vincentian, b. c.1807) noted.",
-  "Carr family (21 Dec 2026): Evelyn Alice Carr (m. John Richard Ashe 1884) and George Andrew Carr's marriage to Henrietta Johnstone (1889) added from registers; Aghaboe Carrs and Griffith's Henry Carr of Ballyroan noted as leads on Henry Carr's origin."
+  "Carr family (21 Dec 2026): Evelyn Alice Carr (m. John Richard Ashe 1884) and George Andrew Carr's marriage to Henrietta Johnstone (1889) added from registers; Aghaboe Carrs and Griffith's Henry Carr of Ballyroan noted as leads on Henry Carr's origin.",
+  "Ancestry record hints reviewed for John's direct ancestors (generations 2–4), 21 Dec 2026: matching records accepted as citations only; wrong-person hints ignored; new details added for Catherine Kickham (cremation, Mount Merrion)."
  ],
  "merged": {
   "I262552335896": "I262552335905",
