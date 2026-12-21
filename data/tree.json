@@ -4788,6 +4788,19 @@
       4
      ],
      "place": "Mount Merrion, Dublin, Ireland"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "8 Jun 1987",
+     "sort": [
+      1987,
+      0,
+      0
+     ],
+     "note": "Ireland Cemetery Collection and Find a Grave (Ancestry indexes): Maurice McCarthy, died 4 June 1987, buried Deansgrange, 8 June 1987; Find a Grave names his wife as Rita. The 1922 National Army census lists him at Strand Barracks, Limerick, born about 1903, next of kin his mother Mrs N. McCarthy, Kilfinnane.",
+     "src": "hints_sib2",
+     "place": "Deansgrange Burial Ground, Dublin, Ireland"
     }
    ],
    "media": [],
@@ -7759,6 +7772,19 @@
       18
      ],
      "place": "Mount Oliver, Rathsaran, Laois, Ireland"
+    },
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "Mar 1878",
+     "sort": [
+      1878,
+      0,
+      0
+     ],
+     "note": "Civil marriage index: Anna Maria Daniel, March quarter 1878, Callan district. The 1901, 1911 and 1926 censuses show her as Annie M. Walsh, wife of William Walsh, at Mount Oliver, Rathsaran, Queen's County; a daughter Maryanne's baptism and a US Social Security claim for a daughter Henrietta Walsh name her and William as parents.",
+     "src": "hints_sib2",
+     "place": "Callan, Kilkenny, Ireland"
     }
    ],
    "media": [],
@@ -7835,6 +7861,19 @@
      ],
      "place": "Palmerston Road, Rathmines, Dublin, Ireland",
      "note": "Census 1911 (Palmerston Road, house 28): Abraham Daniel, 53, civil servant, head; Melinda L., 52, wife, married 22 years, 3 children all living; Herbert McW., 20, medical student; Annie 19; Eileen I. 17; Olivia Robinson, 41, sister-in-law, milliner; a servant"
+    },
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "Sep 1889",
+     "sort": [
+      1889,
+      0,
+      0
+     ],
+     "note": "Civil marriage index: Abraham Daniel, September quarter 1889, Dublin North district (his wife was Melinda). Gravestone index: died 17 Dec 1945, buried Taney (Dundrum).",
+     "src": "hints_sib2",
+     "place": "Dublin North, Ireland"
     }
    ],
    "media": [],
@@ -8965,6 +9004,32 @@
      ],
      "place": "Dowling, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Richard Daniels, 52, farmer, head, married 21 years; Elizabeth, 52, wife; Charlotte, 48, his sister, assisting on his farm; Margaret B. 19, assisting; Rose Ana 15 and Louisa M. 14, at school. Church of Ireland"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "6 Feb 1959",
+     "sort": [
+      1959,
+      0,
+      0
+     ],
+     "note": "Find a Grave (Ancestry index): Elizabeth Daniels, died 6 February 1959, buried Piltown; the memorial links Richard Daniels, Louise Mary and Rose Daniels. Not yet checked against the civil register.",
+     "src": "hints_sib2",
+     "place": "County Kilkenny, Ireland"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "Feb 1959",
+     "sort": [
+      1959,
+      0,
+      0
+     ],
+     "note": "Find a Grave (Ancestry index).",
+     "src": "hints_sib2",
+     "place": "Piltown, Kilkenny, Ireland"
     }
    ],
    "media": [],
@@ -9138,6 +9203,19 @@
       1,
       2
      ]
+    },
+    {
+     "type": "IMMI",
+     "label": "Immigration",
+     "date": "Jun 1902",
+     "sort": [
+      1902,
+      0,
+      0
+     ],
+     "note": "Massachusetts arriving passenger lists: Ralph Kennington, about 22, of Piltown, sailed from Queenstown and arrived at Boston in June 1902.",
+     "src": "hints_sib2",
+     "place": "Boston, Massachusetts, USA"
     }
    ],
    "media": [],
@@ -11402,6 +11480,19 @@
      ],
      "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: James Kennington, 54, farmer, head; Margaret, 48, wife, married 20 years; Moses 19, assisting on his father's farm; Richard P. 13; 'Jamie' 11 (a daughter); Margaret 10; Ellen 7. Church of Ireland"
+    },
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "Mar 1949",
+     "sort": [
+      1949,
+      0,
+      0
+     ],
+     "note": "Civil marriage index: Moses Kennington, March quarter 1949, Kilkenny district. Spouse not named in the index.",
+     "src": "hints_sib2",
+     "place": "Kilkenny, Ireland"
     }
    ],
    "media": [],
@@ -25551,11 +25642,13 @@
   "I262557103918": [
    "Death place changed from the cemetery (Graigavine) to his home, Corloughan; the cemetery is now his burial place.",
    "Marriage of James Kennington and Hannah Power: 27 Oct 1904, Piltown Church.",
-   "His widow Hannah was head of the Corloughan farm in the 1926 census, aged 40, with John (17) and Eily (16) at home. He had died on 6 November 1916, so she ran the place for at least ten years."
+   "His widow Hannah was head of the Corloughan farm in the 1926 census, aged 40, with John (17) and Eily (16) at home. He had died on 6 November 1916, so she ran the place for at least ten years.",
+   "US records naming him and his wife Hannah Power as parents (Ancestry hints, 22 Dec 2026): a Social Security claims entry for a daughter Margaret (married name beginning McN-), and an Oregon state death record for their son Ralph Kennington. So at least two of their children went to the United States. Not yet followed up."
   ],
   "I262557103920": [
    "Twins Ellen and Margaret were born and baptised on the same day, 3 Mar 1877 (Piltown register).",
-   "Married Robert Daniel, farmer of Blackbog, Kilmoganny, son of Thomas Daniel, farmer, at Piltown on 27 November 1919; she was of The Avenue. Witnesses Henry A. Daniels and M. E. Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
+   "Married Robert Daniel, farmer of Blackbog, Kilmoganny, son of Thomas Daniel, farmer, at Piltown on 27 November 1919; she was of The Avenue. Witnesses Henry A. Daniels and M. E. Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
+   "Lead (Ancestry hint, 22 Dec 2026): a marriage of an Ellen Kennington in the Carrick-on-Suir district in December quarter 1919. She was at Blackbog in 1926, so this may be her marriage; but her niece Ellen (b. about 1910) was too young, and other Ellen Kenningtons should be ruled out first."
   ],
   "I262567801132": [
    "Marriage of James Kennington and Hannah Power: 27 Oct 1904, Piltown Church.",
@@ -25569,7 +25662,8 @@
    "Death corrected from 30 Oct 1883 at Cullinagh to September 1883 at The Avenue: 'Katy' Kennington, 16, was buried at Graigavine on 2 Sep 1883."
   ],
   "I262553185317": [
-   "Probably the Richard Kennington of The Avenue, aged 12, buried at Graigavine on 25 Nov 1881; the family historian marks the link as possible."
+   "Probably the Richard Kennington of The Avenue, aged 12, buried at Graigavine on 25 Nov 1881; the family historian marks the link as possible.",
+   "Baptism (Ancestry 'Ireland, Select Births and Baptisms'): Richard Kennington, born 11 December 1869, Piltown. This is the birth recorded in the cancelled 1869 civil entry (a son born 11 Dec 1869 at the Avenue to Moses Kennington and Jane formerly Gamble)."
   ],
   "I262552729491": [
    "Death corrected from December 1893 at Carrick-on-Suir to 26 Oct 1893 at Raheenarran, from Valerie Daniels' notes on the Daniel family (2023).",
@@ -26236,7 +26330,8 @@
   "Ancestry record hints reviewed for John's direct ancestors (generations 2–4), 21 Dec 2026: matching records accepted as citations only; wrong-person hints ignored; new details added for Catherine Kickham (cremation, Mount Merrion).",
   "Josias Kennington found as a defendant in a 1697/8 Chancery bill (Thomas Phillips v. the Countess Dowager of Anglesey and others), 21 Dec 2026.",
   "Thomas Gamble (1844–1923) traced to New South Wales: marriage to Matilda Emily Webster (1884), three sons, death and burial at Campbelltown (21 Dec 2026).",
-  "Ancestry record hints for siblings of John's direct ancestors (22 Dec 2026): new burials, residences, a marriage and notes added."
+  "Ancestry record hints for siblings of John's direct ancestors (22 Dec 2026): new burials, residences, a marriage and notes added.",
+  "Ancestry record hints for siblings of John's direct ancestors (hints_sib2): details and notes added."
  ],
  "merged": {
   "I262552335896": "I262552335905",

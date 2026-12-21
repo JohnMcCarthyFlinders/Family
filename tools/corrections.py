@@ -1070,6 +1070,7 @@ def apply(d):
     josias_chancery_21dec2026(d)
     thomas_gamble_nsw_21dec2026(d)
     hints_siblings_22dec2026(d)
+    hints_siblings2_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2762,6 +2763,29 @@ def hints_siblings_22dec2026(d):
         y = int(date[-4:]) if date and date[-4:].isdigit() else 0
         p["events"].append({"type": typ, "label": LAB[typ], "date": date, "sort": [y, 0, 0], "place": place, "note": txt, "src": "hints_sib_22dec"})
     LOG.append("Ancestry record hints for siblings of John's direct ancestors (22 Dec 2026): new burials, residences, a marriage and notes added.")
+
+
+HINTS_HINTS_SIB2 = [['I262553183441', 'BURI', '8 Jun 1987', 'Deansgrange Burial Ground, Dublin, Ireland', 'Ireland Cemetery Collection and Find a Grave (Ancestry indexes): Maurice McCarthy, died 4 June 1987, buried Deansgrange, 8 June 1987; Find a Grave names his wife as Rita. The 1922 National Army census lists him at Strand Barracks, Limerick, born about 1903, next of kin his mother Mrs N. McCarthy, Kilfinnane.'], ['I262557654412', 'MARR', 'Mar 1949', 'Kilkenny, Ireland', 'Civil marriage index: Moses Kennington, March quarter 1949, Kilkenny district. Spouse not named in the index.'], ['I262553955276', 'MARR', 'Mar 1878', 'Callan, Kilkenny, Ireland', "Civil marriage index: Anna Maria Daniel, March quarter 1878, Callan district. The 1901, 1911 and 1926 censuses show her as Annie M. Walsh, wife of William Walsh, at Mount Oliver, Rathsaran, Queen's County; a daughter Maryanne's baptism and a US Social Security claim for a daughter Henrietta Walsh name her and William as parents."], ['I262553955280', 'MARR', 'Sep 1889', 'Dublin North, Ireland', 'Civil marriage index: Abraham Daniel, September quarter 1889, Dublin North district (his wife was Melinda). Gravestone index: died 17 Dec 1945, buried Taney (Dundrum).'], ['I262557103919', 'DEAT', '6 Feb 1959', 'County Kilkenny, Ireland', 'Find a Grave (Ancestry index): Elizabeth Daniels, died 6 February 1959, buried Piltown; the memorial links Richard Daniels, Louise Mary and Rose Daniels. Not yet checked against the civil register.'], ['I262557103919', 'BURI', 'Feb 1959', 'Piltown, Kilkenny, Ireland', 'Find a Grave (Ancestry index).'], ['I262557103922', 'IMMI', 'Jun 1902', 'Boston, Massachusetts, USA', 'Massachusetts arriving passenger lists: Ralph Kennington, about 22, of Piltown, sailed from Queenstown and arrived at Boston in June 1902.'], ['I262557103918', 'NOTE', None, None, 'US records naming him and his wife Hannah Power as parents (Ancestry hints, 22 Dec 2026): a Social Security claims entry for a daughter Margaret (married name beginning McN-), and an Oregon state death record for their son Ralph Kennington. So at least two of their children went to the United States. Not yet followed up.'], ['I262557103920', 'NOTE', None, None, 'Lead (Ancestry hint, 22 Dec 2026): a marriage of an Ellen Kennington in the Carrick-on-Suir district in December quarter 1919. She was at Blackbog in 1926, so this may be her marriage; but her niece Ellen (b. about 1910) was too young, and other Ellen Kenningtons should be ruled out first.'], ['I262553185317', 'NOTE', None, None, "Baptism (Ancestry 'Ireland, Select Births and Baptisms'): Richard Kennington, born 11 December 1869, Piltown. This is the birth recorded in the cancelled 1869 civil entry (a son born 11 Dec 1869 at the Avenue to Moses Kennington and Jane formerly Gamble)."]]
+
+def hints_siblings2_22dec2026(d):
+    """Details from Ancestry record hints (hints_sib2). Runs once."""
+    P = d["people"]
+    if any(e.get("src") == "hints_sib2" for p in P.values() for e in p["events"]) or any("hints_sib2" in n for n in NOTES.get("_done", [])):
+        return
+    LAB = {"BURI": "Burial", "RESI": "Residence", "MARR": "Marriage", "DEAT": "Death", "IMMI": "Immigration", "BIRT": "Birth"}
+    for pid, typ, date, place, txt in HINTS_HINTS_SIB2:
+        p = P.get(pid)
+        if not p:
+            continue
+        if typ == "NOTE":
+            note(pid, txt)
+            continue
+        y = int(date[-4:]) if date and date[-4:].isdigit() else 0
+        e = {"type": typ, "label": LAB[typ], "date": date, "sort": [y, 0, 0], "note": txt, "src": "hints_sib2"}
+        if place: e["place"] = place
+        p["events"].append(e)
+    NOTES.setdefault("_done", []).append("hints_sib2")
+    LOG.append("Ancestry record hints for siblings of John's direct ancestors (hints_sib2): details and notes added.")
 
 def lizzie_birth_21dec2026(d):
     """21 Dec 2026: Lizzie (Eliza) Kennington's civil birth register read: 11 April 1871 at Corlahan. Runs once."""
