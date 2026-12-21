@@ -1057,6 +1057,7 @@ def apply(d):
     census1926_20dec2026(d)
     registers_20dec2026(d)
     registers_read_21dec2026(d)
+    register_william_prior_21dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2302,3 +2303,33 @@ def registers_read_21dec2026(d):
     note("IQUIGLEYHANNAH1875", "A lead from image 5654774.pdf, the first of the two attached to her own marriage record, which holds a different entry: John Quigley, gardener, of Ballyquin, Carrick-on-Suir, son of James Quigley, farmer, married Elizabeth Jane Ruck at Owning church in the parish of Fiddown on 16 January 1908, with a Hannah Quigley as witness. Ballyquin is in Co. Waterford, which matches Hannah's birthplace in the 1911 census, and the brother who lived with her at Raheenarran was a William Quigley. So her father was probably James Quigley of Ballyquin, with John as a brother. Her own marriage entry has still to be read.")
     note("IDANHENRYJR", "His son George was identified on 21 Dec 2026 from George's 1891 marriage register, which names the father as Henry Daniel, farmer. Until then this couple had no children recorded. George farmed at Raheenarran, beside James Daniel's family, and William Prior Daniel and his brother Michael (born about 1838) are likely to be Henry's sons as well.")
     LOG.append("Four marriage register images read (21 Dec 2026): Richard Daniel junior proven son of Richard Daniel of Dowling; Hannah Power proven daughter of JOHN Power of Tobernabrone, not William; Robert Daniel proven son of Thomas Daniel of Blackbog; George Daniel of Raheenarran shown to be a son of HENRY Daniel, not James, and attached to Henry Daniel junior and Eliza Deacon. Five people added.")
+
+
+def register_william_prior_21dec2026(d):
+    """21 Dec 2026: the right image of the two on cima-2031445 read. William Prior Daniel's marriage of
+    25 March 1908 names his father as Henry Daniel, the same father as George Daniel's 1891 marriage, so the
+    two Raheenarran farmers were brothers. Runs once."""
+    P, F = d["people"], d["families"]
+    W = "IDANIELWILLIAMP1858"
+    if W not in P or "FDANHENJR" not in F or W in F["FDANHENJR"]["chil"]:
+        return
+    F["FDANHENJR"]["chil"].append(W)
+    if "FDANHENJR" not in P[W]["famc"]: P[W]["famc"].append("FDANHENJR")
+    for x in F.get("FDANIELWILL1908", {}).get("events", []):
+        if x["type"] == "MARR":
+            x["place"] = "Clonegam, Waterford, Ireland"
+            x["note"] = ("Civil marriage register (image read 21 Dec 2026), the parish church of Clonegam, Co. Waterford, "
+                         "entry 86, 25 March 1908: William Prior Daniel, full age, WIDOWER, farmer, of Raheenarran, Kilmaganny, "
+                         "son of Henry Daniel, farmer; Hannah Quigley, full age, spinster, of Ballyquin, Portlaw, daughter of "
+                         "James Quigley, farmer. By licence, by William W. Flemyng, rector. Witnesses Joseph W. Brown and "
+                         "Florence Gloria Garlick. Certified by Cecil Warde Greenstreet, curate of Clonegam, 27 November 1908")
+    for x in P[W]["events"]:
+        if x["type"] == "BIRT":
+            x["note"] = ("Aged 43 in 1901, 44 in 1911 (understated) and 68 in 1926; born before civil registration began in 1864. "
+                         "His full name, Prior, appears in the 1901 census and in his 1908 marriage register")
+    note(W, "PROVEN 21 Dec 2026. His marriage register of 25 March 1908 names his father as Henry Daniel, farmer, and his own residence as Raheenarran, Kilmaganny. That is the same father named in George Daniel's 1891 marriage, so George and William were brothers, both sons of Henry Daniel, and the brother Michael (aged 63 in 1901) was a third. The entry also calls him a widower, which confirms that Dora Millar died between the 1901 census and March 1908. The marriage was at Clonegam, Co. Waterford, Hannah's own parish, not in Kilkenny, which is why earlier searches of the Carrick-on-Suir and Kilkenny registers missed it.")
+    note("IQUIGLEYHANNAH1875", "PROVEN 21 Dec 2026: her marriage register of 25 March 1908 names her father as James Quigley, farmer, of Ballyquin, Portlaw, Co. Waterford, which matches her census birthplace and the William Quigley who lived with the family at Raheenarran. John Quigley, who married Elizabeth Jane Ruck at Owning two months earlier and whose father was the same James Quigley of Ballyquin, was very probably her brother.")
+    note("IDANHENRYJR", "Two of his sons are now identified from their marriage registers: George (1891) and William Prior (1908), both of Raheenarran. A third brother, Michael, born about 1838, was living with William in 1901. Henry himself was still being described as a farmer in 1891 and died in 1896 in the Carrick-on-Suir district.")
+    note("IMILLARDORA1872", "Dead by 25 March 1908: her husband William was entered as a widower in the register when he married Hannah Quigley that day.")
+    person_name = P[W]
+    LOG.append("William Prior Daniel's 1908 marriage register read (21 Dec 2026): his father was Henry Daniel, the same as George Daniel's, so the two Raheenarran farmers were brothers; Hannah Quigley proven daughter of James Quigley of Ballyquin.")

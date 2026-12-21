@@ -21031,7 +21031,9 @@
    "given": "William Prior",
    "surname": "Daniel",
    "sex": "M",
-   "famc": [],
+   "famc": [
+    "FDANHENJR"
+   ],
    "fams": [
     "FDANIELWILL1897",
     "FDANIELWILL1908"
@@ -21047,7 +21049,7 @@
       0
      ],
      "place": "Co. Kilkenny, Ireland",
-     "note": "Aged 43 in 1901, 44 in 1911 (understated) and 68 in 1926; born before civil registration began in 1864"
+     "note": "Aged 43 in 1901, 44 in 1911 (understated) and 68 in 1926; born before civil registration began in 1864. His full name, Prior, appears in the 1901 census and in his 1908 marriage register"
     },
     {
      "type": "RESI",
@@ -21133,7 +21135,9 @@
    "given": "Hannah",
    "surname": "Quigley",
    "sex": "F",
-   "famc": [],
+   "famc": [
+    "FQUIGLEYJAMES"
+   ],
    "fams": [
     "FDANIELWILL1908"
    ],
@@ -21500,6 +21504,33 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "IQUIGLEYJAMES": {
+   "id": "IQUIGLEYJAMES",
+   "given": "James",
+   "surname": "Quigley",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FQUIGLEYJAMES"
+   ],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "25 Mar 1908",
+     "sort": [
+      1908,
+      3,
+      25
+     ],
+     "place": "Ballyquin, Portlaw, Waterford, Ireland",
+     "note": "Farmer of Ballyquin, Portlaw, named in his daughter Hannah's marriage register and in John Quigley's two months earlier"
+    }
+   ]
   }
  },
  "families": {
@@ -22973,7 +23004,8 @@
    "husb": "IDANHENRYJR",
    "wife": "IDEACONELIZA",
    "chil": [
-    "IDANIELGEORGE1852"
+    "IDANIELGEORGE1852",
+    "IDANIELWILLIAMP1858"
    ],
    "events": [
     {
@@ -23744,8 +23776,8 @@
       3,
       25
      ],
-     "place": "Callan district, Kilkenny, Ireland",
-     "note": "Civil register index, irishgenealogy.ie, Callan district, 25 March 1908 (cima-2031445; image marriage_returns/marriages_1908/10048/5654774.pdf, NOT YET READ)"
+     "place": "Clonegam, Waterford, Ireland",
+     "note": "Civil marriage register (image read 21 Dec 2026), the parish church of Clonegam, Co. Waterford, entry 86, 25 March 1908: William Prior Daniel, full age, WIDOWER, farmer, of Raheenarran, Kilmaganny, son of Henry Daniel, farmer; Hannah Quigley, full age, spinster, of Ballyquin, Portlaw, daughter of James Quigley, farmer. By licence, by William W. Flemyng, rector. Witnesses Joseph W. Brown and Florence Gloria Garlick. Certified by Cecil Warde Greenstreet, curate of Clonegam, 27 November 1908"
     }
    ]
   },
@@ -23798,6 +23830,15 @@
    "wife": null,
    "chil": [
     "ISWITZERANNIE1870"
+   ],
+   "events": []
+  },
+  "FQUIGLEYJAMES": {
+   "id": "FQUIGLEYJAMES",
+   "husb": "IQUIGLEYJAMES",
+   "wife": null,
+   "chil": [
+    "IQUIGLEYHANNAH1875"
    ],
    "events": []
   }
@@ -24603,11 +24644,13 @@
   ],
   "IDANIELWILLIAMP1858": [
    "Added 20 Dec 2026, NOT attached to parents. The William Daniel who farmed at Raheenarran beside George. Two marriages found in the civil index on 20 Dec 2026: Dora Millar in the Carlow district on 25 November 1897, and, after Dora's death, Hannah Quigley in the Callan district on 25 March 1908. Hannah's brother William Quigley was living with them in 1911, which confirms the identification. His two children, Harry and Elizabeth, were born to Dora about 1899 and 1900 and were still at home, unmarried, in 1926, by which time he was a widower again and returned as Presbyterian rather than Church of Ireland. The 1901 return gives him a BROTHER Michael, aged 63, so Michael was born about 1838: too early for both to be sons of James Daniel (born 1824). Their father is unknown, and as both were born before 1864 the marriage register images are the only route to his name.",
-   "George Daniel of the neighbouring Raheenarran house turned out to be a son of Henry Daniel, not James (marriage register, 15 Oct 1891, read 21 Dec 2026). William and his brother Michael, born about 1838, are therefore likely to be Henry's sons too, which would make all three brothers, but no register has yet been read for William. His own marriage entry of 25 March 1908 in the Callan district (cima-2031445) has still not been seen. That record carries TWO images, 5654774.pdf and 5654772.pdf; 5654774 was read on 21 Dec 2026 and holds a different entry (John Quigley and Elizabeth Jane Ruck, 16 January 1908), so the entry wanted is on 5654772.pdf."
+   "George Daniel of the neighbouring Raheenarran house turned out to be a son of Henry Daniel, not James (marriage register, 15 Oct 1891, read 21 Dec 2026). William and his brother Michael, born about 1838, are therefore likely to be Henry's sons too, which would make all three brothers, but no register has yet been read for William. His own marriage entry of 25 March 1908 in the Callan district (cima-2031445) has still not been seen. That record carries TWO images, 5654774.pdf and 5654772.pdf; 5654774 was read on 21 Dec 2026 and holds a different entry (John Quigley and Elizabeth Jane Ruck, 16 January 1908), so the entry wanted is on 5654772.pdf.",
+   "PROVEN 21 Dec 2026. His marriage register of 25 March 1908 names his father as Henry Daniel, farmer, and his own residence as Raheenarran, Kilmaganny. That is the same father named in George Daniel's 1891 marriage, so George and William were brothers, both sons of Henry Daniel, and the brother Michael (aged 63 in 1901) was a third. The entry also calls him a widower, which confirms that Dora Millar died between the 1901 census and March 1908. The marriage was at Clonegam, Co. Waterford, Hannah's own parish, not in Kilkenny, which is why earlier searches of the Carrick-on-Suir and Kilkenny registers missed it."
   ],
   "IQUIGLEYHANNAH1875": [
    "Added 20 Dec 2026. Her surname was confirmed by the civil marriage index (Callan, 25 March 1908) and by the 1911 census, where her brother William Quigley, 34, born Co. Waterford, was living in the house at Raheenarran.",
-   "A lead from image 5654774.pdf, the first of the two attached to her own marriage record, which holds a different entry: John Quigley, gardener, of Ballyquin, Carrick-on-Suir, son of James Quigley, farmer, married Elizabeth Jane Ruck at Owning church in the parish of Fiddown on 16 January 1908, with a Hannah Quigley as witness. Ballyquin is in Co. Waterford, which matches Hannah's birthplace in the 1911 census, and the brother who lived with her at Raheenarran was a William Quigley. So her father was probably James Quigley of Ballyquin, with John as a brother. Her own marriage entry has still to be read."
+   "A lead from image 5654774.pdf, the first of the two attached to her own marriage record, which holds a different entry: John Quigley, gardener, of Ballyquin, Carrick-on-Suir, son of James Quigley, farmer, married Elizabeth Jane Ruck at Owning church in the parish of Fiddown on 16 January 1908, with a Hannah Quigley as witness. Ballyquin is in Co. Waterford, which matches Hannah's birthplace in the 1911 census, and the brother who lived with her at Raheenarran was a William Quigley. So her father was probably James Quigley of Ballyquin, with John as a brother. Her own marriage entry has still to be read.",
+   "PROVEN 21 Dec 2026: her marriage register of 25 March 1908 names her father as James Quigley, farmer, of Ballyquin, Portlaw, Co. Waterford, which matches her census birthplace and the William Quigley who lived with the family at Raheenarran. John Quigley, who married Elizabeth Jane Ruck at Owning two months earlier and whose father was the same James Quigley of Ballyquin, was very probably her brother."
   ],
   "IPOWERJOHN1859": [
    "Added 21 Dec 2026 from his daughter Hannah's 1904 marriage register, which names her father as John Power, farmer, of Tobernabrone, and from the 1901 census, where he is 42 and living in his widowed father William's house at Tobernabrone with his wife Margaret. His own parentage beyond William has not been looked for."
@@ -24619,7 +24662,14 @@
    "Added 21 Dec 2026 from the 1901 census, where she is 12 at Tobernabrone, most likely Hannah's younger sister. The relationship is from the census column alone."
   ],
   "IDANHENRYJR": [
-   "His son George was identified on 21 Dec 2026 from George's 1891 marriage register, which names the father as Henry Daniel, farmer. Until then this couple had no children recorded. George farmed at Raheenarran, beside James Daniel's family, and William Prior Daniel and his brother Michael (born about 1838) are likely to be Henry's sons as well."
+   "His son George was identified on 21 Dec 2026 from George's 1891 marriage register, which names the father as Henry Daniel, farmer. Until then this couple had no children recorded. George farmed at Raheenarran, beside James Daniel's family, and William Prior Daniel and his brother Michael (born about 1838) are likely to be Henry's sons as well.",
+   "Two of his sons are now identified from their marriage registers: George (1891) and William Prior (1908), both of Raheenarran. A third brother, Michael, born about 1838, was living with William in 1901. Henry himself was still being described as a farmer in 1891 and died in 1896 in the Carrick-on-Suir district."
+  ],
+  "IMILLARDORA1872": [
+   "Dead by 25 March 1908: her husband William was entered as a widower in the register when he married Hannah Quigley that day."
+  ],
+  "IQUIGLEYJAMES": [
+   "Added 21 Dec 2026 from the marriage registers of his daughter Hannah (Clonegam, 25 March 1908) and of John Quigley (Owning, 16 January 1908), both of which name James Quigley, farmer, of Ballyquin, Portlaw, Co. Waterford, as father. A William Quigley, 34, born Co. Waterford, was living with Hannah and William Daniel at Raheenarran in 1911 and is likely another son."
   ]
  },
  "corrections": [
@@ -24714,7 +24764,8 @@
   "Census sweep (20 Dec 2026): residences added for Sarah Gamble/Thompson at Kealfoun, Abraham Daniel on Palmerston Road, James Daniel and his mother Anne Boyle at Newtown Kilculliheen, Rebecca Daniel and John William Power at Coolfin, Robert James Cumming and Sarah Kennington at Knocklofty, William Coman at Clareen, Mary Lyndon Proctor at Ballytobin and Sarah Lyndon Williams at Gortrush.",
   "1926 Census of the Irish Free State (20 Dec 2026): households found for the Kenningtons of Ballyglassoon, Corloughan and Ballygowan, Sarah Carr at Raheenarran, the Daniels of Dowling, Blackbog and Raheenarran, three Gamble households at Cullenagh, the Cummings of Knocklofty, William Coman at Clareen, John Lyndon at Gortrush, Norah Fitzgerald's split household at Kilfinnane and Mortlestown, Maurice Fitzgerald the Mortlestown doctor, and Patrick Joseph Kickham at Enniscorthy. Nine people added.",
   "Civil register index searches (20 Dec 2026): George Daniel m. Annie Switzer 1891 and William Prior Daniel m. Dora Millar 1897 and Hannah Quigley 1908, all registering in CALLAN or Carlow, not Carrick-on-Suir; Arthur Carr m. Mary McCarthy 1923; Jane Switzer d. 1912; two candidates for Kate Dillon's death. Eleven people added; no register images read yet.",
-  "Four marriage register images read (21 Dec 2026): Richard Daniel junior proven son of Richard Daniel of Dowling; Hannah Power proven daughter of JOHN Power of Tobernabrone, not William; Robert Daniel proven son of Thomas Daniel of Blackbog; George Daniel of Raheenarran shown to be a son of HENRY Daniel, not James, and attached to Henry Daniel junior and Eliza Deacon. Five people added."
+  "Four marriage register images read (21 Dec 2026): Richard Daniel junior proven son of Richard Daniel of Dowling; Hannah Power proven daughter of JOHN Power of Tobernabrone, not William; Robert Daniel proven son of Thomas Daniel of Blackbog; George Daniel of Raheenarran shown to be a son of HENRY Daniel, not James, and attached to Henry Daniel junior and Eliza Deacon. Five people added.",
+  "William Prior Daniel's 1908 marriage register read (21 Dec 2026): his father was Henry Daniel, the same as George Daniel's, so the two Raheenarran farmers were brothers; Hannah Quigley proven daughter of James Quigley of Ballyquin."
  ],
  "merged": {
   "I262552335896": "I262552335905",

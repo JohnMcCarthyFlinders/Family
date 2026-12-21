@@ -295,7 +295,7 @@ Full image lists, re-checked 21 Dec 2026:
 
 | Record | Images |
 |---|---|
-| cima-2031445 William Daniel & Hannah Quigley 1908 | `marriages_1908/10048/5654774.pdf` (read, wrong entry), **`marriages_1908/10048/5654772.pdf`** |
+| cima-2031445 William Daniel & Hannah Quigley 1908 | `marriages_1908/10048/5654774.pdf` (John Quigley entry), `marriages_1908/10048/5654772.pdf` (the right one; both read) |
 | cima-2146387 William Daniel & Dora Millar 1897 | `marriages_1898/10408/5790108a.pdf`, `5790112.pdf`, `5790108.pdf`, `5790110.pdf` (four) |
 | cibi-10721001 Richard Daniel birth 1873 | `birth_returns/births_1873/03194/2170975.pdf` |
 | cide-5771080 Kate McCarthy d. 1920 | `deaths_returns/deaths_1920/05120/4408685.pdf` |
@@ -304,7 +304,19 @@ Full image lists, re-checked 21 Dec 2026:
 
 The three images that were read on 21 Dec (1904, 1891, 1919) each had only one, so those readings stand. Still useful: John Quigley, gardener of **Ballyquin, Carrick-on-Suir**, was a son of **James Quigley, farmer**, and a **Hannah Quigley witnessed**. Ballyquin is in Co. Waterford, matching Hannah's census birthplace, and her brother at Raheenarran was a William Quigley. So her father was probably James Quigley of Ballyquin.
 
+## 1908, Clonegam, Co. Waterford — William Prior Daniel (read 21 Dec 2026, second image)
+Entry 86, 25 March 1908, the parish church of Clonegam: **William Prior Daniel, full age, WIDOWER**, farmer, of **Raheenarran, Kilmaganny**, son of **HENRY DANIEL, farmer**; **Hannah Quigley**, spinster, of **Ballyquin, Portlaw**, daughter of **James Quigley, farmer**. By licence, by William W. Flemyng, rector. Witnesses Joseph W. Brown and Florence Gloria Garlick.
+- **The same father as George.** George (1891) and William Prior (1908) were brothers, both sons of Henry Daniel, and Michael (63 in 1901) was a third. Both are now attached to Henry Daniel junior and Eliza Deacon.
+- **Hannah Quigley is proven** the daughter of James Quigley of Ballyquin, exactly as the John Quigley entry suggested. James Quigley added.
+- **Dora Millar was dead by March 1908**, since William is entered as a widower.
+- The marriage was in **Waterford, in the bride's parish**, which is why searches of the Kilkenny and Carrick-on-Suir registers never found it.
+
+## Register images are now on the site
+All five are in `data/evidence.json` with the images under `media/evidence/`, each linked to the original PDF on irishgenealogy.ie, and attached to the people they name. `certainty.py` reads evidence.json, so they also feed the proven/probable levels.
+
 ## Still wanted
-1. **William Daniel and Hannah Quigley, 25 March 1908, Callan** — image `marriages_1908/10048/5654772.pdf`. Would confirm William's father as Henry and settle the third Raheenarran brother.
+1. ~~William Daniel and Hannah Quigley~~ — **done 21 Dec 2026.** Would confirm William's father as Henry and settle the third Raheenarran brother.
 2. `birth_returns/births_1873/03194/2170975.pdf` — Richard Daniel born 1873, Carrick-on-Suir. Would fix Richard junior's birth year.
 3. The two Kate McCarthy death images, 1920 and 1922, Kilmallock.
+
+**Note on image URLs:** only the full file path works. The directory on its own, such as `.../marriages_1898/10408/`, returns 403; there is no index page.
