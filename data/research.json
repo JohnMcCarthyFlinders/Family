@@ -1306,8 +1306,13 @@
   ]
  },
  "I262557103919": {
-  "bio": "Elizabeth (\"Lizzie\") Kennington, a daughter of Ralph and Margaret Kennington, was born at Corloughan about 1880. On 6 October 1904, in Piltown Church, she married Richard Daniel, a farmer of Dowling, the son of Richard Daniel, with James and Maggie Kennington as witnesses. The Daniels of Dowling and the Daniels of Blackbog married into the Corloughan Kenningtons twice within fifteen years.",
-  "records": [],
+  "bio": "Elizabeth (\"Lizzie\") Kennington, a daughter of Ralph and Margaret Kennington, was born at Corloughan about 1874 (not 1880, as some online trees have it: she was 27 in the 1901 census, 37 in 1911 and 52 in 1926). On 6 October 1904, in Piltown Church, she married Richard Daniel, a farmer of Dowling, the son of Richard Daniel, with James and Maggie Kennington as witnesses. The Daniels of Dowling and the Daniels of Blackbog married into the Corloughan Kenningtons twice within fifteen years.",
+  "records": [
+   {
+    "label": "Eliza Kennington, civil birth index, Carrick-on-Suir, 1871 (possibly her; image not yet read)",
+    "url": "https://www.irishgenealogy.ie/view?record_id=cibi-10742709"
+   }
+  ],
   "checks": [
    "Her portrait in the Kennington family album is labelled 'Lizzie Kennington' but the family were unsure who she was. Elizabeth of Corloughan is the only Lizzie of that generation in the tree, and the maiden name suggests a date before her 1904 marriage. To confirm: any Daniel family photos from Dowling, or a second labelled print."
   ],
@@ -1315,6 +1320,9 @@
    {
     "label": "Fiddown, Piltown and Clonmore parish register extracts for Kennington baptisms, marriages and burials, transcribed by a family historian (family copy)"
    }
+  ],
+  "searched": [
+   "21 Dec 2026: irishgenealogy.ie civil births, surname Kennington, Carrick-on-Suir, 1868-1882 (year-split searches). No Eliza or Elizabeth 1876-1882; one Eliza Kennington registered 1871 (cibi-10742709, image /files/civil/birth_returns/births_1871/03293/2206769.pdf), not yet read - check her parents."
   ]
  },
  "I262557103922": {

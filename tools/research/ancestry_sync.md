@@ -300,3 +300,7 @@ Unknown mothers (Carr, Warren, Boyle) are on Ancestry as "Unknown", joined to th
 - Five site ids are not on Ancestry under the same id; they are duplicates merged there: Maurice Fitzgerald 1840 (`I262552326856`, Ancestry 2515920), Patrick McCarthy 1907 (`I262553183440`, Ancestry 262552337660), Laurence Kickham 1770 (`I262557481717`, Ancestry 262557482014), Grace and Eliza Fitzgerald (`I262562601902`, `I262562602028`). Nothing to add.
 - Ancestry still holds people the site dropped (the rejected Kirkham/Poulton line, Charles and James Kirkham Kickham, Judith McDaniel and others). Deleting them there is John's call.
 - Facts and record images added to people already on Ancestry since 15 Dec (the last Ancestry edit) are a second pass, after the people.
+
+### Links and Lizzie (21 Dec 2026, late)
+- The 23 missing person links on uploaded images were all added and checked image by image (Ancestry's suggestion list only responds to real keyboard selection, not scripted clicks).
+- Lizzie Kennington's Ancestry birth changed from 1880 to Abt. 1874, with the census evidence in the description; site biography and notes updated to match. Lead: Eliza Kennington, Carrick-on-Suir birth 1871 (cibi-10742709), register image not yet read.

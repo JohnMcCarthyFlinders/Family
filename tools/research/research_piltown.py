@@ -91,7 +91,7 @@ Ellen ("Ellie") Kennington and her twin sister Margaret were born at Corloughan 
 """, [], ["The family chronology gives the wedding date as 26 November 1919; the register extract reads 27 November."], [REG, KCH])
 
 addk("I262557103919", """
-Elizabeth ("Lizzie") Kennington, a daughter of Ralph and Margaret Kennington, was born at Corloughan about 1880. On 6 October 1904, in Piltown Church, she married Richard Daniel, a farmer of Dowling, the son of Richard Daniel, with James and Maggie Kennington as witnesses. The Daniels of Dowling and the Daniels of Blackbog married into the Corloughan Kenningtons twice within fifteen years.
+Elizabeth ("Lizzie") Kennington, a daughter of Ralph and Margaret Kennington, was born at Corloughan about 1874 (not 1880, as some online trees have it: she was 27 in the 1901 census, 37 in 1911 and 52 in 1926). On 6 October 1904, in Piltown Church, she married Richard Daniel, a farmer of Dowling, the son of Richard Daniel, with James and Maggie Kennington as witnesses. The Daniels of Dowling and the Daniels of Blackbog married into the Corloughan Kenningtons twice within fifteen years.
 """, [], [], [REG])
 
 addk("I262557103922", """
