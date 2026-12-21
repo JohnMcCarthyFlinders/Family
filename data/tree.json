@@ -15599,13 +15599,15 @@
   },
   "ICARRGEORGE1868": {
    "id": "ICARRGEORGE1868",
-   "given": "George",
+   "given": "George Andrew",
    "surname": "Carr",
    "sex": "M",
    "famc": [
     "FCARR1855"
    ],
-   "fams": [],
+   "fams": [
+    "FCARRGEORGE1889"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -22379,6 +22381,75 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "ICARREVELYN": {
+   "id": "ICARREVELYN",
+   "given": "Evelyn Alice",
+   "surname": "Carr",
+   "sex": "F",
+   "famc": [
+    "FCARR1855"
+   ],
+   "fams": [
+    "FASHE1884"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IASHEJOHNR": {
+   "id": "IASHEJOHNR",
+   "given": "John Richard",
+   "surname": "Ashe",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FASHE1884"
+   ],
+   "events": [
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1884",
+     "sort": [
+      1884,
+      0,
+      0
+     ],
+     "note": "Farmer; son of Thomas Ashe, gardener"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IJOHNSTONEHENRIETTA": {
+   "id": "IJOHNSTONEHENRIETTA",
+   "given": "Henrietta R.",
+   "surname": "Johnstone",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FCARRGEORGE1889"
+   ],
+   "events": [
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1889",
+     "sort": [
+      1889,
+      0,
+      0
+     ],
+     "place": "Ballinakill, Laois, Ireland",
+     "note": "Organist, of Ballinakill; daughter of John Johnstone, agent. Born in Dublin about 1868 (1901 census)"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -23765,7 +23836,8 @@
    "chil": [
     "I262552053402",
     "ICARRJOHNT1865",
-    "ICARRGEORGE1868"
+    "ICARRGEORGE1868",
+    "ICARREVELYN"
    ],
    "events": [
     {
@@ -24840,6 +24912,46 @@
      "note": "Civil marriage index: Ralph Kennington and Maria Power, Carrick-on-Suir district (cima-1709908)"
     }
    ]
+  },
+  "FASHE1884": {
+   "id": "FASHE1884",
+   "husb": "IASHEJOHNR",
+   "wife": "ICARREVELYN",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "10 Jul 1884",
+     "sort": [
+      1884,
+      7,
+      10
+     ],
+     "place": "Abbeyleix, Laois, Ireland",
+     "note": "Civil marriage register (image read 21 Dec 2026), Abbeyleix, 1884, entry 30: married 10 July 1884 in the parish church of Abbeyleix, Church of Ireland, by licence; John Richard Ashe, full age, bachelor, farmer, of Milltown, Mallow(?), son of Thomas Ashe, gardener; Evelyn Alice Carr, full age, spinster, of Abbeyleix, daughter of Henry Carr, farmer; witnesses Henry Carr and Charles Ashe (irishgenealogy.ie cima-2293793)."
+    }
+   ]
+  },
+  "FCARRGEORGE1889": {
+   "id": "FCARRGEORGE1889",
+   "husb": "ICARRGEORGE1868",
+   "wife": "IJOHNSTONEHENRIETTA",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "24 Jun 1889",
+     "sort": [
+      1889,
+      6,
+      24
+     ],
+     "place": "All Saints Church, Ballinakill, Laois, Ireland",
+     "note": "Civil marriage register (image read 21 Dec 2026), Abbeyleix district, 1889, entry 21: married 24 June 1889 at All Saints, Ballinakill, parish of Dysartgalen, Church of Ireland, by licence; George Andrew Carr, full age, bachelor, steward, of Lisbigney, son of Henry Carr, farmer; Henrietta Johnstone, full age, spinster, organist, of Ballinakill, daughter of John Johnstone, agent; witnesses Catherine S. Johnstone and Jno. T. Carr (irishgenealogy.ie cima-2156102)."
+    }
+   ]
   }
  },
  "sources": {
@@ -25255,7 +25367,8 @@
    "Father added: Henry Carr, named as the groom's father in the civil register of Henry's marriage at Abbeyleix on 6 December 1855.",
    "Origin lead (21 Dec 2026): WikiTree (Carr-17143, Carr-17144, Warren-22051, profile manager D Sparrow) gives Henry's birthplace as Scotland and Mary Warren's as England, and lists possible Scottish births of a Henry Carr in 1824 and 1827 on FamilySearch. No source is given for either birthplace, and his death entry does not name one (Irish death registers never do). Not adopted; to check: the FamilySearch candidates, a Scottish Presbyterian or Church of Scotland link at Abbeyleix, and Rebecca Carr, a witness at his 1855 marriage. WikiTree also suggests further children: James (1872, Dublin – 1905, Abbeyleix), Evelyn Alice (married 1884) and Annie Maria.",
    "Marriage register read 21 Dec 2026 (Abbeyleix, 1855, entry 45): married 6 December 1855 in Abbeyleix parish church by licence; Henry Carr, full age, bachelor, steward, of Aghaboe, son of Henry Carr, farmer; Mary Warren, full age, spinster, of Lisbigney, Abbeyleix, daughter of William Warren, farmer; witnesses F. J. Carter and Rebecca Carr. A steward at Aghaboe was most likely employed at Aghaboe House.",
-   "Scottish baptisms checked on FamilySearch, 21 Dec 2026. The two candidates WikiTree offers are ruled out because the 1855 marriage names his father as Henry: Henry Carr, born 15 July 1827 at Hamilton, Lanarkshire, son of Hugh Carr and Magdalan Liddle (1:1:CMWZ-1X2M), and Henry Carr, born 14 December 1823 at Dumfries, son of James Carr and Emily McCaig (1:1:XT1B-WH1). The third (1:1:XY9B-1P8) cannot be displayed on this account. No Henry Carr baptised in Scotland 1818\\u20131834 to a father Henry is indexed. The only near matches are spelled Kerr: Penicuik and Newlands 1825 (Henry Kerr and Margaret Paterson) and Aberdeen 1822 (Henry Kerr and Mary Johnston). Nothing links either to Laois. No Scottish Rebecca Carr or Kerr with a father Henry was found either. Searching for a middle initial T found no Irish match. A Scottish origin remains unproven."
+   "Scottish baptisms checked on FamilySearch, 21 Dec 2026. The two candidates WikiTree offers are ruled out because the 1855 marriage names his father as Henry: Henry Carr, born 15 July 1827 at Hamilton, Lanarkshire, son of Hugh Carr and Magdalan Liddle (1:1:CMWZ-1X2M), and Henry Carr, born 14 December 1823 at Dumfries, son of James Carr and Emily McCaig (1:1:XT1B-WH1). The third (1:1:XY9B-1P8) cannot be displayed on this account. No Henry Carr baptised in Scotland 1818\\u20131834 to a father Henry is indexed. The only near matches are spelled Kerr: Penicuik and Newlands 1825 (Henry Kerr and Margaret Paterson) and Aberdeen 1822 (Henry Kerr and Mary Johnston). Nothing links either to Laois. No Scottish Rebecca Carr or Kerr with a father Henry was found either. Searching for a middle initial T found no Irish match. A Scottish origin remains unproven.",
+   "Local leads on his origin, 21 Dec 2026. (1) The Carrs were an established Church of Ireland gentry and clerical family at Aghaboe, where Henry was a steward in 1855: Thomas Carr was vicar of Aghaboe in 1744; Aghaboe House was the seat of 'Rev. Dr Carr' in 1777; Thomas Carr held 593 acres around Aghaboe in 1797; Rev. Thomas Carpenter Carr of Aghaboe married Frances Susanna Mongan in 1812; a George Carr is named at Aghaboe in 1841; and in Griffith's Valuation (Queen's County, about 1850) Thomas Carr was still lessor of the Keelough and Farraneglish glebe lands in Aghaboe (laoishouses.wordpress.com, 'More Minor than Major'). (2) Griffith's also lists a Henry Carr occupying land at Ballyroan, parish of Ballyroan, barony of Cullenagh, leased from Wm. N. Guinness, a few miles from Abbeyleix. That Henry is a candidate for the father, 'Henry Carr, farmer', named in the 1855 marriage. Neither link is proven, but together they point to an Irish Carr family in Queen's County rather than a Scottish one. Ruled out: Henry Kerr, who died at Abbeyleix on 23 December 1881 aged 74 (no occupation; informant Mary Kate Kerr); John Carr, a labourer who died in Abbeyleix workhouse in 1878; and Maudlin Carr, a foundling who died in 1872."
   ],
   "ICARRMARYW": [
    "Father added: William Warren, named as the bride's father in the civil register of Mary's marriage at Abbeyleix on 6 December 1855."
@@ -25729,10 +25842,14 @@
    "Children found in the Piltown birth registers (images read 21 Dec 2026), all born at the Avenue to Richard Kennington and Eliza formerly Gamble: an unnamed son 9 July 1868 (entry 180, indexed as Richard), Ralph 15 July 1870, Robert 5 December 1871, Mary Anne 2 November 1873 (father first written 'Kennedy', corrected), Elizabeth 13 March 1876 and Susan 9 March 1880 (informant Eliza, mother)."
   ],
   "ICARRJOHNT1865": [
-   "WikiTree (Carr-17144) says he married Catherine Susannah Johnstone at Belfast about 1889, was in Tasmania before 1903, and died in 1935, and that his sons Frederic Ambrose and Warren Henry Carr both became clergy, one in New South Wales and the other in NSW and then Tasmania. Unsourced there apart from his birth; not yet checked."
+   "WikiTree (Carr-17144) says he married Catherine Susannah Johnstone at Belfast about 1889, was in Tasmania before 1903, and died in 1935, and that his sons Frederic Ambrose and Warren Henry Carr both became clergy, one in New South Wales and the other in NSW and then Tasmania. Unsourced there apart from his birth; not yet checked.",
+   "Witness, as 'Jno. T. Carr', at his brother George Andrew's wedding to Henrietta Johnstone in 1889, beside Catherine S. Johnstone. That fits WikiTree's statement that he married a Catherine Susannah Johnstone about 1889; she was probably Henrietta's sister."
   ],
   "I262557482027": [
    "A separate man, or a possible correction: Mark Humphrys' Kickham pages describe a Fr Roger Kickham, born about 1807, who matriculated at Maynooth on 25 August 1827, was ordained on 24 May 1834, taught at Castleknock College from its opening in 1835 and was one of the founding Irish Vincentians (C.M.). He was in Cork city in 1855–56, when he and other clergy leased the Mansion House on Henry Street that became the Mercy Hospital. His parents are not given. This tree's Roger, son of Charles of Mullinahone, is given as born 1795 and dead in 1842, neither date sourced; if those dates are wrong he could be the priest. https://humphrysfamilytree.com/Kickham/fr.roger.html"
+  ],
+  "ICARREVELYN": [
+   "Placed as a daughter of Henry Carr and Mary Warren: her 1884 marriage names her father as Henry Carr, farmer, of Abbeyleix, and he was a witness. Her birth was before civil registration (1864), so it is not yet confirmed. WikiTree suggested her as a possible daughter."
   ]
  },
  "corrections": [
@@ -25835,7 +25952,8 @@
   "Margaret Daniel split (21 Dec 2026): Margaret (b. about 1882), daughter of Richard Daniel and Margaret Leader, and her niece Margaret B. (b. about 1907), daughter of Richard Daniel junior and Lizzie Kennington, had been merged into one person with two sets of parents.",
   "Lizzie Kennington's birth read from the register (21 Dec 2026): 11 April 1871 at Corlahan, daughter of Ralph Kennington and Margaret Lyndon; informant her grandmother Ellen Lyndon of Gurtrush.",
   "Ballyglassoon Kenningtons placed (21 Dec 2026): Moses (d. 1894) proven father of the bachelor Ralph; Richard Kennington and Eliza Gamble (m. 1867) proven parents of Ralph the blacksmith (b. 1870), whose 1915 marriage to Maria Power and six children were added.",
-  "Death registers read 21 Dec 2026: Kate (Catherine) Kennington 1902, Ralph Kennington the blacksmith 1947 (informant his daughter Phyllis), Henry Carr 1894. WikiTree's Scottish origin for Henry Carr noted as an unsourced lead; Fr Roger Kickham (Vincentian, b. c.1807) noted."
+  "Death registers read 21 Dec 2026: Kate (Catherine) Kennington 1902, Ralph Kennington the blacksmith 1947 (informant his daughter Phyllis), Henry Carr 1894. WikiTree's Scottish origin for Henry Carr noted as an unsourced lead; Fr Roger Kickham (Vincentian, b. c.1807) noted.",
+  "Carr family (21 Dec 2026): Evelyn Alice Carr (m. John Richard Ashe 1884) and George Andrew Carr's marriage to Henrietta Johnstone (1889) added from registers; Aghaboe Carrs and Griffith's Henry Carr of Ballyroan noted as leads on Henry Carr's origin."
  ],
  "merged": {
   "I262552335896": "I262552335905",

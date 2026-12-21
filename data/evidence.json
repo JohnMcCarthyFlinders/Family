@@ -3390,5 +3390,67 @@
   "h": 274,
   "url": "https://civilrecords.irishgenealogy.ie/churchrecords/images/deaths_returns/deaths_1894/05949/4690401.pdf",
   "via": "irishgenealogy.ie civil death register (image read 21 Dec 2026)"
+ },
+ {
+  "id": "ev-carr-henry-warren-1855-marriage",
+  "file": "media/evidence/carr-henry-warren-1855-marriage.jpg",
+  "thumb": "media/evidence/thumb/carr-henry-warren-1855-marriage.jpg",
+  "title": "Henry Carr and Mary Warren: civil marriage register, Abbeyleix, 6 December 1855",
+  "cat": "record",
+  "date": "6 Dec 1855",
+  "place": "Abbeyleix, Laois, Ireland",
+  "desc": "Abbeyleix, 1855, entry 45: married 6 December 1855 in the parish church of Abbeyleix by licence; Henry Carr, full age, bachelor, steward, of Aghaboe, son of Henry Carr, farmer; Mary Warren, full age, spinster, of Lisbigney, Abbeyleix, daughter of William Warren, farmer; witnesses F. J. Carter and Rebecca Carr.",
+  "year": 1855,
+  "people": [
+   "ICARRHENRY1828",
+   "ICARRMARYW"
+  ],
+  "prim": [],
+  "w": 1509,
+  "h": 447,
+  "url": "https://civilrecords.irishgenealogy.ie/churchrecords/images/marriage_returns/marriages_1855/09481/5435679.pdf",
+  "via": "irishgenealogy.ie civil marriage register (image read 21 Dec 2026)"
+ },
+ {
+  "id": "ev-carr-evelyn-ashe-1884-marriage",
+  "file": "media/evidence/carr-evelyn-ashe-1884-marriage.jpg",
+  "thumb": "media/evidence/thumb/carr-evelyn-ashe-1884-marriage.jpg",
+  "title": "Evelyn Alice Carr and John Richard Ashe: civil marriage register, Abbeyleix, 10 July 1884",
+  "cat": "record",
+  "date": "10 Jul 1884",
+  "place": "Abbeyleix, Laois, Ireland",
+  "desc": "Civil marriage register (image read 21 Dec 2026), Abbeyleix, 1884, entry 30: married 10 July 1884 in the parish church of Abbeyleix, Church of Ireland, by licence; John Richard Ashe, full age, bachelor, farmer, of Milltown, Mallow(?), son of Thomas Ashe, gardener; Evelyn Alice Carr, full age, spinster, of Abbeyleix, daughter of Henry Carr, farmer; witnesses Henry Carr and Charles Ashe (irishgenealogy.ie cima-2293793).",
+  "year": 1884,
+  "people": [
+   "ICARREVELYN",
+   "IASHEJOHNR",
+   "ICARRHENRY1828"
+  ],
+  "prim": [],
+  "w": 1542,
+  "h": 403,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2293793",
+  "via": "irishgenealogy.ie civil marriage register (image read 21 Dec 2026)"
+ },
+ {
+  "id": "ev-carr-george-johnstone-1889-marriage",
+  "file": "media/evidence/carr-george-johnstone-1889-marriage.jpg",
+  "thumb": "media/evidence/thumb/carr-george-johnstone-1889-marriage.jpg",
+  "title": "George Andrew Carr and Henrietta Johnstone: civil marriage register, Ballinakill, 24 June 1889",
+  "cat": "record",
+  "date": "24 Jun 1889",
+  "place": "All Saints Church, Ballinakill, Laois, Ireland",
+  "desc": "Civil marriage register (image read 21 Dec 2026), Abbeyleix district, 1889, entry 21: married 24 June 1889 at All Saints, Ballinakill, parish of Dysartgalen, Church of Ireland, by licence; George Andrew Carr, full age, bachelor, steward, of Lisbigney, son of Henry Carr, farmer; Henrietta Johnstone, full age, spinster, organist, of Ballinakill, daughter of John Johnstone, agent; witnesses Catherine S. Johnstone and Jno. T. Carr (irishgenealogy.ie cima-2156102).",
+  "year": 1889,
+  "people": [
+   "ICARRGEORGE1868",
+   "IJOHNSTONEHENRIETTA",
+   "ICARRJOHNT1865"
+  ],
+  "prim": [],
+  "w": 1542,
+  "h": 432,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2156102",
+  "via": "irishgenealogy.ie civil marriage register (image read 21 Dec 2026)"
  }
 ]

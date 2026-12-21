@@ -1065,6 +1065,7 @@ def apply(d):
     lizzie_birth_21dec2026(d)
     ballyglassoon_kenningtons_21dec2026(d)
     kennington_carr_deaths_21dec2026(d)
+    carr_aghaboe_21dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2593,6 +2594,37 @@ def kennington_carr_deaths_21dec2026(d):
     if "I262557482027" in P:
         note("I262557482027", "A separate man, or a possible correction: Mark Humphrys' Kickham pages describe a Fr Roger Kickham, born about 1807, who matriculated at Maynooth on 25 August 1827, was ordained on 24 May 1834, taught at Castleknock College from its opening in 1835 and was one of the founding Irish Vincentians (C.M.). He was in Cork city in 1855\u201356, when he and other clergy leased the Mansion House on Henry Street that became the Mercy Hospital. His parents are not given. This tree's Roger, son of Charles of Mullinahone, is given as born 1795 and dead in 1842, neither date sourced; if those dates are wrong he could be the priest. https://humphrysfamilytree.com/Kickham/fr.roger.html")
     LOG.append("Death registers read 21 Dec 2026: Kate (Catherine) Kennington 1902, Ralph Kennington the blacksmith 1947 (informant his daughter Phyllis), Henry Carr 1894. WikiTree's Scottish origin for Henry Carr noted as an unsourced lead; Fr Roger Kickham (Vincentian, b. c.1807) noted.")
+
+
+def carr_aghaboe_21dec2026(d):
+    """21 Dec 2026: Carr registers read at Abbeyleix (Evelyn Alice's 1884 marriage, George Andrew's 1889 marriage)
+    and the Aghaboe and Griffith's leads on Henry Carr's origin. Runs once."""
+    P, F = d["people"], d["families"]
+    if "ICARREVELYN" in P or "FCARR1855" not in F:
+        return
+    P["ICARREVELYN"] = {"id": "ICARREVELYN", "given": "Evelyn Alice", "surname": "Carr", "sex": "F", "famc": [], "fams": [],
+        "events": [], "media": [], "aka": [], "cites": []}
+    F["FCARR1855"]["chil"].append("ICARREVELYN"); P["ICARREVELYN"]["famc"].append("FCARR1855")
+    P["IASHEJOHNR"] = {"id": "IASHEJOHNR", "given": "John Richard", "surname": "Ashe", "sex": "M", "famc": [], "fams": ["FASHE1884"],
+        "events": [{"type": "OCCU", "label": "Occupation", "date": "1884", "sort": [1884, 0, 0], "note": "Farmer; son of Thomas Ashe, gardener"}],
+        "media": [], "aka": [], "cites": []}
+    P["ICARREVELYN"]["fams"].append("FASHE1884")
+    F["FASHE1884"] = {"id": "FASHE1884", "husb": "IASHEJOHNR", "wife": "ICARREVELYN", "chil": [], "events": [{"type": "MARR", "label": "Marriage",
+        "date": "10 Jul 1884", "sort": [1884, 7, 10], "place": "Abbeyleix, Laois, Ireland",
+        "note": "Civil marriage register (image read 21 Dec 2026), Abbeyleix, 1884, entry 30: married 10 July 1884 in the parish church of Abbeyleix, Church of Ireland, by licence; John Richard Ashe, full age, bachelor, farmer, of Milltown, Mallow(?), son of Thomas Ashe, gardener; Evelyn Alice Carr, full age, spinster, of Abbeyleix, daughter of Henry Carr, farmer; witnesses Henry Carr and Charles Ashe (irishgenealogy.ie cima-2293793)."}]}
+    g = P["ICARRGEORGE1868"]
+    g["given"] = "George Andrew"
+    P["IJOHNSTONEHENRIETTA"] = {"id": "IJOHNSTONEHENRIETTA", "given": "Henrietta R.", "surname": "Johnstone", "sex": "F", "famc": [], "fams": ["FCARRGEORGE1889"],
+        "events": [{"type": "OCCU", "label": "Occupation", "date": "1889", "sort": [1889, 0, 0], "place": "Ballinakill, Laois, Ireland", "note": "Organist, of Ballinakill; daughter of John Johnstone, agent. Born in Dublin about 1868 (1901 census)"}],
+        "media": [], "aka": [], "cites": []}
+    g["fams"].append("FCARRGEORGE1889")
+    F["FCARRGEORGE1889"] = {"id": "FCARRGEORGE1889", "husb": "ICARRGEORGE1868", "wife": "IJOHNSTONEHENRIETTA", "chil": [], "events": [{"type": "MARR", "label": "Marriage",
+        "date": "24 Jun 1889", "sort": [1889, 6, 24], "place": "All Saints Church, Ballinakill, Laois, Ireland",
+        "note": "Civil marriage register (image read 21 Dec 2026), Abbeyleix district, 1889, entry 21: married 24 June 1889 at All Saints, Ballinakill, parish of Dysartgalen, Church of Ireland, by licence; George Andrew Carr, full age, bachelor, steward, of Lisbigney, son of Henry Carr, farmer; Henrietta Johnstone, full age, spinster, organist, of Ballinakill, daughter of John Johnstone, agent; witnesses Catherine S. Johnstone and Jno. T. Carr (irishgenealogy.ie cima-2156102)."}]}
+    note("ICARRJOHNT1865", "Witness, as 'Jno. T. Carr', at his brother George Andrew's wedding to Henrietta Johnstone in 1889, beside Catherine S. Johnstone. That fits WikiTree's statement that he married a Catherine Susannah Johnstone about 1889; she was probably Henrietta's sister.")
+    note("ICARREVELYN", "Placed as a daughter of Henry Carr and Mary Warren: her 1884 marriage names her father as Henry Carr, farmer, of Abbeyleix, and he was a witness. Her birth was before civil registration (1864), so it is not yet confirmed. WikiTree suggested her as a possible daughter.")
+    note("ICARRHENRY1828", "Local leads on his origin, 21 Dec 2026. (1) The Carrs were an established Church of Ireland gentry and clerical family at Aghaboe, where Henry was a steward in 1855: Thomas Carr was vicar of Aghaboe in 1744; Aghaboe House was the seat of 'Rev. Dr Carr' in 1777; Thomas Carr held 593 acres around Aghaboe in 1797; Rev. Thomas Carpenter Carr of Aghaboe married Frances Susanna Mongan in 1812; a George Carr is named at Aghaboe in 1841; and in Griffith's Valuation (Queen's County, about 1850) Thomas Carr was still lessor of the Keelough and Farraneglish glebe lands in Aghaboe (laoishouses.wordpress.com, 'More Minor than Major'). (2) Griffith's also lists a Henry Carr occupying land at Ballyroan, parish of Ballyroan, barony of Cullenagh, leased from Wm. N. Guinness, a few miles from Abbeyleix. That Henry is a candidate for the father, 'Henry Carr, farmer', named in the 1855 marriage. Neither link is proven, but together they point to an Irish Carr family in Queen's County rather than a Scottish one. Ruled out: Henry Kerr, who died at Abbeyleix on 23 December 1881 aged 74 (no occupation; informant Mary Kate Kerr); John Carr, a labourer who died in Abbeyleix workhouse in 1878; and Maudlin Carr, a foundling who died in 1872.")
+    LOG.append("Carr family (21 Dec 2026): Evelyn Alice Carr (m. John Richard Ashe 1884) and George Andrew Carr's marriage to Henrietta Johnstone (1889) added from registers; Aghaboe Carrs and Griffith's Henry Carr of Ballyroan noted as leads on Henry Carr's origin.")
 
 def lizzie_birth_21dec2026(d):
     """21 Dec 2026: Lizzie (Eliza) Kennington's civil birth register read: 11 April 1871 at Corlahan. Runs once."""
