@@ -27,5 +27,26 @@ Exception: the first three (Percy's birth and marriage index, Robert Gerald's ma
 - Michael Ahern: 1901 census and Bridget's baptism accepted; Cork City baptism 1843, 1911 Dunmore, Dec 1893 Cork marriage ignored (other Michael Aherns); 1861 Royal Navy (b. Youghal 1843) left, uncertain.
 - No hints: Olivia Carr, William Warren Carr, Maurice Fitzgerald, Margaret Lyndon.
 
+## Done, 21 Dec 2026 (generations 5 to 8, Irish lines)
+- Mary Frazer: Patrickswell marriage (Mary O'Brien and Jeremiah McCarthy) and Virginia marriage ignored.
+- Moses Kennington (shoemaker, b. 1787): 1828 tithe (Ballynametagh) and Find a Grave (Turkstown, no dates) left: several Moses Kenningtons.
+- Eugene Byrne: 1851 Cork census, death index (Sep 1879 Fermoy), Catholic marriage to Bridget Callaghan (7 Feb 1837), Hannah's marriage index accepted. Member-tree photos left.
+- Mary Teresa Gubbins: death index (Maria Fitzgerald, 1874, Kilmallock) accepted.
+- Maurice Fitzgerald (b. 1804): 'Select Marriages' (child Elizabeth) and Casey index (child William) left, unclear.
+- Edward Boyle: Anne's marriage index accepted.
+- Laurence Kickham: Catholic marriage to Catherine Rice (Feb 1835, Tullamaine), William's marriage index, Griffith's (Castlejohn, 1853) accepted; 1816 tithe left (probably the older Laurence).
+- Catherine Rice: Catholic marriage accepted; 1916 Callan marriage index ignored.
+- Richard Gamble (1812-1907): death index, Jane's marriage index, Griffith's (Culleenagh 1863), Australian newspaper notices for his son Thomas accepted; Encumbered Estates 1864, an 1843 directory and an 1854 newspaper item left.
+- Catherine Gamble (Acheson): death index and 1834 marriage licence (Richard Gamble and Catherine Atchison) accepted. The licence was saved with its marriage fact ("1834, Eire"); that fact was then corrected on Ancestry to 28 Jan 1834, Comeragh, to match the site. The 'Patrick Street, Waterford' prison register entry is left.
+- John Lyndon: Mary's marriage index accepted.
+- William Gubbins and Margaret Madden: Catholic baptism of an Edward Gubbins and an Illinois marriage left, unclear; a Dublin 1853 marriage, an Oxfordshire entry, a US directory and an 1868 Cookstown death were ignored.
+- Robert Acheson: death index 1864, 1828 tithe (Briska), 1814 marriage licence with Sarah Gain (saved with its marriage fact, matching the site's 1814) accepted. Sarah Gaines: death index 1871 accepted.
+- John Acheson and Mary Ransberry: 1777 marriage licence accepted.
+- Josias Kennington: an Irish Court of Chancery record left, worth a look.
+- The English Kennington generations (Thomas b. 1623 and earlier) have parish-register and gravestone hints. Left for a separate review, because the tree treats that line as a working reconstruction.
+- No hints: Patrick McCarthy, Rose Deacon, Henry Patrick McCarthy, Moses (b. 1750), Mary Brownrigg, Thomas Kickham, Ellenor Neill, George Gamble's records, Ann Power, Robert Kennington (1725), Ralph Kennington (1690), Frances Norrington, Thomas Acheson, Richard Rainsberry.
+
 ## Next
-Generation 5 and beyond (Patrick McCarthy and Mary Frazer, Moses and Rose Kennington, Eugene Byrne, Maurice Fitzgerald and Mary Teresa Gubbins, John Daniel, Edward Boyle, Laurence Kickham, Richard and Catherine Gamble, John Lyndon, ...), then their siblings.
+- Siblings of direct ancestors (record hints only).
+- The 'left' items above.
+- The English Kennington generations, if wanted.
