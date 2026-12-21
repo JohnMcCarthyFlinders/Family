@@ -1074,6 +1074,7 @@ def apply(d):
     hints_siblings3_22dec2026(d)
     newman_22dec2026(d)
     hints_siblings4_22dec2026(d)
+    hints_siblings5_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2845,6 +2846,29 @@ def hints_siblings4_22dec2026(d):
         p["events"].append(e)
     NOTES.setdefault("_done", []).append("hints_sib4")
     LOG.append("Ancestry record hints for siblings of John's direct ancestors (hints_sib4): details and notes added.")
+
+
+HINTS_S5 = [['I262557481482', 'MARR', '11 Feb 1868', 'Ireland', "Catholic parish register and Ireland Select Marriages (Ancestry): Bridget Kickham married Thomas Britt on 11 February 1868; a son Laurence Britt's baptism names them. Possible later records (not confirmed): a Bridget Britt married in the Thurles district in 1877, and a Bridget Britt, about 49, died in the Callan district in March quarter 1888."], ['I262557481484', 'MARR', '29 Oct 1866', 'Tullahaught, Kilkenny, Ireland', "Ireland Select Marriages and the civil index (1866, Carrick-on-Suir): William Kickham married Catherine Kelly on 29 October 1866 at Tullahaught; a daughter Johanna's baptism names them. Death index: William Kickham, September quarter 1881, Carrick-on-Suir."], ['I262558570926', 'NOTE', None, None, "Ancestry's Ireland Select Marriages gives her marriage as 23 July 1863 at Kilmeadan (the tree has 25 July). Baptisms of her children (e.g. Francis) name her husband as John Thomson, while the tree has Joseph Thompson; the marriage register would settle both."], ['I262558740405', 'NOTE', None, None, 'Ancestry records accepted 22 Dec 2026: the 1911 and 1926 censuses at Cullenagh, a civil marriage index entry (December quarter 1909, Waterford district), the death index (December quarter 1946, Waterford), a Find a Grave burial at Kilmeadan, and an England and Wales probate calendar entry.'], ['I262555174523', 'NOTE', None, None, "Ancestry records accepted 22 Dec 2026: a Catholic parish baptism naming his wife Mary Power and son John; civil marriage index 1858; Ireland Select Marriages 26 June 1866; death index March quarter 1905. Not yet confirmed: a Griffith's Valuation entry at Barnacole, and a Select Births entry naming Elizabeth Egan as mother."], ['I262555174524', 'NOTE', None, None, 'Ancestry records accepted 22 Dec 2026: married Mary McCullagh 1 February 1859 at Ballinamara; 1901 census; wills calendar; civil death index.']]
+
+def hints_siblings5_22dec2026(d):
+    """Details from Ancestry record hints (s5). Runs once."""
+    P = d["people"]
+    if any(e.get("src") == "s5" for p in P.values() for e in p["events"]) or any("s5" in n for n in NOTES.get("_done", [])):
+        return
+    LAB = {"BURI": "Burial", "RESI": "Residence", "MARR": "Marriage", "DEAT": "Death", "IMMI": "Immigration", "BIRT": "Birth"}
+    for pid, typ, date, place, txt in HINTS_S5:
+        p = P.get(pid)
+        if not p:
+            continue
+        if typ == "NOTE":
+            note(pid, txt)
+            continue
+        y = int(date[-4:]) if date and date[-4:].isdigit() else 0
+        e = {"type": typ, "label": LAB[typ], "date": date, "sort": [y, 0, 0], "note": txt, "src": "s5"}
+        if place: e["place"] = place
+        p["events"].append(e)
+    NOTES.setdefault("_done", []).append("s5")
+    LOG.append("Ancestry record hints for siblings of John's direct ancestors (s5): details and notes added.")
 
 def lizzie_birth_21dec2026(d):
     """21 Dec 2026: Lizzie (Eliza) Kennington's civil birth register read: 11 April 1871 at Corlahan. Runs once."""

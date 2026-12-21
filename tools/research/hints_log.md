@@ -57,3 +57,14 @@ Next on resuming:
 - Josias Kennington (262558356155): open the Court of Chancery hint.
 - Thomas Gamble (b. 1844, Ancestry 262822247363): his own hints, and the Australian newspaper marriage notice naming "Mr R Gamble, Kilmeaden".
 - Then siblings of direct ancestors.
+
+## 22 Dec 2026 (batch 5)
+- Thomas Daniels: accepted the Catholic register, the marriage index, Select Marriages 1866 and the death index 1905. Ignored the London workhouse record. Left Griffith's (Barnacole) and the Egan birth record.
+- Abraham Daniel: accepted all records.
+- Bridget Kickham: accepted her marriage to Thomas Britt in 1868 (Catholic register, Select Marriages, child Laurence). Left Thurles 1877, the Callan death 1888, Judicial Rents and NSW immigration.
+- Richard Gamble (b. 1860): accepted the census, marriage, death, Find a Grave and probate records; skipped the newspaper record.
+- John Gamble, Grace and Eliza Fitzgerald, and Gubbins 177–182: no hints.
+- Leads to check before accepting:
+  - Robert Gubbins: a Catholic register entry gives marriage to Honora Dwyer, 9 Oct 1858, with son William. The site has a marriage in 1904.
+  - Fannie Gubbins: Iowa probate for "Franie M. Long", wife of James Long.
+  - Joseph Gubbins (183): wife Johanna Castle in the register; a Milwaukee marriage to Mary Wheeler.

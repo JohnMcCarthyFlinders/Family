@@ -10217,6 +10217,19 @@
       22
      ],
      "place": "Ballingarry, County Tipperary, Ireland"
+    },
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "11 Feb 1868",
+     "sort": [
+      1868,
+      0,
+      0
+     ],
+     "note": "Catholic parish register and Ireland Select Marriages (Ancestry): Bridget Kickham married Thomas Britt on 11 February 1868; a son Laurence Britt's baptism names them. Possible later records (not confirmed): a Bridget Britt married in the Thurles district in 1877, and a Bridget Britt, about 49, died in the Callan district in March quarter 1888.",
+     "src": "s5",
+     "place": "Ireland"
     }
    ],
    "media": [],
@@ -10258,6 +10271,19 @@
       5
      ],
      "place": "Castlejohn, Templemichael, Tipperary, Ireland"
+    },
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "29 Oct 1866",
+     "sort": [
+      1866,
+      0,
+      0
+     ],
+     "note": "Ireland Select Marriages and the civil index (1866, Carrick-on-Suir): William Kickham married Catherine Kelly on 29 October 1866 at Tullahaught; a daughter Johanna's baptism names them. Death index: William Kickham, September quarter 1881, Carrick-on-Suir.",
+     "src": "s5",
+     "place": "Tullahaught, Kilkenny, Ireland"
     }
    ],
    "media": [],
@@ -25816,7 +25842,8 @@
   ],
   "I262555174523": [
    "Marriage added: Thomas Daniel, son of John Daniel, married Maria Power, daughter of George Power, at Kilmoganny on 2 August 1858 (civil register, Callan district).",
-   "Second marriage added: Thomas Daniell, son of John Daniell, married Eliza Norwood in Fiddown church on 26 June 1866 (marriage index; the bride's name is indexed as 'Elira'). In 1901 Thomas was at Blackbog with his wife Eliza."
+   "Second marriage added: Thomas Daniell, son of John Daniell, married Eliza Norwood in Fiddown church on 26 June 1866 (marriage index; the bride's name is indexed as 'Elira'). In 1901 Thomas was at Blackbog with his wife Eliza.",
+   "Ancestry records accepted 22 Dec 2026: a Catholic parish baptism naming his wife Mary Power and son John; civil marriage index 1858; Ireland Select Marriages 26 June 1866; death index March quarter 1905. Not yet confirmed: a Griffith's Valuation entry at Barnacole, and a Select Births entry naming Elizabeth Egan as mother."
   ],
   "IDANSAMUEL": [
    "Added as a probable son of John Daniel of Raheen: Samuel Daniel, son of John Daniel, married Mary Flynn, daughter of John Flynn, at Fiddown (John's parish) on 21 January 1863. Several John Daniels lived in south Kilkenny, so this link is likely rather than proven."
@@ -25856,7 +25883,8 @@
    "Two entries for William Warren Carr junior (born 1903 and about 1904) were the same boy, born 25 Feb 1904; merged."
   ],
   "I262555174524": [
-   "Marriage added: Abraham Daniel, son of John Daniel, married Mary McCullagh at Ballinamara on 1 February 1859. In 1901 he farmed at Rahelty in the same parish."
+   "Marriage added: Abraham Daniel, son of John Daniel, married Mary McCullagh at Ballinamara on 1 February 1859. In 1901 he farmed at Rahelty in the same parish.",
+   "Ancestry records accepted 22 Dec 2026: married Mary McCullagh 1 February 1859 at Ballinamara; 1901 census; wills calendar; civil death index."
   ],
   "IBYRNEBRIDGET": [
    "Added from the 1901 census (sister of Catherine Fitzgerald, Mortlestown) and her death register (Kilfinane, 2 Nov 1927; informant Thomas P. McCarthy, grand-nephew)."
@@ -26096,7 +26124,8 @@
   "I262558570926": [
    "The bible gives her birth as 16 September 1836, a day later than the date in the tree; the tree's source for 15 September is not recorded. She married Joseph Thompson in the Waterford district on 25 July 1863 (civil index), which fits her death at Kealfoun in 1925 as Sarah Thompson, aged 88.",
    "A widow farming at Kealfoun, Fews, Co. Waterford, in both the 1901 and 1911 censuses, which fits her death there in 1925 aged 88. Her husband Joseph Thompson, whom she married in 1863, was dead by 1901.",
-   "Dead by the 1926 census: Kealfoun was then held by Richard Thompson, 61, single, with his brother Francis, 54, who are very probably her sons. She died in 1925."
+   "Dead by the 1926 census: Kealfoun was then held by Richard Thompson, 61, single, with his brother Francis, 54, who are very probably her sons. She died in 1925.",
+   "Ancestry's Ireland Select Marriages gives her marriage as 23 July 1863 at Kilmeadan (the tree has 25 July). Baptisms of her children (e.g. Francis) name her husband as John Thomson, while the tree has Joseph Thompson; the marriage register would settle both."
   ],
   "IGAMBLESUSAN1847": [
    "The 1936 transcription has 'Grandmother Johnston' pencilled against her name, and the copy was described as coming 'from the Johnstons on Harstone'. She married Edward Johnston in the Waterford district on 7 January 1874 (civil index), so the bible came down through her family."
@@ -26115,7 +26144,8 @@
   ],
   "I262558740405": [
    "Married about 1910: the 1911 census at Cullenagh lists his wife Margaret Louisa, 34, married 1 year. Her surname and the marriage entry have not been looked for.",
-   "In 1926, aged 65, he was farming at Cullenagh with his wife Margaret Louisa (49) and their daughter Marjorie Christina (8). The return gives 16 years of marriage, so they married about 1910, which matches the 1911 census entry of 'married 1 year'."
+   "In 1926, aged 65, he was farming at Cullenagh with his wife Margaret Louisa (49) and their daughter Marjorie Christina (8). The return gives 16 years of marriage, so they married about 1910, which matches the 1911 census entry of 'married 1 year'.",
+   "Ancestry records accepted 22 Dec 2026: the 1911 and 1926 censuses at Cullenagh, a civil marriage index entry (December quarter 1909, Waterford district), the death index (December quarter 1946, Waterford), a Find a Grave burial at Kilmeadan, and an England and Wales probate calendar entry."
   ],
   "IGAMBLEGEORGE1839": [
    "In the 1901 and 1911 censuses at Cullenagh, next to his father, with his wife Anne (born Co. Tipperary about 1853; married about 1874; 14 children, 9 living in 1911). Children named in the returns: Richard (about 1877), Jane (1882), Thomas (1885), George (1886), Sarah (1890), Anne (1893), Charles (1895) and Joseph Arthur (1899). Not yet added to the tree.",
@@ -26426,7 +26456,8 @@
   "Ancestry record hints for siblings of John's direct ancestors (22 Dec 2026): new burials, residences, a marriage and notes added.",
   "Ancestry record hints for siblings of John's direct ancestors (hints_sib2): details and notes added.",
   "Ancestry record hints for siblings of John's direct ancestors (hints_sib3): details and notes added.",
-  "Ancestry record hints for siblings of John's direct ancestors (hints_sib4): details and notes added."
+  "Ancestry record hints for siblings of John's direct ancestors (hints_sib4): details and notes added.",
+  "Ancestry record hints for siblings of John's direct ancestors (s5): details and notes added."
  ],
  "merged": {
   "I262552335896": "I262552335905",
