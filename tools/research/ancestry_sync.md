@@ -1,0 +1,283 @@
+# Ancestry catch-up worklist (21 Dec 2026)
+
+Site people not on Ancestry tree 195534832, in an order where each has an already-present relative to attach to. Tick when added; then add the facts. `[new]` = also on this list.
+
+- [ ] 1. **Robert James Cumming** `ICUMMINGROBJ1863`
+  - Events: Birth abt 1863; Occupation 10 Aug 1897 Annstown, Tramore, Waterford, Ireland; Residence 31 Mar 1901 Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland; Residence 2 Apr 1911 Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland; Residence 18 Apr 1926 Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland
+  - Links: spouse Sarah Kennington (anc 262553185319); child William John Cumming [new]; child James Joe Cumming [new]
+- [ ] 2. **Anne Hannah Power** `IPOWERANNEHANNAH`
+  - Events: Birth abt 1868; Burial 29 Oct 1948 Ballygowan, Fiddown, Kilkenny, Ireland; Residence 31 Mar 1901 Ballygowan, Fiddown, Kilkenny, Ireland; Residence 2 Apr 1911 Ballygowan, Fiddown, Kilkenny, Ireland; Residence 18 Apr 1926 Ballygowan, Fiddown, Kilkenny, Ireland
+  - Links: spouse John Kennington (anc 262557103933); child Margaret Gertrude Kennington [new]; child Ralph Kennington [new]; child Hannah Kennington [new]; child Michael Kennington [new]; child Rosanna Kennington [new]; child John Kennington [new]; child Robert Kennington [new]; child Richard Kennington [new]
+- [ ] 3. **Margaret Gertrude Kennington** `IKENMARGARETG1898`
+  - Events: Birth 23 Aug 1898 Ballygowan, Fiddown, Kilkenny, Ireland; Baptism 29 Aug 1898; Residence 31 Mar 1901 Ballygowan, Fiddown, Kilkenny, Ireland; Residence 2 Apr 1911 Ballygowan, Fiddown, Kilkenny, Ireland
+  - Links: parent John Kennington (anc 262557103933); parent Anne Hannah Power [new]
+- [ ] 4. **Ralph Kennington** `IKENRALPH1900`
+  - Events: Birth 28 Jan 1900 Ballygowan, Fiddown, Kilkenny, Ireland; Baptism 18 Mar 1900; Residence 31 Mar 1901 Corloughan, Fiddown, Kilkenny, Ireland; Residence 2 Apr 1911 Ballygowan, Fiddown, Kilkenny, Ireland
+  - Links: parent John Kennington (anc 262557103933); parent Anne Hannah Power [new]
+- [ ] 5. **Hannah Kennington** `IKENHANNAH1901`
+  - Events: Birth 1 Feb 1901 Ballygowan, Fiddown, Kilkenny, Ireland; Baptism 21 Feb 1901; Residence 31 Mar 1901 Ballygowan, Fiddown, Kilkenny, Ireland; Residence 2 Apr 1911 Ballygowan, Fiddown, Kilkenny, Ireland
+  - Links: parent John Kennington (anc 262557103933); parent Anne Hannah Power [new]
+- [ ] 6. **Michael Kennington** `IKENMICHAEL1902`
+  - Events: Birth 30 Mar 1902 Ballygowan, Fiddown, Kilkenny, Ireland; Baptism 11 May 1902; Residence 2 Apr 1911 Ballygowan, Fiddown, Kilkenny, Ireland
+  - Links: parent John Kennington (anc 262557103933); parent Anne Hannah Power [new]
+- [ ] 7. **Rosanna Kennington** `IKENROSANNA1903`
+  - Events: Birth 31 Aug 1903 Ballygowan, Fiddown, Kilkenny, Ireland; Baptism 1 Nov 1903; Burial 13 Jun 1919 Dowling, Fiddown, Kilkenny, Ireland; Residence 2 Apr 1911 Ballygowan, Fiddown, Kilkenny, Ireland
+  - Links: parent John Kennington (anc 262557103933); parent Anne Hannah Power [new]
+- [ ] 8. **John Kennington** `IKENJOHN1904`
+  - Events: Birth 21 Dec 1904 Ballygowan, Fiddown, Kilkenny, Ireland; Baptism 9 Feb 1905; Death 1905 Ballygowan, Fiddown, Kilkenny, Ireland
+  - Links: parent John Kennington (anc 262557103933); parent Anne Hannah Power [new]
+- [ ] 9. **Robert Kennington** `IKENROBERT1906`
+  - Events: Birth 1 Aug 1906 Ballygowan, Fiddown, Kilkenny, Ireland; Baptism 29 Sep 1906; Burial 16 Jun 1970 Ballygowan, Fiddown, Kilkenny, Ireland; Residence 2 Apr 1911 Ballygowan, Fiddown, Kilkenny, Ireland; Residence 18 Apr 1926 Ballygowan, Fiddown, Kilkenny, Ireland
+  - Links: parent John Kennington (anc 262557103933); parent Anne Hannah Power [new]
+- [ ] 10. **Richard Kennington** `IKENRICHARD1908`
+  - Events: Birth 8 Feb 1908 Ballygowan, Fiddown, Kilkenny, Ireland; Baptism 3 Apr 1908; Residence 2 Apr 1911 Ballygowan, Fiddown, Kilkenny, Ireland; Residence 18 Apr 1926 Ballygowan, Fiddown, Kilkenny, Ireland
+  - Links: parent John Kennington (anc 262557103933); parent Anne Hannah Power [new]
+- [ ] 11. **Richard Daniel** `IDANIELRICHARD1904`
+  - Events: Birth 22 Jul 1875 Dowling, Fiddown, Kilkenny, Ireland; Residence 6 Oct 1904 Dowling, Fiddown, Kilkenny, Ireland; Residence 2 Apr 1911 Dowling, Fiddown, Kilkenny, Ireland; Residence 31 Mar 1901 Dowling, Fiddown, Kilkenny, Ireland; Residence 18 Apr 1926 Dowling, Fiddown, Kilkenny, Ireland
+  - Links: parent Richard Daniel [new]; parent Margaret Leader [new]; spouse Elizabeth (Lizzie) Kennington (anc 262557103919); child Rose Anna Daniel [new]; child Louisa M Daniel [new]; child Margaret Daniel [new]
+- [ ] 12. **Robert Daniel** `IDANIELROBERT1919`
+  - Events: Residence 27 Nov 1919 Blackbog, Kilkenny, Ireland; Birth abt 1874 Blackbog, Boolyglass, Kilkenny, Ireland; Residence 31 Mar 1901 Blackbog, Boolyglass, Kilkenny, Ireland; Residence 2 Apr 1911 Blackbog, Boolyglass, Kilkenny, Ireland; Residence 18 Apr 1926 Blackbog, Boolyglass, Kilkenny, Ireland
+  - Links: parent Thomas Daniels (anc 262555174523); parent Eliza Norwood (on Ancestry, own id); spouse Ellen (Ellie) Kennington (anc 262557103920)
+- [ ] 13. **John Newman** `INEWMANJOHN1854`
+  - Events: —
+  - Links: spouse Mary Kennington (anc 262553185315)
+- [ ] 14. **Doreen Elsie (Dodie) Jones** `IJONESDOREEN`
+  - Events: —
+  - Links: spouse Moses Kennington (anc 262557654412)
+- [ ] 15. **Margaret Kennington** `IKENMARGARETNEWMAN`
+  - Events: Residence 18 Apr 1926 Ballyglassoon, Fiddown, Kilkenny, Ireland
+  - Links: parent James (The Ripper) Kennington (anc 262552727415); parent Margaret (Maggie) Kennington (anc 262552727468); spouse Robert Edward Newman [new]
+- [ ] 16. **Robert Edward Newman** `INEWMANROBERTE`
+  - Events: —
+  - Links: spouse Margaret Kennington [new]
+- [ ] 17. **Elizabeth Esther Kennington** `IKENELIZESTHER1913`
+  - Events: Birth abt Apr 1913; Burial 3 May 1914 Corloughan, Fiddown, Kilkenny, Ireland
+  - Links: parent James Kennington (anc 262557103918); parent Hannah Power (anc 262567801132)
+- [ ] 18. **Sonja McCarthy** `IMCCSONJA1977` (living)
+  - Events: Residence  Skien, Telemark, Norway
+  - Links: parent Rory McCarthy (anc 262552052830); parent Margaret Kennington (anc 262552052814); spouse Skjalg Strand [new]
+- [ ] 19. **Thomas McCarthy** `IMCCTHOMAS1980` (living)
+  - Events: Residence  Grangemore, Kildare, Ireland
+  - Links: parent Rory McCarthy (anc 262552052830); parent Margaret Kennington (anc 262552052814)
+- [ ] 20. **Sarah McCarthy** `IMCCSARAH1984` (living)
+  - Events: —
+  - Links: parent Rory McCarthy (anc 262552052830); parent Margaret Kennington (anc 262552052814)
+- [ ] 21. **Albert (Al) Kennington** `IKENAL`
+  - Events: Death
+  - Links: parent Richard Percival (Percy) Kennington (anc 262552053010); parent Olivia Carr (anc 262552053008); spouse Shaylee Briscoe [new]; child Rose Kennington [new]; child Clive Kennington [new]
+- [ ] 22. **Bobby Kennington** `IKENBOBBY` (living)
+  - Events: Residence  Blackbog, Kilkenny, Ireland
+  - Links: parent Richard Percival (Percy) Kennington (anc 262552053010); parent Olivia Carr (anc 262552053008); spouse Jane Griffith [new]; child George Kennington [new]; child Robert Kennington [new]; child Olivia Kennington [new]; child John Kennington [new]
+- [ ] 23. **Jane Griffith** `IKENJANEBOBBY`
+  - Events: Residence  Kellymount, Paulstown, Kilkenny, Ireland; Death 13 Dec 2013 St Luke's Hospital, Kilkenny, Ireland; Burial 16 Dec 2013 St Paul's Church, Piltown, Kilkenny, Ireland
+  - Links: spouse Bobby Kennington [new]; child George Kennington [new]; child Robert Kennington [new]; child Olivia Kennington [new]; child John Kennington [new]
+- [ ] 24. **Sara Kennington** `IKENSARA`
+  - Events: Residence  Pembroke Dock, Pembrokeshire, Wales; Death 2024
+  - Links: parent Richard Percival (Percy) Kennington (anc 262552053010); parent Olivia Carr (anc 262552053008); spouse Jimmy Breen [new]; child Caroline Breen [new]; child Aiden Breen [new]; child Jackie Breen [new]
+- [ ] 25. **Jimmy Breen** `IBREENJIMMY`
+  - Events: Death
+  - Links: spouse Sara Kennington [new]; child Caroline Breen [new]; child Aiden Breen [new]; child Jackie Breen [new]
+- [ ] 26. **Caroline Breen** `IBREENCAROLINE` (living)
+  - Events: Residence  Pembroke Dock, Pembrokeshire, Wales
+  - Links: parent Jimmy Breen [new]; parent Sara Kennington [new]
+- [ ] 27. **Aiden Breen** `IBREENAIDEN` (living)
+  - Events: Residence  Pembroke Dock, Pembrokeshire, Wales
+  - Links: parent Jimmy Breen [new]; parent Sara Kennington [new]
+- [ ] 28. **Jackie Breen** `IBREENJACKIE` (living)
+  - Events: Residence  Wexford Town, Wexford, Ireland
+  - Links: parent Jimmy Breen [new]; parent Sara Kennington [new]; spouse Michael Kilgannon [new]
+- [ ] 29. **Michael Kilgannon** `IKILGANNONMICHAEL` (living)
+  - Events: Residence  Wexford Town, Wexford, Ireland
+  - Links: spouse Jackie Breen [new]
+- [ ] 30. **Shaylee Briscoe** `IBRISCOESHAYLEE` (living)
+  - Events: Residence  Pembroke Dock, Pembrokeshire, Wales
+  - Links: spouse Albert (Al) Kennington [new]; child Rose Kennington [new]; child Clive Kennington [new]
+- [ ] 31. **Rose Kennington** `IKENROSE` (living)
+  - Events: Residence  Pembroke Dock, Pembrokeshire, Wales
+  - Links: parent Albert (Al) Kennington [new]; parent Shaylee Briscoe [new]
+- [ ] 32. **Clive Kennington** `IKENCLIVE` (living)
+  - Events: Residence  Pembroke Dock, Pembrokeshire, Wales
+  - Links: parent Albert (Al) Kennington [new]; parent Shaylee Briscoe [new]
+- [ ] 33. **Miriam** `IKENMIRIAM` (living)
+  - Events: Residence  Dunmore Upper, Kilkenny, Ireland
+  - Links: spouse James W Kennington (anc 262552053461); child Neil Kennington [new]; child Ruth Kennington [new]; child Alan Kennington [new]
+- [ ] 34. **Neil Kennington** `IKENNEIL` (living)
+  - Events: Residence  Portlaoise, Laois, Ireland
+  - Links: parent James W Kennington (anc 262552053461); parent Miriam [new]
+- [ ] 35. **Ruth Kennington** `IKENRUTH` (living)
+  - Events: Residence  Dublin, Ireland
+  - Links: parent James W Kennington (anc 262552053461); parent Miriam [new]
+- [ ] 36. **Alan Kennington** `IKENALAN` (living)
+  - Events: Residence  Dublin, Ireland
+  - Links: parent James W Kennington (anc 262552053461); parent Miriam [new]
+- [ ] 37. **George Kennington** `IKENGEORGE` (living)
+  - Events: Residence  Dublin, Ireland
+  - Links: parent Bobby Kennington [new]; parent Jane Griffith [new]; spouse Irene [new]
+- [ ] 38. **Robert Kennington** `IKENROBERTB` (living)
+  - Events: Residence  Blackbog, Kilkenny, Ireland
+  - Links: parent Bobby Kennington [new]; parent Jane Griffith [new]
+- [ ] 39. **Olivia Kennington** `IKENOLIVIAB` (living)
+  - Events: Residence  Blackbog, Kilkenny, Ireland
+  - Links: parent Bobby Kennington [new]; parent Jane Griffith [new]; spouse Gerry Comerford [new]
+- [ ] 40. **John Kennington** `IKENJOHNB` (living)
+  - Events: Residence  Kilkenny City, Kilkenny, Ireland
+  - Links: parent Bobby Kennington [new]; parent Jane Griffith [new]; spouse Bríd [new]
+- [ ] 41. **Irene** `IKENIRENE` (living)
+  - Events: Residence  Dublin, Ireland
+  - Links: spouse George Kennington [new]
+- [ ] 42. **Gerry Comerford** `ICOMERFORDGERRY` (living)
+  - Events: Residence  Blackbog, Kilkenny, Ireland
+  - Links: spouse Olivia Kennington [new]
+- [ ] 43. **Bríd** `IKENBRID` (living)
+  - Events: Residence  Kilkenny City, Kilkenny, Ireland
+  - Links: spouse John Kennington [new]
+- [ ] 44. **Skjalg Strand** `ISTRANDSKJALG` (living)
+  - Events: Residence  Skien, Telemark, Norway
+  - Links: spouse Sonja McCarthy [new]
+- [ ] 45. **Unknown (Carr)** `IUNK_CARR_M`
+  - Events: —
+  - Links: spouse Henry Carr (on Ancestry, own id); child Henry Carr (on Ancestry, own id)
+- [ ] 46. **Unknown (Warren)** `IUNK_WARREN_M`
+  - Events: —
+  - Links: spouse William Warren (on Ancestry, own id); child Mary Warren (on Ancestry, own id)
+- [ ] 47. **Unknown (Boyle)** `IUNK_BOYLE_M`
+  - Events: —
+  - Links: spouse Edward Boyle (anc 262553837179); child Anne Boyle (anc 262553836810)
+- [ ] 48. **Ellen Dillon** `IDILLONELLEN1834`
+  - Events: Baptism 18 Sep 1834 Kilfinane, Limerick, Ireland
+  - Links: parent John Dillon (on Ancestry, own id); parent Ellen Quaid (on Ancestry, own id)
+- [ ] 49. **Mary Anne Reardon** `IREARDONMARYANNE`
+  - Events: Death 22 Feb 1922 Mortlestown, Ardpatrick, Limerick, Ireland
+  - Links: spouse William Fitzgerald (anc 262553312187); child Mary Teresa (Maria) Fitzgerald (on Ancestry, own id); child Maurice M. Fitzgerald (on Ancestry, own id); child Ellen (Eily) Fitzgerald (on Ancestry, own id); child Margaret M. Fitzgerald (on Ancestry, own id)
+- [ ] 50. **Ralph Kennington** `IKENRALPH1905`
+  - Events: Birth abt 1905 Corloughan, Fiddown, Kilkenny, Ireland; Residence 2 Apr 1911 Corloughan, Fiddown, Kilkenny, Ireland
+  - Links: parent James Kennington (anc 262557103918); parent Hannah Power (anc 262567801132)
+- [ ] 51. **Margaret (Maggie) Kennington** `IKENMARGARET1907`
+  - Events: Birth abt 1907 Corloughan, Fiddown, Kilkenny, Ireland; Residence 2 Apr 1911 Corloughan, Fiddown, Kilkenny, Ireland
+  - Links: parent James Kennington (anc 262557103918); parent Hannah Power (anc 262567801132)
+- [ ] 52. **Ellen (Ellie) Kennington** `IKENELLEN1910`
+  - Events: Birth abt 1910 Corloughan, Fiddown, Kilkenny, Ireland; Residence 2 Apr 1911 Corloughan, Fiddown, Kilkenny, Ireland; Residence 18 Apr 1926 Corloughan, Fiddown, Kilkenny, Ireland
+  - Links: parent James Kennington (anc 262557103918); parent Hannah Power (anc 262567801132)
+- [ ] 53. **Richard Daniel** `IDANIELRICHARDSR`
+  - Events: Birth abt 1843 Co. Kilkenny, Ireland; Death 24 Feb 1908 Dowling, Fiddown, Kilkenny, Ireland; Residence 31 Mar 1901 Dowling, Fiddown, Kilkenny, Ireland
+  - Links: parent Patrick Daniel [new]; spouse Margaret Leader [new]; child Richard Daniel [new]; child Rebecca Elizabeth Daniel [new]; child Charlotte Daniel [new]; child Margaret Daniel [new]
+- [ ] 54. **Margaret Leader** `IDANIELMARGARET_DW`
+  - Events: Birth abt 1851 Co. Tipperary, Ireland; Identification; Residence 31 Mar 1901 Dowling, Fiddown, Kilkenny, Ireland
+  - Links: parent John Nicholas Leader [new]; spouse Richard Daniel [new]; child Richard Daniel [new]; child Rebecca Elizabeth Daniel [new]; child Charlotte Daniel [new]; child Margaret Daniel [new]
+- [ ] 55. **Rebecca Elizabeth Daniel** `IDANIELREBECCA1877`
+  - Events: Birth abt 1877 Dowling, Fiddown, Kilkenny, Ireland; Residence 31 Mar 1901 Coolfin, Kilmeaden, Waterford, Ireland; Residence 2 Apr 1911 Coolfin, Kilmeaden, Waterford, Ireland
+  - Links: parent Richard Daniel [new]; parent Margaret Leader [new]; spouse John William Power [new]
+- [ ] 56. **John William Power** `IPOWERJOHNWILLIAM`
+  - Events: Residence 31 Mar 1901 Coolfin, Kilmeaden, Waterford, Ireland; Residence 2 Apr 1911 Coolfin, Kilmeaden, Waterford, Ireland
+  - Links: spouse Rebecca Elizabeth Daniel [new]
+- [ ] 57. **Charlotte Daniel** `IDANIELCHARLOTTE1881`
+  - Events: Birth abt 1881 Dowling, Fiddown, Kilkenny, Ireland; Residence 31 Mar 1901 Dowling, Fiddown, Kilkenny, Ireland; Residence 18 Apr 1926 Dowling, Fiddown, Kilkenny, Ireland
+  - Links: parent Richard Daniel [new]; parent Margaret Leader [new]
+- [ ] 58. **Margaret Daniel** `IDANIELMARGARET1882`
+  - Events: Birth abt 1882 Dowling, Fiddown, Kilkenny, Ireland; Residence 31 Mar 1901 Dowling, Fiddown, Kilkenny, Ireland; Residence 18 Apr 1926 Dowling, Fiddown, Kilkenny, Ireland
+  - Links: parent Richard Daniel [new]; parent Margaret Leader [new]; parent Richard Daniel [new]; parent Elizabeth (Lizzie) Kennington (anc 262557103919)
+- [ ] 59. **John Daniel** `IDANIELJOHN1867`
+  - Events: Birth abt 1867 Blackbog, Boolyglass, Kilkenny, Ireland; Residence 31 Mar 1901 Blackbog, Boolyglass, Kilkenny, Ireland; Residence 2 Apr 1911 Blackbog, Boolyglass, Kilkenny, Ireland
+  - Links: parent Thomas Daniels (anc 262555174523); parent Eliza Norwood (on Ancestry, own id)
+- [ ] 60. **Alice Daniel** `IDANIELALICE1876`
+  - Events: Birth abt 1876 Blackbog, Boolyglass, Kilkenny, Ireland; Residence 31 Mar 1901 Blackbog, Boolyglass, Kilkenny, Ireland; Residence 2 Apr 1911 Blackbog, Boolyglass, Kilkenny, Ireland
+  - Links: parent Thomas Daniels (anc 262555174523); parent Eliza Norwood (on Ancestry, own id)
+- [ ] 61. **Jamie Kennington** `IKENJAMIE1915`
+  - Events: Birth abt 1915 Ballyglassoon, Fiddown, Kilkenny, Ireland; Residence 18 Apr 1926 Ballyglassoon, Fiddown, Kilkenny, Ireland
+  - Links: parent James (The Ripper) Kennington (anc 262552727415); parent Margaret (Maggie) Kennington (anc 262552727468)
+- [ ] 62. **Ellen Kennington** `IKENELLEN1919`
+  - Events: Birth abt 1919 Ballyglassoon, Fiddown, Kilkenny, Ireland; Residence 18 Apr 1926 Ballyglassoon, Fiddown, Kilkenny, Ireland
+  - Links: parent James (The Ripper) Kennington (anc 262552727415); parent Margaret (Maggie) Kennington (anc 262552727468)
+- [ ] 63. **May Kennington** `IKENMAY1912`
+  - Events: Birth abt 1912 Fiddown, Kilkenny, Ireland; Residence 18 Apr 1926 Tobernabrone, Fiddown, Kilkenny, Ireland
+  - Links: parent James Kennington (anc 262557103918); parent Hannah Power (anc 262567801132)
+- [ ] 64. **Rose Anna Daniel** `IDANIELROSEANNA1911`
+  - Events: Birth abt 1911 Dowling, Fiddown, Kilkenny, Ireland; Residence 18 Apr 1926 Dowling, Fiddown, Kilkenny, Ireland
+  - Links: parent Richard Daniel [new]; parent Elizabeth (Lizzie) Kennington (anc 262557103919)
+- [ ] 65. **Louisa M Daniel** `IDANIELLOUISA1912`
+  - Events: Birth abt 1912 Dowling, Fiddown, Kilkenny, Ireland; Residence 18 Apr 1926 Dowling, Fiddown, Kilkenny, Ireland
+  - Links: parent Richard Daniel [new]; parent Elizabeth (Lizzie) Kennington (anc 262557103919)
+- [ ] 66. **William John Cumming** `ICUMMINGWILLIAMJ1912`
+  - Events: Birth abt 1912 Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland; Residence 18 Apr 1926 Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland
+  - Links: parent Robert James Cumming [new]; parent Sarah Kennington (anc 262553185319)
+- [ ] 67. **James Joe Cumming** `ICUMMINGJAMESJOE1916`
+  - Events: Birth abt 1916 Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland; Residence 18 Apr 1926 Knocklofty Demesne, Tullaghmelan, Tipperary, Ireland
+  - Links: parent Robert James Cumming [new]; parent Sarah Kennington (anc 262553185319)
+- [ ] 68. **George Daniel** `IDANIELGEORGE1852`
+  - Events: Birth abt 1852 Co. Kilkenny, Ireland; Residence 31 Mar 1901 Raheenarran, Boolyglass, Kilkenny, Ireland; Residence 2 Apr 1911 Raheenarran, Boolyglass, Kilkenny, Ireland; Residence 18 Apr 1926 Raheenarran, Boolyglass, Kilkenny, Ireland
+  - Links: parent Henry Daniel (on Ancestry, own id); parent Eliza Deacon (on Ancestry, own id); spouse Annie Switzer [new]
+- [ ] 69. **Annie Switzer** `ISWITZERANNIE1870`
+  - Events: Birth abt 1870 Co. Tipperary, Ireland
+  - Links: parent Philip Switzer [new]; spouse George Daniel [new]
+- [ ] 70. **William Prior Daniel** `IDANIELWILLIAMP1858`
+  - Events: Birth abt 1858 Co. Kilkenny, Ireland; Residence 31 Mar 1901 Raheenarran, Boolyglass, Kilkenny, Ireland; Residence 2 Apr 1911 Raheenarran, Boolyglass, Kilkenny, Ireland; Residence 18 Apr 1926 Raheenarran, Boolyglass, Kilkenny, Ireland
+  - Links: parent Henry Daniel (on Ancestry, own id); parent Eliza Deacon (on Ancestry, own id); spouse Dora Miller [new]; child Henry R (Harry) Daniel [new]; child Elizabeth P Daniel [new]; spouse Hannah Quigley [new]
+- [ ] 71. **Dora Miller** `IMILLARDORA1872`
+  - Events: Birth abt 1872 Co. Carlow, Ireland; Death between 1901 and 1908
+  - Links: parent David Miller [new]; spouse William Prior Daniel [new]; child Henry R (Harry) Daniel [new]; child Elizabeth P Daniel [new]
+- [ ] 72. **Hannah Quigley** `IQUIGLEYHANNAH1875`
+  - Events: Birth abt 1875 Co. Waterford, Ireland
+  - Links: parent James Quigley [new]; spouse William Prior Daniel [new]
+- [ ] 73. **Henry R (Harry) Daniel** `IDANIELHENRYR1899`
+  - Events: Birth abt 1899 Raheenarran, Boolyglass, Kilkenny, Ireland
+  - Links: parent William Prior Daniel [new]; parent Dora Miller [new]
+- [ ] 74. **Elizabeth P Daniel** `IDANIELELIZP1900`
+  - Events: Birth abt 1900 Raheenarran, Boolyglass, Kilkenny, Ireland
+  - Links: parent William Prior Daniel [new]; parent Dora Miller [new]
+- [ ] 75. **Mary McCarthy** `IMCCARTHYMARY1900`
+  - Events: Birth abt 1900 Co. Kilkenny, Ireland
+  - Links: spouse Arthur George Carr (anc 262552053399); child William Carr [new]; child Sarah Carr [new]; child Bridget Carr [new]
+- [ ] 76. **William Carr** `ICARRWILLIAM1924`
+  - Events: Birth abt 1924 Raheenarran, Boolyglass, Kilkenny, Ireland
+  - Links: parent Arthur George Carr (anc 262552053399); parent Mary McCarthy [new]
+- [ ] 77. **Sarah Carr** `ICARRSARAH1924`
+  - Events: Birth abt 1924 Raheenarran, Boolyglass, Kilkenny, Ireland
+  - Links: parent Arthur George Carr (anc 262552053399); parent Mary McCarthy [new]
+- [ ] 78. **Bridget Carr** `ICARRBRIDGET1925`
+  - Events: Birth abt 1925 Raheenarran, Boolyglass, Kilkenny, Ireland
+  - Links: parent Arthur George Carr (anc 262552053399); parent Mary McCarthy [new]
+- [ ] 79. **John Power** `IPOWERJOHN1859`
+  - Events: Birth abt 1859 Co. Kilkenny, Ireland; Residence 31 Mar 1901 Tobernabrone, Fiddown, Kilkenny, Ireland
+  - Links: parent William Power [new]; spouse Margaret Power [new]; child Hannah Power (anc 262567801132); child Annie Power [new]
+- [ ] 80. **Margaret Power** `IPOWERMARGARET1858`
+  - Events: Birth abt 1858; Residence 31 Mar 1901 Tobernabrone, Fiddown, Kilkenny, Ireland
+  - Links: spouse John Power [new]; child Hannah Power (anc 262567801132); child Annie Power [new]
+- [ ] 81. **Annie Power** `IPOWERANNIE1889`
+  - Events: Birth abt 1889 Tobernabrone, Fiddown, Kilkenny, Ireland; Residence 31 Mar 1901 Tobernabrone, Fiddown, Kilkenny, Ireland
+  - Links: parent John Power [new]; parent Margaret Power [new]
+- [ ] 82. **William Power** `IPOWERWILLIAM1825`
+  - Events: Birth abt 1825 Co. Kilkenny, Ireland; Residence 31 Mar 1901 Tobernabrone, Fiddown, Kilkenny, Ireland
+  - Links: child John Power [new]
+- [ ] 83. **Philip Switzer** `ISWITZERPHILIP`
+  - Events: Occupation 15 Oct 1891 Co. Tipperary, Ireland
+  - Links: child Annie Switzer [new]
+- [ ] 84. **James Quigley** `IQUIGLEYJAMES`
+  - Events: Occupation 25 Mar 1908 Ballyquin, Portlaw, Waterford, Ireland
+  - Links: child Hannah Quigley [new]
+- [ ] 85. **David Miller** `IMILLERDAVID`
+  - Events: Occupation 25 Nov 1897 Dunleckney, Carlow, Ireland
+  - Links: child Dora Miller [new]
+- [ ] 86. **Patrick Daniel** `IDANIELPATRICK_DW`
+  - Events: Birth abt 1810 Co. Kilkenny, Ireland; Death 19 Dec 1894 Dowling, Fiddown, Kilkenny, Ireland
+  - Links: child Richard Daniel [new]
+- [ ] 87. **Michael Daniel** `IDANIELMICHAEL_RAH`
+  - Events: Birth abt 1838 Co. Kilkenny, Ireland; Marriage 17 Nov 1860 Church of Fiddown, Fiddown, Kilkenny, Ireland; Residence 31 Mar 1901 Raheenarran, Boolyglass, Kilkenny, Ireland
+  - Links: parent Henry Daniel (on Ancestry, own id); parent Eliza Deacon (on Ancestry, own id); spouse Sarah Richardson [new]
+- [ ] 88. **Sarah Richardson** `IRICHARDSONSARAH`
+  - Events: Birth abt 1835; Marriage 17 Nov 1860 Church of Fiddown, Fiddown, Kilkenny, Ireland
+  - Links: parent James Clayton [new]; spouse Michael Daniel [new]
+- [ ] 89. **James Clayton** `ICLAYTONJAMES`
+  - Events: Occupation None
+  - Links: child Sarah Richardson [new]
+- [ ] 90. **John Nicholas Leader** `ILEADERJOHNNICHOLAS`
+  - Events: Occupation None
+  - Links: child Margaret Leader [new]
+- [ ] 91. **Ralph Kennington** `IKENRALPH1870_BG`
+  - Events: Birth abt 1870 Ballyglassoon, Fiddown, Kilkenny, Ireland; Residence 18 Apr 1926 Ballyglassoon, Fiddown, Kilkenny, Ireland
+  - Links: 
+- [ ] 92. **Phyllis Kennington** `IKENPHYLLIS1926`
+  - Events: Birth abt 1926 Ballyglassoon, Fiddown, Kilkenny, Ireland
+  - Links: 
+- [ ] 93. **Marjorie Christina Gamble** `IGAMBLEMARJORIE1918`
+  - Events: Birth abt 1918 Cullenagh, Kilmeaden, Waterford, Ireland; Residence 18 Apr 1926 Cullenagh, Kilmeaden, Waterford, Ireland
+  - Links: 
