@@ -3144,5 +3144,45 @@
   "h": 575,
   "url": "https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1898/10408/5790112.pdf",
   "via": "irishgenealogy.ie"
+ },
+ {
+  "id": "ev-kennington-james-1873-birth",
+  "file": "media/evidence/kennington-james-1873-birth.jpg",
+  "thumb": "media/evidence/thumb/kennington-james-1873-birth.jpg",
+  "title": "James Kennington: birth, Piltown, 20 March 1873",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 375 in the Piltown register, Carrick-on-Suir union, Co. Kilkenny. Born 20 March 1873 at Avenue; father Moses Kennington of Avenue, farmer; mother Jane Kennington formerly Gamble; informant Jane Kennington, mother, Avenue; registered 18 April 1873. The original record for the birth date already held, and it names both parents.",
+  "year": 1873,
+  "people": [
+   "I262552727415",
+   "I262553184620",
+   "I262558740403"
+  ],
+  "prim": [],
+  "w": 1568,
+  "h": 193,
+  "url": "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1873/03194/2170975.pdf",
+  "via": "irishgenealogy.ie"
+ },
+ {
+  "id": "ev-mccarthy-kate-1920-death",
+  "file": "media/evidence/mccarthy-kate-1920-death.jpg",
+  "thumb": "media/evidence/thumb/mccarthy-kate-1920-death.jpg",
+  "title": "Kate McCarthy (Kate Dillon): death, Kilfinane, 10 April 1920",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Entry 221 in the Kilfinane register, Kilmallock union, Co. Limerick. Died 10 April 1920 at Kilfinane, aged 83, a widow, described as 'shopkeeper widow'; cause old age, no recent medical attendance; informant Mary O'Dea (reading uncertain), her mark, present at death, Kilfinane; registered 16 April 1920. The occupation, place, age and widowhood all match the Kate McCarthy who kept a shop at 29 Main Street, Kilfinnane, in the 1911 census aged 73.",
+  "year": 1920,
+  "people": [
+   "I262552335905"
+  ],
+  "prim": [],
+  "w": 1568,
+  "h": 167,
+  "url": "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1920/05120/4408685.pdf",
+  "via": "irishgenealogy.ie"
  }
 ]

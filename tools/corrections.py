@@ -1059,6 +1059,7 @@ def apply(d):
     registers_read_21dec2026(d)
     register_william_prior_21dec2026(d)
     register_dora_miller_21dec2026(d)
+    registers_read2_21dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2365,3 +2366,31 @@ def register_dora_miller_21dec2026(d):
     note("IDANIELWILLIAMP1858", "His first marriage register (Bagenalstown, Co. Carlow, 25 November 1897) calls him a bachelor of Raheenarran, Kilmoganny, and names his father as Henry Daniel, farmer. That is the third register to give Henry as the father of the Raheenarran brothers, after George's in 1891 and William's own second marriage in 1908, so the identification no longer rests on one entry.")
     note("IDANHENRYJR", "Three marriage registers now name a Henry Daniel, farmer, as the father of the Raheenarran brothers: George's in 1891 and William Prior's in 1897 and 1908. None gives a townland, so the link to this Henry still rests on his being the only Henry of that generation in the tree.")
     LOG.append("William Prior Daniel's first marriage register read (21 Dec 2026): Bagenalstown, 25 Nov 1897, a bachelor of Raheenarran, son of Henry Daniel; Dora's surname corrected to Miller and her father David Miller added.")
+
+
+def registers_read2_21dec2026(d):
+    """21 Dec 2026, second reading session: the 1873 Piltown birth page and the 1920 and 1922 death pages read
+    directly. Gives Kate Dillon's death, confirms James Kennington's birth, and rules out the 1873 Richard
+    Daniel. Runs once."""
+    P, F = d["people"], d["families"]
+    K = "I262552335905"
+    if K not in P or any(x["type"] == "DEAT" for x in P[K]["events"]):
+        return
+    P[K]["events"].append({"type": "DEAT", "label": "Death", "date": "10 Apr 1920", "sort": [1920, 4, 10],
+        "place": "Kilfinane, Limerick, Ireland",
+        "note": "Civil death register (image read 21 Dec 2026), Kilfinane registrar's district, Kilmallock union, Co. Limerick, "
+                "entry 221: died 10 April 1920 at Kilfinane, aged 83, widow, 'shopkeeper widow'; cause old age, no recent medical "
+                "attendance; informant Mary O'Dea (reading uncertain), her mark, present at death, Kilfinane; registered 16 April 1920."})
+    note(K, "Her death is settled, 21 Dec 2026: 10 April 1920 at Kilfinane, aged 83, a widow entered as 'shopkeeper widow', of old age. "
+            "Everything matches the Kate McCarthy who kept a shop at 29 Main Street, Kilfinnane, in the 1911 census aged 73, and the age "
+            "points to a birth about 1837, close to her baptism in March 1836. The other candidate, Kate McCarthy who died in 1922 aged 80, "
+            "is ruled out: the registrar's certificate at the foot of that page shows the entry belongs to the CHARLEVILLE district in Co. Cork, "
+            "not Kilfinane. Her age of 55 in the 1901 census remains the odd one out and is simply wrong.")
+    note("I262552727415", "His birth register has been read (21 Dec 2026): entry 375 in the Piltown register, born 20 March 1873 at Avenue, "
+            "son of Moses Kennington of Avenue, farmer, and Jane Kennington formerly Gamble; his mother was the informant and registered "
+            "the birth on 18 April 1873. It confirms the date already held and names both parents in an original record.")
+    note("IDANIELRICHARD1904", "The 1873 Carrick-on-Suir birth once offered as his (cibi-10721001) has been read and is NOT him: entry 379 of "
+            "the Piltown register is Richard, born 15 April 1873 at Graigavine, son of Patrick Daniel, labourer, of Graigavine, and Kate Daniel "
+            "formerly Dwyer, a Roman Catholic labouring family. His own birth is therefore still unfound; the censuses leave it between about "
+            "1873 and 1878, and the Church of Ireland family at Dowling should be looked for in other years of the Piltown register.")
+    LOG.append("Register images read directly in the browser (21 Dec 2026): Kate Dillon died 10 April 1920 at Kilfinane aged 83, a shopkeeper widow; James Kennington's 1873 birth confirmed from the original; the 1873 Richard Daniel birth ruled out as a different family.")

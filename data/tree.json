@@ -3232,6 +3232,18 @@
      ],
      "place": "Main Street, Kilfinnane, Limerick, Ireland",
      "note": "PROBABLE. Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Kate McCarthy, 73, widow, shopkeeper, born Co. Limerick, head (house 29). The export lists only McCarthys, so others in the house are not shown; the form image would settle it; Census 1911: Kate McCarthy, 73, widow, shopkeeper, head of 29 Main Street, with clerks James Teahy, James Cordon and David O'Brien and a servant, Hannah Clifford. CONFIRMED as her household by the full return"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "10 Apr 1920",
+     "sort": [
+      1920,
+      4,
+      10
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Civil death register (image read 21 Dec 2026), Kilfinane registrar's district, Kilmallock union, Co. Limerick, entry 221: died 10 April 1920 at Kilfinane, aged 83, widow, 'shopkeeper widow'; cause old age, no recent medical attendance; informant Mary O'Dea (reading uncertain), her mark, present at death, Kilfinane; registered 16 April 1920."
     }
    ],
    "media": [],
@@ -24076,7 +24088,8 @@
    "PROBABLE parents added: John Dillon and Ellen Quaid of Kilfinane. Catherine, daughter of John Dillane and Ellen [Quaid?], was baptised at Kilfinane on 18 March 1836 (sponsors William Brien and Johanna Dillon). She is the only Catherine Dillon baptised in the Kilfinane registers in the 1830s, and her sister Ellen (1834) and brother Patrick (1840) were baptised to John Dillon and Ellen Quaid. Kate named a daughter Ellen. Not proven: no record names Kate's parents.",
    "Living with her son Thomas Patrick at Kilfinnane in 1901, aged 55 and described as a merchant like him. By 1911 she was 73 and head of her own household at 29 Main Street, Kilfinnane, a widowed shopkeeper, with three young clerks and a servant (no family of her own in the house). The age of 55 in 1901 does not fit a baptism of 1836, which would make her 65; the 1911 age of 73 is closer.",
    "Not in the 1926 census at Kilfinnane: she had died by then. She was 73 in 1911, so she would have been about 88.",
-   "Her death has not been settled. She was head of a shop household on Main Street, Kilfinnane, in 1911 aged 73, and was gone by the 1926 census. Two candidates in the Kilmallock district (civil index, 20 Dec 2026): Kate McCarthy, 1920, aged 83 (cide-5771080; image deaths_returns/deaths_1920/05120/4408685.pdf), which fits a birth about 1837 and so the 1836 baptism and the 1911 age; and Kate McCarthy, 1922, aged 80 (cide-3343910; image deaths_returns/deaths_1922/05070/4390243.pdf). Neither image has been read. Note that her age of 55 in the 1901 census does not fit either, and is probably understated."
+   "Her death has not been settled. She was head of a shop household on Main Street, Kilfinnane, in 1911 aged 73, and was gone by the 1926 census. Two candidates in the Kilmallock district (civil index, 20 Dec 2026): Kate McCarthy, 1920, aged 83 (cide-5771080; image deaths_returns/deaths_1920/05120/4408685.pdf), which fits a birth about 1837 and so the 1836 baptism and the 1911 age; and Kate McCarthy, 1922, aged 80 (cide-3343910; image deaths_returns/deaths_1922/05070/4390243.pdf). Neither image has been read. Note that her age of 55 in the 1901 census does not fit either, and is probably understated.",
+   "Her death is settled, 21 Dec 2026: 10 April 1920 at Kilfinane, aged 83, a widow entered as 'shopkeeper widow', of old age. Everything matches the Kate McCarthy who kept a shop at 29 Main Street, Kilfinnane, in the 1911 census aged 73, and the age points to a birth about 1837, close to her baptism in March 1836. The other candidate, Kate McCarthy who died in 1922 aged 80, is ruled out: the registrar's certificate at the foot of that page shows the entry belongs to the CHARLEVILLE district in Co. Cork, not Kilfinane. Her age of 55 in the 1901 census remains the odd one out and is simply wrong."
   ],
   "I262553183440": [
    "A second Patrick (\"born about 1908, died 1904\") was the 1911 census entry for this Patrick (aged 3) with an unsourced 1904 death added. The census details were moved here and the impossible death dropped.",
@@ -24171,7 +24184,8 @@
    "A second James Kennington (born about 1874, from the 1911 census) was the same man and has been merged.",
    "Marriage of James and Maggie Kennington: 11 Jul 1906, Piltown.",
    "Buried 26 July 1961, aged 88, from Ballyglassoon (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
-   "In 1926 he farmed at Ballyglassoon with Margaret and five children at home: Moses (19), Richard P. (13, who is Percy), 'Jamie' (11), Margaret (10) and Ellen (7). The return gives 20 years of marriage, which matches July 1906."
+   "In 1926 he farmed at Ballyglassoon with Margaret and five children at home: Moses (19), Richard P. (13, who is Percy), 'Jamie' (11), Margaret (10) and Ellen (7). The return gives 20 years of marriage, which matches July 1906.",
+   "His birth register has been read (21 Dec 2026): entry 375 in the Piltown register, born 20 March 1873 at Avenue, son of Moses Kennington of Avenue, farmer, and Jane Kennington formerly Gamble; his mother was the informant and registered the birth on 18 April 1873. It confirms the date already held and names both parents in an original record."
   ],
   "I262557654412": [
    "Duplicate Moses Kennington (born about 1907) merged.",
@@ -24610,7 +24624,8 @@
    "Son of Richard Daniel and Margaret of Dowling: he is 'son' in their 1901 census household, and his wife Lizzie registered his father's death in 1908 as daughter-in-law.",
    "In 1926 he was 52 and farming at Dowling, married 21 years (he married Lizzie Kennington in October 1904), with his unmarried sister Charlotte keeping house and three daughters at home: Margaret B. (19), Rose Ana (15) and Louisa M. (14). Lizzie had 3 children born and living in 1911, so the three daughters are probably all of them, and the Margaret of 1911, aged 4, is the Margaret B. of 1926.",
    "A birth was registered for a Richard Daniel in the Carrick-on-Suir district in 1873 (cibi-10721001; image birth_returns/births_1873/03194/2170975.pdf, not yet read). If that image names Richard Daniel of Dowling as the father it fixes this Richard's birth year, which the censuses leave between about 1873 and 1878.",
-   "PROVEN 21 Dec 2026. His marriage register of 6 October 1904 names his father as Richard Daniel, farmer, and gives his own residence as Dowling, Piltown. That settles him as the son of Richard Daniel of Dowling who died there in 1908, and matches the informant at that death being 'Lizzie Daniel, daughter-in-law'. The register gives his age only as 'full', so his birth year is still open between about 1873 and 1878."
+   "PROVEN 21 Dec 2026. His marriage register of 6 October 1904 names his father as Richard Daniel, farmer, and gives his own residence as Dowling, Piltown. That settles him as the son of Richard Daniel of Dowling who died there in 1908, and matches the informant at that death being 'Lizzie Daniel, daughter-in-law'. The register gives his age only as 'full', so his birth year is still open between about 1873 and 1878.",
+   "The 1873 Carrick-on-Suir birth once offered as his (cibi-10721001) has been read and is NOT him: entry 379 of the Piltown register is Richard, born 15 April 1873 at Graigavine, son of Patrick Daniel, labourer, of Graigavine, and Kate Daniel formerly Dwyer, a Roman Catholic labouring family. His own birth is therefore still unfound; the censuses leave it between about 1873 and 1878, and the Church of Ireland family at Dowling should be looked for in other years of the Piltown register."
   ],
   "IDANIELREBECCA1877": [
    "Added 20 Dec 2026 from her civil marriage entry (1893): Rebecca Elizabeth Daniel, aged 16, of Dowling, father Richard Daniel, farmer; husband John William Power, son of John Gamble Power. The Gambles and Powers are also in John McCarthy's own ancestry, which matters for reading DNA matches through this family.",
@@ -24812,7 +24827,8 @@
   "Civil register index searches (20 Dec 2026): George Daniel m. Annie Switzer 1891 and William Prior Daniel m. Dora Millar 1897 and Hannah Quigley 1908, all registering in CALLAN or Carlow, not Carrick-on-Suir; Arthur Carr m. Mary McCarthy 1923; Jane Switzer d. 1912; two candidates for Kate Dillon's death. Eleven people added; no register images read yet.",
   "Four marriage register images read (21 Dec 2026): Richard Daniel junior proven son of Richard Daniel of Dowling; Hannah Power proven daughter of JOHN Power of Tobernabrone, not William; Robert Daniel proven son of Thomas Daniel of Blackbog; George Daniel of Raheenarran shown to be a son of HENRY Daniel, not James, and attached to Henry Daniel junior and Eliza Deacon. Five people added.",
   "William Prior Daniel's 1908 marriage register read (21 Dec 2026): his father was Henry Daniel, the same as George Daniel's, so the two Raheenarran farmers were brothers; Hannah Quigley proven daughter of James Quigley of Ballyquin.",
-  "William Prior Daniel's first marriage register read (21 Dec 2026): Bagenalstown, 25 Nov 1897, a bachelor of Raheenarran, son of Henry Daniel; Dora's surname corrected to Miller and her father David Miller added."
+  "William Prior Daniel's first marriage register read (21 Dec 2026): Bagenalstown, 25 Nov 1897, a bachelor of Raheenarran, son of Henry Daniel; Dora's surname corrected to Miller and her father David Miller added.",
+  "Register images read directly in the browser (21 Dec 2026): Kate Dillon died 10 April 1920 at Kilfinane aged 83, a shopkeeper widow; James Kennington's 1873 birth confirmed from the original; the 1873 Richard Daniel birth ruled out as a different family."
  ],
  "merged": {
   "I262552335896": "I262552335905",

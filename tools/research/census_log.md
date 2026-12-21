@@ -321,9 +321,23 @@ Entry 20, 25 November 1897, parish of Dunleckney: **Wm Prior Daniel, full age, B
 - **David Miller added**, proven as her father.
 - William is a **bachelor** here, so 1897 was his first marriage and Dora his first wife.
 
+## Reading register images directly (21 Dec 2026)
+The images can now be read without John downloading them. Chrome's own PDF viewer shows these CCITT scans blank, but **pdf.js renders them fine**: load `pdfjs-dist` from a CDN into a page on irishgenealogy.ie, fetch the PDF with credentials, render page 1 to a canvas, scale the canvas to the viewport and screenshot it. Zooming on a row gives a clean, legible crop. This needs the user's approval, because loading a script into the page is blocked by default.
+
+### Kate Dillon: death found
+**10 April 1920 at Kilfinane, aged 83, widow, 'shopkeeper widow', of old age.** Entry 221, Kilfinane registrar's district, Kilmallock union. Informant Mary O'Dea (reading uncertain), her mark, present at death; registered 16 April. The occupation, place, age and widowhood all match the shopkeeper of 29 Main Street in 1911.
+- **The 1922 candidate is ruled out.** The registrar's certificate at the foot of that page shows the entry belongs to the **Charleville district, Co. Cork**, not Kilfinane. The index's "Kilmallock" is the union, not the registrar's district, which is what misled the search.
+- Her age of 55 in the 1901 census stays the odd one out, and is simply wrong.
+
+### James "The Ripper" Kennington: birth confirmed from the original
+Entry 375, Piltown register: born **20 March 1873 at Avenue**, son of **Moses Kennington**, farmer, and **Jane Kennington formerly Gamble**; his mother registered it on 18 April. Confirms the date already held, from an original naming both parents.
+
+### The 1873 Richard Daniel is NOT ours
+Entry 379 on the same page: Richard, born 15 April 1873 at **Graigavine**, son of **Patrick Daniel, labourer**, and **Kate Daniel formerly Dwyer** — a Roman Catholic labouring family, not the Church of Ireland farmers of Dowling. **Candidate cibi-10721001 is eliminated.** Richard junior's birth is still unfound; the censuses leave it between about 1873 and 1878.
+
 ## Still wanted
 1. ~~William Daniel and Hannah Quigley~~ — **done 21 Dec 2026.** Would confirm William's father as Henry and settle the third Raheenarran brother.
-1. `birth_returns/births_1873/03194/2170975.pdf` — Richard Daniel born 1873, Carrick-on-Suir. Would fix Richard junior's birth year.
-3. The two Kate McCarthy death images, 1920 and 1922, Kilmallock.
+1. Richard Daniel junior's real birth entry: search the Piltown register for Church of Ireland Daniel births at Dowling, 1873-78.
+2. Michael Daniel (b. about 1838), the third Raheenarran brother: a marriage or death entry naming Henry as his father would put the Henry Daniel attribution beyond doubt.
 
 **Note on image URLs:** only the full file path works. The directory on its own, such as `.../marriages_1898/10408/`, returns 403; there is no index page.
