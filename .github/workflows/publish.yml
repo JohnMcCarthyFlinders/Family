@@ -48,6 +48,15 @@ jobs:
             exit 1
           fi
 
+      # publish.py builds the site as a fresh repository in a scratch folder, which has no
+      # credentials of its own. This lets any push to github.com authenticate as this run.
+      # The token is scoped to this repository and expires when the run ends.
+      - name: Allow git to push as this workflow
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config --global url."https://x-access-token:${GH_TOKEN}@github.com/".insteadOf "https://github.com/"
+
       - name: Pre-flight checks
         env:
           ALLOW_SHRINK: ${{ inputs.allow_shrink && '1' || '0' }}
