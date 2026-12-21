@@ -290,7 +290,10 @@ All 90 attachable people are on Ancestry (main facts: name, birth, death where k
 - 17 marriages added (with the register transcriptions), including Richard Daniel and Margaret Leader 1872, Michael Daniel and Sarah Richardson 1860, both of William Prior Daniel's, and the Piltown/Fiddown Kennington weddings.
 - Matching slip, corrected the same day: seven facts first landed on the wrong same-named person (two Margaret Kenningtons, and John Power b. 1859 vs John William Power). They were deleted there and re-added to the right people.
 - Not done: James W. Kennington's occupation (blank on the site). Birth/death years that differ between the two (left for John): Elizabeth (Lizzie) Kennington, site abt 1874 (1926 census age 52) vs Ancestry 1880.
-- Still to do (third pass): transcriptions on birth/death facts that already existed on Ancestry, and record images from data/evidence.json.
+- Third pass (21 Dec, evening):
+  - 54 register transcriptions added as descriptions on births/deaths already on Ancestry (3 not reached: Mary Teresa McCarthy b. 1861, Mary (Daniel mother) b. 1792, Susan Gamble d. 1927).
+  - 155 record images from data/evidence.json uploaded to Ancestry, each titled as on the site, with its description, source and URL, and linked to the people the site lists. About 23 secondary links could not be made automatically (names that Ancestry's person search did not narrow to one), so some images sit on fewer people than on the site. Skipped as probable duplicates of John's own uploads: Catherine Kickham 1911 birth, Robert McCarthy and Catherine Kickham 1941 marriage.
+  - The 18 Kilfinane Coshlea Historical Society newspaper captures had large black margins (screen captures). Cropped in the repo (site fixed too) and the Ancestry copies replaced with the cropped ones.
 Unknown mothers (Carr, Warren, Boyle) are on Ancestry as "Unknown", joined to the father and child.
 
 ## Other differences found
