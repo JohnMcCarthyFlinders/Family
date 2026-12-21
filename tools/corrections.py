@@ -1073,6 +1073,7 @@ def apply(d):
     hints_siblings2_22dec2026(d)
     hints_siblings3_22dec2026(d)
     newman_22dec2026(d)
+    hints_siblings4_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2821,6 +2822,29 @@ def newman_22dec2026(d):
     P["INEWMANJOHN"] = {"id": "INEWMANJOHN", "given": "John", "surname": "Newman", "sex": "M", "famc": [], "fams": ["FNEWMAN1854"], "events": [], "media": [], "aka": [], "cites": []}
     F["FNEWMAN1854"] = {"id": "FNEWMAN1854", "husb": "INEWMANJOHN", "wife": "I262553185315", "chil": [], "events": [{"type": "MARR", "label": "Marriage", "date": "4 Mar 1854", "sort": [1854, 3, 4], "place": "Fiddown, Kilkenny, Ireland", "note": "Ireland, Select Marriages (Ancestry): Mary Kennington, father Moses Kennington, and John Newman."}]}
     P["I262553185315"]["fams"].append("FNEWMAN1854")
+
+
+HINTS_HINTS_SIB4 = [['I262553312189', 'MARR', 'Dec 1882', 'Dublin, Ireland', "Civil marriage index (Ailey Mary Fitzgerald, December quarter 1882, Dublin South) and a newspaper marriage notice: married Michael D'Alton. In 1911 she was Ailey Dalton at Garranekeagh, Ballymacshaneboy, Co. Limerick; Find a Grave: Helen Mary D'Alton, died 17 May 1948, Bansha, Co. Tipperary."], ['I262553312193', 'MARR', '27 Nov 1867', 'Kilmallock, Limerick, Ireland', 'Ireland Select Marriages (Elizabeth Fitzgerald, 27 Nov 1867, Co. Limerick) and the civil index (1867, Kilmallock). By 1901 she was Eliza Hurley; in 1911 Eliza Ann Hurley, about 75, married in 1869 [sic].'], ['I262553312191', 'NOTE', None, None, "He was a priest: 'Robt Canon Fitzgerald' in the Irish dog licence registers (Co. Clare). Will calendar: Robert Fitzgerald, died 26 March 1912, Co. Clare."], ['I262553312194', 'MARR', '1871', 'Dublin South, Ireland', "Civil marriage index (Grace Agnes Fitzgerald, 1871, Dublin South) and a newspaper marriage notice: married Richard Pearson; a child Richard's baptism names them. Death index: Grace Pearson, September quarter 1900, Ennis."], ['I262553312202', 'NOTE', None, None, 'Leads from Ancestry hints (22 Dec 2026, not yet checked): a Catholic marriage of an Edward Fitzgerald on 11 June 1872, and a baptism naming Edward Fitzgerald and Mary Joseph Molony as parents.'], ['I262553312195', 'NOTE', None, None, 'Ancestry hints (22 Dec 2026) offer conflicting marriages for her (a Mary Browne at Clare town in 1901 and 1911, a Mary Malone married at Ennis in 1871, a Mary Fitzgerald married to William Henry Molkey); none is confirmed. Her baptism on 21 April 1845 was accepted.']]
+
+def hints_siblings4_22dec2026(d):
+    """Details from Ancestry record hints (hints_sib4). Runs once."""
+    P = d["people"]
+    if any(e.get("src") == "hints_sib4" for p in P.values() for e in p["events"]) or any("hints_sib4" in n for n in NOTES.get("_done", [])):
+        return
+    LAB = {"BURI": "Burial", "RESI": "Residence", "MARR": "Marriage", "DEAT": "Death", "IMMI": "Immigration", "BIRT": "Birth"}
+    for pid, typ, date, place, txt in HINTS_HINTS_SIB4:
+        p = P.get(pid)
+        if not p:
+            continue
+        if typ == "NOTE":
+            note(pid, txt)
+            continue
+        y = int(date[-4:]) if date and date[-4:].isdigit() else 0
+        e = {"type": typ, "label": LAB[typ], "date": date, "sort": [y, 0, 0], "note": txt, "src": "hints_sib4"}
+        if place: e["place"] = place
+        p["events"].append(e)
+    NOTES.setdefault("_done", []).append("hints_sib4")
+    LOG.append("Ancestry record hints for siblings of John's direct ancestors (hints_sib4): details and notes added.")
 
 def lizzie_birth_21dec2026(d):
     """21 Dec 2026: Lizzie (Eliza) Kennington's civil birth register read: 11 April 1871 at Corlahan. Runs once."""

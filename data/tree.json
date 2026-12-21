@@ -6658,6 +6658,19 @@
       17
      ],
      "place": "Ballygorteen, Co Tipperary, Ireland"
+    },
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "Dec 1882",
+     "sort": [
+      1882,
+      0,
+      0
+     ],
+     "note": "Civil marriage index (Ailey Mary Fitzgerald, December quarter 1882, Dublin South) and a newspaper marriage notice: married Michael D'Alton. In 1911 she was Ailey Dalton at Garranekeagh, Ballymacshaneboy, Co. Limerick; Find a Grave: Helen Mary D'Alton, died 17 May 1948, Bansha, Co. Tipperary.",
+     "src": "hints_sib4",
+     "place": "Dublin, Ireland"
     }
    ],
    "media": [
@@ -6885,6 +6898,19 @@
       26
      ],
      "place": "Kilkee, Co Clare, Ireland"
+    },
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "27 Nov 1867",
+     "sort": [
+      1867,
+      0,
+      0
+     ],
+     "note": "Ireland Select Marriages (Elizabeth Fitzgerald, 27 Nov 1867, Co. Limerick) and the civil index (1867, Kilmallock). By 1901 she was Eliza Hurley; in 1911 Eliza Ann Hurley, about 75, married in 1869 [sic].",
+     "src": "hints_sib4",
+     "place": "Kilmallock, Limerick, Ireland"
     }
    ],
    "media": [],
@@ -6926,6 +6952,19 @@
       25
      ],
      "place": "Ennis, Co Clare, Ireland"
+    },
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "1871",
+     "sort": [
+      1871,
+      0,
+      0
+     ],
+     "note": "Civil marriage index (Grace Agnes Fitzgerald, 1871, Dublin South) and a newspaper marriage notice: married Richard Pearson; a child Richard's baptism names them. Death index: Grace Pearson, September quarter 1900, Ennis.",
+     "src": "hints_sib4",
+     "place": "Dublin South, Ireland"
     }
    ],
    "media": [],
@@ -25618,7 +25657,8 @@
   ],
   "I262553312191": [
    "Duplicate sibling created by the two copies of Mauritius Fitzgerald's family; merged.",
-   "He was a Roman Catholic priest: parish priest of Kilkee, Co. Clare, in both the 1901 and 1911 censuses, and a canon by 1911. That explains why he was unmarried, why he died at Kilkee in 1912, and why his sister Eliza Anne also died there in 1915; she was probably keeping house for him or living nearby. Earlier census searches missed him because he is indexed at Kilkee, not in Limerick."
+   "He was a Roman Catholic priest: parish priest of Kilkee, Co. Clare, in both the 1901 and 1911 censuses, and a canon by 1911. That explains why he was unmarried, why he died at Kilkee in 1912, and why his sister Eliza Anne also died there in 1915; she was probably keeping house for him or living nearby. Earlier census searches missed him because he is indexed at Kilkee, not in Limerick.",
+   "He was a priest: 'Robt Canon Fitzgerald' in the Irish dog licence registers (Co. Clare). Will calendar: Robert Fitzgerald, died 26 March 1912, Co. Clare."
   ],
   "I262553312192": [
    "Duplicate sibling created by the two copies of Mauritius Fitzgerald's family; merged."
@@ -26270,6 +26310,12 @@
   ],
   "I262553312188": [
    "Became a doctor in London (Ancestry hints, 22 Dec 2026): in the UK Medical Registers at 108 Milkwood Road, Brixton, in 1877; married in the July quarter of 1876 (St George district); listed in directories from 1878 and on the Surrey electoral register in 1906; there are records of a divorce case (England and Wales Civil Divorce Records, 1858–1918) and a probate entry. Died 7 May 1926 at Beddington, Surrey. The divorce file and the marriage entry have not yet been read."
+  ],
+  "I262553312202": [
+   "Leads from Ancestry hints (22 Dec 2026, not yet checked): a Catholic marriage of an Edward Fitzgerald on 11 June 1872, and a baptism naming Edward Fitzgerald and Mary Joseph Molony as parents."
+  ],
+  "I262553312195": [
+   "Ancestry hints (22 Dec 2026) offer conflicting marriages for her (a Mary Browne at Clare town in 1901 and 1911, a Mary Malone married at Ennis in 1871, a Mary Fitzgerald married to William Henry Molkey); none is confirmed. Her baptism on 21 April 1845 was accepted."
   ]
  },
  "corrections": [
@@ -26379,7 +26425,8 @@
   "Thomas Gamble (1844–1923) traced to New South Wales: marriage to Matilda Emily Webster (1884), three sons, death and burial at Campbelltown (21 Dec 2026).",
   "Ancestry record hints for siblings of John's direct ancestors (22 Dec 2026): new burials, residences, a marriage and notes added.",
   "Ancestry record hints for siblings of John's direct ancestors (hints_sib2): details and notes added.",
-  "Ancestry record hints for siblings of John's direct ancestors (hints_sib3): details and notes added."
+  "Ancestry record hints for siblings of John's direct ancestors (hints_sib3): details and notes added.",
+  "Ancestry record hints for siblings of John's direct ancestors (hints_sib4): details and notes added."
  ],
  "merged": {
   "I262552335896": "I262552335905",
