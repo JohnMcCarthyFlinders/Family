@@ -8827,19 +8827,14 @@
     {
      "type": "BIRT",
      "label": "Birth",
-     "date": "abt 1874",
+     "date": "11 Apr 1871",
      "sort": [
-      1874,
-      0,
-      0
+      1871,
+      4,
+      11
      ],
-     "place": "Corloughan, Kilkenny, Ireland",
-     "cites": [
-      {
-       "s": "S908238036"
-      }
-     ],
-     "note": "Corrected 20 Dec 2026 from 1880: aged 27 in the 1901 census (Corloughan) and 37 in 1911 (Dowling), both pointing to about 1874"
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+     "note": "Civil birth register (image read 21 Dec 2026), Carrick-on-Suir district, 1871, page 16, entry 81: Eliza, born 11 April 1871 at Corlahan; father Ralph Kennington, Corlahan, farmer; mother Margaret Kennington formerly Lyndon; informant Ellen Lyndon, present at birth, Gurtrush; registered 2 May 1871 (irishgenealogy.ie cibi-10742709)."
     },
     {
      "type": "RESI",
@@ -24672,7 +24667,8 @@
   ],
   "ILYNDONELLEN": [
    "Wife of John Lyndon of Gortrush: she registered his death in 1878 as 'Ellen Lynden', present at death, signing with her mark; he was then married. Her maiden name is not known, and she is taken to be the mother of his children (Margaret about 1839 to John about 1857) though no record yet says so.",
-   "Probably born Eleanor James: the Diocese of Ossory marriage licence index lists 'Eleanor James and John Lynden' in 1834. Probable, not proven: the bond itself, which would give her residence, was destroyed in 1922."
+   "Probably born Eleanor James: the Diocese of Ossory marriage licence index lists 'Eleanor James and John Lynden' in 1834. Probable, not proven: the bond itself, which would give her residence, was destroyed in 1922.",
+   "Alive in April 1871: as Ellen Lyndon of Gurtrush she was present at the birth of her granddaughter Eliza (Lizzie) Kennington at Corlahan on 11 April 1871, and registered it."
   ],
   "ILYNDONSARAH": [
    "Married John Henry Williams in Piltown Church (parish of Fiddown) by licence on 19 Dec 1877 (civil register, Carrick-on-Suir district, no. 86; read by John McCarthy): both of full age; he a bachelor and gardener of Knocktopher, son of John Williams, farmer; she a spinster of Gortrush, daughter of John Lyndon, farmer. Witnesses Alexander McKinley and Anne Lyndon. In 1901 she was 48, married, living at Gortrush with her brother John.",
@@ -24730,7 +24726,8 @@
    "Birth year corrected from 1880 to about 1874 (20 Dec 2026): she was 27 at Corloughan in 1901 and 37 at Dowling in 1911.",
    "Her marriage to Richard Daniel on 6 October 1904 and her sister-in-law Hannah Power's marriage to her brother James on 27 October 1904 were entered on the SAME page of the Carrick-on-Suir register (cima-1950444 and cima-1902997 both point to image marriage_returns/marriages_1904/10218/5719615.pdf). One image therefore gives the fathers of both brides and both grooms, which would settle Richard Daniel's parentage and whether Hannah Power's father was the William or the John of the Tobernabrone household.",
    "Her marriage register of 6 October 1904 names her father as Ralph Kennington, farmer, and her residence as Corloughan. Her brother James and his future wife's sister-in-law Maggie Kennington were the witnesses; James married Hannah Power on the next entry of the same page three weeks later.",
-   "Birth year checked again 21 Dec 2026: the 1880 date (from an online tree, and formerly on Ancestry) is wrong. All three censuses agree on about 1874, and no Eliza or Elizabeth Kennington birth is indexed at Carrick-on-Suir for 1876-1882. An Eliza Kennington was registered there in 1871 (cibi-10742709); if the register names Ralph Kennington and Margaret Lyndon, she was born in 1871 and slightly understated her age in the censuses. Ancestry corrected to about 1874 the same day."
+   "Birth year checked again 21 Dec 2026: the 1880 date (from an online tree, and formerly on Ancestry) is wrong. All three censuses agree on about 1874, and no Eliza or Elizabeth Kennington birth is indexed at Carrick-on-Suir for 1876-1882. An Eliza Kennington was registered there in 1871 (cibi-10742709); if the register names Ralph Kennington and Margaret Lyndon, she was born in 1871 and slightly understated her age in the censuses. Ancestry corrected to about 1874 the same day.",
+   "Birth settled 21 Dec 2026 from the civil register: born 11 April 1871 at Corlahan (Corloughan), daughter of Ralph Kennington, farmer, and Margaret formerly Lyndon. Neither 1880 (an online tree) nor 1874 (her census ages) was right: she gave her age three years low in 1901, 1911 and 1926."
   ],
   "I262553185315": [
    "Married John Newman, farmer of Rogerstown, son of Daniel Newman, veterinary surgeon, at Fiddown Church on 4 March 1854; she was of The Avenue, daughter of Moses Kennington, shoemaker. Witnesses Dan Newman and Moses Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers)."
@@ -25130,7 +25127,8 @@
   "William Prior Daniel's first marriage register read (21 Dec 2026): Bagenalstown, 25 Nov 1897, a bachelor of Raheenarran, son of Henry Daniel; Dora's surname corrected to Miller and her father David Miller added.",
   "Register images read directly in the browser (21 Dec 2026): Kate Dillon died 10 April 1920 at Kilfinane aged 83, a shopkeeper widow; James Kennington's 1873 birth confirmed from the original; the 1873 Richard Daniel birth ruled out as a different family.",
   "Four more register images read (21 Dec 2026): Richard Daniel junior born 22 July 1875 at Dowling; his parents Richard Daniel and Margaret LEADER married 8 January 1872 at Fiddown; Richard senior proven a son of PATRICK Daniel of Dowling (d. 19 Dec 1894, aged 84), who is added; and Michael Daniel of Raheenarran proven a son of HENRY Daniel from his 1860 marriage to Sarah Richardson.",
-  "Margaret Daniel split (21 Dec 2026): Margaret (b. about 1882), daughter of Richard Daniel and Margaret Leader, and her niece Margaret B. (b. about 1907), daughter of Richard Daniel junior and Lizzie Kennington, had been merged into one person with two sets of parents."
+  "Margaret Daniel split (21 Dec 2026): Margaret (b. about 1882), daughter of Richard Daniel and Margaret Leader, and her niece Margaret B. (b. about 1907), daughter of Richard Daniel junior and Lizzie Kennington, had been merged into one person with two sets of parents.",
+  "Lizzie Kennington's birth read from the register (21 Dec 2026): 11 April 1871 at Corlahan, daughter of Ralph Kennington and Margaret Lyndon; informant her grandmother Ellen Lyndon of Gurtrush."
  ],
  "merged": {
   "I262552335896": "I262552335905",

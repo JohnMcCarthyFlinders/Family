@@ -1062,6 +1062,7 @@ def apply(d):
     registers_read2_21dec2026(d)
     registers_dowling_21dec2026(d)
     margaret_daniel_split_21dec2026(d)
+    lizzie_birth_21dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2425,6 +2426,23 @@ def margaret_daniel_split_21dec2026(d):
     note("IDANIELMARGARET1882", "Daughter of Richard Daniel senior and Margaret Leader only. She had been wrongly attached to her brother Richard and Lizzie as well; their daughter Margaret B. (born about 1907) is a different person and now has her own entry.")
     LOG.append("Margaret Daniel split (21 Dec 2026): Margaret (b. about 1882), daughter of Richard Daniel and Margaret Leader, and her niece Margaret B. (b. about 1907), daughter of Richard Daniel junior and Lizzie Kennington, had been merged into one person with two sets of parents.")
     note("IKENRALPH1870_BG", "John (21 Dec 2026): certainly a relative and should be placed on the tree in time; his parents are still to be established.")
+
+
+def lizzie_birth_21dec2026(d):
+    """21 Dec 2026: Lizzie (Eliza) Kennington's civil birth register read: 11 April 1871 at Corlahan. Runs once."""
+    P = d["people"]
+    z = P.get("I262557103919")
+    if not z or any(e.get("date") == "11 Apr 1871" for e in z["events"]):
+        return
+    z["events"] = [e for e in z["events"] if e["type"] != "BIRT"]
+    z["events"].insert(0, {"type": "BIRT", "label": "Birth", "date": "11 Apr 1871", "sort": [1871, 4, 11],
+        "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+        "note": "Civil birth register (image read 21 Dec 2026), Carrick-on-Suir district, 1871, page 16, entry 81: Eliza, born 11 April 1871 at Corlahan; father Ralph Kennington, Corlahan, farmer; mother Margaret Kennington formerly Lyndon; informant Ellen Lyndon, present at birth, Gurtrush; registered 2 May 1871 (irishgenealogy.ie cibi-10742709)."})
+    if "aka" in z and "Eliza Kennington" not in z["aka"]:
+        z["aka"].append("Eliza Kennington")
+    note("I262557103919", "Birth settled 21 Dec 2026 from the civil register: born 11 April 1871 at Corlahan (Corloughan), daughter of Ralph Kennington, farmer, and Margaret formerly Lyndon. Neither 1880 (an online tree) nor 1874 (her census ages) was right: she gave her age three years low in 1901, 1911 and 1926.")
+    note("ILYNDONELLEN", "Alive in April 1871: as Ellen Lyndon of Gurtrush she was present at the birth of her granddaughter Eliza (Lizzie) Kennington at Corlahan on 11 April 1871, and registered it.")
+    LOG.append("Lizzie Kennington's birth read from the register (21 Dec 2026): 11 April 1871 at Corlahan, daughter of Ralph Kennington and Margaret Lyndon; informant her grandmother Ellen Lyndon of Gurtrush.")
 
 
 def registers_dowling_21dec2026(d):

@@ -3269,5 +3269,27 @@
   "h": 503,
   "url": "https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1860/09585/5475753.pdf",
   "via": "irishgenealogy.ie"
+ },
+ {
+  "id": "ev-kennington-eliza-1871-birth",
+  "file": "media/evidence/kennington-eliza-1871-birth.jpg",
+  "thumb": "media/evidence/thumb/kennington-eliza-1871-birth.jpg",
+  "title": "Eliza (Lizzie) Kennington: civil birth register, Corlahan, 11 April 1871",
+  "cat": "record",
+  "date": "11 Apr 1871",
+  "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+  "desc": "Civil birth register, Carrick-on-Suir district, Piltown, Co. Kilkenny, 1871, page 16, entry 81: Eliza, female, born 11 April 1871 at Corlahan ('Gurtrush' struck out); father Ralph Kennington, Corlahan, farmer; mother Margaret Kennington formerly Lyndon; informant Ellen Lyndon, present at birth, Gurtrush (her grandmother); registered 2 May 1871. Image read 21 Dec 2026.",
+  "year": 1871,
+  "people": [
+   "I262557103919",
+   "I262557081310",
+   "I262557103916",
+   "ILYNDONELLEN"
+  ],
+  "prim": [],
+  "w": 1410,
+  "h": 135,
+  "url": "https://www.irishgenealogy.ie/view?record_id=cibi-10742709",
+  "via": "irishgenealogy.ie civil birth register (image read 21 Dec 2026)"
  }
 ]
