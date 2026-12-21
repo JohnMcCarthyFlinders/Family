@@ -1,0 +1,62 @@
+# Publishes the password-protected family site to the gh-pages branch.
+#
+# John runs this by hand: Actions -> Publish family site -> Run workflow.
+# It never writes to main. gh-pages is rebuilt from scratch from main every time,
+# and holds nothing that is not regenerated, so a bad run is fixed by running it again.
+name: Publish family site
+
+on:
+  workflow_dispatch:
+    inputs:
+      allow_shrink:
+        description: "Publish even if the site shrinks (only tick this if you know why)"
+        type: boolean
+        default: false
+
+# Only ever touches gh-pages, but GitHub scopes write access per repository, not per branch.
+permissions:
+  contents: write
+
+# Never let two publishes overlap.
+concurrency:
+  group: publish-family-site
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the encryption library
+        run: pip install --quiet cryptography
+
+      - name: Check the password secret is set
+        env:
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+        run: |
+          if [ -z "$SITE_PASSWORD" ]; then
+            echo "::error::The SITE_PASSWORD repository secret is not set. Add it under Settings -> Secrets and variables -> Actions, then run this again."
+            exit 1
+          fi
+
+      - name: Pre-flight checks
+        env:
+          ALLOW_SHRINK: ${{ inputs.allow_shrink && '1' || '0' }}
+        run: python3 .github/scripts/preflight.py
+
+      - name: Build and publish
+        env:
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+        run: python3 tools/publish.py --push
+
+      - name: Done
+        run: echo "Published. The live site now matches main as of $(git rev-parse --short HEAD)."
