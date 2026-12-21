@@ -3301,12 +3301,12 @@
   "date": "11 Sep 1910",
   "place": "Clover Pond, Bessborough Park, Piltown, Kilkenny, Ireland",
   "desc": "Civil death register, Piltown district, Carrick-on-Suir union, 1910, entry 481: Richard Kennington, late The Avenue, married, 67, blacksmith, died 11 September 1910 at Clover Pond, Bessborough Park, Piltown; found drowned; informant Ralph Kennington, son of deceased, found the body, The Avenue; registered 20 September 1910. irishgenealogy.ie cide-5132642.",
-  "year": 1871,
+  "year": 1910,
   "people": [
    "IKENRICHARD1843",
    "IKENRALPH1870_BG"
   ],
-  "prim": [],
+  "prim": "IKENRICHARD1843",
   "w": 1540,
   "h": 306,
   "url": "https://www.irishgenealogy.ie/view/?record_id=cide-5132642",
@@ -3321,12 +3321,12 @@
   "date": "6 Oct 1894",
   "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
   "desc": "Civil death register, Piltown district, Carrick-on-Suir union, 1894, entry 279: Moses Kennington, widower, 82, farmer, died 6 October 1894 at Ballyglassoon, parish of Fiddown; cancer, six months, certified; informant Ralph Kennington, son, present at death, Ballyglassoon; registered 19 October 1894. irishgenealogy.ie cide-4003396.",
-  "year": 1871,
+  "year": 1894,
   "people": [
    "IKENMOSES1812",
    "IKENRALPH1839"
   ],
-  "prim": [],
+  "prim": "IKENMOSES1812",
   "w": 1474,
   "h": 306,
   "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4003396",
