@@ -23,3 +23,10 @@ The site keeps living people private, so these are expected to be missing from i
 - 366678 Elizabeth Esther Kennington: the site has IKENELIZESTHER1913, which is probably the same person under a different birth form. If so, merge, don't delete.
 - 901561 Richard Lynden b. abt 1785 d. 1864: probably the site's Lyndon ancestor under another spelling. Check before deleting.
 - 110209 Mary (Daniel mother), b. 1792: false alarm, on the site as IUNK_DANIEL_M (no surname).
+
+## Outcome (21 Dec 2026)
+- John approved deleting A, B, William Godby and Johanna Walsh (36 people).
+- In D, Elizabeth Esther Kennington (262823366678) and Richard Lynden (262820901561) were found to be the site's own people (IKENELIZESTHER1913, ILYNDONRICHARD1811), missed by the name match. Keep them.
+- Thomas William Allport Kirkham (262599090974) is merged on the site into the rejected Kirkham line, so delete him with group A.
+- Johanna Walsh (262552515791) and her husband John Fitzgerald (262552515790) were the wrong parents that had been attached to Norah Fitzgerald, and the site removed them. John Fitzgerald was not on the approved list.
+- The deletions were NOT made: the assistant's permission settings block permanent deletion on Ancestry. Delete by hand: open each person, then Edit > Delete Person > Delete.
