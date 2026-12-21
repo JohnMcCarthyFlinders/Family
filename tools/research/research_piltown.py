@@ -19,7 +19,7 @@ Moses outlived his wife by 36 years. He was living at The Avenue, Piltown, when 
  [REG, KCH])
 
 addk("I262553185313", """
-Rose was the wife of Moses Kennington, the Piltown shoemaker, and the mother of Moses, Mary and Ralph. Her maiden name is still unknown. She died on 29 November 1858, aged 58, while living at Bessborough, the estate beside Piltown, and was buried at Rathkieran. Her granddaughters Rosanna and Rosana, born in the 1860s, were named after her.
+Rose was the wife of Moses Kennington, the Piltown shoemaker, and the mother of Moses, Mary and Ralph. She was born Rose Deacon: the index of marriage licence bonds records the licence for Moses Kennington and Rose Deacon in 1825. The Deacons and Kenningtons intermarried more than once; another Moses Kenington married Susanna Deacon in Co. Waterford in 1838. She died on 29 November 1858, aged 58, while living at Bessborough, the estate beside Piltown, and was buried at Rathkieran. Her granddaughters Rosanna and Rosana, born in the 1860s, were named after her.
 """, [], [LINE], [KCH])
 
 addk("I262553185315", """
