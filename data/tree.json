@@ -20430,8 +20430,7 @@
    "surname": "Daniel",
    "sex": "F",
    "famc": [
-    "FDANIEL_DOWLING",
-    "FDANIEL1904"
+    "FDANIEL_DOWLING"
    ],
    "fams": [],
    "events": [
@@ -20458,18 +20457,6 @@
      ],
      "place": "Dowling, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1901: Richard Daniel, 60, farmer, Church of Ireland, head; Margaret, 50, wife, born Co. Tipperary; Richard, 23, son; Charlotte, 20, daughter; Margaret, 19, daughter"
-    },
-    {
-     "type": "RESI",
-     "label": "Residence",
-     "date": "18 Apr 1926",
-     "sort": [
-      1926,
-      4,
-      18
-     ],
-     "place": "Dowling, Fiddown, Kilkenny, Ireland",
-     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Richard Daniels, 52, farmer, head, married 21 years; Elizabeth, 52, wife; Charlotte, 48, his sister, assisting on his farm; Margaret B. 19, assisting; Rose Ana 15 and Louisa M. 14, at school. Church of Ireland"
     }
    ],
    "media": [],
@@ -21764,6 +21751,45 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "IDANIELMARGARETB1907": {
+   "id": "IDANIELMARGARETB1907",
+   "given": "Margaret B.",
+   "surname": "Daniel",
+   "sex": "F",
+   "famc": [
+    "FDANIEL1904"
+   ],
+   "fams": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1907",
+     "sort": [
+      1907,
+      0,
+      0
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Aged 4 in the 1911 census and 19 in the 1926 census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Dowling, Fiddown, Kilkenny, Ireland",
+     "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Richard Daniels, 52, farmer, head, married 21 years; Elizabeth, 52, wife; Charlotte, 48, his sister, assisting on his farm; Margaret B. 19, assisting; Rose Ana 15 and Louisa M. 14, at school. Church of Ireland"
+    }
+   ]
   }
  },
  "families": {
@@ -23570,9 +23596,9 @@
    "husb": "IDANIELRICHARD1904",
    "wife": "I262557103919",
    "chil": [
+    "IDANIELMARGARETB1907",
     "IDANIELROSEANNA1911",
-    "IDANIELLOUISA1912",
-    "IDANIELMARGARET1882"
+    "IDANIELLOUISA1912"
    ],
    "events": [
     {
@@ -24889,7 +24915,8 @@
    "A farmer at Coolfin, Kilmeaden, Co. Waterford, in 1901 and 1911, with his unmarried sister Alice M. living with him. Kilmeaden is the Gambles' parish, which is worth keeping in mind when reading DNA matches through the Powers."
   ],
   "IDANIELMARGARET1882": [
-   "Possibly the 'granddaughter Margaret Daniel' who registered Patrick Daniel's death at Dowling in January 1895, though she would then have been only about 12."
+   "Possibly the 'granddaughter Margaret Daniel' who registered Patrick Daniel's death at Dowling in January 1895, though she would then have been only about 12.",
+   "Daughter of Richard Daniel senior and Margaret Leader only. She had been wrongly attached to her brother Richard and Lizzie as well; their daughter Margaret B. (born about 1907) is a different person and now has her own entry."
   ],
   "IDANIELROBERT1919": [
    "PROBABLE parents added 20 Dec 2026: Thomas Daniel and Eliza Norwood of Blackbog. Robert, 27, is their son in the 1901 census at Blackbog; in 1911 he is still there with his widowed mother; and he gave Blackbog as his residence when he married Ellie Kennington in 1919. The marriage register should name his father and would make it certain.",
@@ -24913,7 +24940,8 @@
    "Added 20 Dec 2026 from the 1926 census of Ballyglassoon, Fiddown, where she is a daughter in James and Margaret Kennington's house. Her birth register entry has not been looked for, and 'Jamie' may be a nickname or a mistranscription."
   ],
   "IKENRALPH1870_BG": [
-   "Added 20 Dec 2026, NOT yet attached to the tree. The blacksmith of Ballyglassoon, Fiddown: aged 29 in 1901 as a son in Richard Kennington's house, 40 and head in 1911, and 56 in 1926, by then married 11 years to Maria (32) with six children, Ethel Jane, William Henry, Margret Alice, Emily, John and Phyllis. Richard (aged 50 in 1901) and the elder Ralph (57 in 1901, with his sister Catherine) are the Ballyglassoon Kenningtons who are not yet placed; they are probably cousins of Moses (b. 1832) and Ralph (b. 1837) through another son of Moses Kennington and Rose Deacon."
+   "Added 20 Dec 2026, NOT yet attached to the tree. The blacksmith of Ballyglassoon, Fiddown: aged 29 in 1901 as a son in Richard Kennington's house, 40 and head in 1911, and 56 in 1926, by then married 11 years to Maria (32) with six children, Ethel Jane, William Henry, Margret Alice, Emily, John and Phyllis. Richard (aged 50 in 1901) and the elder Ralph (57 in 1901, with his sister Catherine) are the Ballyglassoon Kenningtons who are not yet placed; they are probably cousins of Moses (b. 1832) and Ralph (b. 1837) through another son of Moses Kennington and Rose Deacon.",
+   "John (21 Dec 2026): certainly a relative and should be placed on the tree in time; his parents are still to be established."
   ],
   "IKENPHYLLIS1926": [
    "Added 20 Dec 2026 from the 1926 census as the infant daughter of Ralph Kennington, blacksmith, of Ballyglassoon. Not attached to the tree, because Ralph himself is not yet placed."
@@ -24999,6 +25027,9 @@
   ],
   "ILEADERJOHNNICHOLAS": [
    "Added 21 Dec 2026, PROVEN from his daughter's marriage entry of 8 January 1872, which names him as John Nicholas Leader, DOCTOR. A doctor's daughter marrying a Dowling farmer is a step across the social grain of this part of the tree, and the name is distinctive enough to be traceable: Leader is a well-recorded Co. Cork and Co. Limerick family, and medical registers, Griffith's Valuation and the Fiddown vestry books are the obvious places to look for him next."
+  ],
+  "IDANIELMARGARETB1907": [
+   "Split off 21 Dec 2026 from her aunt Margaret (born about 1882), with whom she had been merged. She is the Margaret aged 4 in Richard and Lizzie Daniel's house in 1911 and 'Margaret B.', 19, assisting on the farm in 1926, so born about 1907, the eldest of their three daughters."
   ]
  },
  "corrections": [
@@ -25097,7 +25128,8 @@
   "William Prior Daniel's 1908 marriage register read (21 Dec 2026): his father was Henry Daniel, the same as George Daniel's, so the two Raheenarran farmers were brothers; Hannah Quigley proven daughter of James Quigley of Ballyquin.",
   "William Prior Daniel's first marriage register read (21 Dec 2026): Bagenalstown, 25 Nov 1897, a bachelor of Raheenarran, son of Henry Daniel; Dora's surname corrected to Miller and her father David Miller added.",
   "Register images read directly in the browser (21 Dec 2026): Kate Dillon died 10 April 1920 at Kilfinane aged 83, a shopkeeper widow; James Kennington's 1873 birth confirmed from the original; the 1873 Richard Daniel birth ruled out as a different family.",
-  "Four more register images read (21 Dec 2026): Richard Daniel junior born 22 July 1875 at Dowling; his parents Richard Daniel and Margaret LEADER married 8 January 1872 at Fiddown; Richard senior proven a son of PATRICK Daniel of Dowling (d. 19 Dec 1894, aged 84), who is added; and Michael Daniel of Raheenarran proven a son of HENRY Daniel from his 1860 marriage to Sarah Richardson."
+  "Four more register images read (21 Dec 2026): Richard Daniel junior born 22 July 1875 at Dowling; his parents Richard Daniel and Margaret LEADER married 8 January 1872 at Fiddown; Richard senior proven a son of PATRICK Daniel of Dowling (d. 19 Dec 1894, aged 84), who is added; and Michael Daniel of Raheenarran proven a son of HENRY Daniel from his 1860 marriage to Sarah Richardson.",
+  "Margaret Daniel split (21 Dec 2026): Margaret (b. about 1882), daughter of Richard Daniel and Margaret Leader, and her niece Margaret B. (b. about 1907), daughter of Richard Daniel junior and Lizzie Kennington, had been merged into one person with two sets of parents."
  ],
  "merged": {
   "I262552335896": "I262552335905",

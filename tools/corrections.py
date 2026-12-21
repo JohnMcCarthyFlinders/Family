@@ -1061,6 +1061,7 @@ def apply(d):
     register_dora_miller_21dec2026(d)
     registers_read2_21dec2026(d)
     registers_dowling_21dec2026(d)
+    margaret_daniel_split_21dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2395,6 +2396,35 @@ def registers_read2_21dec2026(d):
             "formerly Dwyer, a Roman Catholic labouring family. His own birth is therefore still unfound; the censuses leave it between about "
             "1873 and 1878, and the Church of Ireland family at Dowling should be looked for in other years of the Piltown register.")
     LOG.append("Register images read directly in the browser (21 Dec 2026): Kate Dillon died 10 April 1920 at Kilfinane aged 83, a shopkeeper widow; James Kennington's 1873 birth confirmed from the original; the 1873 Richard Daniel birth ruled out as a different family.")
+
+
+
+def margaret_daniel_split_21dec2026(d):
+    """21 Dec 2026 (John asked for this to be tidied). Margaret Daniel had been attached as a daughter of BOTH Richard
+    senior and Margaret Leader AND Richard junior and Lizzie Kennington. The records describe two different women:
+    Margaret, 19 in 1901, daughter of Richard senior (probably the granddaughter who registered Patrick Daniel's death
+    in 1895), and Margaret B., 4 in 1911 and 19 in 1926, daughter of Richard junior and Lizzie. Split them. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IDANIELMARGARETB1907" in P or "IDANIELMARGARET1882" not in P:
+        return
+    DOW = "Dowling, Fiddown, Kilkenny, Ireland"
+    m = P["IDANIELMARGARET1882"]
+    f = F.get("FDANIEL1904")
+    if f and "IDANIELMARGARET1882" in f["chil"]:
+        f["chil"].remove("IDANIELMARGARET1882")
+    m["famc"] = [x for x in m["famc"] if x != "FDANIEL1904"]
+    r1926 = [e for e in m["events"] if e["type"] == "RESI" and "1926" in (e.get("date") or "")]
+    m["events"] = [e for e in m["events"] if e not in r1926]
+    P["IDANIELMARGARETB1907"] = {"id": "IDANIELMARGARETB1907", "given": "Margaret B.", "surname": "Daniel", "sex": "F",
+        "famc": ["FDANIEL1904"], "fams": [], "media": [], "aka": [], "cites": [],
+        "events": [{"type": "BIRT", "label": "Birth", "date": "abt 1907", "sort": [1907, 0, 0], "place": DOW,
+                    "note": "Aged 4 in the 1911 census and 19 in the 1926 census"}] + r1926}
+    if f:
+        f["chil"].insert(0, "IDANIELMARGARETB1907")
+    note("IDANIELMARGARETB1907", "Split off 21 Dec 2026 from her aunt Margaret (born about 1882), with whom she had been merged. She is the Margaret aged 4 in Richard and Lizzie Daniel's house in 1911 and 'Margaret B.', 19, assisting on the farm in 1926, so born about 1907, the eldest of their three daughters.")
+    note("IDANIELMARGARET1882", "Daughter of Richard Daniel senior and Margaret Leader only. She had been wrongly attached to her brother Richard and Lizzie as well; their daughter Margaret B. (born about 1907) is a different person and now has her own entry.")
+    LOG.append("Margaret Daniel split (21 Dec 2026): Margaret (b. about 1882), daughter of Richard Daniel and Margaret Leader, and her niece Margaret B. (b. about 1907), daughter of Richard Daniel junior and Lizzie Kennington, had been merged into one person with two sets of parents.")
+    note("IKENRALPH1870_BG", "John (21 Dec 2026): certainly a relative and should be placed on the tree in time; his parents are still to be established.")
 
 
 def registers_dowling_21dec2026(d):
