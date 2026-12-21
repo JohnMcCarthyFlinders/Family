@@ -1063,6 +1063,7 @@ def apply(d):
     registers_dowling_21dec2026(d)
     margaret_daniel_split_21dec2026(d)
     lizzie_birth_21dec2026(d)
+    ballyglassoon_kenningtons_21dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2427,6 +2428,115 @@ def margaret_daniel_split_21dec2026(d):
     LOG.append("Margaret Daniel split (21 Dec 2026): Margaret (b. about 1882), daughter of Richard Daniel and Margaret Leader, and her niece Margaret B. (b. about 1907), daughter of Richard Daniel junior and Lizzie Kennington, had been merged into one person with two sets of parents.")
     note("IKENRALPH1870_BG", "John (21 Dec 2026): certainly a relative and should be placed on the tree in time; his parents are still to be established.")
 
+
+
+def ballyglassoon_kenningtons_21dec2026(d):
+    """21 Dec 2026: the Ballyglassoon Kenningtons placed. Register images read: Moses Kennington's death (1894),
+    Richard Kennington and Eliza Gamble's marriage (1867), their son Ralph's birth (1870), Richard's death (1910),
+    and the 1915 marriage and children of Ralph the blacksmith. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IKENMOSES1812" in P or "IKENRALPH1870_BG" not in P:
+        return
+    BG = "Ballyglassoon, Fiddown, Kilkenny, Ireland"
+    AV = "The Avenue, Bessborough, Piltown, Kilkenny, Ireland"
+
+    def e(t, label, date, sort, place=None, note_=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if note_: x["note"] = note_
+        return x
+
+    def person(pid, given, surname, sex, events):
+        P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": [], "fams": [],
+                  "events": events, "media": [], "aka": [], "cites": []}
+
+    def fam(fid, h, w, ev=None):
+        F[fid] = {"id": fid, "husb": h, "wife": w, "chil": [], "events": [ev] if ev else []}
+        for x in (h, w):
+            if x: P[x]["fams"].append(fid)
+
+    def child(fid, pid):
+        F[fid]["chil"].append(pid)
+        if fid not in P[pid]["famc"]: P[pid]["famc"].append(fid)
+
+    # Moses (Ralph) of Ballyglassoon, c.1812-1894
+    person("IKENMOSES1812", "Moses", "Kennington", "M", [
+        e("BIRT", "Birth", "abt 1812", [1812, 0, 0], None, "Aged 82 at death in October 1894"),
+        e("RESI", "Residence", "abt 1850", [1850, 0, 0], BG, "Griffith's Valuation: probably the \"Moses Kennington (Ralph)\" holding about 18 acres at Ballyglassoon"),
+        e("DEAT", "Death", "6 Oct 1894", [1894, 10, 6], BG,
+          "Civil death register (image read 21 Dec 2026), Piltown registrar's district, Carrick-on-Suir union, Co. Kilkenny, 1894, entry 279: "
+          "Moses Kennington died 6 October 1894 at Ballyglassoon, parish of Fiddown; male, widower, 82, farmer; cause cancer of the groin, "
+          "six months, certified; informant Ralph Kennington, son, present at death, Ballyglassoon; registered 19 October 1894 (irishgenealogy.ie cide-4003396)."),
+        e("PROB", "Probate", "Nov 1909", [1909, 11, 0], None, "Administration of his estate (\u00a396 15s) granted to Ralph Kennington, farmer")])
+    fam("FKENMOSES1812", "IKENMOSES1812", None)
+    if "I262557289520" in P:
+        fam("FKENRALPH1789", "I262557289520", None)
+        child("FKENRALPH1789", "IKENMOSES1812")
+    person("IKENRALPH1839", "Ralph", "Kennington", "M", [
+        e("BIRT", "Birth", "abt 1840", [1840, 0, 0], BG, "Aged 57 in 1901, 72 in 1911 and 77 at death"),
+        e("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], BG, "1901 census: Ralph Kennington 57, head, farmer, not married, Church of Ireland; with his sister Catherine 52"),
+        e("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], BG, "1911 census: Ralph Kennington 72, single farmer"),
+        e("DEAT", "Death", "10 Apr 1917", [1917, 4, 10], BG, "Bachelor farmer, aged 77")])
+    child("FKENMOSES1812", "IKENRALPH1839")
+    person("IKENCATHERINE1849", "Catherine", "Kennington", "F", [
+        e("BIRT", "Birth", "abt 1849", [1849, 0, 0], BG, "Aged 52 in 1901"),
+        e("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], BG, "1901 census: sister of the head, Ralph Kennington, unmarried")])
+    child("FKENMOSES1812", "IKENCATHERINE1849")
+
+    # Richard the blacksmith and Eliza Gamble
+    person("IKENRICHARD1843", "Richard", "Kennington", "M", [
+        e("BIRT", "Birth", "abt 1843", [1843, 0, 0], None, "Aged 67 at death in 1910 (50 in the 1901 census)"),
+        e("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], BG, "1901 census: Richard Kennington 50, head, blacksmith, married, Church of Ireland; son Ralph 29, blacksmith; servant John Aylward 17"),
+        e("DEAT", "Death", "11 Sep 1910", [1910, 9, 11], "Clover Pond, Bessborough Park, Piltown, Kilkenny, Ireland",
+          "Civil death register (image read 21 Dec 2026), Piltown district, Carrick-on-Suir union, 1910, entry 481: died 11 September 1910 at "
+          "Clover Pond, Bessborough Park, Piltown; Richard Kennington, late The Avenue; male, married, 67, blacksmith; cause found drowned; "
+          "informant Ralph Kennington, son of deceased, found the body, The Avenue; registered 20 September 1910 (irishgenealogy.ie cide-5132642).")])
+    person("IGAMBLEELIZA1845", "Eliza", "Gamble", "F", [
+        e("RESI", "Residence", "1867", [1867, 0, 0], "Cullenagh, Kilmeaden, Waterford, Ireland", "Of Cullenagh when she married; daughter of Francis Gamble, farmer")])
+    fam("FKENRICHARD1867", "IKENRICHARD1843", "IGAMBLEELIZA1845",
+        e("MARR", "Marriage", "24 Jul 1867", [1867, 7, 24], "Kilmeaden Church, Kilmeaden, Waterford, Ireland",
+          "Civil marriage register (image read 21 Dec 2026), Church of Ireland, by licence: Richard Kennington, full age, bachelor, farmer, of "
+          "Bessborough, Co. Kilkenny, father ... Kennington (first name left blank), farmer; Eliza Gamble, spinster, of Cullenagh, daughter of "
+          "Francis Gamble, farmer. Witnesses Edward Blackmore and Joseph Thompson (irishgenealogy.ie cima-3127000)."))
+    child("FKENMOSES1812", "IKENRICHARD1843")
+    r = P["IKENRALPH1870_BG"]
+    r["events"] = [x for x in r["events"] if x["type"] != "BIRT"]
+    r["events"].insert(0, e("BIRT", "Birth", "15 Jul 1870", [1870, 7, 15], AV,
+        "Civil birth register (image read 21 Dec 2026), Carrick-on-Suir district, 1870, entry 474: Ralph, born 15 July 1870 at the Avenue; "
+        "father Richard Kennington, Avenue, farmer; mother Eliza Kennington formerly Gamble; informant the mother; registered 2 September 1870 (cibi-8211432)."))
+    r["events"].append(e("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], BG, "1911 census: Ralph Kennington 40, blacksmith"))
+    child("FKENRICHARD1867", "IKENRALPH1870_BG")
+    person("IKENELIZABETH1876", "Elizabeth", "Kennington", "F", [
+        e("BIRT", "Birth", "13 Mar 1876", [1876, 3, 13], AV, "Civil birth register: born 13 March 1876 at the Avenue; father Richard Kenington, smith; mother Eliza formerly Gamble (cibi-9192612, entry 279)"),
+        e("DEAT", "Death", "1894", [1894, 0, 0], None, "Elizabeth Kennington, aged 18, Carrick-on-Suir district (cide-3964772); identification probable")])
+    child("FKENRICHARD1867", "IKENELIZABETH1876")
+
+    # Ralph the blacksmith and Maria Power
+    person("IPOWERMARIA1894", "Maria", "Power", "F", [
+        e("BIRT", "Birth", "abt 1894", [1894, 0, 0], None, "Aged 32 in the 1926 census")])
+    fam("FKENRALPH1915", "IKENRALPH1870_BG", "IPOWERMARIA1894",
+        e("MARR", "Marriage", "10 Apr 1915", [1915, 4, 10], None, "Civil marriage index: Ralph Kennington and Maria Power, Carrick-on-Suir district (cima-1709908)"))
+    kids = [("IKENETHEL1915", "Ethel Jane", "F", "21 Dec 1915", [1915, 12, 21], "cibi-1328505"),
+            ("IKENWILLIAM1917", "William Henry", "M", "6 Apr 1917", [1917, 4, 6], "cibi-1641720"),
+            ("IKENMARGARETA1918", "Margaret Alice", "F", "9 Nov 1918", [1918, 11, 9], "cibi-1657609"),
+            ("IKENEMILY1920", "Emily", "F", "31 Mar 1920", [1920, 3, 31], "cibinf-1795882"),
+            ("IKENJOHN1921", "John", "M", "27 May 1921", [1921, 5, 27], "cibi-1902981")]
+    for pid, g, s, dt, so, rid in kids:
+        person(pid, g, "Kennington", s, [e("BIRT", "Birth", dt, so, None,
+            "Civil birth index, Carrick-on-Suir district, mother's surname Power (" + rid + "); in the 1926 census at Ballyglassoon")])
+        child("FKENRALPH1915", pid)
+    ph = P.get("IKENPHYLLIS1926")
+    if ph:
+        ph["events"] = [x for x in ph["events"] if x["type"] != "BIRT"]
+        ph["events"].insert(0, e("BIRT", "Birth", "6 Dec 1925", [1925, 12, 6], BG, "Civil birth index, Thomastown district, mother's surname Power (cibi-2073627); aged 0 in the 1926 census"))
+        child("FKENRALPH1915", "IKENPHYLLIS1926")
+
+    note("IKENMOSES1812", "Proven 21 Dec 2026 to be the father of Ralph Kennington, the bachelor farmer of Ballyglassoon: Ralph registered his death as \"son, present at death\". Probably \"Moses Kennington (Ralph)\" of Griffith's Valuation, so a son of Ralph Kennington (b. about 1789); that link is probable, not proven. Not the Piltown shoemaker Moses.")
+    note("IKENRICHARD1843", "Probably a son of Moses Kennington of Ballyglassoon (d. 1894): he was a Church of Ireland Kennington of the right age, his son lived and worked next to the bachelor Ralph at Ballyglassoon in 1901, and he named his eldest known son Ralph. His marriage entry leaves his father's first name blank, so this is not yet proven.")
+    note("IKENRICHARD1843", "Possible further children, read only in the index so far (all Carrick-on-Suir, father unconfirmed): Richard 1867\u201369 (cibi-7704139, 7388389, 8211229), Robert 1871 (cibi-10743929), Mary 1873 and 1878, Susan 1880 (cibi-8788460).")
+    note("IGAMBLEELIZA1845", "No death found for her 1868\u20131925 under Kennington or Kenington. She was the informant at her son Ralph's birth in 1870. Her father Francis Gamble of Cullenagh is probably connected to the Gambles of Cullenagh already in the tree (Richard Gamble, 1812\u20131907), but this has not been checked.")
+    note("IKENRALPH1870_BG", "Placed 21 Dec 2026: son of Richard Kennington, blacksmith, and Eliza Gamble. He found his father drowned in Clover Pond, Bessborough Park, in September 1910. In 1915 he married Maria Power; all six children in the 1926 census have been matched to civil birth entries.")
+    LOG.append("Ballyglassoon Kenningtons placed (21 Dec 2026): Moses (d. 1894) proven father of the bachelor Ralph; Richard Kennington and Eliza Gamble (m. 1867) proven parents of Ralph the blacksmith (b. 1870), whose 1915 marriage to Maria Power and six children were added.")
 
 def lizzie_birth_21dec2026(d):
     """21 Dec 2026: Lizzie (Eliza) Kennington's civil birth register read: 11 April 1871 at Corlahan. Runs once."""

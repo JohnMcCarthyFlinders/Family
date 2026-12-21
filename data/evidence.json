@@ -3291,5 +3291,45 @@
   "h": 135,
   "url": "https://www.irishgenealogy.ie/view?record_id=cibi-10742709",
   "via": "irishgenealogy.ie civil birth register (image read 21 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-richard-1910-death",
+  "file": "media/evidence/kennington-richard-1910-death.jpg",
+  "thumb": "media/evidence/thumb/kennington-richard-1910-death.jpg",
+  "title": "Richard Kennington: civil death register, Bessborough Park, 11 September 1910",
+  "cat": "record",
+  "date": "11 Sep 1910",
+  "place": "Clover Pond, Bessborough Park, Piltown, Kilkenny, Ireland",
+  "desc": "Civil death register, Piltown district, Carrick-on-Suir union, 1910, entry 481: Richard Kennington, late The Avenue, married, 67, blacksmith, died 11 September 1910 at Clover Pond, Bessborough Park, Piltown; found drowned; informant Ralph Kennington, son of deceased, found the body, The Avenue; registered 20 September 1910. irishgenealogy.ie cide-5132642.",
+  "year": 1871,
+  "people": [
+   "IKENRICHARD1843",
+   "IKENRALPH1870_BG"
+  ],
+  "prim": [],
+  "w": 1540,
+  "h": 306,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-5132642",
+  "via": "irishgenealogy.ie civil birth register (image read 21 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-moses-1894-death",
+  "file": "media/evidence/kennington-moses-1894-death.jpg",
+  "thumb": "media/evidence/thumb/kennington-moses-1894-death.jpg",
+  "title": "Moses Kennington: civil death register, Ballyglassoon, 6 October 1894",
+  "cat": "record",
+  "date": "6 Oct 1894",
+  "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+  "desc": "Civil death register, Piltown district, Carrick-on-Suir union, 1894, entry 279: Moses Kennington, widower, 82, farmer, died 6 October 1894 at Ballyglassoon, parish of Fiddown; cancer, six months, certified; informant Ralph Kennington, son, present at death, Ballyglassoon; registered 19 October 1894. irishgenealogy.ie cide-4003396.",
+  "year": 1871,
+  "people": [
+   "IKENMOSES1812",
+   "IKENRALPH1839"
+  ],
+  "prim": [],
+  "w": 1474,
+  "h": 306,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cide-4003396",
+  "via": "irishgenealogy.ie civil birth register (image read 21 Dec 2026)"
  }
 ]
