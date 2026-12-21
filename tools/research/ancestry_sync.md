@@ -284,6 +284,13 @@ Site people not on Ancestry tree 195534832, in an order where each has an alread
 
 ## Status 21 Dec 2026
 All 90 attachable people are on Ancestry (main facts: name, birth, death where known; living people marked Living with no dates). Not yet carried over: residences (census years), baptisms, burials, occupations, marriage events, notes/transcriptions and evidence images. That is the second pass.
+
+### Second pass, done 21 Dec 2026 (afternoon)
+- 284 facts added to Ancestry from the site, each with the site's note (census household, register transcription) as its description: 161 residences, 63 also-known-as names, 21 baptisms, 21 occupations, 15 burials, a probate, and births/deaths Ancestry lacked entirely (Kate Dillon d. 1920, James W. (Jimmy) Kennington d. 2009, John Lyndon b. abt 1814, Edmund O'Neill b. abt 1809, Ellen Kelleher d. bef 1911, Dora Miller d. 1901-08).
+- 17 marriages added (with the register transcriptions), including Richard Daniel and Margaret Leader 1872, Michael Daniel and Sarah Richardson 1860, both of William Prior Daniel's, and the Piltown/Fiddown Kennington weddings.
+- Matching slip, corrected the same day: seven facts first landed on the wrong same-named person (two Margaret Kenningtons, and John Power b. 1859 vs John William Power). They were deleted there and re-added to the right people.
+- Not done: James W. Kennington's occupation (blank on the site). Birth/death years that differ between the two (left for John): Elizabeth (Lizzie) Kennington, site abt 1874 (1926 census age 52) vs Ancestry 1880.
+- Still to do (third pass): transcriptions on birth/death facts that already existed on Ancestry, and record images from data/evidence.json.
 Unknown mothers (Carr, Warren, Boyle) are on Ancestry as "Unknown", joined to the father and child.
 
 ## Other differences found
