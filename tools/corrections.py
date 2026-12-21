@@ -1069,6 +1069,7 @@ def apply(d):
     hints_review_21dec2026(d)
     josias_chancery_21dec2026(d)
     thomas_gamble_nsw_21dec2026(d)
+    hints_siblings_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2691,6 +2692,76 @@ def thomas_gamble_nsw_21dec2026(d):
             P[pid]["events"].append(e)
     note("IGAMBLETHOMAS1844", "Emigrated to Australia (probably arriving at Melbourne in 1872) and settled in New South Wales. He married Matilda Emily Webster in 1884 \u2014 the newspaper notice names him as the son of Mr R. Gamble of Kilmeaden, Co. Waterford, which ties him to this family \u2014 and died at Campbelltown in 1923. Found through Ancestry record hints, 21 Dec 2026.")
     LOG.append("Thomas Gamble (1844\u20131923) traced to New South Wales: marriage to Matilda Emily Webster (1884), three sons, death and burial at Campbelltown (21 Dec 2026).")
+
+
+HINTS_SIBLINGS_22DEC = [
+ [
+  "I262552053397",
+  "BURI",
+  "Jan 1918",
+  "Rouen, Seine-Maritime, France",
+  "Find a Grave (Ancestry index): Pvt Albert Edward Carr, buried at Rouen. WWI pension ledger names his mother as Sarah Carr; Soldiers Died in the Great War: born and resident Kilmoganny, died 19 Jan 1918, France and Flanders. Find a Grave gives his birth as 17 March 1896 (the tree has 17 May)."
+ ],
+ [
+  "I262552326770",
+  "RESI",
+  "18 Apr 1926",
+  "Barnadown, Kilkenny, Ireland",
+  "1926 census (Ancestry index): James Carr, about 31, at Barnadown, with his wife Teresa and a son William."
+ ],
+ [
+  "I262552054146",
+  "MARR",
+  "Jun 1936",
+  "Dublin South, Ireland",
+  "Civil marriage index: John Laurence Kickham, June quarter 1936, Dublin South district. Spouse not named in the index."
+ ],
+ [
+  "I262552054149",
+  "RESI",
+  "18 Apr 1926",
+  "St Mary's Terrace (Marlborough Terrace), Wicklow, Ireland",
+  "1926 census (Ancestry index): Rosemarie Kickham, about 13, born Cork, at St Mary's Terrace, Wicklow, away from the family home in Enniscorthy (probably at school)."
+ ],
+ [
+  "I262552326992",
+  "RESI",
+  "18 Apr 1926",
+  "Curragh Camp, Kildare, Ireland",
+  "1926 census (Ancestry index): John Maurice McCarthy, about 29, at the Curragh Camp."
+ ],
+ [
+  "I262552337659",
+  "NOTE",
+  null,
+  null,
+  "US records via Ancestry hints (22 Dec 2026): Thomas Patrick McCarthy, born 10 August 1905 in Limerick (Social Security Death Index and his 1940 WWII draft card), arrived in the US in 1926 (1930 census, Manhattan); in Kings County, New York, in 1950; married Christine M. Rogers (Social Security claims index, which names a son Anthony); died June 1968, living at Hempstead/Levittown, Nassau County, Long Island (death record gives 13 June 1968)."
+ ],
+ [
+  "I262552335783",
+  "NOTE",
+  null,
+  null,
+  "Lead from Ancestry hints (22 Dec 2026, not yet checked): an Irish birth index entry for a Thomas P. K. Barry whose mother's surname was MacCarthy, and a marriage of a Catherine Barry in the Kilmallock district in December quarter 1926, suggest Kathleen may have married a Barry. Needs the register entries."
+ ]
+]
+
+def hints_siblings_22dec2026(d):
+    """22 Dec 2026: details from Ancestry record hints for siblings of John's direct ancestors. Runs once."""
+    P = d["people"]
+    if any("hints_sib_22dec" in json.dumps(P.get(a[0], {})) for a in HINTS_SIBLINGS_22DEC[:1]):
+        return
+    LAB = {"BURI": "Burial", "RESI": "Residence", "MARR": "Marriage"}
+    for pid, typ, date, place, txt in HINTS_SIBLINGS_22DEC:
+        p = P.get(pid)
+        if not p:
+            continue
+        if typ == "NOTE":
+            note(pid, txt)
+            continue
+        y = int(date[-4:]) if date and date[-4:].isdigit() else 0
+        p["events"].append({"type": typ, "label": LAB[typ], "date": date, "sort": [y, 0, 0], "place": place, "note": txt, "src": "hints_sib_22dec"})
+    LOG.append("Ancestry record hints for siblings of John's direct ancestors (22 Dec 2026): new burials, residences, a marriage and notes added.")
 
 def lizzie_birth_21dec2026(d):
     """21 Dec 2026: Lizzie (Eliza) Kennington's civil birth register read: 11 April 1871 at Corlahan. Runs once."""
