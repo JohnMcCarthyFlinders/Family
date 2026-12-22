@@ -5083,5 +5083,44 @@
   "h": 552,
   "url": "https://irishnewsarchive.com/?a=d&d=NAT18760923.1.2",
   "via": "The Nation, 23 September 1876, page 2 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-oneill-aghavine-1850",
+  "file": "media/evidence/news-oneill-aghavine-1850.jpg",
+  "thumb": "media/evidence/thumb/news-oneill-aghavine-1850.jpg",
+  "title": "Tenant League list for Ballymacoda, with the O'Neills of Aghavine and Ballydaniel, Cork Examiner, 13 November 1850",
+  "cat": "record",
+  "date": "13 Nov 1850",
+  "place": "Ballymacoda, Cork, Ireland",
+  "desc": "Philip O'Neil of 'Aughavine', the birthplace of Peter O'Neill Crowley, and Philip O'Neill of Ballydaniel. Possibly Edmund's family; not proved.",
+  "year": 1850,
+  "people": [
+   "IONEILLEDMUND"
+  ],
+  "prim": [],
+  "w": 700,
+  "h": 495,
+  "url": "https://irishnewsarchive.com/?a=d&d=IEX18501113.1.1",
+  "via": "Cork Examiner, 13 November 1850, page 1 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-gumbleton-oneill-1885",
+  "file": "media/evidence/news-gumbleton-oneill-1885.jpg",
+  "thumb": "media/evidence/thumb/news-gumbleton-oneill-1885.jpg",
+  "title": "James Gumbleton and Hanna O'Neill: marriage notice, Cork Examiner, 22 April 1885",
+  "cat": "record",
+  "date": "19 Apr 1885",
+  "place": "Youghal, Cork, Ireland",
+  "desc": "Hanna was a daughter of James O'Neill of Cooladeri, Ballymacoda. The Gumbletons were cousins at Philip O'Neill's funeral in 1911, so this ties the family to the Ballymacoda O'Neills.",
+  "year": 1885,
+  "people": [
+   "IONEILLEDMUND",
+   "IONEILLPHILIP"
+  ],
+  "prim": [],
+  "w": 980,
+  "h": 330,
+  "url": "https://irishnewsarchive.com/?a=d&d=IEX18850422.1.1",
+  "via": "Cork Examiner, 22 April 1885, page 1 (read 22 Dec 2026)"
  }
 ]

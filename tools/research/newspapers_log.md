@@ -34,3 +34,11 @@ Method: proximity searches such as `"kickham enniscorthy"~8` work far better tha
 - **Fitzgerald, Mortalstown:** Maurice d. 7 May 1895 (Irish Daily Independent, 13 May 1895, p1); labourer's cottage on his land refused or argued, Nov 1892 (Cork Examiner, 30 Nov 1892, p7); William's subscription 1900. James Fitzgerald the Fenian, d. June 1936, is of Mortlestown near Cahir, a different place and family.
 - **Boyle:** list of the dead of Carrickshock (Connaught Telegraph, 21 Dec 1831, p2). No wife or children named. Trial reports of 1832 still to read.
 - **Carr, Gamble, Byrne:** Lisbigney heifers 1876; Sarah Gamble's marriage 1863 and Richard's dispensary work 1864-79; Eugene Byrne's candidacy 1857 (letter seems to be dated 1867).
+
+## 22 Dec 2026 (fifth run: Carrickshock, and the O'Neill cousins)
+- **Carrickshock:** trial reports of 13 March and 26 July 1832 (Cork Constitution) and 10 March 1832 (Leinster Express) do not mention Boyle. Searches for the widows' fund or pensions found nothing. Next: the constabulary compensation and Chief Secretary's Office papers (National Archives), in person.
+- **O'Neill cousins:** the Gumbletons tie the family to Ballymacoda: James Gumbleton of Ballydaniel m. Hanna, daughter of the late James O'Neill of Cooladeri, 19 April 1885 (Cork Examiner, 22 April 1885, p1); her mother Ellen d. 3 June 1883 at Youghal, buried Dangan (4 June 1883, p1).
+- Tenant League list, 13 Nov 1850, p1: Philip O'Neil of Aghavine (birthplace of O'Neill Crowley), Philip O'Neill of Ballydaniel, James Neil Warren. LEAD for Edmund's parents.
+- Philip O'Neill of Ballydaniel was evicted with nine children in Feb 1893; protest of 2,000 people (Cork Examiner, 13 March 1893, p8). P. P. O'Neill of Youghal d. 18 Feb 1894 aged 45, buried Ballymacoda. Both probably kin, not placed.
+- ballymacoda.ie: O'Neill Crowley was grand-nephew of Father Peter O'Neill through his mother; parents not named. Source to find: Rev. William Rice, Memoir of Rev. Peter O'Neill (Cork: Eagle Works, 1900).
+- Nothing on the Dillons of Kilfinane, the 1898 hurling medals or the hay fires.

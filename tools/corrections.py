@@ -1082,6 +1082,7 @@ def apply(d):
     ellie_jenny_josias_22dec2026(d)
     odea_power_22dec2026(d)
     oneill_fenians_22dec2026(d)
+    oneill_ballymacoda_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -3250,6 +3251,14 @@ def oneill_fenians_22dec2026(d):
     m["note"] = "Cork Examiner, 8 February 1896, page 1: at St John's Cathedral, Limerick, by the Rev. Robert Fitzgerald, cousin of the bride, Thomas P. McCarthy, Kilfinane, to Nora, only daughter of the late Maurice Fitzgerald, Mortalstown. The tree had Kilfinane as the place"
     note("I262553311260", "Cork Constitution, 22 September 1857, page 1: a Eugene Byrne of Bridgefield, Kilworth, offered himself as High Constable and cess collector for Condons and Clangibbon, having been 'officially connected' with the district for fourteen years; the same paper of 11 February 1854 has him re-elected rate collector. Probably this man, but his address elsewhere is Graigue. The printed letter seems to be dated 1867, though the archive files the paper under 1857.")
     LOG.append("The O'Neills of Killeagh: Philip was Head Centre of the Killeagh Fenians in 1867 and his funeral report of 1911 proves that Kate O'Neill Ahern was his sister. James of Kinsale (d. 24 October 1922) and his sons Eamonn, Philip and Hugh added, with Norah Walsh, three more sons of Philip, and John of South Boston as a possible brother. Betty Kickham added. Thomas McCarthy and Nora Fitzgerald were married at St John's Cathedral, Limerick, not Kilfinane.")
+
+
+def oneill_ballymacoda_22dec2026(d):
+    """The Ballymacoda lead for Edmund O'Neill's parents. Runs once."""
+    if any("Aughavine" in n for n in d["notes"].get("IONEILLEDMUND", [])):
+        return
+    note("IONEILLEDMUND", "A lead for his parents (22 Dec 2026, tentative): the O'Neills of Aghavine and Ballydaniel, near Ballymacoda. A list of tenant farmers calling a meeting of the Tenant League (Cork Examiner, 13 November 1850, page 1) has 'Philip O'Neil, Aughavine', 'Philip O'Neill, Ballydaniel' and 'James Neil Warren'. Aghavine is where Peter O'Neill Crowley was born in 1832, in his mother's family, and Edmund's family called Crowley a kinsman. Edmund called his eldest known son Philip, with a Philip Neile as godfather, and is said to be buried at Ballymacoda. Mr and Mrs Gumbleton, cousins at his son's funeral in 1911, fit this too: Hanna O'Neill, daughter of the late James O'Neill of Cooladeri, Ballymacoda, had married James Gumbleton of Ballydaniel in 1885 (Cork Examiner, 22 April 1885). If so, he was perhaps a son of a Philip O'Neill of Aghavine. The other tree that makes him a son of a Philip O'Neill gives a birthplace at Aghada instead. No record yet names his parents. To check: the tithe books for Aghavine, the Ballymacoda baptisms, and the Rev. William Rice's Memoir of Rev. Peter O'Neill (Cork, 1900).")
+    LOG.append("A lead for Edmund O'Neill's parents: the O'Neill farmers of Aghavine and Ballydaniel, Ballymacoda, the mother's family of Peter O'Neill Crowley. Not yet proved, so no parents added.")
 
 
 def lizzie_birth_21dec2026(d):
