@@ -68,3 +68,14 @@ Next on resuming:
   - Robert Gubbins: a Catholic register entry gives marriage to Honora Dwyer, 9 Oct 1858, with son William. The site has a marriage in 1904.
   - Fannie Gubbins: Iowa probate for "Franie M. Long", wife of James Long.
   - Joseph Gubbins (183): wife Johanna Castle in the register; a Milwaukee marriage to Mary Wheeler.
+
+## 22 Dec 2026 (batch 6: last of the Irish siblings)
+- Henry Kennington (b. c. 1790): accepted the 1810 Ossory licence (Margaret Lindon), Select Marriages, Worcester death and town records of his son Moses. **Ignored the 1864 Worcester probate**: the page names the petitioner John as the dead man's father, and that John is son of Samuel and Priscilla (d. 1871).
+- Moses Kennington (c. 1814-1866), Mary Egan and children Margaret, James E. and Moses H.: added to Ancestry and the site; records accepted. Ignored Griffith's (Ballyglassoon) and the 1828 tithe entry, which belong to older or other men named Moses.
+- John Kennington: accepted the 1828 tithe entry at Ballynametagh; ignored Oxfordshire. Daughter Mary (m. Joseph Doherty 1848) added. Lead from another member's tree: wife Anne Matthews, no record seen.
+- Robert Kennington: left the Boston marriage of Ann (1866); her death entry says born in England.
+- Ralph Kennington, Eleanor and Daniel Gubbins, Jane Gamble, Rainsberry, six of the Achesons, Laurence, Margaret and Edmund Kickham: no hints.
+- John Acheson: accepted all three (wills calendar, 1856 marriage to Ellen Coffey, licence abstract).
+- Kickham: accepted baptisms of Martin, Mary, Ellen and Charles Joseph's daughter Ellena, and John's Californian records. Left for checking: Michael (wife Catherine Egan), Catherine (husband Michael Walsh), and the undated wills index entry for Charles.
+- **The sibling round is finished**, apart from the English Kennington generations, which are skipped by policy.
+- Leads: Edward Kennington of Boston (parents Henry and Margaret; m. 1854 and 1882); another Moses Kennington (b. c. 1821-3, arrived New York 3 June 1851, d. Chillicothe, Illinois, 1879).

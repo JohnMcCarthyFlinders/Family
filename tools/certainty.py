@@ -22,6 +22,13 @@ D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 
 # ---- Hand decisions. Key "child>parent", or "child>*" for both parents. ----
 OVERRIDES = {
+    # ---- Worcester, Massachusetts Kenningtons, 22 Dec 2026 ----
+    "IKENMOSES1814>I262557289522": ("probable", "The Fiddown marriage of 1847 and the Worcester death entry of 1866 both name his father as Henry, a shoemaker. That this is the Henry born about 1790 rests on the place and the family's names."),
+    "IKENMOSES1814>ILINDONMARGARET1810": ("probable", "His death entry of 1866 names his mother as Margaret; Henry Kennington married Margaret Lindon in Ossory diocese in 1810."),
+    "IKENMARGARET1851>*": ("proven", "Her marriage entry of 1872 names her parents as Moses H. and Mary Kennington (image read 22 Dec 2026); she is with them in 1855 and 1865."),
+    "IKENJAMES1854>*": ("probable", "The Hopkinton birth index of 1854 and the index to his 1884 marriage both name Moses and Mary; the original entries haven't been checked here."),
+    "IKENMOSESH1857>*": ("probable", "The index to his death entry of 1861 names Moses and Mary; the original hasn't been checked here."),
+    "IKENMARYDOH>I262557289516": ("probable", "Her marriage entry of 1848 names her father as John Kennington, blacksmith, of Ballynametagh, where this John was in 1828."),
     # ---- Civil marriage registers read 21 Dec 2026 (images in tools/research/sources/registers/) ----
     "IDANIELRICHARD1904>IDANIELMARGARET_DW": ("proven",
         "His 1875 birth entry names his mother as Margaret Daniel formerly Leader (image read 21 Dec 2026)"),

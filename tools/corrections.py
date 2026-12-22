@@ -1075,6 +1075,7 @@ def apply(d):
     newman_22dec2026(d)
     hints_siblings4_22dec2026(d)
     hints_siblings5_22dec2026(d)
+    kennington_worcester_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2869,6 +2870,97 @@ def hints_siblings5_22dec2026(d):
         p["events"].append(e)
     NOTES.setdefault("_done", []).append("s5")
     LOG.append("Ancestry record hints for siblings of John's direct ancestors (s5): details and notes added.")
+
+
+def kennington_worcester_22dec2026(d):
+    """Henry Kennington's family: his son Moses emigrated to Massachusetts. Also Mary Kennington m. Doherty 1848,
+    John Kickham in California, John Acheson's marriage. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IKENMOSES1814" in P or "I262557289522" not in P:
+        return
+    LAB = {"BIRT": "Birth", "BAPM": "Baptism", "MARR": "Marriage", "DEAT": "Death", "RESI": "Residence", "BURI": "Burial"}
+
+    def ev(typ, date, sort, place=None, note_=None):
+        e = {"type": typ, "label": LAB[typ], "sort": sort}
+        if date: e["date"] = date
+        if place: e["place"] = place
+        if note_: e["note"] = note_
+        return e
+
+    def person(pid, given, surname, sex, events):
+        P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": [], "fams": [], "events": events, "media": [], "aka": [], "cites": []}
+
+    def family(fid, husb, wife, chil, events):
+        F[fid] = {"id": fid, "husb": husb, "wife": wife, "chil": chil, "events": events}
+        for x in (husb, wife):
+            if x: P[x]["fams"].append(fid)
+        for c in chil: P[c]["famc"].append(fid)
+
+    WOR = "Worcester, Massachusetts, USA"
+    FID = "Fiddown, Kilkenny, Ireland"
+    henry = P["I262557289522"]
+    henry["events"] = [e for e in henry["events"] if e["type"] != "DEAT"]
+    person("ILINDONMARGARET1810", "Margaret", "Lindon", "F", [])
+    person("IKENMOSES1814", "Moses", "Kennington", "M", [
+        ev("BIRT", "abt 1814", [1814, 0, 0], "Ireland", "Aged 30 at his marriage in 1847, 41 in 1855, 53 in 1865 and 52 at his death in January 1866"),
+        ev("RESI", "1855", [1855, 0, 0], "Hopkinton, Middlesex, Massachusetts, USA", "Massachusetts state census: Moses 41, Mary 38, Margaret 4, James 1"),
+        ev("RESI", "1865", [1865, 0, 0], WOR, "Massachusetts state census, Ward 6: Moses 53, Mary 50, Margaret 14, James 11"),
+        ev("DEAT", "11 Jan 1866", [1866, 1, 11], WOR, "Worcester death register for 1866, no. 9 (image read 22 Dec 2026): Moses Kennington, male, married, 52, consumption, shoemaker, born in Ireland, parents Henry and Margaret, both born in Ireland"),
+        ev("BURI", None, [1866, 0, 0], "Hope Cemetery, " + WOR, "Find a Grave memorial 227396171")])
+    person("IEGANMARY1817", "Mary", "Egan", "F", [
+        ev("BIRT", "abt 1817", [1817, 0, 0], "Ireland", "Aged 26 at her marriage in 1847 but 71 at her death in 1888"),
+        ev("DEAT", "18 Jan 1888", [1888, 1, 18], WOR, "Worcester death register for 1888 (image read 22 Dec 2026): Mary Kennington, widowed, 71, old age, born in Ireland, father Eagan")])
+    person("IKENMARGARET1851", "Margaret", "Kennington", "F", [
+        ev("BIRT", "abt 1851", [1851, 0, 0], "Ireland", "Born in Ireland by the 1855 and 1865 state censuses; later records say Massachusetts"),
+        ev("DEAT", "1932", [1932, 0, 0], WOR, "Massachusetts death index")])
+    person("IWHITINGJOSEPH1846", "Joseph M.", "Whiting", "M", [ev("BIRT", "abt 1846", [1846, 0, 0], "Douglas, Massachusetts, USA")])
+    person("IKENJAMES1854", "James E.", "Kennington", "M", [
+        ev("BIRT", "5 Jan 1854", [1854, 1, 5], "Hopkinton, Middlesex, Massachusetts, USA", "Massachusetts birth records: James, child of Moses and Mary Kennington"),
+        ev("RESI", "1900", [1900, 0, 0], WOR, "US census, Ward 5, with his wife Mary; also there in 1910 and 1920. Sons in these censuses: James E., Charles H., Harold J. and Henry J."),
+        ev("DEAT", "1925", [1925, 0, 0], WOR, "Massachusetts death index")])
+    person("IBURKEMARY1858", "Mary T.", "Burke", "F", [ev("BIRT", "abt 1858", [1858, 0, 0])])
+    person("IKENMOSESH1857", "Moses H.", "Kennington", "M", [
+        ev("BIRT", "abt 1857", [1857, 0, 0], WOR),
+        ev("DEAT", "15 Oct 1861", [1861, 10, 15], WOR, "Massachusetts death records: aged 4, son of Moses and Mary")])
+    family("FKENHENRY1810", "I262557289522", "ILINDONMARGARET1810", ["IKENMOSES1814"], [
+        ev("MARR", "1810", [1810, 0, 0], "Diocese of Ossory, Ireland", "Ossory marriage licence bond index: Henry Kenington and Margaret Lindon, 1810")])
+    family("FKENMOSES1847", "IKENMOSES1814", "IEGANMARY1817", ["IKENMARGARET1851", "IKENJAMES1854", "IKENMOSESH1857"], [
+        ev("MARR", "16 Nov 1847", [1847, 11, 16], FID, "Fiddown Church (Jim Kennington's register notes): Moses Kennington, 30, farmer, The Avenue, son of Henry Kennington, shoemaker; Mary Egan, 26, Ballygowan, daughter of James Egan, farmer; witnesses William Egan and Michael Power")])
+    family("FWHITING1872", "IWHITINGJOSEPH1846", "IKENMARGARET1851", [], [
+        ev("MARR", "19 Oct 1872", [1872, 10, 19], WOR, "Worcester marriage register for 1872, no. 463 (image read 22 Dec 2026): Joseph M. Whiting, 26, shoemaker, born in Douglas, son of John and Sarah W.; Margaret Kennington, 22, daughter of Moses H. and Mary")])
+    family("FKENJAMES1884", "IKENJAMES1854", "IBURKEMARY1858", [], [
+        ev("MARR", "10 Jan 1884", [1884, 1, 10], WOR, "Massachusetts marriage records: James E. Kennington, 29, born in Hopkinton, son of Moses and Mary; Mary T. Burke")])
+    person("IKENMARYDOH", "Mary", "Kennington", "F", [])
+    person("IDOHERTYJOSEPH", "Joseph", "Doherty", "M", [])
+    F["FKENJOHN1785"]["chil"].insert(0, "IKENMARYDOH")
+    P["IKENMARYDOH"]["famc"].append("FKENJOHN1785")
+    family("FDOHERTY1848", "IDOHERTYJOSEPH", "IKENMARYDOH", [], [
+        ev("MARR", "24 Dec 1848", [1848, 12, 24], FID, "Fiddown Church (Jim Kennington's register notes): Joseph Doherty, widower, wood ranger, Ballyglassoon, son of James Doherty, farmer; Mary Kennington, Ballynametagh, daughter of John Kennington, blacksmith; witnesses Henry Kennington and John Corjacques")])
+    P["I262557289516"]["events"].append(ev("RESI", "1828", [1828, 0, 0], "Ballynametagh, Fiddown, Kilkenny, Ireland", "Tithe Applotment Book: John Kennington"))
+
+    note("I262557289522", "Removed a death of 1864 in Massachusetts. It came from a Worcester probate of 5 April 1864, but the page itself (read 22 Dec 2026) names the petitioner, John Kennington of Worcester, as the father of the Henry who died. That John's own death entry of 1871 calls him son of Samuel and Priscilla, so he belongs to another family.")
+    note("I262557289522", "A shoemaker, by his son Moses's marriage entry of 1847. A Henry Kennington witnessed Mary Kennington's wedding at Fiddown on 24 December 1848; this may be him. Nothing found so far shows that he left Ireland himself.")
+    note("I262557289522", "Possible second son, not added: Edward Kennington of Boston, born in Ireland about 1823-1827, son of Henry and Margaret in his marriage entry of 4 September 1882 (to Mary Hession) and son of Henry in that of 11 July 1854 (to Bridget O'Brien). Only the parents' names link him so far.")
+    note("ILINDONMARGARET1810", "Probably of the Lyndon or Linden family of the Fiddown district, into which Henry's nephew Ralph Kennington married in 1860. Her parents have not been found.")
+    note("IKENMOSES1814", "Same man in Fiddown and Worcester: the 1847 marriage makes him son of Henry, married to Mary Egan; the Worcester register makes him son of Henry and Margaret, and his widow Mary's father was an Eagan. He emigrated between about 1851 and January 1854. The Moses of Ballyglassoon in Griffith's Valuation is a different man, his cousin (about 1812-1894).")
+    note("IEGANMARY1817", "Another member's tree gives her death as 24 April 1888. The register has 18 January 1888.")
+    note("I262557289518", "Not accepted: a Boston marriage of 28 November 1866 between Joseph Robinett and Ann Kennington, 28, born in Ireland, daughter of Robert and Mary. Ann's death entry of 1882 says she was born in England, and nothing links her father to this Robert.")
+    note("I262557289516", "The date of death is unsettled: this tree has 29 September 1863, while the notes on his son Richard and another member's tree have September 1865.")
+    note("IKENMARYDOH", "Added 22 Dec 2026 from Jim Kennington's register notes. Her father, John the blacksmith of Ballynametagh, is probably this John, who is in the tithe book there in 1828.")
+
+    for pid, evs in {
+        "I262557481470": [ev("RESI", "1860", [1860, 0, 0], "Sawyers Bar, Klamath County, California, USA", "US census: John Kickham, 35, miner, with Hanora 35, Thomas 7, Kate 4, Mary 2 and John, one month"),
+                          ev("RESI", "1880", [1880, 0, 0], "Gilroy, Santa Clara, California, USA", "US census: John Kickham, 57, farmer, wife Hanora 55, children Thomas 27, Mary 22, John 20, Henry 16 and Fannie 12"),
+                          ev("RESI", "1900", [1900, 0, 0], "San Ysidro, Santa Clara, California, USA", "US census: John Kickham, 84, born March 1816, married 53 years, came to America in 1836; wife Hanora, sons Thomas P. and Henry W.")],
+        "I262557481474": [ev("BAPM", "19 Jun 1825", [1825, 6, 19], "Ballydavid, Tipperary, Ireland", "Catholic parish register: Ellen, daughter of Thomas Kickham and Elenor Neil, Ballydavid")],
+        "I262558570921": [ev("MARR", "23 Jun 1856", [1856, 6, 23], "St Audoen, Dublin, Ireland", "Ireland Select Marriages: John Acheson, son of Robert, to Ellen Coffey. A marriage licence abstract of 21 June 1856 gives his home as Briskey, Kilmacthomas, Co. Waterford")],
+    }.items():
+        if pid in P: P[pid]["events"] += evs
+    note("I262557481470", "The ages in the American records wander: they make him born between 1814 and 1825. The death index entry of 28 August 1907 (born about 1816) agrees best with his baptism on 5 May 1814. He became a citizen at San Jose on 15 May 1867.")
+    note("I262557482012", "Lead, not accepted: a Catholic baptism of John, son of Michael Kickham and Catherine Egan. The date and place need checking.")
+    note("I262557482016", "Lead, not accepted: a Catholic baptism of Philip, son of Michael Walsh and Catherine Kickham. The date and place need checking.")
+    LOG.append("Henry Kennington (b. about 1790): wrong 1864 Massachusetts death removed; wife Margaret Lindon, son Moses of Worcester, Massachusetts, and Moses's family added. Mary Kennington, wife of Joseph Doherty (1848), added. Details for John and Ellen Kickham and John Acheson.")
+
 
 def lizzie_birth_21dec2026(d):
     """21 Dec 2026: Lizzie (Eliza) Kennington's civil birth register read: 11 April 1871 at Corlahan. Runs once."""

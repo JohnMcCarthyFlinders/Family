@@ -1,5 +1,67 @@
 [
  {
+  "id": "ev-kennington-mary-egan-1888-death",
+  "file": "media/evidence/kennington-mary-egan-1888-death.jpg",
+  "thumb": "media/evidence/thumb/kennington-mary-egan-1888-death.jpg",
+  "title": "Mary Kennington, born Egan: death register, Worcester, Massachusetts, 18 January 1888",
+  "cat": "record",
+  "date": "18 Jan 1888",
+  "place": "Worcester, Massachusetts, USA",
+  "desc": "Worcester death register for 1888: Mary Kennington, widowed, 71, old age, born in Ireland, father Eagan (third entry shown).",
+  "year": 1888,
+  "people": [
+   "IEGANMARY1817"
+  ],
+  "prim": [],
+  "w": 1468,
+  "h": 160,
+  "url": "https://www.ancestry.com.au/imageviewer/collections/2101/images/41262_b139355-00590?pId=2456792",
+  "via": "Ancestry, Massachusetts Death Records (image read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-margaret-whiting-1872-marriage",
+  "file": "media/evidence/kennington-margaret-whiting-1872-marriage.jpg",
+  "thumb": "media/evidence/thumb/kennington-margaret-whiting-1872-marriage.jpg",
+  "title": "Margaret Kennington and Joseph M. Whiting: marriage register, Worcester, Massachusetts, 19 October 1872",
+  "cat": "record",
+  "date": "19 Oct 1872",
+  "place": "Worcester, Massachusetts, USA",
+  "desc": "Worcester marriage register for 1872, no. 463: Joseph M. Whiting, 26, shoemaker, born in Douglas; Margaret Kennington, 22, daughter of Moses H. and Mary Kennington.",
+  "year": 1872,
+  "people": [
+   "IKENMARGARET1851",
+   "IWHITINGJOSEPH1846",
+   "IKENMOSES1814",
+   "IEGANMARY1817"
+  ],
+  "prim": [],
+  "w": 1812,
+  "h": 218,
+  "url": "https://www.ancestry.com.au/imageviewer/collections/2511/images/41262_B139208-00368?pId=16443999",
+  "via": "Ancestry, Massachusetts Marriage Records (image read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-moses-1866-death",
+  "file": "media/evidence/kennington-moses-1866-death.jpg",
+  "thumb": "media/evidence/thumb/kennington-moses-1866-death.jpg",
+  "title": "Moses Kennington: death register, Worcester, Massachusetts, 11 January 1866",
+  "cat": "record",
+  "date": "11 Jan 1866",
+  "place": "Worcester, Massachusetts, USA",
+  "desc": "Worcester death register for 1866, no. 9: Moses Kennington, male, married, 52, consumption, shoemaker, born in Ireland; parents Henry and Margaret, born in Ireland.",
+  "year": 1866,
+  "people": [
+   "IKENMOSES1814",
+   "I262557289522",
+   "ILINDONMARGARET1810"
+  ],
+  "prim": [],
+  "w": 1562,
+  "h": 225,
+  "url": "https://www.ancestry.com.au/imageviewer/collections/2101/images/41262_B139157-00263?pId=5850469",
+  "via": "Ancestry, Massachusetts Death Records (image read 22 Dec 2026)"
+ },
+ {
   "id": "ev-kickham-laurence-1816",
   "file": "media/evidence/kickham-laurence-1816.jpg",
   "thumb": "media/evidence/thumb/kickham-laurence-1816.jpg",
@@ -279,7 +341,12 @@
    "I262557103923",
    "I262557480568",
    "I262557480178",
-   "I262553185312"
+   "I262553185312",
+   "IKENMOSES1814",
+   "IEGANMARY1817",
+   "IKENMARYDOH",
+   "IDOHERTYJOSEPH",
+   "I262557289516"
   ],
   "prim": [],
   "w": 1632,

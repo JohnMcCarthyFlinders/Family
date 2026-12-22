@@ -9704,6 +9704,18 @@
       9,
       29
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "sort": [
+      1828,
+      0,
+      0
+     ],
+     "date": "1828",
+     "place": "Ballynametagh, Fiddown, Kilkenny, Ireland",
+     "note": "Tithe Applotment Book: John Kennington"
     }
    ],
    "media": [],
@@ -9785,7 +9797,9 @@
    "famc": [
     "F56"
    ],
-   "fams": [],
+   "fams": [
+    "FKENHENRY1810"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -9797,17 +9811,6 @@
       0
      ],
      "place": "Rathkieran, Kilmacow, Kilkenny, Ireland"
-    },
-    {
-     "type": "DEAT",
-     "label": "Death",
-     "date": "1864",
-     "sort": [
-      1864,
-      0,
-      0
-     ],
-     "place": "Massachusetts, USA"
     }
    ],
    "media": [],
@@ -10098,6 +10101,42 @@
       28
      ],
      "place": "Santa Clara County, California, USA"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "sort": [
+      1860,
+      0,
+      0
+     ],
+     "date": "1860",
+     "place": "Sawyers Bar, Klamath County, California, USA",
+     "note": "US census: John Kickham, 35, miner, with Hanora 35, Thomas 7, Kate 4, Mary 2 and John, one month"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "sort": [
+      1880,
+      0,
+      0
+     ],
+     "date": "1880",
+     "place": "Gilroy, Santa Clara, California, USA",
+     "note": "US census: John Kickham, 57, farmer, wife Hanora 55, children Thomas 27, Mary 22, John 20, Henry 16 and Fannie 12"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "sort": [
+      1900,
+      0,
+      0
+     ],
+     "date": "1900",
+     "place": "San Ysidro, Santa Clara, California, USA",
+     "note": "US census: John Kickham, 84, born March 1816, married 53 years, came to America in 1836; wife Hanora, sons Thomas P. and Henry W."
     }
    ],
    "media": [],
@@ -10157,6 +10196,18 @@
       0,
       0
      ]
+    },
+    {
+     "type": "BAPM",
+     "label": "Baptism",
+     "sort": [
+      1825,
+      6,
+      19
+     ],
+     "date": "19 Jun 1825",
+     "place": "Ballydavid, Tipperary, Ireland",
+     "note": "Catholic parish register: Ellen, daughter of Thomas Kickham and Elenor Neil, Ballydavid"
     }
    ],
    "media": [],
@@ -14576,6 +14627,18 @@
        "s": "S908185658"
       }
      ]
+    },
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "sort": [
+      1856,
+      6,
+      23
+     ],
+     "date": "23 Jun 1856",
+     "place": "St Audoen, Dublin, Ireland",
+     "note": "Ireland Select Marriages: John Acheson, son of Robert, to Ellen Coffey. A marriage licence abstract of 21 June 1856 gives his home as Briskey, Kilmacthomas, Co. Waterford"
     }
    ],
    "media": [],
@@ -22880,6 +22943,348 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "ILINDONMARGARET1810": {
+   "id": "ILINDONMARGARET1810",
+   "given": "Margaret",
+   "surname": "Lindon",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FKENHENRY1810"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENMOSES1814": {
+   "id": "IKENMOSES1814",
+   "given": "Moses",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENHENRY1810"
+   ],
+   "fams": [
+    "FKENMOSES1847"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "sort": [
+      1814,
+      0,
+      0
+     ],
+     "date": "abt 1814",
+     "place": "Ireland",
+     "note": "Aged 30 at his marriage in 1847, 41 in 1855, 53 in 1865 and 52 at his death in January 1866"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "sort": [
+      1855,
+      0,
+      0
+     ],
+     "date": "1855",
+     "place": "Hopkinton, Middlesex, Massachusetts, USA",
+     "note": "Massachusetts state census: Moses 41, Mary 38, Margaret 4, James 1"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "sort": [
+      1865,
+      0,
+      0
+     ],
+     "date": "1865",
+     "place": "Worcester, Massachusetts, USA",
+     "note": "Massachusetts state census, Ward 6: Moses 53, Mary 50, Margaret 14, James 11"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "sort": [
+      1866,
+      1,
+      11
+     ],
+     "date": "11 Jan 1866",
+     "place": "Worcester, Massachusetts, USA",
+     "note": "Worcester death register for 1866, no. 9 (image read 22 Dec 2026): Moses Kennington, male, married, 52, consumption, shoemaker, born in Ireland, parents Henry and Margaret, both born in Ireland"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "sort": [
+      1866,
+      0,
+      0
+     ],
+     "place": "Hope Cemetery, Worcester, Massachusetts, USA",
+     "note": "Find a Grave memorial 227396171"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IEGANMARY1817": {
+   "id": "IEGANMARY1817",
+   "given": "Mary",
+   "surname": "Egan",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FKENMOSES1847"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "sort": [
+      1817,
+      0,
+      0
+     ],
+     "date": "abt 1817",
+     "place": "Ireland",
+     "note": "Aged 26 at her marriage in 1847 but 71 at her death in 1888"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "sort": [
+      1888,
+      1,
+      18
+     ],
+     "date": "18 Jan 1888",
+     "place": "Worcester, Massachusetts, USA",
+     "note": "Worcester death register for 1888 (image read 22 Dec 2026): Mary Kennington, widowed, 71, old age, born in Ireland, father Eagan"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENMARGARET1851": {
+   "id": "IKENMARGARET1851",
+   "given": "Margaret",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENMOSES1847"
+   ],
+   "fams": [
+    "FWHITING1872"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "sort": [
+      1851,
+      0,
+      0
+     ],
+     "date": "abt 1851",
+     "place": "Ireland",
+     "note": "Born in Ireland by the 1855 and 1865 state censuses; later records say Massachusetts"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "sort": [
+      1932,
+      0,
+      0
+     ],
+     "date": "1932",
+     "place": "Worcester, Massachusetts, USA",
+     "note": "Massachusetts death index"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IWHITINGJOSEPH1846": {
+   "id": "IWHITINGJOSEPH1846",
+   "given": "Joseph M.",
+   "surname": "Whiting",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FWHITING1872"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "sort": [
+      1846,
+      0,
+      0
+     ],
+     "date": "abt 1846",
+     "place": "Douglas, Massachusetts, USA"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENJAMES1854": {
+   "id": "IKENJAMES1854",
+   "given": "James E.",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENMOSES1847"
+   ],
+   "fams": [
+    "FKENJAMES1884"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "sort": [
+      1854,
+      1,
+      5
+     ],
+     "date": "5 Jan 1854",
+     "place": "Hopkinton, Middlesex, Massachusetts, USA",
+     "note": "Massachusetts birth records: James, child of Moses and Mary Kennington"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "sort": [
+      1900,
+      0,
+      0
+     ],
+     "date": "1900",
+     "place": "Worcester, Massachusetts, USA",
+     "note": "US census, Ward 5, with his wife Mary; also there in 1910 and 1920. Sons in these censuses: James E., Charles H., Harold J. and Henry J."
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "sort": [
+      1925,
+      0,
+      0
+     ],
+     "date": "1925",
+     "place": "Worcester, Massachusetts, USA",
+     "note": "Massachusetts death index"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IBURKEMARY1858": {
+   "id": "IBURKEMARY1858",
+   "given": "Mary T.",
+   "surname": "Burke",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FKENJAMES1884"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "sort": [
+      1858,
+      0,
+      0
+     ],
+     "date": "abt 1858"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENMOSESH1857": {
+   "id": "IKENMOSESH1857",
+   "given": "Moses H.",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENMOSES1847"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "sort": [
+      1857,
+      0,
+      0
+     ],
+     "date": "abt 1857",
+     "place": "Worcester, Massachusetts, USA"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "sort": [
+      1861,
+      10,
+      15
+     ],
+     "date": "15 Oct 1861",
+     "place": "Worcester, Massachusetts, USA",
+     "note": "Massachusetts death records: aged 4, son of Moses and Mary"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENMARYDOH": {
+   "id": "IKENMARYDOH",
+   "given": "Mary",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENJOHN1785"
+   ],
+   "fams": [
+    "FDOHERTY1848"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IDOHERTYJOSEPH": {
+   "id": "IDOHERTYJOSEPH",
+   "given": "Joseph",
+   "surname": "Doherty",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FDOHERTY1848"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -25314,6 +25719,7 @@
    "husb": "I262557289516",
    "wife": null,
    "chil": [
+    "IKENMARYDOH",
     "IKENRICHARD1843"
    ],
    "events": []
@@ -25405,6 +25811,112 @@
      ],
      "place": "Liverpool, New South Wales, Australia",
      "note": "NSW marriage index 1884 (Liverpool district): Thomas Gamble and Matilda E. Webster. Newspaper marriage notice (Australian newspaper vital notices index): Thomas, son of Mr R. Gamble of Kilmeaden, Co. Waterford, Ireland, married Matilda Emily Webster on 24 March 1884."
+    }
+   ]
+  },
+  "FKENHENRY1810": {
+   "id": "FKENHENRY1810",
+   "husb": "I262557289522",
+   "wife": "ILINDONMARGARET1810",
+   "chil": [
+    "IKENMOSES1814"
+   ],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "sort": [
+      1810,
+      0,
+      0
+     ],
+     "date": "1810",
+     "place": "Diocese of Ossory, Ireland",
+     "note": "Ossory marriage licence bond index: Henry Kenington and Margaret Lindon, 1810"
+    }
+   ]
+  },
+  "FKENMOSES1847": {
+   "id": "FKENMOSES1847",
+   "husb": "IKENMOSES1814",
+   "wife": "IEGANMARY1817",
+   "chil": [
+    "IKENMARGARET1851",
+    "IKENJAMES1854",
+    "IKENMOSESH1857"
+   ],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "sort": [
+      1847,
+      11,
+      16
+     ],
+     "date": "16 Nov 1847",
+     "place": "Fiddown, Kilkenny, Ireland",
+     "note": "Fiddown Church (Jim Kennington's register notes): Moses Kennington, 30, farmer, The Avenue, son of Henry Kennington, shoemaker; Mary Egan, 26, Ballygowan, daughter of James Egan, farmer; witnesses William Egan and Michael Power"
+    }
+   ]
+  },
+  "FWHITING1872": {
+   "id": "FWHITING1872",
+   "husb": "IWHITINGJOSEPH1846",
+   "wife": "IKENMARGARET1851",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "sort": [
+      1872,
+      10,
+      19
+     ],
+     "date": "19 Oct 1872",
+     "place": "Worcester, Massachusetts, USA",
+     "note": "Worcester marriage register for 1872, no. 463 (image read 22 Dec 2026): Joseph M. Whiting, 26, shoemaker, born in Douglas, son of John and Sarah W.; Margaret Kennington, 22, daughter of Moses H. and Mary"
+    }
+   ]
+  },
+  "FKENJAMES1884": {
+   "id": "FKENJAMES1884",
+   "husb": "IKENJAMES1854",
+   "wife": "IBURKEMARY1858",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "sort": [
+      1884,
+      1,
+      10
+     ],
+     "date": "10 Jan 1884",
+     "place": "Worcester, Massachusetts, USA",
+     "note": "Massachusetts marriage records: James E. Kennington, 29, born in Hopkinton, son of Moses and Mary; Mary T. Burke"
+    }
+   ]
+  },
+  "FDOHERTY1848": {
+   "id": "FDOHERTY1848",
+   "husb": "IDOHERTYJOSEPH",
+   "wife": "IKENMARYDOH",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "sort": [
+      1848,
+      12,
+      24
+     ],
+     "date": "24 Dec 1848",
+     "place": "Fiddown, Kilkenny, Ireland",
+     "note": "Fiddown Church (Jim Kennington's register notes): Joseph Doherty, widower, wood ranger, Ballyglassoon, son of James Doherty, farmer; Mary Kennington, Ballynametagh, daughter of John Kennington, blacksmith; witnesses Henry Kennington and John Corjacques"
     }
    ]
   }
@@ -26346,6 +26858,38 @@
   ],
   "I262553312195": [
    "Ancestry hints (22 Dec 2026) offer conflicting marriages for her (a Mary Browne at Clare town in 1901 and 1911, a Mary Malone married at Ennis in 1871, a Mary Fitzgerald married to William Henry Molkey); none is confirmed. Her baptism on 21 April 1845 was accepted."
+  ],
+  "I262557289522": [
+   "Removed a death of 1864 in Massachusetts. It came from a Worcester probate of 5 April 1864, but the page itself (read 22 Dec 2026) names the petitioner, John Kennington of Worcester, as the father of the Henry who died. That John's own death entry of 1871 calls him son of Samuel and Priscilla, so he belongs to another family.",
+   "A shoemaker, by his son Moses's marriage entry of 1847. A Henry Kennington witnessed Mary Kennington's wedding at Fiddown on 24 December 1848; this may be him. Nothing found so far shows that he left Ireland himself.",
+   "Possible second son, not added: Edward Kennington of Boston, born in Ireland about 1823-1827, son of Henry and Margaret in his marriage entry of 4 September 1882 (to Mary Hession) and son of Henry in that of 11 July 1854 (to Bridget O'Brien). Only the parents' names link him so far."
+  ],
+  "ILINDONMARGARET1810": [
+   "Probably of the Lyndon or Linden family of the Fiddown district, into which Henry's nephew Ralph Kennington married in 1860. Her parents have not been found."
+  ],
+  "IKENMOSES1814": [
+   "Same man in Fiddown and Worcester: the 1847 marriage makes him son of Henry, married to Mary Egan; the Worcester register makes him son of Henry and Margaret, and his widow Mary's father was an Eagan. He emigrated between about 1851 and January 1854. The Moses of Ballyglassoon in Griffith's Valuation is a different man, his cousin (about 1812-1894)."
+  ],
+  "IEGANMARY1817": [
+   "Another member's tree gives her death as 24 April 1888. The register has 18 January 1888."
+  ],
+  "I262557289518": [
+   "Not accepted: a Boston marriage of 28 November 1866 between Joseph Robinett and Ann Kennington, 28, born in Ireland, daughter of Robert and Mary. Ann's death entry of 1882 says she was born in England, and nothing links her father to this Robert."
+  ],
+  "I262557289516": [
+   "The date of death is unsettled: this tree has 29 September 1863, while the notes on his son Richard and another member's tree have September 1865."
+  ],
+  "IKENMARYDOH": [
+   "Added 22 Dec 2026 from Jim Kennington's register notes. Her father, John the blacksmith of Ballynametagh, is probably this John, who is in the tithe book there in 1828."
+  ],
+  "I262557481470": [
+   "The ages in the American records wander: they make him born between 1814 and 1825. The death index entry of 28 August 1907 (born about 1816) agrees best with his baptism on 5 May 1814. He became a citizen at San Jose on 15 May 1867."
+  ],
+  "I262557482012": [
+   "Lead, not accepted: a Catholic baptism of John, son of Michael Kickham and Catherine Egan. The date and place need checking."
+  ],
+  "I262557482016": [
+   "Lead, not accepted: a Catholic baptism of Philip, son of Michael Walsh and Catherine Kickham. The date and place need checking."
   ]
  },
  "corrections": [
@@ -26457,7 +27001,8 @@
   "Ancestry record hints for siblings of John's direct ancestors (hints_sib2): details and notes added.",
   "Ancestry record hints for siblings of John's direct ancestors (hints_sib3): details and notes added.",
   "Ancestry record hints for siblings of John's direct ancestors (hints_sib4): details and notes added.",
-  "Ancestry record hints for siblings of John's direct ancestors (s5): details and notes added."
+  "Ancestry record hints for siblings of John's direct ancestors (s5): details and notes added.",
+  "Henry Kennington (b. about 1790): wrong 1864 Massachusetts death removed; wife Margaret Lindon, son Moses of Worcester, Massachusetts, and Moses's family added. Mary Kennington, wife of Joseph Doherty (1848), added. Details for John and Ellen Kickham and John Acheson."
  ],
  "merged": {
   "I262552335896": "I262552335905",
