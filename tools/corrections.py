@@ -1083,6 +1083,7 @@ def apply(d):
     odea_power_22dec2026(d)
     oneill_fenians_22dec2026(d)
     oneill_ballymacoda_22dec2026(d)
+    gamble_daniel_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -3259,6 +3260,24 @@ def oneill_ballymacoda_22dec2026(d):
         return
     note("IONEILLEDMUND", "A lead for his parents (22 Dec 2026, tentative): the O'Neills of Aghavine and Ballydaniel, near Ballymacoda. A list of tenant farmers calling a meeting of the Tenant League (Cork Examiner, 13 November 1850, page 1) has 'Philip O'Neil, Aughavine', 'Philip O'Neill, Ballydaniel' and 'James Neil Warren'. Aghavine is where Peter O'Neill Crowley was born in 1832, in his mother's family, and Edmund's family called Crowley a kinsman. Edmund called his eldest known son Philip, with a Philip Neile as godfather, and is said to be buried at Ballymacoda. Mr and Mrs Gumbleton, cousins at his son's funeral in 1911, fit this too: Hanna O'Neill, daughter of the late James O'Neill of Cooladeri, Ballymacoda, had married James Gumbleton of Ballydaniel in 1885 (Cork Examiner, 22 April 1885). If so, he was perhaps a son of a Philip O'Neill of Aghavine. The other tree that makes him a son of a Philip O'Neill gives a birthplace at Aghada instead. No record yet names his parents. To check: the tithe books for Aghavine, the Ballymacoda baptisms, and the Rev. William Rice's Memoir of Rev. Peter O'Neill (Cork, 1900).")
     LOG.append("A lead for Edmund O'Neill's parents: the O'Neill farmers of Aghavine and Ballydaniel, Ballymacoda, the mother's family of Peter O'Neill Crowley. Not yet proved, so no parents added.")
+
+
+def gamble_daniel_22dec2026(d):
+    """Thomas and Stephen Gamble of Cullinagh in the newspapers; Elizabeth Prudence Daniel's death. Runs once."""
+    P = d["people"]
+    e = "IDANIELELIZP1900"
+    if any(x["type"] == "DEAT" for x in P[e]["events"]):
+        return
+    P[e]["given"] = "Elizabeth Prudence"
+    src = "Munster Express, 15 July 1949, page 8; death notice, Irish Independent, 9 July 1949, page 1"
+    P[e]["events"] += [
+        {"type": "DEAT", "label": "Death", "date": "8 Jul 1949", "sort": [1949, 7, 8], "place": "Kilkenny, Ireland", "note": src + ": at the county hospital, Kilkenny, aged 49; of Raheenarran, unmarried. Her brothers and a sister survived her"},
+        {"type": "BURI", "label": "Burial", "date": "10 Jul 1949", "sort": [1949, 7, 10], "place": "Piltown, Kilkenny, Ireland", "note": src + ": service by the Rev. T. H. C. McFall"}]
+    note("IDANIELWILLIAMP1858", "Won prizes for horses and a bull at local shows, 1897 to 1901: second for the brood mare Nancy Brown in September 1897 (Munster Express, 11 September 1897, page 8), and first for the bull May Boy in 1901 (Munster Express, 14 September 1901, page 8).")
+    t = "The bible's account of the other branch is borne out by newspapers. Richard Gamble wrote that the Thomas and Stephen of his own day came from William, the second son. Thomas Gamble of Cullinagh was elected a coroner for Co. Waterford in August 1832 (Tralee Mercury, 11 August 1832, page 4) and held inquests until his death at Kilmeaden in November 1849 (Cork Examiner, 19 November 1849, page 3). In August 1838 he and Stephen were attacked and beaten on the way home from Carrick fair, with the Langleys of Ballyduff, whose eviction of a tenant was the cause (Cork Constitution, 23 August 1838). Stephen's part of Cullinagh, 174 acres, was sold in the Incumbered Estates Court on 11 May 1855 for 3,300 pounds (Freeman's Journal, 12 May 1855, page 4). It was held on a lease 'renewable for ever', which matches the bible's 1695 lease 'and that forever'."
+    note("IGAMBLEWILLIAM_C", t)
+    note("I262557103200", t)
+    LOG.append("Thomas Gamble the coroner (d. November 1849) and Stephen Gamble, of the junior Cullinagh branch, found in the newspapers; they support the Cullinagh bible's pedigree. Elizabeth Prudence Daniel d. 8 July 1949.")
 
 
 def lizzie_birth_21dec2026(d):

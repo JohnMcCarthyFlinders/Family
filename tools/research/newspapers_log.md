@@ -48,3 +48,5 @@ Method: proximity searches such as `"kickham enniscorthy"~8` work far better tha
 - **Gamble leads:** Thomas Gamble of Cullinagh elected coroner, Aug 1832 (TMC18320811.1.4); his horse at the races, Oct 1834 (CCON18341014.1.4); W. and R. Gamble as jurors or guardians, 1855-61.
 - **Daniel leads:** William Prior Daniel of Raheenarran, horse and cattle prizes at Piltown Show, 1897-1901 (MEX18970911.1.8, MEX18980910.1.5, IEX19010911.1.3, MEX19010914.1.8).
 - **Byrne:** Eugene Byrne of Bridgefield, Kilworth, letting a house near Fermoy, Jan 1869 (CCON18690227.1.4).
+- **Gamble, followed up:** Thomas, coroner 1832 to his death in Nov 1849 (Cork Examiner, 19 Nov 1849, p3); attack at Tinhalla, Aug 1838; Stephen acts as coroner once in Sept 1843; estate sales 1855 and 1864. Richard and Joseph Gamble of Cullenagh at a funeral at Annacarthy, May 1931 (IEX19310526.1.11), not followed.
+- **Daniel, followed up:** Elizabeth Prudence d. 8 July 1949. Nothing on Sarah (Daniel) Carr's death in 1931 or James Daniel's in 1893.

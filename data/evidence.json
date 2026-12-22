@@ -5122,5 +5122,84 @@
   "h": 330,
   "url": "https://irishnewsarchive.com/?a=d&d=IEX18850422.1.1",
   "via": "Cork Examiner, 22 April 1885, page 1 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-gamble-coroner-1832",
+  "file": "media/evidence/news-gamble-coroner-1832.jpg",
+  "thumb": "media/evidence/thumb/news-gamble-coroner-1832.jpg",
+  "title": "Thomas Gamble of Cullinagh elected coroner, Tralee Mercury, 11 August 1832",
+  "cat": "record",
+  "date": "11 Aug 1832",
+  "place": "Kilmeaden, Waterford, Ireland",
+  "desc": "One of the 'Thomas and Stephen' of the junior branch named in the family bible.",
+  "year": 1832,
+  "people": [
+   "I262557103200",
+   "IGAMBLEWILLIAM_C"
+  ],
+  "prim": [],
+  "w": 970,
+  "h": 270,
+  "url": "https://irishnewsarchive.com/?a=d&d=TMC18320811.1.4",
+  "via": "Tralee Mercury, 11 August 1832, page 4 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-gamble-attack-1838",
+  "file": "media/evidence/news-gamble-attack-1838.jpg",
+  "thumb": "media/evidence/thumb/news-gamble-attack-1838.jpg",
+  "title": "Thomas and Stephen Gamble beaten on the road from Carrick fair, Cork Constitution, 23 August 1838",
+  "cat": "record",
+  "date": "Aug 1838",
+  "place": "Tinhalla, Waterford, Ireland",
+  "desc": "They were coming home with the Langleys of Ballyduff, who had evicted a tenant.",
+  "year": 1838,
+  "people": [
+   "I262557103200",
+   "IGAMBLEWILLIAM_C"
+  ],
+  "prim": [],
+  "w": 995,
+  "h": 335,
+  "url": "https://irishnewsarchive.com/?a=d&d=CCON18380823.1.1",
+  "via": "Cork Constitution, 23 August 1838, page 1 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-gamble-estate-1855",
+  "file": "media/evidence/news-gamble-estate-1855.jpg",
+  "thumb": "media/evidence/thumb/news-gamble-estate-1855.jpg",
+  "title": "Stephen Gamble's part of Cullinagh sold, Freeman's Journal, 12 May 1855",
+  "cat": "record",
+  "date": "11 May 1855",
+  "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+  "desc": "174 acres held on a lease renewable for ever, sold in the Incumbered Estates Court for £3,300.",
+  "year": 1855,
+  "people": [
+   "I262557103200",
+   "IGAMBLEWILLIAM_C"
+  ],
+  "prim": [],
+  "w": 820,
+  "h": 475,
+  "url": "https://irishnewsarchive.com/?a=d&d=FMJ18550512.1.4",
+  "via": "Freeman's Journal, 12 May 1855, page 4 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-daniel-elizabeth-1949",
+  "file": "media/evidence/news-daniel-elizabeth-1949.jpg",
+  "thumb": "media/evidence/thumb/news-daniel-elizabeth-1949.jpg",
+  "title": "Elizabeth Prudence Daniel of Raheenarran: obituary, Munster Express, 15 July 1949",
+  "cat": "record",
+  "date": "8 Jul 1949",
+  "place": "Raheenarran, Kilmoganny, Kilkenny, Ireland",
+  "desc": "Died in Kilkenny aged 49; buried at Piltown.",
+  "year": 1949,
+  "people": [
+   "IDANIELELIZP1900"
+  ],
+  "prim": [],
+  "w": 620,
+  "h": 743,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19490715.1.8",
+  "via": "Munster Express, 15 July 1949, page 8 (read 22 Dec 2026)"
  }
 ]

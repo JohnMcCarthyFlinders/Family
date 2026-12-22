@@ -21827,7 +21827,7 @@
   },
   "IDANIELELIZP1900": {
    "id": "IDANIELELIZP1900",
-   "given": "Elizabeth P",
+   "given": "Elizabeth Prudence",
    "surname": "Daniel",
    "sex": "F",
    "famc": [
@@ -21846,6 +21846,30 @@
      ],
      "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
      "note": "Estimated from the 1901, 1911 and 1926 census ages"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "8 Jul 1949",
+     "sort": [
+      1949,
+      7,
+      8
+     ],
+     "place": "Kilkenny, Ireland",
+     "note": "Munster Express, 15 July 1949, page 8; death notice, Irish Independent, 9 July 1949, page 1: at the county hospital, Kilkenny, aged 49; of Raheenarran, unmarried. Her brothers and a sister survived her"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "10 Jul 1949",
+     "sort": [
+      1949,
+      7,
+      10
+     ],
+     "place": "Piltown, Kilkenny, Ireland",
+     "note": "Munster Express, 15 July 1949, page 8; death notice, Irish Independent, 9 July 1949, page 1: service by the Rev. T. H. C. McFall"
     }
    ],
    "media": [],
@@ -26865,7 +26889,8 @@
    "Australian records (Sydney Anglican registers, Australian death index) were detached: this couple lived and died in Co. Waterford, so those records belong to another Gamble family.",
    "The Cullinagh Cottage bible, read 15 Dec 2026. Richard Gamble wrote on 1 May 1889: 'I, Richard Gamble of Cullinagh, Kilmeaden, Co. Waterford, am the only son of my father George and his wife Anne Power. I was baptized in Kilmeaden church on the 17th of June, 1812, by Rev. Henry Archdale. I was married on January 28, 1834, to Catherine, second daughter of Robert Acheson of Comragh. She was born Sept. 19, 1817.' He then listed twelve children: Anne (died young), Sarah (16 Sep 1836), Ann (8 Mar 1838), George (30 Dec 1839), Robert (7 Nov 1841), Thomas (6 Feb 1844), Jane (19 May 1845), Susan (21 Mar 1847), Maria (15 Mar 1850, died 11 Oct 1851), John (18 Aug 1853), and the twins Catherine Elizabeth and Richard (19 Jul 1860). In November 1889 he added that he held five and a half acres he had bought, that his eldest son George had the forty plantation acres he had given him, and that he had since bought 'Dillon field' of an acre and a quarter for seventy pounds; both places were rent free for ever. After Catherine died on 3 June 1896 he wrote that they had been married sixty-two and a half years and that she was buried in their tomb in Kilmeaden graveyard, 'where when I die I hope to be with her'.",
    "His 1889 statement also gives the male line: he was the only son of George, who was the eldest son of Richard, who was the eldest son of Richard, who was the only son of Thomas, who was the eldest son of Richard, who was the eldest son of Thomas of Cullinagh, 'having got a lease of Cullinagh from John Otterington, dated 1695, and that forever'. The 1695 lease is confirmed independently: the Landed Estates database (NUI Galway, estate 3429) records that 'the 1695 original lease was between John Otterington and Thomas Gamble'. Five generations above George were added on that statement alone, as tentative.",
-   "By 1926 the Cullenagh land was divided between three Gamble households: his son Richard (65) with Margaret Louisa and Marjorie; his late son George's unmarried children Richard, George, Annie and Joseph; and William Gamble (76), a widower, with John and Sarah."
+   "By 1926 the Cullenagh land was divided between three Gamble households: his son Richard (65) with Margaret Louisa and Marjorie; his late son George's unmarried children Richard, George, Annie and Joseph; and William Gamble (76), a widower, with John and Sarah.",
+   "The bible's account of the other branch is borne out by newspapers. Richard Gamble wrote that the Thomas and Stephen of his own day came from William, the second son. Thomas Gamble of Cullinagh was elected a coroner for Co. Waterford in August 1832 (Tralee Mercury, 11 August 1832, page 4) and held inquests until his death at Kilmeaden in November 1849 (Cork Examiner, 19 November 1849, page 3). In August 1838 he and Stephen were attacked and beaten on the way home from Carrick fair, with the Langleys of Ballyduff, whose eviction of a tenant was the cause (Cork Constitution, 23 August 1838). Stephen's part of Cullinagh, 174 acres, was sold in the Incumbered Estates Court on 11 May 1855 for 3,300 pounds (Freeman's Journal, 12 May 1855, page 4). It was held on a lease 'renewable for ever', which matches the bible's 1695 lease 'and that forever'."
   ],
   "I262557103201": [
    "Australian records (Sydney Anglican registers, Australian death index) were detached: this couple lived and died in Co. Waterford, so those records belong to another Gamble family.",
@@ -27357,7 +27382,8 @@
    "Added 15 Dec 2026 from the Cullinagh Cottage bible, transcribed in 1936 and shared on Ancestry in 2019 ('Transcribed From Cullinagh Cottage Bible in 1936 Plus Notes'). TENTATIVE: the pedigree rests on one family statement, written in 1889 and copied in 1936. Thomas Gamble of Cullinagh, who took a lease of Cullinagh from John Otterington in 1695, 'and that forever'. He left the townland between his sons Richard and William."
   ],
   "IGAMBLEWILLIAM_C": [
-   "Added 15 Dec 2026: the second son of Thomas Gamble of Cullinagh, named in Richard Gamble's 1889 statement as the one 'from whom Thomas and Stephen are descended'. A Stephen Gamble offered his interest in Cullenagh for sale in the Encumbered Estates Court in 1855 and again in the Landed Estates Court in 1864 (landedestates.ie), which fits."
+   "Added 15 Dec 2026: the second son of Thomas Gamble of Cullinagh, named in Richard Gamble's 1889 statement as the one 'from whom Thomas and Stephen are descended'. A Stephen Gamble offered his interest in Cullenagh for sale in the Encumbered Estates Court in 1855 and again in the Landed Estates Court in 1864 (landedestates.ie), which fits.",
+   "The bible's account of the other branch is borne out by newspapers. Richard Gamble wrote that the Thomas and Stephen of his own day came from William, the second son. Thomas Gamble of Cullinagh was elected a coroner for Co. Waterford in August 1832 (Tralee Mercury, 11 August 1832, page 4) and held inquests until his death at Kilmeaden in November 1849 (Cork Examiner, 19 November 1849, page 3). In August 1838 he and Stephen were attacked and beaten on the way home from Carrick fair, with the Langleys of Ballyduff, whose eviction of a tenant was the cause (Cork Constitution, 23 August 1838). Stephen's part of Cullinagh, 174 acres, was sold in the Incumbered Estates Court on 11 May 1855 for 3,300 pounds (Freeman's Journal, 12 May 1855, page 4). It was held on a lease 'renewable for ever', which matches the bible's 1695 lease 'and that forever'."
   ],
   "I262558570915": [
    "Robert Acheson's civil death entry was found on 15 Dec 2026: Kilmacthomas district, 1864, aged 75, which fits a birth about 1789 (irishgenealogy.ie cide-8534824). His wife Sarah died at the same house, Briska, in 1871 aged 76 (cide-7226839). Note for searching: Kilrossanty and Briska are in the KILMACTHOMAS registration district, not Waterford, and irishgenealogy's location filter is by district."
@@ -27493,7 +27519,8 @@
    "Added 20 Dec 2026, NOT attached to parents. The William Daniel who farmed at Raheenarran beside George. Two marriages found in the civil index on 20 Dec 2026: Dora Millar in the Carlow district on 25 November 1897, and, after Dora's death, Hannah Quigley in the Callan district on 25 March 1908. Hannah's brother William Quigley was living with them in 1911, which confirms the identification. His two children, Harry and Elizabeth, were born to Dora about 1899 and 1900 and were still at home, unmarried, in 1926, by which time he was a widower again and returned as Presbyterian rather than Church of Ireland. The 1901 return gives him a BROTHER Michael, aged 63, so Michael was born about 1838: too early for both to be sons of James Daniel (born 1824). Their father is unknown, and as both were born before 1864 the marriage register images are the only route to his name.",
    "George Daniel of the neighbouring Raheenarran house turned out to be a son of Henry Daniel, not James (marriage register, 15 Oct 1891, read 21 Dec 2026). William and his brother Michael, born about 1838, are therefore likely to be Henry's sons too, which would make all three brothers, but no register has yet been read for William. His own marriage entry of 25 March 1908 in the Callan district (cima-2031445) has still not been seen. That record carries TWO images, 5654774.pdf and 5654772.pdf; 5654774 was read on 21 Dec 2026 and holds a different entry (John Quigley and Elizabeth Jane Ruck, 16 January 1908), so the entry wanted is on 5654772.pdf.",
    "PROVEN 21 Dec 2026. His marriage register of 25 March 1908 names his father as Henry Daniel, farmer, and his own residence as Raheenarran, Kilmaganny. That is the same father named in George Daniel's 1891 marriage, so George and William were brothers, both sons of Henry Daniel, and the brother Michael (aged 63 in 1901) was a third. The entry also calls him a widower, which confirms that Dora Millar died between the 1901 census and March 1908. The marriage was at Clonegam, Co. Waterford, Hannah's own parish, not in Kilkenny, which is why earlier searches of the Carrick-on-Suir and Kilkenny registers missed it.",
-   "His first marriage register (Bagenalstown, Co. Carlow, 25 November 1897) calls him a bachelor of Raheenarran, Kilmoganny, and names his father as Henry Daniel, farmer. That is the third register to give Henry as the father of the Raheenarran brothers, after George's in 1891 and William's own second marriage in 1908, so the identification no longer rests on one entry."
+   "His first marriage register (Bagenalstown, Co. Carlow, 25 November 1897) calls him a bachelor of Raheenarran, Kilmoganny, and names his father as Henry Daniel, farmer. That is the third register to give Henry as the father of the Raheenarran brothers, after George's in 1891 and William's own second marriage in 1908, so the identification no longer rests on one entry.",
+   "Won prizes for horses and a bull at local shows, 1897 to 1901: second for the brood mare Nancy Brown in September 1897 (Munster Express, 11 September 1897, page 8), and first for the bull May Boy in 1901 (Munster Express, 14 September 1901, page 8)."
   ],
   "IQUIGLEYHANNAH1875": [
    "Added 20 Dec 2026. Her surname was confirmed by the civil marriage index (Callan, 25 March 1908) and by the 1911 census, where her brother William Quigley, 34, born Co. Waterford, was living in the house at Raheenarran.",
@@ -27839,7 +27866,8 @@
   "Aunt Ellie and Robert Daniel of Blackbog, Jenny (Jane) Kennington, Sara Breen and Al Kennington: deaths added. New Exchequer cases for Josias and Ralph Kennington. Kerry Joshuas noted as possible kin.",
   "Jenny Kennington's death corrected to 27 November 2003. Olive O'Dea's death (20 January 2002) and marriage to Edward O'Dea (Derby, 1945) confirmed. John Power of Tobernabrone d. 1955 aged 96; Maria, wife of Ralph the blacksmith, was his daughter and Hannah Power's sister; three more children added.",
   "The O'Neills of Killeagh: Philip was Head Centre of the Killeagh Fenians in 1867 and his funeral report of 1911 proves that Kate O'Neill Ahern was his sister. James of Kinsale (d. 24 October 1922) and his sons Eamonn, Philip and Hugh added, with Norah Walsh, three more sons of Philip, and John of South Boston as a possible brother. Betty Kickham added. Thomas McCarthy and Nora Fitzgerald were married at St John's Cathedral, Limerick, not Kilfinane.",
-  "A lead for Edmund O'Neill's parents: the O'Neill farmers of Aghavine and Ballydaniel, Ballymacoda, the mother's family of Peter O'Neill Crowley. Not yet proved, so no parents added."
+  "A lead for Edmund O'Neill's parents: the O'Neill farmers of Aghavine and Ballydaniel, Ballymacoda, the mother's family of Peter O'Neill Crowley. Not yet proved, so no parents added.",
+  "Thomas Gamble the coroner (d. November 1849) and Stephen Gamble, of the junior Cullinagh branch, found in the newspapers; they support the Cullinagh bible's pedigree. Elizabeth Prudence Daniel d. 8 July 1949."
  ],
  "merged": {
   "I262552335896": "I262552335905",
