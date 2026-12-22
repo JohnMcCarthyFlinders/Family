@@ -39,3 +39,14 @@ Bill books only: they give the parties and dates, not the matter. The bills them
 1. FamilySearch full text (John must sign in): Kennington with Kilkenny, Waterford, Iverk, Polrone, Bessborough, 1708-1830.
 2. 1821 census extracts for Fiddown, Rathkieran and Pollrone, and the Iverk freeholders 1786-1809: Walsh-Kelly notebooks, GO 684, FHL film 100158. The Virtual Treasury has the census extracts, but was down after a cyber incident (17 Dec 2026).
 3. Raymond Kennington (grandson of Margaret Gertrude of Ballygown) said in 2000 that he had copied about 100 Piltown items in 1980, land titles included: worth finding.
+
+## FamilySearch full-text search (22 Dec 2026; John's account)
+All Irish results for Kennington dated 1600s and 1700s read in summary (36), plus Kenington (2) and Kinnington (5). The search only finds what the machine transcribed, so absence proves little. Use the filters `f.recordPlace1=9,Ireland` and `f.recordYear0=1700`.
+- **Ralph, Milltown and Mocully, Knocktopher barony (lease of 28 Jun 1748; 3Q9M-CSNH-WG2Z).** Landlord George Nixon of Newtown, Co. Wexford, co-defendant with Ralph in 1733.
+- **Captain Thomas (13 Jun 1657; 3Q9M-CSL4-2QJH-W).** Colonel Foulkes's regiment; land in Cremorne, Co. Monaghan, sold to Edmond Leach, his co-defendant of May 1658.
+- Thomas Kennington: swore affidavits as a magistrate or master in Chancery at Killarney, 1716-1727 (some 15 memorials). The Thomas of Faranagatt?
+- Joseph Kennington of Bushfield, Kerry, 1746; John Kennington of Bushfield, about 1750 (1749-51 volume). A John in 1771-73, unread.
+- The Bourke suit of 1763 belongs to a Thomas Kennington connected with Co. Mayo; Thomas Kennington, silk weaver of Dublin, 1762-66. Neither placed.
+- Ossory administration bonds index: Robert Kennington, Polrone, about 1759, already known. No Ralph.
+- No deed links Kennington with Weldon or Lock.
+**Next:** how Ralph got Milltown (Nixon deeds 1713-1748; Nixon, Milltown, 1761-63, 3Q9M-CSN1-195Z-X), and the Exchequer bill of 1733.

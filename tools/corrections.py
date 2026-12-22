@@ -1086,6 +1086,7 @@ def apply(d):
     gamble_daniel_22dec2026(d)
     ahern_strand_22dec2026(d)
     oneill_boston_22dec2026(d)
+    familysearch_deeds_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -3357,6 +3358,37 @@ def oneill_boston_22dec2026(d):
     fam("FONEILLEDWARDPH", "IONEILLEDWARDPHILIP", "IOCONNORMARY1907", "27 Nov 1907", [1907, 11, 27], "Somerville, Massachusetts, USA", "Massachusetts marriage register; parents Thomas O'Neill and Norah Condon (Ancestry 2511/4531704, index)")
     note(t, "Found 22 Dec 2026. The Somerville death return names his parents in full, Edmund O'Neill and Mary McCarthy, and his wife Nora. He is the Thomas baptised at Killeagh on 13 December 1842. The 1872 Boston marriage has the same father and mother, and his son Edward Philip's marriage at Somerville in 1907 names Norah Condon as the mother, which joins the South Boston family to the Somerville death. He gave his age low, as many did: 28 in 1872 (he was 29), 36 in 1880 and 62 at death (he was 66).")
     LOG.append("Two O'Neill brothers proved in Massachusetts: John of South Boston, the Fenian (died 6 October 1877), and Thomas of Somerville (1842-1909), sons of Edmund O'Neill and Mary McCarthy. Thomas's wife, five children and a daughter-in-law added.")
+
+
+def familysearch_deeds_22dec2026(d):
+    """Deeds found through FamilySearch full text: Ralph at Milltown, Captain Thomas, and Eliza Gamble's family. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IGAMBLEFRANCIS" in P:
+        return
+    CUL = "Cullinagh, Kilmeaden, Waterford, Ireland"
+    D77 = "Recital in a deed of 4 November 1876, registered 1877 (Registry of Deeds, FamilySearch 3Q9M-CSK3-3SDQ-K, transcript)"
+    D75 = "Post-nuptial settlement, 25 January 1875 (Registry of Deeds, registered 8 February 1875, no. 92; FamilySearch 3Q9M-CSK3-4SXL-4, image read)"
+    r = "I262558352597"
+    P[r]["events"].append({"type": "RESI", "label": "Residence", "date": "bef Jun 1748", "sort": [1748, 6, 28], "place": "Milltown, Knocktopher barony, Kilkenny, Ireland",
+        "note": "Probably this Ralph. Lease from George Nixon to John Tovey, 28 June 1748, of Milltown and Mocully, 612 plantation acres, 'as the same was lately held by Ralph Kennington' (Registry of Deeds, registered February 1748/9; FamilySearch 3Q9M-CSNH-WG2Z, image read)"})
+    note(r, "Probably this Ralph, 22 Dec 2026: on 28 June 1748 George Nixon of Newtown, Co. Wexford, leased the towns and lands of Milltown and Mocully, in the barony of Knocktopher, to John Tovey of Lismatigue, 'in as full and ample manner as the same was lately held by Ralph Kennington'. It came to 612 plantation acres, nearly 1,000 statute acres, at £90 a year. George Nixon was also sued with Ralph Kennington in the Exchequer in 1733, so the Exchequer defendant and the Milltown tenant were surely the same man. No other Ralph Kennington is known in Kilkenny then, but no record ties this one to Rathkieran by name.")
+    t = "I262558356274"
+    note(t, "Captain Thomas Kennington, 13 June 1657: he sold to Edmond Leach of Dublin, for £330, 400 acres in the barony of Cremorne, Co. Monaghan. The land had been allotted to him 'in Colonel John Foulkes's Regiment for his service in Ireland', with arrears he had bought from other officers and soldiers (recited in Leach's deed to Sir John Cole, 19 May 1662; FamilySearch 3Q9M-CSL4-2QJH-W, image read 22 Dec 2026). Eleven months later Leach and Thomas Kennington were sued together with Arthur Weldon, Thomas's landlord. So Captain Thomas and the Belturbet merchant of October 1657 were very probably one man. Whether he was also the minister is still not proved.")
+    fr, wm = "IGAMBLEFRANCIS", "IGAMBLEWILLIAM1874"
+    for pid, g, s, x in ((fr, "Francis", "Gamble", "M"), (wm, "William", "Gamble", "M"), ("ITHOMPSONJANE1875", "Jane", "Thompson", "F")):
+        P[pid] = {"id": pid, "given": g, "surname": s, "sex": x, "famc": [], "fams": [], "events": [], "media": [], "aka": [], "cites": []}
+    P[fr]["events"] += [{"type": "RESI", "label": "Residence", "date": "31 May 1855", "sort": [1855, 5, 31], "place": CUL, "note": "Joint grantee of Cullinagh from Lord Doneraile, with Stephen and Richard Gamble and Robert Gunston. " + D77},
+        {"type": "WILL", "label": "Will", "date": "24 May 1873", "sort": [1873, 5, 24], "note": "Left his property to his son William. " + D77},
+        {"type": "DEAT", "label": "Death", "date": "3 May 1874", "sort": [1874, 5, 3], "note": D77}]
+    P[wm]["events"].append({"type": "RESI", "label": "Residence", "date": "25 Jan 1875", "sort": [1875, 1, 25], "place": CUL, "note": D75})
+    F["FGAMBLEFRANCIS"] = {"id": "FGAMBLEFRANCIS", "husb": fr, "wife": None, "chil": ["IGAMBLEELIZA1845", wm], "events": []}
+    F["FGAMBLEWILLIAM1875"] = {"id": "FGAMBLEWILLIAM1875", "husb": wm, "wife": "ITHOMPSONJANE1875", "chil": [], "events": [{"type": "MARR", "label": "Marriage", "date": "bef 25 Jan 1875", "sort": [1875, 1, 24], "note": D75 + ". Her portion was £400"}]}
+    P[fr]["fams"].append("FGAMBLEFRANCIS")
+    for c in ("IGAMBLEELIZA1845", wm): P[c]["famc"].append("FGAMBLEFRANCIS")
+    P[wm]["fams"].append("FGAMBLEWILLIAM1875"); P["ITHOMPSONJANE1875"]["fams"].append("FGAMBLEWILLIAM1875")
+    note("IGAMBLEELIZA1845", "Her father Francis Gamble is now identified, 22 Dec 2026. He was one of the three Gambles to whom Lord Doneraile granted Cullinagh in 1855, with Stephen and Richard. He made his will on 24 May 1873 and died on 3 May 1874. When his heir William settled the farm in January 1875, the other parties included Richard Kennington of Bessborough, farmer and blacksmith, with his wife Elizabeth; Richard Power of the Black Bog, farmer, with his wife Anne; and Joseph Thompson, baker, of John Street, Waterford, with his wife Sarah. Anne Power and Sarah Thompson were probably Eliza's sisters, with claims on the farm under their father's will. The deed does not say so.")
+    note("I262558570926", "Two Sarahs may be mixed here (22 Dec 2026). A deed of January 1875 has a Joseph Thompson, baker, of John Street, Waterford, with his wife Sarah, who seems to be a daughter of Francis Gamble. This Sarah, Richard's daughter, was reported in 1863 as marrying John Thompson of Cullenagh, on 23 July, and her children's baptisms say John too. The marriage of 25 July 1863 to Joseph may therefore be the other Sarah's. The marriage register should settle it; nothing has been changed yet.")
+    LOG.append("Deeds: Ralph Kennington lately tenant of 612 acres at Milltown, Knocktopher (1748); Captain Thomas Kennington sold his Monaghan land to Edmond Leach (1657); Francis Gamble of Cullinagh (d. 3 May 1874), Eliza Kennington's father, and his son William added.")
 
 
 def lizzie_birth_21dec2026(d):

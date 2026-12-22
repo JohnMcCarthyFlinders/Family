@@ -5496,5 +5496,64 @@
   "h": 1338,
   "url": "https://irishnewsarchive.com/?a=d&d=SKE19150123.1.1",
   "via": "Skibbereen Eagle, 23 January 1915, page 1 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-deed-ralph-milltown-1748",
+  "file": "media/evidence/deed-ralph-milltown-1748.jpg",
+  "thumb": "media/evidence/thumb/deed-ralph-milltown-1748.jpg",
+  "title": "Milltown, 'lately held by Ralph Kennington': lease of 28 June 1748",
+  "cat": "record",
+  "date": "28 Jun 1748",
+  "place": "Milltown, Knocktopher, Kilkenny, Ireland",
+  "desc": "George Nixon leases 612 plantation acres at Milltown and Mocully to John Tovey. Nixon and Ralph Kennington had been sued together in 1733.",
+  "year": 1748,
+  "people": [
+   "I262558352597"
+  ],
+  "prim": [],
+  "w": 1275,
+  "h": 667,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSNH-WG2Z",
+  "via": "Registry of Deeds, via FamilySearch (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-deed-captain-thomas-1657",
+  "file": "media/evidence/deed-captain-thomas-1657.jpg",
+  "thumb": "media/evidence/thumb/deed-captain-thomas-1657.jpg",
+  "title": "Captain Thomas Kennington sells 400 acres to Edmond Leach, 13 June 1657",
+  "cat": "record",
+  "date": "13 Jun 1657",
+  "place": "Cremorne, Monaghan, Ireland",
+  "desc": "Land given for his service in Colonel John Foulkes's regiment, sold for £330. Recited in a deed of 1662.",
+  "year": 1657,
+  "people": [
+   "I262558356274"
+  ],
+  "prim": [],
+  "w": 952,
+  "h": 220,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSL4-2QJH-W",
+  "via": "Irish land records 1661-1690, via FamilySearch (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-deed-gamble-kennington-1875",
+  "file": "media/evidence/deed-gamble-kennington-1875.jpg",
+  "thumb": "media/evidence/thumb/deed-gamble-kennington-1875.jpg",
+  "title": "Gamble settlement naming Richard and Elizabeth Kennington, 25 January 1875",
+  "cat": "record",
+  "date": "25 Jan 1875",
+  "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+  "desc": "William Gamble settles Cullinagh on his marriage. Richard Kennington of Bessborough, farmer and blacksmith, is a party with his wife, and a trustee.",
+  "year": 1875,
+  "people": [
+   "IGAMBLEELIZA1845",
+   "IKENRICHARD1843",
+   "IGAMBLEWILLIAM1874"
+  ],
+  "prim": [],
+  "w": 1260,
+  "h": 783,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-4SXL-4",
+  "via": "Registry of Deeds, via FamilySearch (read 22 Dec 2026)"
  }
 ]

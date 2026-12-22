@@ -11780,6 +11780,18 @@
        "s": "S908185658"
       }
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "bef Jun 1748",
+     "sort": [
+      1748,
+      6,
+      28
+     ],
+     "place": "Milltown, Knocktopher barony, Kilkenny, Ireland",
+     "note": "Probably this Ralph. Lease from George Nixon to John Tovey, 28 June 1748, of Milltown and Mocully, 612 plantation acres, 'as the same was lately held by Ralph Kennington' (Registry of Deeds, registered February 1748/9; FamilySearch 3Q9M-CSNH-WG2Z, image read)"
     }
    ],
    "media": [],
@@ -22703,7 +22715,9 @@
    "given": "Eliza",
    "surname": "Gamble",
    "sex": "F",
-   "famc": [],
+   "famc": [
+    "FGAMBLEFRANCIS"
+   ],
    "fams": [
     "FKENRICHARD1867"
    ],
@@ -24312,6 +24326,98 @@
    "famc": [],
    "fams": [
     "FONEILLEDWARDPH"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IGAMBLEFRANCIS": {
+   "id": "IGAMBLEFRANCIS",
+   "given": "Francis",
+   "surname": "Gamble",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FGAMBLEFRANCIS"
+   ],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 May 1855",
+     "sort": [
+      1855,
+      5,
+      31
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "Joint grantee of Cullinagh from Lord Doneraile, with Stephen and Richard Gamble and Robert Gunston. Recital in a deed of 4 November 1876, registered 1877 (Registry of Deeds, FamilySearch 3Q9M-CSK3-3SDQ-K, transcript)"
+    },
+    {
+     "type": "WILL",
+     "label": "Will",
+     "date": "24 May 1873",
+     "sort": [
+      1873,
+      5,
+      24
+     ],
+     "note": "Left his property to his son William. Recital in a deed of 4 November 1876, registered 1877 (Registry of Deeds, FamilySearch 3Q9M-CSK3-3SDQ-K, transcript)"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "3 May 1874",
+     "sort": [
+      1874,
+      5,
+      3
+     ],
+     "note": "Recital in a deed of 4 November 1876, registered 1877 (Registry of Deeds, FamilySearch 3Q9M-CSK3-3SDQ-K, transcript)"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IGAMBLEWILLIAM1874": {
+   "id": "IGAMBLEWILLIAM1874",
+   "given": "William",
+   "surname": "Gamble",
+   "sex": "M",
+   "famc": [
+    "FGAMBLEFRANCIS"
+   ],
+   "fams": [
+    "FGAMBLEWILLIAM1875"
+   ],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "25 Jan 1875",
+     "sort": [
+      1875,
+      1,
+      25
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "Post-nuptial settlement, 25 January 1875 (Registry of Deeds, registered 8 February 1875, no. 92; FamilySearch 3Q9M-CSK3-4SXL-4, image read)"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "ITHOMPSONJANE1875": {
+   "id": "ITHOMPSONJANE1875",
+   "given": "Jane",
+   "surname": "Thompson",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FGAMBLEWILLIAM1875"
    ],
    "events": [],
    "media": [],
@@ -27060,6 +27166,35 @@
      "note": "Massachusetts marriage register; parents Thomas O'Neill and Norah Condon (Ancestry 2511/4531704, index)"
     }
    ]
+  },
+  "FGAMBLEFRANCIS": {
+   "id": "FGAMBLEFRANCIS",
+   "husb": "IGAMBLEFRANCIS",
+   "wife": null,
+   "chil": [
+    "IGAMBLEELIZA1845",
+    "IGAMBLEWILLIAM1874"
+   ],
+   "events": []
+  },
+  "FGAMBLEWILLIAM1875": {
+   "id": "FGAMBLEWILLIAM1875",
+   "husb": "IGAMBLEWILLIAM1874",
+   "wife": "ITHOMPSONJANE1875",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "bef 25 Jan 1875",
+     "sort": [
+      1875,
+      1,
+      24
+     ],
+     "note": "Post-nuptial settlement, 25 January 1875 (Registry of Deeds, registered 8 February 1875, no. 92; FamilySearch 3Q9M-CSK3-4SXL-4, image read). Her portion was £400"
+    }
+   ]
   }
  },
  "sources": {
@@ -27383,7 +27518,8 @@
   "I262558356274": [
    "Removed a 1671 London baptism, which belongs to a different Thomas Kennington.",
    "Removed a burial at Redbourne, Lincolnshire, taken from a Find a Grave entry for a different Thomas Kennington. This Thomas died in Kerry.",
-   "Replaced a death date of 28 April 1670 (from the same Find a Grave entry) with 1673. Canon Leslie's clergy lists for Ardfert and Aghadoe record that he died in 1673 as vicar of Knockane and Kilgarvan and rector of Kenmare."
+   "Replaced a death date of 28 April 1670 (from the same Find a Grave entry) with 1673. Canon Leslie's clergy lists for Ardfert and Aghadoe record that he died in 1673 as vicar of Knockane and Kilgarvan and rector of Kenmare.",
+   "Captain Thomas Kennington, 13 June 1657: he sold to Edmond Leach of Dublin, for £330, 400 acres in the barony of Cremorne, Co. Monaghan. The land had been allotted to him 'in Colonel John Foulkes's Regiment for his service in Ireland', with arrears he had bought from other officers and soldiers (recited in Leach's deed to Sir John Cole, 19 May 1662; FamilySearch 3Q9M-CSL4-2QJH-W, image read 22 Dec 2026). Eleven months later Leach and Thomas Kennington were sued together with Arthur Weldon, Thomas's landlord. So Captain Thomas and the Belturbet merchant of October 1657 were very probably one man. Whether he was also the minister is still not proved."
   ],
   "I262558357702": [
    "Removed a burial in Derbyshire. William was vicar of Bonby, Lincolnshire, until his death, and his will was proved at Lincoln."
@@ -27393,7 +27529,8 @@
   ],
   "I262558352597": [
    "Marriage place (Waterford Cathedral) added from Tony Kennington's research.",
-   "Probably this Ralph: a Ralph Kennington is the first defendant in a bill in the Court of Exchequer entered on 14 August 1733 by Pierce Hughes. The others were George Nixon, Walter Power and his wife, Redmond Fitzgerald and his wife, and Mary, widow of Edmond Prendergast. The bill book does not say what the case was about."
+   "Probably this Ralph: a Ralph Kennington is the first defendant in a bill in the Court of Exchequer entered on 14 August 1733 by Pierce Hughes. The others were George Nixon, Walter Power and his wife, Redmond Fitzgerald and his wife, and Mary, widow of Edmond Prendergast. The bill book does not say what the case was about.",
+   "Probably this Ralph, 22 Dec 2026: on 28 June 1748 George Nixon of Newtown, Co. Wexford, leased the towns and lands of Milltown and Mocully, in the barony of Knocktopher, to John Tovey of Lismatigue, 'in as full and ample manner as the same was lately held by Ralph Kennington'. It came to 612 plantation acres, nearly 1,000 statute acres, at £90 a year. George Nixon was also sued with Ralph Kennington in the Exchequer in 1733, so the Exchequer defendant and the Milltown tenant were surely the same man. No other Ralph Kennington is known in Kilkenny then, but no record ties this one to Rathkieran by name."
   ],
   "I262553185312": [
    "Removed a death date of 6 Oct 1895. It comes from a 1909 will-calendar entry for a different Moses Kennington, a farmer of Ballyglassoon who died on 6 Oct 1894 aged 82 and whose estate was administered by Ralph Kennington, probably his son, a bachelor farmer (about 1839-1917). This Moses is the shoemaker whose son Ralph married at Fiddown in 1860; his own death date is not yet known."
@@ -27810,7 +27947,8 @@
    "The bible gives her birth as 16 September 1836, a day later than the date in the tree; the tree's source for 15 September is not recorded. She married Joseph Thompson in the Waterford district on 25 July 1863 (civil index), which fits her death at Kealfoun in 1925 as Sarah Thompson, aged 88.",
    "A widow farming at Kealfoun, Fews, Co. Waterford, in both the 1901 and 1911 censuses, which fits her death there in 1925 aged 88. Her husband Joseph Thompson, whom she married in 1863, was dead by 1901.",
    "Dead by the 1926 census: Kealfoun was then held by Richard Thompson, 61, single, with his brother Francis, 54, who are very probably her sons. She died in 1925.",
-   "Ancestry's Ireland Select Marriages gives her marriage as 23 July 1863 at Kilmeadan (the tree has 25 July). Baptisms of her children (e.g. Francis) name her husband as John Thomson, while the tree has Joseph Thompson; the marriage register would settle both."
+   "Ancestry's Ireland Select Marriages gives her marriage as 23 July 1863 at Kilmeadan (the tree has 25 July). Baptisms of her children (e.g. Francis) name her husband as John Thomson, while the tree has Joseph Thompson; the marriage register would settle both.",
+   "Two Sarahs may be mixed here (22 Dec 2026). A deed of January 1875 has a Joseph Thompson, baker, of John Street, Waterford, with his wife Sarah, who seems to be a daughter of Francis Gamble. This Sarah, Richard's daughter, was reported in 1863 as marrying John Thompson of Cullenagh, on 23 July, and her children's baptisms say John too. The marriage of 25 July 1863 to Joseph may therefore be the other Sarah's. The marriage register should settle it; nothing has been changed yet."
   ],
   "IGAMBLESUSAN1847": [
    "The 1936 transcription has 'Grandmother Johnston' pencilled against her name, and the copy was described as coming 'from the Johnstons on Harstone'. She married Edward Johnston in the Waterford district on 7 January 1874 (civil index), so the bible came down through her family."
@@ -27999,7 +28137,8 @@
    "Searched 21 Dec 2026: no death 1868–1945 under Kennington, Kenington or Kinnington in Carrick-on-Suir, Waterford, Thomastown, Kilkenny, Callan, Clonmel or Dungarvan, and not found in the 1901 or 1911 census. Richard was 'married' in 1901 but she was not in his house. Her father Francis is not yet placed among the Cullenagh Gambles; a son of George Gamble (d. 1813), and so a brother of Richard Gamble (1812–1907), would fit, but this is unproven.",
    "No death found for her 1868–1925 under Kennington or Kenington. She was the informant at her son Ralph's birth in 1870. Her father Francis Gamble of Cullenagh is probably connected to the Gambles of Cullenagh already in the tree (Richard Gamble, 1812–1907), but this has not been checked.",
    "Gave evidence as 'Mrs. Eliza Kennington', wife of the complainant, when Richard charged James Kennington with assault at Piltown Petty Sessions (Munster Express, 24 May 1890, page 1; found by John).",
-   "Lead: a family tree at bellsite.id.au has her dying at Indianapolis, USA, in 1922, aged 82, with her children John (1868-1950), Robert Henry (1872-1957) and Susan (1881-1972) also dying there. That would explain why no Irish death can be found and why Richard was alone at Ballyglassoon in 1901. The same tree names her parents as Francis Gamble and Mary Acheson. American records are needed."
+   "Lead: a family tree at bellsite.id.au has her dying at Indianapolis, USA, in 1922, aged 82, with her children John (1868-1950), Robert Henry (1872-1957) and Susan (1881-1972) also dying there. That would explain why no Irish death can be found and why Richard was alone at Ballyglassoon in 1901. The same tree names her parents as Francis Gamble and Mary Acheson. American records are needed.",
+   "Her father Francis Gamble is now identified, 22 Dec 2026. He was one of the three Gambles to whom Lord Doneraile granted Cullinagh in 1855, with Stephen and Richard. He made his will on 24 May 1873 and died on 3 May 1874. When his heir William settled the farm in January 1875, the other parties included Richard Kennington of Bessborough, farmer and blacksmith, with his wife Elizabeth; Richard Power of the Black Bog, farmer, with his wife Anne; and Joseph Thompson, baker, of John Street, Waterford, with his wife Sarah. Anne Power and Sarah Thompson were probably Eliza's sisters, with claims on the farm under their father's will. The deed does not say so."
   ],
   "IKENMOSES1812": [
    "Proven 21 Dec 2026 to be the father of Ralph Kennington, the bachelor farmer of Ballyglassoon: Ralph registered his death as \"son, present at death\". Probably \"Moses Kennington (Ralph)\" of Griffith's Valuation, so a son of Ralph Kennington (b. about 1789); that link is probable, not proven. Not the Piltown shoemaker Moses."
@@ -28291,7 +28430,8 @@
   "A lead for Edmund O'Neill's parents: the O'Neill farmers of Aghavine and Ballydaniel, Ballymacoda, the mother's family of Peter O'Neill Crowley. Not yet proved, so no parents added.",
   "Thomas Gamble the coroner (d. November 1849) and Stephen Gamble, of the junior Cullinagh branch, found in the newspapers; they support the Cullinagh bible's pedigree. Elizabeth Prudence Daniel d. 8 July 1949.",
   "The Aherns of Strand Street, Youghal: Michael's seaside lodging house (1886-93) and a probable brother, Daniel, boat builder and keeper of the hot baths.",
-  "Two O'Neill brothers proved in Massachusetts: John of South Boston, the Fenian (died 6 October 1877), and Thomas of Somerville (1842-1909), sons of Edmund O'Neill and Mary McCarthy. Thomas's wife, five children and a daughter-in-law added."
+  "Two O'Neill brothers proved in Massachusetts: John of South Boston, the Fenian (died 6 October 1877), and Thomas of Somerville (1842-1909), sons of Edmund O'Neill and Mary McCarthy. Thomas's wife, five children and a daughter-in-law added.",
+  "Deeds: Ralph Kennington lately tenant of 612 acres at Milltown, Knocktopher (1748); Captain Thomas Kennington sold his Monaghan land to Edmond Leach (1657); Francis Gamble of Cullinagh (d. 3 May 1874), Eliza Kennington's father, and his son William added."
  ],
  "merged": {
   "I262552335896": "I262552335905",

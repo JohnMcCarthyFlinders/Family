@@ -41,6 +41,8 @@ OVERRIDES = {
     "IONEILLMARGARET1876>ICONDONHONORA": ("proven", "Listed as daughter in the 1880 census, 126 Broadway."),
     "IONEILLJAMES1879>IONEILLTHOMAS1842": ("proven", "Listed as son in the 1880 census, 126 Broadway."),
     "IONEILLJAMES1879>ICONDONHONORA": ("proven", "Listed as son in the 1880 census, 126 Broadway."),
+    "IGAMBLEELIZA1845>IGAMBLEFRANCIS": ("proven", "Her marriage register (1867) names Francis Gamble of Cullenagh, farmer."),
+    "IGAMBLEWILLIAM1874>IGAMBLEFRANCIS": ("proven", "A deed of 1876 recites Francis's will leaving Cullinagh to his son William."),
     "IONEILLTHOMAS1842>IONEILLEDMUND": ("proven", "His death return (1909) names Edmund O'Neill and Mary McCarthy, and his Killeagh baptism (1842) agrees."),
     "IONEILLTHOMAS1842>IMCCARTHYMARY_ON": ("proven", "His death return (1909) names Edmund O'Neill and Mary McCarthy, and his Killeagh baptism (1842) agrees."),
     "IONEILLJOHN_BOSTON>IONEILLEDMUND": ("proven", "His Boston death (1877) and marriage (1869) records name his parents as Edmund and Mary; the date and street match the newspaper's John O'Neill of Killeagh."),
