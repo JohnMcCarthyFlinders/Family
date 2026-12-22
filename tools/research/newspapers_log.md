@@ -64,3 +64,12 @@ Method: proximity searches such as `"kickham enniscorthy"~8` work far better tha
 - Thomas O'Neill (bapt. Killeagh 13 Dec 1842): marriage 2511/6435925 (Honora Condon, 1872) and death 2101/2554154 (Somerville, 5 Nov 1909, parents in full). Proven.
 - No other child of Edmund and Mary found in the Massachusetts death or marriage indexes. John and Ellen's four children not found: baptism index searched under O'Connor and Connors.
 - Ancestry's 'potential parents' for Edmund O'Neill (Philip O'Neill and Catherine Henebry, from one public tree): not accepted. The record behind it is a baptism of Mary, daughter of Philip Neil and Cath Inibery, 27 Oct 1818, in the Aghada parish register by Cork Harbour. Nothing ties that Philip to Edmund of Ballycarnane. But Philip Neile stood godfather to Edmund's son Philip in 1839, so a father called Philip is still worth looking for.
+
+## Deep dive, run 7 (22 Dec 2026)
+- Found: Ballycarnane sale, Skibbereen Eagle, 23 Jan 1915, p1 (image read: £1,420; the OCR says £1,120). It replaces the 1916 Cork Examiner lead, which has no such item.
+- Philip O'Neill v Sir Arthur Capel Brooke (IEX 16 Feb 1909, p8): a fair-rent case for 18 acres at Mountbell. No result printed.
+- Philip O'Neill of Ballydaniel: more items (1868 list; 1887 suits with William Hyde; evicted 1893; widow or wife still 'the evicted tenant' in 1900). A Philip O'Neill died in Youghal district, Apr-Jun 1890, aged 89 (vol 4 p 596): born about 1801, so of an age to be Edmund's brother, not his father. None names a link to Edmund.
+- Ballymacoda baptisms: John, son of Philip O'Neill and Anne Flanahan, 7 Apr 1836.
+- Edmund O'Neill and Mary McCarthy: no marriage in the Ancestry parish index, any spelling, 1833-1842.
+- Daniel Ahern of the Baths: the Daniel who married Mary Leahy at Killeagh, 13 Jan 1856 (image read; related, married by dispensation) is NOT claimed. A Daniel and Mary Leahy had children in Cork city 1859-1869. The Youghal couple Daniel and Mary Murphy still fits best. No baptism of a Daniel to Michael Ahern and Mary Flyn is indexed.
+- James O'Neill and a Gleeson: no civil marriage or baptism found in the index.

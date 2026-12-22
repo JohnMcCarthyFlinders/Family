@@ -344,3 +344,8 @@ Not yet put on Ancestry: the notes, and the three register images (they are alre
 - [x] Deaths: James O'Neill 24 Oct 1922; Elizabeth P Daniel 262823365652, 8 Jul 1949. Marriage of 1896: St John's Cathedral, Limerick.
 - [x] Four Ahern cuttings of the sixth newspaper run, for Michael Ahern 262553312930.
 - [ ] Not on Ancestry: James O'Neill's wife (probably a Gleeson), burials and occupations of the new people, the notes and stories.
+
+## Deep dive, 22 Dec 2026 (evening)
+- Added under Edmund O'Neill (262820606033): John (Boston) 262823599845, wife Ellen O'Connor 262823600884; Thomas (Somerville) 262823599857, wife Honora Condon 262823600746, children Margaret 262823600862, Edward Philip 262823600758 (wife Mary O'Connor), James 262823600806, Thomas 262823600842, Catherine 262823600871.
+- Uploaded: death and marriage registers for John and Thomas, the Cork Examiner cutting (John), six court bills (Josias 262558356155, four; Thomas 262558356274, two), the Ballycarnane sale (Eamonn 262823598649).
+- Not on Ancestry: marriage dates and places, occupations, burials and notes for these people.

@@ -5475,5 +5475,26 @@
   "h": 520,
   "url": "https://www.ancestry.com.au/search/collections/62070/records/111899",
   "via": "Chancery Bill Books, National Archives of Ireland, via Ancestry (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-oneill-ballycarnane-1915",
+  "file": "media/evidence/news-oneill-ballycarnane-1915.jpg",
+  "thumb": "media/evidence/thumb/news-oneill-ballycarnane-1915.jpg",
+  "title": "'High price of land near Killeagh': the sale of Ballycarnane, Skibbereen Eagle, 23 January 1915",
+  "cat": "record",
+  "date": "19 Jan 1915",
+  "place": "Killeagh, Cork, Ireland",
+  "desc": "Two farms, 102 acres, bought at auction for £1,420 by E. O'Neill, B.A., Kinsale, in trust for Michael O'Neill of Castlemartyr. They were first cousins, grandsons of Edmund.",
+  "year": 1915,
+  "people": [
+   "IONEILLEAMONN",
+   "IONEILLMICHAEL1878",
+   "IONEILLEDMUND"
+  ],
+  "prim": [],
+  "w": 885,
+  "h": 1338,
+  "url": "https://irishnewsarchive.com/?a=d&d=SKE19150123.1.1",
+  "via": "Skibbereen Eagle, 23 January 1915, page 1 (read 22 Dec 2026)"
  }
 ]
