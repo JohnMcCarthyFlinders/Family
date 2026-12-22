@@ -339,7 +339,7 @@ Not yet put on Ancestry: the notes, and the three register images (they are alre
 - [ ] Fourth newspaper run, 22 Dec 2026 (function oneill_fenians_22dec2026): upload the 25 cuttings (list in research_newspapers.py; six done, on James 262820890619 and Philip O'Neill 262820889900; also to add: the 6 cuttings of the fifth and sixth runs, and Elizabeth Prudence Daniel d. 8 Jul 1949; the rest paused so the newspaper subscription time goes on reading); James O'Neill d. 24 Oct 1922; add Norah Walsh, James's and Philip's sons, Betty Kickham. Do not add John of South Boston as a brother (tentative). The 1896 marriage now says St John's Cathedral, Limerick (done, John's yes).
 
 ### Done 22 Dec 2026 (night)
-- [x] Every cutting in research_newspapers.py is on Ancestry (30, on 14 people; each gallery reloaded and checked), except John O'Neill of South Boston, who is not on Ancestry because the link is tentative.
+- [x] Every cutting in research_newspapers.py is on Ancestry (30, on 16 people; each gallery reloaded and checked), except John O'Neill of South Boston, who is not on Ancestry because the link is tentative.
 - [x] New people: James O'Neill's sons Eamonn 262823598649, Philip (Phil) 262823598663, Hugh 262823598667; Philip O'Neill's sons Philip 262823598688, Patrick 262823598693, E. B. (Christian Brother) 262823598704; Norah O'Neill (Mrs Walsh) 262823598744; Mary (Betty) Kickham 262823598759.
 - [x] Deaths: James O'Neill 24 Oct 1922; Elizabeth P Daniel 262823365652, 8 Jul 1949. Marriage of 1896: St John's Cathedral, Limerick.
 - [ ] Not on Ancestry: James O'Neill's wife (probably a Gleeson), burials and occupations of the new people, the notes and stories.
