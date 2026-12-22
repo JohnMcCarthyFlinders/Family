@@ -21116,26 +21116,26 @@
     {
      "type": "DEAT",
      "label": "Death",
-     "date": "abt Jan 2004",
+     "date": "27 Nov 2003",
      "sort": [
-      2004,
-      1,
-      0
+      2003,
+      11,
+      27
      ],
-     "place": "Carrick-on-Suir, Tipperary, Ireland",
-     "note": "Munster Express, 6 February 2004, page 8: died 'some weeks ago' at the Suir Mount nursing home, aged 88"
+     "note": "Death notice, Irish Independent, 29 November 2003, page 35: Jane (Jenny) Kennington, Suirmount Nursing Home, Carrickbeg, late of The Avenue, Piltown, and Nottingham. Aged 88 (Munster Express, 6 February 2004)",
+     "place": "Carrick-on-Suir, Tipperary, Ireland"
     },
     {
      "type": "BURI",
      "label": "Burial",
-     "date": "abt Jan 2004",
+     "date": "30 Nov 2003",
      "sort": [
-      2004,
-      1,
-      0
+      2003,
+      11,
+      30
      ],
-     "place": "Piltown, Kilkenny, Ireland",
-     "note": "Munster Express, 6 February 2004: buried beside St Paul's Church, Piltown"
+     "note": "Irish Independent, 29 November 2003: service at St Paul's Church, Piltown, on Sunday, then burial in the adjoining cemetery",
+     "place": "Piltown, Kilkenny, Ireland"
     }
    ]
   },
@@ -21956,6 +21956,30 @@
      ],
      "place": "Tobernabrone, Fiddown, Kilkenny, Ireland",
      "note": "Census 1901 (Tobernabrone house 3): John Power, 42, farmer, in his widowed father William's household, with his wife Margaret, 43"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "abt 15 Apr 1955",
+     "sort": [
+      1955,
+      4,
+      15
+     ],
+     "note": "Munster Express, 22 April 1955, page 8: died at his residence, Tobernabrone, aged 96, 'practically the oldest inhabitant in the southern area'. Taken to church on the Saturday, 16 April",
+     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "16 Apr 1955",
+     "sort": [
+      1955,
+      4,
+      16
+     ],
+     "note": "Munster Express, 22 April 1955, page 8: service at Piltown Church on Saturday evening, read by the Rev. Mr Waterstone, then burial at Fiddown",
+     "place": "Fiddown, Kilkenny, Ireland"
     }
    ],
    "media": [],
@@ -22789,7 +22813,9 @@
    "given": "Maria",
    "surname": "Power",
    "sex": "F",
-   "famc": [],
+   "famc": [
+    "FPOWERJOHN"
+   ],
    "fams": [
     "FKENRALPH1915"
    ],
@@ -22906,7 +22932,9 @@
    "famc": [
     "FKENRALPH1915"
    ],
-   "fams": [],
+   "fams": [
+    "FODEA1945"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -22918,6 +22946,30 @@
       9
      ],
      "note": "Civil birth index, Carrick-on-Suir district, mother's surname Power (cibi-1657609); in the 1926 census at Ballyglassoon"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "20 Jan 2002",
+     "sort": [
+      2002,
+      1,
+      20
+     ],
+     "note": "Death notice, Waterford Today, 23 January 2002, page 37: Mrs Olive O'Dea, née Kennington, of Cullinagh, died on Sunday 20 January. The place of death is not stated; Cullinagh was her home",
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "23 Jan 2002",
+     "sort": [
+      2002,
+      1,
+      23
+     ],
+     "note": "Waterford Today, 23 January 2002: funeral service at Kilmeaden Church and burial in the adjoining cemetery",
+     "place": "Kilmeaden, Waterford, Ireland"
     }
    ],
    "media": [],
@@ -23517,6 +23569,58 @@
    "events": [],
    "media": [],
    "aka": [],
+   "cites": []
+  },
+  "IODEAEDWARD": {
+   "id": "IODEAEDWARD",
+   "given": "Edward",
+   "surname": "O'Dea",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FODEA1945"
+   ],
+   "events": [],
+   "media": [],
+   "cites": []
+  },
+  "IPOWERMICHAEL_TB": {
+   "id": "IPOWERMICHAEL_TB",
+   "given": "Michael",
+   "surname": "Power",
+   "sex": "M",
+   "famc": [
+    "FPOWERJOHN"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "cites": []
+  },
+  "IPOWERWILLIAM_TB": {
+   "id": "IPOWERWILLIAM_TB",
+   "given": "William",
+   "surname": "Power",
+   "sex": "M",
+   "famc": [
+    "FPOWERJOHN"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "cites": []
+  },
+  "IPOWERKATHLEEN_TB": {
+   "id": "IPOWERKATHLEEN_TB",
+   "given": "Kathleen",
+   "surname": "Power",
+   "sex": "F",
+   "famc": [
+    "FPOWERJOHN"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
    "cites": []
   }
  },
@@ -25814,7 +25918,11 @@
    "wife": "IPOWERMARGARET1858",
    "chil": [
     "I262567801132",
-    "IPOWERANNIE1889"
+    "IPOWERANNIE1889",
+    "IPOWERMARIA1894",
+    "IPOWERMICHAEL_TB",
+    "IPOWERWILLIAM_TB",
+    "IPOWERKATHLEEN_TB"
    ],
    "events": []
   },
@@ -26150,6 +26258,26 @@
      "date": "24 Dec 1848",
      "place": "Fiddown, Kilkenny, Ireland",
      "note": "Fiddown Church (Jim Kennington's register notes): Joseph Doherty, widower, wood ranger, Ballyglassoon, son of James Doherty, farmer; Mary Kennington, Ballynametagh, daughter of John Kennington, blacksmith; witnesses Henry Kennington and John Corjacques"
+    }
+   ]
+  },
+  "FODEA1945": {
+   "id": "FODEA1945",
+   "husb": "IODEAEDWARD",
+   "wife": "IKENMARGARETA1918",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "Oct-Dec 1945",
+     "sort": [
+      1945,
+      10,
+      0
+     ],
+     "place": "Derby, Derbyshire, England",
+     "note": "England and Wales civil marriage index, last quarter of 1945, Derby, vol. 7b, page 1886: Margaret O. Kennington and Edward O'Dea"
     }
    ]
   }
@@ -26521,7 +26649,8 @@
    "A widow farming at Corloughan in 1926, aged 40, with two of her children at home. A granddaughter of the Powers, May Kennington, 14, 'father is dead', was living at Tobernabrone the same night; she is very probably another of Hannah's children, staying with her own Power relatives.",
    "Her marriage entry is cima-1902997, Carrick-on-Suir, 27 October 1904, on the same register page as Lizzie Kennington's marriage to Richard Daniel three weeks earlier (image marriage_returns/marriages_1904/10218/5719615.pdf, not yet read). That image names her father and would settle whether he was the William Power (76) or the John Power (42) of the 1901 Tobernabrone household.",
    "ANSWERED 21 Dec 2026. Her marriage register of 27 October 1904 gives her age as 20 and names her father as JOHN Power, farmer, of Tobernabrone, not the William Power who headed the house. So she was the daughter of John Power (42 in 1901) and Margaret, and William Power (76) was her grandfather. The 1901 enumerator wrote 'daughter' against her in a three-generation household, which is what made it ambiguous. Her age of 20 in October 1904 fits her birth on 13 July 1884 exactly. A John Power signed as a witness.",
-   "Death date corrected from 8 to 6 July 1939; the 8th was her funeral."
+   "Death date corrected from 8 to 6 July 1939; the 8th was her funeral.",
+   "Her sister Maria married Ralph Kennington, the Ballyglassoon blacksmith, in 1915 (their father's obituary, Munster Express, 22 April 1955)."
   ],
   "I262553185318": [
    "Death corrected from 30 Oct 1883 at Cullinagh to September 1883 at The Avenue: 'Katy' Kennington, 16, was buried at Graigavine on 2 Sep 1883."
@@ -26962,7 +27091,8 @@
   "IKENJAMIE1915": [
    "Added 20 Dec 2026 from the 1926 census of Ballyglassoon, Fiddown, where she is a daughter in James and Margaret Kennington's house. Her birth register entry has not been looked for, and 'Jamie' may be a nickname or a mistranscription.",
    "Her name was Jenny: 'Jamie' in the 1926 transcription is a misreading. Jenny Kennington was a mourner for her sister Violet in 1939, and Percy's obituary (Kilkenny People, 12 November 1993) lists his sisters as 'Jenny, England' and 'Margaret Newman, Waterford'.",
-   "Jenny was Jane Kennington, whose obituary is in the Munster Express of 6 February 2004: she worked in Nottingham until she retired, toured Europe and the Holy Land, came back to live in Waterford about 2002, and was 'the last existing member of the Kennington family, The Avenue'. Her age, 88, matches the daughter aged 11 in the 1926 census, and Percy's obituary of 1993 has his sister Jenny in England."
+   "Jenny was Jane Kennington, whose obituary is in the Munster Express of 6 February 2004: she worked in Nottingham until she retired, toured Europe and the Holy Land, came back to live in Waterford about 2002, and was 'the last existing member of the Kennington family, The Avenue'. Her age, 88, matches the daughter aged 11 in the 1926 census, and Percy's obituary of 1993 has his sister Jenny in England.",
+   "Her death was first entered as about January 2004, from an obituary printed ten weeks late. The death notice gives 27 November 2003."
   ],
   "IKENELLEN1919": [
    "Added 20 Dec 2026 from the 1926 census of Ballyglassoon, Fiddown, where she is a daughter in James and Margaret Kennington's house. Her birth register entry has not been looked for, and 'Jamie' may be a nickname or a mistranscription.",
@@ -27023,7 +27153,8 @@
    "PROVEN 21 Dec 2026: her marriage register of 25 March 1908 names her father as James Quigley, farmer, of Ballyquin, Portlaw, Co. Waterford, which matches her census birthplace and the William Quigley who lived with the family at Raheenarran. John Quigley, who married Elizabeth Jane Ruck at Owning two months earlier and whose father was the same James Quigley of Ballyquin, was very probably her brother."
   ],
   "IPOWERJOHN1859": [
-   "Added 21 Dec 2026 from his daughter Hannah's 1904 marriage register, which names her father as John Power, farmer, of Tobernabrone, and from the 1901 census, where he is 42 and living in his widowed father William's house at Tobernabrone with his wife Margaret. His own parentage beyond William has not been looked for."
+   "Added 21 Dec 2026 from his daughter Hannah's 1904 marriage register, which names her father as John Power, farmer, of Tobernabrone, and from the 1901 census, where he is 42 and living in his widowed father William's house at Tobernabrone with his wife Margaret. His own parentage beyond William has not been looked for.",
+   "Obituary, Munster Express, 22 April 1955: father of Michael, Tobernabrone; William, USA; Mrs Kennington, The Avenue; and Mrs J. Murray, Ranelagh, Dublin. His daughter Hannah had died in 1939 and is not mentioned. Annie Power sent a wreath, so she was probably still living and unmarried."
   ],
   "IPOWERWILLIAM1825": [
    "Added 21 Dec 2026. Head of the Tobernabrone household in 1901, aged 76 and a widower, with his son John, John's wife and children, and his own brother Richard, 60. He was Hannah Power's grandfather, not her father, as her 1904 marriage register shows."
@@ -27167,11 +27298,14 @@
    "At 13 she won first prize for sewing in the Piltown school classes (Kilkenny People, 24 September 1932). She left for England on Friday night, 13 December 1935, aged 17, to take up an appointment; the Munster Express of 20 December 1935 called her a fearless horsewoman with the Kilkenny and Kilmoganny hunts.",
    "PROBABLE marriage: the same member's tree makes her the wife of Edward O'Dea, living at Piltown in 1946, and gives her death as 20 January 2002 at Kilmeadan, Co. Waterford. An Olive O'Dea witnessed her brother John's wedding at Piltown on 19 January 1948 (Jim Kennington's notes). No marriage or death record has been seen.",
    "SETTLED 22 Dec 2026: Olive was Margaret Alice, not Ethel Jane, and she married an O'Dea. Her mother's obituary (Kilkenny People, 3 January 1975) lists the daughters as Etta Dawson (Ethel Jane), Emilie Bates, Phyllis Saunders and Mrs O. O'Dea of Kilmeaden, at whose home Maria died. Edward as her husband's first name, and her own death in 2002, still rest on another member's tree.",
-   "Home on a short holiday from England in August 1936 (Munster Express, 21 August 1936, page 8)."
+   "Home on a short holiday from England in August 1936 (Munster Express, 21 August 1936, page 8).",
+   "Edward O'Dea and her death on 20 January 2002 are now confirmed by records: the marriage index for Derby, late 1945, has Margaret O. Kennington and Edward O'Dea, and Waterford Today of 23 January 2002 has her death notice.",
+   "A lead: Neil Richardson's book Dark Times, Decent Men: Stories of Irishmen in World War II (2012) tells the story of a man called Sam who moved from the Royal Navy to the Army at Worcester in 1943, and names an Olive Kennington of Piltown who inherited a farm in Waterford (review by Kevin Myers, Irish Independent, 10 November 2012). This looks like Olive, and Sam may be her husband Edward under another name. The book itself has not been read."
   ],
   "IPOWERMARIA1894": [
    "As Mrs R. Kennington, The Avenue, she organised a Christmas tree and concert for more than sixty local children at her home on Sunday 16 December 1934 (Munster Express, 28 December 1934, page 8).",
-   "Obituary, Kilkenny People, 3 January 1975, page 9: one of the Power family of Tobernabrone, active in social work in the parish. Children: Billy, Ballyglassoon; John, England; Mrs Etta Dawson, Mrs Emilie Bates and Mrs Phyllis Saunders, all in England; and Mrs O. O'Dea, Kilmeaden. Sister of Mrs Kathleen Murray, Dublin, and William Power, Buffalo, USA."
+   "Obituary, Kilkenny People, 3 January 1975, page 9: one of the Power family of Tobernabrone, active in social work in the parish. Children: Billy, Ballyglassoon; John, England; Mrs Etta Dawson, Mrs Emilie Bates and Mrs Phyllis Saunders, all in England; and Mrs O. O'Dea, Kilmeaden. Sister of Mrs Kathleen Murray, Dublin, and William Power, Buffalo, USA.",
+   "Parents found 22 Dec 2026: the obituary of John Power of Tobernabrone (Munster Express, 22 April 1955) names Mrs Kennington of The Avenue as his daughter. That makes her a sister of Hannah Power, who had married James Kennington of Corloughan in 1904. Two Kennington cousins married two Power sisters."
   ],
   "IKENRICHARD1908": [
    "Summoned for having no rear light or identification mark on his motor bicycle on 23 November 1939 (Munster Express, 22 December 1939, page 7: 'Richard Kennington, Ballygown, Piltown'). The address identifies him. It is not his first cousin Richard Percival (Percy) Kennington, who had married in 1935 and lived at Blackbog."
@@ -27196,6 +27330,18 @@
   ],
   "IKENHANNAH1901": [
    "PROBABLY the Mrs Coady (or Cody) named as a daughter in her mother's obituary of 1948 and her father's of 1959. Her sisters were Gertie, unmarried, and Rosanna, who died in 1919."
+  ],
+  "IODEAEDWARD": [
+   "Husband of Olive (Margaret Alice) Kennington; they lived at Cullinagh, Kilmeaden. His own family has not been traced. He may be the 'Sam' of Neil Richardson's Dark Times, Decent Men (2012); see Olive's notes."
+  ],
+  "IPOWERMICHAEL_TB": [
+   "Named as a child of John Power in his obituary (Munster Express, 22 April 1955). Of Tobernabrone in 1955."
+  ],
+  "IPOWERWILLIAM_TB": [
+   "Named as a child of John Power in his obituary (Munster Express, 22 April 1955). In the USA in 1955; of Buffalo in 1975 (his sister Maria's obituary, Kilkenny People, 3 January 1975)."
+  ],
+  "IPOWERKATHLEEN_TB": [
+   "Named as a child of John Power in his obituary (Munster Express, 22 April 1955). Mrs J. Murray, of Ranelagh, Dublin, in 1955, and still in Dublin in 1975 (Kilkenny People, 3 January 1975)."
   ]
  },
  "corrections": [
@@ -27312,7 +27458,8 @@
   "Margaret Alice Kennington (b. 1918) identified as Olive Kennington of The Avenue, Piltown, from newspaper cuttings found by John.",
   "Newspaper cuttings found by John added (22 Dec 2026): Richard Kennington of Ballygowan's motor bicycle summons, 1939, and the Tinakelly assault case (Munster Express, 24 May 1890) between Richard the blacksmith and James Kennington.",
   "Kennington newspaper notices, 1865-2009 (John's Piltown cuttings and the Blackbog search): deaths and burials added or corrected, Olive O'Dea confirmed, 'Jamie' corrected to Jenny, Violet identified as probably Ellen.",
-  "Aunt Ellie and Robert Daniel of Blackbog, Jenny (Jane) Kennington, Sara Breen and Al Kennington: deaths added. New Exchequer cases for Josias and Ralph Kennington. Kerry Joshuas noted as possible kin."
+  "Aunt Ellie and Robert Daniel of Blackbog, Jenny (Jane) Kennington, Sara Breen and Al Kennington: deaths added. New Exchequer cases for Josias and Ralph Kennington. Kerry Joshuas noted as possible kin.",
+  "Jenny Kennington's death corrected to 27 November 2003. Olive O'Dea's death (20 January 2002) and marriage to Edward O'Dea (Derby, 1945) confirmed. John Power of Tobernabrone d. 1955 aged 96; Maria, wife of Ralph the blacksmith, was his daughter and Hannah Power's sister; three more children added."
  ],
  "merged": {
   "I262552335896": "I262552335905",

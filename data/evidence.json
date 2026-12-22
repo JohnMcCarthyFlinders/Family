@@ -4508,5 +4508,67 @@
   "h": 6041,
   "url": "",
   "via": "Munster Express, 24 May 1890, page 1 (Irish Newspaper Archives; found by John McCarthy)"
+ },
+ {
+  "id": "ev-news-kennington-jane-2003-notice",
+  "file": "media/evidence/news-kennington-jane-2003-notice.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-jane-2003-notice.jpg",
+  "title": "Jane (Jenny) Kennington of The Avenue: death notice, Irish Independent, 29 November 2003",
+  "cat": "record",
+  "date": "27 Nov 2003",
+  "place": "Carrick-on-Suir, Tipperary, Ireland",
+  "desc": "Died at the Suirmount Nursing Home, Carrickbeg, on 27 November 2003; late of The Avenue, Piltown, and Nottingham. Buried at Piltown on the 30th.",
+  "year": 2003,
+  "people": [
+   "IKENJAMIE1915"
+  ],
+  "prim": [],
+  "w": 858,
+  "h": 680,
+  "url": "https://irishnewsarchive.com/?a=d&d=IND20031129.1.35",
+  "via": "Irish Independent, 29 November 2003, page 35 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-odea-olive-2002-notice",
+  "file": "media/evidence/news-odea-olive-2002-notice.jpg",
+  "thumb": "media/evidence/thumb/news-odea-olive-2002-notice.jpg",
+  "title": "Olive O'Dea, née Kennington: death notice, Waterford Today, 23 January 2002",
+  "cat": "record",
+  "date": "20 Jan 2002",
+  "place": "Kilmeaden, Waterford, Ireland",
+  "desc": "Mrs Olive O'Dea of Cullinagh, Kilmeaden, died on Sunday 20 January 2002 and was buried at Kilmeaden Church on the 23rd.",
+  "year": 2002,
+  "people": [
+   "IKENMARGARETA1918",
+   "IODEAEDWARD"
+  ],
+  "prim": [],
+  "w": 460,
+  "h": 715,
+  "url": "https://irishnewsarchive.com/?a=d&d=WTO20020123.1.37",
+  "via": "Waterford Today, 23 January 2002, page 37 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-power-john-1955-obituary",
+  "file": "media/evidence/news-power-john-1955-obituary.jpg",
+  "thumb": "media/evidence/thumb/news-power-john-1955-obituary.jpg",
+  "title": "John Power of Tobernabrone, aged 96: obituary, Munster Express, 22 April 1955",
+  "cat": "record",
+  "date": "22 Apr 1955",
+  "place": "Tobernabrone, Fiddown, Kilkenny, Ireland",
+  "desc": "'Practically the oldest inhabitant in the southern area.' Names his children Michael, William (USA), Mrs Kennington of The Avenue and Mrs J. Murray of Dublin, which shows that Maria and Hannah Power were sisters.",
+  "year": 1955,
+  "people": [
+   "IPOWERJOHN1859",
+   "IPOWERMARIA1894",
+   "IPOWERMICHAEL_TB",
+   "IPOWERWILLIAM_TB",
+   "IPOWERKATHLEEN_TB"
+  ],
+  "prim": [],
+  "w": 404,
+  "h": 992,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19550422.1.8",
+  "via": "Munster Express, 22 April 1955, page 8 (read 22 Dec 2026)"
  }
 ]

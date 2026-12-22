@@ -22,6 +22,14 @@ D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 
 # ---- Hand decisions. Key "child>parent", or "child>*" for both parents. ----
 OVERRIDES = {
+    "IPOWERMARIA1894>IPOWERJOHN1859": ("proven", "Named as a child of John Power of Tobernabrone in his obituary, Munster Express, 22 April 1955."),
+    "IPOWERMARIA1894>IPOWERMARGARET1858": ("probable", "John Power's wife in 1901; the obituary of 1955 does not name the mother."),
+    "IPOWERMICHAEL_TB>IPOWERJOHN1859": ("proven", "Named as a child of John Power of Tobernabrone in his obituary, Munster Express, 22 April 1955."),
+    "IPOWERMICHAEL_TB>IPOWERMARGARET1858": ("probable", "John Power's wife in 1901; the obituary of 1955 does not name the mother."),
+    "IPOWERWILLIAM_TB>IPOWERJOHN1859": ("proven", "Named as a child of John Power of Tobernabrone in his obituary, Munster Express, 22 April 1955."),
+    "IPOWERWILLIAM_TB>IPOWERMARGARET1858": ("probable", "John Power's wife in 1901; the obituary of 1955 does not name the mother."),
+    "IPOWERKATHLEEN_TB>IPOWERJOHN1859": ("proven", "Named as a child of John Power of Tobernabrone in his obituary, Munster Express, 22 April 1955."),
+    "IPOWERKATHLEEN_TB>IPOWERMARGARET1858": ("probable", "John Power's wife in 1901; the obituary of 1955 does not name the mother."),
     "IKENMARGARETA1918>*": ("probable", "The 1926 census lists her in Ralph and Maria's household, and the birth index gives her mother's surname as Power. The original birth entry hasn't been read here."),
     # ---- Worcester, Massachusetts Kenningtons, 22 Dec 2026 ----
     "IKENMOSES1814>I262557289522": ("probable", "The Fiddown marriage of 1847 and the Worcester death entry of 1866 both name his father as Henry, a shoemaker. That this is the Henry born about 1790 rests on the place and the family's names."),

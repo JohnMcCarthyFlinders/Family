@@ -316,17 +316,22 @@ Unknown mothers (Carr, Warren, Boyle) are on Ancestry as "Unknown", joined to th
 
 ## To mirror on Ancestry (site changes of 21 Dec 2026, evening)
 - [x] Thomas Gamble (262822247363): record hints accepted 22 Dec 2026 (Matilda 262823394381, Richard Minto 262823551111, Roy L 262823551137, Norman 262823551091). STILL TO FIX: Norman is linked to Thomas only; Ancestry offers a member-tree 'Matilda Emily Gamble' as potential mother, which would duplicate Matilda E Webster. Link him to the existing Matilda instead. Original task: (Find a Grave, Australian marriage index, WWI record, newspaper notice, Anglican register, death index, birth index, Victoria passenger list, newspaper marriage index), including spouse Matilda Emily Webster and sons Norman John Webster, Richard Minto, Roy L.; add burial at St Peter's, Campbelltown. Ignore the Leicestershire probate (Thomas Arthur Gamble).
-- [ ] Josias Kennington: the uploaded image is titled "kennington-josias-1697-chancery"; give it the proper title and description.
+- [x] Josias Kennington: the uploaded image is titled "kennington-josias-1697-chancery"; give it the proper title and description.
 
 ## 22 Dec 2026: removed on Ancestry with John's permission (done)
 - Henry Kennington (262557289522): the death fact "1864, Massachusetts" (wrong man; already removed on the site).
 - Margaret Kennington (262823577886): the second marriage fact "1875" to the same husband, created from the 1900 census. The register has 19 Oct 1872.
 New Ancestry ids: Margaret Lindon 262823576686, Moses 262823576848, Mary Egan 262823577072, Margaret 262823577886, James E. 262823577275, Mary T. Burke 262823577684, Moses H. 262823577548, Mary (Doherty) 262823578303.
 Not yet put on Ancestry: the notes, and the three register images (they are already there as sources).
-- [ ] Margaret Alice Kennington (262823388241): add "Olive" as an alternate name and upload the three newspaper cuttings (site: media/evidence/kennington-olive-*). O'Dea marriage is probable only.
+- [x] Margaret Alice Kennington (262823388241): add "Olive" as an alternate name and upload the three newspaper cuttings (site: media/evidence/kennington-olive-*). O'Dea marriage is probable only.
 
 ## To mirror on Ancestry (newspaper cuttings, 22 Dec 2026)
-- [ ] Richard Kennington of Ballygowan (site IKENRICHARD1908): upload media/evidence/kennington-richard-1939-motor-bicycle.jpg.
-- [ ] Tinakelly assault case: upload media/evidence/kennington-tinakelly-assault-case.jpg; link Richard 262823388087, Eliza Gamble 262823388097, Ralph 262823388115, Robert 262823388125, James 262552727415 (probable) and Moses 262553184620 (probable). Munster Express, 24 May 1890, page 1.
-- [ ] Newspaper batch, 22 Dec 2026 (function kennington_newspapers_22dec2026): put the new and corrected deaths on Ancestry (Violet/Ellen, James 24 Jul 1961, Hannah 6 Jul 1939, Moses 18 May 1975, Dodie, Maria, Billy, Anne Hannah, Gertie, Richard) and upload the cuttings. Rename Jamie to Jenny. Changing or removing existing Ancestry facts needs John's yes.
-- [ ] Second newspaper batch, 22 Dec 2026 (function ellie_jenny_josias_22dec2026): Ellie and Robert Daniel, Jenny (Jane), Sara Breen, and the Josias and Ralph Exchequer images. Al: Albert Edward, d. 21 Feb 2016, confirmed by John.
+- [x] Richard Kennington of Ballygowan (site IKENRICHARD1908): upload media/evidence/kennington-richard-1939-motor-bicycle.jpg.
+- [ ] Tinakelly assault case: uploaded to Richard 262823388087. STILL TO LINK: Richard 262823388087, Eliza Gamble 262823388097, Ralph 262823388115, Robert 262823388125, James 262552727415 (probable) and Moses 262553184620 (probable). Munster Express, 24 May 1890, page 1.
+- [x] Newspaper batch, 22 Dec 2026 (function kennington_newspapers_22dec2026): put the new and corrected deaths on Ancestry (Violet/Ellen, James 24 Jul 1961, Hannah 6 Jul 1939, Moses 18 May 1975, Dodie, Maria, Billy, Anne Hannah, Gertie, Richard) and upload the cuttings. Rename Jamie to Jenny. Changing or removing existing Ancestry facts needs John's yes.
+- [x] Second newspaper batch, 22 Dec 2026 (function ellie_jenny_josias_22dec2026): Ellie and Robert Daniel, Jenny (Jane), Sara Breen, and the Josias and Ralph Exchequer images. Al: Albert Edward, d. 21 Feb 2016, confirmed by John.
+
+### Done 22 Dec 2026 (evening)
+48 cuttings and register images uploaded to 32 people, each gallery reloaded and checked, no duplicates. Death dates and names changed with John's approval (James 24 Jul 1961, Hannah 6 Jul 1939, Jamie to Jane (Jenny)). Josias's 1697 image already has a proper title.
+- Held back on Ancestry: Ellen (262823366526) is unchanged, because Violet being the Ellen of 1926 is unproven.
+- [ ] Third newspaper run (function odea_power_22dec2026): see the entry below.

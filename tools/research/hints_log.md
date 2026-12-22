@@ -79,3 +79,7 @@ Next on resuming:
 - Kickham: accepted baptisms of Martin, Mary, Ellen and Charles Joseph's daughter Ellena, and John's Californian records. Left for checking: Michael (wife Catherine Egan), Catherine (husband Michael Walsh), and the undated wills index entry for Charles.
 - **The sibling round is finished**, apart from the English Kennington generations, which are skipped by policy.
 - Leads: Edward Kennington of Boston (parents Henry and Margaret; m. 1854 and 1882); another Moses Kennington (b. c. 1821-3, arrived New York 3 June 1851, d. Chillicothe, Illinois, 1879).
+
+## Edward Kennington of Boston (checked 22 Dec 2026): not added
+Born in Ireland about 1823-27; parents Henry and Margaret (1882 marriage register). Married (1) Bridget O'Brien, July 1854, Boston; (2) Mary Hession, 4 Sep 1882. Children: Amanda (c. 1856-1869), William Henry (16 Dec 1856-28 Oct 1882), Edward (11 Jan 1859), George B. McClellan (12 Mar 1862). Iron foundry worker, 254 West Third Street, South Boston, in 1880, a widower of 53. An Edward, father Harry, d. Boston 2 Jul 1895 (age given as 59) may be him.
+The parents' names match Henry Kennington and Margaret Lindon (m. 1810), parents of Moses of Worcester. No record gives his county, so he is a good lead and no more. NEXT: the 1882 marriage register image, the 1895 death register image, Boston Catholic marriage registers (July 1854 and Sept 1882 often name the home parish).

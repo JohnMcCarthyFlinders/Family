@@ -1080,6 +1080,7 @@ def apply(d):
     kennington_cuttings_22dec2026(d)
     kennington_newspapers_22dec2026(d)
     ellie_jenny_josias_22dec2026(d)
+    odea_power_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -3123,6 +3124,51 @@ def ellie_jenny_josias_22dec2026(d):
     note("I262558356155", "Possible family: on 9 November 1703 Thomas Collins sued a Joshua Kennington and a Thomas Kennington, with Arthur and Terence Lavary, Denis Carthy, Dermod Cullane and others. Joshua may be a slip for Josias, or a relative; Thomas may be the Thomas of Faranagatt known in 1717.")
     note("I262558356155", "The name lived on in his old parishes. Joshua Kennington, born about 1773 at Kiltallagh near Castlemaine, was a sergeant in the Kerry Militia for 37 years, was pensioned in October 1835 and died on 4 January 1848 aged 74. A James Kennington, corporal in the same regiment, was born about 1773 in what looks like the same parish. Later Joshuas were a Tralee shopkeeper (1846), a farmer near Tralee (1886) and an emigrant from Abbeydorney to Ohio (about 1865). They are probably descendants of the Kerry clergy family, but no record yet joins them to it, so they are not on the tree. See tools/research/kerry_kenningtons.md.")
     LOG.append("Aunt Ellie and Robert Daniel of Blackbog, Jenny (Jane) Kennington, Sara Breen and Al Kennington: deaths added. New Exchequer cases for Josias and Ralph Kennington. Kerry Joshuas noted as possible kin.")
+
+
+def odea_power_22dec2026(d):
+    """Jenny's and Olive's death notices, Edward O'Dea, and John Power of Tobernabrone's family. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IODEAEDWARD" in P:
+        return
+    LAB = {"DEAT": "Death", "BURI": "Burial", "BIRT": "Birth"}
+
+    def setev(pid, typ, date, sort, place, txt):
+        ev = {"type": typ, "label": LAB[typ], "date": date, "sort": sort, "note": txt}
+        if place:
+            ev["place"] = place
+        P[pid]["events"] = [e for e in P[pid]["events"] if e["type"] != typ] + [ev]
+
+    PC = "Piltown, Kilkenny, Ireland"
+    TB = "Tobernabrone, Fiddown, Kilkenny, Ireland"
+    KM = "Kilmeaden, Waterford, Ireland"
+    setev("IKENJAMIE1915", "DEAT", "27 Nov 2003", [2003, 11, 27], "Carrick-on-Suir, Tipperary, Ireland", "Death notice, Irish Independent, 29 November 2003, page 35: Jane (Jenny) Kennington, Suirmount Nursing Home, Carrickbeg, late of The Avenue, Piltown, and Nottingham. Aged 88 (Munster Express, 6 February 2004)")
+    setev("IKENJAMIE1915", "BURI", "30 Nov 2003", [2003, 11, 30], PC, "Irish Independent, 29 November 2003: service at St Paul's Church, Piltown, on Sunday, then burial in the adjoining cemetery")
+    note("IKENJAMIE1915", "Her death was first entered as about January 2004, from an obituary printed ten weeks late. The death notice gives 27 November 2003.")
+    o = "IKENMARGARETA1918"
+    setev(o, "DEAT", "20 Jan 2002", [2002, 1, 20], "Cullinagh, Kilmeaden, Waterford, Ireland", "Death notice, Waterford Today, 23 January 2002, page 37: Mrs Olive O'Dea, née Kennington, of Cullinagh, died on Sunday 20 January. The place of death is not stated; Cullinagh was her home")
+    setev(o, "BURI", "23 Jan 2002", [2002, 1, 23], KM, "Waterford Today, 23 January 2002: funeral service at Kilmeaden Church and burial in the adjoining cemetery")
+    P["IODEAEDWARD"] = {"id": "IODEAEDWARD", "given": "Edward", "surname": "O'Dea", "sex": "M", "famc": [], "fams": ["FODEA1945"], "events": [], "media": [], "cites": []}
+    F["FODEA1945"] = {"id": "FODEA1945", "husb": "IODEAEDWARD", "wife": o, "chil": [], "events": [{"type": "MARR", "label": "Marriage", "date": "Oct-Dec 1945", "sort": [1945, 10, 0], "place": "Derby, Derbyshire, England", "note": "England and Wales civil marriage index, last quarter of 1945, Derby, vol. 7b, page 1886: Margaret O. Kennington and Edward O'Dea"}]}
+    P[o]["fams"].append("FODEA1945")
+    note(o, "Edward O'Dea and her death on 20 January 2002 are now confirmed by records: the marriage index for Derby, late 1945, has Margaret O. Kennington and Edward O'Dea, and Waterford Today of 23 January 2002 has her death notice.")
+    note(o, "A lead: Neil Richardson's book Dark Times, Decent Men: Stories of Irishmen in World War II (2012) tells the story of a man called Sam who moved from the Royal Navy to the Army at Worcester in 1943, and names an Olive Kennington of Piltown who inherited a farm in Waterford (review by Kevin Myers, Irish Independent, 10 November 2012). This looks like Olive, and Sam may be her husband Edward under another name. The book itself has not been read.")
+    note("IODEAEDWARD", "Husband of Olive (Margaret Alice) Kennington; they lived at Cullinagh, Kilmeaden. His own family has not been traced. He may be the 'Sam' of Neil Richardson's Dark Times, Decent Men (2012); see Olive's notes.")
+    # John Power of Tobernabrone
+    j = "IPOWERJOHN1859"
+    src = "Munster Express, 22 April 1955, page 8"
+    setev(j, "DEAT", "abt 15 Apr 1955", [1955, 4, 15], TB, src + ": died at his residence, Tobernabrone, aged 96, 'practically the oldest inhabitant in the southern area'. Taken to church on the Saturday, 16 April")
+    setev(j, "BURI", "16 Apr 1955", [1955, 4, 16], "Fiddown, Kilkenny, Ireland", src + ": service at Piltown Church on Saturday evening, read by the Rev. Mr Waterstone, then burial at Fiddown")
+    note(j, "Obituary, Munster Express, 22 April 1955: father of Michael, Tobernabrone; William, USA; Mrs Kennington, The Avenue; and Mrs J. Murray, Ranelagh, Dublin. His daughter Hannah had died in 1939 and is not mentioned. Annie Power sent a wreath, so she was probably still living and unmarried.")
+    P["IPOWERMARIA1894"]["famc"] = ["FPOWERJOHN"]
+    F["FPOWERJOHN"]["chil"].append("IPOWERMARIA1894")
+    note("IPOWERMARIA1894", "Parents found 22 Dec 2026: the obituary of John Power of Tobernabrone (Munster Express, 22 April 1955) names Mrs Kennington of The Avenue as his daughter. That makes her a sister of Hannah Power, who had married James Kennington of Corloughan in 1904. Two Kennington cousins married two Power sisters.")
+    note("I262567801132", "Her sister Maria married Ralph Kennington, the Ballyglassoon blacksmith, in 1915 (their father's obituary, Munster Express, 22 April 1955).")
+    for pid, g, sx, n in (("IPOWERMICHAEL_TB", "Michael", "M", "Of Tobernabrone in 1955."), ("IPOWERWILLIAM_TB", "William", "M", "In the USA in 1955; of Buffalo in 1975 (his sister Maria's obituary, Kilkenny People, 3 January 1975)."), ("IPOWERKATHLEEN_TB", "Kathleen", "F", "Mrs J. Murray, of Ranelagh, Dublin, in 1955, and still in Dublin in 1975 (Kilkenny People, 3 January 1975).")):
+        P[pid] = {"id": pid, "given": g, "surname": "Power", "sex": sx, "famc": ["FPOWERJOHN"], "fams": [], "events": [], "media": [], "cites": []}
+        F["FPOWERJOHN"]["chil"].append(pid)
+        note(pid, "Named as a child of John Power in his obituary (Munster Express, 22 April 1955). " + n)
+    LOG.append("Jenny Kennington's death corrected to 27 November 2003. Olive O'Dea's death (20 January 2002) and marriage to Edward O'Dea (Derby, 1945) confirmed. John Power of Tobernabrone d. 1955 aged 96; Maria, wife of Ralph the blacksmith, was his daughter and Hannah Power's sister; three more children added.")
 
 
 def lizzie_birth_21dec2026(d):
