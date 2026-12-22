@@ -100,3 +100,12 @@ John's search shows three in all: Catherine (above) and two children of a Thomas
 - Father very probably the Thomas Kennington, silk weaver of Dublin, in deeds of 1762-66 (see above): right name, city and time, but no record joins them. NOT in the tree: no link to Josias, Ralph or Kerry yet. The name Joseph also occurs at Bushfield, Kerry, in 1746.
 - **No Ralph in the baptism index.** Weak evidence: Josias's Jane (d. 1692) and Thomas (d. 1694) were probably born in Dublin and are not in it either.
 - **Next:** first-name search for Ralph, 1689-91, and spellings Kinnington, Kenington, Canington, Kennerton; marriage of Thomas and Mary before 1745; marriages and burials for Kenington.
+
+### Typed register of St Nicholas Within (FamilySearch digital library 879027, film 990093; found by John, 23 Dec 2026)
+Open it from the item page with "View inside". Image number = page number + 7. Old-style years, changing on 25 March. Its word search is unreliable: it finds 4 pages for Kennington but misses Catherine, Deborah and the first Jane, so read by eye.
+- **Catherine: 20 March 1691 SETTLED** (image 20), born 13 March "between 4 and 5 in ye morning", dau. of the Reverand Mr.
+- **Mrs Jane Kennington buried 17 March 1711/12** (p. 147). Josias's wife, probably; his mother or another relative possible (Jane v Palmer, 1680).
+- All five children buried in church. "Mr Kennington's child ough to be hear" = Thomas, not a sixth child.
+- Read by eye: baptisms Oct 1683 to Sept 1695 (not the first few lines of p. 12, spring 1688; June-July 1695 lost from the original); marriages 1671 to Aug 1714, complete; burials Nov 1689 to Nov 1691. No Ralph, no marriage of Josias, no other Kennington.
+- Unread by eye: baptisms 1671-83 and after 1695; burials after 1699 apart from the page John sent.
+- **Ralph:** possible again as Josias's son if born about Nov 1689 to May 1690. Not proved.

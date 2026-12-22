@@ -1090,6 +1090,7 @@ def apply(d):
     josias_dublin_23dec2026(d)
     isaac_1700_23dec2026(d)
     catherine_1691_23dec2026(d)
+    nicholas_typescript_23dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -3438,6 +3439,21 @@ def catherine_1691_23dec2026(d):
         d["notes"][k] = [n for n in d["notes"].get(k, []) if not n.startswith(old)]
         note(k, new)
     LOG.append("Catherine Kennington: father confirmed as the Rev. Kennington, and her birth year given as 1690/91.")
+
+
+def nicholas_typescript_23dec2026(d):
+    """Typed register of St Nicholas Within on FamilySearch (found by John): Catherine 1691, Mrs Jane 1712. Runs once."""
+    P, J, R = d["people"], "I262558356155", "I262558352597"
+    if "IKENCATHERIN1690" not in P or any("Mrs Jane" in n for n in d["notes"].get(J, [])):
+        return
+    e = P["IKENCATHERIN1690"]["events"][0]
+    e["date"], e["sort"] = "13 Mar 1691", [1691, 3, 13]
+    e["note"] = "Baptised 20 March 1691. Typed register, p. 13: 'Kennington Catherin, dau. of the Reverand Mr, born between 4 and 5 in ye morning of the 13th'. It is the last entry of the old-style year 1690, just before April 1691 (FamilySearch digital library 879027, image 20; irishgenealogy.ie DU-CI-BA-155776)"
+    note(J, "The typed register of St Nicholas Within (FamilySearch digital library 879027, found by John McCarthy) says that Theobald, Deborah, both Janes and Thomas were all buried 'in church', not in the yard. Under 21 January 1693/4 it adds 'Mr Kennington's child ough to be hear': the clerk had entered Thomas too early on the page, so this is the same child, not a sixth. It calls Thomas '(1st) son', which may mean the first the clerk had recorded, not the eldest.")
+    note(J, "A Mrs Jane Kennington was buried at St Nicholas Within on 17 March 1711/12. She was probably Josias's wife, as he named two daughters Jane, but she could be his mother or another relative: a Jane Kennington sued Thomas Palmer, his father's successor at Kenmare, in 1680. She is not entered in the tree as his wife. His marriage is not in this church's register, 1671-1714.")
+    d["notes"][R] = [n for n in d["notes"].get(R, []) if not n.startswith("Josias as his father, corrected")]
+    note(R, "Josias as his father, 23 Dec 2026: possible again. Josias's daughter Catherine was born on 13 March 1691, not 1690, so Ralph could be her older brother if he was born between about November 1689 and May 1690, which fits his age at death (77 in November 1767). The baptisms of St Nicholas Within were read from October 1683 to September 1695, except for a few entries of spring 1688, and he is not there. That does not rule him out: of Josias's children only Catherine is there, although the second Jane, buried in 1692, must have been born in 1690-92. No record names Ralph's father.")
+    LOG.append("Catherine Kennington's birth corrected to 13 March 1691 from the typed register of St Nicholas Within.")
 
 
 def lizzie_birth_21dec2026(d):

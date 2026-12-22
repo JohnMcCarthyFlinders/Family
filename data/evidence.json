@@ -5656,5 +5656,64 @@
   "h": 934,
   "url": "https://www.irishgenealogy.ie/",
   "via": "irishgenealogy.ie church records"
+ },
+ {
+  "id": "ev-catherine-kennington-1691-register",
+  "file": "media/evidence/catherine-kennington-1691-register.jpg",
+  "thumb": "media/evidence/thumb/catherine-kennington-1691-register.jpg",
+  "title": "Baptism of Catherine Kennington, St Nicholas Within, Dublin, 20 March 1691",
+  "cat": "record",
+  "date": "20 Mar 1691",
+  "place": "St Nicholas Within, Dublin, Ireland",
+  "desc": "'Dau. of the Reverand Mr, born between 4 and 5 in ye morning of the 13th'. The last entry before April 1691.",
+  "year": 1691,
+  "people": [
+   "IKENCATHERIN1690",
+   "I262558356155"
+  ],
+  "prim": [],
+  "w": 960,
+  "h": 440,
+  "url": "https://www.familysearch.org/library/books/records/item/879027-the-parish-registers-of-st-nicholas-within-dublin-city-diocese-and-county-1671-1866",
+  "via": "Typed register, FamilySearch digital library 879027"
+ },
+ {
+  "id": "ev-mrs-jane-kennington-burial-1712",
+  "file": "media/evidence/mrs-jane-kennington-burial-1712.jpg",
+  "thumb": "media/evidence/thumb/mrs-jane-kennington-burial-1712.jpg",
+  "title": "Burial of Mrs Jane Kennington, St Nicholas Within, Dublin, 17 March 1712",
+  "cat": "record",
+  "date": "17 Mar 1712",
+  "place": "St Nicholas Within, Dublin, Ireland",
+  "desc": "Probably Josias's wife; not proved. The register gives the year as 1711, old style. Found by John McCarthy.",
+  "year": 1712,
+  "people": [
+   "I262558356155"
+  ],
+  "prim": [],
+  "w": 1210,
+  "h": 820,
+  "url": "https://www.familysearch.org/library/books/records/item/879027-the-parish-registers-of-st-nicholas-within-dublin-city-diocese-and-county-1671-1866",
+  "via": "Typed register, FamilySearch digital library 879027"
+ },
+ {
+  "id": "ev-thomas-kennington-burial-1694-typed",
+  "file": "media/evidence/thomas-kennington-burial-1694-typed.jpg",
+  "thumb": "media/evidence/thumb/thomas-kennington-burial-1694-typed.jpg",
+  "title": "Burial of Thomas Kennington, January 1694: 'Mr Kennington's child ough to be hear'",
+  "cat": "record",
+  "date": "21 Jan 1694",
+  "place": "St Nicholas Within, Dublin, Ireland",
+  "desc": "The clerk's note shows that Thomas's entry belonged under January. Found by John McCarthy.",
+  "year": 1694,
+  "people": [
+   "IKENTHOMAS1694",
+   "I262558356155"
+  ],
+  "prim": [],
+  "w": 1150,
+  "h": 832,
+  "url": "https://www.familysearch.org/library/books/records/item/879027-the-parish-registers-of-st-nicholas-within-dublin-city-diocese-and-county-1671-1866",
+  "via": "Typed register, FamilySearch digital library 879027"
  }
 ]
