@@ -11,10 +11,26 @@ Started 22 Dec 2026; paused the same day so that the newspaper subscription (one
 | Robert > Ralph (d. 1767) | No record. The 1998 list of Ralph's children (Jone 1714, Elizabeth 1715, Jone 1718) has no Robert |
 | Ralph > Josias | Theory. "No connection has been made as yet to our last Moses" (Diane Fano, 1998, genealogy.com Kennington forum, thread 1) |
 
-## Unread Irish court bills on Ancestry (image ids)
-Record numbers run in written order, so neighbouring records list the other parties.
-- Chancery (62070): **Jesias AND Thomas Kenington, defendants, 22 Jan 1704** (rec 110188, 110196; b1010003-00519). Thomas, plaintiff with wife Hannah, 23 Oct 1697 (92944; b1010003-00038). Josiah, plaintiff, 6 Nov 1705 (111899; -00561). Josias, defendant: 8 Mar 1685 (19549; b1009999-00806), 30 Oct 1701 (102881; b1010003-00304), 22 May 1707 (115760; -00726); plaintiff 11 May 1698 (94272; -00067). Thomas 1658 (772470, 772506, 772737; b1010031-00181, -00184, -00196) and 18 Jun 1669 (28957; b1010000-00283): was the Kerry minister in Ireland by 1658?
-- Exchequer (62071): **Thomas, plaintiff, 7 Nov 1728** (703159; b1010066-00552) and **20 May 1763** (683433; b1010065-00687); Josias, defendant, 25 Apr 1694 (223359; b1010042-00175) and 23 May 1695 (225633; -00280); Jane, plaintiff, 5 Jan 1679 (260439; b1010044-00191).
+## Irish court bills on Ancestry: all read 22 Dec 2026
+Bill books only: they give the parties and dates, not the matter. The bills themselves mostly perished in 1922. Image ids need the prefix `62070_` or `62071_`.
+- 11 May 1658, Chancery (b1010031-00181; struck-out repeat 17 May, -00184): Mathew Draper v Arthur Weldon, Thomas Kennington, Edmond Leach, Joseph Fish, Nicholas and John Coddington, John Doughty.
+- 24 Jun 1658, Chancery (-00196): Thomas Kennington v Mathew Draper and John Crocker.
+- 18 Jun 1669, Chancery (b1010000-00283): Thomas Kennington v Edward Spring and David Ready.
+- 5 Feb 1679/80, Exchequer (b1010044-00191; the index says January): Jane Kennington v Thomas Palmer. Answered 26 Jan 1682, rejoined July 1685. The widow of the Rev. Thomas?
+- 8 Mar 1685/6, Chancery (b1009999-00806): Cornelius Donoghue v Josias.
+- 25 Apr 1694, Exchequer (b1010042-00175): Thomas Connor, attorney, v Josias.
+- 23 May 1695, Exchequer (-00280): Wm Pinsent (?) the elder v Richard Lock and Josias.
+- **23 Oct 1697, Chancery (b1010003-00038): Thomas Kennington and Hannah his wife v Samuel Carpenter and Cadwalader Edwards.** A Thomas with a wife Hannah. Place unknown. A long suit, withdrawn and refiled in 1698.
+- 11 May 1698, Chancery (-00067): Richard Lock Esq. and Josias v Patrick and Daniel Byrne, Thady Kegan, Francis Meronagh, Arthur, Charles and Lawrence Cartan, Edmond Kinsallagh.
+- 30 Oct 1701, Chancery (-00304): Robert Weldon v Walter Weldon, Ralph Brien, Adam Kidder and Celia his wife, and Josias (answered 4 Mar 1701/2, by Godfrey Boate). Celia Loftus was the widow of Walter Weldon of Rahinderry, Queen's Co. (d. 1686).
+- 22 Jan 1704/5, Chancery (-00519): John Richards, clerk, v Josias, Symon Roger, Robert Topham, Ananias Thomas, Dennis and James Sullivan, Jeffry Conell, Robt Taylor and Thomas Kennington.
+- 6 Nov 1705, Chancery (-00561): Josiah, clerk, v John Richards, William Morgan, Mary Palmer widow, Thomas Palmer, Edmond Conway, John Carthy alias Moucklogh, Edmond Donegan, Dennis Bryan alias Lynagh.
+- 22 May 1707, Chancery (-00726): Lawrence McManus v Richard Locke, Josias, John Hunt, James Thompson, William Clarke, Joseph Magee.
+- 7 Nov 1728, Exchequer (b1010066-00552): Thomas Kennington v John and Walter Taylor, Barnaby Farnan and John Davys. Place unknown.
+- 20 May 1763, Exchequer (b1010065-00687): Thos Kennington, or perhaps Hennington, v Edmd and Ulick Bourke.
+
+**What it adds.** Thomas Kennington of Belturbet, merchant, leased land from Arthur Weldon of Athy on 26 Oct 1657, so the 1658 suit is his. Josias in the Weldon suit of 1701 is the first thing to join the Belturbet merchant to the minister's family. The Weldons of Rahinderry (Queen's Co., on the Barrow by Carlow) appear with a Kennington in both 1658 and 1701, and Josias and Lock sued Byrnes, Cartans and a Kinsallagh in 1698. The Kerry clergy family had business in Leinster for more than 40 years. No bill names Ralph before 1733.
+**Next.** Weldon papers (Rahinderry; UK National Archives lists the family's records, F22128); Registry of Deeds for Lock(e) and Weldon with Kennington, 1708-1720; Thomas and Hannah, 1697.
 
 ## Other finds
 - Joseph Kennington, gent, of Bushfield, Co. Kerry, witnessed the Markham-Godfrey marriage settlement, 19 Feb 1746 (Registry of Deeds, vol. 126, p. 504, no. 88603). Bushfield was a Godfrey house by Kilcolman, Josias's parish.

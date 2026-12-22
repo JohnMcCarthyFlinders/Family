@@ -5360,5 +5360,120 @@
   "h": 930,
   "url": "https://www.ancestry.com.au/search/collections/2101/records/2554154",
   "via": "Massachusetts death records, Ancestry (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-court-draper-kennington-1658",
+  "file": "media/evidence/court-draper-kennington-1658.jpg",
+  "thumb": "media/evidence/thumb/court-draper-kennington-1658.jpg",
+  "title": "Thomas Kennington and Arthur Weldon sued in Chancery, 11 May 1658",
+  "cat": "record",
+  "date": "11 May 1658",
+  "place": "Dublin, Ireland",
+  "desc": "Bill by Mathew Draper, Esq., against Arthur Weldon, Thomas Kennington, Edmond Leach, Joseph Fish, Nicholas and John Coddington and John Doughty.",
+  "year": 1658,
+  "people": [
+   "I262558356274"
+  ],
+  "prim": [],
+  "w": 1110,
+  "h": 310,
+  "url": "https://www.ancestry.com.au/search/collections/62070/records/772470",
+  "via": "Chancery Bill Books, National Archives of Ireland, via Ancestry (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-court-jane-kennington-1679",
+  "file": "media/evidence/court-jane-kennington-1679.jpg",
+  "thumb": "media/evidence/thumb/court-jane-kennington-1679.jpg",
+  "title": "Jane Kennington sues Thomas Palmer in the Exchequer, 5 February 1679/80",
+  "cat": "record",
+  "date": "5 Feb 1680",
+  "place": "Dublin, Ireland",
+  "desc": "Palmer had followed the Rev. Thomas Kennington at Kenmare. Jane may be Thomas's widow. The suit was still running in July 1685.",
+  "year": 1680,
+  "people": [
+   "I262558356274",
+   "I262558356155"
+  ],
+  "prim": [],
+  "w": 900,
+  "h": 310,
+  "url": "https://www.ancestry.com.au/search/collections/62071/records/260439",
+  "via": "Exchequer Bill Books, National Archives of Ireland, via Ancestry (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-court-lock-kennington-1698",
+  "file": "media/evidence/court-lock-kennington-1698.jpg",
+  "thumb": "media/evidence/thumb/court-lock-kennington-1698.jpg",
+  "title": "Richard Lock and Josias Kennington in Chancery, 11 May 1698",
+  "cat": "record",
+  "date": "11 May 1698",
+  "place": "Dublin, Ireland",
+  "desc": "Against Patrick and Daniel Byrne, Thady Kegan, Francis Meronagh, Edmond Kinsallagh and three Cartans.",
+  "year": 1698,
+  "people": [
+   "I262558356155"
+  ],
+  "prim": [],
+  "w": 1020,
+  "h": 620,
+  "url": "https://www.ancestry.com.au/search/collections/62070/records/94272",
+  "via": "Chancery Bill Books, National Archives of Ireland, via Ancestry (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-court-weldon-kennington-1701",
+  "file": "media/evidence/court-weldon-kennington-1701.jpg",
+  "thumb": "media/evidence/thumb/court-weldon-kennington-1701.jpg",
+  "title": "Robert Weldon against Walter Weldon, Josias Kennington and others in Chancery, 30 October 1701",
+  "cat": "record",
+  "date": "30 Oct 1701",
+  "place": "Dublin, Ireland",
+  "desc": "The Weldons were of Rahinderry in Queen's County, near Carlow. Josias answered on 4 March following.",
+  "year": 1701,
+  "people": [
+   "I262558356155"
+  ],
+  "prim": [],
+  "w": 1040,
+  "h": 540,
+  "url": "https://www.ancestry.com.au/search/collections/62070/records/102881",
+  "via": "Chancery Bill Books, National Archives of Ireland, via Ancestry (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-court-kennington-clerk-1704",
+  "file": "media/evidence/court-kennington-clerk-1704.jpg",
+  "thumb": "media/evidence/thumb/court-kennington-clerk-1704.jpg",
+  "title": "Josias and Thomas Kennington sued in Chancery, 22 January 1704/5",
+  "cat": "record",
+  "date": "22 Jan 1705",
+  "place": "Dublin, Ireland",
+  "desc": "Bill by John Richards, clerk, against Josias Kennington, two Sullivans, Jeffry Conell, Thomas Kennington and others.",
+  "year": 1705,
+  "people": [
+   "I262558356155"
+  ],
+  "prim": [],
+  "w": 830,
+  "h": 565,
+  "url": "https://www.ancestry.com.au/search/collections/62070/records/110188",
+  "via": "Chancery Bill Books, National Archives of Ireland, via Ancestry (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-court-kennington-richards-1705",
+  "file": "media/evidence/court-kennington-richards-1705.jpg",
+  "thumb": "media/evidence/thumb/court-kennington-richards-1705.jpg",
+  "title": "Josiah Kennington, clerk, in Chancery, 6 November 1705",
+  "cat": "record",
+  "date": "6 Nov 1705",
+  "place": "Dublin, Ireland",
+  "desc": "Against John Richards, William Morgan, Mary Palmer, widow, Thomas Palmer, Edmond Conway and others: his reply to the suit of the January before.",
+  "year": 1705,
+  "people": [
+   "I262558356155"
+  ],
+  "prim": [],
+  "w": 1080,
+  "h": 520,
+  "url": "https://www.ancestry.com.au/search/collections/62070/records/111899",
+  "via": "Chancery Bill Books, National Archives of Ireland, via Ancestry (read 22 Dec 2026)"
  }
 ]
