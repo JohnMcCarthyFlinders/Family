@@ -334,4 +334,4 @@ Not yet put on Ancestry: the notes, and the three register images (they are alre
 ### Done 22 Dec 2026 (evening)
 48 cuttings and register images uploaded to 32 people, each gallery reloaded and checked, no duplicates. Death dates and names changed with John's approval (James 24 Jul 1961, Hannah 6 Jul 1939, Jamie to Jane (Jenny)). Josias's 1697 image already has a proper title.
 - Held back on Ancestry: Ellen (262823366526) is unchanged, because Violet being the Ellen of 1926 is unproven.
-- [ ] Third newspaper run (function odea_power_22dec2026): see the entry below.
+- [x] Third newspaper run (function odea_power_22dec2026): Jenny d. 27 Nov 2003 and gender corrected to female; Olive d. 20 Jan 2002, husband Edward O'Dea with the 1945 Derby marriage; John Power 262823366695 d. abt 15 Apr 1955; Maria 262823388208 linked to John and Margaret; Michael, William and Kathleen Power added; three cuttings uploaded and checked. Still to add: burial facts and the notes.
