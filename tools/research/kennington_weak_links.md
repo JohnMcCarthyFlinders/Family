@@ -50,3 +50,11 @@ All Irish results for Kennington dated 1600s and 1700s read in summary (36), plu
 - Ossory administration bonds index: Robert Kennington, Polrone, about 1759, already known. No Ralph.
 - No deed links Kennington with Weldon or Lock.
 **Next:** how Ralph got Milltown (Nixon deeds 1713-1748; Nixon, Milltown, 1761-63, 3Q9M-CSN1-195Z-X), and the Exchequer bill of 1733.
+
+### Nixon, Edwards and Norrington deeds (22 Dec 2026, evening; transcripts read, images not checked unless said)
+- **WEXFORD LEAD for Ralph's parents (guess only).** Thomas Kennington and wife Hannah sued Samuel Carpenter and Cadwalader Edwards in Chancery, 23 Oct 1697. Many deeds have a Cadwallader Edwards of Wexford and Ballyhire, Co. Wexford; he sat for Wexford borough from 1703. Ralph's landlord George Nixon was 'of the Town of Wexford, Gent' in 1728, later of Newtown, Co. Wexford. Ralph was born about 1690. No Kennington found in Wexford itself in the deeds.
+- Milltown and Mocully: estate of James II, sold by the Forfeited Estates trustees to John Langrish of Knocktopher, 12 Jun 1703, for 457 pounds: 170 acres and 200 of common (3Q9M-CS54-MQB8-X). How it passed from Langrish to Nixon is not found.
+- Nixon: lease from Francis Edwards of London, 21 Oct 1728, of Harristown and Killaghy, Knocktopher barony (3Q9M-CSHW-ZS42-7). 1712: a George Nixon, fourth son of George Nixon of Brownsbarn, Co. Kilkenny (3Q9M-CSH3-Q3D5-F, not read in full). 1761 release with Milltown (3Q9M-CSN1-195Z-X). Tovey still at Milltown in 1786-90.
+- Norrington (67 deeds): victuallers of Waterford city. Philip and Aaron, lease of Morgan's Garden, 8 May 1713 (3Q9M-CSJW-D9MN-J). Both dead by 1724, each leaving a widow Mary. Samuel, John, William, Henry, George later. No deed found with Norrington and Ralph Kennington or a Frances of the family. Pages 2-4 of the results not read.
+- New Ross corporation minutes 1658-1732 (wexfordcountyarchive.com, PDFs): would not load. TRY for Kennington.
+**Next:** St Iberius, Wexford, and New Ross registers for a Ralph about 1690; Wexford wills (Ferns) for Thomas or Hannah; the 1712 Nixon deed; New Ross minutes.
