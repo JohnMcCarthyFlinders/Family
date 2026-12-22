@@ -42,3 +42,9 @@ Method: proximity searches such as `"kickham enniscorthy"~8` work far better tha
 - Philip O'Neill of Ballydaniel was evicted with nine children in Feb 1893; protest of 2,000 people (Cork Examiner, 13 March 1893, p8). P. P. O'Neill of Youghal d. 18 Feb 1894 aged 45, buried Ballymacoda. Both probably kin, not placed.
 - ballymacoda.ie: O'Neill Crowley was grand-nephew of Father Peter O'Neill through his mother; parents not named. Source to find: Rev. William Rice, Memoir of Rev. Peter O'Neill (Cork: Eagle Works, 1900).
 - Nothing on the Dillons of Kilfinane, the 1898 hurling medals or the hay fires.
+- Ballymacoda baptisms: Ancestry's index (61039) shows nothing for Neill before about 1835, so Edmund (b. abt 1809) will not be there.
+- **Older Kenningtons, 1738-1864:** nothing Irish; the results are Kennington Common and HMS Kennington. The newspapers do not help before 1865.
+- **Lyndon:** John Lyndon, Gurtrush, in a list of sums, Munster Express, 21 April 1900, p1 (not read in full). **Acheson:** nothing for Comeragh, Briska or Kilmacthomas. **Warren:** nothing for Aghaboe; "The Warren" at Abbeyleix is a farm name. **Carr:** nothing new for Ballinakill or Ballyroan (Thomas Carr, R.D.C., of Ballyroan, 1900-08, not placed).
+- **Gamble leads:** Thomas Gamble of Cullinagh elected coroner, Aug 1832 (TMC18320811.1.4); his horse at the races, Oct 1834 (CCON18341014.1.4); W. and R. Gamble as jurors or guardians, 1855-61.
+- **Daniel leads:** William Prior Daniel of Raheenarran, horse and cattle prizes at Piltown Show, 1897-1901 (MEX18970911.1.8, MEX18980910.1.5, IEX19010911.1.3, MEX19010914.1.8).
+- **Byrne:** Eugene Byrne of Bridgefield, Kilworth, letting a house near Fermoy, Jan 1869 (CCON18690227.1.4).
