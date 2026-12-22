@@ -1087,6 +1087,7 @@ def apply(d):
     ahern_strand_22dec2026(d)
     oneill_boston_22dec2026(d)
     familysearch_deeds_22dec2026(d)
+    josias_dublin_23dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -3389,6 +3390,28 @@ def familysearch_deeds_22dec2026(d):
     note("IGAMBLEELIZA1845", "Her father Francis Gamble is now identified, 22 Dec 2026. He was one of the three Gambles to whom Lord Doneraile granted Cullinagh in 1855, with Stephen and Richard. He made his will on 24 May 1873 and died on 3 May 1874. When his heir William settled the farm in January 1875, the other parties included Richard Kennington of Bessborough, farmer and blacksmith, with his wife Elizabeth; Richard Power of the Black Bog, farmer, with his wife Anne; and Joseph Thompson, baker, of John Street, Waterford, with his wife Sarah. Anne Power and Sarah Thompson were probably Eliza's sisters, with claims on the farm under their father's will. The deed does not say so.")
     note("I262558570926", "Two Sarahs may be mixed here (22 Dec 2026). A deed of January 1875 has a Joseph Thompson, baker, of John Street, Waterford, with his wife Sarah, who seems to be a daughter of Francis Gamble. This Sarah, Richard's daughter, was reported in 1863 as marrying John Thompson of Cullenagh, on 23 July, and her children's baptisms say John too. The marriage of 25 July 1863 to Joseph may therefore be the other Sarah's. The marriage register should settle it; nothing has been changed yet.")
     LOG.append("Deeds: Ralph Kennington lately tenant of 612 acres at Milltown, Knocktopher (1748); Captain Thomas Kennington sold his Monaghan land to Edmond Leach (1657); Francis Gamble of Cullinagh (d. 3 May 1874), Eliza Kennington's father, and his son William added.")
+
+
+def josias_dublin_23dec2026(d):
+    """Josias Kennington's children in the register of St Nicholas Within, Dublin (found by John). Runs once."""
+    P, F, J = d["people"], d["families"], "I262558356155"
+    if "IKENTHEOBALD1689" in P:
+        return
+    CH = "St Nicholas Within, Dublin, Ireland"
+    SRC = "Register of St Nicholas Within, Dublin, printed p. %s (irishgenealogy.ie, nicholaswithin-japmd11-bur-%s, page read 23 Dec 2026): '%s'"
+    for pid, g, sx, tp, lab, date, sort, n in [
+        ("IKENTHEOBALD1689", "Theobald", "M", "BURI", "Burial", "7 Oct 1689", [1689, 10, 7], SRC % ("196*", "14", "Theobald, son of the Rev. Mr. Josias Kenington")),
+        ("IKENDEBORAH1690", "Deborah", "F", "BURI", "Burial", "15 Feb 1690", [1690, 2, 15], SRC % ("196*", "14", "Deborah Kennington daughter of Josias Kennington") + ". Listed under 1689, old style"),
+        ("IKENCATHERIN1690", "Catherine", "F", "BIRT", "Birth", "13 Mar 1690", [1690, 3, 13], "Ireland, Select Births and Baptisms (Ancestry 2533/4001574): Catherin Kennington, baptised 20 March 1690. The index names no parents"),
+        ("IKENJANE1690", "Jane", "F", "BURI", "Burial", "30 Jul 1690", [1690, 7, 30], SRC % ("197*", "15", "Jane Kennington daughter of Josias Kennington")),
+        ("IKENJANE1692", "Jane", "F", "BURI", "Burial", "12 Jun 1692", [1692, 6, 12], SRC % ("198*", "16", "Jane, daughter of the Rev. Josias Kennington")),
+        ("IKENTHOMAS1694", "Thomas", "M", "BURI", "Burial", "21 Jan 1694", [1694, 1, 21], SRC % ("198*", "16", "Thomas, son of the Rev. Josiah Kennington") + ". Listed under 1693, old style")]:
+        P[pid] = {"id": pid, "given": g, "surname": "Kennington", "sex": sx, "famc": ["F78"], "fams": [], "events": [{"type": tp, "label": lab, "date": date, "sort": sort, "place": CH, "note": n}], "media": [], "aka": [], "cites": []}
+        F["F78"]["chil"].append(pid)
+    P[J]["events"].append({"type": "RESI", "label": "Residence", "date": "1689-1694", "sort": [1689, 10, 7], "place": CH, "note": "Five of his children were buried in this parish, October 1689 to January 1694"})
+    note(J, "Five of his children were buried at St Nicholas Within, Dublin, between October 1689 and January 1694: Theobald, Deborah, two called Jane, and Thomas. The first page was found by John McCarthy on 23 Dec 2026. A Catherine Kennington born there on 13 March 1690 was very probably his too, but the index names no parents. Burial pages for March 1686 to August 1699 were read; there are no other Kenningtons.")
+    note("I262558352597", "A caution about Josias as his father, 23 Dec 2026. Ralph was said to be 77 when he died in November 1767, which puts his birth between late 1689 and late 1690. If Catherine, born in Dublin on 13 March 1690, was Josias's daughter, Ralph cannot have been born to the same mother in that window unless he was her twin or his age was a year or more out. Ages at death were often wrong, so this weakens the theory without ending it. Ralph is not in the burial register. The baptisms need to be read.")
+    LOG.append("Six children added to the Rev. Josias Kennington from St Nicholas Within, Dublin: Theobald, Deborah, Jane, Jane and Thomas (burials 1689-1694) and probably Catherine (born 1690).")
 
 
 def lizzie_birth_21dec2026(d):

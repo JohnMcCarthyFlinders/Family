@@ -11957,6 +11957,18 @@
       13
      ],
      "place": "Kilcoman, County Kerry, Ireland."
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1689-1694",
+     "sort": [
+      1689,
+      10,
+      7
+     ],
+     "place": "St Nicholas Within, Dublin, Ireland",
+     "note": "Five of his children were buried in this parish, October 1689 to January 1694"
     }
    ],
    "media": [],
@@ -24423,6 +24435,168 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "IKENTHEOBALD1689": {
+   "id": "IKENTHEOBALD1689",
+   "given": "Theobald",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "F78"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "7 Oct 1689",
+     "sort": [
+      1689,
+      10,
+      7
+     ],
+     "place": "St Nicholas Within, Dublin, Ireland",
+     "note": "Register of St Nicholas Within, Dublin, printed p. 196* (irishgenealogy.ie, nicholaswithin-japmd11-bur-14, page read 23 Dec 2026): 'Theobald, son of the Rev. Mr. Josias Kenington'"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENDEBORAH1690": {
+   "id": "IKENDEBORAH1690",
+   "given": "Deborah",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "F78"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "15 Feb 1690",
+     "sort": [
+      1690,
+      2,
+      15
+     ],
+     "place": "St Nicholas Within, Dublin, Ireland",
+     "note": "Register of St Nicholas Within, Dublin, printed p. 196* (irishgenealogy.ie, nicholaswithin-japmd11-bur-14, page read 23 Dec 2026): 'Deborah Kennington daughter of Josias Kennington'. Listed under 1689, old style"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENCATHERIN1690": {
+   "id": "IKENCATHERIN1690",
+   "given": "Catherine",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "F78"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "13 Mar 1690",
+     "sort": [
+      1690,
+      3,
+      13
+     ],
+     "place": "St Nicholas Within, Dublin, Ireland",
+     "note": "Ireland, Select Births and Baptisms (Ancestry 2533/4001574): Catherin Kennington, baptised 20 March 1690. The index names no parents"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENJANE1690": {
+   "id": "IKENJANE1690",
+   "given": "Jane",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "F78"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "30 Jul 1690",
+     "sort": [
+      1690,
+      7,
+      30
+     ],
+     "place": "St Nicholas Within, Dublin, Ireland",
+     "note": "Register of St Nicholas Within, Dublin, printed p. 197* (irishgenealogy.ie, nicholaswithin-japmd11-bur-15, page read 23 Dec 2026): 'Jane Kennington daughter of Josias Kennington'"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENJANE1692": {
+   "id": "IKENJANE1692",
+   "given": "Jane",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "F78"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "12 Jun 1692",
+     "sort": [
+      1692,
+      6,
+      12
+     ],
+     "place": "St Nicholas Within, Dublin, Ireland",
+     "note": "Register of St Nicholas Within, Dublin, printed p. 198* (irishgenealogy.ie, nicholaswithin-japmd11-bur-16, page read 23 Dec 2026): 'Jane, daughter of the Rev. Josias Kennington'"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENTHOMAS1694": {
+   "id": "IKENTHOMAS1694",
+   "given": "Thomas",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "F78"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "21 Jan 1694",
+     "sort": [
+      1694,
+      1,
+      21
+     ],
+     "place": "St Nicholas Within, Dublin, Ireland",
+     "note": "Register of St Nicholas Within, Dublin, printed p. 198* (irishgenealogy.ie, nicholaswithin-japmd11-bur-16, page read 23 Dec 2026): 'Thomas, son of the Rev. Josiah Kennington'. Listed under 1693, old style"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -25760,7 +25934,13 @@
    "chil": [
     "I262558356156",
     "I262558352597",
-    "I262558356157"
+    "I262558356157",
+    "IKENTHEOBALD1689",
+    "IKENDEBORAH1690",
+    "IKENCATHERIN1690",
+    "IKENJANE1690",
+    "IKENJANE1692",
+    "IKENTHOMAS1694"
    ],
    "events": []
   },
@@ -27530,7 +27710,8 @@
   "I262558352597": [
    "Marriage place (Waterford Cathedral) added from Tony Kennington's research.",
    "Probably this Ralph: a Ralph Kennington is the first defendant in a bill in the Court of Exchequer entered on 14 August 1733 by Pierce Hughes. The others were George Nixon, Walter Power and his wife, Redmond Fitzgerald and his wife, and Mary, widow of Edmond Prendergast. The bill book does not say what the case was about.",
-   "Probably this Ralph, 22 Dec 2026: on 28 June 1748 George Nixon of Newtown, Co. Wexford, leased the towns and lands of Milltown and Mocully, in the barony of Knocktopher, to John Tovey of Lismatigue, 'in as full and ample manner as the same was lately held by Ralph Kennington'. The rent was £90 a year. The lease says 612 plantation acres, but deeds of 1703 and 1761 give 170 acres with 200 acres of common, so much of it was rough ground. George Nixon was also sued with Ralph Kennington in the Exchequer in 1733, so the Exchequer defendant and the Milltown tenant were surely the same man. No other Ralph Kennington is known in Kilkenny then, but no record ties this one to Rathkieran by name."
+   "Probably this Ralph, 22 Dec 2026: on 28 June 1748 George Nixon of Newtown, Co. Wexford, leased the towns and lands of Milltown and Mocully, in the barony of Knocktopher, to John Tovey of Lismatigue, 'in as full and ample manner as the same was lately held by Ralph Kennington'. The rent was £90 a year. The lease says 612 plantation acres, but deeds of 1703 and 1761 give 170 acres with 200 acres of common, so much of it was rough ground. George Nixon was also sued with Ralph Kennington in the Exchequer in 1733, so the Exchequer defendant and the Milltown tenant were surely the same man. No other Ralph Kennington is known in Kilkenny then, but no record ties this one to Rathkieran by name.",
+   "A caution about Josias as his father, 23 Dec 2026. Ralph was said to be 77 when he died in November 1767, which puts his birth between late 1689 and late 1690. If Catherine, born in Dublin on 13 March 1690, was Josias's daughter, Ralph cannot have been born to the same mother in that window unless he was her twin or his age was a year or more out. Ages at death were often wrong, so this weakens the theory without ending it. Ralph is not in the burial register. The baptisms need to be read."
   ],
   "I262553185312": [
    "Removed a death date of 6 Oct 1895. It comes from a 1909 will-calendar entry for a different Moses Kennington, a farmer of Ballyglassoon who died on 6 Oct 1894 aged 82 and whose estate was administered by Ralph Kennington, probably his son, a bachelor farmer (about 1839-1917). This Moses is the shoemaker whose son Ralph married at Fiddown in 1860; his own death date is not yet known."
@@ -28165,7 +28346,8 @@
    "He spent years at law with Thomas Palmer, his father's successor at Kenmare. As 'Josias Kennington, clerk' he sued Palmer and several Kerry men in the Exchequer on 2 May 1684; Palmer sued him and Nicholas Mahony on 27 November 1699; and he sued Palmer again on 9 May 1702 (Exchequer bill books, images read 22 Dec 2026). Both held or claimed the livings around Kenmare and Kilgarvan, so tithes or church lands were probably at stake.",
    "The Chancery case of 1697 had an earlier round: on 14 February 1694/5 Edmond Waddick sued Thomas Phillips, James, Earl of Anglesey, the Countess Dowager of Anglesey, Richard Lock and Josias Kennington in the Exchequer. He was probably involved as a clerk or agent.",
    "Possible family: on 9 November 1703 Thomas Collins sued a Joshua Kennington and a Thomas Kennington, with Arthur and Terence Lavary, Denis Carthy, Dermod Cullane and others. Joshua may be a slip for Josias, or a relative; Thomas may be the Thomas of Faranagatt known in 1717.",
-   "The name lived on in his old parishes. Joshua Kennington, born about 1773 at Kiltallagh near Castlemaine, was a sergeant in the Kerry Militia for 37 years, was pensioned in October 1835 and died on 4 January 1848 aged 74. A James Kennington, corporal in the same regiment, was born about 1773 in what looks like the same parish. Later Joshuas were a Tralee shopkeeper (1846), a farmer near Tralee (1886) and an emigrant from Abbeydorney to Ohio (about 1865). They are probably descendants of the Kerry clergy family, but no record yet joins them to it, so they are not on the tree. See tools/research/kerry_kenningtons.md."
+   "The name lived on in his old parishes. Joshua Kennington, born about 1773 at Kiltallagh near Castlemaine, was a sergeant in the Kerry Militia for 37 years, was pensioned in October 1835 and died on 4 January 1848 aged 74. A James Kennington, corporal in the same regiment, was born about 1773 in what looks like the same parish. Later Joshuas were a Tralee shopkeeper (1846), a farmer near Tralee (1886) and an emigrant from Abbeydorney to Ohio (about 1865). They are probably descendants of the Kerry clergy family, but no record yet joins them to it, so they are not on the tree. See tools/research/kerry_kenningtons.md.",
+   "Five of his children were buried at St Nicholas Within, Dublin, between October 1689 and January 1694: Theobald, Deborah, two called Jane, and Thomas. The first page was found by John McCarthy on 23 Dec 2026. A Catherine Kennington born there on 13 March 1690 was very probably his too, but the index names no parents. Burial pages for March 1686 to August 1699 were read; there are no other Kenningtons."
   ],
   "IGAMBLENORMAN": [
    "Named as the son of Thomas Gamble in Australian World War I service records. Dates not yet looked up."
@@ -28431,7 +28613,8 @@
   "Thomas Gamble the coroner (d. November 1849) and Stephen Gamble, of the junior Cullinagh branch, found in the newspapers; they support the Cullinagh bible's pedigree. Elizabeth Prudence Daniel d. 8 July 1949.",
   "The Aherns of Strand Street, Youghal: Michael's seaside lodging house (1886-93) and a probable brother, Daniel, boat builder and keeper of the hot baths.",
   "Two O'Neill brothers proved in Massachusetts: John of South Boston, the Fenian (died 6 October 1877), and Thomas of Somerville (1842-1909), sons of Edmund O'Neill and Mary McCarthy. Thomas's wife, five children and a daughter-in-law added.",
-  "Deeds: Ralph Kennington lately tenant of 612 acres at Milltown, Knocktopher (1748); Captain Thomas Kennington sold his Monaghan land to Edmond Leach (1657); Francis Gamble of Cullinagh (d. 3 May 1874), Eliza Kennington's father, and his son William added."
+  "Deeds: Ralph Kennington lately tenant of 612 acres at Milltown, Knocktopher (1748); Captain Thomas Kennington sold his Monaghan land to Edmond Leach (1657); Francis Gamble of Cullinagh (d. 3 May 1874), Eliza Kennington's father, and his son William added.",
+  "Six children added to the Rev. Josias Kennington from St Nicholas Within, Dublin: Theobald, Deborah, Jane, Jane and Thomas (burials 1689-1694) and probably Catherine (born 1690)."
  ],
  "merged": {
   "I262552335896": "I262552335905",

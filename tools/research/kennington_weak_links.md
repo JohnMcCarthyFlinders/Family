@@ -82,3 +82,10 @@ Searched the full typed transcription of 1658-1687 parts 1 and 2 and 1687-1732 p
 - St Peter and St Kevin, Dublin, 1669-1761 (archive.org text): no Kennington. St Catherine, St Michan, St John and St Patrick: not found on archive.org by title, unread.
 **Verdict on Wexford:** still possible (the 1697 suit), but no Kennington found there in minutes, deeds or wills. Do not enter Thomas and Hannah as Ralph's parents.
 **Next:** the St Nicholas Within register for Catherin's parents and any siblings; Leslie's and Cotton's clergy lists for Isaac.
+
+### St Nicholas Within, Dublin (23 Dec 2026; first page found by John)
+- Burials of the Rev. Josias's children: Theobald 7 Oct 1689, Deborah 15 Feb 1689/90, Jane 30 Jul 1690, Jane 12 Jun 1692, Thomas 21 Jan 1693/4. Files https://www.irishgenealogy.ie/files/church/nicholaswithin-japmd11-bur-14, -15, -16 .pdf. Pages 11 to 19 (Mar 1686 to Aug 1699) all read: no others. Pages 1-10 and 20 on unread.
+- Catherin, born 13 Mar 1690, probably his. Ralph (77 in Nov 1767, so born about Nov 1689 to Nov 1690) clashes with her unless a twin or his age was wrong.
+- A Joseph, son of Robert LOCK, was buried there 29 Mar 1696: near Josias's partner Richard Lock?
+- St Nicholas Without: only the Isaac entry of 1700 (whole text searched). Josias had just such ties to the area, so 'Isaac' looks more like a slip for Josias.
+- BAPTISMS NOT FOUND: file names tried with bap, bapt, bp, baptisms, birth, bir, chr. Search irishgenealogy.ie church records for Kennington, Dublin, baptism 1680-1700, and open the image link.

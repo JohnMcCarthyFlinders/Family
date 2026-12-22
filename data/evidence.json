@@ -5555,5 +5555,67 @@
   "h": 783,
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-4SXL-4",
   "via": "Registry of Deeds, via FamilySearch (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-nicholas-within-burials-1689",
+  "file": "media/evidence/nicholas-within-burials-1689.jpg",
+  "thumb": "media/evidence/thumb/nicholas-within-burials-1689.jpg",
+  "title": "Burials at St Nicholas Within, Dublin: Theobald and Deborah Kennington, 1689-90",
+  "cat": "record",
+  "date": "7 Oct 1689",
+  "place": "St Nicholas Within, Dublin, Ireland",
+  "desc": "Theobald on 7 October 1689 and Deborah on 15 February following, children of the Rev. Josias Kennington. Found by John McCarthy.",
+  "year": 1689,
+  "people": [
+   "I262558356155",
+   "IKENTHEOBALD1689",
+   "IKENDEBORAH1690"
+  ],
+  "prim": [],
+  "w": 740,
+  "h": 794,
+  "url": "https://www.irishgenealogy.ie/files/church/nicholaswithin-japmd11-bur-14.pdf",
+  "via": "Printed register, irishgenealogy.ie (read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-nicholas-within-burials-1690",
+  "file": "media/evidence/nicholas-within-burials-1690.jpg",
+  "thumb": "media/evidence/thumb/nicholas-within-burials-1690.jpg",
+  "title": "Burial at St Nicholas Within, Dublin: Jane Kennington, 30 July 1690",
+  "cat": "record",
+  "date": "30 Jul 1690",
+  "place": "St Nicholas Within, Dublin, Ireland",
+  "desc": "The first of two daughters called Jane.",
+  "year": 1690,
+  "people": [
+   "I262558356155",
+   "IKENJANE1690"
+  ],
+  "prim": [],
+  "w": 726,
+  "h": 600,
+  "url": "https://www.irishgenealogy.ie/files/church/nicholaswithin-japmd11-bur-15.pdf",
+  "via": "Printed register, irishgenealogy.ie (read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-nicholas-within-burials-1692",
+  "file": "media/evidence/nicholas-within-burials-1692.jpg",
+  "thumb": "media/evidence/thumb/nicholas-within-burials-1692.jpg",
+  "title": "Burials at St Nicholas Within, Dublin: Jane and Thomas Kennington, 1692-94",
+  "cat": "record",
+  "date": "12 Jun 1692",
+  "place": "St Nicholas Within, Dublin, Ireland",
+  "desc": "The second Jane on 12 June 1692 and Thomas on 21 January 1693/4.",
+  "year": 1692,
+  "people": [
+   "I262558356155",
+   "IKENJANE1692",
+   "IKENTHOMAS1694"
+  ],
+  "prim": [],
+  "w": 736,
+  "h": 1228,
+  "url": "https://www.irishgenealogy.ie/files/church/nicholaswithin-japmd11-bur-16.pdf",
+  "via": "Printed register, irishgenealogy.ie (read 23 Dec 2026)"
  }
 ]
