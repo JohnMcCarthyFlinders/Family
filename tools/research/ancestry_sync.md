@@ -342,5 +342,5 @@ Not yet put on Ancestry: the notes, and the three register images (they are alre
 - [x] Every cutting in research_newspapers.py is on Ancestry (30, on 16 people; each gallery reloaded and checked), except John O'Neill of South Boston, who is not on Ancestry because the link is tentative.
 - [x] New people: James O'Neill's sons Eamonn 262823598649, Philip (Phil) 262823598663, Hugh 262823598667; Philip O'Neill's sons Philip 262823598688, Patrick 262823598693, E. B. (Christian Brother) 262823598704; Norah O'Neill (Mrs Walsh) 262823598744; Mary (Betty) Kickham 262823598759.
 - [x] Deaths: James O'Neill 24 Oct 1922; Elizabeth P Daniel 262823365652, 8 Jul 1949. Marriage of 1896: St John's Cathedral, Limerick.
-- [ ] Four Ahern cuttings of the sixth newspaper run, for Michael Ahern 262553312930.
+- [x] Four Ahern cuttings of the sixth newspaper run, for Michael Ahern 262553312930.
 - [ ] Not on Ancestry: James O'Neill's wife (probably a Gleeson), burials and occupations of the new people, the notes and stories.
