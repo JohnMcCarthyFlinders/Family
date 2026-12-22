@@ -1088,6 +1088,7 @@ def apply(d):
     oneill_boston_22dec2026(d)
     familysearch_deeds_22dec2026(d)
     josias_dublin_23dec2026(d)
+    isaac_1700_23dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -3412,6 +3413,15 @@ def josias_dublin_23dec2026(d):
     note(J, "Five of his children were buried at St Nicholas Within, Dublin, between October 1689 and January 1694: Theobald, Deborah, two called Jane, and Thomas. The first page was found by John McCarthy on 23 Dec 2026. A Catherine Kennington born there on 13 March 1690 was very probably his too, but the index names no parents. Burial pages for March 1686 to August 1699 were read; there are no other Kenningtons.")
     note("I262558352597", "A caution about Josias as his father, 23 Dec 2026. Ralph was said to be 77 when he died in November 1767, which puts his birth between late 1689 and late 1690. If Catherine, born in Dublin on 13 March 1690, was Josias's daughter, Ralph cannot have been born to the same mother in that window unless he was her twin or his age was a year or more out. Ages at death were often wrong, so this weakens the theory without ending it. Ralph is not in the burial register. The baptisms need to be read.")
     LOG.append("Six children added to the Rev. Josias Kennington from St Nicholas Within, Dublin: Theobald, Deborah, Jane, Jane and Thomas (burials 1689-1694) and probably Catherine (born 1690).")
+
+
+def isaac_1700_23dec2026(d):
+    """The Monck-Godfrey marriage of April 1700 (page sent by John). Runs once."""
+    J = "I262558356155"
+    if any("Monck" in n for n in d["notes"].get(J, [])):
+        return
+    note(J, "Possibly this Josias: in April 1700 Captain Charles Monck and Madam Deborah Godfrey 'were married by Mr Isaac Kennington, minister' (Register of St Nicholas Without, Dublin, printed 1912, p. 86). No Isaac Kennington has been found among the Irish clergy records searched so far. Deborah Lowther, daughter of a Lord Mayor of Dublin, was the wife of William Godfrey of Bushfield, Co. Kerry, which is in Josias's parish of Kilcolman. If the bride was William's widow, she was Josias's own parishioner, and 'Isaac' is probably a misreading of his name. William's death date and her second marriage are not confirmed.")
+    LOG.append("Note on the Monck-Godfrey marriage of April 1700 added to the Rev. Josias Kennington.")
 
 
 def lizzie_birth_21dec2026(d):

@@ -5617,5 +5617,24 @@
   "h": 1228,
   "url": "https://www.irishgenealogy.ie/files/church/nicholaswithin-japmd11-bur-16.pdf",
   "via": "Printed register, irishgenealogy.ie (read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-nicholas-without-marriage-1700",
+  "file": "media/evidence/nicholas-without-marriage-1700.jpg",
+  "thumb": "media/evidence/thumb/nicholas-without-marriage-1700.jpg",
+  "title": "Marriage by 'Mr Isaac Kennington, minister', Dublin, April 1700",
+  "cat": "record",
+  "date": "Apr 1700",
+  "place": "St Nicholas Without, Dublin, Ireland",
+  "desc": "Captain Charles Monck and Madam Deborah Godfrey, St Nicholas Without. The minister may be Josias, with his name misread. Found by John McCarthy.",
+  "year": 1700,
+  "people": [
+   "I262558356155"
+  ],
+  "prim": [],
+  "w": 630,
+  "h": 1055,
+  "url": "https://archive.org/details/registerofstnich00dubl",
+  "via": "The Register of St Nicholas Without, Dublin (1912), p. 86, archive.org"
  }
 ]
