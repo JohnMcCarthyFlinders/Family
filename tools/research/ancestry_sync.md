@@ -350,3 +350,6 @@ Not yet put on Ancestry: the notes, and the three register images (they are alre
 - Uploaded: death and marriage registers for John and Thomas, the Cork Examiner cutting (John), six court bills (Josias 262558356155, four; Thomas 262558356274, two), the Ballycarnane sale (Eamonn 262823598649).
 - Not on Ancestry: marriage dates and places, occupations, burials and notes for these people.
 - FamilySearch deeds (22 Dec 2026): Francis Gamble 262823601795 (father of Eliza 262823388097), his son William 262823601812 and William's wife Jane Thompson 262823601830 added. Uploaded: Milltown lease (Ralph 262558352597), Captain Thomas's sale (Thomas 262558356274), the 1875 settlement (Eliza). Not on Ancestry: Francis's will, the 1855 grant, William's marriage date, Ralph's Milltown residence.
+
+## 23 Dec 2026: Josias Kennington's Dublin children
+Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, Catherine 262823614579 (probable), Jane (d. 1690) 262823614597, Jane (d. 1692) 262823614642, Thomas (d. 1694) 262823614668. Deaths entered as 'bef' the burial date. The three register pages are in Josias's gallery only, not yet in the children's.
