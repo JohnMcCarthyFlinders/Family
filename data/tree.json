@@ -24503,14 +24503,14 @@
     {
      "type": "BIRT",
      "label": "Birth",
-     "date": "13 Mar 1690",
+     "date": "13 Mar 1690/91",
      "sort": [
-      1690,
+      1691,
       3,
       13
      ],
      "place": "St Nicholas Within, Dublin, Ireland",
-     "note": "Ireland, Select Births and Baptisms (Ancestry 2533/4001574): Catherin Kennington, baptised 20 March 1690. The index names no parents"
+     "note": "Baptised 20 March, St Nicholas Within, Dublin, book 2, p. 11, entry 30; father 'Reverand Kennington' (irishgenealogy.ie, DU-CI-BA-155776). That index says 1691; Ancestry's (2533/4001574) says 1690. In the old calendar the year changed on 25 March, so March 1690 could mean 1691. The page itself has not been seen"
     }
    ],
    "media": [],
@@ -27711,7 +27711,7 @@
    "Marriage place (Waterford Cathedral) added from Tony Kennington's research.",
    "Probably this Ralph: a Ralph Kennington is the first defendant in a bill in the Court of Exchequer entered on 14 August 1733 by Pierce Hughes. The others were George Nixon, Walter Power and his wife, Redmond Fitzgerald and his wife, and Mary, widow of Edmond Prendergast. The bill book does not say what the case was about.",
    "Probably this Ralph, 22 Dec 2026: on 28 June 1748 George Nixon of Newtown, Co. Wexford, leased the towns and lands of Milltown and Mocully, in the barony of Knocktopher, to John Tovey of Lismatigue, 'in as full and ample manner as the same was lately held by Ralph Kennington'. The rent was £90 a year. The lease says 612 plantation acres, but deeds of 1703 and 1761 give 170 acres with 200 acres of common, so much of it was rough ground. George Nixon was also sued with Ralph Kennington in the Exchequer in 1733, so the Exchequer defendant and the Milltown tenant were surely the same man. No other Ralph Kennington is known in Kilkenny then, but no record ties this one to Rathkieran by name.",
-   "A caution about Josias as his father, 23 Dec 2026. Ralph was said to be 77 when he died in November 1767, which puts his birth between late 1689 and late 1690. If Catherine, born in Dublin on 13 March 1690, was Josias's daughter, Ralph cannot have been born to the same mother in that window unless he was her twin or his age was a year or more out. Ages at death were often wrong, so this weakens the theory without ending it. Ralph is not in the burial register. The baptisms need to be read."
+   "Josias as his father, corrected 23 Dec 2026. Ralph was said to be 77 when he died in November 1767, which puts his birth between late 1689 and late 1690. Josias's daughter Catherine was born on 13 March of either 1690 or 1691: two indexes disagree. If 1691, Ralph could have been born to the same mother in the first half of that window, up to about June 1690. If 1690, he does not fit unless they were twins or his age was wrong. Ralph is not in the burial register. The baptism page needs to be read."
   ],
   "I262553185312": [
    "Removed a death date of 6 Oct 1895. It comes from a 1909 will-calendar entry for a different Moses Kennington, a farmer of Ballyglassoon who died on 6 Oct 1894 aged 82 and whose estate was administered by Ralph Kennington, probably his son, a bachelor farmer (about 1839-1917). This Moses is the shoemaker whose son Ralph married at Fiddown in 1860; his own death date is not yet known."
@@ -28616,7 +28616,8 @@
   "Two O'Neill brothers proved in Massachusetts: John of South Boston, the Fenian (died 6 October 1877), and Thomas of Somerville (1842-1909), sons of Edmund O'Neill and Mary McCarthy. Thomas's wife, five children and a daughter-in-law added.",
   "Deeds: Ralph Kennington lately tenant of 612 acres at Milltown, Knocktopher (1748); Captain Thomas Kennington sold his Monaghan land to Edmond Leach (1657); Francis Gamble of Cullinagh (d. 3 May 1874), Eliza Kennington's father, and his son William added.",
   "Six children added to the Rev. Josias Kennington from St Nicholas Within, Dublin: Theobald, Deborah, Jane, Jane and Thomas (burials 1689-1694) and probably Catherine (born 1690).",
-  "Note on the Monck-Godfrey marriage of April 1700 added to the Rev. Josias Kennington."
+  "Note on the Monck-Godfrey marriage of April 1700 added to the Rev. Josias Kennington.",
+  "Catherine Kennington: father confirmed as the Rev. Kennington, and her birth year given as 1690/91."
  ],
  "merged": {
   "I262552335896": "I262552335905",

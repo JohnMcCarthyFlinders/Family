@@ -5636,5 +5636,25 @@
   "h": 1055,
   "url": "https://archive.org/details/registerofstnich00dubl",
   "via": "The Register of St Nicholas Without, Dublin (1912), p. 86, archive.org"
+ },
+ {
+  "id": "ev-catherine-kennington-baptism-1691",
+  "file": "media/evidence/catherine-kennington-baptism-1691.jpg",
+  "thumb": "media/evidence/thumb/catherine-kennington-baptism-1691.jpg",
+  "title": "Baptism index entry: Catherine Kennington, St Nicholas Within, Dublin",
+  "cat": "record",
+  "date": "20 Mar 1691",
+  "place": "St Nicholas Within, Dublin, Ireland",
+  "desc": "Father 'Reverand Kennington'. Book 2, page 11, entry 30; record DU-CI-BA-155776. Found by John McCarthy.",
+  "year": 1691,
+  "people": [
+   "IKENCATHERIN1690",
+   "I262558356155"
+  ],
+  "prim": [],
+  "w": 1400,
+  "h": 934,
+  "url": "https://www.irishgenealogy.ie/",
+  "via": "irishgenealogy.ie church records"
  }
 ]

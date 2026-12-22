@@ -17,10 +17,10 @@ B = {J: """**Five small graves in Dublin.** The register of St Nicholas Within, 
 - A second Jane was buried on 12 June 1692.
 - Thomas was buried on 21 January 1694.
 
-A Catherine Kennington was born in the parish on 13 March 1690, a month after Deborah's burial. She was very probably his as well, and she is not among the burials up to 1699. In May 1694 he was appointed to new parishes in Kerry.
+His daughter Catherine was born in the parish on 13 March of 1690 or 1691 (the indexes disagree) and baptised a week later. She is not among the burials up to 1699. In May 1694 he was appointed to new parishes in Kerry.
 
 **A Dublin wedding in 1700?** In April 1700 Captain Charles Monck and Madam Deborah Godfrey were married in Dublin by "Mr Isaac Kennington, minister". No Isaac Kennington is otherwise known. A Deborah was the wife of William Godfrey of Bushfield, the big house in Josias's own Kerry parish. If this bride was William's widow, the minister was probably Josias, with his name misread. That is likely but not proved.""",
- "I262558352597": """**Was he a son of Josias?** Josias was in Dublin when Ralph was born, burying five children there between 1689 and 1694. But the dates are awkward. Ralph's age at death puts his birth between late 1689 and late 1690, and a Catherine who was probably Josias's daughter was born on 13 March 1690. Unless they were twins, or Ralph's age was out by a year or more, he does not fit. The baptism register may settle it."""}
+ "I262558352597": """**Was he a son of Josias?** Josias was in Dublin when Ralph was born, burying five children there between 1689 and 1694. Ralph's age at death puts his birth between late 1689 and late 1690. Josias's daughter Catherine was born on 13 March, but one index says 1690 and another 1691. If it was 1691, Ralph could be her brother, born by about June 1690. If it was 1690, he does not fit unless they were twins or his age was wrong. The baptism register may settle it."""}
 if __name__ == "__main__":
     E = load("evidence.json"); have = {x["id"] for x in E}; P = load("tree.json")["people"]; X = load("research.json"); Q = X.get("people", X)
     for n, k, date, title, desc, who in C:
@@ -36,6 +36,10 @@ if __name__ == "__main__":
         f = f"media/evidence/{n}.jpg"; w, h = Image.open(os.path.join(D, f)).size
         E.append({"id": "ev-" + n, "file": f, "thumb": f"media/evidence/thumb/{n}.jpg", "title": t, "cat": "record", "date": "Apr 1700", "place": "St Nicholas Without, Dublin, Ireland", "desc": ds, "year": 1700, "people": [J], "prim": [], "w": w, "h": h, "url": u, "via": "The Register of St Nicholas Without, Dublin (1912), p. 86, archive.org"})
     if not any(x.get("url") == u for x in Q[J]["records"]): Q[J]["records"].append({"label": t, "url": u})
+    n = "catherine-kennington-baptism-1691"
+    if "ev-" + n not in have:
+        f = f"media/evidence/{n}.jpg"; w, h = Image.open(os.path.join(D, f)).size
+        E.append({"id": "ev-" + n, "file": f, "thumb": f"media/evidence/thumb/{n}.jpg", "title": "Baptism index entry: Catherine Kennington, St Nicholas Within, Dublin", "cat": "record", "date": "20 Mar 1691", "place": "St Nicholas Within, Dublin, Ireland", "desc": "Father 'Reverand Kennington'. Book 2, page 11, entry 30; record DU-CI-BA-155776. Found by John McCarthy.", "year": 1691, "people": ["IKENCATHERIN1690", J], "prim": [], "w": w, "h": h, "url": "https://www.irishgenealogy.ie/", "via": "irishgenealogy.ie church records"})
     for k, t in B.items():
         if t not in Q[k]["bio"]: Q[k]["bio"] = (Q[k]["bio"].strip() + "\n\n" + t).strip()
     dump(E, "evidence.json"); dump(X, "research.json")

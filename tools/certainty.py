@@ -48,7 +48,7 @@ OVERRIDES = {
     "IKENJANE1690>I262558356155": ("proven", "The burial register of St Nicholas Within, Dublin, names Josias Kennington as the father."),
     "IKENJANE1692>I262558356155": ("proven", "The burial register of St Nicholas Within, Dublin, names Josias Kennington as the father."),
     "IKENTHOMAS1694>I262558356155": ("proven", "The burial register of St Nicholas Within, Dublin, names Josias Kennington as the father."),
-    "IKENCATHERIN1690>I262558356155": ("probable", "Baptised in the parish where Josias was burying his other children in the same months; the index names no parents."),
+    "IKENCATHERIN1690>I262558356155": ("proven", "The baptism record names the father as the Rev. Kennington, in the parish where the Rev. Josias Kennington was burying his children in the same years."),
     "IONEILLTHOMAS1842>IONEILLEDMUND": ("proven", "His death return (1909) names Edmund O'Neill and Mary McCarthy, and his Killeagh baptism (1842) agrees."),
     "IONEILLTHOMAS1842>IMCCARTHYMARY_ON": ("proven", "His death return (1909) names Edmund O'Neill and Mary McCarthy, and his Killeagh baptism (1842) agrees."),
     "IONEILLJOHN_BOSTON>IONEILLEDMUND": ("proven", "His Boston death (1877) and marriage (1869) records name his parents as Edmund and Mary; the date and street match the newspaper's John O'Neill of Killeagh."),

@@ -35,8 +35,8 @@ On 23 Dec 2026 GitHub reported this repo as **public**. The live site is encrypt
 - Read the image before attaching a parent. Log every search. In-person archive work goes in `TODO_later.md`.
 
 ## 4. State of the tree
-- 530 people, 152 families, 276 record images. Parent links: **215 proven, 146 probable, 406 tentative**.
-- Ancestry is up to date for people, dates and most images (`ancestry_sync.md`). Not there: marriage facts, occupations, wills and notes for people added on 22-23 Dec; the register pages on the galleries of Josias Kennington's six Dublin children (they are on Josias's).
+- 530 people, 152 families, 277 record images. Parent links: **216 proven, 145 probable, 406 tentative**.
+- Ancestry is up to date for people, dates and most images (`ancestry_sync.md`). To correct there: Catherine Kennington (262823614579) has 13 Mar 1690, should show 1690/91, and needs the baptism image. Not there: marriage facts, occupations, wills and notes for people added on 22-23 Dec; the register pages on the galleries of Josias Kennington's six Dublin children (they are on Josias's).
 - To change data: write a run-once function in `tools/corrections.py` before `lizzie_birth_21dec2026`, register it in `apply()` after `isaac_1700_23dec2026`, and run it once on `data/tree.json` (merge `C.NOTES` and `C.LOG`; keep `indent=1`). The GEDCOM is not in the workspace, so do not rebuild from it. Evidence and biographies: copy the pattern of `tools/research/research_nicholas_within.py`. Then `python3 -I tools/certainty.py` and `python3 tools/sides.py`. Hand decisions go in `OVERRIDES` in `certainty.py`. When rewording a biography paragraph, remove the old one from `research.json` or it appears twice.
 
 ## 5. Research leads, when it resumes
@@ -49,7 +49,7 @@ Free and worth doing:
 4. Philip O'Neill of Ballydaniel as a relative of Edmund; John O'Neill's four children in Boston; Killeagh marriages 1822-36 and 1840-45.
 5. Paid or in person: Anglesey estate papers, Rice's memoir of Father Peter O'Neill, the Abbeyleix register (`TODO_later.md`).
 
-**Kennington line, honestly:** Ralph (d. 1767) is the earliest proven ancestor. Josias as his father is now a little less likely, because a probable daughter was born in March 1690. Thomas and Hannah (1697) are only a guess. Full detail: `kennington_weak_links.md`.
+**Kennington line, honestly:** Ralph (d. 1767) is the earliest proven ancestor. Josias as his father is open: his daughter Catherine (father proven, DU-CI-BA-155776, book 2 p. 11 entry 30) was born 13 March 1690 or 1691. Ralph fits if 1691, not if 1690. The page image would settle it. Thomas and Hannah (1697) are only a guess. Full detail: `kennington_weak_links.md`.
 
 Questions for John: is Violet (d. 1939, aged 19) the Ellen of the 1926 census? What was Al's exact birth date?
 

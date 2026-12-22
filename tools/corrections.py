@@ -1089,6 +1089,7 @@ def apply(d):
     familysearch_deeds_22dec2026(d)
     josias_dublin_23dec2026(d)
     isaac_1700_23dec2026(d)
+    catherine_1691_23dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -3422,6 +3423,21 @@ def isaac_1700_23dec2026(d):
         return
     note(J, "Possibly this Josias: in April 1700 Captain Charles Monck and Madam Deborah Godfrey 'were married by Mr Isaac Kennington, minister' (Register of St Nicholas Without, Dublin, printed 1912, p. 86). No Isaac Kennington has been found among the Irish clergy records searched so far. Deborah Lowther, daughter of a Lord Mayor of Dublin, was the wife of William Godfrey of Bushfield, Co. Kerry, which is in Josias's parish of Kilcolman. If the bride was William's widow, she was Josias's own parishioner, and 'Isaac' is probably a misreading of his name. William's death date and her second marriage are not confirmed.")
     LOG.append("Note on the Monck-Godfrey marriage of April 1700 added to the Rev. Josias Kennington.")
+
+
+def catherine_1691_23dec2026(d):
+    """Catherine Kennington's baptism record (sent by John): father 'Reverand Kennington', 1691. Runs once."""
+    p = d["people"].get("IKENCATHERIN1690")
+    if not p or any("DU-CI-BA-155776" in (e.get("note") or "") for e in p["events"]):
+        return
+    e = p["events"][0]
+    e["date"], e["sort"] = "13 Mar 1690/91", [1691, 3, 13]
+    e["note"] = "Baptised 20 March, St Nicholas Within, Dublin, book 2, p. 11, entry 30; father 'Reverand Kennington' (irishgenealogy.ie, DU-CI-BA-155776). That index says 1691; Ancestry's (2533/4001574) says 1690. In the old calendar the year changed on 25 March, so March 1690 could mean 1691. The page itself has not been seen"
+    old = "A caution about Josias as his father"
+    for k, new in (("I262558352597", "Josias as his father, corrected 23 Dec 2026. Ralph was said to be 77 when he died in November 1767, which puts his birth between late 1689 and late 1690. Josias's daughter Catherine was born on 13 March of either 1690 or 1691: two indexes disagree. If 1691, Ralph could have been born to the same mother in the first half of that window, up to about June 1690. If 1690, he does not fit unless they were twins or his age was wrong. Ralph is not in the burial register. The baptism page needs to be read."),):
+        d["notes"][k] = [n for n in d["notes"].get(k, []) if not n.startswith(old)]
+        note(k, new)
+    LOG.append("Catherine Kennington: father confirmed as the Rev. Kennington, and her birth year given as 1690/91.")
 
 
 def lizzie_birth_21dec2026(d):
