@@ -13,7 +13,7 @@ On 23 Dec 2026 GitHub reported this repo as **public**. The live site is encrypt
 - Views, chosen by the address hash in `route()`: `viewPerson`, `viewChart` (landing view), `viewMap`, `viewLifespans`, `viewSurnames`, `viewPlaces`, `viewSources`. Also a sidebar list, search, pinned cards ("desk"), a help box and the Share menu.
 - Data, all in `data/`: `tree.json` (people, families, notes, corrections), `research.json` (biographies, records, checks, searches), `evidence.json` (record images), `media.json` (family photos), `pics.json`, `certainty.json`, `religion.json`, `places.json`, `geo.json`. `data/paternal/` and `data/maternal/` are filtered copies made by `tools/sides.py`.
 - Two breakpoints only, both at 860 px. Relatives will open it on phones, so test there.
-- **Preview:** `python3 -m http.server` in the repo root. With no `data/crypt.json` the page reads the plain files and shows no password box. Playwright with Chromium works in the workspace for screenshots.
+- **Preview:** `python3 -m http.server` in the repo root. With no `data/crypt.json` the page reads the plain files and shows no password box. Playwright works in the workspace for screenshots (person pages tested 23 Dec). The workspace cannot reach cdnjs or Google Fonts, so the chart and map fail there and fonts fall back: `npm install d3@7.9.0 leaflet@1.9.4` outside the repo and use Playwright's `page.route` to serve those files for the cdnjs addresses.
 - `publish.py` copies only `index.html`, `media/` and `data/**/*.json`. **If the redesign adds CSS, JS or other files, publish.py must be taught to copy them** or the live site will break. `.github/scripts/preflight.py` also checks the build.
 
 ### Things a redesign must keep
