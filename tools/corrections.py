@@ -1076,6 +1076,7 @@ def apply(d):
     hints_siblings4_22dec2026(d)
     hints_siblings5_22dec2026(d)
     kennington_worcester_22dec2026(d)
+    olive_kennington_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2960,6 +2961,22 @@ def kennington_worcester_22dec2026(d):
     note("I262557482012", "Lead, not accepted: a Catholic baptism of John, son of Michael Kickham and Catherine Egan. The date and place need checking.")
     note("I262557482016", "Lead, not accepted: a Catholic baptism of Philip, son of Michael Walsh and Catherine Kickham. The date and place need checking.")
     LOG.append("Henry Kennington (b. about 1790): wrong 1864 Massachusetts death removed; wife Margaret Lindon, son Moses of Worcester, Massachusetts, and Moses's family added. Mary Kennington, wife of Joseph Doherty (1848), added. Details for John and Ellen Kickham and John Acheson.")
+
+
+
+def olive_kennington_22dec2026(d):
+    """Olive Kennington of The Avenue, Piltown, is Ralph and Maria's daughter Margaret Alice (b. 1918). Runs once."""
+    P = d["people"]
+    p = P.get("IKENMARGARETA1918")
+    if not p or "Olive" in p.get("aka", []):
+        return
+    p["aka"].append("Olive")
+    note("IKENMARGARETA1918", "Known as Olive. The Munster Express of 28 December 1934 reports a children's Christmas party on Sunday 16 December at the home of Mrs R. Kennington, The Avenue, Piltown, where Olive, Emily and Phyllis Kennington of The Avenue danced, and Olive and Emily acted in two plays. Mrs R. Kennington is Maria, wife of Ralph the blacksmith, and Emily and Phyllis are her daughters. Of the four daughters in the 1926 census only Ethel Jane and Margaret Alice are left to be Olive.")
+    note("IKENMARGARETA1918", "That Olive was Margaret Alice, not Ethel Jane, rests on another Ancestry member's tree, which has a Margaret Olive, daughter of Ralph Kennington and Maria Power, born in 1918. The birth index reads 'Margaret Alice'; the register image should show whether 'Alice' is a misreading of 'Olive'.")
+    note("IKENMARGARETA1918", "At 13 she won first prize for sewing in the Piltown school classes (Kilkenny People, 24 September 1932). Later, while still Miss Kennington, she left for an appointment in England; the paper called her a fearless horsewoman with the Kilkenny and Kilmoganny hunts (cutting, paper and date not yet known).")
+    note("IKENMARGARETA1918", "PROBABLE marriage: the same member's tree makes her the wife of Edward O'Dea, living at Piltown in 1946, and gives her death as 20 January 2002 at Kilmeadan, Co. Waterford. An Olive O'Dea witnessed her brother John's wedding at Piltown on 19 January 1948 (Jim Kennington's notes). No marriage or death record has been seen.")
+    note("IPOWERMARIA1894", "As Mrs R. Kennington, The Avenue, she organised a Christmas tree and concert for more than sixty local children at her home on Sunday 16 December 1934 (Munster Express, 28 December 1934, page 8).")
+    LOG.append("Margaret Alice Kennington (b. 1918) identified as Olive Kennington of The Avenue, Piltown, from newspaper cuttings found by John.")
 
 
 def lizzie_birth_21dec2026(d):

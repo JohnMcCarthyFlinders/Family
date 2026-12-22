@@ -1,5 +1,65 @@
 [
  {
+  "id": "ev-kennington-olive-left-for-england",
+  "file": "media/evidence/kennington-olive-left-for-england.jpg",
+  "thumb": "media/evidence/thumb/kennington-olive-left-for-england.jpg",
+  "title": "Miss Olive Kennington leaves for England: newspaper cutting, undated",
+  "cat": "record",
+  "date": "",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Miss Olive Kennington, The Avenue, has left to take up an appointment in England; popular in the hunting field and a fearless horsewoman with the Kilkenny and Kilmoganny packs. Paper and date not yet known.",
+  "year": 1940,
+  "people": [
+   "IKENMARGARETA1918"
+  ],
+  "prim": [],
+  "w": 711,
+  "h": 376,
+  "url": "",
+  "via": "Newspaper cutting found by John McCarthy (paper and date to be added)"
+ },
+ {
+  "id": "ev-kennington-olive-1932-sewing",
+  "file": "media/evidence/kennington-olive-1932-sewing.jpg",
+  "thumb": "media/evidence/thumb/kennington-olive-1932-sewing.jpg",
+  "title": "Olive Kennington, first for sewing: Kilkenny People, 24 September 1932",
+  "cat": "record",
+  "date": "24 Sep 1932",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Home industries, school classes, Piltown: sewing, class II, Olive Kennington first.",
+  "year": 1932,
+  "people": [
+   "IKENMARGARETA1918"
+  ],
+  "prim": [],
+  "w": 570,
+  "h": 309,
+  "url": "",
+  "via": "Kilkenny People, 24 September 1932, page 5 (found by John McCarthy)"
+ },
+ {
+  "id": "ev-kennington-olive-1934-concert",
+  "file": "media/evidence/kennington-olive-1934-concert.jpg",
+  "thumb": "media/evidence/thumb/kennington-olive-1934-concert.jpg",
+  "title": "Children's entertainment at The Avenue, Piltown: Munster Express, 28 December 1934",
+  "cat": "record",
+  "date": "28 Dec 1934",
+  "place": "The Avenue, Piltown, Kilkenny, Ireland",
+  "desc": "Christmas tree and concert on Sunday 16 December 1934 at the home of Mrs R. Kennington, The Avenue. Phyllis, Emily and Olive Kennington danced; Olive and Emily acted in two plays.",
+  "year": 1934,
+  "people": [
+   "IKENMARGARETA1918",
+   "IPOWERMARIA1894",
+   "IKENEMILY1920",
+   "IKENPHYLLIS1926"
+  ],
+  "prim": [],
+  "w": 550,
+  "h": 859,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19341228.1.8",
+  "via": "Munster Express, 28 December 1934, page 8 (Irish News Archive; found by John McCarthy)"
+ },
+ {
   "id": "ev-kennington-mary-egan-1888-death",
   "file": "media/evidence/kennington-mary-egan-1888-death.jpg",
   "thumb": "media/evidence/thumb/kennington-mary-egan-1888-death.jpg",
