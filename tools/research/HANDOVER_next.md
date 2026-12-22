@@ -44,6 +44,7 @@ On 23 Dec 2026 GitHub reported this repo as **public**. The live site is encrypt
 
 Free and worth doing:
 1. **St Nicholas Within baptisms, 1685-1695** (Ralph? Catherine's parents? Josias's wife?). Three routes: the irishgenealogy.ie church search for Kennington, Dublin (John found the burial page there; it links to the page image); FamilySearch film 990093; the Virtual Treasury item PUB-CHURCH-1889-StNicholasWithin when that site recovers.
+   - John's search of the Dublin baptisms (23 Dec) gave only Catherine, and Sarah (1745) and Joseph (1749), children of a Thomas and Mary, probably the silk weaver. No Ralph. Next: search first name Ralph alone, 1689-91, and other spellings. Those two are logged in `kennington_weak_links.md`, not in the tree.
 2. When William Godfrey of Bushfield died, and whether his widow Deborah married Captain Charles Monck in 1700. That would show that "Isaac" Kennington was Josias.
 3. NAI tithe books and the Virtual Treasury, both down in December: recheck.
 4. Philip O'Neill of Ballydaniel as a relative of Edmund; John O'Neill's four children in Boston; Killeagh marriages 1822-36 and 1840-45.
