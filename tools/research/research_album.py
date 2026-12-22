@@ -18,7 +18,7 @@ Margaret Kennington, the only daughter of Percy Kennington and Olivia Carr, was 
 
 chk("I262552053461", f"The {ALB} calls him Jimmy and has him at Stoneyford School with his brothers and sister, in a 1945 snapshot with Bobby and Al, and in a 1960s portrait. His wife and children are not yet in the tree; his 2009 death notice names no relatives.",
     """
-James ("Jimmy") Kennington, the eldest child of Percy Kennington and Olivia Carr, was born in 1938 and registered at Thomastown, Co. Kilkenny. He grew up at Blackbog, near Kilmoganny, and went to Stoneyford School with his brothers and his sister Margaret. He worked for the Ulster Bank and later lived at Dunmore Upper, near Kilkenny, where he died on 1 August 2009. After a funeral service at St Paul's Church, Piltown, he was buried in the churchyard there.
+James ("Jimmy") Kennington, a son of Percy Kennington and Olivia Carr, was born in 1938 and registered at Thomastown, Co. Kilkenny. He grew up at Blackbog, near Kilmoganny, and went to Stoneyford School with his brothers and his sister Margaret. He worked for the Ulster Bank and later lived at Dunmore Upper, near Kilkenny, where he died on 1 August 2009. After a funeral service at St Paul's Church, Piltown, he was buried in the churchyard there.
 """)
 
 KIDS = (f"The {ALB} shows Al, Bobby, Jimmy and Margaret going to Stoneyford School together, and Al, Bobby and Jimmy photographed together in 1945. "

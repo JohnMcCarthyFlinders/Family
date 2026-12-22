@@ -1079,6 +1079,7 @@ def apply(d):
     olive_kennington_22dec2026(d)
     kennington_cuttings_22dec2026(d)
     kennington_newspapers_22dec2026(d)
+    ellie_jenny_josias_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -3070,6 +3071,57 @@ def kennington_newspapers_22dec2026(d):
     P["IKENMARGARETG1898"].setdefault("aka", []).append("Gertie")
     setev("IKENRICHARD1908", "DEAT", "26 Dec 1992", [1992, 12, 26], "Kilkenny, Ireland", "Statutory notice, Irish Independent, 1 May 1993: Richard Kennington, late of Rosedale, Kilmacow, formerly of Ballygown, Piltown; probate granted 16 April 1993")
     LOG.append("Kennington newspaper notices, 1865-2009 (John's Piltown cuttings and the Blackbog search): deaths and burials added or corrected, Olive O'Dea confirmed, 'Jamie' corrected to Jenny, Violet identified as probably Ellen.")
+
+
+
+def ellie_jenny_josias_22dec2026(d):
+    """Ellie and Robert Daniel of Blackbog, Jenny, Sara, Al; Josias's lawsuits; the Kerry Joshuas. Runs once."""
+    P = d["people"]
+    e0 = P.get("IDANIELROBERT1919")
+    if not e0 or any(e["type"] == "DEAT" for e in e0["events"]):
+        return
+    LAB = {"DEAT": "Death", "BURI": "Burial", "BIRT": "Birth"}
+
+    def setev(pid, typ, date, sort, place, txt):
+        ev = {"type": typ, "label": LAB[typ], "date": date, "sort": sort, "place": place, "note": txt}
+        for i, e in enumerate(P[pid]["events"]):
+            if e["type"] == typ:
+                P[pid]["events"][i] = {**ev, **({"cites": e["cites"]} if e.get("cites") else {})}
+                return
+        P[pid]["events"].append(ev)
+
+    PC = "Piltown, Kilkenny, Ireland"
+    BB = "Blackbog, Kilmoganny, Kilkenny, Ireland"
+    GR = "Graigavine, Clonmore, Kilkenny, Ireland"
+    setev("IDANIELROBERT1919", "DEAT", "Feb 1952", [1952, 2, 0], BB, "Munster Express, 15 February 1952, page 6: died at his residence, Blackbog, aged over 82, after ailing for some time")
+    setev("IDANIELROBERT1919", "BURI", "Feb 1952", [1952, 2, 0], "Fiddown, Kilkenny, Ireland", "Munster Express, 15 February 1952: buried at Fiddown")
+    note("IDANIELROBERT1919", "The paper's age (over 82) would put his birth about 1869; the censuses of 1901 and 1926 put it about 1874.")
+    note("IDANIELROBERT1919", "A William Daniels, 'an extensive farmer' of Blackbog, died there on Sunday 24 March 1935 and was buried at Piltown (Munster Express, 29 March 1935). How he was related has not been worked out.")
+    setev("I262557103920", "DEAT", "27 Apr 1966", [1966, 4, 27], BB, "Irish Independent, 28 April 1966, page 15: Ellen Daniels, Blackbog, Piltown")
+    setev("I262557103920", "BURI", "29 Apr 1966", [1966, 4, 29], GR, "Irish Independent, 28 April 1966: service at Piltown Church on Friday, then burial at Graigavine")
+    note("I262557103920", "Known to the family as Aunt Ellie. John McCarthy understands that she owned Blackbog before her nephew Percy Kennington, his grandfather (2026). It fits: she and Robert had no children, Robert died there in 1952 and she died there in 1966. The deeds or her will would show when it passed to Percy.")
+    note("I262552053010", "Family memory (John McCarthy, 2026) is that Blackbog came to him from his aunt Ellie, the widow of Robert Daniel. She died there in April 1966.")
+    setev("IKENJAMIE1915", "DEAT", "abt Jan 2004", [2004, 1, 0], "Carrick-on-Suir, Tipperary, Ireland", "Munster Express, 6 February 2004, page 8: died 'some weeks ago' at the Suir Mount nursing home, aged 88")
+    setev("IKENJAMIE1915", "BURI", "abt Jan 2004", [2004, 1, 0], PC, "Munster Express, 6 February 2004: buried beside St Paul's Church, Piltown")
+    P["IKENJAMIE1915"].setdefault("aka", []).append("Jane Kennington")
+    note("IKENJAMIE1915", "Jenny was Jane Kennington, whose obituary is in the Munster Express of 6 February 2004: she worked in Nottingham until she retired, toured Europe and the Holy Land, came back to live in Waterford about 2002, and was 'the last existing member of the Kennington family, The Avenue'. Her age, 88, matches the daughter aged 11 in the 1926 census, and Percy's obituary of 1993 has his sister Jenny in England.")
+    # Percy and Olivia's children
+    setev("IKENSARA", "DEAT", "21 Mar 2024", [2024, 3, 21], "Withybush Hospital, Haverfordwest, Pembrokeshire, Wales", "Death notice, rip.ie, published 8 April 2024")
+    setev("IKENSARA", "BURI", "12 Apr 2024", [2024, 4, 12], PC, "Death notice, rip.ie: service at St Paul's Church, Piltown, and burial in the adjoining cemetery")
+    note("IKENSARA", "Married name Breen confirmed by her death notice: Sara Breen, née Kennington, of Pembroke, late of Blackbog; died peacefully after a brief illness (https://rip.ie/death-notice/sara-breen-kilkenny-kilmoganny-552605).")
+    setev("IKENAL", "BIRT", "abt 1936", [1936, 0, 0], "Ireland", "Aged 79 at his death in February 2016, if the notice is his")
+    setev("IKENAL", "DEAT", "21 Feb 2016", [2016, 2, 21], "St Martin's Road, Monkton, Pembroke, Pembrokeshire, Wales", "Tenby Observer, 26 February 2016, obituary columns: Albert Edward Kennington, aged 79, suddenly but peacefully at home")
+    note("IKENAL", "PROBABLY the Albert Edward Kennington of Monkton, Pembroke, who died on 21 February 2016 aged 79 (https://www.tenby-today.co.uk/news/obituary-columns-462251). Al's children lived at Pembroke Dock; his mother Olivia had a brother named Albert Edward Carr; and Al was alive in 2004 but is not named among the living in his sister Sara's notice of 2024. The notice names no relatives, so the family should confirm it. If it is right he was born in 1936 or early 1937 and was the eldest child.")
+    # John the blacksmith
+    note("I262557289516", "His wife may have been Ann Mathews. A John Kennington and Ann Mathews took out a marriage licence bond in the diocese of Waterford and Lismore in 1812, and another member's tree gives this John's wife as Anne Matthews. Richard, born about 1843, looks too late to be her son, so John may have married twice, or a generation may be missing.")
+    note("IGAMBLEELIZA1845", "Lead: a family tree at bellsite.id.au has her dying at Indianapolis, USA, in 1922, aged 82, with her children John (1868-1950), Robert Henry (1872-1957) and Susan (1881-1972) also dying there. That would explain why no Irish death can be found and why Richard was alone at Ballyglassoon in 1901. The same tree names her parents as Francis Gamble and Mary Acheson. American records are needed.")
+    # Ralph and Josias
+    note("I262558352597", "Probably this Ralph: a Ralph Kennington is the first defendant in a bill in the Court of Exchequer entered on 14 August 1733 by Pierce Hughes. The others were George Nixon, Walter Power and his wife, Redmond Fitzgerald and his wife, and Mary, widow of Edmond Prendergast. The bill book does not say what the case was about.")
+    note("I262558356155", "He spent years at law with Thomas Palmer, his father's successor at Kenmare. As 'Josias Kennington, clerk' he sued Palmer and several Kerry men in the Exchequer on 2 May 1684; Palmer sued him and Nicholas Mahony on 27 November 1699; and he sued Palmer again on 9 May 1702 (Exchequer bill books, images read 22 Dec 2026). Both held or claimed the livings around Kenmare and Kilgarvan, so tithes or church lands were probably at stake.")
+    note("I262558356155", "The Chancery case of 1697 had an earlier round: on 14 February 1694/5 Edmond Waddick sued Thomas Phillips, James, Earl of Anglesey, the Countess Dowager of Anglesey, Richard Lock and Josias Kennington in the Exchequer. He was probably involved as a clerk or agent.")
+    note("I262558356155", "Possible family: on 9 November 1703 Thomas Collins sued a Joshua Kennington and a Thomas Kennington, with Arthur and Terence Lavary, Denis Carthy, Dermod Cullane and others. Joshua may be a slip for Josias, or a relative; Thomas may be the Thomas of Faranagatt known in 1717.")
+    note("I262558356155", "The name lived on in his old parishes. Joshua Kennington, born about 1773 at Kiltallagh near Castlemaine, was a sergeant in the Kerry Militia for 37 years, was pensioned in October 1835 and died on 4 January 1848 aged 74. A James Kennington, corporal in the same regiment, was born about 1773 in what looks like the same parish. Later Joshuas were a Tralee shopkeeper (1846), a farmer near Tralee (1886) and an emigrant from Abbeydorney to Ohio (about 1865). They are probably descendants of the Kerry clergy family, but no record yet joins them to it, so they are not on the tree. See tools/research/kerry_kenningtons.md.")
+    LOG.append("Aunt Ellie and Robert Daniel of Blackbog, Jenny (Jane) Kennington, Sara Breen and probably Al Kennington: deaths added. New Exchequer cases for Josias and Ralph Kennington. Kerry Joshuas noted as possible kin.")
 
 
 def lizzie_birth_21dec2026(d):

@@ -9165,13 +9165,14 @@
     {
      "type": "DEAT",
      "label": "Death",
-     "date": "27 April 1966",
+     "date": "27 Apr 1966",
      "sort": [
       1966,
       4,
       27
      ],
-     "place": "Fiddown, Kilkenny, Ireland"
+     "place": "Blackbog, Kilmoganny, Kilkenny, Ireland",
+     "note": "Irish Independent, 28 April 1966, page 15: Ellen Daniels, Blackbog, Piltown"
     },
     {
      "type": "BAPM",
@@ -9206,6 +9207,18 @@
      ],
      "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
      "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Robert Daniels, 52, farmer, head, married 6 years; Ellen, 48, wife. Church of Ireland. No children recorded"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "29 Apr 1966",
+     "sort": [
+      1966,
+      4,
+      29
+     ],
+     "place": "Graigavine, Clonmore, Kilkenny, Ireland",
+     "note": "Irish Independent, 28 April 1966: service at Piltown Church on Friday, then burial at Graigavine"
     }
    ],
    "media": [],
@@ -18492,6 +18505,30 @@
      ],
      "place": "Blackbog, Boolyglass, Kilkenny, Ireland",
      "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Robert Daniels, 52, farmer, head, married 6 years; Ellen, 48, wife. Church of Ireland. No children recorded"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "Feb 1952",
+     "sort": [
+      1952,
+      2,
+      0
+     ],
+     "place": "Blackbog, Kilmoganny, Kilkenny, Ireland",
+     "note": "Munster Express, 15 February 1952, page 6: died at his residence, Blackbog, aged over 82, after ailing for some time"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "Feb 1952",
+     "sort": [
+      1952,
+      2,
+      0
+     ],
+     "place": "Fiddown, Kilkenny, Ireland",
+     "note": "Munster Express, 15 February 1952: buried at Fiddown"
     }
    ],
    "media": [],
@@ -18698,8 +18735,26 @@
     {
      "type": "DEAT",
      "label": "Death",
-     "date": "",
-     "sort": null
+     "date": "21 Feb 2016",
+     "sort": [
+      2016,
+      2,
+      21
+     ],
+     "place": "St Martin's Road, Monkton, Pembroke, Pembrokeshire, Wales",
+     "note": "Tenby Observer, 26 February 2016, obituary columns: Albert Edward Kennington, aged 79, suddenly but peacefully at home"
+    },
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1936",
+     "sort": [
+      1936,
+      0,
+      0
+     ],
+     "place": "Ireland",
+     "note": "Aged 79 at his death in February 2016, if the notice is his"
     }
    ],
    "media": [],
@@ -18799,12 +18854,26 @@
     {
      "type": "DEAT",
      "label": "Death",
-     "date": "2024",
+     "date": "21 Mar 2024",
      "sort": [
       2024,
-      0,
-      0
-     ]
+      3,
+      21
+     ],
+     "place": "Withybush Hospital, Haverfordwest, Pembrokeshire, Wales",
+     "note": "Death notice, rip.ie, published 8 April 2024"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "12 Apr 2024",
+     "sort": [
+      2024,
+      4,
+      12
+     ],
+     "place": "Piltown, Kilkenny, Ireland",
+     "note": "Death notice, rip.ie: service at St Paul's Church, Piltown, and burial in the adjoining cemetery"
     }
    ],
    "media": [],
@@ -21015,7 +21084,8 @@
    "fams": [],
    "media": [],
    "aka": [
-    "Jamie (1926 census)"
+    "Jamie (1926 census)",
+    "Jane Kennington"
    ],
    "cites": [],
    "events": [
@@ -21042,6 +21112,30 @@
      ],
      "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: James Kennington, 54, farmer, head; Margaret, 48, wife, married 20 years; Moses 19, assisting on his father's farm; Richard P. 13; 'Jamie' 11 (a daughter); Margaret 10; Ellen 7. Church of Ireland"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "abt Jan 2004",
+     "sort": [
+      2004,
+      1,
+      0
+     ],
+     "place": "Carrick-on-Suir, Tipperary, Ireland",
+     "note": "Munster Express, 6 February 2004, page 8: died 'some weeks ago' at the Suir Mount nursing home, aged 88"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "abt Jan 2004",
+     "sort": [
+      2004,
+      1,
+      0
+     ],
+     "place": "Piltown, Kilkenny, Ireland",
+     "note": "Munster Express, 6 February 2004: buried beside St Paul's Church, Piltown"
     }
    ]
   },
@@ -26292,7 +26386,8 @@
    "His parents' family was split in two in the tree (one with James only, one with Maggie only); it was rejoined to James and Maggie's family.",
    "Birth date (1 May 1912) and baptism (16 Jun 1912) added from the Piltown register.",
    "Birthplace corrected to the Avenue, Piltown (civil birth register, Piltown district, entry 6, 1912: 'Richard Percy', father James Kennington, farmer, the Avenue; mother Margaret Kennington formerly Kennington; informant Ellie Kennington, present at birth). Ellie was probably Maggie's sister Ellen.",
-   "Obituary, Kilkenny People, 12 November 1993, page 4: aged 81, originally from The Avenue, Piltown; a well-known and respected farmer with a keen interest in horse racing and card games. His wife Olivia (née Carr, of Raheenarran), brother Moses and sister Violet died before him. He died at Ardkeen Hospital, Waterford (Irish Independent, 9 October 1993); service at Piltown on Monday 11 October."
+   "Obituary, Kilkenny People, 12 November 1993, page 4: aged 81, originally from The Avenue, Piltown; a well-known and respected farmer with a keen interest in horse racing and card games. His wife Olivia (née Carr, of Raheenarran), brother Moses and sister Violet died before him. He died at Ardkeen Hospital, Waterford (Irish Independent, 9 October 1993); service at Piltown on Monday 11 October.",
+   "Family memory (John McCarthy, 2026) is that Blackbog came to him from his aunt Ellie, the widow of Robert Daniel. She died there in April 1966."
   ],
   "I262553185316": [
    "A 1858 marriage to William Godby was attached to this Jane, who was 13 at the time. It belongs to a different Jane Gamble and was detached.",
@@ -26388,7 +26483,8 @@
    "Baptism at Great Ayton, 19 April 1640, added from Tony Kennington's research."
   ],
   "I262558352597": [
-   "Marriage place (Waterford Cathedral) added from Tony Kennington's research."
+   "Marriage place (Waterford Cathedral) added from Tony Kennington's research.",
+   "Probably this Ralph: a Ralph Kennington is the first defendant in a bill in the Court of Exchequer entered on 14 August 1733 by Pierce Hughes. The others were George Nixon, Walter Power and his wife, Redmond Fitzgerald and his wife, and Mary, widow of Edmond Prendergast. The bill book does not say what the case was about."
   ],
   "I262553185312": [
    "Removed a death date of 6 Oct 1895. It comes from a 1909 will-calendar entry for a different Moses Kennington, a farmer of Ballyglassoon who died on 6 Oct 1894 aged 82 and whose estate was administered by Ralph Kennington, probably his son, a bachelor farmer (about 1839-1917). This Moses is the shoemaker whose son Ralph married at Fiddown in 1860; his own death date is not yet known."
@@ -26415,7 +26511,8 @@
   "I262557103920": [
    "Twins Ellen and Margaret were born and baptised on the same day, 3 Mar 1877 (Piltown register).",
    "Married Robert Daniel, farmer of Blackbog, Kilmoganny, son of Thomas Daniel, farmer, at Piltown on 27 November 1919; she was of The Avenue. Witnesses Henry A. Daniels and M. E. Kennington (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
-   "Lead (Ancestry hint, 22 Dec 2026): a marriage of an Ellen Kennington in the Carrick-on-Suir district in December quarter 1919. She was at Blackbog in 1926, so this may be her marriage; but her niece Ellen (b. about 1910) was too young, and other Ellen Kenningtons should be ruled out first."
+   "Lead (Ancestry hint, 22 Dec 2026): a marriage of an Ellen Kennington in the Carrick-on-Suir district in December quarter 1919. She was at Blackbog in 1926, so this may be her marriage; but her niece Ellen (b. about 1910) was too young, and other Ellen Kenningtons should be ruled out first.",
+   "Known to the family as Aunt Ellie. John McCarthy understands that she owned Blackbog before her nephew Percy Kennington, his grandfather (2026). It fits: she and Robert had no children, Robert died there in 1952 and she died there in 1966. The deeds or her will would show when it passed to Percy."
   ],
   "I262567801132": [
    "Marriage of James Kennington and Hannah Power: 27 Oct 1904, Piltown Church.",
@@ -26679,10 +26776,12 @@
    "Jane Kennington (née Griffith), of Blackbog, Kilmoganny, formerly of Kellymount, Paulstown, died peacefully at St Luke's Hospital, Kilkenny, on Friday 13 December 2013. She was survived by her husband Bobby, their sons Robert, George and John and daughter Olivia, and her sister Harriet. After a service at St Matthew's Church, Kilmoganny, on Monday 16 December she was buried at St Paul's Church, Piltown (Death notice, rip.ie, published 14 December 2013 (https://rip.ie/death-notice/jane-kennington-kilkenny-201448)). Her sister Harriet and Harriet's husband Arthur Gould are in the Kennington family album photos of Bobby and Jane at Blackbog."
   ],
   "IKENAL": [
-   "Albert ('Al'), son of Percy Kennington and Olivia Carr, named 'Al' in the Kennington family album (Stoneyford School with Bobby, Jimmy and Margaret; and a 1945 snapshot). Recorded as deceased, as stated by his nephew John McCarthy, 2026; full name and dates still to be added."
+   "Albert ('Al'), son of Percy Kennington and Olivia Carr, named 'Al' in the Kennington family album (Stoneyford School with Bobby, Jimmy and Margaret; and a 1945 snapshot). Recorded as deceased, as stated by his nephew John McCarthy, 2026; full name and dates still to be added.",
+   "PROBABLY the Albert Edward Kennington of Monkton, Pembroke, who died on 21 February 2016 aged 79 (https://www.tenby-today.co.uk/news/obituary-columns-462251). Al's children lived at Pembroke Dock; his mother Olivia had a brother named Albert Edward Carr; and Al was alive in 2004 but is not named among the living in his sister Sara's notice of 2024. The notice names no relatives, so the family should confirm it. If it is right he was born in 1936 or early 1937 and was the eldest child."
   ],
   "IKENSARA": [
-   "Daughter of Percy Kennington and Olivia Carr. She lived at Pembroke Dock, Wales, with her husband Jimmy, and died in 2024 (John McCarthy, 2026). Married surname Breen, from the family album; to confirm."
+   "Daughter of Percy Kennington and Olivia Carr. She lived at Pembroke Dock, Wales, with her husband Jimmy, and died in 2024 (John McCarthy, 2026). Married surname Breen, from the family album; to confirm.",
+   "Married name Breen confirmed by her death notice: Sara Breen, née Kennington, of Pembroke, late of Blackbog; died peacefully after a brief illness (https://rip.ie/death-notice/sara-breen-kilkenny-kilmoganny-552605)."
   ],
   "IBREENJIMMY": [
    "Husband of Sara Kennington; they lived at Pembroke Dock, Wales. Recorded as deceased, year not known (John McCarthy, 2026)."
@@ -26847,7 +26946,9 @@
    "PROBABLE parents added 20 Dec 2026: Thomas Daniel and Eliza Norwood of Blackbog. Robert, 27, is their son in the 1901 census at Blackbog; in 1911 he is still there with his widowed mother; and he gave Blackbog as his residence when he married Ellie Kennington in 1919. The marriage register should name his father and would make it certain.",
    "Farming at Blackbog in 1926, aged 52, married 6 years to Ellen (48), with no children in the house. The six years match his marriage to Ellie Kennington in November 1919, and Blackbog is where his father Thomas Daniel farmed; this all but settles that he was Thomas and Eliza Norwood's son.",
    "His marriage entry in the civil index is cima-1683203: Robert Daniel and Ellen Kennington, Carrick-on-Suir, dated 26 November 1919, a day earlier than the 27 November in the tree. The image (marriage_returns/marriages_1919/09697/5517520.pdf) has not been read; it names his father and would turn the Thomas Daniel link from probable into proven.",
-   "PROVEN 21 Dec 2026. His marriage register of 26 November 1919 names his father as 'Thos. Daniel, farmer' and his own residence as Blackbog, which settles him as the son of Thomas Daniel and Eliza Norwood of Blackbog. The date in the register is the 26th, a day earlier than the 27th previously held. One witness was Henry H. Daniels, very probably Henry A. Daniel of Raheenarran, George's son; the other was M. G. Kennington, the bride's niece Margaret Gertrude."
+   "PROVEN 21 Dec 2026. His marriage register of 26 November 1919 names his father as 'Thos. Daniel, farmer' and his own residence as Blackbog, which settles him as the son of Thomas Daniel and Eliza Norwood of Blackbog. The date in the register is the 26th, a day earlier than the 27th previously held. One witness was Henry H. Daniels, very probably Henry A. Daniel of Raheenarran, George's son; the other was M. G. Kennington, the bride's niece Margaret Gertrude.",
+   "The paper's age (over 82) would put his birth about 1869; the censuses of 1901 and 1926 put it about 1874.",
+   "A William Daniels, 'an extensive farmer' of Blackbog, died there on Sunday 24 March 1935 and was buried at Piltown (Munster Express, 29 March 1935). How he was related has not been worked out."
   ],
   "I262553312189": [
    "Possibly the 'Helena Fitzgerald, 62, Sister of Mercy', born Co. Limerick, at Tyone, Nenagh East Urban, Co. Tipperary, in the 1901 census: the tree has her living and dying in Co. Tipperary, and the age fits a birth about 1839 rather than 1855, so this is a guess only. A Grace Mary Evangelist Fitzgerald, 50, a Sister of Mercy and hospital nurse born Co. Limerick, was at Clogheen, Co. Tipperary, in 1911; the tree also has a Grace Agnes Fitzgerald (1839-1900), so the religious sisters in this family need untangling."
@@ -26860,7 +26961,8 @@
   ],
   "IKENJAMIE1915": [
    "Added 20 Dec 2026 from the 1926 census of Ballyglassoon, Fiddown, where she is a daughter in James and Margaret Kennington's house. Her birth register entry has not been looked for, and 'Jamie' may be a nickname or a mistranscription.",
-   "Her name was Jenny: 'Jamie' in the 1926 transcription is a misreading. Jenny Kennington was a mourner for her sister Violet in 1939, and Percy's obituary (Kilkenny People, 12 November 1993) lists his sisters as 'Jenny, England' and 'Margaret Newman, Waterford'."
+   "Her name was Jenny: 'Jamie' in the 1926 transcription is a misreading. Jenny Kennington was a mourner for her sister Violet in 1939, and Percy's obituary (Kilkenny People, 12 November 1993) lists his sisters as 'Jenny, England' and 'Margaret Newman, Waterford'.",
+   "Jenny was Jane Kennington, whose obituary is in the Munster Express of 6 February 2004: she worked in Nottingham until she retired, toured Europe and the Holy Land, came back to live in Waterford about 2002, and was 'the last existing member of the Kennington family, The Avenue'. Her age, 88, matches the daughter aged 11 in the 1926 census, and Percy's obituary of 1993 has his sister Jenny in England."
   ],
   "IKENELLEN1919": [
    "Added 20 Dec 2026 from the 1926 census of Ballyglassoon, Fiddown, where she is a daughter in James and Margaret Kennington's house. Her birth register entry has not been looked for, and 'Jamie' may be a nickname or a mistranscription.",
@@ -26972,7 +27074,8 @@
   "IGAMBLEELIZA1845": [
    "Searched 21 Dec 2026: no death 1868–1945 under Kennington, Kenington or Kinnington in Carrick-on-Suir, Waterford, Thomastown, Kilkenny, Callan, Clonmel or Dungarvan, and not found in the 1901 or 1911 census. Richard was 'married' in 1901 but she was not in his house. Her father Francis is not yet placed among the Cullenagh Gambles; a son of George Gamble (d. 1813), and so a brother of Richard Gamble (1812–1907), would fit, but this is unproven.",
    "No death found for her 1868–1925 under Kennington or Kenington. She was the informant at her son Ralph's birth in 1870. Her father Francis Gamble of Cullenagh is probably connected to the Gambles of Cullenagh already in the tree (Richard Gamble, 1812–1907), but this has not been checked.",
-   "Gave evidence as 'Mrs. Eliza Kennington', wife of the complainant, when Richard charged James Kennington with assault at Piltown Petty Sessions (Munster Express, 24 May 1890, page 1; found by John)."
+   "Gave evidence as 'Mrs. Eliza Kennington', wife of the complainant, when Richard charged James Kennington with assault at Piltown Petty Sessions (Munster Express, 24 May 1890, page 1; found by John).",
+   "Lead: a family tree at bellsite.id.au has her dying at Indianapolis, USA, in 1922, aged 82, with her children John (1868-1950), Robert Henry (1872-1957) and Susan (1881-1972) also dying there. That would explain why no Irish death can be found and why Richard was alone at Ballyglassoon in 1901. The same tree names her parents as Francis Gamble and Mary Acheson. American records are needed."
   ],
   "IKENMOSES1812": [
    "Proven 21 Dec 2026 to be the father of Ralph Kennington, the bachelor farmer of Ballyglassoon: Ralph registered his death as \"son, present at death\". Probably \"Moses Kennington (Ralph)\" of Griffith's Valuation, so a son of Ralph Kennington (b. about 1789); that link is probable, not proven. Not the Piltown shoemaker Moses."
@@ -26995,7 +27098,11 @@
    "Placed as a daughter of Henry Carr and Mary Warren: her 1884 marriage names her father as Henry Carr, farmer, of Abbeyleix, and he was a witness. Her birth was before civil registration (1864), so it is not yet confirmed. WikiTree suggested her as a possible daughter."
   ],
   "I262558356155": [
-   "Probably this Josias: a 'Josias Kennington' is one of about 60 defendants in a bill in the Irish Court of Chancery entered 18 February 1697 (1697/8). The plaintiff was Thomas Phillips, Esq.; the first defendants named are Elizabeth, Countess Dowager of Anglesey, William, Lord Viscount Charlemont, and Robert Pooley, Esq., followed by a long list of what look like tenants or occupiers. Answers were filed by several defendants in 1699–1700. The bill book does not say which lands were in dispute; the bill itself (National Archives of Ireland, Chancery bills) would. Source: Chancery Bill Books, NAI, via Ancestry, Ireland Court of Chancery Records 1633–1851, image 61 of 911 (pages 145–146)."
+   "Probably this Josias: a 'Josias Kennington' is one of about 60 defendants in a bill in the Irish Court of Chancery entered 18 February 1697 (1697/8). The plaintiff was Thomas Phillips, Esq.; the first defendants named are Elizabeth, Countess Dowager of Anglesey, William, Lord Viscount Charlemont, and Robert Pooley, Esq., followed by a long list of what look like tenants or occupiers. Answers were filed by several defendants in 1699–1700. The bill book does not say which lands were in dispute; the bill itself (National Archives of Ireland, Chancery bills) would. Source: Chancery Bill Books, NAI, via Ancestry, Ireland Court of Chancery Records 1633–1851, image 61 of 911 (pages 145–146).",
+   "He spent years at law with Thomas Palmer, his father's successor at Kenmare. As 'Josias Kennington, clerk' he sued Palmer and several Kerry men in the Exchequer on 2 May 1684; Palmer sued him and Nicholas Mahony on 27 November 1699; and he sued Palmer again on 9 May 1702 (Exchequer bill books, images read 22 Dec 2026). Both held or claimed the livings around Kenmare and Kilgarvan, so tithes or church lands were probably at stake.",
+   "The Chancery case of 1697 had an earlier round: on 14 February 1694/5 Edmond Waddick sued Thomas Phillips, James, Earl of Anglesey, the Countess Dowager of Anglesey, Richard Lock and Josias Kennington in the Exchequer. He was probably involved as a clerk or agent.",
+   "Possible family: on 9 November 1703 Thomas Collins sued a Joshua Kennington and a Thomas Kennington, with Arthur and Terence Lavary, Denis Carthy, Dermod Cullane and others. Joshua may be a slip for Josias, or a relative; Thomas may be the Thomas of Faranagatt known in 1717.",
+   "The name lived on in his old parishes. Joshua Kennington, born about 1773 at Kiltallagh near Castlemaine, was a sergeant in the Kerry Militia for 37 years, was pensioned in October 1835 and died on 4 January 1848 aged 74. A James Kennington, corporal in the same regiment, was born about 1773 in what looks like the same parish. Later Joshuas were a Tralee shopkeeper (1846), a farmer near Tralee (1886) and an emigrant from Abbeydorney to Ohio (about 1865). They are probably descendants of the Kerry clergy family, but no record yet joins them to it, so they are not on the tree. See tools/research/kerry_kenningtons.md."
   ],
   "IGAMBLENORMAN": [
    "Named as the son of Thomas Gamble in Australian World War I service records. Dates not yet looked up."
@@ -27039,7 +27146,8 @@
    "Not accepted: a Boston marriage of 28 November 1866 between Joseph Robinett and Ann Kennington, 28, born in Ireland, daughter of Robert and Mary. Ann's death entry of 1882 says she was born in England, and nothing links her father to this Robert."
   ],
   "I262557289516": [
-   "The date of death is unsettled: this tree has 29 September 1863, while the notes on his son Richard and another member's tree have September 1865."
+   "The date of death is unsettled: this tree has 29 September 1863, while the notes on his son Richard and another member's tree have September 1865.",
+   "His wife may have been Ann Mathews. A John Kennington and Ann Mathews took out a marriage licence bond in the diocese of Waterford and Lismore in 1812, and another member's tree gives this John's wife as Anne Matthews. Richard, born about 1843, looks too late to be her son, so John may have married twice, or a generation may be missing."
   ],
   "IKENMARYDOH": [
    "Added 22 Dec 2026 from Jim Kennington's register notes. Her father, John the blacksmith of Ballynametagh, is probably this John, who is in the tithe book there in 1828."
@@ -27203,7 +27311,8 @@
   "Henry Kennington (b. about 1790): wrong 1864 Massachusetts death removed; wife Margaret Lindon, son Moses of Worcester, Massachusetts, and Moses's family added. Mary Kennington, wife of Joseph Doherty (1848), added. Details for John and Ellen Kickham and John Acheson.",
   "Margaret Alice Kennington (b. 1918) identified as Olive Kennington of The Avenue, Piltown, from newspaper cuttings found by John.",
   "Newspaper cuttings found by John added (22 Dec 2026): Richard Kennington of Ballygowan's motor bicycle summons, 1939, and the Tinakelly assault case (Munster Express, 24 May 1890) between Richard the blacksmith and James Kennington.",
-  "Kennington newspaper notices, 1865-2009 (John's Piltown cuttings and the Blackbog search): deaths and burials added or corrected, Olive O'Dea confirmed, 'Jamie' corrected to Jenny, Violet identified as probably Ellen."
+  "Kennington newspaper notices, 1865-2009 (John's Piltown cuttings and the Blackbog search): deaths and burials added or corrected, Olive O'Dea confirmed, 'Jamie' corrected to Jenny, Violet identified as probably Ellen.",
+  "Aunt Ellie and Robert Daniel of Blackbog, Jenny (Jane) Kennington, Sara Breen and probably Al Kennington: deaths added. New Exchequer cases for Josias and Ralph Kennington. Kerry Joshuas noted as possible kin."
  ],
  "merged": {
   "I262552335896": "I262552335905",
