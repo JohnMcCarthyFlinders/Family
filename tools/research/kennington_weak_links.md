@@ -64,3 +64,12 @@ All Irish results for Kennington dated 1600s and 1700s read in summary (36), plu
 - Cadwallader Edwards was SHERIFF at the New Ross election of 2 Aug 1695 (fo 96, PDF p. 192). Thomas and Hannah's suit of 1697 may arise from what he did as sheriff, which would still point to Co. Wexford.
 - James, Earl of Anglesey, sat in the New Ross assembly of 2 Aug 1695, and a 'Tho: Philips' signed the minutes. Josias Kennington and Richard Lock were sued in Feb 1694/5 with Thomas Phillips and the Earl of Anglesey, and Phillips sued the Countess, Josias and about 60 others in 1697/8. So Josias's Anglesey business may have been in Co. Wexford, and Thomas of 1697 may be his kin: Kerry and Wexford need not be rival theories. Inference only; that this is the same Phillips is not proved.
 **Next:** New Ross 1687-1732 part 2 and 1658-1687 parts 1-2; the Anglesey estate in Co. Wexford (rentals, agents) for Lock and Kennington.
+
+### New Ross minutes, the other three files (22 Dec 2026, sent by John)
+Searched the full typed transcription of 1658-1687 parts 1 and 2 and 1687-1732 part 2 (1,051 pages), exact and fuzzy. Sampled near-blank pages by eye: 36 looked at, nearly all truly blank.
+- NO Kennington, Norrington, Cadwalader Edwards or Samuel Carpenter. With part 1 of 1687-1732, all four files are now done: no sign of a Kennington as freeman, tenant or official of New Ross, 1658-1732.
+- Closest word is 'Winnington' (1681), the townland of Winningstown, Fethard.
+- James Nixon, merchant of New Ross: elected bailiff receiver but excused, later a burgess, still active in the last entries. Relationship to George Nixon of Wexford, Ralph's landlord, unknown.
+- Nicholas Lock of Gorey: freedom considered 29 Jun 1706, then postponed. Possibly kin of Richard Lock, Josias Kennington's partner. Unproved.
+- The Earls of Anglesey held property in the town throughout.
+**Next:** Wexford town and Gorey rather than New Ross; Ferns wills; the Anglesey estate papers.
