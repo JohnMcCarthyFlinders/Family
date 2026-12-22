@@ -353,3 +353,5 @@ Not yet put on Ancestry: the notes, and the three register images (they are alre
 
 ## 23 Dec 2026: Josias Kennington's Dublin children
 Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, Catherine 262823614579 (probable), Jane (d. 1690) 262823614597, Jane (d. 1692) 262823614642, Thomas (d. 1694) 262823614668. Deaths entered as 'bef' the burial date. The three register pages are in Josias's gallery only, not yet in the children's.
+
+23 Dec, later: Catherine Kennington (262823614579) birth corrected to 13 Mar 1691; her baptism pages added to her gallery; Mrs Jane's burial (1712) and Thomas's typed entry added to Josias's gallery.

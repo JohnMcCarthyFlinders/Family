@@ -17,9 +17,9 @@ B = {J: """**Five small graves in Dublin.** The register of St Nicholas Within, 
 - A second Jane was buried on 12 June 1692.
 - Thomas was buried on 21 January 1694.
 
-All five were buried inside the church, not in the yard. Between those losses a daughter, Catherine, was born on 13 March 1691, 'between 4 and 5 in ye morning', and baptised a week later. She is not among the burials up to 1699.
+All five were buried inside the church, not in the yard. Between those losses a daughter, Catherine, was born on 13 March 1691, 'between 4 and 5 in ye morning', and baptised a week later. She is not among the burials up to 1699. In May 1694 he was appointed to new parishes in Kerry.
 
-A Mrs Jane Kennington was buried in the same church on 17 March 1712. She was probably Josias's wife, as two of his daughters were called Jane, but no record says so. In May 1694 he was appointed to new parishes in Kerry.
+A Mrs Jane Kennington was buried in the same church on 17 March 1712. She was probably Josias's wife, as two of his daughters were called Jane, but no record says so.
 
 **A Dublin wedding in 1700?** In April 1700 Captain Charles Monck and Madam Deborah Godfrey were married in Dublin by "Mr Isaac Kennington, minister". No Isaac Kennington is otherwise known. A Deborah was the wife of William Godfrey of Bushfield, the big house in Josias's own Kerry parish. If this bride was William's widow, the minister was probably Josias, with his name misread. That is likely but not proved.""",
  "I262558352597": """**Was he a son of Josias?** Josias was in Dublin when Ralph was born, burying five children there between 1689 and 1694. Ralph's age at death puts his birth between late 1689 and late 1690. Josias's daughter Catherine was born on 13 March 1691, so Ralph would fit as her brother if he was born by about May 1690. He is not among the baptisms at Josias's Dublin church, but nor are Catherine's other brothers and sisters. So it is possible, and still not proved."""}
