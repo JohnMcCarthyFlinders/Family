@@ -324,3 +324,7 @@ Unknown mothers (Carr, Warren, Boyle) are on Ancestry as "Unknown", joined to th
 New Ancestry ids: Margaret Lindon 262823576686, Moses 262823576848, Mary Egan 262823577072, Margaret 262823577886, James E. 262823577275, Mary T. Burke 262823577684, Moses H. 262823577548, Mary (Doherty) 262823578303.
 Not yet put on Ancestry: the notes, and the three register images (they are already there as sources).
 - [ ] Margaret Alice Kennington (262823388241): add "Olive" as an alternate name and upload the three newspaper cuttings (site: media/evidence/kennington-olive-*). O'Dea marriage is probable only.
+
+## To mirror on Ancestry (newspaper cuttings, 22 Dec 2026)
+- [ ] Richard Kennington of Ballygowan (site IKENRICHARD1908): upload media/evidence/kennington-richard-1939-motor-bicycle.jpg.
+- [ ] Tinakelly assault case: upload media/evidence/kennington-tinakelly-assault-case.jpg; link Richard 262823388087, Eliza Gamble 262823388097, Ralph 262823388115, Robert 262823388125, James 262552727415 (probable) and Moses 262553184620 (probable). Paper and date still to come from John.

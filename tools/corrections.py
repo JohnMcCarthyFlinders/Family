@@ -1077,6 +1077,7 @@ def apply(d):
     hints_siblings5_22dec2026(d)
     kennington_worcester_22dec2026(d)
     olive_kennington_22dec2026(d)
+    kennington_cuttings_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2977,6 +2978,22 @@ def olive_kennington_22dec2026(d):
     note("IKENMARGARETA1918", "PROBABLE marriage: the same member's tree makes her the wife of Edward O'Dea, living at Piltown in 1946, and gives her death as 20 January 2002 at Kilmeadan, Co. Waterford. An Olive O'Dea witnessed her brother John's wedding at Piltown on 19 January 1948 (Jim Kennington's notes). No marriage or death record has been seen.")
     note("IPOWERMARIA1894", "As Mrs R. Kennington, The Avenue, she organised a Christmas tree and concert for more than sixty local children at her home on Sunday 16 December 1934 (Munster Express, 28 December 1934, page 8).")
     LOG.append("Margaret Alice Kennington (b. 1918) identified as Olive Kennington of The Avenue, Piltown, from newspaper cuttings found by John.")
+
+
+def kennington_cuttings_22dec2026(d):
+    """Two Kennington court reports found by John: the 1939 motor bicycle summons and the undated Tinakelly assault case."""
+    for pid, text in [
+        ("IKENRICHARD1908", "Summoned for having no rear light or identification mark on his motor bicycle on 23 November 1939 (Munster Express, 22 December 1939, page 7: 'Richard Kennington, Ballygown, Piltown'). The address identifies him. It is not his first cousin Richard Percival (Percy) Kennington, who had married in 1935 and lived at Blackbog."),
+        ("IKENRICHARD1843", "Newspaper report found by John, 22 Dec 2026 (paper and date not yet known): at Piltown Petty Sessions Richard Kennington, a blacksmith, charged James Kennington with assaulting him on the high road at Tinakelly on 31 March, and James brought a cross-case. Richard said he was sixteen days unable to shoe a horse. Identified by his forge, his wife Eliza and his sons Robert and Ralph, who all match. He denied ever having been convicted of assaulting Moses Kennington. The report gives no decision."),
+        ("IGAMBLEELIZA1845", "Gave evidence as 'Mrs. Eliza Kennington', wife of the complainant, when Richard charged James Kennington with assault at Piltown Petty Sessions (undated newspaper report found by John, 22 Dec 2026)."),
+        ("IKENRALPH1870_BG", "Gave evidence for his father Richard in the Tinakelly assault case at Piltown Petty Sessions, saying Moses Kennington's place was 35 to 40 yards from their forge door (undated newspaper report found by John, 22 Dec 2026)."),
+        ("IKENROBERT1871", "Named in the Tinakelly assault case at Piltown Petty Sessions as the son who helped his injured father Richard home (undated newspaper report found by John, 22 Dec 2026)."),
+        ("I262552727415", "PROBABLE: the James Kennington charged at Piltown Petty Sessions with assaulting Richard Kennington, the blacksmith, on the high road at Tinakelly on 31 March, year not yet known. James brought a cross-case, saying Richard called him a perjurer and struck him with a stick, and that he answered with one blow of his fist. The report places him in his father's yard and Moses Kennington's place 35 to 40 yards from Richard's forge, which fits James, son of Moses, of Ballyglassoon. No decision is given. The date of the paper would help confirm it."),
+        ("I262553184620", "PROBABLE: the Moses Kennington whose place was 35 to 40 yards from Richard Kennington's forge in the report of the Tinakelly assault case (undated newspaper report found by John, 22 Dec 2026). An older Moses Kennington (c.1812-1894) also lived at Ballyglassoon, but no son James is known for him."),
+    ]:
+        if pid in d["people"]:
+            note(pid, text)
+    LOG.append("Newspaper cuttings found by John added (22 Dec 2026): Richard Kennington of Ballygowan's motor bicycle summons, 1939, and the undated Tinakelly assault case between Richard the blacksmith and James Kennington.")
 
 
 def lizzie_birth_21dec2026(d):

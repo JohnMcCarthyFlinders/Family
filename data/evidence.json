@@ -3598,5 +3598,48 @@
   "h": 1224,
   "url": "https://www.ancestry.com.au/imageviewer/collections/62070/images/62070_b1010003-00061",
   "via": "Ancestry, Ireland Court of Chancery Records (image read 21 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-richard-1939-motor-bicycle",
+  "file": "media/evidence/kennington-richard-1939-motor-bicycle.jpg",
+  "thumb": "media/evidence/thumb/kennington-richard-1939-motor-bicycle.jpg",
+  "title": "Richard Kennington, Ballygown, summoned over his motor bicycle: Munster Express, 22 December 1939",
+  "cat": "record",
+  "date": "22 Dec 1939",
+  "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+  "desc": "Richard Kennington, Ballygown, Piltown, is summoned for having no rear light or identification mark on his motor bicycle on the 23rd November.",
+  "year": 1939,
+  "people": [
+   "IKENRICHARD1908"
+  ],
+  "prim": [],
+  "w": 714,
+  "h": 111,
+  "url": "",
+  "via": "Munster Express, 22 December 1939, page 7 (found by John McCarthy)"
+ },
+ {
+  "id": "ev-kennington-tinakelly-assault-case",
+  "file": "media/evidence/kennington-tinakelly-assault-case.jpg",
+  "thumb": "media/evidence/thumb/kennington-tinakelly-assault-case.jpg",
+  "title": "Alleged waylaying and serious assault near Piltown: Richard Kennington v. James Kennington, Piltown Petty Sessions (undated)",
+  "cat": "record",
+  "date": "",
+  "place": "Tinakelly, Piltown, Kilkenny, Ireland",
+  "desc": "Richard Kennington, blacksmith, charged James Kennington with assaulting him on the high road at Tinakelly on 31 March; James brought a cross-case. Richard said he was thrown down and kicked in the eye and was sixteen days unable to shoe a horse. James said Richard called him a perjurer and struck him with a stick, and that he shoved him down and struck one blow with his fist. Evidence from Richard's wife Eliza and son Ralph; son Robert is also named. Moses Kennington's place was 35 to 40 yards from the forge. No decision is reported. James is probably James, son of Moses, of Ballyglassoon. Newspaper and year not yet known. Joined from five overlapping screenshots.",
+  "year": null,
+  "people": [
+   "IKENRICHARD1843",
+   "IGAMBLEELIZA1845",
+   "IKENRALPH1870_BG",
+   "IKENROBERT1871",
+   "I262552727415",
+   "I262553184620"
+  ],
+  "prim": [],
+  "w": 1778,
+  "h": 6041,
+  "url": "",
+  "via": "Newspaper cutting, paper and date to be confirmed (found by John McCarthy)"
  }
 ]
