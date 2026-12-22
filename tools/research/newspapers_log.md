@@ -13,5 +13,5 @@ John has a subscription (irishnewsarchive.com, signed in on his Chrome). Page li
 
 ## 22 Dec 2026 (second run)
 - Ellen Daniels 1966, Robert Daniels 1952, William Daniels 1935 (all Blackbog); Jane (Jenny) Kennington 2004.
-- Percy's children: William has only the 2004 notice (searched 2004-2010); Jim done; Sara's is on rip.ie; Albert Edward Kennington, Tenby Observer 26 Feb 2016, is probably Al. No fuller obituary for William or Al found. Sara's notice lists living relatives, so its text and photo were not copied to the site.
+- Percy's children: William has only the 2004 notice (searched 2004-2010); Jim done; Sara's is on rip.ie; Albert Edward Kennington, Tenby Observer 26 Feb 2016, is Al (confirmed by John). No fuller obituary for William or Al found. Sara's notice lists living relatives, so its text and photo were not copied to the site.
 - "Joshua Kennington" (7 results) all read: see kerry_kenningtons.md.

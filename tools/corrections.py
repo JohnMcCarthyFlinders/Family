@@ -955,7 +955,7 @@ def apply(d):
 
         for k in ("IKENAL", "IKENBOBBY"):
             d["families"][fpo]["chil"].append(k); d["people"][k]["famc"].append(fpo)
-        note("IKENAL", "Albert ('Al'), son of Percy Kennington and Olivia Carr, named 'Al' in the Kennington family album (Stoneyford School with Bobby, Jimmy and Margaret; and a 1945 snapshot). Recorded as deceased, as stated by his nephew John McCarthy, 2026; full name and dates still to be added.")
+        note("IKENAL", "Albert ('Al'), son of Percy Kennington and Olivia Carr, named 'Al' in the Kennington family album (Stoneyford School with Bobby, Jimmy and Margaret; and a 1945 snapshot). Recorded as deceased, as stated by his nephew John McCarthy, 2026.")
     # ---- Percy and Olivia's descendants (stated by John McCarthy, 12 Dec 2026) ----
     # Living people: names, family links and a town-level place of residence only (John's rule, Dec 2026).
     # No dates, addresses or Eircodes go in this file: it is public.
@@ -3109,9 +3109,10 @@ def ellie_jenny_josias_22dec2026(d):
     setev("IKENSARA", "DEAT", "21 Mar 2024", [2024, 3, 21], "Withybush Hospital, Haverfordwest, Pembrokeshire, Wales", "Death notice, rip.ie, published 8 April 2024")
     setev("IKENSARA", "BURI", "12 Apr 2024", [2024, 4, 12], PC, "Death notice, rip.ie: service at St Paul's Church, Piltown, and burial in the adjoining cemetery")
     note("IKENSARA", "Married name Breen confirmed by her death notice: Sara Breen, née Kennington, of Pembroke, late of Blackbog; died peacefully after a brief illness (https://rip.ie/death-notice/sara-breen-kilkenny-kilmoganny-552605).")
-    setev("IKENAL", "BIRT", "abt 1936", [1936, 0, 0], "Ireland", "Aged 79 at his death in February 2016, if the notice is his")
+    setev("IKENAL", "BIRT", "abt 1936", [1936, 0, 0], "Ireland", "Aged 79 at his death in February 2016")
     setev("IKENAL", "DEAT", "21 Feb 2016", [2016, 2, 21], "St Martin's Road, Monkton, Pembroke, Pembrokeshire, Wales", "Tenby Observer, 26 February 2016, obituary columns: Albert Edward Kennington, aged 79, suddenly but peacefully at home")
-    note("IKENAL", "PROBABLY the Albert Edward Kennington of Monkton, Pembroke, who died on 21 February 2016 aged 79 (https://www.tenby-today.co.uk/news/obituary-columns-462251). Al's children lived at Pembroke Dock; his mother Olivia had a brother named Albert Edward Carr; and Al was alive in 2004 but is not named among the living in his sister Sara's notice of 2024. The notice names no relatives, so the family should confirm it. If it is right he was born in 1936 or early 1937 and was the eldest child.")
+    P["IKENAL"]["given"] = "Albert Edward (Al)"
+    note("IKENAL", "Full name Albert Edward Kennington; he died at home in Monkton, Pembroke, on 21 February 2016 aged 79 (https://www.tenby-today.co.uk/news/obituary-columns-462251). Name and death confirmed by his nephew John McCarthy, 22 Dec 2026. He shared the name with his mother's brother, Albert Edward Carr. His age puts his birth in 1936 or early 1937, so he was probably the eldest child of Percy and Olivia.")
     # John the blacksmith
     note("I262557289516", "His wife may have been Ann Mathews. A John Kennington and Ann Mathews took out a marriage licence bond in the diocese of Waterford and Lismore in 1812, and another member's tree gives this John's wife as Anne Matthews. Richard, born about 1843, looks too late to be her son, so John may have married twice, or a generation may be missing.")
     note("IGAMBLEELIZA1845", "Lead: a family tree at bellsite.id.au has her dying at Indianapolis, USA, in 1922, aged 82, with her children John (1868-1950), Robert Henry (1872-1957) and Susan (1881-1972) also dying there. That would explain why no Irish death can be found and why Richard was alone at Ballyglassoon in 1901. The same tree names her parents as Francis Gamble and Mary Acheson. American records are needed.")
@@ -3121,7 +3122,7 @@ def ellie_jenny_josias_22dec2026(d):
     note("I262558356155", "The Chancery case of 1697 had an earlier round: on 14 February 1694/5 Edmond Waddick sued Thomas Phillips, James, Earl of Anglesey, the Countess Dowager of Anglesey, Richard Lock and Josias Kennington in the Exchequer. He was probably involved as a clerk or agent.")
     note("I262558356155", "Possible family: on 9 November 1703 Thomas Collins sued a Joshua Kennington and a Thomas Kennington, with Arthur and Terence Lavary, Denis Carthy, Dermod Cullane and others. Joshua may be a slip for Josias, or a relative; Thomas may be the Thomas of Faranagatt known in 1717.")
     note("I262558356155", "The name lived on in his old parishes. Joshua Kennington, born about 1773 at Kiltallagh near Castlemaine, was a sergeant in the Kerry Militia for 37 years, was pensioned in October 1835 and died on 4 January 1848 aged 74. A James Kennington, corporal in the same regiment, was born about 1773 in what looks like the same parish. Later Joshuas were a Tralee shopkeeper (1846), a farmer near Tralee (1886) and an emigrant from Abbeydorney to Ohio (about 1865). They are probably descendants of the Kerry clergy family, but no record yet joins them to it, so they are not on the tree. See tools/research/kerry_kenningtons.md.")
-    LOG.append("Aunt Ellie and Robert Daniel of Blackbog, Jenny (Jane) Kennington, Sara Breen and probably Al Kennington: deaths added. New Exchequer cases for Josias and Ralph Kennington. Kerry Joshuas noted as possible kin.")
+    LOG.append("Aunt Ellie and Robert Daniel of Blackbog, Jenny (Jane) Kennington, Sara Breen and Al Kennington: deaths added. New Exchequer cases for Josias and Ralph Kennington. Kerry Joshuas noted as possible kin.")
 
 
 def lizzie_birth_21dec2026(d):
