@@ -100,3 +100,4 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 
 - Rev. William Rice, Memoir of Rev. Peter O'Neill (Cork: Eagle Works, 1900): the O'Neills of Aghavine and Ballymacoda, for Edmund O'Neill's parents (National Library, Cork City Library).
 - Chief Secretary's Office papers, 1831-32: families of the police killed at Carrickshock, for Edward Boyle's widow and daughters (National Archives, Dublin).
+- The Irish Builder, vols 31-32 (1889-90), "The Church of St. Nicholas Within": baptisms from 1671, for Ralph and Catherine Kennington (National Library, Dublin). John cannot get it online (23 Dec 2026).

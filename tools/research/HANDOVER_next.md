@@ -1,97 +1,57 @@
-# Handover: next chat (Family Tree)
+# Handover: next chat (written 23 Dec 2026)
 
-Repo: `JohnMcCarthyFlinders/Family`, cloned at `/home/claude/family` (add it with `add_repo` if the clone is missing). Ancestry tree: "McCarthy Family Tree", id 195534832, ancestry.com.au.
+Repo `JohnMcCarthyFlinders/Family`, clone at `/home/claude/family` (`add_repo` if missing). Ancestry: "McCarthy Family Tree", id 195534832, ancestry.com.au.
 
-Read `tools/research/README.md` first (pipeline, John's rules, row tracker, Ancestry notes), then `census_log.md` (the long narrative log, and the source techniques below in full), `HANDOVER_gen5_Carr.md` (workflow and site tips that still apply) and `TODO_later.md` (Ireland-trip archive work).
+**What John wants next: a redesign of the website, "and other things".** Research is paused, not finished. Ask him what he wants from the redesign before building: the brief has not been given.
 
-## Two things need John, before anything else
+## 1. Raise with John first: the repository is public
+On 23 Dec 2026 GitHub reported this repo as **public**. The live site is encrypted behind the family password, but `main` holds the same data unencrypted, so anyone who finds the repo can read it all without the password. `tools/publish.py` says in its header that the repo is private; that is wrong. John chose "public for now" on 15 Dec, but he may think the password now covers everything. Images in `media/` are not encrypted on `gh-pages` either.
+- Making it private may stop GitHub Pages, depending on his GitHub plan. Check the plan before changing anything. It is his decision; do not change it yourself.
 
-**1. Ancestry is well behind the site.** John's instruction: *"We will carry on with updating the 1901 and 1911 until we've covered everything then you will be asked to update ancestry but don't do that for now."* That moment has arrived and passed — the census work finished, and three register-reading sessions have run since. The site now holds a large body of people, events, notes and record images that are not on Ancestry. The standing rule is that the two must carry the same entries, so **ask John whether to start the Ancestry catch-up** early in the next chat. It is a big job; scope it with him rather than beginning unprompted.
+## 2. The website as it stands
+- One file, `index.html` (about 1,300 lines: CSS, HTML and plain JavaScript; no build step). D3 7.9 for the chart, Leaflet 1.9.4 for the map, fonts Cormorant Garamond and Source Sans 3. Colours are CSS variables at the top of the `<style>` block.
+- Views, chosen by the address hash in `route()`: `viewPerson`, `viewChart` (landing view), `viewMap`, `viewLifespans`, `viewSurnames`, `viewPlaces`, `viewSources`. Also a sidebar list, search, pinned cards ("desk"), a help box and the Share menu.
+- Data, all in `data/`: `tree.json` (people, families, notes, corrections), `research.json` (biographies, records, checks, searches), `evidence.json` (record images), `media.json` (family photos), `pics.json`, `certainty.json`, `religion.json`, `places.json`, `geo.json`. `data/paternal/` and `data/maternal/` are filtered copies made by `tools/sides.py`.
+- Two breakpoints only, both at 860 px. Relatives will open it on phones, so test there.
+- **Preview:** `python3 -m http.server` in the repo root. With no `data/crypt.json` the page reads the plain files and shows no password box. Playwright with Chromium works in the workspace for screenshots.
+- `publish.py` copies only `index.html`, `media/` and `data/**/*.json`. **If the redesign adds CSS, JS or other files, publish.py must be taught to copy them** or the live site will break. `.github/scripts/preflight.py` also checks the build.
 
-**2.** Nothing else blocking — the publish workflow is working and the live site is current.
+### Things a redesign must keep
+- The password gate (`unlock()`, `getJSON()`), and `?side=paternal` / `?side=maternal` links, which relatives may already have.
+- Old addresses: `#/person/<id>`, `#/chart/<id>`, and merged ids (`D.merged`).
+- Living people: name, family links and town only; no dates.
+- Certainty colours: dark green proven, bright green probable, orange tentative. Not red: John thinks red would suggest a known error.
+- Map: only people linked to John, not those related only by marriage; no large county areas.
+- Record images on people's pages with links to the original; searches already done; "Tidied in this viewer".
+- Photos: only where people are clearly named; original scans, not colourised; pictures from the person's own time preferred.
+- British spelling. A form for relatives to add themselves was put off, not dropped.
 
-## Standing rules (John's, unchanged)
-- Commit as John McCarthy: `git -c user.name="John McCarthy" -c user.email="john.mccarthy@flinders.edu.au"`. `git pull --rebase` before pushing to main (`git -c push.negotiate=true push -q origin HEAD:main`). The "repository moved" remote message is harmless.
-- **Do not publish the live site.** John runs it himself with the family password, so the online site only updates when he chooses.
-- Never sign in or type passwords; no CAPTCHA workarounds; Ancestry at human pace; ask before deleting on Ancestry.
-- The site and Ancestry must carry the same entries. Anything added to one goes to the other.
-- **Add record images to the relevant site entries** (`data/evidence.json`, `media/evidence/` plus `thumb/`) — not just to a research folder. Crop to the row with enough margin to catch text running past the entry.
-- Three certainty levels: proven (dark green), probable (bright green), tentative (orange). Log every search in each person's `searched` list so nothing is repeated.
-- Give John URLs plus specific details whenever he must check a record himself. He has no RootsIreland login, and the NAI wills calendar and the Abbeyleix CoI register are not available to him.
-- Do not publish or record DNA match names. Treat DNA ethnicity as a weak regional signal, never proof of a link.
-- Save in-person archive work for his possible Ireland trip in `TODO_later.md`.
+## 3. Standing rules
+- Commit as John: `git -c user.name="John McCarthy" -c user.email="john.mccarthy@flinders.edu.au"`. `git pull --rebase`, then `git -c push.negotiate=true push -q origin HEAD:main`.
+- **Never publish the live site.** John runs https://github.com/JohnMcCarthyFlinders/Family/actions/workflows/publish.yml himself. He last did so on 23 Dec at about 08:13 Adelaide time, after the last research commit, so the live site held everything up to `ed25005`.
+- Never sign in or type passwords; no CAPTCHA workarounds; Ancestry at human pace; ask before deleting or overwriting on Ancestry.
+- Site and Ancestry carry the same people, dates and images. Add record images to site entries.
+- Never record DNA match names. Keep living people's private details off the site.
+- Read the image before attaching a parent. Log every search. In-person archive work goes in `TODO_later.md`.
 
-## Reading register images yourself — this is the big one
-Chrome's own viewer shows irishgenealogy.ie's CCITT PDFs blank. **pdf.js renders them perfectly.** This changed the pace of the work completely: four to six records can be read in a session instead of being handed to John as links.
+## 4. State of the tree
+- 530 people, 152 families, 276 record images. Parent links: **215 proven, 146 probable, 406 tentative**.
+- Ancestry is up to date for people, dates and most images (`ancestry_sync.md`). Not there: marriage facts, occupations, wills and notes for people added on 22-23 Dec; the register pages on the galleries of Josias Kennington's six Dublin children (they are on Josias's).
+- To change data: write a run-once function in `tools/corrections.py` before `lizzie_birth_21dec2026`, register it in `apply()` after `isaac_1700_23dec2026`, and run it once on `data/tree.json` (merge `C.NOTES` and `C.LOG`; keep `indent=1`). The GEDCOM is not in the workspace, so do not rebuild from it. Evidence and biographies: copy the pattern of `tools/research/research_nicholas_within.py`. Then `python3 -I tools/certainty.py` and `python3 tools/sides.py`. Hand decisions go in `OVERRIDES` in `certainty.py`. When rewording a biography paragraph, remove the old one from `research.json` or it appears twice.
 
-Load the helper into a tab already on irishgenealogy.ie (same origin matters), then screenshot and `zoom` on the row:
+## 5. Research leads, when it resumes
+**Not available:** John cannot get The Irish Builder (Newspapers.com), and said on 23 Dec that he cannot get the Irish newspapers subscription. Ask before relying on irishnewsarchive.com.
 
-```js
-window.PDFSHOW=async(path,scale)=>{
- if(!window.pdfjsLib){await new Promise((res,rej)=>{const s=document.createElement('script');
-   s.src='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js';s.onload=res;s.onerror=rej;document.head.appendChild(s)});
-  window.pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js';}
- const buf=await (await fetch(path,{credentials:'include'})).arrayBuffer();
- const pdf=await pdfjsLib.getDocument({data:buf}).promise;
- const pg=await pdf.getPage(1); const vp=pg.getViewport({scale:scale||2});
- const c=document.createElement('canvas'); c.width=vp.width; c.height=vp.height; c.id='reg';
- await pg.render({canvasContext:c.getContext('2d'),viewport:vp}).promise;
- const old=document.getElementById('reg'); if(old) old.remove();
- document.body.insertBefore(c,document.body.firstChild);
- c.style.width='100vw'; c.style.height='auto';
- [...document.body.children].forEach(el=>{if(el!==c) el.style.display='none'});
- window.scrollTo(0,0); return [pdf.numPages,c.width,c.height]};
-```
+Free and worth doing:
+1. **St Nicholas Within baptisms, 1685-1695** (Ralph? Catherine's parents? Josias's wife?). Three routes: the irishgenealogy.ie church search for Kennington, Dublin (John found the burial page there; it links to the page image); FamilySearch film 990093; the Virtual Treasury item PUB-CHURCH-1889-StNicholasWithin when that site recovers.
+2. When William Godfrey of Bushfield died, and whether his widow Deborah married Captain Charles Monck in 1700. That would show that "Isaac" Kennington was Josias.
+3. NAI tithe books and the Virtual Treasury, both down in December: recheck.
+4. Philip O'Neill of Ballydaniel as a relative of Edmund; John O'Neill's four children in Boston; Killeagh marriages 1822-36 and 1840-45.
+5. Paid or in person: Anglesey estate papers, Rice's memoir of Father Peter O'Neill, the Abbeyleix register (`TODO_later.md`).
 
-**Injecting that script is blocked by the auto-mode classifier.** It fired once as "[Undermining Oversight]". Do not work around it: stop, explain what the script does and why, and ask John. He has approved it before and will recognise the request. Screenshot at `scale: 0.6` to find the row, then `zoom` at full resolution to read it.
+**Kennington line, honestly:** Ralph (d. 1767) is the earliest proven ancestor. Josias as his father is now a little less likely, because a probable daughter was born in March 1690. Thomas and Hannah (1697) are only a guess. Full detail: `kennington_weak_links.md`.
 
-## Searching irishgenealogy.ie — the traps
-- **There is no GET pagination.** A search returns ten results however many exist, and `page=`, `offset=`, `limit=` and friends are all ignored. **Sweep one year at a time**, which keeps almost every query under ten. This is what finally found Richard Daniel junior's birth after a wider search had hidden it.
-- Search URL: `/search/?church-or-civil=civil&lastname=X&firstname=Y&event-birth=1&yearStart=&yearEnd=&location=&exact-matches-only=1`. Swap `event-birth` for `event-marriage` or `event-death`. `location=` takes a registration district.
-- **A record can carry more than one image.** Always collect every `/files/civil/...pdf` link on the view page; taking only the first produced a wrong URL that John caught.
-- A bare directory URL returns 403. Only full file paths work; there is no index page.
-- Cross-referencing two searches is powerful: Richard Daniel's and Margaret Leader's marriage lists shared exactly one record id, which was the marriage.
-- The index's "SR District" is the **union**, not the registrar's district. The registrar's district appears only on the image, and the certificate at the foot of a death page names it. This is what ruled out the wrong Kate McCarthy.
+Questions for John: is Violet (d. 1939, aged 19) the Ellen of the 1926 census? What was Al's exact birth date?
 
-## NAI census API (the workspace is blocked from it; use Chrome, on a tab already on nationalarchives.ie)
-- 1901/1911: `https://api-census.nationalarchives.ie/census/query?<filters>&limit=100&offset=<n>`. Filters: `surname__icontains`, `firstname__icontains`, `townland__icontains`, `ded__icontains`, `county`, `census_year`, `age__gte`, `age__lte`, `birthplace__icontains`, `relation_to_head__icontains`, `image_group`. **`image_group` returns the whole household.** No 1,000-row cap, unlike the CSV export.
-- 1926 is a **separate database**: `https://c26-api.nationalarchives.ie/api/census/query_c26a?<filters>`, with different field names (`first_name`, `updated_age`, `updated_sex`, `updated_marriage`, `updated_religion`, `relationship_to_head`, `years_married`, `children_born_alive`, `children_living`, `birthplace_county`, `categorised_personal_occupation`, `irish_or_english`, `aform_name`). The 1926 transcription is rougher — years-married and children columns are often garbled.
-- Match surnames with a normalising function and a strict prefix/length test. A loose "Carr" search matched Carroll and Carrigan. Filter by county and age range server-side or the query times out.
-
-## State of the tree
-- Site counts: **proven 177, probable 125, tentative 374**. 463 people, 132 families, 158 evidence records.
-- `data/tree.json` is built from a GEDCOM plus `tools/corrections.py`. **The GEDCOM is not in the workspace**, so each new correction function is also applied directly to `data/tree.json` by a small script that calls the function, merges `C.NOTES` into `d['notes']`, appends `C.LOG` to `d['corrections']` and re-dumps with `indent=1`. Keep that indent — `separators=(',',':')` once destroyed the diffs.
-- Each correction is a guarded run-once function (early `return` if a sentinel id exists), registered in `apply()`.
-- Regenerate after data changes: `python3 tools/certainty.py`, `python3 tools/sides.py`. Hand decisions go in `certainty.py`'s `OVERRIDES`, keyed `"child>parent"` or `"child>*"`.
-
-### Recently settled
-- **The Dowling Daniels gained a generation.** Richard Daniel junior born 22 Jul 1875 at Dowling; his parents Richard Daniel and Margaret **Leader** married 8 Jan 1872 at the Church of Fiddown; Richard senior proven a son of **Patrick Daniel** of Dowling, who died there 19 Dec 1894 aged 84, his granddaughter Margaret (aged twelve) informant. Margaret Leader's father was **John Nicholas Leader, a doctor**.
-- **Michael Daniel of Raheenarran** proven a son of **Henry** Daniel, from his 1860 marriage to Sarah Richardson (widow, daughter of James Clayton). All three Raheenarran brothers are now proven Henry's; the old idea that they were James Daniel's (1824–1893) is dead. A witness was **Ralph Deacon**.
-- **Kate Dillon** died 10 Apr 1920 at Kilfinane, aged 83, a widowed shopkeeper. Her age of 55 in the 1901 census is simply wrong.
-- **James "The Ripper" Kennington's** birth confirmed from the original (20 Mar 1873, Avenue, son of Moses Kennington and Jane Gamble).
-- Earlier: William Prior Daniel and George Daniel's marriages; the Raheenarran Daniels register in **Callan**, not Carrick-on-Suir; full 1901/1911/1926 census sweeps across collateral lines.
-
-### Open leads, roughly in order
-1. **John Nicholas Leader, doctor** — Margaret's father. Medical registers, Griffith's Valuation, Fiddown vestry books. A doctor's daughter marrying a Dowling farmer cuts across the social grain here.
-2. **Patrick Daniel's wife**, dead before Dec 1894, unidentified. His marriage predates civil registration (he was born about 1810), so Fiddown parish registers are the route.
-3. **Rebecca, Charlotte and Margaret Daniel's births** — none appears under Daniel at Carrick-on-Suir in a year-by-year sweep. Try other spellings or neighbouring districts.
-4. **Sarah Richardson's first marriage**, and whether she and Michael had children.
-5. **Killeagh parish registers** (NLI): the O'Neill marriage, years 1822–36 and 1840–45; Edmund O'Neill's and Catherine Rice's baptisms. *This is the one item carried over unstarted from the previous handover.*
-6. Ann Lyndon's death; the Gubbins and both Carr brothers, missing from all three censuses.
-7. Long-standing blocked mothers: Carr (Abbeyleix CoI register), Warren, Boyle.
-8. Y-DNA and GEDmatch remain John's decision, not started.
-
-## Publishing (working)
-John has nothing on his own machine — no repo, no Git, no Python. So publishing now runs on GitHub: **Actions → Publish family site → Run workflow**. He has stored the family password as the `SITE_PASSWORD` repository secret.
-
-- `.github/workflows/publish.yml` — manual trigger only, checks out `main`, never writes to `main`, force-pushes `gh-pages` only. `gh-pages` holds nothing that is not regenerated, so a bad run is fixed by running it again.
-- `.github/scripts/preflight.py` — refuses to publish if any data file is invalid JSON, if the tree has collapsed, if an `evidence.json` image is missing from the repo, or if the site is much smaller than the live one (overridable by a tick-box). All four were tested against deliberately broken data.
-- The first run failed at the push step only: `publish.py` builds the site as a fresh repo in a scratch folder with no credentials. Fixed by a step that sets `url.insteadOf` with `GITHUB_TOKEN`; the next run went green in 33 seconds and published 532 files. If a future run fails, read the log with `gh run view <id> --log-failed`.
-- `publish.py` warned that the family password is **under 12 characters**. The encrypted files are public, so guesses can be tested offline at speed. Raised with John once; his call, do not nag.
-
-## Practical notes
-- Claude in Chrome: new tab each session, load the tools in one ToolSearch call, close tabs when done.
-- The workspace is blocked from irishgenealogy.ie and nationalarchives.ie (proxy 403). All record access goes through Chrome.
-- Base64 image exfiltration and raw HTML dumps are blocked by the tool output filter. Parse the DOM into compact arrays instead. Browser screenshots land in `/tmp/claude-tool-results/.../` and **are readable from Bash**, which is how evidence crops get built.
-- Check `tools/corrections.py` and `tools/certainty.py` with `ast.parse` after each edit.
-- Two of my own conclusions were wrong this session and had to be undone. Both came from reasoning about who ought to fit rather than from a record. Read the image before attaching a parent.
+## 6. Where things are
+`HOWTO_sources.md` (reading the record sites), `kennington_weak_links.md`, `newspapers_log.md`, `ancestry_sync.md`, `census_log.md`, `census_gaps.md`, `hints_log.md`, `TODO_later.md`, `README.md` (pipeline and row tracker), `HANDOVER_gen5_Carr.md` (older).
