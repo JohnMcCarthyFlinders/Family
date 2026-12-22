@@ -1085,6 +1085,7 @@ def apply(d):
     oneill_ballymacoda_22dec2026(d)
     gamble_daniel_22dec2026(d)
     ahern_strand_22dec2026(d)
+    oneill_boston_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -3289,6 +3290,73 @@ def ahern_strand_22dec2026(d):
     note(k, "Newspapers under other spellings (22 Dec 2026). In July 1886 Michael Ahearn of Strand Street advertised 'comfortable apartments and two detached cottages' facing the sea (Cork Constitution, 3 July 1886, page 9). In April 1893 Michael Ahern of Strand Street sold the whole contents of a house with a drawing room, dining room, three sitting rooms and eight bedrooms, because it was being sub-let (Cork Examiner, 26 April 1893, page 2). By August a Mrs or Miss O'Connor had it open as Strand House, 'late Ahern's' (Cork Examiner, 21 August 1893, page 2). This is probably our Michael: the family lived in Strand Street in 1882 and Patrick Kickham sold property there in 1917. A firm of boat builders called Michael Ahern and Son was in the same street, though, so another Michael is possible.")
     note(k, "A probable brother: Daniel Ahern, carpenter and boat builder, of The Baths, Strand Street. The 1901 census has him at 13 Strand Street, aged 69, with his wife Mary, 67, and children Margaret, 30, Norah, 28, Bridget, 26, Daniel, 25, a carpenter, Ellie, 23, and John, 21. The family kept the hot sea-water baths, let lodgings and hired out boats from at least 1892 to 1917. The reason to connect him is that 'the Misses Ahearne, Youghal' are listed among the cousins at the funeral of Michael's daughter Brigid Kickham in 1940 (The Nationalist, Clonmel, 1 June 1940), and the unmarried Miss Aherns of the Baths fit. Not proved, so he has not been added to the tree. Daniel's marriage or death record could name his father; if it says Michael Ahern, farmer, that would settle it.")
     LOG.append("The Aherns of Strand Street, Youghal: Michael's seaside lodging house (1886-93) and a probable brother, Daniel, boat builder and keeper of the hot baths.")
+
+
+def oneill_boston_22dec2026(d):
+    """Massachusetts registers prove John O'Neill of Boston, and find a second emigrant brother, Thomas. Runs once."""
+    P, F = d["people"], d["families"]
+    if "FONEILLBOSTON" in F:
+        return
+    BO, SB, KIL = "Boston, Massachusetts, USA", "South Boston, Massachusetts, USA", "Killeagh, Cork, Ireland"
+    DR = "Massachusetts death register, Boston, 1877, page 214, no. 5728 (Ancestry 2101/5522992; image read 22 Dec 2026)"
+    TD = "Return of a death, City of Somerville, 1909, no. 833 (Ancestry 2101/2554154; image read 22 Dec 2026)"
+    TM = "Massachusetts marriage register, Boston, 18 April 1872 (Ancestry 2511/6435925; image read 22 Dec 2026)"
+    JM = "Massachusetts marriage register, Boston, 21 September 1869 (Ancestry 2511/6884132; image read 22 Dec 2026)"
+    C80 = "1880 United States census, 126 Broadway, Boston (Ancestry 6742/44081404, index)"
+
+    def person(pid, given, surname, sex, famc=None):
+        P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": [famc] if famc else [], "fams": [], "events": [], "media": [], "aka": [], "cites": []}
+        if famc: F[famc]["chil"].append(pid)
+
+    def ev(pid, t, label, date, sort, place, note_, value=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort, "note": note_}
+        if place: x["place"] = place
+        if value: x["value"] = value
+        P[pid]["events"].append(x)
+
+    def fam(fid, h, w, date, sort, place, note_):
+        F[fid] = {"id": fid, "husb": h, "wife": w, "chil": [], "events": [{"type": "MARR", "label": "Marriage", "date": date, "sort": sort, "place": place, "note": note_}]}
+        P[h]["fams"].append(fid); P[w]["fams"].append(fid)
+
+    j = "IONEILLJOHN_BOSTON"
+    for x in P[j]["events"]:
+        if x["type"] == "DEAT":
+            x["place"] = "543 First Street, South Boston, Massachusetts, USA"
+            x["note"] = DR + "; Cork Examiner, 29 October 1877, page 2"
+    ev(j, "BIRT", "Birth", "abt Apr 1841", [1841, 4, 0], KIL, "Aged 36 years 6 months in October 1877; 28 at marriage in September 1869. The Cork Examiner says he was of Killeagh")
+    ev(j, "OCCU", "Occupation", "21 Sep 1869", [1869, 9, 21], BO, JM, "Stone cutter")
+    ev(j, "OCCU", "Occupation", "6 Oct 1877", [1877, 10, 6], SB, DR, "Storekeeper")
+    person("IOCONNORELLEN", "Ellen", "O'Connor", "F")
+    ev("IOCONNORELLEN", "BIRT", "Birth", "abt 1840", [1840, 0, 0], "Ireland", "Aged 29 in September 1869; parents William and Joanna")
+    fam("FONEILLBOSTON", j, "IOCONNORELLEN", "21 Sep 1869", [1869, 9, 21], BO, JM + ". Married by the Rev. Wm J. Corcoran")
+    d["notes"][j] = [n for n in d["notes"].get(j, []) if not n.startswith("A possible brother, not proved")]
+    note(j, "Proved as Kate's and Philip's brother, 22 Dec 2026. The Boston death register for 6 October 1877 has John O'Neil, storekeeper, 543 First Street, married, aged 36 years 6 months, born in Ireland, son of Edmond and Mary. The date and street are those the Cork Examiner gave for John O'Neill of Killeagh, the companion of Peter O'Neill Crowley. His marriage in 1869 also names his parents as Edmund and Mary. With James's son's statement of 1933 that his father was 'brother of two of the survivors of Kilclooney Wood', this makes Philip and John the two brothers. The register gives the cause of death as 'alcoholismus' and pleurisy; the newspaper did not mention it.")
+    note(j, "His four children are not yet identified. A John O'Neil was born in Boston on 4 December 1873 to a John and Ellen, but the index gives no maiden name and there were many couples of that name.")
+
+    t = "IONEILLTHOMAS1842"
+    person(t, "Thomas", "O'Neill", "M", "FONEILLED")
+    ev(t, "BAPM", "Baptism", "13 Dec 1842", [1842, 12, 13], KIL, "Killeagh Catholic register: Thomas, son of Edmund Neile and Mary Mcarthy (Ancestry 61039/6043699, index)")
+    ev(t, "OCCU", "Occupation", "18 Apr 1872", [1872, 4, 18], BO, TM, "Labourer")
+    ev(t, "OCCU", "Occupation", "1880", [1880, 6, 1], "126 Broadway, South Boston, Massachusetts, USA", C80, "Carpenter")
+    ev(t, "OCCU", "Occupation", "5 Nov 1909", [1909, 11, 5], "Somerville, Massachusetts, USA", TD, "Saw mill hand")
+    ev(t, "DEAT", "Death", "5 Nov 1909", [1909, 11, 5], "31 Kingston Street, Somerville, Massachusetts, USA", TD + ". Heart disease; died suddenly. Informant Mrs Nora O'Neill")
+    ev(t, "BURI", "Burial", "8 Nov 1909", [1909, 11, 8], "St Paul's Cemetery, Arlington, Massachusetts, USA", TD)
+    person("ICONDONHONORA", "Honora (Nora)", "Condon", "F")
+    ev("ICONDONHONORA", "BIRT", "Birth", "abt 1847", [1847, 0, 0], "Ireland", "Aged 25 in April 1872; parents Simon and Margaret")
+    ev("ICONDONHONORA", "RESI", "Residence", "Nov 1909", [1909, 11, 5], "31 Kingston Street, Somerville, Massachusetts, USA", TD)
+    fam("FONEILLTHOMAS", t, "ICONDONHONORA", "18 Apr 1872", [1872, 4, 18], BO, TM)
+    for pid, g, sx, tp, lab, date, sort, n in [
+        ("IONEILLMARGARET1876", "Margaret", "F", "BIRT", "Birth", "abt 1876", [1876, 0, 0], C80 + ": aged 4"),
+        ("IONEILLEDWARDPHILIP", "Edward Philip", "M", "BIRT", "Birth", "abt 1878", [1878, 0, 0], "Aged 29 at marriage in November 1907; 3 in 1880; baptised in South Boston in 1879 (Ancestry 61585/1282160, index)"),
+        ("IONEILLJAMES1879", "James", "M", "BIRT", "Birth", "abt 1879", [1879, 0, 0], C80 + ": aged 1"),
+        ("IONEILLTHOMAS1881", "Thomas", "M", "BIRT", "Birth", "25 Nov 1881", [1881, 11, 25], "Baptised 29 November 1881, South Boston (Ancestry 61585/131617474 and 131634957, index)"),
+        ("IONEILLCATHERINE1883", "Catherine", "F", "BAPM", "Baptism", "12 Sep 1883", [1883, 9, 12], "Ancestry 61585/131618507, index")]:
+        person(pid, g, "O'Neill", sx, "FONEILLTHOMAS")
+        ev(pid, tp, lab, date, sort, SB, n)
+    person("IOCONNORMARY1907", "Mary", "O'Connor", "F")
+    fam("FONEILLEDWARDPH", "IONEILLEDWARDPHILIP", "IOCONNORMARY1907", "27 Nov 1907", [1907, 11, 27], "Somerville, Massachusetts, USA", "Massachusetts marriage register; parents Thomas O'Neill and Norah Condon (Ancestry 2511/4531704, index)")
+    note(t, "Found 22 Dec 2026. The Somerville death return names his parents in full, Edmund O'Neill and Mary McCarthy, and his wife Nora. He is the Thomas baptised at Killeagh on 13 December 1842. The 1872 Boston marriage has the same father and mother, and his son Edward Philip's marriage at Somerville in 1907 names Norah Condon as the mother, which joins the South Boston family to the Somerville death. He gave his age low, as many did: 28 in 1872 (he was 29), 36 in 1880 and 62 at death (he was 66).")
+    LOG.append("Two O'Neill brothers proved in Massachusetts: John of South Boston, the Fenian (died 6 October 1877), and Thomas of Somerville (1842-1909), sons of Edmund O'Neill and Mary McCarthy. Thomas's wife, five children and a daughter-in-law added.")
 
 
 def lizzie_birth_21dec2026(d):

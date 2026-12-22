@@ -58,3 +58,8 @@ Method: proximity searches such as `"kickham enniscorthy"~8` work far better tha
 - Not found: obituary of Michael (Jan 1914) or Kate (Aug 1892); Michael as shipwright; the parents.
 - Not ours: Michael Aherne, V.C., Youghal guardian, 1896-98 (may be the evicted tenant of Ballymacoda); Michael Ahearn, hotel keeper, Ardmore, 1867-87; the Rev. Michael Ahern, curate at Youghal.
 - NEXT: Daniel Ahern's marriage to Mary (before about 1870) and his death (1901-1917), for his father's name. Several Daniel Aherns had children baptised in Youghal (wives Mary Murphy, Anastasia Walsh), so the baptism index alone does not settle which is his.
+
+## Massachusetts follow-up (22 Dec 2026)
+- John O'Neill of the Boston cutting: death register 2101/5522992 and marriage 2511/6884132 read. Parents Edmund and Mary. Proven as Kate's brother.
+- Thomas O'Neill (bapt. Killeagh 13 Dec 1842): marriage 2511/6435925 (Honora Condon, 1872) and death 2101/2554154 (Somerville, 5 Nov 1909, parents in full). Proven.
+- No other child of Edmund and Mary found in the Massachusetts death or marriage indexes. John and Ellen's four children not found: baptism index searched under O'Connor and Connors.

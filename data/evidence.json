@@ -4651,7 +4651,7 @@
   "cat": "record",
   "date": "6 Oct 1877",
   "place": "South Boston, Massachusetts, USA",
-  "desc": "Companion-in-arms of Peter O'Neill Crowley in 1867; died in South Boston. Possibly Philip's brother.",
+  "desc": "Companion-in-arms of Peter O'Neill Crowley in 1867; died in South Boston. Philip's and Kate's brother.",
   "year": 1877,
   "people": [
    "IONEILLJOHN_BOSTON"
@@ -5277,5 +5277,88 @@
   "h": 185,
   "url": "https://irishnewsarchive.com/?a=d&d=IEX19170416.1.1",
   "via": "Cork Examiner, 16 April 1917, page 1 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-boston-john-death-1877",
+  "file": "media/evidence/boston-john-death-1877.jpg",
+  "thumb": "media/evidence/thumb/boston-john-death-1877.jpg",
+  "title": "John O'Neil: Boston death register, 6 October 1877",
+  "cat": "record",
+  "date": "6 Oct 1877",
+  "place": "South Boston, Massachusetts, USA",
+  "desc": "Storekeeper of 543 First Street, aged 36 years 6 months, son of Edmond and Mary. Proves the Boston Fenian was Kate O'Neill's brother.",
+  "year": 1877,
+  "people": [
+   "IONEILLJOHN_BOSTON",
+   "IONEILLEDMUND",
+   "IMCCARTHYMARY_ON"
+  ],
+  "prim": [],
+  "w": 1568,
+  "h": 280,
+  "url": "https://www.ancestry.com.au/search/collections/2101/records/5522992",
+  "via": "Massachusetts death records, Ancestry (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-boston-john-marriage-1869",
+  "file": "media/evidence/boston-john-marriage-1869.jpg",
+  "thumb": "media/evidence/thumb/boston-john-marriage-1869.jpg",
+  "title": "John O'Neill and Ellen O'Connor: Boston marriage register, 21 September 1869",
+  "cat": "record",
+  "date": "21 Sep 1869",
+  "place": "Boston, Massachusetts, USA",
+  "desc": "A stone cutter aged 28, son of Edmund and Mary; she was 29, daughter of William and Joanna.",
+  "year": 1869,
+  "people": [
+   "IONEILLJOHN_BOSTON",
+   "IOCONNORELLEN"
+  ],
+  "prim": [],
+  "w": 1200,
+  "h": 141,
+  "url": "https://www.ancestry.com.au/search/collections/2511/records/6884132",
+  "via": "Massachusetts marriage records, Ancestry (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-boston-thomas-marriage-1872",
+  "file": "media/evidence/boston-thomas-marriage-1872.jpg",
+  "thumb": "media/evidence/thumb/boston-thomas-marriage-1872.jpg",
+  "title": "Thomas O'Neil and Honora Condon: Boston marriage register, 18 April 1872",
+  "cat": "record",
+  "date": "18 Apr 1872",
+  "place": "Boston, Massachusetts, USA",
+  "desc": "A labourer aged 28, son of Edmund and Mary; she was 25, daughter of Simon and Margaret.",
+  "year": 1872,
+  "people": [
+   "IONEILLTHOMAS1842",
+   "ICONDONHONORA"
+  ],
+  "prim": [],
+  "w": 1130,
+  "h": 180,
+  "url": "https://www.ancestry.com.au/search/collections/2511/records/6435925",
+  "via": "Massachusetts marriage records, Ancestry (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-boston-thomas-death-1909",
+  "file": "media/evidence/boston-thomas-death-1909.jpg",
+  "thumb": "media/evidence/thumb/boston-thomas-death-1909.jpg",
+  "title": "Thomas O'Neill: death return, Somerville, 5 November 1909",
+  "cat": "record",
+  "date": "5 Nov 1909",
+  "place": "Somerville, Massachusetts, USA",
+  "desc": "Saw mill hand of 31 Kingston Street. Names his parents in full: Edmund O'Neill and Mary McCarthy.",
+  "year": 1909,
+  "people": [
+   "IONEILLTHOMAS1842",
+   "IONEILLEDMUND",
+   "IMCCARTHYMARY_ON",
+   "ICONDONHONORA"
+  ],
+  "prim": [],
+  "w": 1025,
+  "h": 930,
+  "url": "https://www.ancestry.com.au/search/collections/2101/records/2554154",
+  "via": "Massachusetts death records, Ancestry (read 22 Dec 2026)"
  }
 ]

@@ -23721,7 +23721,9 @@
    "famc": [
     "FONEILLED"
    ],
-   "fams": [],
+   "fams": [
+    "FONEILLBOSTON"
+   ],
    "events": [
     {
      "type": "DEAT",
@@ -23732,8 +23734,8 @@
       10,
       6
      ],
-     "note": "Cork Examiner, 29 October 1877, page 2, from the Irish World of New York",
-     "place": "First Street, South Boston, Massachusetts, USA"
+     "note": "Massachusetts death register, Boston, 1877, page 214, no. 5728 (Ancestry 2101/5522992; image read 22 Dec 2026); Cork Examiner, 29 October 1877, page 2",
+     "place": "543 First Street, South Boston, Massachusetts, USA"
     },
     {
      "type": "BURI",
@@ -23746,6 +23748,44 @@
      ],
      "note": "Cork Examiner, 29 October 1877, page 2",
      "place": "Calvary Cemetery, Boston, Massachusetts, USA"
+    },
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt Apr 1841",
+     "sort": [
+      1841,
+      4,
+      0
+     ],
+     "note": "Aged 36 years 6 months in October 1877; 28 at marriage in September 1869. The Cork Examiner says he was of Killeagh",
+     "place": "Killeagh, Cork, Ireland"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "21 Sep 1869",
+     "sort": [
+      1869,
+      9,
+      21
+     ],
+     "note": "Massachusetts marriage register, Boston, 21 September 1869 (Ancestry 2511/6884132; image read 22 Dec 2026)",
+     "place": "Boston, Massachusetts, USA",
+     "value": "Stone cutter"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "6 Oct 1877",
+     "sort": [
+      1877,
+      10,
+      6
+     ],
+     "note": "Massachusetts death register, Boston, 1877, page 214, no. 5728 (Ancestry 2101/5522992; image read 22 Dec 2026)",
+     "place": "South Boston, Massachusetts, USA",
+     "value": "Storekeeper"
     }
    ],
    "media": [],
@@ -23967,6 +24007,315 @@
    "aka": [
     "Sister M. Eucharia"
    ],
+   "cites": []
+  },
+  "IOCONNORELLEN": {
+   "id": "IOCONNORELLEN",
+   "given": "Ellen",
+   "surname": "O'Connor",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FONEILLBOSTON"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1840",
+     "sort": [
+      1840,
+      0,
+      0
+     ],
+     "note": "Aged 29 in September 1869; parents William and Joanna",
+     "place": "Ireland"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IONEILLTHOMAS1842": {
+   "id": "IONEILLTHOMAS1842",
+   "given": "Thomas",
+   "surname": "O'Neill",
+   "sex": "M",
+   "famc": [
+    "FONEILLED"
+   ],
+   "fams": [
+    "FONEILLTHOMAS"
+   ],
+   "events": [
+    {
+     "type": "BAPM",
+     "label": "Baptism",
+     "date": "13 Dec 1842",
+     "sort": [
+      1842,
+      12,
+      13
+     ],
+     "note": "Killeagh Catholic register: Thomas, son of Edmund Neile and Mary Mcarthy (Ancestry 61039/6043699, index)",
+     "place": "Killeagh, Cork, Ireland"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "18 Apr 1872",
+     "sort": [
+      1872,
+      4,
+      18
+     ],
+     "note": "Massachusetts marriage register, Boston, 18 April 1872 (Ancestry 2511/6435925; image read 22 Dec 2026)",
+     "place": "Boston, Massachusetts, USA",
+     "value": "Labourer"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1880",
+     "sort": [
+      1880,
+      6,
+      1
+     ],
+     "note": "1880 United States census, 126 Broadway, Boston (Ancestry 6742/44081404, index)",
+     "place": "126 Broadway, South Boston, Massachusetts, USA",
+     "value": "Carpenter"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "5 Nov 1909",
+     "sort": [
+      1909,
+      11,
+      5
+     ],
+     "note": "Return of a death, City of Somerville, 1909, no. 833 (Ancestry 2101/2554154; image read 22 Dec 2026)",
+     "place": "Somerville, Massachusetts, USA",
+     "value": "Saw mill hand"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "5 Nov 1909",
+     "sort": [
+      1909,
+      11,
+      5
+     ],
+     "note": "Return of a death, City of Somerville, 1909, no. 833 (Ancestry 2101/2554154; image read 22 Dec 2026). Heart disease; died suddenly. Informant Mrs Nora O'Neill",
+     "place": "31 Kingston Street, Somerville, Massachusetts, USA"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "8 Nov 1909",
+     "sort": [
+      1909,
+      11,
+      8
+     ],
+     "note": "Return of a death, City of Somerville, 1909, no. 833 (Ancestry 2101/2554154; image read 22 Dec 2026)",
+     "place": "St Paul's Cemetery, Arlington, Massachusetts, USA"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "ICONDONHONORA": {
+   "id": "ICONDONHONORA",
+   "given": "Honora (Nora)",
+   "surname": "Condon",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FONEILLTHOMAS"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1847",
+     "sort": [
+      1847,
+      0,
+      0
+     ],
+     "note": "Aged 25 in April 1872; parents Simon and Margaret",
+     "place": "Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "Nov 1909",
+     "sort": [
+      1909,
+      11,
+      5
+     ],
+     "note": "Return of a death, City of Somerville, 1909, no. 833 (Ancestry 2101/2554154; image read 22 Dec 2026)",
+     "place": "31 Kingston Street, Somerville, Massachusetts, USA"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IONEILLMARGARET1876": {
+   "id": "IONEILLMARGARET1876",
+   "given": "Margaret",
+   "surname": "O'Neill",
+   "sex": "F",
+   "famc": [
+    "FONEILLTHOMAS"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1876",
+     "sort": [
+      1876,
+      0,
+      0
+     ],
+     "note": "1880 United States census, 126 Broadway, Boston (Ancestry 6742/44081404, index): aged 4",
+     "place": "South Boston, Massachusetts, USA"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IONEILLEDWARDPHILIP": {
+   "id": "IONEILLEDWARDPHILIP",
+   "given": "Edward Philip",
+   "surname": "O'Neill",
+   "sex": "M",
+   "famc": [
+    "FONEILLTHOMAS"
+   ],
+   "fams": [
+    "FONEILLEDWARDPH"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1878",
+     "sort": [
+      1878,
+      0,
+      0
+     ],
+     "note": "Aged 29 at marriage in November 1907; 3 in 1880; baptised in South Boston in 1879 (Ancestry 61585/1282160, index)",
+     "place": "South Boston, Massachusetts, USA"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IONEILLJAMES1879": {
+   "id": "IONEILLJAMES1879",
+   "given": "James",
+   "surname": "O'Neill",
+   "sex": "M",
+   "famc": [
+    "FONEILLTHOMAS"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1879",
+     "sort": [
+      1879,
+      0,
+      0
+     ],
+     "note": "1880 United States census, 126 Broadway, Boston (Ancestry 6742/44081404, index): aged 1",
+     "place": "South Boston, Massachusetts, USA"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IONEILLTHOMAS1881": {
+   "id": "IONEILLTHOMAS1881",
+   "given": "Thomas",
+   "surname": "O'Neill",
+   "sex": "M",
+   "famc": [
+    "FONEILLTHOMAS"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "25 Nov 1881",
+     "sort": [
+      1881,
+      11,
+      25
+     ],
+     "note": "Baptised 29 November 1881, South Boston (Ancestry 61585/131617474 and 131634957, index)",
+     "place": "South Boston, Massachusetts, USA"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IONEILLCATHERINE1883": {
+   "id": "IONEILLCATHERINE1883",
+   "given": "Catherine",
+   "surname": "O'Neill",
+   "sex": "F",
+   "famc": [
+    "FONEILLTHOMAS"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BAPM",
+     "label": "Baptism",
+     "date": "12 Sep 1883",
+     "sort": [
+      1883,
+      9,
+      12
+     ],
+     "note": "Ancestry 61585/131618507, index",
+     "place": "South Boston, Massachusetts, USA"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IOCONNORMARY1907": {
+   "id": "IOCONNORMARY1907",
+   "given": "Mary",
+   "surname": "O'Connor",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FONEILLEDWARDPH"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
    "cites": []
   }
  },
@@ -25503,7 +25852,8 @@
     "IONEILLMARYANNE",
     "IONEILLJAMES1850",
     "IONEILLNORAH",
-    "IONEILLJOHN_BOSTON"
+    "IONEILLJOHN_BOSTON",
+    "IONEILLTHOMAS1842"
    ],
    "events": []
   },
@@ -26644,6 +26994,72 @@
     "IONEILLHUGH"
    ],
    "events": []
+  },
+  "FONEILLBOSTON": {
+   "id": "FONEILLBOSTON",
+   "husb": "IONEILLJOHN_BOSTON",
+   "wife": "IOCONNORELLEN",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "21 Sep 1869",
+     "sort": [
+      1869,
+      9,
+      21
+     ],
+     "place": "Boston, Massachusetts, USA",
+     "note": "Massachusetts marriage register, Boston, 21 September 1869 (Ancestry 2511/6884132; image read 22 Dec 2026). Married by the Rev. Wm J. Corcoran"
+    }
+   ]
+  },
+  "FONEILLTHOMAS": {
+   "id": "FONEILLTHOMAS",
+   "husb": "IONEILLTHOMAS1842",
+   "wife": "ICONDONHONORA",
+   "chil": [
+    "IONEILLMARGARET1876",
+    "IONEILLEDWARDPHILIP",
+    "IONEILLJAMES1879",
+    "IONEILLTHOMAS1881",
+    "IONEILLCATHERINE1883"
+   ],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "18 Apr 1872",
+     "sort": [
+      1872,
+      4,
+      18
+     ],
+     "place": "Boston, Massachusetts, USA",
+     "note": "Massachusetts marriage register, Boston, 18 April 1872 (Ancestry 2511/6435925; image read 22 Dec 2026)"
+    }
+   ]
+  },
+  "FONEILLEDWARDPH": {
+   "id": "FONEILLEDWARDPH",
+   "husb": "IONEILLEDWARDPHILIP",
+   "wife": "IOCONNORMARY1907",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "27 Nov 1907",
+     "sort": [
+      1907,
+      11,
+      27
+     ],
+     "place": "Somerville, Massachusetts, USA",
+     "note": "Massachusetts marriage register; parents Thomas O'Neill and Norah Condon (Ancestry 2511/4531704, index)"
+    }
+   ]
   }
  },
  "sources": {
@@ -27724,7 +28140,8 @@
    "Known only from her brother Philip's funeral report, which calls her Mrs Norah Walsh of Midleton."
   ],
   "IONEILLJOHN_BOSTON": [
-   "A possible brother, not proved. John O'Neill of Killeagh was with Peter O'Neill Crowley and John McClure in 1867 and left a widow and four children in South Boston. James O'Neill's son wrote in 1933 that his father was 'brother of two of the survivors of Kilclooney Wood'. Philip would be one, and this John fits as the other, but no record names his parents. His Massachusetts death record would."
+   "Proved as Kate's and Philip's brother, 22 Dec 2026. The Boston death register for 6 October 1877 has John O'Neil, storekeeper, 543 First Street, married, aged 36 years 6 months, born in Ireland, son of Edmond and Mary. The date and street are those the Cork Examiner gave for John O'Neill of Killeagh, the companion of Peter O'Neill Crowley. His marriage in 1869 also names his parents as Edmund and Mary. With James's son's statement of 1933 that his father was 'brother of two of the survivors of Kilclooney Wood', this makes Philip and John the two brothers. The register gives the cause of death as 'alcoholismus' and pleurisy; the newspaper did not mention it.",
+   "His four children are not yet identified. A John O'Neil was born in Boston on 4 December 1873 to a John and Ellen, but the index gives no maiden name and there were many couples of that name."
   ],
   "IGLEESONMRS": [
    "Wife of James O'Neill of Kinsale. Her surname is inferred: Richard Gleeson of Ballybricken, Waterford, was her son Philip's uncle (Waterford News, 29 October 1937), and Gleesons of Waterford and Kinsale were at Philip O'Neill's funeral in 1911. Her first name has not been found."
@@ -27749,6 +28166,9 @@
   ],
   "I262553311260": [
    "Cork Constitution, 22 September 1857, page 1: a Eugene Byrne of Bridgefield, Kilworth, offered himself as High Constable and cess collector for Condons and Clangibbon, having been 'officially connected' with the district for fourteen years; the same paper of 11 February 1854 has him re-elected rate collector. Probably this man, but his address elsewhere is Graigue. The printed letter seems to be dated 1867, though the archive files the paper under 1857."
+  ],
+  "IONEILLTHOMAS1842": [
+   "Found 22 Dec 2026. The Somerville death return names his parents in full, Edmund O'Neill and Mary McCarthy, and his wife Nora. He is the Thomas baptised at Killeagh on 13 December 1842. The 1872 Boston marriage has the same father and mother, and his son Edward Philip's marriage at Somerville in 1907 names Norah Condon as the mother, which joins the South Boston family to the Somerville death. He gave his age low, as many did: 28 in 1872 (he was 29), 36 in 1880 and 62 at death (he was 66)."
   ]
  },
  "corrections": [
@@ -27870,7 +28290,8 @@
   "The O'Neills of Killeagh: Philip was Head Centre of the Killeagh Fenians in 1867 and his funeral report of 1911 proves that Kate O'Neill Ahern was his sister. James of Kinsale (d. 24 October 1922) and his sons Eamonn, Philip and Hugh added, with Norah Walsh, three more sons of Philip, and John of South Boston as a possible brother. Betty Kickham added. Thomas McCarthy and Nora Fitzgerald were married at St John's Cathedral, Limerick, not Kilfinane.",
   "A lead for Edmund O'Neill's parents: the O'Neill farmers of Aghavine and Ballydaniel, Ballymacoda, the mother's family of Peter O'Neill Crowley. Not yet proved, so no parents added.",
   "Thomas Gamble the coroner (d. November 1849) and Stephen Gamble, of the junior Cullinagh branch, found in the newspapers; they support the Cullinagh bible's pedigree. Elizabeth Prudence Daniel d. 8 July 1949.",
-  "The Aherns of Strand Street, Youghal: Michael's seaside lodging house (1886-93) and a probable brother, Daniel, boat builder and keeper of the hot baths."
+  "The Aherns of Strand Street, Youghal: Michael's seaside lodging house (1886-93) and a probable brother, Daniel, boat builder and keeper of the hot baths.",
+  "Two O'Neill brothers proved in Massachusetts: John of South Boston, the Fenian (died 6 October 1877), and Thomas of Somerville (1842-1909), sons of Edmund O'Neill and Mary McCarthy. Thomas's wife, five children and a daughter-in-law added."
  ],
  "merged": {
   "I262552335896": "I262552335905",

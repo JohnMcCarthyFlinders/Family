@@ -2862,7 +2862,7 @@
   "refs": []
  },
  "IONEILLEDMUND": {
-  "bio": "Edmund O'Neill, also written Edmond, Neile and sometimes Edward, farmed at Ballycarnane, a townland of about 160 acres just east of Killeagh village in east Cork, some eight miles west of Youghal. He was born about 1809.\n\nHe married Mary McCarthy, and their children were baptised in the Catholic parish of Killeagh: Philip in August 1839, Mary in February 1846 and James in December 1850. Kate, the ancestor, was born about 1846. When she married Michael Ahern at Youghal in 1868 the register named her parents as Edmond O'Neil and Mary McCarthy, and her sister Mary Anne married William Moane there in 1874 with the same parents named.\n\nGriffith's Valuation, printed in 1853, lists him as \"Edward O'Neill\" holding a house, offices and 41 acres at Ballycarnane from John Courtney, valued at £40 a year. That was one of the larger farms in the townland, and a comfortable holding by the standards of post-Famine Imokilly. A Denis Ahern farmed next door.\n\nHe died at Ballycarnane on 7 August 1889, aged 80, after four weeks' illness with apoplexy (a stroke). He was still married, so Mary outlived him. His son Philip, who was with him when he died, registered the death. Find a Grave records his burial in The Hill Cemetery at Ballymacoda. Philip was still farming Ballycarnane in 1901.\n\n\n**A Fenian household.** Edmund's son Philip was Head Centre of the Killeagh Fenians in 1867. Another John O'Neill of Killeagh, who died in South Boston in 1877, had been with Peter O'Neill Crowley that year and may also have been his son. Crowley, of Ballymacoda, was killed at Kilclooney Wood. The family counted him as a kinsman, and Edmund himself is buried at Ballymacoda. He may have come from the O'Neill farmers of Aghavine, Crowley's birthplace, but no record yet names his parents.",
+  "bio": "Edmund O'Neill, also written Edmond, Neile and sometimes Edward, farmed at Ballycarnane, a townland of about 160 acres just east of Killeagh village in east Cork, some eight miles west of Youghal. He was born about 1809.\n\nHe married Mary McCarthy, and their children were baptised in the Catholic parish of Killeagh: Philip in August 1839, Mary in February 1846 and James in December 1850. Kate, the ancestor, was born about 1846. When she married Michael Ahern at Youghal in 1868 the register named her parents as Edmond O'Neil and Mary McCarthy, and her sister Mary Anne married William Moane there in 1874 with the same parents named.\n\nGriffith's Valuation, printed in 1853, lists him as \"Edward O'Neill\" holding a house, offices and 41 acres at Ballycarnane from John Courtney, valued at £40 a year. That was one of the larger farms in the townland, and a comfortable holding by the standards of post-Famine Imokilly. A Denis Ahern farmed next door.\n\nHe died at Ballycarnane on 7 August 1889, aged 80, after four weeks' illness with apoplexy (a stroke). He was still married, so Mary outlived him. His son Philip, who was with him when he died, registered the death. Find a Grave records his burial in The Hill Cemetery at Ballymacoda. Philip was still farming Ballycarnane in 1901.\n\n\n**A Fenian household.** Edmund's son Philip was Head Centre of the Killeagh Fenians in 1867. Another son, John, was with Peter O'Neill Crowley that year. Crowley, of Ballymacoda, was killed at Kilclooney Wood. The family counted him as a kinsman, and Edmund himself is buried at Ballymacoda. He may have come from the O'Neill farmers of Aghavine, Crowley's birthplace, but no record yet names his parents.\n\n**Two sons in Boston.** John, the Fenian, settled in South Boston and died there in 1877. Thomas, baptised at Killeagh in 1842, followed him, and died at Somerville in 1909. Massachusetts registers name Edmund and Mary as the parents of both.",
   "records": [
    {
     "label": "Youghal Catholic chapel marriage register, 1868, p. 1141 no. 50 (register image read by John McCarthy; civil index cima-2985035)",
@@ -2923,6 +2923,18 @@
    {
     "label": "James Gumbleton and Hanna O'Neill: marriage notice, Cork Examiner, 22 April 1885",
     "url": "https://irishnewsarchive.com/?a=d&d=IEX18850422.1.1"
+   },
+   {
+    "label": "John O'Neill of Killeagh, 'Death of an Irish Fenian', Cork Examiner, 29 October 1877",
+    "url": "https://irishnewsarchive.com/?a=d&d=IEX18771029.1.2"
+   },
+   {
+    "label": "John O'Neil: Boston death register, 6 October 1877",
+    "url": "https://www.ancestry.com.au/search/collections/2101/records/5522992"
+   },
+   {
+    "label": "Thomas O'Neill: death return, Somerville, 5 November 1909",
+    "url": "https://www.ancestry.com.au/search/collections/2101/records/2554154"
    }
   ],
   "checks": [
@@ -4592,6 +4604,34 @@
    {
     "label": "Peter O'Neill Crowley's statue and the O'Neills of Kinsale, The Liberator, 4 February 1933",
     "url": "https://irishnewsarchive.com/?a=d&d=TRL19330204.1.4"
+   }
+  ],
+  "checks": []
+ },
+ "IONEILLJOHN_BOSTON": {
+  "bio": "John was born about April 1841, a son of Edmund O'Neill and Mary McCarthy of Killeagh, and a brother of Philip the Head Centre and of Kate, the ancestor. His own baptism has not been found.\n\n**The rising.** In March 1867 he was with Peter O'Neill Crowley and the American officer John McClure, the party that was cornered at Kilclooney Wood, where Crowley was killed. A nephew said in 1933 that two of his uncles had survived Kilclooney.\n\n**South Boston.** He got away to America. On 21 September 1869 he married Ellen O'Connor in Boston, giving his trade as stone cutter. He later kept a store, and lived at 543 First Street, South Boston. He died there on 6 October 1877, aged only 36. The Irish World of New York printed a tribute, which the Cork Examiner copied under the heading 'Death of an Irish Fenian'. The city register is blunter: it puts his death down to alcoholism and pleurisy. He left Ellen with four children, who have not yet been traced.",
+  "records": [
+   {
+    "label": "John O'Neil: Boston death register, 6 October 1877",
+    "url": "https://www.ancestry.com.au/search/collections/2101/records/5522992"
+   },
+   {
+    "label": "John O'Neill and Ellen O'Connor: Boston marriage register, 21 September 1869",
+    "url": "https://www.ancestry.com.au/search/collections/2511/records/6884132"
+   }
+  ],
+  "checks": []
+ },
+ "IONEILLTHOMAS1842": {
+  "bio": "Thomas was baptised at Killeagh on 13 December 1842. He followed his brother John to Boston, and on 18 April 1872 he married Honora Condon there, a daughter of Simon and Margaret Condon. In 1880 they were at 126 Broadway, South Boston, not far from where John had lived, and Thomas was working as a carpenter. Their five known children were Margaret, Edward Philip, James, Thomas and Catherine. Edward Philip seems to be named after his grandfather Edmund, who is sometimes written Edward, and his uncle Philip the Fenian.\n\nHe died suddenly of heart disease on 5 November 1909 at 31 Kingston Street, Somerville, and was buried at St Paul's Cemetery, Arlington. He was then a saw mill hand, still working at 66. His wife Nora gave the names of his parents in full, Edmund O'Neill and Mary McCarthy, and that is how he was found.",
+  "records": [
+   {
+    "label": "Thomas O'Neil and Honora Condon: Boston marriage register, 18 April 1872",
+    "url": "https://www.ancestry.com.au/search/collections/2511/records/6435925"
+   },
+   {
+    "label": "Thomas O'Neill: death return, Somerville, 5 November 1909",
+    "url": "https://www.ancestry.com.au/search/collections/2101/records/2554154"
    }
   ],
   "checks": []
