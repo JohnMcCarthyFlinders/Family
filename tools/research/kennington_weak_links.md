@@ -73,3 +73,12 @@ Searched the full typed transcription of 1658-1687 parts 1 and 2 and 1687-1732 p
 - Nicholas Lock of Gorey: freedom considered 29 Jun 1706, then postponed. Possibly kin of Richard Lock, Josias Kennington's partner. Unproved.
 - The Earls of Anglesey held property in the town throughout.
 **Next:** Wexford town and Gorey rather than New Ross; Ferns wills; the Anglesey estate papers.
+
+### Wexford wills, Gorey deeds and Dublin registers (22 Dec 2026, night)
+- **Will indexes (Phillimore and Thrift, Ancestry 9144, all indexed dioceses incl. Ferns, Leighlin, Ossory, Waterford):** ONE Kennington in all, the Rev. William, curate of Kilmore, Ardfert 1721 (Josias's son, already in the tree). Nobody in Ferns. Administrations are not covered.
+- **FamilySearch full text, 1600s-1700s:** nothing with Kennington and Lock, or Kennington and Ferns before 1800. 'Locke' + Wexford (21) and 'Lock' + Gorey (39): first page of each read in summary, no Richard Lock of the right date in Co. Wexford. A deed in the 1727-28 volume names lands lately held by a Richard Locke (place not read). Locks born at Coole, Co. Wexford, 1682-1711 look like Quakers. Kennington + Anglesey: only a chance meeting on one page of affidavits.
+- **NEW, Isaac Kennington, minister:** in April 1700 (register's month) he married Captain Charles Monck and Madam Deborah Godfrey (Register of St Nicholas Without, Dublin, printed p. 86, read as archive.org text registerofstnich00dubl). No Isaac is otherwise known. Either a new clergyman of the family or a misreading of Josias. The Godfreys were Kerry neighbours (John Godfrey of Bushfield), so check whether Deborah was one of them.
+- **NEW, Catherin Kennington,** born 13 and baptised 20 Mar 1690, St Nicholas Within, Dublin (Ancestry 2533/4001574, index, no parents named; FHL film 990093). A Kennington family was in Dublin about when Ralph was born. The register should name her parents.
+- St Peter and St Kevin, Dublin, 1669-1761 (archive.org text): no Kennington. St Catherine, St Michan, St John and St Patrick: not found on archive.org by title, unread.
+**Verdict on Wexford:** still possible (the 1697 suit), but no Kennington found there in minutes, deeds or wills. Do not enter Thomas and Hannah as Ralph's parents.
+**Next:** the St Nicholas Within register for Catherin's parents and any siblings; Leslie's and Cotton's clergy lists for Isaac.
