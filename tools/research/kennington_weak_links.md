@@ -56,5 +56,11 @@ All Irish results for Kennington dated 1600s and 1700s read in summary (36), plu
 - Milltown and Mocully: estate of James II, sold by the Forfeited Estates trustees to John Langrish of Knocktopher, 12 Jun 1703, for 457 pounds: 170 acres and 200 of common (3Q9M-CS54-MQB8-X). How it passed from Langrish to Nixon is not found.
 - Nixon: lease from Francis Edwards of London, 21 Oct 1728, of Harristown and Killaghy, Knocktopher barony (3Q9M-CSHW-ZS42-7). 1712: a George Nixon, fourth son of George Nixon of Brownsbarn, Co. Kilkenny (3Q9M-CSH3-Q3D5-F, not read in full). 1761 release with Milltown (3Q9M-CSN1-195Z-X). Tovey still at Milltown in 1786-90.
 - Norrington (67 deeds): victuallers of Waterford city. Philip and Aaron, lease of Morgan's Garden, 8 May 1713 (3Q9M-CSJW-D9MN-J). Both dead by 1724, each leaving a widow Mary. Samuel, John, William, Henry, George later. No deed found with Norrington and Ralph Kennington or a Frances of the family. Pages 2-4 of the results not read.
-- New Ross corporation minutes 1658-1732 (wexfordcountyarchive.com, PDFs): would not load. TRY for Kennington.
+- New Ross corporation minutes (wexfordcountyarchive.com, PDFs): John opened NewRoss_1687_1732_part1 (332 pages). See below. The 1658-1687 parts and the rest of 1687-1732 are unread.
 **Next:** St Iberius, Wexford, and New Ross registers for a Ralph about 1690; Wexford wills (Ferns) for Thomas or Hannah; the 1712 Nixon deed; New Ross minutes.
+
+### New Ross minutes, 1687-1732 part 1 (searched 22 Dec 2026 in John's shared copy)
+- NO Kennington in the typed transcription: nothing for Kennington, Kenni-, Kenin-, Kening-, Kinni- or -nington; nor Nixon. The 19 hits for 'Kenn' are all 'Kilkenny' or the surname Kenny.
+- Cadwallader Edwards was SHERIFF at the New Ross election of 2 Aug 1695 (fo 96, PDF p. 192). Thomas and Hannah's suit of 1697 may arise from what he did as sheriff, which would still point to Co. Wexford.
+- James, Earl of Anglesey, sat in the New Ross assembly of 2 Aug 1695, and a 'Tho: Philips' signed the minutes. Josias Kennington and Richard Lock were sued in Feb 1694/5 with Thomas Phillips and the Earl of Anglesey, and Phillips sued the Countess, Josias and about 60 others in 1697/8. So Josias's Anglesey business may have been in Co. Wexford, and Thomas of 1697 may be his kin: Kerry and Wexford need not be rival theories. Inference only; that this is the same Phillips is not proved.
+**Next:** New Ross 1687-1732 part 2 and 1658-1687 parts 1-2; the Anglesey estate in Co. Wexford (rentals, agents) for Lock and Kennington.
