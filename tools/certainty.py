@@ -30,6 +30,7 @@ OVERRIDES = {
     "IPOWERWILLIAM_TB>IPOWERMARGARET1858": ("probable", "John Power's wife in 1901; the obituary of 1955 does not name the mother."),
     "IPOWERKATHLEEN_TB>IPOWERJOHN1859": ("proven", "Named as a child of John Power of Tobernabrone in his obituary, Munster Express, 22 April 1955."),
     "IPOWERKATHLEEN_TB>IPOWERMARGARET1858": ("probable", "John Power's wife in 1901; the obituary of 1955 does not name the mother."),
+    "I262553184620>I262553185312": ("probable", "The 1862 marriage register leaves the father's name blank. The link rests on the family notes, his home at Bessborough, where Rose died, and the names both brothers gave their children."),
     "IKENMARGARETA1918>*": ("probable", "The 1926 census lists her in Ralph and Maria's household, and the birth index gives her mother's surname as Power. The original birth entry hasn't been read here."),
     # ---- Worcester, Massachusetts Kenningtons, 22 Dec 2026 ----
     "IKENMOSES1814>I262557289522": ("probable", "The Fiddown marriage of 1847 and the Worcester death entry of 1866 both name his father as Henry, a shoemaker. That this is the Henry born about 1790 rests on the place and the family's names."),
