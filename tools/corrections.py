@@ -1078,6 +1078,7 @@ def apply(d):
     kennington_worcester_22dec2026(d)
     olive_kennington_22dec2026(d)
     kennington_cuttings_22dec2026(d)
+    kennington_newspapers_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -2981,19 +2982,94 @@ def olive_kennington_22dec2026(d):
 
 
 def kennington_cuttings_22dec2026(d):
-    """Two Kennington court reports found by John: the 1939 motor bicycle summons and the undated Tinakelly assault case."""
+    """Two Kennington court reports found by John: the 1939 motor bicycle summons and the Tinakelly assault case (Munster Express, 24 May 1890)."""
     for pid, text in [
         ("IKENRICHARD1908", "Summoned for having no rear light or identification mark on his motor bicycle on 23 November 1939 (Munster Express, 22 December 1939, page 7: 'Richard Kennington, Ballygown, Piltown'). The address identifies him. It is not his first cousin Richard Percival (Percy) Kennington, who had married in 1935 and lived at Blackbog."),
-        ("IKENRICHARD1843", "Newspaper report found by John, 22 Dec 2026 (paper and date not yet known): at Piltown Petty Sessions Richard Kennington, a blacksmith, charged James Kennington with assaulting him on the high road at Tinakelly on 31 March, and James brought a cross-case. Richard said he was sixteen days unable to shoe a horse. Identified by his forge, his wife Eliza and his sons Robert and Ralph, who all match. He denied ever having been convicted of assaulting Moses Kennington. The report gives no decision."),
-        ("IGAMBLEELIZA1845", "Gave evidence as 'Mrs. Eliza Kennington', wife of the complainant, when Richard charged James Kennington with assault at Piltown Petty Sessions (undated newspaper report found by John, 22 Dec 2026)."),
-        ("IKENRALPH1870_BG", "Gave evidence for his father Richard in the Tinakelly assault case at Piltown Petty Sessions, saying Moses Kennington's place was 35 to 40 yards from their forge door (undated newspaper report found by John, 22 Dec 2026)."),
-        ("IKENROBERT1871", "Named in the Tinakelly assault case at Piltown Petty Sessions as the son who helped his injured father Richard home (undated newspaper report found by John, 22 Dec 2026)."),
-        ("I262552727415", "PROBABLE: the James Kennington charged at Piltown Petty Sessions with assaulting Richard Kennington, the blacksmith, on the high road at Tinakelly on 31 March, year not yet known. James brought a cross-case, saying Richard called him a perjurer and struck him with a stick, and that he answered with one blow of his fist. The report places him in his father's yard and Moses Kennington's place 35 to 40 yards from Richard's forge, which fits James, son of Moses, of Ballyglassoon. No decision is given. The date of the paper would help confirm it."),
-        ("I262553184620", "PROBABLE: the Moses Kennington whose place was 35 to 40 yards from Richard Kennington's forge in the report of the Tinakelly assault case (undated newspaper report found by John, 22 Dec 2026). An older Moses Kennington (c.1812-1894) also lived at Ballyglassoon, but no son James is known for him."),
+        ("IKENRICHARD1843", "Munster Express, 24 May 1890, page 1 (found by John): at Piltown Petty Sessions Richard Kennington, a blacksmith, charged James Kennington with assaulting him on the high road at Tinakelly on 31 March, and James brought a cross-case. Richard said he was sixteen days unable to shoe a horse. Identified by his forge, his wife Eliza and his sons Robert and Ralph, who all match. He denied ever having been convicted of assaulting Moses Kennington. The report gives no decision."),
+        ("IGAMBLEELIZA1845", "Gave evidence as 'Mrs. Eliza Kennington', wife of the complainant, when Richard charged James Kennington with assault at Piltown Petty Sessions (Munster Express, 24 May 1890, page 1; found by John)."),
+        ("IKENRALPH1870_BG", "Gave evidence for his father Richard in the Tinakelly assault case at Piltown Petty Sessions, saying Moses Kennington's place was 35 to 40 yards from their forge door (Munster Express, 24 May 1890, page 1; found by John)."),
+        ("IKENROBERT1871", "Named in the Tinakelly assault case at Piltown Petty Sessions as the son who helped his injured father Richard home (Munster Express, 24 May 1890, page 1; found by John)."),
+        ("I262552727415", "He is almost certainly the James Kennington charged at Piltown Petty Sessions with assaulting Richard Kennington, the blacksmith, on the high road at Tinakelly on 31 March 1890. James brought a cross-case, saying Richard called him a perjurer and struck him with a stick, and that he answered with one blow of his fist. The report places him in his father's yard and Moses Kennington's place 35 to 40 yards from Richard's forge, which fits James, son of Moses, of Ballyglassoon. No decision is given."),
+        ("I262553184620", "He is almost certainly the Moses Kennington whose place was 35 to 40 yards from Richard Kennington's forge in the report of the Tinakelly assault case (Munster Express, 24 May 1890, page 1; found by John). An older Moses Kennington (c.1812-1894) also lived at Ballyglassoon, but no son James is known for him."),
     ]:
         if pid in d["people"]:
             note(pid, text)
-    LOG.append("Newspaper cuttings found by John added (22 Dec 2026): Richard Kennington of Ballygowan's motor bicycle summons, 1939, and the undated Tinakelly assault case between Richard the blacksmith and James Kennington.")
+    LOG.append("Newspaper cuttings found by John added (22 Dec 2026): Richard Kennington of Ballygowan's motor bicycle summons, 1939, and the Tinakelly assault case (Munster Express, 24 May 1890) between Richard the blacksmith and James Kennington.")
+
+
+
+def kennington_newspapers_22dec2026(d):
+    """Newspaper notices from the Irish Newspaper Archives: John's Piltown cuttings and the Blackbog search. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IKENELLEN1919" not in P or "Violet" in P["IKENELLEN1919"].get("aka", []):
+        return
+    LAB = {"DEAT": "Death", "BURI": "Burial", "MARR": "Marriage"}
+
+    def setev(pid, typ, date, sort, place, txt):
+        p = P[pid]
+        old = [e for e in p["events"] if e["type"] == typ]
+        e = {"type": typ, "label": LAB[typ], "date": date, "sort": sort, "note": txt}
+        if place: e["place"] = place
+        if old:
+            i = p["events"].index(old[0])
+            keep = {k: v for k, v in old[0].items() if k == "cites"}
+            p["events"][i] = {**({"place": old[0]["place"]} if old[0].get("place") and not place else {}), **e, **keep}
+        else:
+            p["events"].append(e)
+
+    AV = "The Avenue, Piltown, Kilkenny, Ireland"
+    PC = "Piltown, Kilkenny, Ireland"
+    # Percy's family
+    P["IKENELLEN1919"].setdefault("aka", []).append("Violet")
+    setev("IKENELLEN1919", "DEAT", "Mar 1939", [1939, 3, 0], AV, "Munster Express, 31 March 1939: Miss Violet Kennington, The Avenue, died aged 19 after a brief illness")
+    setev("IKENELLEN1919", "BURI", "Mar 1939", [1939, 3, 0], "Graigavine, Clonmore, Kilkenny, Ireland", "Buried on a Thursday at Graigueavine Cemetery (Munster Express, 31 March 1939)")
+    note("IKENELLEN1919", "PROBABLY the same person as Violet Kennington, who died in March 1939 aged 19. The mourners were James (father), Moses and Percy (brothers), Margaret and Jenny (sisters). Five children were at home in 1926: Moses, Percy, 'Jamie', Margaret and Ellen (7). Ellen is the right age and is the only one missing from the mourners, so Violet was probably her second or everyday name. Percy's obituary of 1993 also names a late sister Violet. A death entry (Carrick-on-Suir district, March 1939) would settle it.")
+    P["IKENJAMIE1915"]["given"] = "Jenny"
+    P["IKENJAMIE1915"].setdefault("aka", []).append("Jamie (1926 census)")
+    note("IKENJAMIE1915", "Her name was Jenny: 'Jamie' in the 1926 transcription is a misreading. Jenny Kennington was a mourner for her sister Violet in 1939, and Percy's obituary (Kilkenny People, 12 November 1993) lists his sisters as 'Jenny, England' and 'Margaret Newman, Waterford'.")
+    note("IKENMARGARETNEWMAN", "Confirmed as a daughter of James and Maggie: Percy's obituary (Kilkenny People, 12 November 1993) names his surviving sister as Margaret Newman, Waterford.")
+    setev("I262552727415", "DEAT", "24 Jul 1961", [1961, 7, 24], AV, "Irish Press, 25 July 1961, page 2: died on 24 July 1961 at his residence, The Avenue; funeral the next day (Wednesday 26 July) to Graigavine Cemetery")
+    note("I262552727415", "Death date corrected from 25 to 24 July 1961: the notice was printed on the 25th and gives the 24th.")
+    note("I262552727415", "The Tinakelly assault case is dated: Munster Express, 24 May 1890, page 1, about an incident of 31 March 1890, when James was 17.")
+    note("I262552053010", "Obituary, Kilkenny People, 12 November 1993, page 4: aged 81, originally from The Avenue, Piltown; a well-known and respected farmer with a keen interest in horse racing and card games. His wife Olivia (née Carr, of Raheenarran), brother Moses and sister Violet died before him. He died at Ardkeen Hospital, Waterford (Irish Independent, 9 October 1993); service at Piltown on Monday 11 October.")
+    setev("I262552053010", "BURI", "11 Oct 1993", [1993, 10, 11], None, "Irish Independent, 9 October 1993: service at Piltown Church on Monday at 3 o'clock, burial in the adjoining cemetery")
+    note("I262552053008", "Died at home at Blackbog on 8 July 1970 (Irish Independent, 9 July 1970, page 15). Two years later her daughter Sara placed an anniversary notice in the Munster Express (14 July 1972).")
+    setev("I262557654412", "DEAT", "18 May 1975", [1975, 5, 18], AV, "Irish Independent, 19 May 1975: died suddenly on 18 May 1975")
+    note("I262557654412", "Obituary, Kilkenny People, 30 May 1975: aged 69, a well-known figure in sporting circles and a keen follower of racing and coursing.")
+    setev("IJONESDOREEN", "DEAT", "9 Apr 1984", [1984, 4, 9], "St Patrick's Hospital, Waterford, Ireland", "Irish Press, 10 April 1984, page 2: Doreen (Dodie), née Jones, The Avenue, wife of the late Moses; buried at Piltown the next day. The remains were removed from St Patrick's Hospital")
+    note("I262552053461", "Obituary with photograph, The Argus (Dundalk), 12 August 2009: aged 71, a native of Blackbog; joined the Clanbrassil Street branch of the Ulster Bank in Dundalk in 1963, became deputy manager and returned to Kilkenny in 1988. A keen golfer, involved with the football and hurling clubs. He married Miriam O'Reilly of Carrickmacross.")
+    if P["IKENMIRIAM"].get("surname", "").strip() in ("", "?"):
+        P["IKENMIRIAM"]["surname"] = "O'Reilly"
+    # Ralph the blacksmith's family
+    setev("IPOWERMARIA1894", "DEAT", "21 Dec 1974", [1974, 12, 21], "Cullinagh, Kilmeaden, Waterford, Ireland", "Irish Independent, 23 December 1974: died at her daughter's residence, Cullinagh, Kilmeaden; aged 80 (Kilkenny People, 3 January 1975)")
+    setev("IPOWERMARIA1894", "BURI", "23 Dec 1974", [1974, 12, 23], PC, "Service at Piltown Church at 2 p.m., burial in the adjoining cemetery")
+    note("IPOWERMARIA1894", "Obituary, Kilkenny People, 3 January 1975, page 9: one of the Power family of Tobernabrone, active in social work in the parish. Children: Billy, Ballyglassoon; John, England; Mrs Etta Dawson, Mrs Emilie Bates and Mrs Phyllis Saunders, all in England; and Mrs O. O'Dea, Kilmeaden. Sister of Mrs Kathleen Murray, Dublin, and William Power, Buffalo, USA.")
+    note("IKENMARGARETA1918", "SETTLED 22 Dec 2026: Olive was Margaret Alice, not Ethel Jane, and she married an O'Dea. Her mother's obituary (Kilkenny People, 3 January 1975) lists the daughters as Etta Dawson (Ethel Jane), Emilie Bates, Phyllis Saunders and Mrs O. O'Dea of Kilmeaden, at whose home Maria died. Edward as her husband's first name, and her own death in 2002, still rest on another member's tree.")
+    note("IKENMARGARETA1918", "Home on a short holiday from England in August 1936 (Munster Express, 21 August 1936, page 8).")
+    note("IKENETHEL1915", "Known as Etta; Mrs Dawson, living in England, in January 1975 (her mother's obituary, Kilkenny People, 3 January 1975).")
+    note("IKENEMILY1920", "Mrs Emilie Bates, living in England, in January 1975 (her mother's obituary). First for sewing at Piltown School in 1933 (Munster Express, 15 September 1933).")
+    note("IKENPHYLLIS1926", "Mrs Phyllis Saunders, living in England, in January 1975 (her mother's obituary, Kilkenny People, 3 January 1975).")
+    note("IKENJOHN1921", "'Johnny' was working in Britain and home on holiday in November 1947, just as his father died (Munster Express, 28 November 1947); living in England in January 1975.")
+    setev("IKENWILLIAM1917", "DEAT", "abt Oct 1975", [1975, 10, 0], AV, "The Nationalist, 8 November 1975, reports that he died 'recently', aged 56 (he was in fact 58); buried at Piltown")
+    note("IKENWILLIAM1917", "Known as Billy. He bought a house at Kilmanahan from the Earl of Bessborough on 18 March 1947, and won possession of it from the tenant, Anastasia Kiely, at Carrick court in September 1948 (Munster Express, 24 September 1948). He lived with his mother and died within a year of her.")
+    note("IKENRALPH1870_BG", "Obituary, Munster Express, 5 December 1947, page 8: a skilled blacksmith and farrier with a cheery word for everyone; in his youth the outstanding bowler of the Bessborough cricket team. In January 1930 he won £4 from William Carroll for damage done by ten straying cattle (Munster Express, 24 January 1930).")
+    note("IKENRICHARD1843", "The papers show an unhappy house. The assault case against young James Kennington next door is from the Munster Express of 24 May 1890, page 1. In April 1898 his wife, married to him for 31 years, summoned him for beating her and putting her out on 25 April; the case was adjourned for a month (Munster Express, 30 April 1898). The report calls her Bridget, but the length of the marriage points to Eliza Gamble, whom he married in 1867. It also names a daughter Catherine, about 22, whose name does not match the birth register; she may be Elizabeth, born 1876.")
+    note("IKENRICHARD1843", "Neighbours' quarrels: in 1888 Moses Kennington summoned him for destroying a boundary fence (Munster Express, 31 March 1888). Second prize for a heifer calf at the Iverk Show in 1899 (The Nationalist, 6 September 1899).")
+    note("I262553184620", "Moses of The Avenue appears in the Munster Express in 1888, against Richard Kennington over a boundary fence, and in July 1890, when the Templeorum branch charged him with being in the company of 'the notorious Carrigan'; he said he had 'a sup taken' and promised never to offend again (19 July 1890).")
+    # Corlohan and Ballygowan
+    setev("I262567801132", "DEAT", "6 Jul 1939", [1939, 7, 6], "Corloughan, Fiddown, Kilkenny, Ireland", "Munster Express, 14 July 1939, page 5: died on Thursday of last week, aged 54; funeral on Saturday to Graigavine")
+    note("I262567801132", "Death date corrected from 8 to 6 July 1939; the 8th was her funeral.")
+    note("I262557081310", "In 1895 the Munster Express praised his potato crop at Corlohan, sprayed twice, with a strip left unsprayed as a test: 'a visit will repay anybody concerned in the growing of potatoes' (14 September 1895, page 8).")
+    note("I262566991156", "He farmed at Corloughan with his wife; a son was born on 3 October 1940 (Kilkenny People, 26 October 1940). The third Piltown ploughing match was held in his field in January 1944. He sold Corloughan, 58 acres, in autumn 1945, bought a small farm at Bawnreigh, Tullahought, and sold that too in December 1946, with a clearance sale in January 1947 (Munster Express). He died in Yorkshire in 1986.")
+    setev("IPOWERANNEHANNAH", "DEAT", "27 Oct 1948", [1948, 10, 27], "Ballygowan, Fiddown, Kilkenny, Ireland", "Irish Independent, 28 October 1948, page 1")
+    note("IPOWERANNEHANNAH", "Obituary, Munster Express, 5 November 1948: aged 80; sister of Robert and Michael Power, well known in coursing and breeders of many prominent greyhounds; mother of Richard and Robert, Miss Gertie, and Mrs Coady.")
+    note("I262557103933", "Death notices: Irish Press, 16 February 1959; Munster Express, 27 February 1959; Kilkenny People, 7 March 1959.")
+    note("IKENHANNAH1901", "PROBABLY the Mrs Coady (or Cody) named as a daughter in her mother's obituary of 1948 and her father's of 1959. Her sisters were Gertie, unmarried, and Rosanna, who died in 1919.")
+    setev("IKENMARGARETG1898", "DEAT", "10 Sep 1986", [1986, 9, 10], "St Brigid's Hospital, Carrick-on-Suir, Ireland", "Irish Press, 12 September 1986, page 2: Margaret (Gertie), Ballygowan")
+    setev("IKENMARGARETG1898", "BURI", "12 Sep 1986", [1986, 9, 12], PC, "Irish Press, 12 September 1986")
+    P["IKENMARGARETG1898"].setdefault("aka", []).append("Gertie")
+    setev("IKENRICHARD1908", "DEAT", "26 Dec 1992", [1992, 12, 26], "Kilkenny, Ireland", "Statutory notice, Irish Independent, 1 May 1993: Richard Kennington, late of Rosedale, Kilmacow, formerly of Ballygown, Piltown; probate granted 16 April 1993")
+    LOG.append("Kennington newspaper notices, 1865-2009 (John's Piltown cuttings and the Blackbog search): deaths and burials added or corrected, Olive O'Dea confirmed, 'Jamie' corrected to Jenny, Violet identified as probably Ellen.")
 
 
 def lizzie_birth_21dec2026(d):

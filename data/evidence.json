@@ -1,5 +1,643 @@
 [
  {
+  "id": "ev-news-kennington-mccarthy-1976-wedding",
+  "file": "media/evidence/news-kennington-mccarthy-1976-wedding.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-mccarthy-1976-wedding.jpg",
+  "title": "Wedding of Margaret Kennington, Blackbog, and Rory McCarthy: Waterford News and Star, 3 September 1976",
+  "cat": "record",
+  "date": "3 Sep 1976",
+  "place": "Kilmoganny, Kilkenny, Ireland",
+  "desc": "Wedding Bells: congratulations to couples married recently, among them Margaret Kennington, Blackbog, and ... McCarthy from Dublin. The left edge is lost in the binding, and with it his first name.",
+  "year": 1976,
+  "people": [
+   "I262552052814",
+   "I262552052830"
+  ],
+  "prim": [],
+  "w": 595,
+  "h": 400,
+  "url": "https://irishnewsarchive.com/?a=d&d=WNS19760903.1.9",
+  "via": "Waterford News and Star, 3 September 1976, page 9 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-richard-1993-estate",
+  "file": "media/evidence/news-kennington-richard-1993-estate.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-richard-1993-estate.jpg",
+  "title": "Estate of Richard Kennington, late of Kilmacow: Irish Independent, 1 May 1993",
+  "cat": "record",
+  "date": "1 May 1993",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Formerly of Ballygown; died 26 December 1992.",
+  "year": 1993,
+  "people": [
+   "IKENRICHARD1908"
+  ],
+  "prim": [],
+  "w": 413,
+  "h": 666,
+  "url": "https://irishnewsarchive.com/?a=d&d=IND19930501.1.20",
+  "via": "Irish Independent, 1 May 1993, page 20 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-gertie-1986-notice",
+  "file": "media/evidence/news-kennington-gertie-1986-notice.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-gertie-1986-notice.jpg",
+  "title": "Margaret (Gertie) Kennington of Ballygowan: death notice, Irish Press, 12 September 1986",
+  "cat": "record",
+  "date": "12 Sep 1986",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Died 10 September 1986 at St Brigid's Hospital, Carrick-on-Suir.",
+  "year": 1986,
+  "people": [
+   "IKENMARGARETG1898"
+  ],
+  "prim": [],
+  "w": 550,
+  "h": 325,
+  "url": "https://irishnewsarchive.com/?a=d&d=IPR19860912.1.2",
+  "via": "Irish Press, 12 September 1986, page 2 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-john-1959-ballygown",
+  "file": "media/evidence/news-kennington-john-1959-ballygown.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-john-1959-ballygown.jpg",
+  "title": "John Kennington of Ballygown: Munster Express, 27 February 1959",
+  "cat": "record",
+  "date": "27 Feb 1959",
+  "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+  "desc": "Father of Robert, Richard and Mrs Cody.",
+  "year": 1959,
+  "people": [
+   "I262557103933",
+   "IKENROBERT1906",
+   "IKENRICHARD1908",
+   "IKENHANNAH1901"
+  ],
+  "prim": [],
+  "w": 1170,
+  "h": 1035,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19590227.1.14",
+  "via": "Munster Express, 27 February 1959, page 14 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-hannah-1948-ballygown",
+  "file": "media/evidence/news-kennington-hannah-1948-ballygown.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-hannah-1948-ballygown.jpg",
+  "title": "Hannah Kennington, née Power, of Ballygown: notices of October and November 1948",
+  "cat": "record",
+  "date": "27 Oct 1948",
+  "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+  "desc": "Died 27 October 1948, aged 80. Mother of Richard, Robert, Gertie and Mrs Coady.",
+  "year": 1948,
+  "people": [
+   "IPOWERANNEHANNAH",
+   "I262557103933",
+   "IKENRICHARD1908",
+   "IKENROBERT1906",
+   "IKENMARGARETG1898",
+   "IKENHANNAH1901"
+  ],
+  "prim": [],
+  "w": 1500,
+  "h": 1480,
+  "url": "https://irishnewsarchive.com/?a=d&d=IND19481028.1.1",
+  "via": "Irish Independent, 28 October 1948, page 1 (top); Munster Express, 5 November 1948, page 5 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-john-1946-bawnreigh",
+  "file": "media/evidence/news-kennington-john-1946-bawnreigh.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-john-1946-bawnreigh.jpg",
+  "title": "Sale of John Kennington's farm at Bawnreigh: Munster Express, 6 December 1946",
+  "cat": "record",
+  "date": "6 Dec 1946",
+  "place": "Bawnreigh, Tullahought, Kilkenny, Ireland",
+  "desc": "A two-storey stone and slate house on nearly 11 acres.",
+  "year": 1946,
+  "people": [
+   "I262566991156"
+  ],
+  "prim": [],
+  "w": 810,
+  "h": 1470,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19461206.1.5",
+  "via": "Munster Express, 6 December 1946, page 5 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-john-1945-corloughan",
+  "file": "media/evidence/news-kennington-john-1945-corloughan.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-john-1945-corloughan.jpg",
+  "title": "Sale of John Kennington's farm at Corloughan: Munster Express, 14 September 1945",
+  "cat": "record",
+  "date": "14 Sep 1945",
+  "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+  "desc": "58 acres with house, outoffices and hay barn, and 11 acres at Fiddown.",
+  "year": 1945,
+  "people": [
+   "I262566991156"
+  ],
+  "prim": [],
+  "w": 1102,
+  "h": 1195,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19450914.1.5",
+  "via": "Munster Express, 14 September 1945, page 5 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-hannah-1939-death",
+  "file": "media/evidence/news-kennington-hannah-1939-death.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-hannah-1939-death.jpg",
+  "title": "Hannah Kennington of Corlohan: Munster Express, 14 July 1939",
+  "cat": "record",
+  "date": "14 Jul 1939",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Died on Thursday of the week before (6 July), aged 54; buried at Graigavine.",
+  "year": 1939,
+  "people": [
+   "I262567801132"
+  ],
+  "prim": [],
+  "w": 1500,
+  "h": 558,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19390714.1.5",
+  "via": "Munster Express, 14 July 1939, page 5 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-richard-1899-calf",
+  "file": "media/evidence/news-kennington-richard-1899-calf.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-richard-1899-calf.jpg",
+  "title": "Richard Kennington, second for a heifer calf: The Nationalist, 6 September 1899",
+  "cat": "record",
+  "date": "6 Sep 1899",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Richard Kennington, Ballyglassoon.",
+  "year": 1899,
+  "people": [
+   "IKENRICHARD1843"
+  ],
+  "prim": [],
+  "w": 1040,
+  "h": 265,
+  "url": "",
+  "via": "The Nationalist and Munster Times, 6 September 1899, page 3 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-ralph-1895-potatoes",
+  "file": "media/evidence/news-kennington-ralph-1895-potatoes.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-ralph-1895-potatoes.jpg",
+  "title": "Ralph Kennington's sprayed potatoes at Corlohan: Munster Express, 14 September 1895",
+  "cat": "record",
+  "date": "14 Sep 1895",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "His crop was sprayed twice, with an unsprayed strip left as a test.",
+  "year": 1895,
+  "people": [
+   "I262557081310"
+  ],
+  "prim": [],
+  "w": 1162,
+  "h": 1417,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX18950914.1.8",
+  "via": "Munster Express, 14 September 1895, page 8 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-moses-1890-templeorum",
+  "file": "media/evidence/news-kennington-moses-1890-templeorum.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-moses-1890-templeorum.jpg",
+  "title": "Moses Kennington before the Templeorum committee: Munster Express, 19 July 1890",
+  "cat": "record",
+  "date": "19 Jul 1890",
+  "place": "Templeorum, Kilkenny, Ireland",
+  "desc": "Charged with being in the company of 'the notorious Carrigan'; he 'had a sup taken' and promised never to offend again.",
+  "year": 1890,
+  "people": [
+   "I262553184620"
+  ],
+  "prim": [],
+  "w": 1290,
+  "h": 1405,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX18900719.1.1",
+  "via": "Munster Express, 19 July 1890, page 1 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-moses-richard-1888-ditch",
+  "file": "media/evidence/news-kennington-moses-richard-1888-ditch.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-moses-richard-1888-ditch.jpg",
+  "title": "Moses against Richard Kennington over a boundary ditch: Munster Express, 31 March 1888",
+  "cat": "record",
+  "date": "31 Mar 1888",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Moses accused Richard of destroying a boundary fence on 24 March; adjourned.",
+  "year": 1888,
+  "people": [
+   "I262553184620",
+   "IKENRICHARD1843"
+  ],
+  "prim": [],
+  "w": 1500,
+  "h": 1452,
+  "url": "",
+  "via": "Munster Express, 31 March 1888, page 1 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-ralph-1930-trespass",
+  "file": "media/evidence/news-kennington-ralph-1930-trespass.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-ralph-1930-trespass.jpg",
+  "title": "Ralph Kennington against William Carroll: Munster Express, 24 January 1930",
+  "cat": "record",
+  "date": "24 Jan 1930",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Ten cattle strayed on to his crops; he was awarded £4.",
+  "year": 1930,
+  "people": [
+   "IKENRALPH1870_BG"
+  ],
+  "prim": [],
+  "w": 745,
+  "h": 1732,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19300124.1.6",
+  "via": "Munster Express, 24 January 1930, page 6 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-emily-1933-sewing",
+  "file": "media/evidence/news-kennington-emily-1933-sewing.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-emily-1933-sewing.jpg",
+  "title": "Emily Kennington, first for sewing: Munster Express, 15 September 1933",
+  "cat": "record",
+  "date": "15 Sep 1933",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Piltown School, sewing, class 2A.",
+  "year": 1933,
+  "people": [
+   "IKENEMILY1920"
+  ],
+  "prim": [],
+  "w": 1137,
+  "h": 460,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19330915.1.5",
+  "via": "Munster Express, 15 September 1933, page 5 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-olive-1936-holiday",
+  "file": "media/evidence/news-kennington-olive-1936-holiday.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-olive-1936-holiday.jpg",
+  "title": "Miss Olive Kennington home on holiday: Munster Express, 21 August 1936",
+  "cat": "record",
+  "date": "21 Aug 1936",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Home from England at The Avenue.",
+  "year": 1936,
+  "people": [
+   "IKENMARGARETA1918"
+  ],
+  "prim": [],
+  "w": 1220,
+  "h": 260,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19360821.1.8",
+  "via": "Munster Express, 21 August 1936, page 8 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-john-1947-holiday",
+  "file": "media/evidence/news-kennington-john-1947-holiday.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-john-1947-holiday.jpg",
+  "title": "Johnny Kennington home from Britain: Munster Express, 28 November 1947",
+  "cat": "record",
+  "date": "28 Nov 1947",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Son of Mr and Mrs Kennington, The Avenue, home for a short holiday.",
+  "year": 1947,
+  "people": [
+   "IKENJOHN1921"
+  ],
+  "prim": [],
+  "w": 1395,
+  "h": 507,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19471128.1.8",
+  "via": "Munster Express, 28 November 1947, page 8 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-william-1948-kiely",
+  "file": "media/evidence/news-kennington-william-1948-kiely.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-william-1948-kiely.jpg",
+  "title": "William Kennington against Anastasia Kiely: Munster Express, 24 September 1948",
+  "cat": "record",
+  "date": "24 Sep 1948",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "He had bought the Kilmanahan house from the Earl of Bessborough on 18 March 1947 and was granted possession.",
+  "year": 1948,
+  "people": [
+   "IKENWILLIAM1917"
+  ],
+  "prim": [],
+  "w": 917,
+  "h": 1770,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19480924.1.3",
+  "via": "Munster Express, 24 September 1948, page 3 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-ralph-1947-obituary",
+  "file": "media/evidence/news-kennington-ralph-1947-obituary.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-ralph-1947-obituary.jpg",
+  "title": "Ralph Kennington, blacksmith: obituary, Munster Express, 5 December 1947",
+  "cat": "record",
+  "date": "5 Dec 1947",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Aged 78; a skilled farrier, and in his youth the outstanding bowler of the Bessborough cricket team.",
+  "year": 1947,
+  "people": [
+   "IKENRALPH1870_BG"
+  ],
+  "prim": [],
+  "w": 1042,
+  "h": 1310,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19471205.1.8",
+  "via": "Munster Express, 5 December 1947, page 8 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-william-1975-death",
+  "file": "media/evidence/news-kennington-william-1975-death.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-william-1975-death.jpg",
+  "title": "William (Billy) Kennington of The Avenue: The Nationalist, 8 November 1975",
+  "cat": "record",
+  "date": "8 Nov 1975",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "A most popular figure in south Kilkenny farming circles; he lived with his late mother.",
+  "year": 1975,
+  "people": [
+   "IKENWILLIAM1917"
+  ],
+  "prim": [],
+  "w": 522,
+  "h": 646,
+  "url": "https://irishnewsarchive.com/?a=d&d=TNT19751108.1.7",
+  "via": "The Nationalist and Munster Times, 8 November 1975, page 7 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-maria-1974-notice",
+  "file": "media/evidence/news-kennington-maria-1974-notice.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-maria-1974-notice.jpg",
+  "title": "Maria Kennington: death notice, Irish Independent, 23 December 1974",
+  "cat": "record",
+  "date": "23 Dec 1974",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Died 21 December 1974 at her daughter's residence, Cullinagh, Kilmeaden.",
+  "year": 1974,
+  "people": [
+   "IPOWERMARIA1894"
+  ],
+  "prim": [],
+  "w": 462,
+  "h": 237,
+  "url": "https://irishnewsarchive.com/?a=d&d=IND19741223.1.15",
+  "via": "Irish Independent, 23 December 1974, page 15 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-maria-1975-obituary",
+  "file": "media/evidence/news-kennington-maria-1975-obituary.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-maria-1975-obituary.jpg",
+  "title": "Maria Kennington, née Power: obituary, Kilkenny People, 3 January 1975",
+  "cat": "record",
+  "date": "3 Jan 1975",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Names all six children, among them Mrs O. O'Dea of Kilmeaden (Olive).",
+  "year": 1975,
+  "people": [
+   "IPOWERMARIA1894",
+   "IKENRALPH1870_BG",
+   "IKENWILLIAM1917",
+   "IKENJOHN1921",
+   "IKENETHEL1915",
+   "IKENEMILY1920",
+   "IKENPHYLLIS1926",
+   "IKENMARGARETA1918"
+  ],
+  "prim": [],
+  "w": 424,
+  "h": 721,
+  "url": "https://irishnewsarchive.com/?a=d&d=KIP19750103.1.9",
+  "via": "Kilkenny People, 3 January 1975, page 9 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-doreen-1984-notice",
+  "file": "media/evidence/news-kennington-doreen-1984-notice.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-doreen-1984-notice.jpg",
+  "title": "Doreen (Dodie) Kennington, née Jones: death notice, Irish Press, 10 April 1984",
+  "cat": "record",
+  "date": "10 Apr 1984",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Died 9 April 1984; wife of the late Moses Kennington, The Avenue.",
+  "year": 1984,
+  "people": [
+   "IJONESDOREEN",
+   "I262557654412"
+  ],
+  "prim": [],
+  "w": 394,
+  "h": 262,
+  "url": "https://irishnewsarchive.com/?a=d&d=IPR19840410.1.2",
+  "via": "Irish Press, 10 April 1984, page 2 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-james-1961-notice",
+  "file": "media/evidence/news-kennington-james-1961-notice.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-james-1961-notice.jpg",
+  "title": "James Kennington of The Avenue: death notice, Irish Press, 25 July 1961",
+  "cat": "record",
+  "date": "25 Jul 1961",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Died 24 July 1961 at his residence; funeral to Graigavine Cemetery.",
+  "year": 1961,
+  "people": [
+   "I262552727415"
+  ],
+  "prim": [],
+  "w": 1190,
+  "h": 490,
+  "url": "https://irishnewsarchive.com/?a=d&d=IPR19610725.1.2",
+  "via": "Irish Press, 25 July 1961, page 2 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-violet-1939-death",
+  "file": "media/evidence/news-kennington-violet-1939-death.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-violet-1939-death.jpg",
+  "title": "Violet Kennington, aged 19: Munster Express, 31 March 1939",
+  "cat": "record",
+  "date": "31 Mar 1939",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Died at The Avenue after a brief illness. Mourners: James (father), Moses and Percy (brothers), Margaret and Jenny (sisters).",
+  "year": 1939,
+  "people": [
+   "IKENELLEN1919",
+   "I262552727415",
+   "I262557654412",
+   "I262552053010",
+   "IKENMARGARETNEWMAN",
+   "IKENJAMIE1915"
+  ],
+  "prim": [],
+  "w": 1500,
+  "h": 976,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19390331.1.8",
+  "via": "Munster Express, 31 March 1939, page 8 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-blackbog-1939-races",
+  "file": "media/evidence/news-kennington-blackbog-1939-races.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-blackbog-1939-races.jpg",
+  "title": "Point-to-point races at Blackbog: Kilkenny People, 29 April 1939",
+  "cat": "record",
+  "date": "29 Apr 1939",
+  "place": "Blackbog, Kilmoganny, Kilkenny, Ireland",
+  "desc": "The Kilmoganny Harriers' annual races, held at Blackbog on 6 May 1939: 'one of the most popular events of its kind in the country'.",
+  "year": 1939,
+  "people": [
+   "I262552053010"
+  ],
+  "prim": [],
+  "w": 430,
+  "h": 486,
+  "url": "https://irishnewsarchive.com/?a=d&d=KIP19390429.1.7",
+  "via": "Kilkenny People, 29 April 1939, page 7 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-jane-2013-notice",
+  "file": "media/evidence/news-kennington-jane-2013-notice.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-jane-2013-notice.jpg",
+  "title": "Jane Kennington (née Griffith) of Blackbog: death notice, Sunday Independent, 15 December 2013",
+  "cat": "record",
+  "date": "15 Dec 2013",
+  "place": "Blackbog, Kilmoganny, Kilkenny, Ireland",
+  "desc": "Died 13 December 2013 at St Luke's Hospital, Kilkenny; formerly of Kellymount, Paulstown.",
+  "year": 2013,
+  "people": [
+   "IKENJANEBOBBY"
+  ],
+  "prim": [],
+  "w": 417,
+  "h": 445,
+  "url": "https://irishnewsarchive.com/?a=d&d=SIN20131215.1.33",
+  "via": "Sunday Independent, 15 December 2013, page 33 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-william-2004-notice",
+  "file": "media/evidence/news-kennington-william-2004-notice.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-william-2004-notice.jpg",
+  "title": "William Kennington of Blackbog: death notice, Irish Independent, 13 September 2004",
+  "cat": "record",
+  "date": "13 Sep 2004",
+  "place": "Blackbog, Kilmoganny, Kilkenny, Ireland",
+  "desc": "Died suddenly on 11 September 2004; brother of Bobby, Albert, Jim, Margaret and Sara.",
+  "year": 2004,
+  "people": [
+   "I262552053539"
+  ],
+  "prim": [],
+  "w": 422,
+  "h": 282,
+  "url": "https://irishnewsarchive.com/?a=d&d=IND20040913.1.23",
+  "via": "Irish Independent, 13 September 2004, page 23 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-jim-2009-obituary",
+  "file": "media/evidence/news-kennington-jim-2009-obituary.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-jim-2009-obituary.jpg",
+  "title": "Jim Kennington: obituary with photograph, The Argus, 12 August 2009",
+  "cat": "record",
+  "date": "12 Aug 2009",
+  "place": "Dundalk, Louth, Ireland",
+  "desc": "A native of Blackbog; Ulster Bank, Dundalk, from 1963 to 1988; golfer and supporter of the football and hurling clubs. The left edge of the page is cut off in the scan.",
+  "year": 2009,
+  "people": [
+   "I262552053461"
+  ],
+  "prim": [],
+  "w": 1370,
+  "h": 675,
+  "url": "https://irishnewsarchive.com/?a=d&d=ARG20090812.1.69",
+  "via": "The Argus (Dundalk), 12 August 2009, page 69 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-olivia-1972-anniversary",
+  "file": "media/evidence/news-kennington-olivia-1972-anniversary.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-olivia-1972-anniversary.jpg",
+  "title": "Olivia Kennington: second anniversary notice, Munster Express, 14 July 1972",
+  "cat": "record",
+  "date": "14 Jul 1972",
+  "place": "Blackbog, Kilmoganny, Kilkenny, Ireland",
+  "desc": "In memory of a dearest mother who died on 8 July 1970, placed by her daughter Sara and family in Wales.",
+  "year": 1972,
+  "people": [
+   "I262552053008",
+   "IKENSARA"
+  ],
+  "prim": [],
+  "w": 243,
+  "h": 133,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19720714.1.6",
+  "via": "Munster Express, 14 July 1972, page 6 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-olivia-1970-notice",
+  "file": "media/evidence/news-kennington-olivia-1970-notice.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-olivia-1970-notice.jpg",
+  "title": "Olivia Kennington of Blackbog: death notice, Irish Independent, 9 July 1970",
+  "cat": "record",
+  "date": "9 Jul 1970",
+  "place": "Blackbog, Kilmoganny, Kilkenny, Ireland",
+  "desc": "Died 8 July 1970 at her residence; service at Piltown Church on Friday 10 July.",
+  "year": 1970,
+  "people": [
+   "I262552053008",
+   "I262552053010"
+  ],
+  "prim": [],
+  "w": 1175,
+  "h": 665,
+  "url": "https://irishnewsarchive.com/?a=d&d=IND19700709.1.15",
+  "via": "Irish Independent, 9 July 1970, page 15 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-percy-1993-notice",
+  "file": "media/evidence/news-kennington-percy-1993-notice.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-percy-1993-notice.jpg",
+  "title": "Percy Kennington: death notice, Irish Independent, 9 October 1993",
+  "cat": "record",
+  "date": "9 Oct 1993",
+  "place": "Blackbog, Kilmoganny, Kilkenny, Ireland",
+  "desc": "Died 8 October 1993 at Ardkeen Hospital; service at Piltown on Monday 11 October.",
+  "year": 1993,
+  "people": [
+   "I262552053010"
+  ],
+  "prim": [],
+  "w": 452,
+  "h": 275,
+  "url": "https://irishnewsarchive.com/?a=d&d=IND19931009.1.22",
+  "via": "Irish Independent, 9 October 1993, page 22 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-percy-1993-obituary",
+  "file": "media/evidence/news-kennington-percy-1993-obituary.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-percy-1993-obituary.jpg",
+  "title": "Percy Kennington of Blackbog: obituary, Kilkenny People, 12 November 1993",
+  "cat": "record",
+  "date": "12 Nov 1993",
+  "place": "Blackbog, Kilmoganny, Kilkenny, Ireland",
+  "desc": "Aged 81, originally from The Avenue; keen on horse racing and card games. Predeceased by his wife Olivia, brother Moses and sister Violet; survived by his children and his sisters Jenny (England) and Margaret Newman (Waterford).",
+  "year": 1993,
+  "people": [
+   "I262552053010",
+   "I262552053008",
+   "I262557654412",
+   "IKENELLEN1919",
+   "IKENJAMIE1915",
+   "IKENMARGARETNEWMAN"
+  ],
+  "prim": [],
+  "w": 393,
+  "h": 1018,
+  "url": "https://irishnewsarchive.com/?a=d&d=KIP19931112.1.4",
+  "via": "Kilkenny People, 12 November 1993, page 4 (Irish Newspaper Archives, read 22 Dec 2026)"
+ },
+ {
   "id": "ev-kennington-olive-left-for-england",
   "file": "media/evidence/kennington-olive-left-for-england.jpg",
   "thumb": "media/evidence/thumb/kennington-olive-left-for-england.jpg",
@@ -3622,12 +4260,12 @@
   "id": "ev-kennington-tinakelly-assault-case",
   "file": "media/evidence/kennington-tinakelly-assault-case.jpg",
   "thumb": "media/evidence/thumb/kennington-tinakelly-assault-case.jpg",
-  "title": "Alleged waylaying and serious assault near Piltown: Richard Kennington v. James Kennington, Piltown Petty Sessions (undated)",
+  "title": "Kennington against Kennington: the Tinakelly assault case, Munster Express, 24 May 1890",
   "cat": "record",
-  "date": "",
+  "date": "24 May 1890",
   "place": "Tinakelly, Piltown, Kilkenny, Ireland",
-  "desc": "Richard Kennington, blacksmith, charged James Kennington with assaulting him on the high road at Tinakelly on 31 March; James brought a cross-case. Richard said he was thrown down and kicked in the eye and was sixteen days unable to shoe a horse. James said Richard called him a perjurer and struck him with a stick, and that he shoved him down and struck one blow with his fist. Evidence from Richard's wife Eliza and son Ralph; son Robert is also named. Moses Kennington's place was 35 to 40 yards from the forge. No decision is reported. James is probably James, son of Moses, of Ballyglassoon. Newspaper and year not yet known. Joined from five overlapping screenshots.",
-  "year": null,
+  "desc": "Richard Kennington, blacksmith, charged James Kennington with assaulting him on the high road at Tinakelly on 31 March 1890; James brought a cross-case. Richard said he was thrown down and kicked in the eye and was sixteen days unable to shoe a horse. James said Richard called him a perjurer and struck him with a stick, and that he shoved him down and struck one blow with his fist. Evidence from Richard's wife Eliza and son Ralph; son Robert is also named. Moses Kennington's place was 35 to 40 yards from the forge. No decision is reported. James is probably James, son of Moses, of Ballyglassoon. Munster Express, 24 May 1890, page 1. Joined from five overlapping screenshots.",
+  "year": 1890,
   "people": [
    "IKENRICHARD1843",
    "IGAMBLEELIZA1845",
@@ -3640,6 +4278,6 @@
   "w": 1778,
   "h": 6041,
   "url": "",
-  "via": "Newspaper cutting, paper and date to be confirmed (found by John McCarthy)"
+  "via": "Munster Express, 24 May 1890, page 1 (Irish Newspaper Archives; found by John McCarthy)"
  }
 ]
