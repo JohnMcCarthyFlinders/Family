@@ -5201,5 +5201,81 @@
   "h": 743,
   "url": "https://irishnewsarchive.com/?a=d&d=MEX19490715.1.8",
   "via": "Munster Express, 15 July 1949, page 8 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-ahern-furniture-1893",
+  "file": "media/evidence/news-ahern-furniture-1893.jpg",
+  "thumb": "media/evidence/thumb/news-ahern-furniture-1893.jpg",
+  "title": "Auction of Michael Ahern's furniture, Strand Street, Youghal, Cork Examiner, 26 April 1893",
+  "cat": "record",
+  "date": "27 Apr 1893",
+  "place": "Youghal, Cork, Ireland",
+  "desc": "The contents of a drawing room, dining room, three sitting rooms and eight bedrooms, sold because the house was to be sub-let. Probably our Michael.",
+  "year": 1893,
+  "people": [
+   "I262553312930"
+  ],
+  "prim": [],
+  "w": 805,
+  "h": 555,
+  "url": "https://irishnewsarchive.com/?a=d&d=IEX18930426.1.2",
+  "via": "Cork Examiner, 26 April 1893, page 2 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-ahern-strandhouse-1893",
+  "file": "media/evidence/news-ahern-strandhouse-1893.jpg",
+  "thumb": "media/evidence/thumb/news-ahern-strandhouse-1893.jpg",
+  "title": "Strand House, Youghal, 'late Ahern's', Cork Examiner, 21 August 1893",
+  "cat": "record",
+  "date": "21 Aug 1893",
+  "place": "Youghal, Cork, Ireland",
+  "desc": "The house reopened for commercial gentlemen and tourists under a new proprietress.",
+  "year": 1893,
+  "people": [
+   "I262553312930"
+  ],
+  "prim": [],
+  "w": 780,
+  "h": 170,
+  "url": "https://irishnewsarchive.com/?a=d&d=IEX18930821.1.2",
+  "via": "Cork Examiner, 21 August 1893, page 2 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-ahern-daniel-1904",
+  "file": "media/evidence/news-ahern-daniel-1904.jpg",
+  "thumb": "media/evidence/thumb/news-ahern-daniel-1904.jpg",
+  "title": "Daniel Ahern, boat builder, Hot Baths, Youghal, Cork Examiner, 8 August 1904",
+  "cat": "record",
+  "date": "8 Aug 1904",
+  "place": "Youghal, Cork, Ireland",
+  "desc": "He had a Rob Roy canoe for sale. Daniel was probably Michael's brother; not proved.",
+  "year": 1904,
+  "people": [
+   "I262553312930"
+  ],
+  "prim": [],
+  "w": 660,
+  "h": 130,
+  "url": "https://irishnewsarchive.com/?a=d&d=IEX19040808.1.2",
+  "via": "Cork Examiner, 8 August 1904, page 2 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-ahern-norah-1917",
+  "file": "media/evidence/news-ahern-norah-1917.jpg",
+  "thumb": "media/evidence/thumb/news-ahern-norah-1917.jpg",
+  "title": "Norah Ahern of The Baths, Youghal: death notice, Cork Examiner, 16 April 1917",
+  "cat": "record",
+  "date": "16 Apr 1917",
+  "place": "Youghal, Cork, Ireland",
+  "desc": "Daughter of the late Daniel Ahern. She matches the Norah in his household at 13 Strand Street in 1901.",
+  "year": 1917,
+  "people": [
+   "I262553312930"
+  ],
+  "prim": [],
+  "w": 835,
+  "h": 185,
+  "url": "https://irishnewsarchive.com/?a=d&d=IEX19170416.1.1",
+  "via": "Cork Examiner, 16 April 1917, page 1 (read 22 Dec 2026)"
  }
 ]

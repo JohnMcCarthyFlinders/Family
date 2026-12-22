@@ -51,3 +51,10 @@ Method: proximity searches such as `"kickham enniscorthy"~8` work far better tha
 - **Gamble, followed up:** Thomas, coroner 1832 to his death in Nov 1849 (Cork Examiner, 19 Nov 1849, p3); attack at Tinhalla, Aug 1838; Stephen acts as coroner once in Sept 1843; estate sales 1855 and 1864. Richard and Joseph Gamble of Cullenagh at a funeral at Annacarthy, May 1931 (IEX19310526.1.11), not followed.
 - **Daniel, followed up:** Elizabeth Prudence d. 8 July 1949. Nothing on Sarah (Daniel) Carr's death in 1931 or James Daniel's in 1893.
 - **Kickham children, later notices:** marriages of 1961-73 and a death of 1971 concern people who are living or their close family, so they are left off the site. Norah McCarthy's obituary of 1945 is not in the archive under Kilfinane; the family already has it from the Kilfinane historical society.
+
+## 22 Dec 2026 (sixth run: the Aherns again, all spellings)
+- Searched Ahern, Aherne, Ahearn, Ahearne with Youghal; Michael, Daniel, M., D.; Strand Street, Strand House, Baths, Market; ship and boat building; Killeagh. The archive's OCR varies, so nothing is not proof of nothing.
+- Found: lodgings 1886; furniture auction April 1893; Strand House, August 1893; the Baths family (Daniel, boat builder; adverts 1892-1917; Norah d. April 1917); "the Misses Ahearne, Youghal" and Mrs Norah Walsh, Midleton (aunt) at Brigid Kickham's funeral, 1940.
+- Not found: obituary of Michael (Jan 1914) or Kate (Aug 1892); Michael as shipwright; the parents.
+- Not ours: Michael Aherne, V.C., Youghal guardian, 1896-98 (may be the evicted tenant of Ballymacoda); Michael Ahearn, hotel keeper, Ardmore, 1867-87; the Rev. Michael Ahern, curate at Youghal.
+- NEXT: Daniel Ahern's marriage to Mary (before about 1870) and his death (1901-1917), for his father's name. Several Daniel Aherns had children baptised in Youghal (wives Mary Murphy, Anastasia Walsh), so the baptism index alone does not settle which is his.

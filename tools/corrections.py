@@ -1084,6 +1084,7 @@ def apply(d):
     oneill_fenians_22dec2026(d)
     oneill_ballymacoda_22dec2026(d)
     gamble_daniel_22dec2026(d)
+    ahern_strand_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -3278,6 +3279,16 @@ def gamble_daniel_22dec2026(d):
     note("IGAMBLEWILLIAM_C", t)
     note("I262557103200", t)
     LOG.append("Thomas Gamble the coroner (d. November 1849) and Stephen Gamble, of the junior Cullinagh branch, found in the newspapers; they support the Cullinagh bible's pedigree. Elizabeth Prudence Daniel d. 8 July 1949.")
+
+
+def ahern_strand_22dec2026(d):
+    """The Aherns of Strand Street, Youghal, in the newspapers. Runs once."""
+    k = "I262553312930"
+    if any("The Baths" in n for n in d["notes"].get(k, [])):
+        return
+    note(k, "Newspapers under other spellings (22 Dec 2026). In July 1886 Michael Ahearn of Strand Street advertised 'comfortable apartments and two detached cottages' facing the sea (Cork Constitution, 3 July 1886, page 9). In April 1893 Michael Ahern of Strand Street sold the whole contents of a house with a drawing room, dining room, three sitting rooms and eight bedrooms, because it was being sub-let (Cork Examiner, 26 April 1893, page 2). By August a Mrs or Miss O'Connor had it open as Strand House, 'late Ahern's' (Cork Examiner, 21 August 1893, page 2). This is probably our Michael: the family lived in Strand Street in 1882 and Patrick Kickham sold property there in 1917. A firm of boat builders called Michael Ahern and Son was in the same street, though, so another Michael is possible.")
+    note(k, "A probable brother: Daniel Ahern, carpenter and boat builder, of The Baths, Strand Street. The 1901 census has him at 13 Strand Street, aged 69, with his wife Mary, 67, and children Margaret, 30, Norah, 28, Bridget, 26, Daniel, 25, a carpenter, Ellie, 23, and John, 21. The family kept the hot sea-water baths, let lodgings and hired out boats from at least 1892 to 1917. The reason to connect him is that 'the Misses Ahearne, Youghal' are listed among the cousins at the funeral of Michael's daughter Brigid Kickham in 1940 (The Nationalist, Clonmel, 1 June 1940), and the unmarried Miss Aherns of the Baths fit. Not proved, so he has not been added to the tree. Daniel's marriage or death record could name his father; if it says Michael Ahern, farmer, that would settle it.")
+    LOG.append("The Aherns of Strand Street, Youghal: Michael's seaside lodging house (1886-93) and a probable brother, Daniel, boat builder and keeper of the hot baths.")
 
 
 def lizzie_birth_21dec2026(d):
