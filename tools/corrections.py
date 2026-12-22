@@ -1081,6 +1081,7 @@ def apply(d):
     kennington_newspapers_22dec2026(d)
     ellie_jenny_josias_22dec2026(d)
     odea_power_22dec2026(d)
+    oneill_fenians_22dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -3169,6 +3170,86 @@ def odea_power_22dec2026(d):
         F["FPOWERJOHN"]["chil"].append(pid)
         note(pid, "Named as a child of John Power in his obituary (Munster Express, 22 April 1955). " + n)
     LOG.append("Jenny Kennington's death corrected to 27 November 2003. Olive O'Dea's death (20 January 2002) and marriage to Edward O'Dea (Derby, 1945) confirmed. John Power of Tobernabrone d. 1955 aged 96; Maria, wife of Ralph the blacksmith, was his daughter and Hannah Power's sister; three more children added.")
+
+
+def oneill_fenians_22dec2026(d):
+    """Newspapers for direct ancestors: the O'Neills of Killeagh and the Fenian rising, the Kickhams of Enniscorthy, Kilfinane. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IONEILLNORAH" in P:
+        return
+    LAB = {"DEAT": "Death", "BURI": "Burial", "BIRT": "Birth", "RESI": "Residence", "OCCU": "Occupation"}
+
+    def ev(pid, typ, date, sort, place, txt, value=None, replace=True):
+        e = {"type": typ, "label": LAB[typ], "date": date, "sort": sort, "note": txt}
+        if place:
+            e["place"] = place
+        if value:
+            e["value"] = value
+        if replace:
+            P[pid]["events"] = [x for x in P[pid]["events"] if x["type"] != typ]
+        P[pid]["events"].append(e)
+
+    def person(pid, g, sn, sx, fam):
+        P[pid] = {"id": pid, "given": g, "surname": sn, "sex": sx, "famc": [fam], "fams": [], "events": [], "media": [], "aka": [], "cites": []}
+        F[fam]["chil"].append(pid)
+
+    OBIT = "Southern Star, 26 August 1911, page 1"
+    KLL = "Killeagh, Cork, Ireland"
+    KIN = "Kinsale, Cork, Ireland"
+    ph = "IONEILLPHILIP"
+    note(ph, OBIT + ": 'Notable Fenian's Death'. Chief mourners: James O'Neill, vice-chairman of the County Council, Kinsale (brother); Mrs Norah Walsh, Midleton (sister); Rev. Bro. O'Neill, Athy, Philip, Killeagh, Michael, Castlemartyr, Patrick, Midleton, and John, Killeagh (sons); Mrs A. Curtin (aunt); Eamonn, Philip and Hugh O'Neill, Kinsale (nephews); Mrs B. Kickham, Youghal (niece); P. Kickham, Youghal. The cousins include Curtins, McCarthys, O'Neills, Mr and Mrs Gumbleton, J. Terry, and Gleesons of Waterford and Kinsale. The niece is Bridget Ahern, who had married Patrick Kickham the year before, so this confirms that her mother Kate was Philip's sister.")
+    note(ph, "Not claimed: at the trials of May 1867 the Attorney-General said a farmer named Philip O'Neill had recognised Captain McClure at Ballydaniel on 3 March 1867 (Cork Examiner, 23 May 1867). Another Philip O'Neill lived at Ballydaniel itself (Land League list, Cork Examiner, 23 December 1880), so this was probably him.")
+    ja = "IONEILLJAMES1850"
+    ev(ja, "DEAT", "24 Oct 1922", [1922, 10, 24], "Mercy Home, Cork, Ireland", "Evening Echo, 24 October 1922, page 1; Southern Star, 28 October 1922, page 4. The date of 1 October in another Ancestry tree is wrong")
+    ev(ja, "BURI", "26 Oct 1922", [1922, 10, 26], "Clontead, Kinsale, Cork, Ireland", "Evening Echo, 24 October 1922: Requiem Mass at Kinsale on the Thursday, then burial at Clontead")
+    ev(ja, "OCCU", "1922", [1922, 0, 0], KIN, "Founder of James O'Neill and Sons, Ltd (Southern Star, 28 October 1922)", "Merchant; vice-chairman of Cork County Council")
+    note(ja, "Identified by his brother Philip's funeral report (" + OBIT + "). He probably married a Miss Gleeson: Richard Gleeson of Ballybricken, Waterford, was his sons' uncle (Waterford News, 29 October 1937).")
+    person("IONEILLNORAH", "Norah", "O'Neill", "F", "FONEILLED")
+    ev("IONEILLNORAH", "RESI", "Aug 1911", [1911, 8, 16], "Midleton, Cork, Ireland", OBIT + ": Mrs Norah Walsh, Midleton, sister of Philip O'Neill")
+    note("IONEILLNORAH", "Known only from her brother Philip's funeral report, which calls her Mrs Norah Walsh of Midleton.")
+    person("IONEILLJOHN_BOSTON", "John", "O'Neill", "M", "FONEILLED")
+    ev("IONEILLJOHN_BOSTON", "DEAT", "6 Oct 1877", [1877, 10, 6], "First Street, South Boston, Massachusetts, USA", "Cork Examiner, 29 October 1877, page 2, from the Irish World of New York")
+    ev("IONEILLJOHN_BOSTON", "BURI", "8 Oct 1877", [1877, 10, 8], "Calvary Cemetery, Boston, Massachusetts, USA", "Cork Examiner, 29 October 1877, page 2")
+    note("IONEILLJOHN_BOSTON", "A possible brother, not proved. John O'Neill of Killeagh was with Peter O'Neill Crowley and John McClure in 1867 and left a widow and four children in South Boston. James O'Neill's son wrote in 1933 that his father was 'brother of two of the survivors of Kilclooney Wood'. Philip would be one, and this John fits as the other, but no record names his parents. His Massachusetts death record would.")
+    P["IGLEESONMRS"] = {"id": "IGLEESONMRS", "given": "[first name unknown]", "surname": "Gleeson", "sex": "F", "famc": [], "fams": ["FONEILLJAMES"], "events": [], "media": [], "aka": [], "cites": []}
+    note("IGLEESONMRS", "Wife of James O'Neill of Kinsale. Her surname is inferred: Richard Gleeson of Ballybricken, Waterford, was her son Philip's uncle (Waterford News, 29 October 1937), and Gleesons of Waterford and Kinsale were at Philip O'Neill's funeral in 1911. Her first name has not been found.")
+    F["FONEILLJAMES"] = {"id": "FONEILLJAMES", "husb": ja, "wife": "IGLEESONMRS", "chil": [], "events": []}
+    P[ja]["fams"].append("FONEILLJAMES")
+    person("IONEILLEAMONN", "Eamonn", "O'Neill", "M", "FONEILLJAMES")
+    ev("IONEILLEAMONN", "BIRT", "1882", [1882, 0, 0], KIN, "Published biographies")
+    ev("IONEILLEAMONN", "DEAT", "1954", [1954, 0, 0], None, "Published biographies")
+    ev("IONEILLEAMONN", "OCCU", "1940", [1940, 5, 20], KIN, "Obituary of his cousin Brigid Kickham, The Nationalist (Clonmel), 1 June 1940", "T.D. for West Cork; Leas-Cheann Comhairle of the Dail")
+    person("IONEILLPHILSR", "Philip", "O'Neill", "M", "FONEILLJAMES")
+    P["IONEILLPHILSR"]["aka"] = ["Phil O'Neill", "Sliabh Ruadh"]
+    ev("IONEILLPHILSR", "DEAT", "Oct 1937", [1937, 10, 0], None, "Waterford News, 29 October 1937, page 4: 'the passing recently of the late Mr. Phil O'Neill'")
+    ev("IONEILLPHILSR", "OCCU", "1937", [1937, 0, 0], None, "Wrote on Gaelic games as 'Sliabh Ruadh' (Waterford News, 29 October 1937)", "Journalist and writer")
+    person("IONEILLHUGH", "Hugh", "O'Neill", "M", "FONEILLJAMES")
+    ev("IONEILLHUGH", "OCCU", "1941", [1941, 9, 2], "Collins Barracks, Cork, Ireland", "He married his cousin's daughter Catherine Kickham to Robert McCarthy at Cahir, 2 September 1941 (The Nationalist, 17 September 1941)", "Priest; army chaplain")
+    note("IONEILLHUGH", "The priest whose name was hard to read in the 1941 Cahir marriage register is this man: Rev. Hugh O'Neill, C.F., cousin of the bride.")
+    person("IONEILLBROTHER", "Rev. Brother E. B.", "O'Neill", "M", "FONEILLPHILIP")
+    note("IONEILLBROTHER", "A Christian Brother: at Athy in 1911 (" + OBIT + ") and at O'Connell Schools, Dublin, in 1940 (The Nationalist, 1 June 1940). The 1911 report gives no initials; the two are taken to be the same man.")
+    person("IONEILLPHILIP_JR", "Philip", "O'Neill", "M", "FONEILLPHILIP")
+    note("IONEILLPHILIP_JR", "Son, of Killeagh, in 1911 (" + OBIT + "). Philip and Mrs O'Neill of Killeagh were at Brigid Kickham's funeral in 1940 (Southern Star, 1 June 1940).")
+    person("IONEILLPATRICK_PH", "Patrick", "O'Neill", "M", "FONEILLPHILIP")
+    note("IONEILLPATRICK_PH", "Son, of Midleton, in 1911 (" + OBIT + ").")
+    note("IONEILLEDMUND", "Peter O'Neill Crowley of Ballymacoda, killed at Kilclooney Wood on 31 March 1867, was a relative: Edmund's grandson wrote in 1933 of his father James as the 'kinsman' of the dead man (The Liberator, Tralee, 4 February 1933). How they were related is not stated. Edmund is buried in the Hill Cemetery at Ballymacoda, O'Neill Crowley's home parish, which points the same way.")
+    note("IONEILLKATE", "Confirmed as Philip O'Neill's sister by the report of his funeral (" + OBIT + "), where Mrs B. Kickham of Youghal, her daughter, is named as his niece.")
+    # Kickham
+    pk = "I262552054140"
+    note(pk, "Waterford News, 5 May 1950, page 6: a native of Castlejohn, managing director of J. Donohoe, Ltd, whose father 'was a cousin of Charles J. Kickham, author and poet'. This supports the descent in this tree, where John Kickham's grandfather Thomas and the novelist's grandfather Charles Joseph were brothers.")
+    note(pk, "His death on 30 April 1950 is confirmed by the notice in the Irish Independent, 1 May 1950. The probate date of 23 January 1950 in the tree must therefore be wrong, probably for 1951.")
+    person("IKICKHAMBETTY", "Mary (Betty)", "Kickham", "F", "F3")
+    P["IKICKHAMBETTY"]["aka"] = ["Sister M. Eucharia"]
+    ev("IKICKHAMBETTY", "BIRT", "abt 1917", [1917, 0, 0], None, "Aged 9 in the 1926 census return, where she is 'Mary'")
+    ev("IKICKHAMBETTY", "OCCU", "1940", [1940, 5, 20], "Rathfarnham Abbey, Dublin, Ireland", "Her mother's obituary, The Nationalist (Clonmel), 1 June 1940", "Loreto nun, as Sister M. Eucharia")
+    note("IKICKHAMBETTY", "The youngest daughter. As Betty Kickham of Abbey House, a pupil of the Loreto Convent, she was commended in a national essay competition in May 1932 (Irish Press, 3 May 1932). Taking the 'Mary' of 1926, Betty and Sister Eucharia as one girl is an inference from the order of the children.")
+    note("I262552054144", "Known as Lia. Her mother's obituary of June 1940 already calls her Madam van Hengel (The Nationalist, 1 June 1940), before the marriage dated 1 March 1941 in the tree, so that date needs checking.")
+    # Kilfinane
+    m = F["F50"]["events"][0]
+    m["place"] = "St John's Cathedral, Limerick, Ireland"
+    m["note"] = "Cork Examiner, 8 February 1896, page 1: at St John's Cathedral, Limerick, by the Rev. Robert Fitzgerald, cousin of the bride, Thomas P. McCarthy, Kilfinane, to Nora, only daughter of the late Maurice Fitzgerald, Mortalstown. The tree had Kilfinane as the place"
+    note("I262553311260", "Cork Constitution, 22 September 1857, page 1: a Eugene Byrne of Bridgefield, Kilworth, offered himself as High Constable and cess collector for Condons and Clangibbon, having been 'officially connected' with the district for fourteen years; the same paper of 11 February 1854 has him re-elected rate collector. Probably this man, but his address elsewhere is Graigue. The printed letter seems to be dated 1867, though the archive files the paper under 1857.")
+    LOG.append("The O'Neills of Killeagh: Philip was Head Centre of the Killeagh Fenians in 1867 and his funeral report of 1911 proves that Kate O'Neill Ahern was his sister. James of Kinsale (d. 24 October 1922) and his sons Eamonn, Philip and Hugh added, with Norah Walsh, three more sons of Philip, and John of South Boston as a possible brother. Betty Kickham added. Thomas McCarthy and Nora Fitzgerald were married at St John's Cathedral, Limerick, not Kilfinane.")
 
 
 def lizzie_birth_21dec2026(d):

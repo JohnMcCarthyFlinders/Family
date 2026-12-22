@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Newspaper finds for direct ancestors (22 Dec 2026): cuttings into evidence.json, stories into research.json.
+Safe to run again. Images are in media/evidence/. Run: python3 tools/research/research_newspapers.py"""
+import json, os
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+load = lambda n: json.load(open(os.path.join(D, "data", n)))
+PR, BA, PK, RM = "IONEILLPHILIP", "I262552054143", "I262552054140", "I262552053082"
+KC, TP, NF = "I262552053080", "I262552053966", "I262552335782"
+MA, KO = "I262553312930", "IONEILLKATE"
+YO, KF = "Youghal, Cork, Ireland", "Kilfinane, Limerick, Ireland"
+KL, EN = "Killeagh, Cork, Ireland", "Enniscorthy, Wexford, Ireland"
+C = [
+ ("oneill-philip-1911a", "SST19110826.1.1", "Southern Star", "26 Aug 1911", KL, "Philip O'Neill, 'Notable Fenian': funeral report, part 1, Southern Star, 26 August 1911", "His escape to America, the battle of Ridgeway, his post as Head Centre for Killeagh and the attack on Castlemartyr barrack on 5 March 1867.", [PR, KO, "IONEILLEDMUND"]),
+ ("oneill-philip-1911b", "SST19110826.1.1", "Southern Star", "26 Aug 1911", KL, "Philip O'Neill, 'Notable Fenian': funeral report, part 2, Southern Star, 26 August 1911", "His arrest, the informer who could not pick him out, and the mourners. They include Mrs Kickham of Youghal, his niece, which proves he was Kate O'Neill's brother.", [PR, KO, BA, PK, "IONEILLJAMES1850", "IONEILLNORAH", "IONEILLMICHAEL1878", "IONEILLJOHN1880", "IONEILLBROTHER", "IONEILLPHILIP_JR", "IONEILLPATRICK_PH", "IONEILLEAMONN", "IONEILLPHILSR", "IONEILLHUGH"]),
+ ("oneill-philip-notice-1911", "EEC19110815.1.1", "Evening Echo", "14 Aug 1911", KL, "Philip O'Neill: death notice, Evening Echo, 15 August 1911", "Died on 14 August at Ballycarnane, aged 72; funeral to Killeagh graveyard.", [PR]),
+ ("oneill-john-1877", "IEX18771029.1.2", "Cork Examiner", "6 Oct 1877", "South Boston, Massachusetts, USA", "John O'Neill of Killeagh, 'Death of an Irish Fenian', Cork Examiner, 29 October 1877", "Companion-in-arms of Peter O'Neill Crowley in 1867; died in South Boston. Possibly Philip's brother.", ["IONEILLJOHN_BOSTON"]),
+ ("oneill-james-1900", "SST19001020.1.2", "Southern Star", "20 Oct 1900", "Kinsale, Cork, Ireland", "'Release of Mr James O'Neill', Southern Star, 20 October 1900", "Kinsale lit bonfires to welcome him home after a fortnight in the County Gaol.", ["IONEILLJAMES1850"]),
+ ("oneill-james-1922", "SST19221028.1.4", "Southern Star", "24 Oct 1922", "Kinsale, Cork, Ireland", "James O'Neill of Kinsale: obituary, Southern Star, 28 October 1922", "Merchant, vice-chairman of the County Council, chairman of the Kinsale Urban Council.", ["IONEILLJAMES1850"]),
+ ("oneill-liberator-1933", "TRL19330204.1.4", "The Liberator (Tralee)", "4 Feb 1933", "Kinsale, Cork, Ireland", "Peter O'Neill Crowley's statue and the O'Neills of Kinsale, The Liberator, 4 February 1933", "James O'Neill's son says his father was a relative of Peter O'Neill Crowley and 'brother of two of the survivors of Kilclooney Wood', and tells how his own schoolboy sketch became the face on the Cork monument.", ["IONEILLJAMES1850", "IONEILLPHILSR", PR, "IONEILLEDMUND"]),
+ ("ahern-apprentice-1893", "IEX18930211.1.2", "Cork Examiner", "11 Feb 1893", YO, "Michael Ahern, Market Quay, wants two shop assistants, Cork Examiner, 11 February 1893", "One for the drapery and one for the grocery and spirit business, six months after Kate died.", [MA]),
+ ("ahern-helena-1908", "IEX19080114.1.1", "Cork Examiner", "12 Jan 1908", YO, "Mrs Ahern, Market Quay: death notice, Cork Examiner, 14 January 1908", "Wife of Michael Ahern, died 12 January 1908. This is his second wife, Helena Loughlin.", ["IAHERNELEANOR", MA]),
+ ("ahern-sale-1914", "IEX19140124.1.4", "Cork Examiner", "24 Jan 1914", YO, "The Ahern shop for sale: Market Place, Youghal, Cork Examiner, 24 January 1914", "Three weeks after Michael Ahern died, Patrick Kickham put the licensed premises and drapery store up for auction. The advertisement describes the house room by room.", [MA, PK, BA]),
+ ("kickham-strandst-1917", "IEX19170811.1.6", "Cork Examiner", "11 Aug 1917", YO, "Sale of property in Strand Street and Hanover Street, Youghal, Cork Examiner, 11 August 1917", "Freehold houses sold for P. J. Kickham.", [PK, MA]),
+ ("kickham-lloydgeorge-1917", "KIP19170623.1.6", "Kilkenny People", "23 Jun 1917", EN, "Patrick Kickham on Lloyd George's drink restrictions, Kilkenny People, 23 June 1917", "He promised that Enniscorthy would add 'the finishing touch to the staggering blow'.", [PK]),
+ ("kickham-brigid-1940", "TNT19400601.1.5", "The Nationalist (Clonmel)", "20 May 1940", EN, "Mrs Brigid Kickham, née Ahearne: obituary, The Nationalist, 1 June 1940", "Of Abbey House, Enniscorthy, 'a member of a well-known and highly-esteemed Youghal family'. Names her five children and her O'Neill cousins.", [BA, PK, KC, "I262552054149", "I262552054144", "I262552054146", "IKICKHAMBETTY", "IONEILLEAMONN", "IONEILLHUGH", "IONEILLBROTHER"]),
+ ("kickham-hour-1940", "TNT19400629.1.3", "The Nationalist (Clonmel)", "29 Jun 1940", EN, "'An Hour with Kickham': Patrick Kickham speaks at Enniscorthy, The Nationalist, 29 June 1940", "He gave the vote of thanks at a lecture on 'his kinsman', the novelist Charles J. Kickham, five weeks after his wife died.", [PK]),
+ ("kickham-patrick-1950", "WNS19500505.1.6", "Waterford News", "30 Apr 1950", EN, "Patrick Joseph Kickham: obituary, Waterford News, 5 May 1950", "Native of Castlejohn; 'his father was a cousin of Charles J. Kickham, author and poet, who wrote Knocknagow'.", [PK, "I262552579584"]),
+ ("mccarthy-kickham-1941", "TNT19410917.1.3", "The Nationalist (Clonmel)", "2 Sep 1941", "Cahir, Tipperary, Ireland", "Wedding at Cahir: Robert G. McCarthy and Catherine Kickham, The Nationalist, 17 September 1941", "Married by her cousin the Rev. Hugh O'Neill; the best man, Dermott Barry, was the groom's cousin.", [RM, KC, PK, NF, "IONEILLHUGH"]),
+ ("mccarthy-collapse-1967", "EEC19670502.1.2", "Evening Echo", "1 May 1967", "Cashel, Tipperary, Ireland", "'Bank Manager's Fatal Collapse': Robert G. McCarthy, Evening Echo, 2 May 1967", "He died at the bank entrance while saying goodnight to visiting officials.", [RM]),
+ ("mccarthy-fitzgerald-1896", "IEX18960208.1.1", "Cork Examiner", "5 Feb 1896", "St John's Cathedral, Limerick, Ireland", "Thomas P. McCarthy and Nora Fitzgerald: marriage notice, Cork Examiner, 8 February 1896", "Married at St John's Cathedral, Limerick, by the bride's cousin, the Rev. Robert Fitzgerald.", [TP, NF, "I262552326856"]),
+ ("mccarthy-doyle-1904", "CNT19040625.1.2", "Nationalist and Leinster Times", "1 Jun 1904", KF, "A mowing machine from John McCarthy and Son, Kilfinane, Nationalist and Leinster Times, 25 June 1904", "A customer praises the Doyle mower the shop had sold him.", [TP]),
+ ("mccarthy-raid-1920", "IEX19200726.1.8", "Cork Examiner", "26 Jul 1920", KF, "Police raid on Mrs McCarthy's shop, Kilfinane, Cork Examiner, 26 July 1920", "The police searched the shop during the War of Independence and found nothing. Her sons were away.", [NF]),
+ ("dillon-licence-1887", "LCR18871020.1.2", "Limerick Chronicle", "20 Oct 1887", KF, "Mrs Kate McCarthy and the police car, Limerick Chronicle, 20 October 1887", "The police opposed her licence because she had refused them a car late at night.", ["I262552335905"]),
+ ("boyle-carrickshock-1831", "TCT18311221.1.2", "Connaught Telegraph", "14 Dec 1831", "Carrickshock, Hugginstown, Kilkenny, Ireland", "The dead of Carrickshock, with Edward Boyle, Connaught Telegraph, 21 December 1831", "List of the Chief Constable and eleven sub-constables killed, and of the wounded, who include Sub-Constable A. Deacon.", ["I262553837179"]),
+ ("gamble-thompson-1863", "WNS18630724.1.2", "Waterford News", "23 Jul 1863", "Kilmeaden, Waterford, Ireland", "Sarah Gamble and John Thompson: marriage notice, Waterford News, 24 July 1863", "Married at Kilmeaden Church; he was 'late of Australia'.", ["I262557103200"]),
+ ("byrne-candidate-1857", "CCON18570922.1.1", "Cork Constitution", "17 Sep 1857", "Kilworth, Cork, Ireland", "Eugene Byrne offers himself as High Constable, Cork Constitution, 22 September 1857", "Probably the ancestor: a Eugene Byrne of Bridgefield, Kilworth, seeks the post of cess collector.", ["I262553311260"]),
+ ("carr-heifers-1876", "NAT18760923.1.2", "The Nation", "23 Sep 1876", "Lisbigney, Ballinakill, Laois, Ireland", "Mr Carr's heifers stabbed at Lisbigney, The Nation, 23 September 1876", "Two of his best heifers were found stabbed in the neck.", ["ICARRHENRY1828"]),
+]
+B = {
+ PR: """**The Fenian.** Philip was Head Centre, or local leader, of the Fenians at Killeagh, and the Southern Star told his story when he died. He joined the movement as a young man. When habeas corpus was suspended (the paper says in 1865) he heard he was wanted and got away to America. There he joined the Fenian raid on Canada under Colonel John O'Neill and was at the battle of Ridgeway, on 2 June 1866. He came home to help prepare the rising.
+
+On the night of 5 March 1867 he was ordered to march his men to Castlemartyr, join the Midleton men and attack the police barrack. The attack went off too soon and Timothy Daly was shot dead. Philip hid in the hills, then went home, where District Inspector Manning of Youghal arrested him with fourteen others. They were lined up in the yard of Midleton Bridewell for an informer to identify. The informer had spoken to Philip on the night of the rising, but he did not recognise him, and Philip was released. He went back to America until things were quieter, then came home to farm.
+
+The paper calls him 'a quiet, unassuming individual' who had to be pressed to talk about it, and a fluent Irish speaker. Old comrades carried his coffin, and he was buried beside Tim Daly at Killeagh.""",
+ KO: """**A Fenian family.** Kate was about 21 when her brother Philip led the Killeagh men to Castlemartyr in March 1867. She married in Youghal the following January, while he was probably still in hiding or in America. Her daughter Bridget Kickham was named as his niece at his funeral in 1911, which is the proof that this is the right O'Neill family. Kate's nephew Eamonn O'Neill was a T.D. and Leas-Cheann Comhairle of the Dáil.""",
+ "IONEILLEDMUND": """**A Fenian household.** Edmund's son Philip was Head Centre of the Killeagh Fenians in 1867. Another John O'Neill of Killeagh, who died in South Boston in 1877, had been with Peter O'Neill Crowley that year and may also have been his son. Crowley, of Ballymacoda, was killed at Kilclooney Wood. The family counted him as a kinsman, and Edmund himself is buried at Ballymacoda.""",
+ "IONEILLJAMES1850": """**James O'Neill of Kinsale.** He became a merchant at Kinsale, where he founded James O'Neill and Sons, Ltd. He was chairman of the Town Commissioners and then of the Urban Council, vice-chairman of Cork County Council, and a supporter of William O'Brien. With Canon O'Mahony he set up net-making factories for the fishermen.
+
+In October 1900 he spent a fortnight in the County Gaol, apparently for denouncing a land-grabber. Kinsale welcomed him home with a torchlight procession and bonfires at every crossroads.
+
+When the National Monument in Cork was being planned, the committee asked him for a photograph of Peter O'Neill Crowley, his relative. There wasn't one. James wrote out a description and set his son, then a schoolboy at Mungret College, to draw the face. After weeks of attempts he looked over the sketches one morning and said 'There he is!' The sketch went to the sculptor.
+
+He died at the Mercy Home, Cork, on 24 October 1922 and was buried at Clontead.""",
+ "IONEILLPHILSR": """Phil O'Neill wrote on Gaelic games under the name 'Sliabh Ruadh'. In 1935 he took his brothers Eamonn and Hugh and the family firm to the High Court over their father's will. He lost on most points but was declared still to be a director. He died in October 1937, and a large crowd paid tribute to him at Nowlan Park, Kilkenny.""",
+ MA: """**The shop on Market Quay.** In February 1893 Michael advertised for two assistants, one for the drapery and one for the grocery and spirit business. In later years he had houses to let and sell in the town. The auction notice of 24 January 1914, three weeks after his death, describes the place: an old-fashioned licensed premises with a drapery store attached, held on leases that began in 1874 and 1887. On the ground floor were the bar, drapery shop, store, hall, kitchen, scullery and yard. Above were a dining room and drawing room, six bedrooms and an attic, with 'a nice outlook over the harbour'. The seller was his son-in-law, Patrick Kickham, who already lived at Enniscorthy.""",
+ PK: """**At Enniscorthy.** Patrick was secretary and later managing director of J. Donohoe, Ltd, merchants and mineral-water makers of Templeshannon, and lived at Abbey House from about 1915. In June 1917 he spoke for the Enniscorthy vintners against Lloyd George's drink restrictions, and promised that the town would add 'the finishing touch to the staggering blow'. In the 1930s he played golf off a handicap of 17.
+
+He was proud of his relation to Charles J. Kickham, the Fenian and author of Knocknagow. In June 1940, five weeks after his wife's death, he gave the vote of thanks at a lecture on his 'kinsman' in Enniscorthy. His own obituary says his father was the novelist's cousin.""",
+ BA: """Her obituary describes her as 'of a very gentle and retiring disposition' and a prominent member of the Enniscorthy Golf Club. She had lived at Abbey House for nearly 25 years. It names her five children: John, on the staff of Donohoe's; Kitty, a teacher of commerce in Clonmel; Rosie, at home; Lia, Madame van Hengel; and the youngest, Sister M. Eucharia of Rathfarnham Abbey. Her O'Neill cousins came to the funeral, among them Eamonn O'Neill, then Leas-Cheann Comhairle of the Dáil.""",
+ KC: """**Kitty Kickham.** She had a B.A., a B.Comm. and a Higher Diploma in Education, and taught commerce at the Central Technical Institute in Clonmel from 1934 until she married. Her cousin the Rev. Hugh O'Neill, an army chaplain, performed the marriage at Cahir in September 1941. The groom's cousin Dermott Barry was best man.""",
+ TP: """**The wedding and the shop.** Thomas and Nora were married at St John's Cathedral, Limerick, on 5 February 1896 by her cousin, the Rev. Robert Fitzgerald. The shop traded as John McCarthy and Son and advertised flour, meal and bran in the Cork papers. It also sold farm machinery: in 1904 a customer wrote that the Doyle mower he had bought there 'easily beat some of the "crack" machines' In March 1901 Thomas was the Co. Limerick delegate at a national meeting of the licensed trade.""",
+ NF: """**The raid of July 1920.** During the War of Independence the police searched Mrs McCarthy's shop in Kilfinane. They found nothing and took nothing. The Cork Examiner said she was 'somewhat frightened as her sons were absent at the time', and that the search was 'rather haphazard'.""",
+ "I262552335905": """**The police car.** In October 1887, six weeks after her husband's death, Kate applied for a licence in her own name. District Inspector Ronayne objected because she had refused the police a car. Her solicitor said they had asked for it late at night. She told the judge she kept only one horse and a post car, and denied refusing it. The judge spoke of boycotting and of 'a woman [who] showed herself hostile to the law', but found she was not a licensed post-mistress and so had not been bound to supply it. She undertook to do whatever the law required, and the matter ended.""",
+ "I262553837179": """**The list of the dead.** The Connaught Telegraph of 21 December 1831 names Edward Boyle among the eleven sub-constables killed with Chief Constable James Gibbons. A Sub-Constable A. Deacon was among the dangerously wounded. The report gives family details only for Gibbons, who left a wife and six children.""",
+ "I262557103200": """**In the papers.** Richard was honorary secretary of the Kilmeaden Dispensary from at least 1864 to 1879. His daughter Sarah married John Thompson of Cullenagh, 'late of Australia', at Kilmeaden Church on 23 July 1863.""",
+ "ICARRHENRY1828": """In September 1876 The Nation reported that Mr Carr, 'an extensive farmer, of Lisbigney', had found two of his best two-year-old heifers stabbed in the neck. This is almost certainly Henry; no motive is given.""",
+}
+if __name__ == "__main__":
+    from PIL import Image
+    E = load("evidence.json"); have = {x["id"] for x in E}
+    P = load("tree.json")["people"]
+    for n, pid, paper, date, place, title, desc, who in C:
+        for w in who: assert w in P, w
+        i = "ev-news-" + n
+        if i in have: continue
+        f = f"media/evidence/news-{n}.jpg"; w, h = Image.open(os.path.join(D, f)).size
+        dt = pid.split(".")[0][-8:]; M = "January February March April May June July August September October November December".split()
+        iss = f"{int(dt[6:])} {M[int(dt[4:6])-1]} {dt[:4]}"
+        E.append({"id": i, "file": f, "thumb": f"media/evidence/thumb/news-{n}.jpg", "title": title, "cat": "record", "date": date, "place": place, "desc": desc, "year": int(date[-4:]), "people": who, "prim": [], "w": w, "h": h, "url": "https://irishnewsarchive.com/?a=d&d=" + pid, "via": f"{paper}, {iss}, page {pid.split('.')[-1]} (read 22 Dec 2026)"})
+    json.dump(E, open(os.path.join(D, "data", "evidence.json"), "w"), indent=1, ensure_ascii=False)
+    R = load("research.json"); T = R.get("people", R)
+    T[PK]["bio"] = T[PK]["bio"].replace("The tree notes a probate grant in London in January 1950, which suggests he left property or money in England.", "The tree notes a probate grant in London in January 1950, before he died; the year is probably a slip for 1951.")
+    for k, t in B.items():
+        assert k in P, k
+        r = T.setdefault(k, {"bio": "", "records": [], "checks": []})
+        if t not in r["bio"]:
+            r["bio"] = (r["bio"] + "\n\n" + t).strip()
+        for n, pid, paper, date, place, title, desc, who in C:
+            u = "https://irishnewsarchive.com/?a=d&d=" + pid
+            if k in who and not any(x.get("url") == u for x in r.setdefault("records", [])):
+                r["records"].append({"label": title, "url": u})
+    json.dump(R, open(os.path.join(D, "data", "research.json"), "w"), indent=1, ensure_ascii=False)

@@ -4570,5 +4570,518 @@
   "h": 992,
   "url": "https://irishnewsarchive.com/?a=d&d=MEX19550422.1.8",
   "via": "Munster Express, 22 April 1955, page 8 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-oneill-philip-1911a",
+  "file": "media/evidence/news-oneill-philip-1911a.jpg",
+  "thumb": "media/evidence/thumb/news-oneill-philip-1911a.jpg",
+  "title": "Philip O'Neill, 'Notable Fenian': funeral report, part 1, Southern Star, 26 August 1911",
+  "cat": "record",
+  "date": "26 Aug 1911",
+  "place": "Killeagh, Cork, Ireland",
+  "desc": "His escape to America, the battle of Ridgeway, his post as Head Centre for Killeagh and the attack on Castlemartyr barrack on 5 March 1867.",
+  "year": 1911,
+  "people": [
+   "IONEILLPHILIP",
+   "IONEILLKATE",
+   "IONEILLEDMUND"
+  ],
+  "prim": [],
+  "w": 705,
+  "h": 2700,
+  "url": "https://irishnewsarchive.com/?a=d&d=SST19110826.1.1",
+  "via": "Southern Star, 26 August 1911, page 1 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-oneill-philip-1911b",
+  "file": "media/evidence/news-oneill-philip-1911b.jpg",
+  "thumb": "media/evidence/thumb/news-oneill-philip-1911b.jpg",
+  "title": "Philip O'Neill, 'Notable Fenian': funeral report, part 2, Southern Star, 26 August 1911",
+  "cat": "record",
+  "date": "26 Aug 1911",
+  "place": "Killeagh, Cork, Ireland",
+  "desc": "His arrest, the informer who could not pick him out, and the mourners. They include Mrs Kickham of Youghal, his niece, which proves he was Kate O'Neill's brother.",
+  "year": 1911,
+  "people": [
+   "IONEILLPHILIP",
+   "IONEILLKATE",
+   "I262552054143",
+   "I262552054140",
+   "IONEILLJAMES1850",
+   "IONEILLNORAH",
+   "IONEILLMICHAEL1878",
+   "IONEILLJOHN1880",
+   "IONEILLBROTHER",
+   "IONEILLPHILIP_JR",
+   "IONEILLPATRICK_PH",
+   "IONEILLEAMONN",
+   "IONEILLPHILSR",
+   "IONEILLHUGH"
+  ],
+  "prim": [],
+  "w": 705,
+  "h": 2810,
+  "url": "https://irishnewsarchive.com/?a=d&d=SST19110826.1.1",
+  "via": "Southern Star, 26 August 1911, page 1 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-oneill-philip-notice-1911",
+  "file": "media/evidence/news-oneill-philip-notice-1911.jpg",
+  "thumb": "media/evidence/thumb/news-oneill-philip-notice-1911.jpg",
+  "title": "Philip O'Neill: death notice, Evening Echo, 15 August 1911",
+  "cat": "record",
+  "date": "14 Aug 1911",
+  "place": "Killeagh, Cork, Ireland",
+  "desc": "Died on 14 August at Ballycarnane, aged 72; funeral to Killeagh graveyard.",
+  "year": 1911,
+  "people": [
+   "IONEILLPHILIP"
+  ],
+  "prim": [],
+  "w": 970,
+  "h": 290,
+  "url": "https://irishnewsarchive.com/?a=d&d=EEC19110815.1.1",
+  "via": "Evening Echo, 15 August 1911, page 1 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-oneill-john-1877",
+  "file": "media/evidence/news-oneill-john-1877.jpg",
+  "thumb": "media/evidence/thumb/news-oneill-john-1877.jpg",
+  "title": "John O'Neill of Killeagh, 'Death of an Irish Fenian', Cork Examiner, 29 October 1877",
+  "cat": "record",
+  "date": "6 Oct 1877",
+  "place": "South Boston, Massachusetts, USA",
+  "desc": "Companion-in-arms of Peter O'Neill Crowley in 1867; died in South Boston. Possibly Philip's brother.",
+  "year": 1877,
+  "people": [
+   "IONEILLJOHN_BOSTON"
+  ],
+  "prim": [],
+  "w": 805,
+  "h": 560,
+  "url": "https://irishnewsarchive.com/?a=d&d=IEX18771029.1.2",
+  "via": "Cork Examiner, 29 October 1877, page 2 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-oneill-james-1900",
+  "file": "media/evidence/news-oneill-james-1900.jpg",
+  "thumb": "media/evidence/thumb/news-oneill-james-1900.jpg",
+  "title": "'Release of Mr James O'Neill', Southern Star, 20 October 1900",
+  "cat": "record",
+  "date": "20 Oct 1900",
+  "place": "Kinsale, Cork, Ireland",
+  "desc": "Kinsale lit bonfires to welcome him home after a fortnight in the County Gaol.",
+  "year": 1900,
+  "people": [
+   "IONEILLJAMES1850"
+  ],
+  "prim": [],
+  "w": 620,
+  "h": 1018,
+  "url": "https://irishnewsarchive.com/?a=d&d=SST19001020.1.2",
+  "via": "Southern Star, 20 October 1900, page 2 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-oneill-james-1922",
+  "file": "media/evidence/news-oneill-james-1922.jpg",
+  "thumb": "media/evidence/thumb/news-oneill-james-1922.jpg",
+  "title": "James O'Neill of Kinsale: obituary, Southern Star, 28 October 1922",
+  "cat": "record",
+  "date": "24 Oct 1922",
+  "place": "Kinsale, Cork, Ireland",
+  "desc": "Merchant, vice-chairman of the County Council, chairman of the Kinsale Urban Council.",
+  "year": 1922,
+  "people": [
+   "IONEILLJAMES1850"
+  ],
+  "prim": [],
+  "w": 835,
+  "h": 2231,
+  "url": "https://irishnewsarchive.com/?a=d&d=SST19221028.1.4",
+  "via": "Southern Star, 28 October 1922, page 4 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-oneill-liberator-1933",
+  "file": "media/evidence/news-oneill-liberator-1933.jpg",
+  "thumb": "media/evidence/thumb/news-oneill-liberator-1933.jpg",
+  "title": "Peter O'Neill Crowley's statue and the O'Neills of Kinsale, The Liberator, 4 February 1933",
+  "cat": "record",
+  "date": "4 Feb 1933",
+  "place": "Kinsale, Cork, Ireland",
+  "desc": "James O'Neill's son says his father was a relative of Peter O'Neill Crowley and 'brother of two of the survivors of Kilclooney Wood', and tells how his own schoolboy sketch became the face on the Cork monument.",
+  "year": 1933,
+  "people": [
+   "IONEILLJAMES1850",
+   "IONEILLPHILSR",
+   "IONEILLPHILIP",
+   "IONEILLEDMUND"
+  ],
+  "prim": [],
+  "w": 1000,
+  "h": 2170,
+  "url": "https://irishnewsarchive.com/?a=d&d=TRL19330204.1.4",
+  "via": "The Liberator (Tralee), 4 February 1933, page 4 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-ahern-apprentice-1893",
+  "file": "media/evidence/news-ahern-apprentice-1893.jpg",
+  "thumb": "media/evidence/thumb/news-ahern-apprentice-1893.jpg",
+  "title": "Michael Ahern, Market Quay, wants two shop assistants, Cork Examiner, 11 February 1893",
+  "cat": "record",
+  "date": "11 Feb 1893",
+  "place": "Youghal, Cork, Ireland",
+  "desc": "One for the drapery and one for the grocery and spirit business, six months after Kate died.",
+  "year": 1893,
+  "people": [
+   "I262553312930"
+  ],
+  "prim": [],
+  "w": 980,
+  "h": 170,
+  "url": "https://irishnewsarchive.com/?a=d&d=IEX18930211.1.2",
+  "via": "Cork Examiner, 11 February 1893, page 2 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-ahern-helena-1908",
+  "file": "media/evidence/news-ahern-helena-1908.jpg",
+  "thumb": "media/evidence/thumb/news-ahern-helena-1908.jpg",
+  "title": "Mrs Ahern, Market Quay: death notice, Cork Examiner, 14 January 1908",
+  "cat": "record",
+  "date": "12 Jan 1908",
+  "place": "Youghal, Cork, Ireland",
+  "desc": "Wife of Michael Ahern, died 12 January 1908. This is his second wife, Helena Loughlin.",
+  "year": 1908,
+  "people": [
+   "IAHERNELEANOR",
+   "I262553312930"
+  ],
+  "prim": [],
+  "w": 635,
+  "h": 190,
+  "url": "https://irishnewsarchive.com/?a=d&d=IEX19080114.1.1",
+  "via": "Cork Examiner, 14 January 1908, page 1 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-ahern-sale-1914",
+  "file": "media/evidence/news-ahern-sale-1914.jpg",
+  "thumb": "media/evidence/thumb/news-ahern-sale-1914.jpg",
+  "title": "The Ahern shop for sale: Market Place, Youghal, Cork Examiner, 24 January 1914",
+  "cat": "record",
+  "date": "24 Jan 1914",
+  "place": "Youghal, Cork, Ireland",
+  "desc": "Three weeks after Michael Ahern died, Patrick Kickham put the licensed premises and drapery store up for auction. The advertisement describes the house room by room.",
+  "year": 1914,
+  "people": [
+   "I262553312930",
+   "I262552054140",
+   "I262552054143"
+  ],
+  "prim": [],
+  "w": 985,
+  "h": 1128,
+  "url": "https://irishnewsarchive.com/?a=d&d=IEX19140124.1.4",
+  "via": "Cork Examiner, 24 January 1914, page 4 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kickham-strandst-1917",
+  "file": "media/evidence/news-kickham-strandst-1917.jpg",
+  "thumb": "media/evidence/thumb/news-kickham-strandst-1917.jpg",
+  "title": "Sale of property in Strand Street and Hanover Street, Youghal, Cork Examiner, 11 August 1917",
+  "cat": "record",
+  "date": "11 Aug 1917",
+  "place": "Youghal, Cork, Ireland",
+  "desc": "Freehold houses sold for P. J. Kickham.",
+  "year": 1917,
+  "people": [
+   "I262552054140",
+   "I262553312930"
+  ],
+  "prim": [],
+  "w": 1000,
+  "h": 743,
+  "url": "https://irishnewsarchive.com/?a=d&d=IEX19170811.1.6",
+  "via": "Cork Examiner, 11 August 1917, page 6 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kickham-lloydgeorge-1917",
+  "file": "media/evidence/news-kickham-lloydgeorge-1917.jpg",
+  "thumb": "media/evidence/thumb/news-kickham-lloydgeorge-1917.jpg",
+  "title": "Patrick Kickham on Lloyd George's drink restrictions, Kilkenny People, 23 June 1917",
+  "cat": "record",
+  "date": "23 Jun 1917",
+  "place": "Enniscorthy, Wexford, Ireland",
+  "desc": "He promised that Enniscorthy would add 'the finishing touch to the staggering blow'.",
+  "year": 1917,
+  "people": [
+   "I262552054140"
+  ],
+  "prim": [],
+  "w": 946,
+  "h": 325,
+  "url": "https://irishnewsarchive.com/?a=d&d=KIP19170623.1.6",
+  "via": "Kilkenny People, 23 June 1917, page 6 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kickham-brigid-1940",
+  "file": "media/evidence/news-kickham-brigid-1940.jpg",
+  "thumb": "media/evidence/thumb/news-kickham-brigid-1940.jpg",
+  "title": "Mrs Brigid Kickham, née Ahearne: obituary, The Nationalist, 1 June 1940",
+  "cat": "record",
+  "date": "20 May 1940",
+  "place": "Enniscorthy, Wexford, Ireland",
+  "desc": "Of Abbey House, Enniscorthy, 'a member of a well-known and highly-esteemed Youghal family'. Names her five children and her O'Neill cousins.",
+  "year": 1940,
+  "people": [
+   "I262552054143",
+   "I262552054140",
+   "I262552053080",
+   "I262552054149",
+   "I262552054144",
+   "I262552054146",
+   "IKICKHAMBETTY",
+   "IONEILLEAMONN",
+   "IONEILLHUGH",
+   "IONEILLBROTHER"
+  ],
+  "prim": [],
+  "w": 951,
+  "h": 2254,
+  "url": "https://irishnewsarchive.com/?a=d&d=TNT19400601.1.5",
+  "via": "The Nationalist (Clonmel), 1 June 1940, page 5 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kickham-hour-1940",
+  "file": "media/evidence/news-kickham-hour-1940.jpg",
+  "thumb": "media/evidence/thumb/news-kickham-hour-1940.jpg",
+  "title": "'An Hour with Kickham': Patrick Kickham speaks at Enniscorthy, The Nationalist, 29 June 1940",
+  "cat": "record",
+  "date": "29 Jun 1940",
+  "place": "Enniscorthy, Wexford, Ireland",
+  "desc": "He gave the vote of thanks at a lecture on 'his kinsman', the novelist Charles J. Kickham, five weeks after his wife died.",
+  "year": 1940,
+  "people": [
+   "I262552054140"
+  ],
+  "prim": [],
+  "w": 1000,
+  "h": 1137,
+  "url": "https://irishnewsarchive.com/?a=d&d=TNT19400629.1.3",
+  "via": "The Nationalist (Clonmel), 29 June 1940, page 3 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kickham-patrick-1950",
+  "file": "media/evidence/news-kickham-patrick-1950.jpg",
+  "thumb": "media/evidence/thumb/news-kickham-patrick-1950.jpg",
+  "title": "Patrick Joseph Kickham: obituary, Waterford News, 5 May 1950",
+  "cat": "record",
+  "date": "30 Apr 1950",
+  "place": "Enniscorthy, Wexford, Ireland",
+  "desc": "Native of Castlejohn; 'his father was a cousin of Charles J. Kickham, author and poet, who wrote Knocknagow'.",
+  "year": 1950,
+  "people": [
+   "I262552054140",
+   "I262552579584"
+  ],
+  "prim": [],
+  "w": 1000,
+  "h": 652,
+  "url": "https://irishnewsarchive.com/?a=d&d=WNS19500505.1.6",
+  "via": "Waterford News, 5 May 1950, page 6 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-mccarthy-kickham-1941",
+  "file": "media/evidence/news-mccarthy-kickham-1941.jpg",
+  "thumb": "media/evidence/thumb/news-mccarthy-kickham-1941.jpg",
+  "title": "Wedding at Cahir: Robert G. McCarthy and Catherine Kickham, The Nationalist, 17 September 1941",
+  "cat": "record",
+  "date": "2 Sep 1941",
+  "place": "Cahir, Tipperary, Ireland",
+  "desc": "Married by her cousin the Rev. Hugh O'Neill; the best man, Dermott Barry, was the groom's cousin.",
+  "year": 1941,
+  "people": [
+   "I262552053082",
+   "I262552053080",
+   "I262552054140",
+   "I262552335782",
+   "IONEILLHUGH"
+  ],
+  "prim": [],
+  "w": 780,
+  "h": 1108,
+  "url": "https://irishnewsarchive.com/?a=d&d=TNT19410917.1.3",
+  "via": "The Nationalist (Clonmel), 17 September 1941, page 3 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-mccarthy-collapse-1967",
+  "file": "media/evidence/news-mccarthy-collapse-1967.jpg",
+  "thumb": "media/evidence/thumb/news-mccarthy-collapse-1967.jpg",
+  "title": "'Bank Manager's Fatal Collapse': Robert G. McCarthy, Evening Echo, 2 May 1967",
+  "cat": "record",
+  "date": "1 May 1967",
+  "place": "Cashel, Tipperary, Ireland",
+  "desc": "He died at the bank entrance while saying goodnight to visiting officials.",
+  "year": 1967,
+  "people": [
+   "I262552053082"
+  ],
+  "prim": [],
+  "w": 710,
+  "h": 1148,
+  "url": "https://irishnewsarchive.com/?a=d&d=EEC19670502.1.2",
+  "via": "Evening Echo, 2 May 1967, page 2 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-mccarthy-fitzgerald-1896",
+  "file": "media/evidence/news-mccarthy-fitzgerald-1896.jpg",
+  "thumb": "media/evidence/thumb/news-mccarthy-fitzgerald-1896.jpg",
+  "title": "Thomas P. McCarthy and Nora Fitzgerald: marriage notice, Cork Examiner, 8 February 1896",
+  "cat": "record",
+  "date": "5 Feb 1896",
+  "place": "St John's Cathedral, Limerick, Ireland",
+  "desc": "Married at St John's Cathedral, Limerick, by the bride's cousin, the Rev. Robert Fitzgerald.",
+  "year": 1896,
+  "people": [
+   "I262552053966",
+   "I262552335782",
+   "I262552326856"
+  ],
+  "prim": [],
+  "w": 1000,
+  "h": 523,
+  "url": "https://irishnewsarchive.com/?a=d&d=IEX18960208.1.1",
+  "via": "Cork Examiner, 8 February 1896, page 1 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-mccarthy-doyle-1904",
+  "file": "media/evidence/news-mccarthy-doyle-1904.jpg",
+  "thumb": "media/evidence/thumb/news-mccarthy-doyle-1904.jpg",
+  "title": "A mowing machine from John McCarthy and Son, Kilfinane, Nationalist and Leinster Times, 25 June 1904",
+  "cat": "record",
+  "date": "1 Jun 1904",
+  "place": "Kilfinane, Limerick, Ireland",
+  "desc": "A customer praises the Doyle mower the shop had sold him.",
+  "year": 1904,
+  "people": [
+   "I262552053966"
+  ],
+  "prim": [],
+  "w": 980,
+  "h": 615,
+  "url": "https://irishnewsarchive.com/?a=d&d=CNT19040625.1.2",
+  "via": "Nationalist and Leinster Times, 25 June 1904, page 2 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-mccarthy-raid-1920",
+  "file": "media/evidence/news-mccarthy-raid-1920.jpg",
+  "thumb": "media/evidence/thumb/news-mccarthy-raid-1920.jpg",
+  "title": "Police raid on Mrs McCarthy's shop, Kilfinane, Cork Examiner, 26 July 1920",
+  "cat": "record",
+  "date": "26 Jul 1920",
+  "place": "Kilfinane, Limerick, Ireland",
+  "desc": "The police searched the shop during the War of Independence and found nothing. Her sons were away.",
+  "year": 1920,
+  "people": [
+   "I262552335782"
+  ],
+  "prim": [],
+  "w": 1000,
+  "h": 600,
+  "url": "https://irishnewsarchive.com/?a=d&d=IEX19200726.1.8",
+  "via": "Cork Examiner, 26 July 1920, page 8 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-dillon-licence-1887",
+  "file": "media/evidence/news-dillon-licence-1887.jpg",
+  "thumb": "media/evidence/thumb/news-dillon-licence-1887.jpg",
+  "title": "Mrs Kate McCarthy and the police car, Limerick Chronicle, 20 October 1887",
+  "cat": "record",
+  "date": "20 Oct 1887",
+  "place": "Kilfinane, Limerick, Ireland",
+  "desc": "The police opposed her licence because she had refused them a car late at night.",
+  "year": 1887,
+  "people": [
+   "I262552335905"
+  ],
+  "prim": [],
+  "w": 820,
+  "h": 960,
+  "url": "https://irishnewsarchive.com/?a=d&d=LCR18871020.1.2",
+  "via": "Limerick Chronicle, 20 October 1887, page 2 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-boyle-carrickshock-1831",
+  "file": "media/evidence/news-boyle-carrickshock-1831.jpg",
+  "thumb": "media/evidence/thumb/news-boyle-carrickshock-1831.jpg",
+  "title": "The dead of Carrickshock, with Edward Boyle, Connaught Telegraph, 21 December 1831",
+  "cat": "record",
+  "date": "14 Dec 1831",
+  "place": "Carrickshock, Hugginstown, Kilkenny, Ireland",
+  "desc": "List of the Chief Constable and eleven sub-constables killed, and of the wounded, who include Sub-Constable A. Deacon.",
+  "year": 1831,
+  "people": [
+   "I262553837179"
+  ],
+  "prim": [],
+  "w": 1000,
+  "h": 1062,
+  "url": "https://irishnewsarchive.com/?a=d&d=TCT18311221.1.2",
+  "via": "Connaught Telegraph, 21 December 1831, page 2 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-gamble-thompson-1863",
+  "file": "media/evidence/news-gamble-thompson-1863.jpg",
+  "thumb": "media/evidence/thumb/news-gamble-thompson-1863.jpg",
+  "title": "Sarah Gamble and John Thompson: marriage notice, Waterford News, 24 July 1863",
+  "cat": "record",
+  "date": "23 Jul 1863",
+  "place": "Kilmeaden, Waterford, Ireland",
+  "desc": "Married at Kilmeaden Church; he was 'late of Australia'.",
+  "year": 1863,
+  "people": [
+   "I262557103200"
+  ],
+  "prim": [],
+  "w": 1000,
+  "h": 696,
+  "url": "https://irishnewsarchive.com/?a=d&d=WNS18630724.1.2",
+  "via": "Waterford News, 24 July 1863, page 2 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-byrne-candidate-1857",
+  "file": "media/evidence/news-byrne-candidate-1857.jpg",
+  "thumb": "media/evidence/thumb/news-byrne-candidate-1857.jpg",
+  "title": "Eugene Byrne offers himself as High Constable, Cork Constitution, 22 September 1857",
+  "cat": "record",
+  "date": "17 Sep 1857",
+  "place": "Kilworth, Cork, Ireland",
+  "desc": "Probably the ancestor: a Eugene Byrne of Bridgefield, Kilworth, seeks the post of cess collector.",
+  "year": 1857,
+  "people": [
+   "I262553311260"
+  ],
+  "prim": [],
+  "w": 945,
+  "h": 745,
+  "url": "https://irishnewsarchive.com/?a=d&d=CCON18570922.1.1",
+  "via": "Cork Constitution, 22 September 1857, page 1 (read 22 Dec 2026)"
+ },
+ {
+  "id": "ev-news-carr-heifers-1876",
+  "file": "media/evidence/news-carr-heifers-1876.jpg",
+  "thumb": "media/evidence/thumb/news-carr-heifers-1876.jpg",
+  "title": "Mr Carr's heifers stabbed at Lisbigney, The Nation, 23 September 1876",
+  "cat": "record",
+  "date": "23 Sep 1876",
+  "place": "Lisbigney, Ballinakill, Laois, Ireland",
+  "desc": "Two of his best heifers were found stabbed in the neck.",
+  "year": 1876,
+  "people": [
+   "ICARRHENRY1828"
+  ],
+  "prim": [],
+  "w": 1000,
+  "h": 552,
+  "url": "https://irishnewsarchive.com/?a=d&d=NAT18760923.1.2",
+  "via": "The Nation, 23 September 1876, page 2 (read 22 Dec 2026)"
  }
 ]

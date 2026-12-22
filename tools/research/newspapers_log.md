@@ -22,3 +22,15 @@ John has a subscription (irishnewsarchive.com, signed in on his Chrome). Page li
 - John Power of Tobernabrone, 96: Munster Express, 22 Apr 1955. Father of Maria (Mrs Ralph Kennington) as well as Hannah.
 - Irish Independent, 10 Nov 2012, page 62: Kevin Myers reviews Neil Richardson, Dark Times, Decent Men (2012); the book's "Marshal Law" page (165) mentions Olive Kennington of Piltown and a man called Sam. TO DO: read the book.
 - Not family as far as known: Margaret, relict of James Kennington, Cratloe, Co. Clare, d. 22 Apr 1975.
+
+## 22 Dec 2026 (fourth run: direct ancestors, the Youghal and Kilfinane lines)
+Method: proximity searches such as `"kickham enniscorthy"~8` work far better than plain words.
+- **O'Neill of Killeagh:** Philip's funeral report (Southern Star, 26 Aug 1911, p1; also Cork Examiner and Irish Independent, 23 Aug) proves Kate O'Neill Ahern was his sister. James of Kinsale d. 24 Oct 1922. The Liberator (Tralee), 4 Feb 1933, p4: kinship with Peter O'Neill Crowley. John of South Boston, d. 6 Oct 1877 (Cork Examiner, 29 Oct 1877, p2).
+  - Not claimed: Philip O'Neill, farmer, who recognised McClure at Ballydaniel, 3 March 1867 (Cork Examiner, 23 May 1867, p3). Probably Philip O'Neill of Ballydaniel.
+  - Leads: John's Massachusetts death record (parents); cousins Curtin, Gumbleton, McCarthy, Terry; Philip O'Neill v. Sir Arthur Capel Brooke, 18 acres at Mountbell (Cork Examiner, 16 Feb 1909, p8); Ballycarnane sale (Cork Examiner, 15 Jan 1916); articles on O'Neill Crowley at ballymacoda.ie for his mother's O'Neill family.
+- **Ahern, Youghal:** shop auction 24 Jan 1914; adverts 1893, 1907, 1911, 1913; Helena's death notice, 14 Jan 1908. No obituary found for Michael (d. 2 Jan 1914) or Kate (Aug 1892). No sign of Michael himself as a Fenian.
+- **Kickham:** obituaries of Brigid (The Nationalist, 1 June 1940; Tipperary Star, 8 June) and Patrick (Waterford News, 5 May 1950). John Kickham of Castlejohn, d. July 1945, "kinsman of Charles J. Kickham" (The Nationalist, 21 July 1945) and Mrs Kickham, Knockroe, Castlejohn, buried Windgap, April 1941: not yet placed. Nothing on the slate works or on John (d. 1907).
+- **McCarthy, Kilfinane:** marriage notice 8 Feb 1896 (St John's Cathedral, Limerick); licence case Oct 1887; raid July 1920; adverts 1893, 1894, 1900, 1904; licensed trade delegate March 1901 (Irish News, 13 March 1901, p6). Nothing on Thomas's hay fires or his 1913 death under these spellings.
+- **Fitzgerald, Mortalstown:** Maurice d. 7 May 1895 (Irish Daily Independent, 13 May 1895, p1); labourer's cottage on his land refused or argued, Nov 1892 (Cork Examiner, 30 Nov 1892, p7); William's subscription 1900. James Fitzgerald the Fenian, d. June 1936, is of Mortlestown near Cahir, a different place and family.
+- **Boyle:** list of the dead of Carrickshock (Connaught Telegraph, 21 Dec 1831, p2). No wife or children named. Trial reports of 1832 still to read.
+- **Carr, Gamble, Byrne:** Lisbigney heifers 1876; Sarah Gamble's marriage 1863 and Richard's dispensary work 1864-79; Eugene Byrne's candidacy 1857 (letter seems to be dated 1867).

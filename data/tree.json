@@ -17263,7 +17263,9 @@
    "famc": [
     "FONEILLED"
    ],
-   "fams": [],
+   "fams": [
+    "FONEILLJAMES"
+   ],
    "events": [
     {
      "type": "BAPM",
@@ -17275,6 +17277,43 @@
       0
      ],
      "place": "Killeagh, Cork, Ireland"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "24 Oct 1922",
+     "sort": [
+      1922,
+      10,
+      24
+     ],
+     "note": "Evening Echo, 24 October 1922, page 1; Southern Star, 28 October 1922, page 4. The date of 1 October in another Ancestry tree is wrong",
+     "place": "Mercy Home, Cork, Ireland"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "26 Oct 1922",
+     "sort": [
+      1922,
+      10,
+      26
+     ],
+     "note": "Evening Echo, 24 October 1922: Requiem Mass at Kinsale on the Thursday, then burial at Clontead",
+     "place": "Clontead, Kinsale, Cork, Ireland"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1922",
+     "sort": [
+      1922,
+      0,
+      0
+     ],
+     "note": "Founder of James O'Neill and Sons, Ltd (Southern Star, 28 October 1922)",
+     "place": "Kinsale, Cork, Ireland",
+     "value": "Merchant; vice-chairman of Cork County Council"
     }
    ],
    "media": [],
@@ -23622,6 +23661,289 @@
    "events": [],
    "media": [],
    "cites": []
+  },
+  "IONEILLNORAH": {
+   "id": "IONEILLNORAH",
+   "given": "Norah",
+   "surname": "O'Neill",
+   "sex": "F",
+   "famc": [
+    "FONEILLED"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "Aug 1911",
+     "sort": [
+      1911,
+      8,
+      16
+     ],
+     "note": "Southern Star, 26 August 1911, page 1: Mrs Norah Walsh, Midleton, sister of Philip O'Neill",
+     "place": "Midleton, Cork, Ireland"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IONEILLJOHN_BOSTON": {
+   "id": "IONEILLJOHN_BOSTON",
+   "given": "John",
+   "surname": "O'Neill",
+   "sex": "M",
+   "famc": [
+    "FONEILLED"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "6 Oct 1877",
+     "sort": [
+      1877,
+      10,
+      6
+     ],
+     "note": "Cork Examiner, 29 October 1877, page 2, from the Irish World of New York",
+     "place": "First Street, South Boston, Massachusetts, USA"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "8 Oct 1877",
+     "sort": [
+      1877,
+      10,
+      8
+     ],
+     "note": "Cork Examiner, 29 October 1877, page 2",
+     "place": "Calvary Cemetery, Boston, Massachusetts, USA"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IGLEESONMRS": {
+   "id": "IGLEESONMRS",
+   "given": "[first name unknown]",
+   "surname": "Gleeson",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FONEILLJAMES"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IONEILLEAMONN": {
+   "id": "IONEILLEAMONN",
+   "given": "Eamonn",
+   "surname": "O'Neill",
+   "sex": "M",
+   "famc": [
+    "FONEILLJAMES"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "1882",
+     "sort": [
+      1882,
+      0,
+      0
+     ],
+     "note": "Published biographies",
+     "place": "Kinsale, Cork, Ireland"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1954",
+     "sort": [
+      1954,
+      0,
+      0
+     ],
+     "note": "Published biographies"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1940",
+     "sort": [
+      1940,
+      5,
+      20
+     ],
+     "note": "Obituary of his cousin Brigid Kickham, The Nationalist (Clonmel), 1 June 1940",
+     "place": "Kinsale, Cork, Ireland",
+     "value": "T.D. for West Cork; Leas-Cheann Comhairle of the Dail"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IONEILLPHILSR": {
+   "id": "IONEILLPHILSR",
+   "given": "Philip",
+   "surname": "O'Neill",
+   "sex": "M",
+   "famc": [
+    "FONEILLJAMES"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "Oct 1937",
+     "sort": [
+      1937,
+      10,
+      0
+     ],
+     "note": "Waterford News, 29 October 1937, page 4: 'the passing recently of the late Mr. Phil O'Neill'"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1937",
+     "sort": [
+      1937,
+      0,
+      0
+     ],
+     "note": "Wrote on Gaelic games as 'Sliabh Ruadh' (Waterford News, 29 October 1937)",
+     "value": "Journalist and writer"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Phil O'Neill",
+    "Sliabh Ruadh"
+   ],
+   "cites": []
+  },
+  "IONEILLHUGH": {
+   "id": "IONEILLHUGH",
+   "given": "Hugh",
+   "surname": "O'Neill",
+   "sex": "M",
+   "famc": [
+    "FONEILLJAMES"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1941",
+     "sort": [
+      1941,
+      9,
+      2
+     ],
+     "note": "He married his cousin's daughter Catherine Kickham to Robert McCarthy at Cahir, 2 September 1941 (The Nationalist, 17 September 1941)",
+     "place": "Collins Barracks, Cork, Ireland",
+     "value": "Priest; army chaplain"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IONEILLBROTHER": {
+   "id": "IONEILLBROTHER",
+   "given": "Rev. Brother E. B.",
+   "surname": "O'Neill",
+   "sex": "M",
+   "famc": [
+    "FONEILLPHILIP"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IONEILLPHILIP_JR": {
+   "id": "IONEILLPHILIP_JR",
+   "given": "Philip",
+   "surname": "O'Neill",
+   "sex": "M",
+   "famc": [
+    "FONEILLPHILIP"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IONEILLPATRICK_PH": {
+   "id": "IONEILLPATRICK_PH",
+   "given": "Patrick",
+   "surname": "O'Neill",
+   "sex": "M",
+   "famc": [
+    "FONEILLPHILIP"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKICKHAMBETTY": {
+   "id": "IKICKHAMBETTY",
+   "given": "Mary (Betty)",
+   "surname": "Kickham",
+   "sex": "F",
+   "famc": [
+    "F3"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1917",
+     "sort": [
+      1917,
+      0,
+      0
+     ],
+     "note": "Aged 9 in the 1926 census return, where she is 'Mary'"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1940",
+     "sort": [
+      1940,
+      5,
+      20
+     ],
+     "note": "Her mother's obituary, The Nationalist (Clonmel), 1 June 1940",
+     "place": "Rathfarnham Abbey, Dublin, Ireland",
+     "value": "Loreto nun, as Sister M. Eucharia"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Sister M. Eucharia"
+   ],
+   "cites": []
   }
  },
  "families": {
@@ -23665,7 +23987,8 @@
     "I262552053080",
     "I262552054149",
     "I262552054144",
-    "I262552054146"
+    "I262552054146",
+    "IKICKHAMBETTY"
    ],
    "events": [
     {
@@ -24572,12 +24895,13 @@
       2,
       5
      ],
-     "place": "Kilfinane, Limerick, Ireland",
+     "place": "St John's Cathedral, Limerick, Ireland",
      "cites": [
       {
        "s": "S908185575"
       }
-     ]
+     ],
+     "note": "Cork Examiner, 8 February 1896, page 1: at St John's Cathedral, Limerick, by the Rev. Robert Fitzgerald, cousin of the bride, Thomas P. McCarthy, Kilfinane, to Nora, only daughter of the late Maurice Fitzgerald, Mortalstown. The tree had Kilfinane as the place"
     }
    ]
   },
@@ -25153,7 +25477,9 @@
     "IONEILLKATE",
     "IONEILLPHILIP",
     "IONEILLMARYANNE",
-    "IONEILLJAMES1850"
+    "IONEILLJAMES1850",
+    "IONEILLNORAH",
+    "IONEILLJOHN_BOSTON"
    ],
    "events": []
   },
@@ -25252,7 +25578,10 @@
    "wife": "IONEILLELLEN_PH",
    "chil": [
     "IONEILLMICHAEL1878",
-    "IONEILLJOHN1880"
+    "IONEILLJOHN1880",
+    "IONEILLBROTHER",
+    "IONEILLPHILIP_JR",
+    "IONEILLPATRICK_PH"
    ],
    "events": [
     {
@@ -26280,6 +26609,17 @@
      "note": "England and Wales civil marriage index, last quarter of 1945, Derby, vol. 7b, page 1886: Margaret O. Kennington and Edward O'Dea"
     }
    ]
+  },
+  "FONEILLJAMES": {
+   "id": "FONEILLJAMES",
+   "husb": "IONEILLJAMES1850",
+   "wife": "IGLEESONMRS",
+   "chil": [
+    "IONEILLEAMONN",
+    "IONEILLPHILSR",
+    "IONEILLHUGH"
+   ],
+   "events": []
   }
  },
  "sources": {
@@ -26745,14 +27085,17 @@
   ],
   "I262552054140": [
    "Marriage added from the civil register (Youghal, 1910, no. 242): married Bridget Ahern in the Catholic church of Youghal on 6 September 1910. Both of full age and living in Youghal; he an accountant, bachelor, son of John Kickham, shopkeeper; she a spinster, daughter of Michael Ahern, shopkeeper. Witnesses Michael Hennessy and Mary Ahern; officiant D. Keller, P.P.",
-   "The family had moved to Templeshannon, Enniscorthy, by 1926, where he was 48 and the return gives 15 years of marriage (he married in 1911). At home were Ellen Nora (12), Lawrence (10) and 'Mary' (9). Catherine, the eldest, was elsewhere that night, and the Mary of 9 may be Rosemary, born 1913. He was a book-keeper at Youghal in 1911 and a merchant at Enniscorthy by 1941."
+   "The family had moved to Templeshannon, Enniscorthy, by 1926, where he was 48 and the return gives 15 years of marriage (he married in 1911). At home were Ellen Nora (12), Lawrence (10) and 'Mary' (9). Catherine, the eldest, was elsewhere that night, and the Mary of 9 may be Rosemary, born 1913. He was a book-keeper at Youghal in 1911 and a merchant at Enniscorthy by 1941.",
+   "Waterford News, 5 May 1950, page 6: a native of Castlejohn, managing director of J. Donohoe, Ltd, whose father 'was a cousin of Charles J. Kickham, author and poet'. This supports the descent in this tree, where John Kickham's grandfather Thomas and the novelist's grandfather Charles Joseph were brothers.",
+   "His death on 30 April 1950 is confirmed by the notice in the Irish Independent, 1 May 1950. The probate date of 23 January 1950 in the tree must therefore be wrong, probably for 1951."
   ],
   "I262552054143": [
    "Birth and mother proven by her civil birth entry (Youghal, 1882, cibi-11905252): father Michael Aherne, ship carpenter, Strand Street; mother Kate Ahern formerly O'Neill. Born 24 April 1882 in Strand Street, Youghal; birth moved from 'about 1883, Co. Cork'."
   ],
   "IONEILLKATE": [
    "Death added from the civil register (Youghal, 1892): Kate Ahern, married, 46, shopkeeper, died 17 August 1892 at Market Square of apoplexy (a few hours); informant Michael Ahern, husband, present at death, Market Square. Birth estimated from her age.",
-   "Her 1868 Catholic marriage entry at Youghal names her parents as Edmond O'Neil and Mary McCarthy and her residence as Grattan Street (Ancestry index 9271952). Find a Grave lists Kate O'Neill Ahern, died 17 Aug 1891 [the civil register says 1892], at The Hill Cemetery, Ballymacoda, the same burial ground as her father (memorial 282268824)."
+   "Her 1868 Catholic marriage entry at Youghal names her parents as Edmond O'Neil and Mary McCarthy and her residence as Grattan Street (Ancestry index 9271952). Find a Grave lists Kate O'Neill Ahern, died 17 Aug 1891 [the civil register says 1892], at The Hill Cemetery, Ballymacoda, the same burial ground as her father (memorial 282268824).",
+   "Confirmed as Philip O'Neill's sister by the report of his funeral (Southern Star, 26 August 1911, page 1), where Mrs B. Kickham of Youghal, her daughter, is named as his niece."
   ],
   "IAHERNMARY1883": [
    "Birth from the civil register (Youghal, 1882, cibi-11584897): Bridget's twin, entered on the same page, father Michael Ahern(e), ship carpenter, Strand Street; mother Kate formerly O'Neill."
@@ -26783,11 +27126,14 @@
   ],
   "IONEILLEDMUND": [
    "Probable identification: Edmond O'Neill, farmer, married, died 7 Aug 1889 at Ballycarnane, Killeagh, aged 80 (Youghal district; informant his son Philip O'Neill of Mount Belle (Mountbell, the next townland), present at death; register read by John McCarthy). Wife Mary McCarthy and son Philip from a Catholic baptism of Philip, son of Edmund Neile and Mary McCarthy (sponsors Philip Neile and Margaret McCarthy).",
-   "Griffith's Valuation (parish of Killeagh, printed 1853): 'Edward O'Neill' held house, offices and land at Ballycarnane, 41a 2r 9p, from John Courtney (land £38 5s, buildings £1 15s, total £40). The valuation calls him Edward; Ancestry's index of his son James's 1850 baptism also says Edward, but the register itself has Edmund. He died on the same farm in 1889, and his son Philip had it in 1901. Burial at The Hill Cemetery, Ballymacoda, from Find a Grave memorial 282268823 (no photograph or inscription). Not him: the Edmond O'Neill of Kilcraheen and Barnfield, Ightermurragh (Griffith's 1853; tithe 1833 'Kilcurriheen'), who was probably the Edmund Neile married to Mary Halloran in Ballymacoda parish. Another Ancestry tree gives his birth as 30 Sep 1810 at Ferry, Aghada, son of Philip O'Neill and Catherine Henebry; no record has been found to support it."
+   "Griffith's Valuation (parish of Killeagh, printed 1853): 'Edward O'Neill' held house, offices and land at Ballycarnane, 41a 2r 9p, from John Courtney (land £38 5s, buildings £1 15s, total £40). The valuation calls him Edward; Ancestry's index of his son James's 1850 baptism also says Edward, but the register itself has Edmund. He died on the same farm in 1889, and his son Philip had it in 1901. Burial at The Hill Cemetery, Ballymacoda, from Find a Grave memorial 282268823 (no photograph or inscription). Not him: the Edmond O'Neill of Kilcraheen and Barnfield, Ightermurragh (Griffith's 1853; tithe 1833 'Kilcurriheen'), who was probably the Edmund Neile married to Mary Halloran in Ballymacoda parish. Another Ancestry tree gives his birth as 30 Sep 1810 at Ferry, Aghada, son of Philip O'Neill and Catherine Henebry; no record has been found to support it.",
+   "Peter O'Neill Crowley of Ballymacoda, killed at Kilclooney Wood on 31 March 1867, was a relative: Edmund's grandson wrote in 1933 of his father James as the 'kinsman' of the dead man (The Liberator, Tralee, 4 February 1933). How they were related is not stated. Edmund is buried in the Hill Cemetery at Ballymacoda, O'Neill Crowley's home parish, which points the same way."
   ],
   "IONEILLPHILIP": [
    "Baptised at Killeagh on 8 Aug 1839, son of Edmund Neile and Mary McCarthy; sponsors Philip Neile and Margaret McCarthy (Ancestry index 6043067; register read by John McCarthy). In 1901 he was 61, a farmer at Ballycarnane, Killeagh, married, Roman Catholic, speaking Irish and English, with his wife Ellen (55) and sons Michael (23) and John (21).",
-   "Death proven by the civil register (Youghal district, 1911, no. 218; read by John McCarthy): Philip O'Neill died at Ballycarnane on 14 Aug 1911, widower, 72, farmer; morbus cordis and cardiac failure, one month, certified; informant John O'Neill, son, present at death, Ballycarnane; registered 26 Aug 1911. Burial at Killeagh from the Ireland Gravestone Index and Find a Grave (Ancestry hints)."
+   "Death proven by the civil register (Youghal district, 1911, no. 218; read by John McCarthy): Philip O'Neill died at Ballycarnane on 14 Aug 1911, widower, 72, farmer; morbus cordis and cardiac failure, one month, certified; informant John O'Neill, son, present at death, Ballycarnane; registered 26 Aug 1911. Burial at Killeagh from the Ireland Gravestone Index and Find a Grave (Ancestry hints).",
+   "Southern Star, 26 August 1911, page 1: 'Notable Fenian's Death'. Chief mourners: James O'Neill, vice-chairman of the County Council, Kinsale (brother); Mrs Norah Walsh, Midleton (sister); Rev. Bro. O'Neill, Athy, Philip, Killeagh, Michael, Castlemartyr, Patrick, Midleton, and John, Killeagh (sons); Mrs A. Curtin (aunt); Eamonn, Philip and Hugh O'Neill, Kinsale (nephews); Mrs B. Kickham, Youghal (niece); P. Kickham, Youghal. The cousins include Curtins, McCarthys, O'Neills, Mr and Mrs Gumbleton, J. Terry, and Gleesons of Waterford and Kinsale. The niece is Bridget Ahern, who had married Patrick Kickham the year before, so this confirms that her mother Kate was Philip's sister.",
+   "Not claimed: at the trials of May 1867 the Attorney-General said a farmer named Philip O'Neill had recognised Captain McClure at Ballydaniel on 3 March 1867 (Cork Examiner, 23 May 1867). Another Philip O'Neill lived at Ballydaniel itself (Land League list, Cork Examiner, 23 December 1880), so this was probably him."
   ],
   "IONEILLELLEN_PH": [
    "Wife of Philip O'Neill of Ballycarnane, Killeagh; 55 in the 1901 census. Maiden name Kelleher (spelt Kellehre, Keleher) from the Catholic baptism index entries for her children, as Ancestry hints; a Philip O'Neill married in Youghal registration district in 1873 (civil marriage index). Neither entry has been read in full."
@@ -26796,7 +27142,8 @@
    "Married William Moane at Youghal (Catholic register) on 25 Apr 1874, daughter of Edmond O'Neill and Mary McCarthy (Ancestry index 9272564). Probably the Mary baptised at Killeagh on 20 Feb 1846, daughter of Edmund Neile and Mary McCarthy (Ancestry index 6044400); not proven to be the same girl."
   ],
   "IONEILLJAMES1850": [
-   "Killeagh Catholic baptism, December 1850 (register read by John McCarthy): James, son of Edmund O'Neile and Mary McCarthy; sponsors Michael [surname unclear] and Julia Neile; baptised by Mr Power. Ancestry's index misreads the child as 'Geo?' and the father as 'Edward' (record 6045055). The day is cut off at the page edge. Another Ancestry tree gives him as born 1 Dec 1850 at Killeagh and died 1 Oct 1922 at Kinsale (not checked)."
+   "Killeagh Catholic baptism, December 1850 (register read by John McCarthy): James, son of Edmund O'Neile and Mary McCarthy; sponsors Michael [surname unclear] and Julia Neile; baptised by Mr Power. Ancestry's index misreads the child as 'Geo?' and the father as 'Edward' (record 6045055). The day is cut off at the page edge. Another Ancestry tree gives him as born 1 Dec 1850 at Killeagh and died 1 Oct 1922 at Kinsale (not checked).",
+   "Identified by his brother Philip's funeral report (Southern Star, 26 August 1911, page 1). He probably married a Miss Gleeson: Richard Gleeson of Ballybricken, Waterford, was his sons' uncle (Waterford News, 29 October 1937)."
   ],
   "I262557480178": [
    "Griffith's Valuation (Fiddown, printed 1850): John Linden held house, offices and land at Gortrush, 24a 3r 28p, from the Earl of Bessborough (land £22 10s, buildings £4 15s, total £27 5s), one of four Linden holdings there (William, Charles, John, George). Named as father, a farmer of Gortrush, at the marriages of his daughters Margaret (1860) and Mary (1868) in Fiddown Church. Death from the civil register (Piltown, Carrick-on-Suir district, 1878, no. 430; read by John McCarthy): John Lynden died at Gortrush on 28 May 1878, married, 64, farmer; pneumonia seven days, certified; informant Ellen Lynden, her mark, present at death, Gortrush; registered 10 June 1878.",
@@ -27342,6 +27689,36 @@
   ],
   "IPOWERKATHLEEN_TB": [
    "Named as a child of John Power in his obituary (Munster Express, 22 April 1955). Mrs J. Murray, of Ranelagh, Dublin, in 1955, and still in Dublin in 1975 (Kilkenny People, 3 January 1975)."
+  ],
+  "IONEILLNORAH": [
+   "Known only from her brother Philip's funeral report, which calls her Mrs Norah Walsh of Midleton."
+  ],
+  "IONEILLJOHN_BOSTON": [
+   "A possible brother, not proved. John O'Neill of Killeagh was with Peter O'Neill Crowley and John McClure in 1867 and left a widow and four children in South Boston. James O'Neill's son wrote in 1933 that his father was 'brother of two of the survivors of Kilclooney Wood'. Philip would be one, and this John fits as the other, but no record names his parents. His Massachusetts death record would."
+  ],
+  "IGLEESONMRS": [
+   "Wife of James O'Neill of Kinsale. Her surname is inferred: Richard Gleeson of Ballybricken, Waterford, was her son Philip's uncle (Waterford News, 29 October 1937), and Gleesons of Waterford and Kinsale were at Philip O'Neill's funeral in 1911. Her first name has not been found."
+  ],
+  "IONEILLHUGH": [
+   "The priest whose name was hard to read in the 1941 Cahir marriage register is this man: Rev. Hugh O'Neill, C.F., cousin of the bride."
+  ],
+  "IONEILLBROTHER": [
+   "A Christian Brother: at Athy in 1911 (Southern Star, 26 August 1911, page 1) and at O'Connell Schools, Dublin, in 1940 (The Nationalist, 1 June 1940). The 1911 report gives no initials; the two are taken to be the same man."
+  ],
+  "IONEILLPHILIP_JR": [
+   "Son, of Killeagh, in 1911 (Southern Star, 26 August 1911, page 1). Philip and Mrs O'Neill of Killeagh were at Brigid Kickham's funeral in 1940 (Southern Star, 1 June 1940)."
+  ],
+  "IONEILLPATRICK_PH": [
+   "Son, of Midleton, in 1911 (Southern Star, 26 August 1911, page 1)."
+  ],
+  "IKICKHAMBETTY": [
+   "The youngest daughter. As Betty Kickham of Abbey House, a pupil of the Loreto Convent, she was commended in a national essay competition in May 1932 (Irish Press, 3 May 1932). Taking the 'Mary' of 1926, Betty and Sister Eucharia as one girl is an inference from the order of the children."
+  ],
+  "I262552054144": [
+   "Known as Lia. Her mother's obituary of June 1940 already calls her Madam van Hengel (The Nationalist, 1 June 1940), before the marriage dated 1 March 1941 in the tree, so that date needs checking."
+  ],
+  "I262553311260": [
+   "Cork Constitution, 22 September 1857, page 1: a Eugene Byrne of Bridgefield, Kilworth, offered himself as High Constable and cess collector for Condons and Clangibbon, having been 'officially connected' with the district for fourteen years; the same paper of 11 February 1854 has him re-elected rate collector. Probably this man, but his address elsewhere is Graigue. The printed letter seems to be dated 1867, though the archive files the paper under 1857."
   ]
  },
  "corrections": [
@@ -27459,7 +27836,8 @@
   "Newspaper cuttings found by John added (22 Dec 2026): Richard Kennington of Ballygowan's motor bicycle summons, 1939, and the Tinakelly assault case (Munster Express, 24 May 1890) between Richard the blacksmith and James Kennington.",
   "Kennington newspaper notices, 1865-2009 (John's Piltown cuttings and the Blackbog search): deaths and burials added or corrected, Olive O'Dea confirmed, 'Jamie' corrected to Jenny, Violet identified as probably Ellen.",
   "Aunt Ellie and Robert Daniel of Blackbog, Jenny (Jane) Kennington, Sara Breen and Al Kennington: deaths added. New Exchequer cases for Josias and Ralph Kennington. Kerry Joshuas noted as possible kin.",
-  "Jenny Kennington's death corrected to 27 November 2003. Olive O'Dea's death (20 January 2002) and marriage to Edward O'Dea (Derby, 1945) confirmed. John Power of Tobernabrone d. 1955 aged 96; Maria, wife of Ralph the blacksmith, was his daughter and Hannah Power's sister; three more children added."
+  "Jenny Kennington's death corrected to 27 November 2003. Olive O'Dea's death (20 January 2002) and marriage to Edward O'Dea (Derby, 1945) confirmed. John Power of Tobernabrone d. 1955 aged 96; Maria, wife of Ralph the blacksmith, was his daughter and Hannah Power's sister; three more children added.",
+  "The O'Neills of Killeagh: Philip was Head Centre of the Killeagh Fenians in 1867 and his funeral report of 1911 proves that Kate O'Neill Ahern was his sister. James of Kinsale (d. 24 October 1922) and his sons Eamonn, Philip and Hugh added, with Norah Walsh, three more sons of Philip, and John of South Boston as a possible brother. Betty Kickham added. Thomas McCarthy and Nora Fitzgerald were married at St John's Cathedral, Limerick, not Kilfinane."
  ],
  "merged": {
   "I262552335896": "I262552335905",
