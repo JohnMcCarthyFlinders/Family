@@ -50,3 +50,4 @@ Method: proximity searches such as `"kickham enniscorthy"~8` work far better tha
 - **Byrne:** Eugene Byrne of Bridgefield, Kilworth, letting a house near Fermoy, Jan 1869 (CCON18690227.1.4).
 - **Gamble, followed up:** Thomas, coroner 1832 to his death in Nov 1849 (Cork Examiner, 19 Nov 1849, p3); attack at Tinhalla, Aug 1838; Stephen acts as coroner once in Sept 1843; estate sales 1855 and 1864. Richard and Joseph Gamble of Cullenagh at a funeral at Annacarthy, May 1931 (IEX19310526.1.11), not followed.
 - **Daniel, followed up:** Elizabeth Prudence d. 8 July 1949. Nothing on Sarah (Daniel) Carr's death in 1931 or James Daniel's in 1893.
+- **Kickham children, later notices:** marriages of 1961-73 and a death of 1971 concern people who are living or their close family, so they are left off the site. Norah McCarthy's obituary of 1945 is not in the archive under Kilfinane; the family already has it from the Kilfinane historical society.
