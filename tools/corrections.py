@@ -1093,6 +1093,7 @@ def apply(d):
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
     settlement_1904_23dec2026(d)
+    fulltext_deeds_23dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -3486,6 +3487,23 @@ def settlement_1904_23dec2026(d):
     for k in ("IDANIELRICHARD1904", "I262557103919", "IDANIELRICHARDSR", "IDANIELMARGARET_DW", "I262557081310"):
         assert k in P, k
         note(k, T)
+
+
+def fulltext_deeds_23dec2026(d):
+    """Will calendars of 1905 and 1912, deeds of 1826, 1908 and 1910 (FamilySearch full text). Runs once."""
+    P = d["people"]; RA, RI, RO, JO, HA = "I262557081310", "IKENRICHARD1843", "I262557289518", "I262557103933", "IPOWERANNEHANNAH"
+    if any("Probate of his will" in n for n in d["notes"].get(RA, [])):
+        return
+    for e in P[RA]["events"]:
+        if e["type"] == "DEAT":
+            e["date"], e["sort"] = "21 Sep 1905", [1905, 9, 21]
+            e["note"] = "Calendar of wills, Ireland, 1905 (FamilySearch 33SQ-GTMX-DP4, image read 23 Dec 2026). The tree had 23 September, the day of his burial"
+    note(RA, "Probate of his will was granted at Kilkenny on 27 October 1905 to the Reverend Thomas E. Winder and the Reverend George W. Greene; effects £455 7s 11d (will calendar 1905, no. 67). 'Late of Corlohan, County Kilkenny, farmer, who died 21 September 1905'. The will itself is not known to survive.")
+    note(RI, "Administration of his estate was granted at Kilkenny on 4 July 1912 to Ralph Kennington, blacksmith, his son; effects £72. The calendar gives 10 September 1910 as the date of death; the civil register says 11 September (will calendar 1912, no. 44; FamilySearch 33S7-9TMC-T2V, image read 23 Dec 2026).")
+    note(RO, "Possibly this Robert: a Robert Kennington witnessed a lease of 13 March 1826 from Daniel Osborne of Kilmoliver, Co. Kilkenny, Esq., to Simon Blunden, and its memorial, sworn in February 1829 (registered December 1829; FamilySearch 3Q9M-CSJW-4969-G and 3Q9M-CSJW-496S-V, images 37-38, second page's image read 23 Dec 2026). It is the first record found of any Robert Kennington in Kilkenny in that generation. It gives no age or parents.")
+    note(JO, "On 11 July 1908 he charged his farms with a debt of £68 at five per cent, owed to James Walsh junior of Templeorum, merchant, and due on 1 December 1908. They were 41 acres 1 rood 8 perches at Ballygown (Ballygowan) and 5 acres 3 roods 28 perches at Dowling, held from the Earl of Bessborough as judicial tenancies (registered 20 July 1908; FamilySearch 3Q9M-CS5H-9SMZ-D, image read 23 Dec 2026).")
+    note(HA, "On 13 January 1910 'Hannah Kennington, married woman, of Ballygown' and Robert Power of Rabeenin, farmer, made a deed with the Very Rev. Thomas E. Winder and the Rev. George W. Greene, 'the Trustees'. It charged the land at Ballygown and Dowling with £50 and interest (registered 25 January 1910; FamilySearch 3Q9M-CSJ4-KS3D-3, image read 23 Dec 2026). The same two clergymen were the executors of her father-in-law Ralph in 1905, so the £50 may have come from his estate. Robert Power was probably her brother.")
+    LOG.append("Ralph Kennington of Corloughan: date of death corrected from 23 to 21 September 1905 (will calendar); 23 September was his burial.")
 
 
 def lizzie_birth_21dec2026(d):

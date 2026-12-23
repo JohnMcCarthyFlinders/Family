@@ -616,7 +616,7 @@
   ]
  },
  "I262557081310": {
-  "bio": "Ralph Kennington, a son of Moses Kennington the Piltown shoemaker, was born about 1837. On 29 March 1860, in Fiddown Church, he married Margaret Lyndon of Gurtrush, the daughter of John Lyndon, a farmer. Her father and his father were the witnesses.\n\nRalph farmed at Corloughan, Fiddown, where he and Margaret raised eleven children. They lost several of them young. Molly died at 13 in 1878 after a fall from a pony and trap, and Sarah died at 10 in 1879. Two sons, Moses and Richard, are believed to have joined the Royal Irish Constabulary; Moses died in 1886 aged 23 and Richard in 1889 aged 22. Their eldest daughter, Rosanna, married Henry Taylor in 1888 and died in 1892, aged 30.\n\nOn census night 1901 Ralph was 62, with Margaret and five grown children still at home. Margaret died in March 1905, and Ralph was buried on 23 September 1905, aged 68.\n\nThere were two Ralph Kenningtons of almost the same age in Fiddown. The other, a bachelor farmer at Ballyglassoon, was born about 1839 and died on 10 April 1917, aged 77. He was probably the son of the Moses Kennington who died in 1894, and in 1909 he took out administration of that Moses's estate. This Ralph's father was \"Moses, Shoemaker\".",
+  "bio": "Ralph Kennington, a son of Moses Kennington the Piltown shoemaker, was born about 1837. On 29 March 1860, in Fiddown Church, he married Margaret Lyndon of Gurtrush, the daughter of John Lyndon, a farmer. Her father and his father were the witnesses.\n\nRalph farmed at Corloughan, Fiddown, where he and Margaret raised eleven children. They lost several of them young. Molly died at 13 in 1878 after a fall from a pony and trap, and Sarah died at 10 in 1879. Two sons, Moses and Richard, are believed to have joined the Royal Irish Constabulary; Moses died in 1886 aged 23 and Richard in 1889 aged 22. Their eldest daughter, Rosanna, married Henry Taylor in 1888 and died in 1892, aged 30.\n\nOn census night 1901 Ralph was 62, with Margaret and five grown children still at home. Margaret died in March 1905, and Ralph was buried on 23 September 1905, aged 68.\n\nThere were two Ralph Kenningtons of almost the same age in Fiddown. The other, a bachelor farmer at Ballyglassoon, was born about 1839 and died on 10 April 1917, aged 77. He was probably the son of the Moses Kennington who died in 1894, and in 1909 he took out administration of that Moses's estate. This Ralph's father was \"Moses, Shoemaker\".\n\n**His will.** The will calendar for 1905 says that Ralph died on 21 September 1905, two days before his burial. He left effects of £455 7s 11d, a good sum for a tenant farmer. His executors were two Church of Ireland clergymen, the Rev. Thomas E. Winder and the Rev. George W. Greene. In 1910 the same two men were trustees in a deed with his daughter-in-law Hannah at Ballygown.",
   "records": [
    {
     "label": "1901 census return, Corloughan (Form A)",
@@ -629,6 +629,10 @@
    {
     "label": "Marriage settlement of Richard Daniel and Eliza Kennington, 28 September 1904",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-99NB-K"
+   },
+   {
+    "label": "Probate of the will of Ralph Kennington of Corloughan, 27 October 1905",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GTMX-DP4"
    }
   ],
   "checks": [
@@ -1459,8 +1463,17 @@
   ]
  },
  "I262557103933": {
-  "bio": "John Kennington, a son of Ralph and Margaret Kennington, was born at Corloughan about 1872–73 and farmed there. On 25 November 1897, in Piltown Church, he married Anne Hannah Power, the daughter of Michael Power, a farmer of Ballygowan. His brother James and Sarah Power were the witnesses. John moved to his wife's home at Ballygowan at or soon after the marriage.\n\nBetween 1898 and 1908 they had nine children. Rosanna died at 15 in 1919 and John at three months in 1905. Ralph and Michael emigrated to Canada in 1924–25, while Margaret Gertrude and Robert stayed at Ballygowan and never married. Anne Hannah died in October 1948, aged 80. John died on 14 February 1959 and was buried at Piltown, aged 86.",
-  "records": [],
+  "bio": "John Kennington, a son of Ralph and Margaret Kennington, was born at Corloughan about 1872–73 and farmed there. On 25 November 1897, in Piltown Church, he married Anne Hannah Power, the daughter of Michael Power, a farmer of Ballygowan. His brother James and Sarah Power were the witnesses. John moved to his wife's home at Ballygowan at or soon after the marriage.\n\nBetween 1898 and 1908 they had nine children. Rosanna died at 15 in 1919 and John at three months in 1905. Ralph and Michael emigrated to Canada in 1924–25, while Margaret Gertrude and Robert stayed at Ballygowan and never married. Anne Hannah died in October 1948, aged 80. John died on 14 February 1959 and was buried at Piltown, aged 86.\n\n**The farm at Ballygown.** Two deeds describe the farm. In July 1908 John owed £68 to James Walsh junior, a merchant of Templeorum, and pledged his land for it: 41 acres at Ballygown and nearly 6 at Dowling, held from the Earl of Bessborough. In January 1910 Hannah and Robert Power, probably her brother, charged the same lands with £50 to two trustees, who had been the executors of John's father.",
+  "records": [
+   {
+    "label": "John Kennington of Ballygown charges his farms with a debt of £68, 11 July 1908",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS5H-9SMZ-D"
+   },
+   {
+    "label": "Deed of Hannah Kennington of Ballygown and Robert Power, 13 January 1910",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-KS3D-3"
+   }
+  ],
   "checks": [
    "Ballyglassoon also had the blacksmith branch: Ralph Kennington, farmer and blacksmith, son of Richard Kennington, blacksmith, married Maria Power of Tobernabrone in 1915; their son John, engineer, married Monica Mary Phoebe Lloyd in 1948. Burials: Ralph (78) in 1947, Maria (82) in 1974, William (58) in 1975, all at The Avenue. How Richard the blacksmith fits is still open."
   ],
@@ -4775,6 +4788,10 @@
    {
     "label": "Gamble settlement naming Richard and Elizabeth Kennington, 25 January 1875",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-4SXL-4"
+   },
+   {
+    "label": "Administration of the estate of Richard Kennington, blacksmith, 4 July 1912",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9TMC-T2V"
    }
   ],
   "checks": []
@@ -4894,6 +4911,36 @@
    {
     "label": "Marriage settlement of Richard Daniel and Eliza Kennington, 28 September 1904",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-99NB-K"
+   }
+  ],
+  "checks": []
+ },
+ "IKENRALPH1870_BG": {
+  "bio": "",
+  "records": [
+   {
+    "label": "Administration of the estate of Richard Kennington, blacksmith, 4 July 1912",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9TMC-T2V"
+   }
+  ],
+  "checks": []
+ },
+ "I262557289518": {
+  "bio": "",
+  "records": [
+   {
+    "label": "Lease from Daniel Osborne of Kilmoliver, witnessed by Robert Kennington, 13 March 1826",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-496S-V"
+   }
+  ],
+  "checks": []
+ },
+ "IPOWERANNEHANNAH": {
+  "bio": "",
+  "records": [
+   {
+    "label": "Deed of Hannah Kennington of Ballygown and Robert Power, 13 January 1910",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-KS3D-3"
    }
   ],
   "checks": []

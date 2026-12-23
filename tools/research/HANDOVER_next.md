@@ -35,8 +35,8 @@ On 23 Dec 2026 GitHub reported this repo as **public**. The live site is encrypt
 - Read the image before attaching a parent. Log every search. In-person archive work goes in `TODO_later.md`.
 
 ## 4. State of the tree
-- 530 people, 152 families, 286 record images. Parent links: **217 proven, 145 probable, 405 tentative**.
-- Ancestry is up to date for people, dates and most images (`ancestry_sync.md`). Not there: marriage facts, occupations, wills and notes for people added on 22-23 Dec; the register pages on the galleries of Josias Kennington's six Dublin children (they are on Josias's).
+- 530 people, 152 families, 291 record images. Parent links: **217 proven, 145 probable, 405 tentative**.
+- Ancestry is up to date for people, dates and most images (`ancestry_sync.md`). Ralph Kennington (262557081310) still has 23 Sep 1905 as his death there; it should be 21 Sep (ask John before overwriting). Not there: marriage facts, occupations, wills and notes for people added on 22-23 Dec; the register pages on the galleries of Josias Kennington's six Dublin children (they are on Josias's).
 - To change data: write a run-once function in `tools/corrections.py` before `lizzie_birth_21dec2026`, register it in `apply()` after `isaac_1700_23dec2026`, and run it once on `data/tree.json` (merge `C.NOTES` and `C.LOG`; keep `indent=1`). The GEDCOM is not in the workspace, so do not rebuild from it. Evidence and biographies: copy the pattern of `tools/research/research_nicholas_within.py`. Then `python3 -I tools/certainty.py` and `python3 tools/sides.py`. Hand decisions go in `OVERRIDES` in `certainty.py`. When rewording a biography paragraph, remove the old one from `research.json` or it appears twice.
 
 ## 5. Research leads, when it resumes
@@ -44,7 +44,7 @@ On 23 Dec 2026 GitHub reported this repo as **public**. The live site is encrypt
 
 Free and worth doing:
 1. **Josias's wife and Ralph's baptism in other Dublin churches.** St Nicholas Within is done: John found the typed register on FamilySearch (book 879027), read by eye for baptisms 1683-95 and marriages to 1714. No Ralph. Mrs Jane Kennington, buried 17 March 1712, was probably Josias's wife. Next: irishgenealogy.ie for first name Ralph, 1689-90, any Dublin parish; Dublin marriage licences for Josias about 1675-85.
-   - **Best new lead: FamilySearch full text with + signs** (see the end of `kennington_weak_links.md`). It gave the first record of Moses (d. about 1795): a Bessborough deed of 1802. Look for earlier Bessborough tenant lists.
+   - **Best new lead: FamilySearch full text with + signs** (see the end of `kennington_weak_links.md`). It gave the first record of Moses (d. about 1795): a Bessborough deed of 1802. A second run found Ralph's probate (1905) and four more; earlier Bessborough settlements (1739, 1780) list no tenants, so that lead is closed. The lists still to finish are named there.
 2. When William Godfrey of Bushfield died, and whether his widow Deborah married Captain Charles Monck in 1700. That would show that "Isaac" Kennington was Josias.
 3. NAI tithe books and the Virtual Treasury, both down in December: recheck.
 4. Philip O'Neill of Ballydaniel as a relative of Edmund; John O'Neill's four children in Boston; Killeagh marriages 1822-36 and 1840-45.

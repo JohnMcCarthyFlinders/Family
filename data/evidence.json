@@ -5836,5 +5836,102 @@
   "h": 820,
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-99NB-K",
   "via": "FamilySearch full-text search (read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-probate-1905-ralph-kennington",
+  "file": "media/evidence/probate-1905-ralph-kennington.jpg",
+  "thumb": "media/evidence/thumb/probate-1905-ralph-kennington.jpg",
+  "title": "Probate of the will of Ralph Kennington of Corloughan, 27 October 1905",
+  "cat": "record",
+  "date": "27 Oct 1905",
+  "place": "Corloughan, Fiddown, Kilkenny, Ireland",
+  "desc": "Died 21 September 1905. Granted to the Revds Thomas E. Winder and George W. Greene; effects £455 7s 11d.",
+  "year": 1905,
+  "people": [
+   "I262557081310"
+  ],
+  "prim": [],
+  "w": 1238,
+  "h": 290,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GTMX-DP4",
+  "via": "FamilySearch full-text search (read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-administration-1912-richard-kennington",
+  "file": "media/evidence/administration-1912-richard-kennington.jpg",
+  "thumb": "media/evidence/thumb/administration-1912-richard-kennington.jpg",
+  "title": "Administration of the estate of Richard Kennington, blacksmith, 4 July 1912",
+  "cat": "record",
+  "date": "4 Jul 1912",
+  "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+  "desc": "Granted to Ralph Kennington, blacksmith; effects £72.",
+  "year": 1912,
+  "people": [
+   "IKENRICHARD1843",
+   "IKENRALPH1870_BG"
+  ],
+  "prim": [],
+  "w": 1150,
+  "h": 255,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9TMC-T2V",
+  "via": "FamilySearch full-text search (read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-lease-1826-robert-kennington-witness",
+  "file": "media/evidence/lease-1826-robert-kennington-witness.jpg",
+  "thumb": "media/evidence/thumb/lease-1826-robert-kennington-witness.jpg",
+  "title": "Lease from Daniel Osborne of Kilmoliver, witnessed by Robert Kennington, 13 March 1826",
+  "cat": "record",
+  "date": "13 Mar 1826",
+  "place": "Kilmoliver, Kilkenny, Ireland",
+  "desc": "Possibly this Robert. The memorial was sworn in February 1829.",
+  "year": 1826,
+  "people": [
+   "I262557289518"
+  ],
+  "prim": [],
+  "w": 1490,
+  "h": 440,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-496S-V",
+  "via": "FamilySearch full-text search (read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-charge-1908-john-kennington-ballygown",
+  "file": "media/evidence/charge-1908-john-kennington-ballygown.jpg",
+  "thumb": "media/evidence/thumb/charge-1908-john-kennington-ballygown.jpg",
+  "title": "John Kennington of Ballygown charges his farms with a debt of £68, 11 July 1908",
+  "cat": "record",
+  "date": "11 Jul 1908",
+  "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+  "desc": "41 acres at Ballygown and nearly 6 at Dowling, held from the Earl of Bessborough.",
+  "year": 1908,
+  "people": [
+   "I262557103933"
+  ],
+  "prim": [],
+  "w": 1100,
+  "h": 585,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS5H-9SMZ-D",
+  "via": "FamilySearch full-text search (read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-deed-1910-hannah-kennington",
+  "file": "media/evidence/deed-1910-hannah-kennington.jpg",
+  "thumb": "media/evidence/thumb/deed-1910-hannah-kennington.jpg",
+  "title": "Deed of Hannah Kennington of Ballygown and Robert Power, 13 January 1910",
+  "cat": "record",
+  "date": "13 Jan 1910",
+  "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+  "desc": "The trustees were her father-in-law Ralph's two executors.",
+  "year": 1910,
+  "people": [
+   "IPOWERANNEHANNAH",
+   "I262557103933"
+  ],
+  "prim": [],
+  "w": 1200,
+  "h": 725,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-KS3D-3",
+  "via": "FamilySearch full-text search (read 23 Dec 2026)"
  }
 ]

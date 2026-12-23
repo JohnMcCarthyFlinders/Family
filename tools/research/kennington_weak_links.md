@@ -119,3 +119,13 @@ Open it from the item page with "View inside". Image number = page number + 7. O
 - **Next:** earlier Bessborough settlements and leases with tenant lists (1739-1802), for Moses, Robert or Ralph; +Kennington +Bessborough and +Ponsonby; +Brownrigg +Fiddown; Kerry list; Ralph results 51-95.
 - +Duncannon: 3 results; the 1904 one is the marriage settlement of Richard Daniel and Eliza Kennington (recorded). +Bessborough: none. +Lyndon: 6, only the 1802 deed is ours. The search reads 'Bessborough' badly, so earlier settlements need tenant or townland names instead.
 - certainty.py treats a record label with 'index' as naming parents: check the totals after adding any index image.
+
+### Full text, second run (23 Dec 2026): Bessborough settlements and +Kennington +Kilkenny
+- **Bessborough settlements found by townland (+Kildalton +Dowling):** 1739 (registered 1738-40 vol., CSH3-S36F-G), 1780 (CSJ4-7GHG), 1802, 1821 (CSJS-Q9QP-H, Q9Q5-2), 1826 (CSJ7-S9BB-T), 1831 (CSJW-DXM4). On the pages opened, ONLY 1802 lists tenants. The next two pages of 1739 and 1780 were read as well: no tenants there either. This lead is closed.
+- **Recorded:** Ralph's probate 1905; Richard's administration 1912; Robert, witness 1826 (Kilmoliver); John's charge 1908; Hannah's deed 1910; Moses's administration 1909 was already known.
+- **Tralee, 1848 (CSJ4-3RCM):** a house by the arch over the river "afterwards in the tenancy or occupation of Joshua Kennington since deceased": surely the militia sergeant (d. Jan 1848). James Kennington, grocer or dealer in Pound Lane, in a Kerry or Limerick town, in an 1820s directory (3QS7-L96H-CS9W); town not read. Neither placed.
+- **1718 (CSH3-9HQC-G):** Tho: Kennington takes an affidavit at Killarney, 1718, with T. Brewster and J. Bland as justices: already known in the 1716-27 series.
+- **Not ours:** 1813 Dublin; 1826, 1840, 1845, 1846, 1848 (9F1Q), 1864, 1867, 1869, 1876, 1903 (London place); will indexes 1882, 1892, 1894, 1912 (Brereton); 1814 Martha Kennington, neighbour of a plot by a bog, place not read; pedigree books (false hits).
+- Fiddown petty sessions, Nov 1914 (9396-7MSQ-R5, 7MSW-7D): James Kennington fined 6d or so; not put on the site.
+- Convict file 1847 (3QS7-89LH-SQB8, SQWB): a newspaper page; text would not load. Unread.
+- Left in the lists: +Kilkenny, deeds 1887-1924 (about 15); +Waterford results 51-101; +Kerry 122; +Ralph 51-95.
