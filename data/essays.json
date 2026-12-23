@@ -238,11 +238,19 @@
    },
    {
     "t": "p",
-    "x": "**A story from 1798.** There is a family tradition, passed on by John McCarthy, that a Catholic neighbour from Piltown let a Kennington escape across a bridge during a siege in Co. Wexford. No record of it has been found, and no Kennington appears in Findmypast's index of the people who claimed for losses in the rising or surrendered after it. If it is true, the likeliest setting is New Ross on 5 June 1798, the bloodiest battle of the rising. The bridge there crosses the Barrow into Co. Kilkenny, on the way home to Piltown, and for a time the garrison fled over it. Wexford bridge, where rebels killed about 70 loyalist prisoners on 20 June, is another possibility.{18}"
+    "x": "**A story from 1798.** A story passed down in the family says that a Catholic neighbour from Piltown let a Kennington escape across a bridge during a siege in Co. Wexford. The two men were alone, and that was what made it possible. The neighbour may have been a Culleton. No record of the event has been found, and no Kennington appears in Findmypast's index of the people who claimed for losses in the rising or surrendered after it."
    },
    {
     "t": "p",
-    "x": "Nor do we know why a Kennington would have been there. He may have been a yeoman, one of the part-time soldiers raised from 1796, or simply a loyalist caught in the town. Most of the yeomanry's papers burned in 1922, and no list of the local men has turned up. By the tree's dates Moses was already dead and his sons were children, so the man would be a brother or cousin we cannot name.{19} Whoever he was, it is a story about a neighbour more than about a war."
+    "x": "If the story is true, the likeliest setting is New Ross, attacked on 5 June 1798 in the bloodiest battle of the rising. Its bridge crosses the Barrow into Co. Kilkenny, on the way home to Piltown. Sir Richard Musgrave, a fiercely loyalist writer, says the yeomen infantry were posted on the bridge the night before, and that most of the garrison fled across it during the fighting. Next day, rebels on the Kilkenny side broke an arch of a second bridge, at Glenmore, on the way to Waterford. Wexford bridge, where rebels killed about 70 loyalist prisoners on 20 June, is a less likely setting.{18}{20}"
+   },
+   {
+    "t": "p",
+    "x": "The Culletons fit the country, though nothing yet ties one to that day. They are found around Piltown in Co. Kilkenny from at least the 1860s. There is also a second Pilltown, on the river below New Ross in Co. Wexford, and two Culletons, Martin and Edmond, held land there in 1824. The neighbour could have come from either place.{21}"
+   },
+   {
+    "t": "p",
+    "x": "We do not know why a Kennington would have been there. He may have been a yeoman, one of the part-time soldiers raised from 1796, or simply a loyalist caught in the town. Most of the yeomanry's papers burned in 1922, and no list of the local men has turned up. By the tree's dates Moses was already dead and his sons were children, so the man would be a brother or cousin we cannot name.{19} Whoever he was, it is a story about a neighbour more than about a war."
    },
    {
     "t": "p",
@@ -641,6 +649,14 @@
    [
     "On the loss of the yeomanry papers: Rebellion, Invasion and Occupation: A Military History of Ireland, 1793-1815 (University of Canterbury thesis)",
     "https://ir.canterbury.ac.nz/server/api/core/bitstreams/7a9516a4-7b08-47ca-81a6-5dd7381ac976/content"
+   ],
+   [
+    "Sir Richard Musgrave, Memoirs of the Different Rebellions in Ireland (1801), pp. 407-13: the battle of Ross and the bridge at Glynmore (Glenmore)",
+    "https://www.ricorso.net/rx/library/history/legacy/Musgrave_R/htmls/Memoirs17.htm"
+   ],
+   [
+    "Tithe Applotment Books, Whitechurch parish, Co. Wexford, 1824: Poulmaloe or Pilltown (index entries on FamilySearch). For Piltown, Co. Kilkenny: Templeorum Catholic register, 1860, and the 1901 census (index entries).",
+    "https://titheapplotmentbooks.nationalarchives.ie/pagestab/Wexford/Whitechurch"
    ]
   ]
  }
