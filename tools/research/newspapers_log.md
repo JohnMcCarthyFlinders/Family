@@ -104,7 +104,16 @@ Method: proximity searches such as `"kickham enniscorthy"~8` work far better tha
 ## 23 Dec 2026 (lights, Jim in Dundalk, the bank stories)
 - **No lights:** KIP19271008.1.8 (Olivia Carr); MEX19370625.1.3 (Wm., Piltown); MEX19371022.1.6 (Jas., Ballyglassoon); MEX19371224.1.7 (Moses); MEX19380520.1.6 (R., Ballyglassoon: Ralph or Percy, not settled); MEX19391222.1.7 (Richard, motor bicycle); MEX19411121.1.4 (Richard); MEX19421023.1.3 (James and Wm., Ballyglassoon). Whist drive, Guard Nolan first and Richard second: MEX19401018.1.8. Searched 1890-1959 with lights, bicycle, Piltown court and Kilmoganny court, 99 pages read; the OCR is poor, so there are probably more.
 - **Jim in Dundalk:** Naomh Moninne, DDT19661029.1.4; cups, DDT19820612.1.20, DDT19860426.1.17, DDT19871010.1.25; house at Stapleton Place, DDT19880625.1.24 (his obituary confirms the street).
-- **Freshford raid:** only KIP19900601.1.1. No follow-up, arrest or second report found (Freshford, raid, bank, 1990-92). Not on the site: ask John first.
+- **Freshford raid:** only KIP19900601.1.1. No follow-up, arrest or second report found (Freshford, raid, bank, 1990-92). On Jim's page since later the same day, at John's wish.
 - **Family story, no record found:** Jim found a would-be robber trapped in a toilet overnight, possibly at Dundalk (John McCarthy). Searched 1963-1990: Ulster Bank, Dundalk, Clanbrassil Street, with toilet, lavatory, trapped, locked in, overnight, burglar, intruder, stuck, hid.
 - **1961 collision, verdict read:** Moylan's charge dismissed; Robert Kennington fined 2 pounds. Off the site.
 - New cuttings kept from the site are in `withheld/newsprint/finds/`.
+
+## 23 Dec 2026 (the fifty-year quarrel, the 1898 case, the guns)
+- **FOUND: "quarrelling for the last fifty years"**, Richard v. Moses, MEX19000421.1.1. Result not found: every page of the Munster Express for 16 June to 28 July and 13 to 27 Oct 1900 was scanned. The judge's own notebook or the Carrick quarter sessions books (National Archives) might have it.
+- Richard v. O'Donnell, donkey carts, MEX19070216.1.6. Eliza in gaol, MEX18880901.1.8. Separation, MEX18980430.1.1 and MEX18980528.1.1; nothing in the issues of 25 June and 2 July 1898.
+- **Drink:** no run of drunkenness charges found against Richard. He is said to have had drink taken in 1890 and 1898. The only Kennington fined for drunkenness is a Ralph, Fiddown, June 1900 (MEX19000721.1.5), and a Ralph was fined for furious driving, May 1891 (MEX18910523.1.1). There were four or five Ralphs, so neither is placed. The Piltown petty sessions books are not in the Ancestry or FamilySearch index, which is where a regular would show up.
+- Petty sessions index (Ancestry 61938, FamilySearch 2487287): Richard of The Avenue as complainant, Waterford City, 14 May 1869 (Ancestry record 21636538): image not read. James, Corloghan, 23 Dec 1914.
+- J. and Jas. Kennington were stewards of Piltown races, April 1899 (MEX18990415.1.1). Not placed.
+- **Arms raid:** James Leahy, BMH WS 1335, pp 9-11. John Kirwan of Kilmoganny (WS 1705) does not mention it. John recalls 1922; the brigade activity reports and the Irish Grants Committee files (Kew, CO 762) are still to be searched for a second raid.
+- Sound recording made at the site of the Black Bog races with a John Daniels of Raheenarran, by Maurice O'Keeffe: https://www.irishlifeandlore.com/product/john-daniels-raheenarran-kilmorgan/ (paid download; not heard).

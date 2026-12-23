@@ -6224,5 +6224,63 @@
   "h": 524,
   "url": "https://irishnewsarchive.com/?a=d&d=MEX19401018.1.8",
   "via": "Munster Express, 18 October 1940, page 8 (Irish Newspaper Archives, read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-1900-fifty-years",
+  "file": "media/evidence/news-kennington-1900-fifty-years.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-1900-fifty-years.jpg",
+  "title": "Richard against Moses: 'quarrelling for the last fifty years', April 1900",
+  "cat": "record",
+  "date": "Apr 1900",
+  "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+  "desc": "Richard sued Moses for £5 at Carrick for knocking down the fence between their holdings. The judge said he would go and look at it. The paper calls them brothers; by the tree they were first cousins.",
+  "year": 1900,
+  "people": [
+   "IKENRICHARD1843",
+   "I262553184620"
+  ],
+  "prim": [],
+  "w": 1025,
+  "h": 497,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19000421.1.1",
+  "via": "Munster Express, 21 April 1900, page 1 (Irish Newspaper Archives, read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-richard-1907-donkey-race",
+  "file": "media/evidence/news-kennington-richard-1907-donkey-race.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-richard-1907-donkey-race.jpg",
+  "title": "Richard Kennington and the donkey-cart race, January 1907",
+  "cat": "record",
+  "date": "5 Jan 1907",
+  "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+  "desc": "Thomas O'Donnell said Richard ran him into the ditch and chased him for half a mile, both driving asses and carts. Richard called it 'only a friendly dispute'. Discharged with a caution.",
+  "year": 1907,
+  "people": [
+   "IKENRICHARD1843"
+  ],
+  "prim": [],
+  "w": 1016,
+  "h": 1228,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19070216.1.6",
+  "via": "Munster Express, 16 February 1907, page 6 (Irish Newspaper Archives, read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-eliza-1888-gaol",
+  "file": "media/evidence/news-kennington-eliza-1888-gaol.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-eliza-1888-gaol.jpg",
+  "title": "Eliza Kennington sent to gaol for a week, August 1888",
+  "cat": "record",
+  "date": "15 Aug 1888",
+  "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+  "desc": "A row at Ballyglassoon with the neighbouring Daniel family, with buckets of water, a hatchet, a stone and a stick. Eliza got seven days, Mary Daniel fourteen and James Daniel seven.",
+  "year": 1888,
+  "people": [
+   "IGAMBLEELIZA1845"
+  ],
+  "prim": [],
+  "w": 915,
+  "h": 1272,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX18880901.1.8",
+  "via": "Munster Express, 1 September 1888, page 8 (Irish Newspaper Archives, read 23 Dec 2026)"
  }
 ]

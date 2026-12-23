@@ -1096,6 +1096,7 @@ def apply(d):
     races_23dec2026(d)
     papers_23dec2026(d)
     lights_23dec2026(d)
+    feud_23dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3624,6 +3625,21 @@ def lights_23dec2026(d):
     note("I262557654412", "Fined two shillings for an unlighted bicycle and one for no reflector, December 1937 (Munster Express, 24 December 1937, page 7).")
     note("IKENRICHARD1908", "Fined two shillings for no light, November 1941 (Munster Express, 21 November 1941, page 4).")
     note("I262552053461", "In Dundalk he very probably played hurling for Naomh Moninne, who lost the Louth junior final of October 1966 (Dundalk Democrat, 29 October 1966, page 4). For the Ulster Bank he presented the under-10 schools' soccer cup in 1982, the ladies' squash prize in 1986, as assistant manager, and the under-12 hurling cup in 1987 (Dundalk Democrat, 12 June 1982, page 20; 26 April 1986, page 17; 10 October 1987, page 25).")
+
+
+def feud_23dec2026(d):
+    """The fifty years' quarrel, the 1898 separation case, the arms raid of 1920 and the Freshford raid (23 Dec 2026). Runs once."""
+    R, M, EL = "IKENRICHARD1843", "I262553184620", "IGAMBLEELIZA1845"
+    q = "In April 1900 Richard Kennington sued Moses for 5 pounds at Carrick for knocking down the fence between their holdings. Richard's solicitor said they had been 'quarrelling for the last fifty years'. The judge said he would go and see the place, and adjourned the case; the result has not been found (Munster Express, 21 April 1900, page 1). The paper calls them brothers, but the Fiddown gravestone and the family chronology make Richard a son of John and Moses a son of Moses."
+    note(R, q); note(M, q)
+    note(R, "In February 1907 Thomas O'Donnell complained that Richard had abused him, run him into the ditch with his ass and cart and raced him for half a mile on 5 January. Richard called it 'only a friendly dispute' and said they had lived forty years together. He was cautioned (Munster Express, 16 February 1907, page 6).")
+    s = "The case of April 1898 went on in May. The magistrates tried to arrange a separation: Eliza asked for ten shillings a week, Richard refused, and it was agreed to auction the property and divide the money. Richard then refused to sell both the forge and his other plot, and the case was adjourned for another month (Munster Express, 28 May 1898, page 1). No later report was found. She swore that she had six children and had been married 31 years, which fits Eliza Gamble and no one else on the tree."
+    note(R, s); note(EL, s)
+    note(EL, "In August 1888 Eliza Kennington was sent to gaol for seven days after a fight at Ballyglassoon with a neighbouring Daniel family, one of whom got fourteen days and another seven (Munster Express, 1 September 1888, page 8). These Daniels have not been placed on the tree.")
+    g = "In 1920, some time before the middle of August, James Leahy and four other men of the 7th Battalion, Kilkenny Brigade, IRA, raided 'the Daniels and Carrs of Blackbog' for arms. The sons were said to have formed an anti-IRA group (Bureau of Military History, witness statement 1335, pages 9-11: https://bmh.militaryarchives.ie/reels/bmh/BMH.WS1335.pdf)."
+    note("I262552053402", g + " At the Carrs' they took a shotgun, some cartridges and a revolver. The Carrs lived at Raheenarran, next door. John McCarthy recalls a record that puts a raid in about 1922, so this may not have been the only one.")
+    note("IDANIELROBERT1919", g + " At the Daniels' they took two shotguns, two miniature rifles, a revolver and ammunition from a bedroom. The statement does not say which Daniel house it was: Robert's, at Blackbog itself, or one of the two at Raheenarran, where there were sons in their twenties.")
+    note("I262552053461", "Jim was in the Ulster Bank's sub-office at Freshford when three men robbed it, probably on Wednesday 23 May 1990. A gun was pointed at him and the customers. He was hit on the back of the neck with it when he said there was no more money, and later kicked. The raiders took 2,000 pounds and got away in a stolen Mazda. The bank porter was outside in Jim's car, and told a raider that he did not have the keys (Kilkenny People, 1 June 1990, page 1).")
 
 
 def lizzie_birth_21dec2026(d):

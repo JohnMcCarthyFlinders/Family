@@ -354,28 +354,14 @@
     "x": "Nothing suggests that Moses was singled out for his religion. In 1885 a member of the League, a poor law guardian, had to answer the same charge about the same man."
    },
    {
-    "t": "row",
-    "n": 2
-   },
-   {
     "t": "ev",
     "ev": "ev-news-kennington-moses-1890-templeorum",
     "cap": "Moses before the Templeorum committee. Munster Express, 19 July 1890.",
     "small": false
    },
    {
-    "t": "ev",
-    "ev": "ev-news-kennington-moses-richard-1888-ditch",
-    "cap": "Moses against Richard, over a ditch. Munster Express, 31 March 1888.",
-    "small": false
-   },
-   {
     "t": "p",
-    "x": "There were smaller wars. In 1888 Moses summoned his neighbour [[IKENRICHARD1843|Richard Kennington]], the blacksmith, for cutting down a boundary fence. Two years later Richard accused Moses's son [[I262552727415|James]], aged 17, of knocking him down on the road at Tinakelly. He said he could not shoe a horse for sixteen days. James said that Richard had called him a perjurer and hit him first. The two houses were about forty yards apart. By the tree they were cousins."
-   },
-   {
-    "t": "p",
-    "x": "[[I262557081310|Ralph Kennington]] of Corloughan was in the paper for better reasons. In 1895, fifty years after the blight first struck, he sprayed his potatoes twice and left a strip untreated as a test. The strip withered and the rest stayed green. The Munster Express told its readers to go and look. Viscount Duncannon, the Earl's heir, was handing out sprayers and copper sulphate free."
+    "x": "[[I262557081310|Ralph Kennington]] of Corloughan was in the paper for his potatoes. In 1895, fifty years after the blight first struck, he sprayed his potatoes twice and left a strip untreated as a test. The strip withered and the rest stayed green. The Munster Express told its readers to go and look. Viscount Duncannon, the Earl's heir, was handing out sprayers and copper sulphate free."
    },
    {
     "t": "p",
@@ -392,6 +378,61 @@
     "marks": [],
     "w": null,
     "h": null
+   },
+   {
+    "t": "h",
+    "x": "Fifty years of quarrelling",
+    "id": "feud"
+   },
+   {
+    "t": "p",
+    "x": "The longest war in this story was fought over a ditch. Two Kennington houses stood at Ballyglassoon, beside The Avenue, about forty yards apart. [[I262553184620|Moses]] the farmer lived in one, and [[IKENRICHARD1843|Richard]] the blacksmith in the other. By the tree they were first cousins, though one reporter took them for brothers."
+   },
+   {
+    "t": "p",
+    "x": "In April 1900 Richard sued Moses for £5 at Carrick, for knocking down the fence between them. His own solicitor told the judge that the two had been 'quarrelling for the last fifty years'. That takes it back to about 1850, when Richard was a small boy. He can hardly have started it, so the quarrel was probably handed down from their fathers. The judge said he would go and see the fence for himself. What he made of it has not been found."
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-kennington-1900-fifty-years",
+    "cap": "The fifty years' quarrel. Munster Express, 21 April 1900.",
+    "small": true
+   },
+   {
+    "t": "p",
+    "x": "Twelve years earlier it had been Moses's turn to complain. In March 1888 he summoned Richard for cutting down the same sort of fence. Two years after that, Richard accused Moses's son [[I262552727415|James]], aged 17, of knocking him down on the road at Tinakelly, and said he could not shoe a horse for sixteen days. James said that Richard had called him a perjurer and hit him first."
+   },
+   {
+    "t": "p",
+    "x": "Richard did not confine himself to relations. In January 1907, when he was over sixty, he met Thomas O'Donnell on the road, each of them driving an ass and cart. O'Donnell told the court that Richard ran him into the ditch and then raced him for half a mile. Richard said they had lived together for forty years and it was 'only a friendly dispute'. The magistrate remarked that it did not sound very friendly, and let him off with a caution.{29}"
+   },
+   {
+    "t": "row",
+    "n": 2
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-kennington-moses-richard-1888-ditch",
+    "cap": "Moses against Richard, over a ditch. Munster Express, 31 March 1888.",
+    "small": false
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-kennington-richard-1907-donkey-race",
+    "cap": "Richard and the donkey-cart race. Munster Express, 16 February 1907.",
+    "small": false
+   },
+   {
+    "t": "p",
+    "x": "There was nothing funny about his own house. In April 1898 his wife summoned him for beating her. She said that he had struck her in the face, dragged her by the hair and put her out of the door, that he had drink taken, and that he had first beaten her within three months of the wedding. Their daughter gave evidence for her. The paper calls the wife Bridget, but she had been married 31 years and had six children, and that is [[IGAMBLEELIZA1845|Eliza Gamble]]."
+   },
+   {
+    "t": "p",
+    "x": "She was no stranger to that court herself. In 1888 she had been sent to gaol for a week after a fight with the family next door. This time she wanted to be kept from her husband, not to be reconciled with him. In May the magistrates took the couple into a back room, and an agreement was drawn up to sell the property, divide the money and part. Then Richard refused to let both his holdings go. The case was put back again, and there the reports stop. In 1901 he was living without her. Another family's tree has her dying in Indianapolis in 1922, near three of her children. If that is right, she got away.{30}"
+   },
+   {
+    "t": "p",
+    "x": "The two houses did make peace in the end, or at least their descendants did. Moses was the grandfather of [[I262552053010|Percy]] of Blackbog, and of the Moses and Jenny who stayed at The Avenue. Richard was the grandfather of [[IKENWILLIAM1917|Billy]], Olive and Emily, the children of the forge. In October 1942 James, the boy of the Tinakelly road, and Billy, the blacksmith's grandson, were side by side in court. For once a Kennington was not suing a Kennington. Neither of them had a light on his bicycle."
    },
    {
     "t": "h",
@@ -652,6 +693,27 @@
    },
    {
     "t": "h",
+    "x": "Raided for arms",
+    "id": "arms"
+   },
+   {
+    "t": "p",
+    "x": "The War of Independence came to the family's door at Blackbog and Raheenarran. The account we have is by the man who led the raid. James Leahy commanded the 7th Battalion of the Kilkenny Brigade of the IRA, and he set it down for the Bureau of Military History."
+   },
+   {
+    "t": "p",
+    "x": "The local company had reported that the sons of three Protestant families, the Briscoes of Harristown and the Daniels and Carrs of Blackbog, were heavily armed and had formed an 'anti I.R.A. unit'. They were said to have a machine-gun. Leahy and four others drove out in a motor car, some time before the middle of August 1920."
+   },
+   {
+    "t": "p",
+    "x": "They went first to Harristown. At the Daniels' house they then found two shotguns, two miniature rifles, a revolver and a good deal of ammunition, all in one bedroom. At the Carrs' there was a shotgun, some cartridges and a revolver. Nobody was hurt, as far as Leahy says. They never found the machine-gun, though he was told years later that it had existed and been hidden elsewhere.{31}"
+   },
+   {
+    "t": "p",
+    "x": "The Carrs were the family of [[I262552053008|Olivia]], who was fourteen that summer. Leahy believed that the young men had all served with the British forces in the Great War. One of the Carrs certainly had. Olivia's brother [[I262552053397|Albert]] died of wounds in France in January 1918, aged 21. We have only the raiders' side of the story. The family also knows of a record that puts a raid here in about 1922, so there may have been a second one."
+   },
+   {
+    "t": "h",
     "x": "The big house",
     "id": "bighouse"
    },
@@ -769,9 +831,19 @@
       "Moses answers to the Templeorum committee"
      ],
      [
+      "1900",
+      "Land purchase is under way across Ireland",
+      "Richard sues Moses over the fence, after fifty years of quarrelling"
+     ],
+     [
       "1901",
       "The Iverk show is 75 years old",
       "James wins first prize for his boar"
+     ],
+     [
+      "1920",
+      "War of Independence",
+      "The IRA takes guns from the Daniels and the Carrs at Blackbog and Raheenarran"
      ],
      [
       "1923",
@@ -801,7 +873,7 @@
    },
    {
     "t": "p",
-    "x": "Two finds would change this essay. A baptism or a deed naming Ralph's father would settle whether the Kilkenny family descends from the Kerry clergy. The estate papers of Bessborough might fill the thin century between Ralph and the three Moseses. And the records are silent on the Famine, the First World War and the War of Independence, and on who crossed the bridge in 1798. If you were told a story about any of them, it belongs here."
+    "x": "Two finds would change this essay. A baptism or a deed naming Ralph's father would settle whether the Kilkenny family descends from the Kerry clergy. The estate papers of Bessborough might fill the thin century between Ralph and the three Moseses. And the records are silent on how the family came through the Famine, and on who crossed the bridge in 1798. If you were told a story about any of them, it belongs here."
    }
   ],
   "sources": [
@@ -916,6 +988,18 @@
    [
     "No lights: Kilkenny People, 8 October 1927; Munster Express, 25 June, 22 October and 24 December 1937, 20 May 1938, 22 December 1939, 21 November 1941 and 23 October 1942. Whist drive: 18 October 1940 (Irish Newspaper Archives)",
     "https://irishnewsarchive.com/?a=d&d=MEX19421023.1.3"
+   ],
+   [
+    "The feud: Munster Express, 31 March 1888, 24 May 1890 and 21 April 1900. The donkey carts: 16 February 1907 (Irish Newspaper Archives)",
+    "https://irishnewsarchive.com/?a=d&d=MEX19000421.1.1"
+   ],
+   [
+    "Richard and Eliza: Munster Express, 30 April and 28 May 1898; Eliza in 1888, 1 September 1888 (Irish Newspaper Archives). The Indianapolis lead is from a tree at bellsite.id.au and is not checked",
+    "https://irishnewsarchive.com/?a=d&d=MEX18980528.1.1"
+   ],
+   [
+    "James Leahy, Bureau of Military History witness statement 1335, pages 9 to 11 (Military Archives)",
+    "https://bmh.militaryarchives.ie/reels/bmh/BMH.WS1335.pdf"
    ]
   ]
  }
