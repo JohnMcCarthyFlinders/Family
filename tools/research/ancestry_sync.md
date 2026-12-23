@@ -369,3 +369,5 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - 23 Dec 2026: Margaret Kennington (1940-2023) is Margaret Ellen on the site; the Ancestry tree still has Margaret.
 
 23 Dec 2026, evening. Not yet on Ancestry: Ann Mathews and Catherine, Robert and Jane Kennington (Indianapolis); Eliza Gamble's birth, 1900 census and death; first name John for Richard and Eliza's eldest son; deaths of John, Robert Henry and Susan; the three certificate images; the Schools' Collection note on Ralph the blacksmith.
+
+23 Dec 2026, night. Not yet on Ancestry: the Indianapolis family added by `indianapolis_23dec2026()` (John senior and Ralph Edward; Helena McGuire and eight children; William C.) and four more certificate images.

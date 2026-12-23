@@ -125,7 +125,7 @@ Asked by John. **Answer: more likely first cousins; not proved.**
 - **New, Indianapolis.** Death certificates, images read: Robert (1 Jan 1832 - 23 Jun 1910), Catherine Smyth (25 Aug 1828 - 7 Dec 1926), Jane McGrath (c. 1843 - 15 Nov 1914), all children of John Kennington and Ann Mathews. Eliza (18 Mar 1840 - 16 Mar 1922), widow of Richard, daughter of Francis Gamble and Mary Jane Atchison. Index only: her children John (d. 25 Dec 1950), Robert Henry (d. 18 Apr 1957), Susan Roney (d. 6 Oct 1972). 1900 census: Eliza arrived 1899, the sons 1890.
 - Speakman-Calkins tree (Ancestry 20491380): John's eleven children include Moses AND Richard; no source.
 - Moses Kennington, blacksmith, Shelbyville, Indiana: 30 in 1870, 38 in 1880; m. Mary Barrett, Marion Co., 16 Jun 1875; a Moses died there 6 Sep 1887, age given as 60. The Raymond tree makes this two men, father and son, and gives the elder a wife Lyndon. Not settled.
-- A John Kennington (b. about 1826-32) and wife Eliza were in Indianapolis 1860-80: probably another of John's sons. Henry M. Kennington, blacksmith, of Newton, Iowa (b. Kilkenny 1825 or 1827), may be another. Neither added.
+- A John Kennington (b. about 1826-32) and wife Eliza were in Indianapolis 1860-80: probably another of John's sons. Henry M. Kennington, machinist then farmer, of Newton, Iowa (b. Kilkenny 1825 or 1827), may be another. John was added later the same evening.
 - Doubt: the chronology has John's wife Anne dying on 1 Apr 1861 aged 50. A woman married in 1812 must have been nearer 70, so the age or the wife is wrong.
 - Tried without result: irishgenealogy.ie, no John Kennington death 1864-67; the Fiddown church page of Kilkenny Graveyards (inside memorials only). Hoosier State Chronicles (Indiana newspapers) blocks this browser.
 **Next:** obituaries of Robert (June 1910), Jane (Nov 1914) and Catherine (Dec 1926) in the Indianapolis News and Star, and Moses at Shelbyville (Sept 1887), for brothers named in Ireland; John's stone at Fiddown. DNA could settle it if John wishes: descendants of the Indianapolis family would be a generation closer if Moses was John's son.
@@ -133,3 +133,14 @@ Asked by John. **Answer: more likely first cousins; not proved.**
 ## The forge, and maps (23 Dec 2026)
 - Schools' Collection, vol. 0842, pp 79-80, Tobernabrone school, collector Sean Mac Fhactna: 'Rafe Kennington' of The Avenue = Ralph the blacksmith (1870-1947).
 - War Office one-inch, G.S.G.S. 4136, 1940-42 (National Library of Scotland, CC BY) marks a Smithy north of Bessborough and names Blackbog and Raheenarran. Ordnance Survey 25-inch scans are sold under licence by Tailte Eireann, so not copied.
+
+## The Indianapolis family (23 Dec 2026, night)
+Essay: `tools/essays/kenningtons_of_indianapolis.py`. All from Ancestry unless said.
+- **John senior** (c. 1829 - 2 May 1915), teamster then contractor; certificate names father John; Find a Grave has him born 20 May 1829 at 'Pilltown, County Cork'. Wife Eliza J, d. 20 Jan 1900 (index). 1880: 288 S Alabama St; sons Ralph 19, James 15, John 13, Oliver 11. Next in the book, same house number: Henry 10, Robert A. 8, Richard 6, Walter 2, 'sons', no parent listed. In 1900 John (30), Harry and Walter share a house. Their father is not found: another brother?
+- **Robert** (1832-1910): 1860 blacksmith, children b. Iowa; 1880 grocer, 411 S Delaware St; children Ann, Kate, John R. (1859-1931), Lizzie (d. 1902), Anna Clark, Frank (1875-1953). Not added to the tree.
+- **Moses** of Shelbyville: widow Mary with son Joseph Moses (1871-1945) at 127 Leota St in 1900.
+- **Richard and Eliza's children:** John, blacksmith's helper 1900, machinist, Penn RR shops; Robert Henry, blacksmith, Big Four; Susan Roney. All three certificates read.
+- **Firemen:** James D. (son of John) 11 May 1931 - 16 Aug 1968; William C. (his son) 1 Jan 1947 - 20 Mar 1972 (genealogycenter.info roster). The roster's Ralph E., '1890-1926 (see notes)', is not identified.
+- Two deaths in the family were suicides by the certificates; kept off the site.
+- **Blocked:** Library of Congress newspapers (503 errors on every search, 23 Dec; try again), Hoosier State Chronicles (blocks the browser), Newspapers.com (John is signed in but has no subscription; the Star and News need Publisher Extra).
+**Next:** obituaries: Robert Jun 1910, Jane Nov 1914, John May 1915, Eliza Mar 1922, Catherine Dec 1926, John Dec 1950, Robert H Apr 1957; Moses, Shelbyville, Sep 1887; naturalisations and Crown Hill plots.

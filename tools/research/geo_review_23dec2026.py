@@ -152,6 +152,8 @@ at(42.3876, -71.0995, "Somerville", "Somerville, Massachusetts, USA", "31 Kingst
 at(42.4154, -71.1565, "Arlington", "St Paul's Cemetery, Arlington, Massachusetts, USA")
 at(42.2626, -71.8023, "Worcester", "Worcester, Massachusetts, USA", "Hope Cemetery, Worcester, Massachusetts, USA")
 at(42.2287, -71.5226, "Hopkinton", "Hopkinton, Middlesex, Massachusetts, USA")
+at(38.5368, -82.6829, "Ironton", "Ironton, Ohio, USA")
+at(39.8745, -85.9547, "Oaklandon", "Oaklandon, Marion, Indiana, USA")
 at(39.7684, -86.1581, "Indianapolis", "Indianapolis, Indiana, USA")
 at(42.0543, -71.7395, "Douglas", "Douglas, Massachusetts, USA")
 same("Chicago, Cook Co., Illinois", "Chicago, Cook, Illinois, USA")

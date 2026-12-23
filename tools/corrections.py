@@ -1098,6 +1098,7 @@ def apply(d):
     lights_23dec2026(d)
     feud_23dec2026(d)
     indiana_23dec2026(d)
+    indianapolis_23dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3626,6 +3627,50 @@ def lights_23dec2026(d):
     note("I262557654412", "Fined two shillings for an unlighted bicycle and one for no reflector, December 1937 (Munster Express, 24 December 1937, page 7).")
     note("IKENRICHARD1908", "Fined two shillings for no light, November 1941 (Munster Express, 21 November 1941, page 4).")
     note("I262552053461", "In Dundalk he very probably played hurling for Naomh Moninne, who lost the Louth junior final of October 1966 (Dundalk Democrat, 29 October 1966, page 4). For the Ulster Bank he presented the under-10 schools' soccer cup in 1982, the ladies' squash prize in 1986, as assistant manager, and the under-12 hurling cup in 1987 (Dundalk Democrat, 12 June 1982, page 20; 26 April 1986, page 17; 10 October 1987, page 25).")
+
+
+def indianapolis_23dec2026(d):
+    """More of the Indianapolis family: John senior and his son Ralph, and John and Helena's children (23 Dec 2026, evening). Runs once."""
+    P, F = d["people"], d["families"]
+    if "IKENJOHN1829" in P: return
+    IND = "Indianapolis, Indiana, USA"
+    SEEN, IDX, C00 = "Indiana death certificate (Ancestry, image read 23 Dec 2026)", "Indiana death certificates (Ancestry index)", "United States census, 1900 (Ancestry)"
+    def ev(t, label, date, sort, place=None, n=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if n: x["note"] = n
+        return x
+    def b(date, sort, place=IND, n=None): return ev("BIRT", "Birth", date, sort, place, n)
+    def dd(date, sort, n=None): return ev("DEAT", "Death", date, sort, IND, n)
+    def person(pid, given, surname, sex, events, famc=(), fams=(), aka=()):
+        P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": list(famc), "fams": list(fams), "events": events, "media": [], "aka": list(aka), "cites": []}
+    J, A, B, C = "FKENJOHN1785", "FKENJOHN1829", "FKENJOHN1893", "FKENJAMESD"
+    person("IKENJOHN1829", "John", "Kennington", "M", [b("abt 1829", [1829, 0, 0], "Piltown, Kilkenny, Ireland", "Find a Grave (Crown Hill): 20 May 1829, 'Pilltown, County Cork'. His death certificate has 20 April 1825. The censuses give 1826 to 1832"),
+        dd("2 May 1915", [1915, 5, 2], SEEN + ": John Kennington, contractor, widower, aged 90; father John Kennington, born in Ireland; informant his son R. E. Kennington")], [J], [A])
+    ch = F[J]["chil"]; ch.insert(ch.index("IKENCATHERINE1828") + 1, "IKENJOHN1829")
+    person("IKENELIZAJ", "Eliza J", "", "F", [dd("20 Jan 1900", [1900, 1, 20], IDX + ": Elizabeth Jane Kennington, born about 1840. Probably her")], fams=[A], aka=["Elizabeth Jane Kennington"])
+    person("IKENRALPH1861", "Ralph Edward", "Kennington", "M", [b("25 Apr 1861", [1861, 4, 25]), dd("16 Jun 1944", [1944, 6, 16], IDX + ": son of John")], [A])
+    F[A] = {"id": A, "husb": "IKENJOHN1829", "wife": "IKENELIZAJ", "chil": ["IKENRALPH1861"], "events": []}
+    note("IKENJOHN1829", "Teamster in Indianapolis in 1860 and 1880, later a contractor. In 1880 he was at 288 South Alabama Street with Eliza and their sons Ralph, James, John and Oliver.")
+    note("IKENRALPH1861", "Night yardmaster on the railway in 1900. The Indianapolis Fire Department roster has a Ralph E. Kennington, '1890-1926 (see notes)', without the notes; whether he is meant is not known.")
+    person("IMCGUIREHELENA", "Helena A", "McGuire", "F", [b("19 Feb 1867", [1867, 2, 19], "Ironton, Ohio, USA", "Find a Grave index"), dd("3 Jul 1945", [1945, 7, 3], IDX)], fams=[B])
+    person("IKENCATHERINEE1893", "Catherine E", "Kennington", "F", [b("Jul 1893", [1893, 7, 0], n=C00)], [B])
+    person("IKENRALPHE1895", "Ralph Earl", "Kennington", "M", [b("5 Oct 1895", [1895, 10, 5], n="Date on his death certificate; the 1900 census has October 1894"), dd("4 Feb 1938", [1938, 2, 4], SEEN + ": laundry salesman; parents John Kennington and Helena McGuire")], [B])
+    person("IKENEFFIE1897", "Effie", "Kennington", "F", [b("22 Jul 1897", [1897, 7, 22]), dd("17 Dec 1917", [1917, 12, 17], IDX)], [B])
+    person("IKENROBERTF1899", "Robert Francis", "Kennington", "M", [b("2 May 1899", [1899, 5, 2]), ev("DEAT", "Death", "28 Jun 1921", [1921, 6, 28], "Oaklandon, Marion, Indiana, USA", SEEN + ": student at Butler College; at Sunnyside Sanatorium; parents John Kennington and Anna McGuire")], [B])
+    person("IKENMARYALICE1900", "Mary Alice", "Kennington", "F", [b("5 Nov 1900", [1900, 11, 5]), dd("13 Dec 1914", [1914, 12, 13], IDX)], [B])
+    person("IKENJOHNJ1903", "John Joseph", "Kennington", "M", [b("19 Jan 1903", [1903, 1, 19]), dd("1 Jul 1903", [1903, 7, 1], IDX)], [B])
+    person("IKENJAMESD1904", "James David", "Kennington", "M", [b("14 Feb 1904", [1904, 2, 14]), ev("OCCU", "Occupation", "1931 to 1968", [1931, 5, 11], IND, "Indianapolis Fire Department roster (Genealogy Center, Allen County Public Library): appointed 11 May 1931, retired 16 August 1968"), dd("13 Mar 1971", [1971, 3, 13], SEEN + ": city fireman; parents John Kennington and Helena A. McGuire")], [B], [C])
+    person("IKENARTHUR1906", "Arthur Richard", "Kennington", "M", [b("2 Jan 1906", [1906, 1, 2]), dd("13 Aug 1968", [1968, 8, 13], IDX + ": son of John")], [B])
+    person("IKENWILLIAMC1924", "William Christian", "Kennington", "M", [b("10 Oct 1924", [1924, 10, 10]), ev("OCCU", "Occupation", "1947 to 1972", [1947, 1, 1], IND, "Indianapolis Fire Department roster: appointed 1 January 1947, retired 20 March 1972"), dd("28 Dec 1992", [1992, 12, 28], IDX + ": son of James David")], [C])
+    F[B] = {"id": B, "husb": "IKENSON1868", "wife": "IMCGUIREHELENA", "chil": ["IKENCATHERINEE1893", "IKENRALPHE1895", "IKENEFFIE1897", "IKENROBERTF1899", "IKENMARYALICE1900", "IKENJOHNJ1903", "IKENJAMESD1904", "IKENARTHUR1906"],
+            "events": [ev("MARR", "Marriage", "1893", [1893, 0, 0], None, C00 + ": married seven years")]}
+    F[C] = {"id": C, "husb": "IKENJAMESD1904", "wife": None, "chil": ["IKENWILLIAMC1924"], "events": []}
+    P["IKENSON1868"]["fams"].append(B)
+    P["IKENSON1868"]["events"].append(ev("RESI", "Residence", "Jun 1900", [1900, 6, 0], IND, C00 + ": 1504 Deloss Street; blacksmith's helper in a railway works; arrived 1890, naturalised"))
+    for k, n in (("IKENSON1868", SEEN + ": machinist, Pennsylvania Railroad shops, widowed; parents Richard Kennington and Elizabeth Gamble; informant Arthur Kennington"), ("IKENROBERT1871", SEEN + ": blacksmith, Big Four railway; parents Richard Kennington and Elizabeth Gamble; informant his wife Mary"), ("IKENSUSAN1880", SEEN + ": Susan Roney, widow; parents Richard Kennington and Elizabeth Gamble")):
+        next(e for e in P[k]["events"] if e["type"] == "DEAT")["note"] = n
+    LOG.append("The Indianapolis Kenningtons (23 Dec 2026): John senior (d. 1915) added as a son of John the blacksmith, with his son Ralph Edward; Richard and Eliza's son John married Helena McGuire, and eight of their children are added, among them James David, an Indianapolis fireman from 1931 to 1968, and his son William, a fireman from 1947 to 1972.")
 
 
 def indiana_23dec2026(d):

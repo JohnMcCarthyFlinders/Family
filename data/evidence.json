@@ -6345,5 +6345,89 @@
   "h": 952,
   "url": "https://www.ancestry.com/imageviewer/collections/60716/images/44494_350068-01151?pId=4706349",
   "via": "Ancestry, Indiana Death Certificates (image read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-john-1915-death",
+  "file": "media/evidence/kennington-john-1915-death.jpg",
+  "thumb": "media/evidence/thumb/kennington-john-1915-death.jpg",
+  "title": "John Kennington: death certificate, Indianapolis, 2 May 1915",
+  "cat": "record",
+  "date": "2 May 1915",
+  "place": "Indianapolis, Indiana, USA",
+  "desc": "Contractor, widower, aged 90; born on 20 April 1825. Father John Kennington, born in Ireland. His son R. E. Kennington gave his birthplace as Scotland. Buried at Crown Hill.",
+  "year": 1915,
+  "people": [
+   "IKENJOHN1829",
+   "IKENRALPH1861",
+   "I262557289516"
+  ],
+  "prim": [],
+  "w": 1007,
+  "h": 1055,
+  "url": "https://www.ancestry.com/imageviewer/collections/60716/images/44494_349944-00994?pId=3461801",
+  "via": "Ancestry, Indiana Death Certificates (image read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-john-1950-death",
+  "file": "media/evidence/kennington-john-1950-death.jpg",
+  "thumb": "media/evidence/thumb/kennington-john-1950-death.jpg",
+  "title": "John Kennington: death certificate, Indianapolis, 25 December 1950 (upper part)",
+  "cat": "record",
+  "date": "25 Dec 1950",
+  "place": "Indianapolis, Indiana, USA",
+  "desc": "Machinist in the Pennsylvania Railroad shops, born in Ireland. Parents Richard Kennington and Elizabeth Gamble.",
+  "year": 1950,
+  "people": [
+   "IKENSON1868",
+   "IKENRICHARD1843",
+   "IGAMBLEELIZA1845"
+  ],
+  "prim": [],
+  "w": 1100,
+  "h": 452,
+  "url": "https://www.ancestry.com/imageviewer/collections/60716/images/45232_354477-00780",
+  "via": "Ancestry, Indiana Death Certificates (image read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-robert-henry-1957-death",
+  "file": "media/evidence/kennington-robert-henry-1957-death.jpg",
+  "thumb": "media/evidence/thumb/kennington-robert-henry-1957-death.jpg",
+  "title": "Robert Henry Kennington: death certificate, Indianapolis, 18 April 1957 (upper part)",
+  "cat": "record",
+  "date": "18 Apr 1957",
+  "place": "Indianapolis, Indiana, USA",
+  "desc": "Blacksmith on the 'Big Four' railway, born in Ireland. Parents Richard Kennington and Elizabeth Gamble.",
+  "year": 1957,
+  "people": [
+   "IKENROBERT1871",
+   "IKENRICHARD1843",
+   "IGAMBLEELIZA1845"
+  ],
+  "prim": [],
+  "w": 988,
+  "h": 528,
+  "url": "https://www.ancestry.com/imageviewer/collections/60716/images/44494_351193-00217",
+  "via": "Ancestry, Indiana Death Certificates (image read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-james-1971-death",
+  "file": "media/evidence/kennington-james-1971-death.jpg",
+  "thumb": "media/evidence/thumb/kennington-james-1971-death.jpg",
+  "title": "James David Kennington: death certificate, Indianapolis, 13 March 1971 (upper part)",
+  "cat": "record",
+  "date": "13 Mar 1971",
+  "place": "Indianapolis, Indiana, USA",
+  "desc": "City fireman, Indianapolis Fire Department; served in the United States Army in the Second World War. Parents John Kennington and Helena A. McGuire.",
+  "year": 1971,
+  "people": [
+   "IKENJAMESD1904",
+   "IKENSON1868",
+   "IMCGUIREHELENA"
+  ],
+  "prim": [],
+  "w": 1085,
+  "h": 508,
+  "url": "https://www.ancestry.com/imageviewer/collections/60716/images/44494_351009-01891",
+  "via": "Ancestry, Indiana Death Certificates (image read 23 Dec 2026)"
  }
 ]

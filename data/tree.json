@@ -22768,7 +22768,9 @@
    "famc": [
     "FKENRICHARD1867"
    ],
-   "fams": [],
+   "fams": [
+    "FKENJOHN1893"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -22792,7 +22794,19 @@
       25
      ],
      "place": "Indianapolis, Indiana, USA",
-     "note": "Indiana death certificates (Ancestry index): John Kennington, born 1 July 1869, son of Richard and Elizabeth"
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026): machinist, Pennsylvania Railroad shops, widowed; parents Richard Kennington and Elizabeth Gamble; informant Arthur Kennington"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "Jun 1900",
+     "sort": [
+      1900,
+      6,
+      0
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "United States census, 1900 (Ancestry): 1504 Deloss Street; blacksmith's helper in a railway works; arrived 1890, naturalised"
     }
    ],
    "media": [],
@@ -22845,7 +22859,7 @@
       18
      ],
      "place": "Indianapolis, Indiana, USA",
-     "note": "Indiana death certificates (Ancestry index): Robert Henry Kennington, son of Richard and Elizabeth"
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026): blacksmith, Big Four railway; parents Richard Kennington and Elizabeth Gamble; informant his wife Mary"
     }
    ],
    "media": [],
@@ -22911,7 +22925,7 @@
       6
      ],
      "place": "Indianapolis, Indiana, USA",
-     "note": "Indiana death certificates (Ancestry index): Susan Roney, daughter of Richard and Elizabeth"
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026): Susan Roney, widow; parents Richard Kennington and Elizabeth Gamble"
     }
    ],
    "media": [],
@@ -24834,6 +24848,511 @@
    "aka": [
     "Jane McGrath"
    ],
+   "cites": []
+  },
+  "IKENJOHN1829": {
+   "id": "IKENJOHN1829",
+   "given": "John",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENJOHN1785"
+   ],
+   "fams": [
+    "FKENJOHN1829"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1829",
+     "sort": [
+      1829,
+      0,
+      0
+     ],
+     "place": "Piltown, Kilkenny, Ireland",
+     "note": "Find a Grave (Crown Hill): 20 May 1829, 'Pilltown, County Cork'. His death certificate has 20 April 1825. The censuses give 1826 to 1832"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "2 May 1915",
+     "sort": [
+      1915,
+      5,
+      2
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026): John Kennington, contractor, widower, aged 90; father John Kennington, born in Ireland; informant his son R. E. Kennington"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENELIZAJ": {
+   "id": "IKENELIZAJ",
+   "given": "Eliza J",
+   "surname": "",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FKENJOHN1829"
+   ],
+   "events": [
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "20 Jan 1900",
+     "sort": [
+      1900,
+      1,
+      20
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index): Elizabeth Jane Kennington, born about 1840. Probably her"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Elizabeth Jane Kennington"
+   ],
+   "cites": []
+  },
+  "IKENRALPH1861": {
+   "id": "IKENRALPH1861",
+   "given": "Ralph Edward",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENJOHN1829"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "25 Apr 1861",
+     "sort": [
+      1861,
+      4,
+      25
+     ],
+     "place": "Indianapolis, Indiana, USA"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "16 Jun 1944",
+     "sort": [
+      1944,
+      6,
+      16
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index): son of John"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IMCGUIREHELENA": {
+   "id": "IMCGUIREHELENA",
+   "given": "Helena A",
+   "surname": "McGuire",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FKENJOHN1893"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "19 Feb 1867",
+     "sort": [
+      1867,
+      2,
+      19
+     ],
+     "place": "Ironton, Ohio, USA",
+     "note": "Find a Grave index"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "3 Jul 1945",
+     "sort": [
+      1945,
+      7,
+      3
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index)"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENCATHERINEE1893": {
+   "id": "IKENCATHERINEE1893",
+   "given": "Catherine E",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENJOHN1893"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "Jul 1893",
+     "sort": [
+      1893,
+      7,
+      0
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "United States census, 1900 (Ancestry)"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENRALPHE1895": {
+   "id": "IKENRALPHE1895",
+   "given": "Ralph Earl",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENJOHN1893"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "5 Oct 1895",
+     "sort": [
+      1895,
+      10,
+      5
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Date on his death certificate; the 1900 census has October 1894"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "4 Feb 1938",
+     "sort": [
+      1938,
+      2,
+      4
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026): laundry salesman; parents John Kennington and Helena McGuire"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENEFFIE1897": {
+   "id": "IKENEFFIE1897",
+   "given": "Effie",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENJOHN1893"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "22 Jul 1897",
+     "sort": [
+      1897,
+      7,
+      22
+     ],
+     "place": "Indianapolis, Indiana, USA"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "17 Dec 1917",
+     "sort": [
+      1917,
+      12,
+      17
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index)"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENROBERTF1899": {
+   "id": "IKENROBERTF1899",
+   "given": "Robert Francis",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENJOHN1893"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "2 May 1899",
+     "sort": [
+      1899,
+      5,
+      2
+     ],
+     "place": "Indianapolis, Indiana, USA"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "28 Jun 1921",
+     "sort": [
+      1921,
+      6,
+      28
+     ],
+     "place": "Oaklandon, Marion, Indiana, USA",
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026): student at Butler College; at Sunnyside Sanatorium; parents John Kennington and Anna McGuire"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENMARYALICE1900": {
+   "id": "IKENMARYALICE1900",
+   "given": "Mary Alice",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENJOHN1893"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "5 Nov 1900",
+     "sort": [
+      1900,
+      11,
+      5
+     ],
+     "place": "Indianapolis, Indiana, USA"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "13 Dec 1914",
+     "sort": [
+      1914,
+      12,
+      13
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index)"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENJOHNJ1903": {
+   "id": "IKENJOHNJ1903",
+   "given": "John Joseph",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENJOHN1893"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "19 Jan 1903",
+     "sort": [
+      1903,
+      1,
+      19
+     ],
+     "place": "Indianapolis, Indiana, USA"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1 Jul 1903",
+     "sort": [
+      1903,
+      7,
+      1
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index)"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENJAMESD1904": {
+   "id": "IKENJAMESD1904",
+   "given": "James David",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENJOHN1893"
+   ],
+   "fams": [
+    "FKENJAMESD"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "14 Feb 1904",
+     "sort": [
+      1904,
+      2,
+      14
+     ],
+     "place": "Indianapolis, Indiana, USA"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1931 to 1968",
+     "sort": [
+      1931,
+      5,
+      11
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indianapolis Fire Department roster (Genealogy Center, Allen County Public Library): appointed 11 May 1931, retired 16 August 1968"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "13 Mar 1971",
+     "sort": [
+      1971,
+      3,
+      13
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026): city fireman; parents John Kennington and Helena A. McGuire"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENARTHUR1906": {
+   "id": "IKENARTHUR1906",
+   "given": "Arthur Richard",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENJOHN1893"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "2 Jan 1906",
+     "sort": [
+      1906,
+      1,
+      2
+     ],
+     "place": "Indianapolis, Indiana, USA"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "13 Aug 1968",
+     "sort": [
+      1968,
+      8,
+      13
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index): son of John"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENWILLIAMC1924": {
+   "id": "IKENWILLIAMC1924",
+   "given": "William Christian",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENJAMESD"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "10 Oct 1924",
+     "sort": [
+      1924,
+      10,
+      10
+     ],
+     "place": "Indianapolis, Indiana, USA"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1947 to 1972",
+     "sort": [
+      1947,
+      1,
+      1
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indianapolis Fire Department roster: appointed 1 January 1947, retired 20 March 1972"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "28 Dec 1992",
+     "sort": [
+      1992,
+      12,
+      28
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index): son of James David"
+    }
+   ],
+   "media": [],
+   "aka": [],
    "cites": []
   }
  },
@@ -27287,6 +27806,7 @@
    "wife": "IMATHEWSANN",
    "chil": [
     "IKENCATHERINE1828",
+    "IKENJOHN1829",
     "IKENROBERT1832",
     "IKENMARYDOH",
     "IKENRICHARD1843",
@@ -27634,6 +28154,52 @@
    "wife": null,
    "chil": [
     "I262823560074"
+   ],
+   "events": []
+  },
+  "FKENJOHN1829": {
+   "id": "FKENJOHN1829",
+   "husb": "IKENJOHN1829",
+   "wife": "IKENELIZAJ",
+   "chil": [
+    "IKENRALPH1861"
+   ],
+   "events": []
+  },
+  "FKENJOHN1893": {
+   "id": "FKENJOHN1893",
+   "husb": "IKENSON1868",
+   "wife": "IMCGUIREHELENA",
+   "chil": [
+    "IKENCATHERINEE1893",
+    "IKENRALPHE1895",
+    "IKENEFFIE1897",
+    "IKENROBERTF1899",
+    "IKENMARYALICE1900",
+    "IKENJOHNJ1903",
+    "IKENJAMESD1904",
+    "IKENARTHUR1906"
+   ],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "1893",
+     "sort": [
+      1893,
+      0,
+      0
+     ],
+     "note": "United States census, 1900 (Ancestry): married seven years"
+    }
+   ]
+  },
+  "FKENJAMESD": {
+   "id": "FKENJAMESD",
+   "husb": "IKENJAMESD1904",
+   "wife": null,
+   "chil": [
+    "IKENWILLIAMC1924"
    ],
    "events": []
   }
@@ -28827,6 +29393,12 @@
   ],
   "IKENSON1868": [
    "The register entry of July 1868 leaves his first name blank, and the index calls him Richard. He was John: John Kennington, born in Ireland in June 1868 by the 1900 census, was in Indianapolis from 1890, and his death entry there names his parents as Richard and Elizabeth. His death entry gives his birth as 1 July 1869."
+  ],
+  "IKENJOHN1829": [
+   "Teamster in Indianapolis in 1860 and 1880, later a contractor. In 1880 he was at 288 South Alabama Street with Eliza and their sons Ralph, James, John and Oliver."
+  ],
+  "IKENRALPH1861": [
+   "Night yardmaster on the railway in 1900. The Indianapolis Fire Department roster has a Ralph E. Kennington, '1890-1926 (see notes)', without the notes; whether he is meant is not known."
   ]
  },
  "corrections": [
@@ -28965,7 +29537,8 @@
   "Eliza Anne Fitzgerald's husband (I262553312193) corrected from James Hurley to William Hurley, James's son, from the 1867 marriage index (23 Dec 2026).",
   "John Daniel(s) of Raheenarran (about 1896-1972) added as a son of George Daniel, from the 1911 census and his death notice.",
   "Margaret Kennington's full name entered as Margaret Ellen, from her son John McCarthy (23 Dec 2026).",
-  "John the blacksmith's wife is Ann Mathews, and three of their children, Catherine, Robert and Jane, are added from Indianapolis death certificates (23 Dec 2026). Eliza Gamble left Richard for Indianapolis in 1899 and died there on 16 March 1922. Their eldest son, unnamed in the register, was John."
+  "John the blacksmith's wife is Ann Mathews, and three of their children, Catherine, Robert and Jane, are added from Indianapolis death certificates (23 Dec 2026). Eliza Gamble left Richard for Indianapolis in 1899 and died there on 16 March 1922. Their eldest son, unnamed in the register, was John.",
+  "The Indianapolis Kenningtons (23 Dec 2026): John senior (d. 1915) added as a son of John the blacksmith, with his son Ralph Edward; Richard and Eliza's son John married Helena McGuire, and eight of their children are added, among them James David, an Indianapolis fireman from 1931 to 1968, and his son William, a fireman from 1947 to 1972."
  ],
  "merged": {
   "I262552335896": "I262552335905",
