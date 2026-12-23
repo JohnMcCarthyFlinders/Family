@@ -1101,6 +1101,7 @@ def apply(d):
     indianapolis_23dec2026(d)
     moses_indiana_23dec2026(d)
     nationalists_23dec2026(d)
+    barrys_24dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3631,11 +3632,36 @@ def lights_23dec2026(d):
     note("I262552053461", "In Dundalk he very probably played hurling for Naomh Moninne, who lost the Louth junior final of October 1966 (Dundalk Democrat, 29 October 1966, page 4). For the Ulster Bank he presented the under-10 schools' soccer cup in 1982, the ladies' squash prize in 1986, as assistant manager, and the under-12 hurling cup in 1987 (Dundalk Democrat, 12 June 1982, page 20; 26 April 1986, page 17; 10 October 1987, page 25).")
 
 
+def barrys_24dec2026(d):
+    """The Barrys of Ballylegan, from the censuses and Thomas Barry's statement (24 Dec 2026). Runs once."""
+    P, F = d["people"], d["families"]
+    if "IBARRYWILLIAM1889" in P: return
+    B = "Ballylegan, Kilworth, Cork, Ireland"
+    C1, C2 = [1901, 3, 31], [1911, 4, 2]
+    T01, T11 = "Census 1901 (Ballylegan house 2, Glanworth West)", "Census 1911 (Ballylegan house 9, Glanworth West)"
+    def ev(t, label, date, sort, n): return {"type": t, "label": label, "date": date, "sort": sort, "place": B, "note": n}
+    kids = [("IBARRYEUGENE1871", "Eugene", "M", 1871, 30, 40, []), ("IBARRYEDMOND1876", "Edmond", "M", 1876, 25, 35, []), ("IBARRYBRIDGET1879", "Bridget", "F", 1879, 22, None, []),
+            ("IBARRYKATHLEEN1885", "Kathleen", "F", 1885, 16, 24, []), ("IBARRYRICHARD1886", "Richard", "M", 1886, 15, None, ["Richard B Barry"]), ("IBARRYWILLIAM1889", "William", "M", 1889, 12, 21, []),
+            ("IBARRYGEORGE1891", "George", "M", 1891, 10, None, []), ("IBARRYHANNAH1893", "Hannah", "F", 1893, 7, 18, ["Annie Barry"])]
+    for pid, given, sex, y, a1, a2, aka in kids:
+        E = [ev("BIRT", "Birth", "abt %d" % y, [y, 0, 0], "From the age in the census"), ev("RESI", "Residence", "31 Mar 1901", C1, "%s: aged %d, with parents Timothy and Hannah" % (T01, a1))]
+        if a2: E.append(ev("RESI", "Residence", "2 Apr 1911", C2, "%s: aged %d, with parents Timothy and Hannah" % (T11, a2)))
+        P[pid] = {"id": pid, "given": given, "surname": "Barry", "sex": sex, "famc": ["FBARRYBYRNE"], "fams": [], "events": E, "media": [], "aka": aka, "cites": []}
+        F["FBARRYBYRNE"]["chil"].append(pid)
+    for pid, a1, a2 in (("IBARRYTIMOTHY", 63, 76), ("I262553311262", 50, 70)):
+        P[pid]["events"] += [ev("RESI", "Residence", "31 Mar 1901", C1, "%s: aged %d" % (T01, a1)), ev("RESI", "Residence", "2 Apr 1911", C2, "%s: aged %d; married 45 years, fifteen children, all living" % (T11, a2))]
+    WS = "Thomas Barry's statement, 29 September 1950 (National Library of Ireland, MS 31,321)"
+    note("IBARRYHANNAH1893", "Taken to be the 'Annie', 7, of 1901 and the 'Hannah', 18, of 1911.")
+    note("IBARRYWILLIAM1889", "Munster brigade officers met at 'William Barry's, Ballylagan, Glanworth' in January 1921, with Liam Lynch presiding, and the house heads the list of Glanworth billets (" + WS + ", pages 22 and 23). William Barry (String, Glanworth), lieutenant of the company, was another man.")
+    note("I262552326992", "How the Barrys were his cousins: Hannah Barry of Ballylegan was born Byrne, sister of his mother's mother, Kate Byrne. Her children, among them Dr David and William, were his mother's first cousins.")
+    note("I262552326992", "Thomas Barry, who commanded the Castletownroche battalion, says that Jack led the section at the Mitchelstown end in the ambush at Glenacurrane in December 1920. Afterwards he told Barry that the fire in one lorry had gone out, and the party that went back found two dozen bombs in it (" + WS + ", pages 7 and 8). The two columns then sheltered for a day or two at Kilclooney.")
+    note("IBARRYDAVID", "Which David Barry was he? Not settled. The 1911 census has at least five in Glanworth West. Thomas Barry (" + WS + ") names his own brother David, interned at Ballykinlar from November 1920; a David Barry, manager of the co-op, who passed on despatches; and a David Barry of Glanworth who was with the flying column and was dead by 1950. These may be two men or three.")
+
 def nationalists_23dec2026(d):
     """Jack MacCarthy's own account and the aeroplane, and the Kilclooney claim (23 Dec 2026). Runs once."""
     note("I262552326992", "In his witness statement of 1953 (Bureau of Military History, WS 883) he says he was born at Sycamore Lodge, Kilfinane, on 8 November 1896, went to Clongowes in 1909 and to St Colman's, Fermoy, in 1911, was elected captain of the Kilfinane company about 1915, and joined the I.R.B. in 1918. In August 1920 he walked out of his shop past a sentry while soldiers were searching it. He was then on the run with cousins, the Barrys of Ballylegan, Glanworth. Text read by machine from the PDF, 23 Dec 2026.")
     note("I262552326992", "He was in charge of the men who fired on an RAF Bristol Fighter that came down at Bosnetstown, Kilfinane, on 8 or 9 February 1921 (University of Limerick P46; Irish Press, 14 November 1950; Landscapes of Revolution). The account he quotes in WS 883 calls him Sean McCarthy. Sources disagree on whether the shots brought it down. Its propeller is in the National Museum, HE:EW.1557.")
-    note("I262552326992", "Cousins he names, not on the tree: Justin MacCarthy, who took over his battalion in August 1920; D. P. MacCarthy, battalion intelligence officer; Dr David Barry and Thomas Barry of Ballylegan. His sister Kathleen married a David Barry, who may be of the same family.")
+    note("I262552326992", "Cousins he names, not on the tree: Justin MacCarthy, who took over his battalion in August 1920; D. P. MacCarthy, battalion intelligence officer; Dr David Barry and Thomas Barry of Ballylegan. His sister Kathleen married a David Barry, who may be of the same family. The Barrys are now explained: see the note of 24 Dec 2026.")
     note("IONEILLPHILIP", "Reported in 1867, which bears out the Southern Star's story of 1911: arrested at Killeagh on Friday 29 March (Cork Examiner, 1 April 1867, page 2) and brought before Mr Ryan, R.M., at Midleton on 10 April, where the informer Daniel Doyle, a blacksmith, twice failed to pick him out and he was discharged (Cork Constitution, 11 April 1867, page 3). Philip O'Neill of Ballydaniel, a Crown witness at the trials that May, was a different man.")
     note("IONEILLJOHN_BOSTON", "Only Crowley, McClure and Edward Kelly were at Kilclooney Wood on 31 March 1867 (Cork Examiner, 1 April 1867, and later histories). The claim that John and a brother were 'survivors' of it rests on their nephew's letter of 1933. The brother cannot have been Philip, who had been arrested on 29 March and was in Midleton bridewell. Thomas, who also went to Boston, is possible, but nothing says so.")
 

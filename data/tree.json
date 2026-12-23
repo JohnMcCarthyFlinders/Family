@@ -5796,6 +5796,30 @@
      "note": "Married Timothy Barry (Ancestry, Ireland Select Marriages: Hannah Byrne, father Eugene Byrne, 22 Oct 1865, Kilworth). Baptisms of children Edmund and Eugene Barry name Timothy Barry and Hannah/Johanna Byrne; a son Richard B. Barry died in Missouri (death certificate names his parents). In 1911 she was Hannah Barry, about 70, at Ballylegan, Glanworth West, Co. Cork.",
      "src": "hints_sib3",
      "place": "Kilworth, Cork, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1901 (Ballylegan house 2, Glanworth West): aged 50"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1911 (Ballylegan house 9, Glanworth West): aged 70; married 45 years, fifteen children, all living"
     }
    ],
    "media": [],
@@ -16917,6 +16941,30 @@
       23
      ],
      "place": "Ballylegan, Kilworth, Cork, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1901 (Ballylegan house 2, Glanworth West): aged 63"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1911 (Ballylegan house 9, Glanworth West): aged 76; married 45 years, fifteen children, all living"
     }
    ],
    "media": [],
@@ -25850,6 +25898,382 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "IBARRYEUGENE1871": {
+   "id": "IBARRYEUGENE1871",
+   "given": "Eugene",
+   "surname": "Barry",
+   "sex": "M",
+   "famc": [
+    "FBARRYBYRNE"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1871",
+     "sort": [
+      1871,
+      0,
+      0
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "From the age in the census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1901 (Ballylegan house 2, Glanworth West): aged 30, with parents Timothy and Hannah"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1911 (Ballylegan house 9, Glanworth West): aged 40, with parents Timothy and Hannah"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IBARRYEDMOND1876": {
+   "id": "IBARRYEDMOND1876",
+   "given": "Edmond",
+   "surname": "Barry",
+   "sex": "M",
+   "famc": [
+    "FBARRYBYRNE"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1876",
+     "sort": [
+      1876,
+      0,
+      0
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "From the age in the census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1901 (Ballylegan house 2, Glanworth West): aged 25, with parents Timothy and Hannah"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1911 (Ballylegan house 9, Glanworth West): aged 35, with parents Timothy and Hannah"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IBARRYBRIDGET1879": {
+   "id": "IBARRYBRIDGET1879",
+   "given": "Bridget",
+   "surname": "Barry",
+   "sex": "F",
+   "famc": [
+    "FBARRYBYRNE"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1879",
+     "sort": [
+      1879,
+      0,
+      0
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "From the age in the census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1901 (Ballylegan house 2, Glanworth West): aged 22, with parents Timothy and Hannah"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IBARRYKATHLEEN1885": {
+   "id": "IBARRYKATHLEEN1885",
+   "given": "Kathleen",
+   "surname": "Barry",
+   "sex": "F",
+   "famc": [
+    "FBARRYBYRNE"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1885",
+     "sort": [
+      1885,
+      0,
+      0
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "From the age in the census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1901 (Ballylegan house 2, Glanworth West): aged 16, with parents Timothy and Hannah"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1911 (Ballylegan house 9, Glanworth West): aged 24, with parents Timothy and Hannah"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IBARRYRICHARD1886": {
+   "id": "IBARRYRICHARD1886",
+   "given": "Richard",
+   "surname": "Barry",
+   "sex": "M",
+   "famc": [
+    "FBARRYBYRNE"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1886",
+     "sort": [
+      1886,
+      0,
+      0
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "From the age in the census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1901 (Ballylegan house 2, Glanworth West): aged 15, with parents Timothy and Hannah"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Richard B Barry"
+   ],
+   "cites": []
+  },
+  "IBARRYWILLIAM1889": {
+   "id": "IBARRYWILLIAM1889",
+   "given": "William",
+   "surname": "Barry",
+   "sex": "M",
+   "famc": [
+    "FBARRYBYRNE"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1889",
+     "sort": [
+      1889,
+      0,
+      0
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "From the age in the census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1901 (Ballylegan house 2, Glanworth West): aged 12, with parents Timothy and Hannah"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1911 (Ballylegan house 9, Glanworth West): aged 21, with parents Timothy and Hannah"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IBARRYGEORGE1891": {
+   "id": "IBARRYGEORGE1891",
+   "given": "George",
+   "surname": "Barry",
+   "sex": "M",
+   "famc": [
+    "FBARRYBYRNE"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1891",
+     "sort": [
+      1891,
+      0,
+      0
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "From the age in the census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1901 (Ballylegan house 2, Glanworth West): aged 10, with parents Timothy and Hannah"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IBARRYHANNAH1893": {
+   "id": "IBARRYHANNAH1893",
+   "given": "Hannah",
+   "surname": "Barry",
+   "sex": "F",
+   "famc": [
+    "FBARRYBYRNE"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1893",
+     "sort": [
+      1893,
+      0,
+      0
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "From the age in the census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1901 (Ballylegan house 2, Glanworth West): aged 7, with parents Timothy and Hannah"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Census 1911 (Ballylegan house 9, Glanworth West): aged 18, with parents Timothy and Hannah"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Annie Barry"
+   ],
+   "cites": []
   }
  },
  "families": {
@@ -27478,7 +27902,15 @@
    "husb": "IBARRYTIMOTHY",
    "wife": "I262553311262",
    "chil": [
-    "IBARRYDAVID1866"
+    "IBARRYDAVID1866",
+    "IBARRYEUGENE1871",
+    "IBARRYEDMOND1876",
+    "IBARRYBRIDGET1879",
+    "IBARRYKATHLEEN1885",
+    "IBARRYRICHARD1886",
+    "IBARRYWILLIAM1889",
+    "IBARRYGEORGE1891",
+    "IBARRYHANNAH1893"
    ],
    "events": []
   },
@@ -29990,7 +30422,18 @@
   "I262552326992": [
    "In his witness statement of 1953 (Bureau of Military History, WS 883) he says he was born at Sycamore Lodge, Kilfinane, on 8 November 1896, went to Clongowes in 1909 and to St Colman's, Fermoy, in 1911, was elected captain of the Kilfinane company about 1915, and joined the I.R.B. in 1918. In August 1920 he walked out of his shop past a sentry while soldiers were searching it. He was then on the run with cousins, the Barrys of Ballylegan, Glanworth. Text read by machine from the PDF, 23 Dec 2026.",
    "He was in charge of the men who fired on an RAF Bristol Fighter that came down at Bosnetstown, Kilfinane, on 8 or 9 February 1921 (University of Limerick P46; Irish Press, 14 November 1950; Landscapes of Revolution). The account he quotes in WS 883 calls him Sean McCarthy. Sources disagree on whether the shots brought it down. Its propeller is in the National Museum, HE:EW.1557.",
-   "Cousins he names, not on the tree: Justin MacCarthy, who took over his battalion in August 1920; D. P. MacCarthy, battalion intelligence officer; Dr David Barry and Thomas Barry of Ballylegan. His sister Kathleen married a David Barry, who may be of the same family."
+   "Cousins he names, not on the tree: Justin MacCarthy, who took over his battalion in August 1920; D. P. MacCarthy, battalion intelligence officer; Dr David Barry and Thomas Barry of Ballylegan. His sister Kathleen married a David Barry, who may be of the same family. The Barrys are now explained: see the note of 24 Dec 2026.",
+   "How the Barrys were his cousins: Hannah Barry of Ballylegan was born Byrne, sister of his mother's mother, Kate Byrne. Her children, among them Dr David and William, were his mother's first cousins.",
+   "Thomas Barry, who commanded the Castletownroche battalion, says that Jack led the section at the Mitchelstown end in the ambush at Glenacurrane in December 1920. Afterwards he told Barry that the fire in one lorry had gone out, and the party that went back found two dozen bombs in it (Thomas Barry's statement, 29 September 1950 (National Library of Ireland, MS 31,321), pages 7 and 8). The two columns then sheltered for a day or two at Kilclooney."
+  ],
+  "IBARRYHANNAH1893": [
+   "Taken to be the 'Annie', 7, of 1901 and the 'Hannah', 18, of 1911."
+  ],
+  "IBARRYWILLIAM1889": [
+   "Munster brigade officers met at 'William Barry's, Ballylagan, Glanworth' in January 1921, with Liam Lynch presiding, and the house heads the list of Glanworth billets (Thomas Barry's statement, 29 September 1950 (National Library of Ireland, MS 31,321), pages 22 and 23). William Barry (String, Glanworth), lieutenant of the company, was another man."
+  ],
+  "IBARRYDAVID": [
+   "Which David Barry was he? Not settled. The 1911 census has at least five in Glanworth West. Thomas Barry (Thomas Barry's statement, 29 September 1950 (National Library of Ireland, MS 31,321)) names his own brother David, interned at Ballykinlar from November 1920; a David Barry, manager of the co-op, who passed on despatches; and a David Barry of Glanworth who was with the flying column and was dead by 1950. These may be two men or three."
   ]
  },
  "corrections": [

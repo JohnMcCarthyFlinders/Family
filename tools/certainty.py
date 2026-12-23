@@ -201,6 +201,7 @@ _both("tentative", "Placed here by family knowledge and other trees. His burial 
 _r("probable", "Ellen was John Lyndon's wife when he died in 1878, and Ellen Lyndon of Gurtrush was present when Margaret's daughter was born in 1871. The entry does not say how they were related.", "I262557103916>ILYNDONELLEN")
 _r("probable", "Her marriage in Fiddown Church (19 February 1868) names her father as John Lynden; known from a transcription only.", "ILYNDONMARY1845>I262557480178")
 _r("probable", "Ellen was John Lyndon's wife when he died in 1878. No record names her as the mother.", "ILYNDONMARY1845>ILYNDONELLEN", "ILYNDONSARAH>ILYNDONELLEN")
+_both("proven", "1901 or 1911 census, or both, Ballylegan: son or daughter in Timothy and Hannah Barry's house. The 1911 return gives fifteen children of the marriage.", "IBARRYEUGENE1871", "IBARRYEDMOND1876", "IBARRYBRIDGET1879", "IBARRYKATHLEEN1885", "IBARRYRICHARD1886", "IBARRYWILLIAM1889", "IBARRYGEORGE1891", "IBARRYHANNAH1893")
 _both("probable", "1901 census, Gortrush: brother of Sarah Williams, whose marriage entry names John Lyndon of Gortrush as her father.", "ILYNDONJOHN1857")
 _both("probable", "Witness at Sarah Lyndon's wedding in 1877 and sister in John Lyndon's house at Gortrush in 1911. Sarah's marriage entry names their father as John.", "ILYNDONANN")
 _r("probable", "Her father Richard made marriage articles with Sarah Taylor in May 1811, nine years before Catherine was born. No record names her mother.", "ILYNDONCATHERINE1820>ITAYLORSARAH1811")
