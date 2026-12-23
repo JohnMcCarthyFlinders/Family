@@ -21217,7 +21217,7 @@
   },
   "IKENELLEN1919": {
    "id": "IKENELLEN1919",
-   "given": "Ellen",
+   "given": "Eleanor Violet",
    "surname": "Kennington",
    "sex": "F",
    "famc": [
@@ -21226,7 +21226,8 @@
    "fams": [],
    "media": [],
    "aka": [
-    "Violet"
+    "Violet",
+    "Ellen"
    ],
    "cites": [],
    "events": [
@@ -21269,13 +21270,13 @@
     {
      "type": "BURI",
      "label": "Burial",
-     "date": "Mar 1939",
+     "date": "30 Mar 1939",
      "sort": [
       1939,
       3,
-      0
+      30
      ],
-     "note": "Buried on a Thursday at Graigueavine Cemetery (Munster Express, 31 March 1939)",
+     "note": "Burial list in Jim Kennington's notes; the Munster Express, 31 March 1939, says Graigueavine Cemetery, on a Thursday",
      "place": "Graigavine, Clonmore, Kilkenny, Ireland"
     }
    ]
@@ -28227,8 +28228,7 @@
    "Her death was first entered as about January 2004, from an obituary printed ten weeks late. The death notice gives 27 November 2003."
   ],
   "IKENELLEN1919": [
-   "Added 20 Dec 2026 from the 1926 census of Ballyglassoon, Fiddown, where she is a daughter in James and Margaret Kennington's house. Her birth register entry has not been looked for, and 'Jamie' may be a nickname or a mistranscription.",
-   "PROBABLY the same person as Violet Kennington, who died in March 1939 aged 19. The mourners were James (father), Moses and Percy (brothers), Margaret and Jenny (sisters). Five children were at home in 1926: Moses, Percy, 'Jamie', Margaret and Ellen (7). Ellen is the right age and is the only one missing from the mourners, so Violet was probably her second or everyday name. Percy's obituary of 1993 also names a late sister Violet. A death entry (Carrick-on-Suir district, March 1939) would settle it."
+   "Known as Violet. The 1926 census enters her as Ellen, aged 7, and the Piltown burial list as 'Eleanor Violet Kennington (19 yrs), The Avenue', buried on 30 March 1939 (Jim Kennington's notes). The Munster Express of 31 March 1939 calls her Violet and names James as her father. The three records agree on her age and home, so they are one person. Settled 23 Dec 2026."
   ],
   "IKENRALPH1870_BG": [
    "Added 20 Dec 2026, NOT yet attached to the tree. The blacksmith of Ballyglassoon, Fiddown: aged 29 in 1901 as a son in Richard Kennington's house, 40 and head in 1911, and 56 in 1926, by then married 11 years to Maria (32) with six children, Ethel Jane, William Henry, Margret Alice, Emily, John and Phyllis. Richard (aged 50 in 1901) and the elder Ralph (57 in 1901, with his sister Catherine) are the Ballyglassoon Kenningtons who are not yet placed; they are probably cousins of Moses (b. 1832) and Ralph (b. 1837) through another son of Moses Kennington and Rose Deacon.",
@@ -28653,7 +28653,8 @@
   "Catherine Kennington: father confirmed as the Rev. Kennington, and her birth year given as 1690/91.",
   "Catherine Kennington's birth corrected to 13 March 1691 from the typed register of St Nicholas Within.",
   "Moses Kennington (d. about 1795): first record found, as a deceased tenant in the Bessborough settlement of December 1802.",
-  "Ralph Kennington of Corloughan: date of death corrected from 23 to 21 September 1905 (will calendar); 23 September was his burial."
+  "Ralph Kennington of Corloughan: date of death corrected from 23 to 21 September 1905 (will calendar); 23 September was his burial.",
+  "Ellen Kennington (born about 1919) and Violet (died 1939) confirmed as one person, Eleanor Violet, from the burial list; burial dated 30 March 1939."
  ],
  "merged": {
   "I262552335896": "I262552335905",

@@ -141,7 +141,6 @@ OVERRIDES = {
     "IGAMBLEWILLIAM_C>*": ("tentative", "Named in the 1889 pedigree as the second son of Thomas of Cullinagh. A Stephen Gamble sold his interest in Cullenagh in 1855 and 1864, which fits the branch the statement describes."),
     "I262558570915>I262558571991": ("tentative", "No record and no DNA. All 24 of John Acheson's ThruLines matches run down through Robert himself, so they say nothing about Robert's own parents (checked 15 Dec 2026)."),
     "I262558570915>I262558571998": ("tentative", "As for John Acheson: nothing independent places Robert in this family."),
-    "I262553837161>IUNK_DANIEL_M": ("tentative", "Mary Daniel, widow of John Daniel, farmer, died at Ballycahane (Portlaw district) in Aug 1864, six months after John of Raheen died married; her son John reported it. But Ballycahane is ten miles from Raheen and John was called a labourer."),
     "I262553837161>IDANHENRYSR": ("tentative", "Land at Raheenarran (1830 tithe book) and DNA through Henry Daniel junior suggest close kin, but John died in 1864 aged 82 (born about 1782), which does not fit Henry's supposed birth about 1775. Henry may be an older relative of another degree, or his birth date is wrong."),
     "IWARRENWILL>IWARRENJOHN_LIS": ("tentative", "Rev. Thomas Warren's genealogy (1902) names a 'William of Lisbigny' among the sons of John Warren and Elizabeth Power, 'the Warrens of Lisbigny and Stewart's Grove'; Mary Warren's father William held Stewartsgrove and Curraghacronacon (next to Lisbigney) in 1842 and 1850, and her son was born at Lisbigney. But the book says William of Lisbigny died unmarried."),
     "IWARRENWILL>IPOWERELIZ_LIS": ("tentative", "As for John Warren of Lisbigny: William of Lisbigny is named among Elizabeth Power's sons in the 1902 Warren genealogy, which also says he died unmarried."),
@@ -168,6 +167,150 @@ OVERRIDES = {
     "IFITZMARGARETM>*": ("proven", "1911 census, Mortlestown house no. 3: Margaret M., daughter, in the household of William and Mary Anne Fitzgerald."),
     "IONEILLKATE>IMCCARTHYMARY_ON": ("probable", "The index of Kate's 1868 Youghal marriage (Ancestry record 9271952) names her parents as Edmond O'Neil and Mary McCarthy; the register image hasn't been checked."),
 }
+
+# ---- Review of every link, 23 Dec 2026. Each link was read against the evidence now on file:
+# registers, the 1901, 1911 and 1926 censuses, obituaries and wills. These decisions replace
+# reasons that the automatic rules had taken from the wrong person's record, and levels set
+# before the newer evidence was added. See tools/research/confidence_review_23dec2026.md. ----
+def _r(level, why, *keys):
+    for k in keys: OVERRIDES[k] = (level, why)
+
+def _both(level, why, *kids):
+    for k in kids:
+        for x in [x for x in OVERRIDES if x.startswith(k + ">")]: del OVERRIDES[x]
+        OVERRIDES[k + ">*"] = (level, why)
+
+# -- James 'the Ripper' and Maggie; Moses and Jane; Ralph and Margaret --
+_both("proven", "1926 census, Ballyglassoon: a daughter in James and Margaret Kennington's house; Percy's obituary (Kilkenny People, 12 November 1993) names Jenny as his sister.", "IKENJAMIE1915")
+_both("proven", "1926 census, Ballyglassoon: a daughter in James and Margaret Kennington's house. The burial register has her as Eleanor Violet, aged 19, The Avenue (30 March 1939), and the newspaper names James as her father.", "IKENELLEN1919")
+_both("proven", "1926 census, Ballyglassoon: a daughter in James and Margaret Kennington's house; her marriage entry (1954) names her father as James, and Percy's obituary (1993) names her as his sister.", "IKENMARGARETNEWMAN")
+_r("proven", "Record seen: his birth entry (Piltown, 20 March 1873) names his mother as Jane Kennington formerly Gamble.", "I262552727415>I262553185316")
+_both("proven", "Record seen: her birth entry (Piltown, 1 November 1878) names Moses Kennington, Avenue, and Jane formerly Gamble; the baptism extract agrees.", "I262553185320")
+_r("proven", "Record seen: her marriage entry (Piltown, 10 August 1897, in Jim Kennington's extracts) calls her daughter of Moses Kennington, farmer, The Avenue.", "I262553185319>I262553184620")
+_r("probable", "Born in 1875, while Moses was married to Jane Gamble (1862 to 1884). Her marriage entry names only her father.", "I262553185319>I262553185316")
+_both("probable", "Buried at Graigavine from The Avenue at an age that fits only Moses and Jane's family there: Richard and Eliza Kennington, the other couple at The Avenue, married in 1867. No birth entry read yet.", "I262553185322", "I262553185326", "I262553185318")
+_both("probable", "A birth entry of 11 December 1869 for a son of Moses Kennington and Jane formerly Gamble has been read, and the baptism index has a Richard born that day. That he is the Richard of The Avenue buried in 1881 is very likely.", "I262553185317")
+_r("probable", "Born after Moses the shoemaker took out a licence to marry Rose Deacon in 1825. No record names his mother.", "I262553184620>I262553185313")
+_r("probable", "His marriage entry (1860) names his father as Moses, shoemaker, who took out a licence to marry Rose Deacon in 1825. No record read so far names his mother.", "I262557081310>I262553185313")
+_r("probable", "Her marriage entry (1854) names her father as Moses, shoemaker, who took out a licence to marry Rose Deacon in 1825. No record names her mother.", "I262553185315>I262553185313")
+_r("proven", "Record seen: his birth entry of 1867 (Piltown register, entry 483) names his mother as Margaret formerly Lyndon.", "I262557103932>I262557103916")
+_r("proven", "Record seen: his marriage entry (Piltown, 25 November 1897, in Jim Kennington's extracts) calls him son of Ralph Kennington, farmer, Corlohan.", "I262557103933>I262557081310")
+_r("probable", "Born about 1862, two years after Ralph married Margaret Lyndon. Her marriage entry (1888) names only her father.", "I262557103923>I262557103916")
+_both("probable", "Buried at Graigavine from Corloughan, where Ralph and Margaret's was the only Kennington family. No birth entry read yet.", "I262557103929", "I262557480364")
+_both("tentative", "Placed here by family knowledge and other trees. His burial at Graigavine in 1886 fits, but no record read so far names his parents.", "I262557103925")
+_r("probable", "Ellen was John Lyndon's wife when he died in 1878, and Ellen Lyndon of Gurtrush was present when Margaret's daughter was born in 1871. The entry does not say how they were related.", "I262557103916>ILYNDONELLEN")
+_r("probable", "Her marriage in Fiddown Church (19 February 1868) names her father as John Lynden; known from a transcription only.", "ILYNDONMARY1845>I262557480178")
+_r("probable", "Ellen was John Lyndon's wife when he died in 1878. No record names her as the mother.", "ILYNDONMARY1845>ILYNDONELLEN", "ILYNDONSARAH>ILYNDONELLEN")
+_both("probable", "1901 census, Gortrush: brother of Sarah Williams, whose marriage entry names John Lyndon of Gortrush as her father.", "ILYNDONJOHN1857")
+_both("probable", "Witness at Sarah Lyndon's wedding in 1877 and sister in John Lyndon's house at Gortrush in 1911. Sarah's marriage entry names their father as John.", "ILYNDONANN")
+_r("probable", "Her father Richard made marriage articles with Sarah Taylor in May 1811, nine years before Catherine was born. No record names her mother.", "ILYNDONCATHERINE1820>ITAYLORSARAH1811")
+
+# -- James and Hannah of Corloughan; John and Anne Hannah of Ballygowan --
+_both("proven", "1911 census, Corloughan: listed with James and Hannah Kennington, whose return gives four children born and four living, the four listed.", "IKENRALPH1905", "IKENMARGARET1907", "I262566991156", "IKENELLEN1910")
+_both("probable", "Buried from Corlohan on 3 May 1914, aged 13 months; James and Hannah were the only Kenningtons there. The extract does not name her parents.", "IKENELIZESTHER1913")
+_both("proven", "Record seen: the baptism extract (Jim Kennington's notes) lists this child under John and Anne Hannah Kennington of Ballygowan.", "IKENMARGARETG1898", "IKENRALPH1900", "IKENHANNAH1901", "IKENMICHAEL1902", "IKENROSANNA1903", "IKENJOHN1904", "IKENROBERT1906", "IKENRICHARD1908")
+
+# -- The blacksmiths and the bachelor Ralph's family --
+_both("proven", "Record seen: the birth entry in the Piltown register names Richard Kennington of the Avenue and Eliza formerly Gamble.", "IKENSON1868", "IKENRALPH1870_BG", "IKENROBERT1871", "IKENMARYANNE1873", "IKENELIZABETH1876", "IKENSUSAN1880")
+_both("proven", "1926 census, Ballyglassoon: listed with Ralph and Maria Kennington, who had six children, all living; Maria's obituary (Kilkenny People, 3 January 1975) names all six.", "IKENETHEL1915", "IKENWILLIAM1917", "IKENMARGARETA1918", "IKENEMILY1920", "IKENJOHN1921", "IKENPHYLLIS1926")
+_r("probable", "The family's chronology says that the gravestone of John, blacksmith of The Avenue, in Fiddown churchyard was put up by his son Richard. The stone itself has not been seen.", "IKENRICHARD1843>I262557289516")
+_r("proven", "Record seen: the death entry of Moses Kennington (6 October 1894) has Ralph as informant, 'son, present at death'.", "IKENRALPH1839>IKENMOSES1812")
+_r("probable", "1901 census: sister of Ralph Kennington, whose father was this Moses.", "IKENCATHERINE1849>IKENMOSES1812")
+_r("probable", "Griffith's Valuation (1850) lists a 'Moses Kennington (Ralph)' at Ballyglassoon, which was the valuers' way of saying Moses, son of Ralph.", "IKENMOSES1812>I262557289520")
+
+# -- Older Kenningtons --
+_both("tentative", "From other trees and the family's notes. No record names the parents of any of the five sons given to Moses and Mary.", "I262557289518", "I262557289520", "I262557289522")
+_r("tentative", "An index entry for a Mary Kennington. She may be the Mary, daughter of Moses the shoemaker, who married in 1854 and is already on the tree.", "I262557657450>I262557289512")
+_both("tentative", "The 2005 research gives this child and dates to Ralph and Frances, but no entry naming the parents has been read here.", "I262558352599", "I262558352601", "I262558352602", "I262558352450")
+_r("tentative", "Possible, not proven. Josias was burying children in Dublin when Ralph was born (about 1690), but no record names Ralph's father, and other Kenningtons could fit.", "I262558352597>I262558356155")
+_r("probable", "Canon Leslie's list of the Kerry clergy says that Thomas was his father. The Trinity College register agrees: a clergyman's son, born at Easington, taught by Mr Kennington.", "I262558356155>I262558356274")
+_r("tentative", "No record names his mother.", "I262558356155>I262558356275")
+_r("probable", "The 2005 research report makes him a son of the Rev. Josias. He entered Trinity College in 1699 as a clergyman's son. The original entry has not been read here.", "I262558356156>I262558356155")
+_r("tentative", "The bishop's transcript of her baptism names only her father.", "I262558356276>I262558356275")
+_both("tentative", "The Thomas baptised in 1623, a son of Robert, was too young to be the minister who came to Kerry: he would have been ordained at 15 and a father at 17. The minister's own parents are not known.", "I262558356274")
+_both("tentative", "Taken from other people's trees. The record cited is of Anne, baptised at Wrawby in 1629, who has her own entry.", "I262558357659")
+_both("tentative", "The records cited are for his burial, not a baptism, and the tree has held two different sets of parents for him.", "I262558357835")
+_both("tentative", "Taken from other people's trees. He was born before parish registers began in 1538, so no baptism can exist.", "I262558358623")
+_both("tentative", "The records cited are for his marriages, church posts and death; none names his parents. His birth date is also three years before Robert's marriage.", "I262558357702")
+_both("tentative", "Almost certainly wrong: this is a baptism in Middlesex in 1720, about 70 years after the supposed father died. Should be removed.", "I262558357977")
+_both("probable", "Baptism index, Thornton Curtis, 10 January 1594, ten months after William Kennington married Jane Longe there; the original entry hasn't been checked here.", "I262558356808")
+
+# -- Carrs and Warrens --
+_both("proven", "1901 census: a child in William Warren and Sarah Carr's house at Raheenarran.", "I262552326770", "I262552053397", "I262552053398", "I262552053399", "I262552053400", "I262552326771")
+_both("proven", "1911 census: a child in William Warren and Sarah Carr's house at Raheenarran.", "I262552053401", "I262552053008")
+_both("probable", "The birth index gives the mother's surname as Daniel, in the right district; the register entry itself hasn't been read.", "ICARREVE1902", "ICARREVE1905")
+_r("proven", "His marriage in 1891 names his father as Henry Carr, farmer. He was born at Lisbigney, where Henry Carr, farmer, died in 1894.", "I262552053402>ICARRHENRY1828")
+_r("probable", "Henry Carr married Mary Warren of Lisbigney in December 1855, William was born there about 1857 and he carried her surname. No record read so far names her as his mother.", "I262552053402>ICARRMARYW")
+_both("probable", "The birth index names Henry Carr and Mary Warren; the original entry hasn't been read.", "ICARRJOHNT1865")
+_r("proven", "Record seen: his marriage entry (Ballinakill, 24 June 1889) names his father as Henry Carr.", "ICARRGEORGE1868>ICARRHENRY1828")
+_r("probable", "The birth index (21 February 1868) names Henry Carr and Mary Warren; the original entry hasn't been read.", "ICARRGEORGE1868>ICARRMARYW")
+_r("probable", "Record seen: her marriage entry (Abbeyleix, 10 July 1884) names her father as Henry Carr, farmer, and a Henry Carr was a witness. That he is Henry of Lisbigney is very likely.", "ICARREVELYN>ICARRHENRY1828")
+_r("probable", "If Henry of Lisbigney was her father, Mary Warren was her mother: he was a bachelor when they married in 1855, and she outlived him.", "ICARREVELYN>ICARRMARYW")
+_r("proven", "Record seen: his marriage entry (Abbeyleix, 6 December 1855) names his father as Henry Carr, farmer.", "ICARRHENRY1828>ICARRHENRYSR")
+_both("probable", "1926 census, Raheenarran: a grandchild in Sarah Carr's house. Arthur, married in July 1923, and his wife were the only young couple there.", "ICARRWILLIAM1924", "ICARRSARAH1924", "ICARRBRIDGET1925")
+
+# -- Daniels --
+_both("probable", "Valerie Daniels' family notes (2023) give the exact birth date and the Kilmoganny baptism. The register entry hasn't been read here.", "I262553955274", "I262553955276", "I262553955280", "I262553955283")
+_both("probable", "The Victorian death index (1898) names his parents as James Daniel and Anne Boyle.", "I262553836720")
+_r("proven", "1901 census, Newtown, Kilculliheen: Anne Daniel, widow, in the house of her son James.", "I262553955285>I262553836810")
+_r("probable", "The Kilmoganny baptism index has him in 1869, and his mother Anne was James Daniel's wife from 1853 to 1893. The register entry hasn't been read here.", "I262553955285>I262552729491")
+_r("tentative", "The sons' marriage entries name only their father. That his widow was the Mary Daniel who died at Ballycahane in August 1864 is a possibility, not a finding.", "I262552729491>IUNK_DANIEL_M", "I262555174523>IUNK_DANIEL_M", "I262555174524>IUNK_DANIEL_M", "IDANSAMUEL>IUNK_DANIEL_M")
+_r("probable", "His marriage (Ballinamara, 1 February 1859) names his father as John Daniel, and an Abraham Daniel witnessed James's wedding in 1853. That this John was John of Raheen is likely, not certain.", "I262555174524>I262553837161")
+_r("probable", "Son of John Daniel in his marriage entry (Fiddown, 21 January 1863), and a Samuel Daniel reported John of Raheen's death in 1864.", "IDANSAMUEL>I262553837161")
+_r("tentative", "The tithe book of 1830 lists a Henry Daniel at Raheenarran and a Henry 'junior' at Blackbog, which suggests father and son. No record says so.", "IDANHENRYJR>IDANHENRYSR")
+_r("probable", "Born about 1838, six years after Henry Daniel junior married Eliza Deacon. No record names his mother.", "IDANIELMICHAEL_RAH>IDEACONELIZA")
+_both("proven", "1901 census, Blackbog: a child in the house of Thomas Daniel and his wife Eliza; in 1911 still with their widowed mother.", "IDANIELJOHN1867", "IDANIELALICE1876")
+_r("proven", "1901 census, Blackbog: son in the house of Thomas Daniel and his wife Eliza; in 1911 still with his widowed mother.", "IDANIELROBERT1919>INORWOODELIZA")
+_both("proven", "1926 census, Dowling: a daughter in Richard and Elizabeth Daniel's house; the couple married in 1904.", "IDANIELMARGARETB1907", "IDANIELROSEANNA1911", "IDANIELLOUISA1912")
+_both("proven", "1901 census, Dowling: daughter in the house of Richard Daniel and his wife Margaret.", "IDANIELCHARLOTTE1881", "IDANIELMARGARET1882")
+_r("proven", "Her marriage entry (1893) names her father as Richard Daniel, farmer, of Dowling.", "IDANIELREBECCA1877>IDANIELRICHARDSR")
+_r("probable", "Born about 1877 at Dowling, five years after Richard Daniel married Margaret Leader. Her marriage entry names only her father.", "IDANIELREBECCA1877>IDANIELMARGARET_DW")
+_both("proven", "1901 census, Raheenarran: a child in the house of William Prior Daniel and his wife Dora, who had married in 1897.", "IDANIELHENRYR1899", "IDANIELELIZP1900")
+_both("proven", "1926 census, Knocklofty Demesne: son in the house of Robert J. Cumming and his wife Sarah, married 29 years.", "ICUMMINGWILLIAMJ1912", "ICUMMINGJAMESJOE1916")
+
+# -- Gambles and Achesons --
+_r("proven", "Record seen: her marriage entry (Kilmeaden, 1 October 1862) names her father as Richard Gamble, farmer.", "I262553185316>I262557103200")
+_r("probable", "Listed among Richard and Catherine's twelve children in his bible entry of 1889 (known from a 1936 copy).", "I262553185316>I262557103201", "I262558740405>I262557103201")
+_both("probable", "Listed among Richard and Catherine's twelve children in his bible entry of 1889 (known from a 1936 copy).", "I262558570926", "I262558570927", "I262558570929")
+_r("probable", "The index of his marriage (Dublin, 1856) calls him son of Robert, and the licence gives his home as Briskey, Kilmacthomas, where Robert Acheson lived.", "I262558570921>I262558570915")
+_r("probable", "Born in 1828, while Robert was married to Sarah Gaines (1814 to 1864). No record names his mother.", "I262558570921>I262558570917")
+_both("probable", "Named as a son of Thomas Gamble and Matilda Webster in Australian records (index entries, not read in the original).", "IGAMBLERICHARDM", "IGAMBLEROY")
+_r("probable", "Named as the son of Thomas Gamble in his First World War service record (index).", "IGAMBLENORMAN>IGAMBLETHOMAS1844")
+_r("probable", "Webster, one of his names, was Matilda's surname, and she had married Thomas in 1884.", "IGAMBLENORMAN>IWEBSTERMATILDA")
+
+# -- McCarthys, Dillons, Fitzgeralds, Gubbinses --
+_r("proven", "Named with John McCarthy on the headstone that John's widow Kate put up at Kilfinane, and she was living with him as his mother in 1901; the index of his birth in 1867 names both parents.", "I262552053966>I262552336254")
+_both("probable", "The civil birth index (26 September 1871) names John McCarthy and Kate Dillon; the original entry hasn't been read.", "IMCCELLEN1871")
+_both("tentative", "From other people's trees. No baptism can prove it: the Catholic registers of Kilfinane begin in June 1832, after he was born.", "I262552336254", "I262552668185")
+_both("proven", "Named as a son in the report of Nora MacCarthy's funeral (1945) and as a brother in Col. J. M. MacCarthy's obituary (1976).", "I262553183441")
+_both("proven", "1926 census, Kilfinnane: daughter of Nora McCarthy, widow of Thomas Patrick; also named as a daughter in the report of Nora's funeral (1945).", "I262553183444")
+_both("probable", "Same name and birth date as a baptism in the Catholic register index that names Maurice Fitzgerald and Mary Gubbins. That baptism has its own entry on the tree and is almost certainly the same person.", "I262553312193", "I262553312194")
+_both("probable", "Baptised on 20 December 1846 (Catholic register). He farmed Mortlestown after Maurice, and a William Fitzgerald of Mortlestown was present at Maurice's death in 1878.", "I262553312187")
+_both("probable", "He carried Mary Teresa Gubbins's surname as a middle name, and a J. G. Fitzgerald witnessed the marriage of Maurice's son in 1870. No baptism read yet.", "I262553312188")
+_both("tentative", "Taken from other people's family trees; no record yet links this child to this parent.", "I262553312189")
+_both("tentative", "From other people's trees. The register entry cited is not her baptism, and the birth dates now given for her and for William (1798) cannot both be right.", "I262553311877")
+_both("tentative", "Taken from other people's trees, and the birth year given (1800) is only two years after the father's.", "I262553312184", "I262553312185")
+
+# -- Kickhams and Walshes --
+_both("proven", "Named as a child in Brigid Kickham's obituary (The Nationalist, 1 June 1940), which names P. J. Kickham as her husband.", "I262552054149", "I262552054144", "I262552054146")
+_both("proven", "1901 census, Castlejohn: daughter in John and Mary Kickham's house.", "I262552668546")
+_both("probable", "The Catholic register entry (Ballydavid, 19 June 1825) names Thomas Kickham and Elenor Neil. The parish is some way from Mullinahone, so it could be another couple.", "I262557481474")
+_r("probable", "Named as a child of Charles Kickham, blacksmith of Mullinahone, in his lease of 24 April 1790. That he was the Charles Joseph on this tree is very likely.", "I262557482034>I262557481718", "I262557482033>I262557481718", "I262557482036>I262557481718")
+_r("tentative", "The lease of 1790 calls Charles's wife Mary 'otherwise Coffee', not Clancy, so the mother is in doubt.", "I262557482034>I262557482026", "I262557482033>I262557482026", "I262557482036>I262557482026")
+_both("tentative", "From other people's trees, with no source for his dates. The parents of the priest Fr Roger Kickham, who may be the same man, are not known.", "I262557482027")
+_both("tentative", "Kinship with the Kickhams of Kilvemnon is likely: Michael and Margaret Kickham stood sponsor to his son in 1814, and Patrick Kickham's obituary (1950) makes the family cousins of the novelist. But no record names his parents.", "I262557480968")
+_both("tentative", "From other people's trees. The Mullinahone registers begin only about 1809, so no record names his parents.", "I262557481718", "I262557481717")
+
+# -- O'Neills, Aherns, Byrnes --
+_r("proven", "Record seen: her marriage entry (Youghal, January 1868) calls her daughter of Edmund O'Neill, and Philip O'Neill's funeral report (1911) names her daughter as his niece.", "IONEILLKATE>IONEILLEDMUND")
+_both("probable", "The index of her marriage (Youghal, 25 April 1874) names Edmond O'Neill and Mary McCarthy; the original entry hasn't been read.", "IONEILLMARYANNE")
+_r("proven", "1901 census, Ballycarnane: son in the house of Philip O'Neill and his wife Ellen.", "IONEILLMICHAEL1878>IONEILLELLEN_PH", "IONEILLJOHN1880>IONEILLELLEN_PH")
+_both("probable", "The South Boston baptism index names Thomas O'Neil and Hanora Condon; the original entry hasn't been read.", "IONEILLTHOMAS1881", "IONEILLCATHERINE1883")
+_r("proven", "Record seen: her marriage entry (Youghal, 26 October 1893) names her father as Edward Loughlin.", "IAHERNELEANOR>ILOUGHLINEDW")
+_r("probable", "Baptised at Glanworth, where the index gives the father as Eugene, between other children of Eugene Byrne and Bridget Callaghan. Her name is not in this child's index entry.", "IBYRNEJOHN1838>ICALLAGHANBRIDGET", "IBYRNEMARGARET1849>ICALLAGHANBRIDGET")
+_r("probable", "The index of her marriage (Kilworth, 22 October 1865) names her father as Eugene Byrne, and her sister Bridget later lived with Hannah's son.", "I262553311262>I262553311260")
+_r("tentative", "Hannah is not among the Glanworth baptisms of Eugene and Bridget's children, and no record names her mother.", "I262553311262>ICALLAGHANBRIDGET")
+
 
 FAMILY_ROOTS = []          # filled in main(): Percy Kennington & Olivia Carr, Rory & Margaret
 TREE_SOURCES = {"S908185884", "S908220251", "S908237992"}   # Ancestry, Geneanet, GenealogieOnline trees
@@ -251,6 +394,15 @@ def main():
                     s.setdefault(e["date"][-4:], set()).update(w for w in parts if w and w not in ("limerick", "cork", "tipperary", "kilkenny", "waterford"))
         return s
 
+    def year(x, types):
+        return next((e["sort"][0] for e in P[x]["events"] if e["type"] in types and e.get("sort") and e["sort"][0]), None)
+
+    def impossible(c, p):
+        """Dates that rule the link out as they stand, whatever the sources say."""
+        b, pb, pd = year(c, {"BIRT", "BAPM", "CHR"}), year(p, {"BIRT", "BAPM", "CHR"}), year(p, {"DEAT", "BURI"})
+        if b and pb and b - pb < 13: return f"The dates cannot both be right: {nm(p)} would have been {max(b - pb, 0)} when this child was born."
+        if b and pd and b > pd + 1: return f"The dates cannot both be right: {nm(p)} died in {pd}, before this child was born."
+
     def classify(c, p):
         sexp = P[p].get("sex")
         if c in known:
@@ -295,12 +447,16 @@ def main():
                 return "proven", f"{y} census: listed in the same household as {nm(p)}, with the relationship given."
 
 
+        bad = impossible(c, p)
+        if bad: return "tentative", bad
         if weak:
             return "tentative", weak[0]
         if doubt:
             return "probable", doubt[0]
 
-        bc = cites(c, {"BIRT", "BAPM", "CHR"}) + list(P[c].get("cites", []))
+        # Only a citation on the birth or baptism itself counts. One attached to the person in general
+        # is often for a marriage, a burial or somebody else's baptism.
+        bc = cites(c, {"BIRT", "BAPM", "CHR"})
         idx = [INDEX_NAMING_PARENTS[x["s"]] for x in bc if x["s"] in INDEX_NAMING_PARENTS]
         if idx:
             return "probable", f"From a record index that names the parents ({idx[0]}); the original entry hasn't been checked here."
@@ -321,6 +477,8 @@ def main():
                 lv, why = ov if ov else classify(c, p)
                 out[f"{c}>{p}"] = [lv, why]
                 counts[lv] += 1
+    stale = [k for k in OVERRIDES if not (k in out or (k.endswith(">*") and any(o.startswith(k[:-1]) for o in out)))]
+    if stale: print("overrides that match no link:", stale)
     json.dump(out, open(os.path.join(D, "certainty.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     print("certainty:", counts)
     return out

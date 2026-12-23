@@ -35,8 +35,8 @@ On 23 Dec 2026 GitHub reported this repo as **public**. The live site is encrypt
 - Read the image before attaching a parent. Log every search. In-person archive work goes in `TODO_later.md`.
 
 ## 4. State of the tree
-- 530 people, 152 families, 291 record images. Parent links: **217 proven, 145 probable, 405 tentative**.
-- Ancestry is up to date for people, dates and most images (`ancestry_sync.md`). Not there: marriage facts, occupations, wills and notes for people added on 22-23 Dec; the register pages on the galleries of Josias Kennington's six Dublin children (they are on Josias's).
+- 530 people, 152 families, 291 record images. Parent links, after the full review of 23 Dec: **304 proven, 203 probable, 260 tentative**. See `confidence_review_23dec2026.md`, which also covers the map places and has four questions for John.
+- Ancestry is up to date for people, dates and most images (`ancestry_sync.md`). Not there: Eleanor Violet Kennington's full name and burial date (30 March 1939; still 'Ellen' there), marriage facts, occupations, wills and notes for people added on 22-23 Dec; the register pages on the galleries of Josias Kennington's six Dublin children (they are on Josias's).
 - To change data: write a run-once function in `tools/corrections.py` before `lizzie_birth_21dec2026`, register it in `apply()` after `isaac_1700_23dec2026`, and run it once on `data/tree.json` (merge `C.NOTES` and `C.LOG`; keep `indent=1`). The GEDCOM is not in the workspace, so do not rebuild from it. Evidence and biographies: copy the pattern of `tools/research/research_nicholas_within.py`. Then `python3 -I tools/certainty.py` and `python3 tools/sides.py`. Hand decisions go in `OVERRIDES` in `certainty.py`. When rewording a biography paragraph, remove the old one from `research.json` or it appears twice.
 
 ## 5. Research leads, when it resumes
@@ -52,7 +52,7 @@ Free and worth doing:
 
 **Kennington line, honestly:** Ralph (d. 1767) is the earliest proven ancestor. Josias as his father is possible but unproved: his daughter Catherine was born 13 March 1691, so Ralph fits if born by about May 1690. Thomas and Hannah (1697) are only a guess. Full detail: `kennington_weak_links.md`.
 
-Questions for John: is Violet (d. 1939, aged 19) the Ellen of the 1926 census? What was Al's exact birth date?
+Violet (d. 1939) is settled: she is the Ellen of the 1926 census, Eleanor Violet in the burial list. Question for John: what was Al's exact birth date?
 
 ## 6. Where things are
 `HOWTO_sources.md` (reading the record sites), `kennington_weak_links.md`, `newspapers_log.md`, `ancestry_sync.md`, `census_log.md`, `census_gaps.md`, `hints_log.md`, `TODO_later.md`, `README.md` (pipeline and row tracker), `HANDOVER_gen5_Carr.md` (older).

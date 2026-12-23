@@ -1089,6 +1089,7 @@ def apply(d):
     familysearch_deeds_22dec2026(d)
     josias_dublin_23dec2026(d)
     isaac_1700_23dec2026(d)
+    violet_23dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3504,6 +3505,22 @@ def fulltext_deeds_23dec2026(d):
     note(JO, "On 11 July 1908 he charged his farms with a debt of £68 at five per cent, owed to James Walsh junior of Templeorum, merchant, and due on 1 December 1908. They were 41 acres 1 rood 8 perches at Ballygown (Ballygowan) and 5 acres 3 roods 28 perches at Dowling, held from the Earl of Bessborough as judicial tenancies (registered 20 July 1908; FamilySearch 3Q9M-CS5H-9SMZ-D, image read 23 Dec 2026).")
     note(HA, "On 13 January 1910 'Hannah Kennington, married woman, of Ballygown' and Robert Power of Rabeenin, farmer, made a deed with the Very Rev. Thomas E. Winder and the Rev. George W. Greene, 'the Trustees'. It charged the land at Ballygown and Dowling with £50 and interest (registered 25 January 1910; FamilySearch 3Q9M-CSJ4-KS3D-3, image read 23 Dec 2026). The same two clergymen were the executors of her father-in-law Ralph in 1905, so the £50 may have come from his estate. Robert Power was probably her brother.")
     LOG.append("Ralph Kennington of Corloughan: date of death corrected from 23 to 21 September 1905 (will calendar); 23 September was his burial.")
+
+
+def violet_23dec2026(d):
+    """Violet (d. 1939) is the Ellen of the 1926 census: the burial list has 'Eleanor Violet'. Runs once."""
+    V = "IKENELLEN1919"
+    p = d["people"].get(V)
+    if not p or any("Eleanor Violet" in n for n in d["notes"].get(V, [])):
+        return
+    p["given"], p["aka"] = "Eleanor Violet", ["Violet", "Ellen"]
+    d["notes"][V] = [n for n in d["notes"].get(V, []) if not n.startswith("PROBABLY the same person as Violet") and "'Jamie' may be a nickname" not in n]
+    note(V, "Known as Violet. The 1926 census enters her as Ellen, aged 7, and the Piltown burial list as 'Eleanor Violet Kennington (19 yrs), The Avenue', buried on 30 March 1939 (Jim Kennington's notes). The Munster Express of 31 March 1939 calls her Violet and names James as her father. The three records agree on her age and home, so they are one person. Settled 23 Dec 2026.")
+    for e in p["events"]:
+        if e["type"] == "BURI":
+            e["date"], e["sort"] = "30 Mar 1939", [1939, 3, 30]
+            e["note"] = "Burial list in Jim Kennington's notes; the Munster Express, 31 March 1939, says Graigueavine Cemetery, on a Thursday"
+    LOG.append("Ellen Kennington (born about 1919) and Violet (died 1939) confirmed as one person, Eleanor Violet, from the burial list; burial dated 30 March 1939.")
 
 
 def lizzie_birth_21dec2026(d):

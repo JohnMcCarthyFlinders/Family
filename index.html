@@ -931,7 +931,9 @@ function viewMap(){
     const top = Object.entries(sc).sort((a,b)=>b[1]-a[1]).slice(0, SURN_COL.length).map(x=>x[0]);
     const col = s => SURN_COL[top.indexOf(s)] || "#7a7466";
     const pts = [];
-    groups.forEach(({g, items}) => {
+    groups.forEach(({items}) => {
+      // Records placed only roughly here (a registration district, say) don't make a well-located place look uncertain.
+      const g = (items.find(x => !x.g.approx) || items.find(x => !x.g.level) || items[0]).g;
       const ids = [...new Set(items.flatMap(x => [x.pid, x.with].filter(Boolean)))];
       const ppl = new Set(items.map(x=>x.pid)).size;
       let colour, faint = false, relTip = "";
