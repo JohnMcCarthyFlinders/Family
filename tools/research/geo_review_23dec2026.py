@@ -35,6 +35,7 @@ at(dms(52,26,36), -dms(7,17,28), "Barnadown townland, Aghaviller", "Barnadown, H
 at(dms(52,30,35), -dms(7,20,50), "Ballytobin townland", "Ballytobin, Kilkenny, Ireland", "Ballytobin, Mallardstown, Kilkenny, Ireland")
 at(dms(52,15,32), -dms(7,5,2), "Newtown townland, Kilculliheen", "Newtown, Kilculliheen, Kilkenny, Ireland")
 at(dms(52,41,5), -dms(7,3,7), "Kellymount townland, Shankill", "Kellymount, Paulstown, Kilkenny, Ireland")
+at(52.71, -7.27, "Dunmore Upper", "Dunmore Upper, Kilkenny, Ireland")   # position from John, rounded on purpose
 at(dms(52,41,17), -dms(7,23,4), "Ballinamara parish", "Ballinamara, Kilkenny, Ireland")
 at(52.4195, -7.3642, "Tullahought village", "Tullahaught, Kilkenny, Ireland")
 at(dms(52,22,57), -dms(7,14,44), "Milltown townland, Muckalee, barony of Knocktopher", "Milltown, Knocktopher barony, Kilkenny, Ireland")
@@ -84,7 +85,7 @@ rough(G["Ballingarry, County Tipperary, Ireland"]["lat"], G["Ballingarry, County
 KF = "Kilfinane, Limerick, Ireland"
 same(KF, "Lower Main Street, Kilfinane, Limerick, Ireland", "Main Street, Kilfinnane, Limerick, Ireland", "Kilfinnane Town, Kilfinnane, Limerick, Ireland")
 same("Mortlestown, Ardpatrick, Limerick, Ireland", "Mortalstown, Ardpatrick, Co Limerick, Ireland", "Sycamore Lodge, Mortlestown, Ardpatrick, Limerick, Ireland")
-at(dms(52,25,14), -dms(8,28,24), "Ballinvana townland, Athneasy", "Ardpatrick, Ballinvana, County Limerick, Ireland", "Ardpatrick, County Limerick, Ireland - Ballinvana")
+at(dms(52,25,14), -dms(8,28,24), "Ballinvana townland, Athneasy", "Ardpatrick, Ballinvana, County Limerick, Ireland", "Ballinvrana, County Limerick, Ireland", "Ardpatrick, County Limerick, Ireland - Ballinvana")
 at(dms(52,23,30), -dms(8,30,35), "Ballincurra townland, Kilbreedy Major", "Ballinacurra, Kilbreedy, Co. Limerick")
 at(dms(52,24,2), -dms(8,32,47), "Fairyfield Glebe townland, Kilmallock", "Fairyfield, Kilmallock, Limerick, Ireland")
 same("Kilmallock, Lim, Ireland", "Kilmallock, Limerick, Ireland")

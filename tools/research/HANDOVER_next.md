@@ -35,8 +35,8 @@ On 23 Dec 2026 GitHub reported this repo as **public**. The live site is encrypt
 - Read the image before attaching a parent. Log every search. In-person archive work goes in `TODO_later.md`.
 
 ## 4. State of the tree
-- 530 people, 152 families, 291 record images. Parent links, after the full review of 23 Dec: **304 proven, 203 probable, 260 tentative**. See `confidence_review_23dec2026.md`, which also covers the map places and has four questions for John.
-- Ancestry is up to date for people, dates and most images (`ancestry_sync.md`). Not there: Eleanor Violet Kennington's full name and burial date (30 March 1939; still 'Ellen' there), marriage facts, occupations, wills and notes for people added on 22-23 Dec; the register pages on the galleries of Josias Kennington's six Dublin children (they are on Josias's).
+- 526 people, 152 families, 291 record images. Parent links, after the full review of 23 Dec: **304 proven, 199 probable, 256 tentative**. See `confidence_review_23dec2026.md`, which also covers the map places; John's answers are applied there.
+- Ancestry is up to date for people, dates and most images (`ancestry_sync.md`). Not there: the merges and removal in `confidence_review_23dec2026.md`, Eleanor Violet Kennington's full name and burial date (30 March 1939; still 'Ellen' there), marriage facts, occupations, wills and notes for people added on 22-23 Dec; the register pages on the galleries of Josias Kennington's six Dublin children (they are on Josias's).
 - To change data: write a run-once function in `tools/corrections.py` before `lizzie_birth_21dec2026`, register it in `apply()` after `isaac_1700_23dec2026`, and run it once on `data/tree.json` (merge `C.NOTES` and `C.LOG`; keep `indent=1`). The GEDCOM is not in the workspace, so do not rebuild from it. Evidence and biographies: copy the pattern of `tools/research/research_nicholas_within.py`. Then `python3 -I tools/certainty.py` and `python3 tools/sides.py`. Hand decisions go in `OVERRIDES` in `certainty.py`. When rewording a biography paragraph, remove the old one from `research.json` or it appears twice.
 
 ## 5. Research leads, when it resumes

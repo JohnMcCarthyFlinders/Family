@@ -232,7 +232,6 @@ _both("tentative", "Taken from other people's trees. The record cited is of Anne
 _both("tentative", "The records cited are for his burial, not a baptism, and the tree has held two different sets of parents for him.", "I262558357835")
 _both("tentative", "Taken from other people's trees. He was born before parish registers began in 1538, so no baptism can exist.", "I262558358623")
 _both("tentative", "The records cited are for his marriages, church posts and death; none names his parents. His birth date is also three years before Robert's marriage.", "I262558357702")
-_both("tentative", "Almost certainly wrong: this is a baptism in Middlesex in 1720, about 70 years after the supposed father died. Should be removed.", "I262558357977")
 _both("probable", "Baptism index, Thornton Curtis, 10 January 1594, ten months after William Kennington married Jane Longe there; the original entry hasn't been checked here.", "I262558356808")
 
 # -- Carrs and Warrens --
@@ -284,7 +283,7 @@ _both("probable", "The civil birth index (26 September 1871) names John McCarthy
 _both("tentative", "From other people's trees. No baptism can prove it: the Catholic registers of Kilfinane begin in June 1832, after he was born.", "I262552336254", "I262552668185")
 _both("proven", "Named as a son in the report of Nora MacCarthy's funeral (1945) and as a brother in Col. J. M. MacCarthy's obituary (1976).", "I262553183441")
 _both("proven", "1926 census, Kilfinnane: daughter of Nora McCarthy, widow of Thomas Patrick; also named as a daughter in the report of Nora's funeral (1945).", "I262553183444")
-_both("probable", "Same name and birth date as a baptism in the Catholic register index that names Maurice Fitzgerald and Mary Gubbins. That baptism has its own entry on the tree and is almost certainly the same person.", "I262553312193", "I262553312194")
+_both("probable", "The Catholic register index of the baptism names Maurice Fitzgerald and Mary Gubbins; the original entry hasn't been read.", "I262553312193", "I262553312194")
 _both("probable", "Baptised on 20 December 1846 (Catholic register). He farmed Mortlestown after Maurice, and a William Fitzgerald of Mortlestown was present at Maurice's death in 1878.", "I262553312187")
 _both("probable", "He carried Mary Teresa Gubbins's surname as a middle name, and a J. G. Fitzgerald witnessed the marriage of Maurice's son in 1870. No baptism read yet.", "I262553312188")
 _both("tentative", "Taken from other people's family trees; no record yet links this child to this parent.", "I262553312189")

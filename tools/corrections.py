@@ -1090,6 +1090,7 @@ def apply(d):
     josias_dublin_23dec2026(d)
     isaac_1700_23dec2026(d)
     violet_23dec2026(d)
+    john_answers_23dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3521,6 +3522,32 @@ def violet_23dec2026(d):
             e["date"], e["sort"] = "30 Mar 1939", [1939, 3, 30]
             e["note"] = "Burial list in Jim Kennington's notes; the Munster Express, 31 March 1939, says Graigueavine Cemetery, on a Thursday"
     LOG.append("Ellen Kennington (born about 1919) and Violet (died 1939) confirmed as one person, Eleanor Violet, from the burial list; burial dated 30 March 1939.")
+
+
+def john_answers_23dec2026(d):
+    """John's answers after the link review: one removal, three merges, Ballinvrana. Runs once."""
+    P, F = d["people"], d["families"]
+    W = "I262558357977"
+    if W in P:
+        for f in F.values():
+            f["chil"] = [c for c in f["chil"] if c != W]
+        del P[W]
+        d["notes"].pop(W, None)
+        LOG.append("William Kennington, baptised in Middlesex in 1720, removed: the parents he was attached to were dead by 1649 (John agreed, 23 Dec 2026).")
+    EL, GR, MI = "I262553312193", "I262553312194", "I262553312201"
+    merge_person(d, "I262562602028", EL, "Eliza Fitzgerald, baptised 13 October 1835, merged with Eliza Anne: the same date and the same parents (Catholic register index: Maurice Fitzgerald and Mary Gubbins).")
+    merge_person(d, "I262562601902", GR, "Grace Fitzgerald, baptised 29 March 1839, merged with Grace Agnes: the same date and the same parents (Catholic register index: Maurice Fitzgerald and Mary Gubbins).")
+    X = "I262552702876"
+    if X in P and "F17" in F and "F49" in F:
+        F["F17"]["chil"] = [c for c in F["F17"]["chil"] if c != X]
+        P[X]["famc"] = []
+        merge_person(d, X, EL, "The 'Eliza Anne' with no surname or dates, once shown as a daughter of Maurice Fitzgerald the younger and Kate Byrne, was this Eliza Anne, his sister. Both entries had the same marriage, 27 November 1867, and the husband there is James Hurley; this Eliza Anne was Eliza Hurley in 1901 and 1911. A daughter of Maurice and Kate could not have married in 1867: they married in 1870, and the notice of Norah's wedding calls her Maurice's only daughter (Cork Examiner, 8 February 1896).")
+        own = [e for e in P[EL]["events"] if e["type"] == "MARR"]
+        if own:
+            F["F49"]["events"][0]["note"] = own[0].get("note", "")
+            P[EL]["events"] = [e for e in P[EL]["events"] if e["type"] != "MARR"]
+    if MI in P and not any("Ballinvana" in n for n in d["notes"].get(MI, [])):
+        note(MI, "'Ballinvrana', his birthplace, is taken to be Ballinvana, in the parish of Athneasy: four of his brothers and sisters (Margaret, Mary Teresa, William and Edward, 1843-48) are recorded there. Ballinvreena, about four kilometres away, is the other possibility: his brother Thomas died there in 1920.")
 
 
 def lizzie_birth_21dec2026(d):

@@ -4300,20 +4300,6 @@
     }
    ]
   },
-  "I262552702876": {
-   "id": "I262552702876",
-   "given": "Eliza Anne",
-   "surname": "",
-   "sex": "F",
-   "famc": [
-    "F17"
-   ],
-   "fams": [
-    "F49"
-   ],
-   "events": [],
-   "media": []
-  },
   "I262552702972": {
    "id": "I262552702972",
    "given": "James",
@@ -6883,7 +6869,9 @@
    "famc": [
     "F37"
    ],
-   "fams": [],
+   "fams": [
+    "F49"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -6908,17 +6896,35 @@
      "place": "Kilkee, Co Clare, Ireland"
     },
     {
-     "type": "MARR",
-     "label": "Marriage",
-     "date": "27 Nov 1867",
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "1835",
      "sort": [
-      1867,
+      1835,
       0,
       0
      ],
-     "note": "Ireland Select Marriages (Elizabeth Fitzgerald, 27 Nov 1867, Co. Limerick) and the civil index (1867, Kilmallock). By 1901 she was Eliza Hurley; in 1911 Eliza Ann Hurley, about 75, married in 1869 [sic].",
-     "src": "hints_sib4",
-     "place": "Kilmallock, Limerick, Ireland"
+     "cites": [
+      {
+       "s": "S908238623"
+      }
+     ]
+    },
+    {
+     "type": "BAPM",
+     "label": "Baptism",
+     "date": "13 Oct 1835",
+     "sort": [
+      1835,
+      10,
+      13
+     ],
+     "place": "Limerick, Ireland",
+     "cites": [
+      {
+       "s": "S908238623"
+      }
+     ]
     }
    ],
    "media": [],
@@ -6926,7 +6932,14 @@
     {
      "s": "S908185884",
      "page": "Ancestry Family Tree"
+    },
+    {
+     "s": "S908238623"
     }
+   ],
+   "aka": [
+    "Eliza Fitzgerald",
+    "Eliza Anne"
    ]
   },
   "I262553312194": {
@@ -6973,6 +6986,37 @@
      "note": "Civil marriage index (Grace Agnes Fitzgerald, 1871, Dublin South) and a newspaper marriage notice: married Richard Pearson; a child Richard's baptism names them. Death index: Grace Pearson, September quarter 1900, Ennis.",
      "src": "hints_sib4",
      "place": "Dublin South, Ireland"
+    },
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "1839",
+     "sort": [
+      1839,
+      0,
+      0
+     ],
+     "cites": [
+      {
+       "s": "S908238623"
+      }
+     ]
+    },
+    {
+     "type": "BAPM",
+     "label": "Baptism",
+     "date": "29 Mar 1839",
+     "sort": [
+      1839,
+      3,
+      29
+     ],
+     "place": "Limerick, Ireland",
+     "cites": [
+      {
+       "s": "S908238623"
+      }
+     ]
     }
    ],
    "media": [],
@@ -6980,7 +7024,13 @@
     {
      "s": "S908185884",
      "page": "Ancestry Family Tree"
+    },
+    {
+     "s": "S908238623"
     }
+   ],
+   "aka": [
+    "Grace Fitzgerald"
    ]
   },
   "I262553312195": {
@@ -13404,40 +13454,6 @@
     }
    ]
   },
-  "I262558357977": {
-   "id": "I262558357977",
-   "given": "William",
-   "surname": "Kennington",
-   "sex": "M",
-   "famc": [
-    "F19"
-   ],
-   "fams": [],
-   "events": [
-    {
-     "type": "BAPM",
-     "label": "Baptism",
-     "date": "11 Jul 1720",
-     "sort": [
-      1720,
-      7,
-      11
-     ],
-     "place": "Middlesex, England",
-     "cites": [
-      {
-       "s": "S909478453"
-      }
-     ]
-    }
-   ],
-   "media": [],
-   "cites": [
-    {
-     "s": "S909478453"
-    }
-   ]
-  },
   "I262558358035": {
    "id": "I262558358035",
    "given": "Beterice",
@@ -15655,104 +15671,6 @@
     {
      "s": "S908185884",
      "page": "Ancestry Family Tree"
-    }
-   ]
-  },
-  "I262562601902": {
-   "id": "I262562601902",
-   "given": "Grace",
-   "surname": "Fitzgerald",
-   "sex": "U",
-   "famc": [
-    "F37"
-   ],
-   "fams": [],
-   "events": [
-    {
-     "type": "BIRT",
-     "label": "Birth",
-     "date": "1839",
-     "sort": [
-      1839,
-      0,
-      0
-     ],
-     "cites": [
-      {
-       "s": "S908238623"
-      }
-     ]
-    },
-    {
-     "type": "BAPM",
-     "label": "Baptism",
-     "date": "29 Mar 1839",
-     "sort": [
-      1839,
-      3,
-      29
-     ],
-     "place": "Limerick, Ireland",
-     "cites": [
-      {
-       "s": "S908238623"
-      }
-     ]
-    }
-   ],
-   "media": [],
-   "cites": [
-    {
-     "s": "S908238623"
-    }
-   ]
-  },
-  "I262562602028": {
-   "id": "I262562602028",
-   "given": "Eliza",
-   "surname": "Fitzgerald",
-   "sex": "U",
-   "famc": [
-    "F37"
-   ],
-   "fams": [],
-   "events": [
-    {
-     "type": "BIRT",
-     "label": "Birth",
-     "date": "1835",
-     "sort": [
-      1835,
-      0,
-      0
-     ],
-     "cites": [
-      {
-       "s": "S908238623"
-      }
-     ]
-    },
-    {
-     "type": "BAPM",
-     "label": "Baptism",
-     "date": "13 Oct 1835",
-     "sort": [
-      1835,
-      10,
-      13
-     ],
-     "place": "Limerick, Ireland",
-     "cites": [
-      {
-       "s": "S908238623"
-      }
-     ]
-    }
-   ],
-   "media": [],
-   "cites": [
-    {
-     "s": "S908238623"
     }
    ]
   },
@@ -24900,8 +24818,7 @@
    "husb": "I262552326856",
    "wife": "I262552326857",
    "chil": [
-    "I262552335782",
-    "I262552702876"
+    "I262552335782"
    ],
    "events": [
     {
@@ -24947,8 +24864,7 @@
     "I262558356808",
     "I262558358310",
     "I262558358312",
-    "I262558358311",
-    "I262558357977"
+    "I262558358311"
    ],
    "events": [
     {
@@ -25287,22 +25203,20 @@
    "chil": [
     "I262553312198",
     "I262553312199",
-    "I262562601902",
+    "I262553312194",
     "I262552326856",
     "I262553312192",
     "I262553312204",
     "I262553312201",
     "I262553312191",
     "I262553312193",
-    "I262553312194",
     "I262553312197",
     "I262553312195",
     "I262553312187",
     "I262553312202",
     "I262553312188",
     "I262553312203",
-    "I262553312189",
-    "I262562602028"
+    "I262553312189"
    ],
    "events": [
     {
@@ -25519,7 +25433,7 @@
   "F49": {
    "id": "F49",
    "husb": "I262552702972",
-   "wife": "I262552702876",
+   "wife": "I262553312193",
    "chil": [],
    "events": [
     {
@@ -25531,7 +25445,8 @@
       11,
       27
      ],
-     "place": "Ardpatrick, Limerick, Ireland"
+     "place": "Ardpatrick, Limerick, Ireland",
+     "note": "Ireland Select Marriages (Elizabeth Fitzgerald, 27 Nov 1867, Co. Limerick) and the civil index (1867, Kilmallock). By 1901 she was Eliza Hurley; in 1911 Eliza Ann Hurley, about 75, married in 1869 [sic]."
     }
    ]
   },
@@ -28524,6 +28439,16 @@
   ],
   "I262557289513": [
    "The Bessborough settlement of 9 December 1802 lists 'the Representative of Henry Brownrigg' at £37 0s 3d a year among the same tenants as the representative of Moses Kennington. So there was a Brownrigg family on the estate, as the tree's name for Moses's wife needs. Henry's relationship to Mary is not known."
+  ],
+  "I262553312193": [
+   "Eliza Fitzgerald, baptised 13 October 1835, merged with Eliza Anne: the same date and the same parents (Catholic register index: Maurice Fitzgerald and Mary Gubbins).",
+   "The 'Eliza Anne' with no surname or dates, once shown as a daughter of Maurice Fitzgerald the younger and Kate Byrne, was this Eliza Anne, his sister. Both entries had the same marriage, 27 November 1867, and the husband there is James Hurley; this Eliza Anne was Eliza Hurley in 1901 and 1911. A daughter of Maurice and Kate could not have married in 1867: they married in 1870, and the notice of Norah's wedding calls her Maurice's only daughter (Cork Examiner, 8 February 1896)."
+  ],
+  "I262553312194": [
+   "Grace Fitzgerald, baptised 29 March 1839, merged with Grace Agnes: the same date and the same parents (Catholic register index: Maurice Fitzgerald and Mary Gubbins)."
+  ],
+  "I262553312201": [
+   "'Ballinvrana', his birthplace, is taken to be Ballinvana, in the parish of Athneasy: four of his brothers and sisters (Margaret, Mary Teresa, William and Edward, 1843-48) are recorded there. Ballinvreena, about four kilometres away, is the other possibility: his brother Thomas died there in 1920."
   ]
  },
  "corrections": [
@@ -28654,7 +28579,11 @@
   "Catherine Kennington's birth corrected to 13 March 1691 from the typed register of St Nicholas Within.",
   "Moses Kennington (d. about 1795): first record found, as a deceased tenant in the Bessborough settlement of December 1802.",
   "Ralph Kennington of Corloughan: date of death corrected from 23 to 21 September 1905 (will calendar); 23 September was his burial.",
-  "Ellen Kennington (born about 1919) and Violet (died 1939) confirmed as one person, Eleanor Violet, from the burial list; burial dated 30 March 1939."
+  "Ellen Kennington (born about 1919) and Violet (died 1939) confirmed as one person, Eleanor Violet, from the burial list; burial dated 30 March 1939.",
+  "William Kennington, baptised in Middlesex in 1720, removed: the parents he was attached to were dead by 1649 (John agreed, 23 Dec 2026).",
+  "Merged Eliza Fitzgerald (I262562602028) into Eliza Anne Fitzgerald (I262553312193): Eliza Fitzgerald, baptised 13 October 1835, merged with Eliza Anne: the same date and the same parents (Catholic register index: Maurice Fitzgerald and Mary Gubbins).",
+  "Merged Grace Fitzgerald (I262562601902) into Grace Agnes Fitzgerald (I262553312194): Grace Fitzgerald, baptised 29 March 1839, merged with Grace Agnes: the same date and the same parents (Catholic register index: Maurice Fitzgerald and Mary Gubbins).",
+  "Merged Eliza Anne (I262552702876) into Eliza Anne Fitzgerald (I262553312193): The 'Eliza Anne' with no surname or dates, once shown as a daughter of Maurice Fitzgerald the younger and Kate Byrne, was this Eliza Anne, his sister. Both entries had the same marriage, 27 November 1867, and the husband there is James Hurley; this Eliza Anne was Eliza Hurley in 1901 and 1911. A daughter of Maurice and Kate could not have married in 1867: they married in 1870, and the notice of Norah's wedding calls her Maurice's only daughter (Cork Examiner, 8 February 1896)."
  ],
  "merged": {
   "I262552335896": "I262552335905",
@@ -28686,7 +28615,10 @@
   "I262558358551": "I262558358624",
   "I262599515964": "I262599515972",
   "I262599515969": "I262599090974",
-  "I262553185131": "I262552053401"
+  "I262553185131": "I262552053401",
+  "I262562602028": "I262553312193",
+  "I262562601902": "I262553312194",
+  "I262552702876": "I262553312193"
  },
  "living": [
   "I262552052739",

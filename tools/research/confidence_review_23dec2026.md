@@ -25,14 +25,21 @@ John asked for every parent-child link to be checked against the evidence added 
 The Piltown burial list reads "Eleanor Violet Kennington (19 yrs), The Avenue", 30 March 1939. She is the Ellen of the 1926 census. The site now calls her Eleanor Violet. **Not yet changed on Ancestry.**
 
 ## Map: what changed
-Dashed circles fell from 38 to 2, and 93 of the 95 places that had no position (among them "Ballyglassoon, Fiddown", with 28 events), and so were never drawn, now have one. `tools/research/geo_review_23dec2026.py` lists every decision. A circle is dashed now only when everything in it is approximate.
+Dashed circles fell from 38 to 2 (0 after John's answers below), and 93 of the 95 places that had no position (among them "Ballyglassoon, Fiddown", with 28 events), and so were never drawn, now have one. `tools/research/geo_review_23dec2026.py` lists every decision. A circle is dashed now only when everything in it is approximate.
 - Were in the wrong place: Newtown, Tipperary (near Nenagh; it is Castlejohn's census district), Comeragh (east of Tramore), Kilmore (Co. Cavan; William was a curate in Kerry), Dublin South (a registration district drawn at Tallaght).
-- Still dashed: Ballinvrana and Dunmore Upper. Registration districts and a few others are approximate too, but share a circle with a well-located place.
+- Registration districts and a few others are approximate too, but share a circle with a well-located place.
 - Not drawn: "Ballin?" (illegible in the index) and Ballydavid, Tipperary (parish not identified).
 - **When adding a place to the tree, add it to `data/geo.json` too, or it will not be drawn.** The script prints any that are missing.
 
-## Questions for John
-1. William Kennington, baptised in Middlesex in 1720, is attached to parents who died by 1649. Remove him?
-2. Probable duplicates: Eliza and Eliza Anne Fitzgerald (both 13 Oct 1835); Grace and Grace Agnes Fitzgerald (both 29 Mar 1839). Merge? Also an "Eliza Anne" with no surname or dates, child of Maurice and Kate Fitzgerald: who is she?
-3. Is Ballinvrana (Michael Fitzgerald, 1832) Ballinvana or Ballinvreena? They are about 4 km apart.
-4. Where exactly is Dunmore Upper? No townland of that name is listed.
+## John's answers (23 Dec 2026, afternoon): all applied on the site
+1. William Kennington (Middlesex, 1720) removed.
+2. Eliza merged into Eliza Anne Fitzgerald, and Grace into Grace Agnes.
+3. The "Eliza Anne" with no surname was the same Eliza Anne, sister of the younger Maurice, not his daughter: both entries had the marriage of 27 November 1867 (James Hurley). Merged; the evidence is in her notes.
+4. Ballinvrana is taken to be Ballinvana, by John's rule that these families stayed close together: four of Michael's brothers and sisters are recorded there.
+5. Dunmore Upper placed from John's coordinates, rounded to two decimals because a living relative lives there and the repo is public.
+
+People now 526; links 304 proven, 199 probable, 256 tentative. No circle is dashed on the map except where only a registration district or similar is known.
+
+**Not yet done on Ancestry:** items 1 to 3, and Eleanor Violet's name and burial date. Removing or merging people there needs John's go-ahead.
+
+**Open:** John asked which two Kennington brothers fought for 50 years. Nothing on file says. The only recorded quarrel is Moses of The Avenue (and his son James) against Richard the blacksmith, 1888-90, first cousins on the tree.
