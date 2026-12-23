@@ -418,11 +418,7 @@
    },
    {
     "t": "p",
-    "x": "The next generation won in the kitchen and the schoolroom. Olive was second for her white bread in 1931, when she was twelve, and first for sewing a year later. Her sister Emily won the bread prize in 1936 and again in 1937. In November 1936 Emily was also captain of the Carrick technical school camogie team, which lost to Mooncoin."
-   },
-   {
-    "t": "p",
-    "x": "Work changed too. In the autumn of 1926, when the British coal strike left the steam threshers without fuel, the Daniels of Blackbog were going round the farms with two petrol-driven ones. In January 1944 Jack Kennington lent a field at Corloughan for the Piltown ploughing match, and nineteen ploughmen entered."
+    "x": "The next generation won in the kitchen and the schoolroom, as a later section tells. Work changed too. In the autumn of 1926, when the British coal strike left the steam threshers without fuel, the Daniels of Blackbog were going round the farms with two petrol-driven ones. In January 1944 Jack Kennington lent a field at Corloughan for the Piltown ploughing match, and nineteen ploughmen entered."
    },
    {
     "t": "h",
@@ -438,24 +434,14 @@
     "x": "It was one course with two names. When [[IDANIELJOHN1896|John Daniels]] of Raheenarran died in 1972, the Kilkenny People recalled that the 'one time famous Blackbog point to point course ran mostly through his land'. In 1928 he, very probably, and his uncle [[IDANIELWILLIAMP1858|William Prior Daniel]] were among five neighbours who lent the ground, and six Daniels sat on the committee.{24} [[I262552053008|Olivia Carr]] grew up at Raheenarran, beside them. She was about sixteen when the races began."
    },
    {
-    "t": "row",
-    "n": 2
-   },
-   {
-    "t": "ev",
-    "ev": "ev-news-raheenaran-1935-point-to-point",
-    "cap": "The races 'at Raheenaran', with John Lavery in the crowd. Munster Express, 26 April 1935.",
-    "small": false
-   },
-   {
-    "t": "ev",
-    "ev": "ev-news-daniels-john-1972-obituary",
-    "cap": "John Daniels, whose land the course crossed. Kilkenny People, 1 September 1972.",
-    "small": false
-   },
-   {
     "t": "p",
     "x": "They were jumping races over about three and a half miles of hunting country, with high ground above the start and finish where the crowd could watch. There was a race for members of the hunt, a lightweight and a heavyweight race, a farmers' race, and in the early years one for ladies. In 1927 there were more than sixty entries, and the paper noted with interest that five of the six women rode astride. In 1928 fourteen horses started in the open lightweight, and most of the field had dropped out or fallen before the end."
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-blackbog-1927-lady-riders",
+    "cap": "The lady riders at Blackbog on 12 May 1927, before their race. The winner, Mrs Masters, was one of the five who rode astride.",
+    "small": false
    },
    {
     "t": "ev",
@@ -465,7 +451,23 @@
    },
    {
     "t": "p",
-    "x": "It was a fair as well as a race meeting. In 1934 there were hobby horses and chair-o-planes. In 1935 a record crowd included the painter Sir John Lavery, who was staying with his stepdaughter at Rossenarra House. In 1936 special buses were put on from Waterford, but snow covered the course on the morning of 21 April and everything was put off. When the races were finally run, two local horses fought out the members' race. Mr Cuddihy's All Alone beat Mr Tennyson's Rennie by a head."
+    "x": "It was a fair as well as a race meeting. In 1934 there were hobby horses and chair-o-planes. In 1935 a record crowd included the painter Sir John Lavery, who was staying with his stepdaughter at Rossenarra House. The Irish Independent printed his photograph beside a motor car, well wrapped up. In 1936 special buses were put on from Waterford, but snow covered the course on the morning of 21 April and everything was put off. When the races were finally run, two local horses fought out the members' race. Mr Cuddihy's All Alone beat Mr Tennyson's Rennie by a head."
+   },
+   {
+    "t": "row",
+    "n": 2
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-blackbog-1935-lavery",
+    "cap": "Sir John Lavery, centre, at the races in April 1935.",
+    "small": false
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-raheenaran-1935-point-to-point",
+    "cap": "The same meeting 'at Raheenaran'. Munster Express, 26 April 1935.",
+    "small": false
    },
    {
     "t": "p",
@@ -477,11 +479,68 @@
    },
    {
     "t": "p",
-    "x": "There was plenty to bet on. In 1951 the farmers' race was settled by a short head. In May 1954 the meeting was first put off for snow and fog, then run in a mist so thick that some horses were said to have gone off the course. In 1957 Prince Larry, a chestnut from the Magnier stable at Clonmel, won the maiden race and came out about an hour later to win the farmers' race as well. One writer thought no other meeting of its kind in the country had such a name in Leinster and Munster."
+    "x": "There was plenty to bet on. In 1951 the farmers' race was settled by a short head. In May 1954 the meeting was first put off for snow and fog, then run in a mist so thick that some horses were said to have gone off the course. In 1955 the Marquis of Waterford won the maiden race on Gundy Guy, by half a length, after three horses had come up the last twenty yards almost abreast. In 1957 Prince Larry, a chestnut from the Magnier stable at Clonmel, won the maiden race and came out about an hour later to win the farmers' race as well. One writer thought no other meeting of its kind in the country had such a name in Leinster and Munster."
    },
    {
     "t": "p",
     "x": "The last races found at Blackbog were on 5 May 1958. There were none in 1959. In 1960 the Harriers moved to a new course at Castletown, two miles from Carrick, and later they shared a meeting with the Kilkenny Hunt at Gowran Park.{25}"
+   },
+   {
+    "t": "h",
+    "x": "Prizes, parties and a missing light",
+    "id": "paper"
+   },
+   {
+    "t": "p",
+    "x": "Most of what the local papers printed about the family was small and cheerful. At the Piltown show the children of the blacksmith's house at The Avenue were hard to beat. [[IKENMARGARETA1918|Olive]] was second for white bread in 1931, at twelve, and first for sewing the next year. [[IKENEMILY1920|Emily]] was first for sewing in 1933, and won the bread prize in 1936 and 1937. [[IKENETHEL1915|Ethel]] was second for bread in 1935. [[IKENPHYLLIS1926|Phyllis]], the youngest, was first for knitting in 1937, aged eleven, and had a special prize for her sewing in 1938. That year the bread prize went to 'Mrs Kennington', who was probably their mother.{26}"
+   },
+   {
+    "t": "p",
+    "x": "Emily was also captain of the Carrick technical school camogie team. In November 1936 they lost to Mooncoin by two goals to a point, and the point was Emily's. They lost the return match too. That winter a J. Kennington of Piltown, probably her brother [[IKENJOHN1921|Johnny]], was in the school's boys' team, which beat Mooncoin by nine goals to seven."
+   },
+   {
+    "t": "row",
+    "n": 2
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-kennington-emily-1936-camogie",
+    "cap": "Emily's match, and her point from a seventy. Munster Express, 20 November 1936.",
+    "small": false
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-carr-olivia-1927-no-light",
+    "cap": "Olivia Carr in court, with seven others, for having no light. Kilkenny People, 8 October 1927.",
+    "small": false
+   },
+   {
+    "t": "p",
+    "x": "[[I262552053008|Olivia Carr]] made the paper for another reason. In October 1927, when she was twenty-one, the court at Kilmoganny fined her two shillings for being out in an 'unlighted vehicle'. It was most likely a bicycle. Seven of her neighbours were fined with her, and some of them paid more."
+   },
+   {
+    "t": "p",
+    "x": "One Sunday before Christmas 1934 the blacksmith's wife filled her house at The Avenue with more than sixty children. Father Christmas arrived, he said, by aeroplane. There was tea with oranges and sweet cakes. Phyllis, Emily and Olive danced a hornpipe and 'received a big ovation', and Olive and Emily acted in a play about a motor car."
+   },
+   {
+    "t": "ev",
+    "ev": "ev-kennington-olive-1934-concert",
+    "cap": "The party at The Avenue. Munster Express, 28 December 1934.",
+    "small": true
+   },
+   {
+    "t": "p",
+    "x": "The grown-ups had their luck as well. [[IKENRICHARD1908|Richard]] of Ballygowan won at card drives, and sat on the committee of the local milk suppliers' association in the 1950s. In December 1949 a T. Kennington of Kildalton, whom we cannot place, went to a card drive at Clogga school and came home with a bottle of whiskey and a Christmas cake."
+   },
+   {
+    "t": "p",
+    "x": "Then there was the Grand National. In March 1954 Mooncoin Hurling Club drew horses for its sweepstake, and an M. Kennington of Piltown drew one called Quite Naturally. Percy's brother [[I262557654412|Moses]], the racing man, is the likeliest M. A Waterford man drew Royal Tan, who won. Quite Naturally is not among the twenty-nine that ran.{27}"
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-kennington-1954-grand-national",
+    "cap": "The Mooncoin draw, printed the day before the race. Munster Express, 26 March 1954.",
+    "small": true
    },
    {
     "t": "h",
@@ -558,23 +617,13 @@
    },
    {
     "t": "p",
-    "x": "The newspapers of the 1930s catch the life they were leaving. One Sunday before Christmas 1934 the blacksmith's wife filled her house at The Avenue with more than sixty children. Father Christmas arrived, he said, by aeroplane, and Olive and Emily acted in a play about a motor car. Just over four years later their cousin [[IKENELLEN1919|Violet]] died at The Avenue, aged 19."
-   },
-   {
-    "t": "row",
-    "n": 2
-   },
-   {
-    "t": "ev",
-    "ev": "ev-kennington-olive-1934-concert",
-    "cap": "The party at The Avenue. Munster Express, 28 December 1934.",
-    "small": false
+    "x": "Not everyone had the chance to leave. Olive's cousin [[IKENELLEN1919|Violet]], Percy's youngest sister, died at The Avenue in March 1939, aged 19."
    },
    {
     "t": "ev",
     "ev": "al-bobby-olivia-blackbog",
     "cap": "Olivia Kennington and one of her sons outside Blackbog in the 1950s.",
-    "small": false
+    "small": true
    },
    {
     "t": "p",
@@ -770,6 +819,14 @@
    [
     "Race reports and notices: Munster Express, 21 April 1923, 16 May 1930, 27 April 1934, 17 April 1936, 19 April 1946 and 9 May 1958; Kilkenny People, 21 May 1927, 12 May 1951, 2 May 1953, 15 May 1954, 11 May 1957 and 30 January 1960; The Post, 22 April 1936; The Nation, 1 June 1936; The Nationalist, 11 April 1959 (Irish Newspaper Archives)",
     "https://irishnewsarchive.com/?a=d&d=KIP19540515.1.2"
+   ],
+   [
+    "Piltown show prizes: Munster Express, 18 September 1931, 16 September 1932, 15 September 1933, 20 September 1935, 18 September 1936, 17 September 1937 and 2 September 1938. Camogie and the boys' team: 20 November and 4 December 1936. Card drives: 18 October 1940, 30 December 1949, 2 March 1951 and 8 May 1953 (Irish Newspaper Archives)",
+    "https://irishnewsarchive.com/?a=d&d=MEX19370917.1.5"
+   ],
+   [
+    "Runners in the 1954 Grand National",
+    "https://en.wikipedia.org/wiki/1954_Grand_National"
    ]
   ]
  }

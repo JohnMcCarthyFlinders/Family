@@ -86,5 +86,17 @@ Method: proximity searches such as `"kickham enniscorthy"~8` work far better tha
 - John McCarthy: at Blackbog the family always spoke of the races as at Raheenarran. **Both names are one course.** "Raheenaran", MEX19350426.1.3; "Blackbog", KIP19350427.1.8, same meeting; course "ran mostly through" John Daniels's land at Raheenarran, KIP19720901.1.9; hunt over the course from Raheenarran, KIP19370403.1.9.
 - Reports read: 1923 (notice only), 1927 (KIP19270521.1.4), 1928, 1934 (MEX19340427.1.8, MEX19340511.1.8), 1935, 1936 (abandoned 21 April; run later, TNAT19360601.1.8), 1937 (notice), 1939 (IND19390508.1.8), 1940 (IEX19400503.1.9), 1946 (dance notice), 1947 (POST19470507.1.1), 1950 (IEX19500508.1.7), 1951, 1953 (preview), 1954, 1957, 1958. Nothing found for 1941-45.
 - Moved: none in 1959 (TNT19590411.1.13); Castletown Demesne from 11 Feb 1960 (KIP19600130.1.5); Gowran Park with the Kilkenny Hunt by 1973.
-- Photographs not copied (press copyright): Lavery at the races, IND19350425.1.5 (James A. Whelan's own account, EEC19780821.1.5); the lady riders of 1927, KIP19270521.1.4.
-- Still to read: 1924-26, 1929-33, 1938, 1948-49, 1952, 1955-56.
+- Photographs, now on the site under the 70-year rule: Lavery at the races, IND19350425.1.5 (James A. Whelan's own account, EEC19780821.1.5); the lady riders of 1927, KIP19270521.1.4.
+- The remaining years were searched later the same day; see the next entry.
+
+## 23 Dec 2026 (local papers, and Percy and Olivia's children)
+- **70-year rule (John McCarthy):** newspaper pictures are shown only up to 70 years after printing. `tools/newsprint_rule.py` applies it; preflight refuses to publish if it is broken. 30 cuttings from 1959-2013 moved to `withheld/newsprint/`; their entries stay as text. Family photographs and civil registers are not newsprint and are unaffected.
+- **Searched, 1930-57:** Kennington with Piltown and Kilmoganny (two-year steps), Carrick, Waterford, Kilkenny school prizes, Owning, Mullinavat, Kilmacow, Stoneyford; about 100 local pages read for the name.
+- **Percy and Olivia's children, 1944-80:** searched by first name, Blackbog, Kilmoganny, Stoneyford, Callan, Thomastown, school, Macra, badminton, table tennis, bank. **No school or sports report naming any of them for certain.**
+  - UNPROVED, not on the site: "M. E. Kennington", pass, Grade III, speech examinations (London Academy of Music and Dramatic Art), Presentation Convent, Carrick-on-Suir, MEX19530529.1.3. Margaret was 13. Ask whether she had a middle name in E, or elocution lessons.
+  - Left off the site, private to the family: MEX19610303.1.1 and WNS19610303.1.7; WNS19621218.1.3; KIP19900601.1.1.
+  - Not our Jim: the bridge player in Waterford (still playing Nov 2009) and Jim of Ballygowan, 1987.
+  - "Culleton, Kennington, Contractors, Raheenarran", ploughing, tilling, sowing and cutting: IFJ19680113.1.27. Which Kennington? He may be living, so not on the site.
+- **Used:** Olivia Carr's fine, KIP19271008.1.8; camogie, MEX19361120.1.8 and MEX19361204.1.8; boys' team, MEX19361204.1.5; Grand National draw, MEX19540326.1.12 (Quite Naturally is not among the 29 runners); prizes MEX19310918, 19320916, 19330915, 19350920, 19360918, 19370917, 19380902; T. Kennington, Kildalton, MEX19491230.1.8 (unplaced).
+- **Not used:** Wm Carr, Raheenarran, using a motor lorry for threshing, 1930 (MEX19301121.1.2, case withdrawn MEX19301212.1.3); break-in at Harry Daniels's farm, Blackbog, 1925 (MEX19250410.1.5); a man hurt threshing at Gortrush carried to "the Kennington family nearby", 1941 (MEX19411114.1.6).
+- **Races, remaining years:** 1924 (KIP19240503.1.5), 1925 (MEX19250403.1.5), 1930 (record entry, POST19300514.1.3), 1931, 1933, 1938, 1952 (IEX19520506.1.6), 1955 (POST19550504.1.3), 1956 (dance, MEX19560511.1.3) read; notices only for 1929 and 1949; nothing opened for 1926, 1932 or 1948. No Kennington or Carr named.

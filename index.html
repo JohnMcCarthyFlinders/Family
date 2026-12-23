@@ -261,6 +261,8 @@ details .body a{display:inline-block;margin:2px 10px 2px 0;font-size:14.5px}
 .th span{display:block;font-size:12px;padding:4px 6px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .evid .thumbs{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
 .evid .th img{height:130px;object-fit:contain;object-position:center;background:#fff}
+.th .held{display:flex;height:110px;align-items:center;justify-content:center;text-align:center;font-size:13px;color:var(--muted);background:var(--paper-2)}
+.evid .th .held{height:130px}
 .evid .th span{white-space:normal}
 .th:hover,.th.on{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
 .card.mcard{border-top-color:#5b4a3a;width:360px}
@@ -863,17 +865,17 @@ const CAT = {photo:"Photograph", portrait:"Portrait", document:"Document", heads
 const ICON = m => m.cat==="record"?"🔎":m.cat==="document"?"📄":m.cat==="headstone"?"🪦":"📷";
 function thumbs(list){
   return `<div class="thumbs">${list.map(m => `<button class="th" data-card="m:${m.id}" onclick="toggleCard('m','${m.id}')" title="${esc(m.title)}">
-    <img loading="lazy" src="${esc(m.thumb||m.file)}" alt="${esc(m.title)}"><span>${esc(m.title)}</span></button>`).join("")}</div>`;
+    ${m.held?`<i class="held">Newspaper, ${esc(m.year)}<br>text only</i>`:`<img loading="lazy" src="${esc(m.thumb||m.file)}" alt="${esc(m.title)}">`}<span>${esc(m.title)}</span></button>`).join("")}</div>`;
 }
 function mediaCard(k){
   const m = MEDIA[k];
   return `<article class="card mcard" data-key="m:${k}">
     <header><span class="seal sm pin">${ICON(m)}</span><div><h5>${esc(m.title)}</h5><small>${esc(CAT[m.cat]||"Image")}${m.date?` · ${esc(m.date)}`:""}${m.place?` · ${esc(m.place)}`:""}</small></div>
       <button class="x" title="Close card" onclick="toggleCard('m','${k}')">×</button></header>
-    <div class="cbody"><a href="${esc(m.file)}" target="_blank" rel="noopener" title="Open full size"><img class="full" src="${esc(m.file)}" alt="${esc(m.title)}"></a>
+    <div class="cbody">${m.held?`<p class="note">The cutting is not shown, because the newspaper is less than 70 years old and may still be in copyright. What it says is summarised here.</p>`:`<a href="${esc(m.file)}" target="_blank" rel="noopener" title="Open full size"><img class="full" src="${esc(m.file)}" alt="${esc(m.title)}"></a>`}
       ${m.desc?`<p>${esc(m.desc)}</p>`:""}
       <div class="tags">${m.people.filter(p=>P[p]).map(p=>`<button class="tag ${P[p].sex}" data-card="p:${p}" onclick="toggleCard('p','${p}')">${esc(name(P[p]))} <small>${esc(years(P[p]))}</small></button>`).join("")}</div>
-      ${m.url?`<p class="note">Captured from: ${esc(m.via||"")}. <a href="${esc(m.url)}" target="_blank" rel="noopener">Open the record ↗</a></p>`:m.via?`<p class="note">From the ${esc(m.via)}.</p>`:`<p class="note">From the family's Ancestry gallery.</p>`}
+      ${m.url?`<p class="note">${m.held?"Read in":"Captured from"}: ${esc(m.via||"")}. <a href="${esc(m.url)}" target="_blank" rel="noopener">Open the record ↗</a></p>`:m.via?`<p class="note">From the ${esc(m.via)}.</p>`:`<p class="note">From the family's Ancestry gallery.</p>`}
     </div></article>`;
 }
 
@@ -1234,7 +1236,7 @@ const mediaById = id => MEDIA[id];
 function essayFig(b){
   let src, cap = essayText(b.cap), credit = "", open = "", act = "";
   if (b.t === "ev"){
-    const m = mediaById(b.ev); if (!m) return "";
+    const m = mediaById(b.ev); if (!m || m.held) return "";
     src = m.file; act = `onclick="toggleCard('m','${m.id}')" style="cursor:zoom-in"`;
     credit = m.via ? esc(m.via) : "";
   } else {

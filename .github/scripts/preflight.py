@@ -46,8 +46,8 @@ except Exception as e:
 #    broken record images.
 try:
     ev = json.load(open("data/evidence.json", encoding="utf-8"))
-    missing = [e["file"] for e in ev if not os.path.exists(e.get("file", ""))]
-    missing += [e["thumb"] for e in ev if not os.path.exists(e.get("thumb", ""))]
+    missing = [e["file"] for e in ev if not e.get("held") and not os.path.exists(e.get("file", ""))]
+    missing += [e["thumb"] for e in ev if not e.get("held") and not os.path.exists(e.get("thumb", ""))]
     print(f"evidence.json: {len(ev)} records, {len(missing)} missing images")
     if missing:
         die(f"evidence.json points at files that are not in the repo: {missing[:5]}")
@@ -56,9 +56,15 @@ except FileNotFoundError:
 except Exception as e:
     die(f"data/evidence.json could not be read: {e}")
 
+# 3a. The 70-year rule: no newspaper picture less than 70 years old may be published.
+_r = subprocess.run([sys.executable, "-I", "tools/newsprint_rule.py", "--check"], capture_output=True, text=True)
+print(_r.stdout.strip() or _r.stderr.strip())
+if _r.returncode:
+    die(_r.stderr.strip())
+
 # 3b. Essays: every picture and every quoted record must exist.
 try:
-    evid = {e["id"] for e in json.load(open("data/evidence.json", encoding="utf-8"))}
+    evid = {e["id"] for e in json.load(open("data/evidence.json", encoding="utf-8")) if not e.get("held")}
     essays = json.load(open("data/essays.json", encoding="utf-8"))
     bad = [b.get("file") or b.get("ev") for x in essays for b in x["blocks"]
            if (b["t"] == "fig" and not os.path.exists(b["file"])) or (b["t"] == "ev" and b["ev"] not in evid)]

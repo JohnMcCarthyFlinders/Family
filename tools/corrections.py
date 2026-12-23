@@ -1094,6 +1094,7 @@ def apply(d):
     hurley_23dec2026(d)
     shows_23dec2026(d)
     races_23dec2026(d)
+    papers_23dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3599,6 +3600,17 @@ def races_23dec2026(d):
     note(J, "The 'one time famous Blackbog point to point course ran mostly through his land', and in his earlier years he was prominently associated with the Kilmoganny Harriers (Kilkenny People, 1 September 1972, page 9). He is very probably the J. Daniels who lent land for the races in 1928.")
     note(J, "Identified as George's son because the notice names a brother Joseph and a sister Lily; the 1911 household at Raheenarran has John, 15, Joseph, 8, and Elizabeth, 14. The notice also names a brother Frank, who is not in that household. William Prior Daniel, next door, had only Harry and Elizabeth.")
     note("I262552053010", "Remembered in the family for attending the races and liking a wager on the horses (John McCarthy, his grandson, 23 Dec 2026).")
+
+
+def papers_23dec2026(d):
+    """Local newspaper finds: prizes, camogie, a missing light, a sweepstake (23 Dec 2026). Runs once."""
+    note("I262552053008", "Fined two shillings at Kilmoganny District Court in October 1927, aged 21, as Olivia Carr of Raheenarran, for using an unlighted vehicle, most likely a bicycle (Kilkenny People, 8 October 1927, page 8).")
+    note("IKENEMILY1920", "Scored Carrick technical school's only point, from a seventy, as captain against Mooncoin in November 1936 (Munster Express, 20 November 1936, page 8). Third for apples in the Colonel Vaughan class, September 1934 (Munster Express, 7 September 1934, page 8).")
+    note("IKENETHEL1915", "Second for white pot bread at the Piltown show, September 1935 (Munster Express, 20 September 1935, page 5).")
+    note("IKENPHYLLIS1926", "First for knitting among the Piltown schoolchildren in September 1937, aged 11 (Munster Express, 17 September 1937, page 5), and a special prize for sewing in 1938 (2 September 1938, page 5). Danced a hornpipe with her sisters at the Christmas party of 1934.")
+    note("IKENJOHN1921", "Probably the J. Kennington of Piltown in the Carrick technical school boys' team that beat Mooncoin, late November 1936 (Munster Express, 4 December 1936, page 5).")
+    note("IKENRICHARD1908", "Second in the men's whist drive at Piltown in October 1940 (Munster Express, 18 October 1940, page 8). On the committee of the Pioneer branch of the creamery milk suppliers' association, 1954-55 (Munster Express, 12 February 1954 and 8 April 1955).")
+    note("I262557654412", "Possibly the 'M. Kennington, Piltown' who drew Quite Naturally in Mooncoin Hurling Club's Grand National sweepstake (Munster Express, 26 March 1954, page 12). Only the initial is given.")
 
 
 def lizzie_birth_21dec2026(d):

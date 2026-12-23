@@ -187,7 +187,8 @@
   "w": 440,
   "h": 1635,
   "url": "https://irishnewsarchive.com/?a=d&d=MEX20040206.1.8",
-  "via": "Munster Express, 6 February 2004, page 8 (read 22 Dec 2026)"
+  "via": "Munster Express, 6 February 2004, page 8 (read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-daniels-robert-1952-death",
@@ -226,7 +227,8 @@
   "w": 759,
   "h": 235,
   "url": "https://irishnewsarchive.com/?a=d&d=IND19660428.1.15",
-  "via": "Irish Independent, 28 April 1966, page 15 (read 22 Dec 2026)"
+  "via": "Irish Independent, 28 April 1966, page 15 (read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-mccarthy-1976-wedding",
@@ -246,7 +248,8 @@
   "w": 595,
   "h": 400,
   "url": "https://irishnewsarchive.com/?a=d&d=WNS19760903.1.9",
-  "via": "Waterford News and Star, 3 September 1976, page 9 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "Waterford News and Star, 3 September 1976, page 9 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-richard-1993-estate",
@@ -265,7 +268,8 @@
   "w": 413,
   "h": 666,
   "url": "https://irishnewsarchive.com/?a=d&d=IND19930501.1.20",
-  "via": "Irish Independent, 1 May 1993, page 20 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "Irish Independent, 1 May 1993, page 20 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-gertie-1986-notice",
@@ -284,7 +288,8 @@
   "w": 550,
   "h": 325,
   "url": "https://irishnewsarchive.com/?a=d&d=IPR19860912.1.2",
-  "via": "Irish Press, 12 September 1986, page 2 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "Irish Press, 12 September 1986, page 2 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-john-1959-ballygown",
@@ -306,7 +311,8 @@
   "w": 1170,
   "h": 1035,
   "url": "https://irishnewsarchive.com/?a=d&d=MEX19590227.1.14",
-  "via": "Munster Express, 27 February 1959, page 14 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "Munster Express, 27 February 1959, page 14 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-hannah-1948-ballygown",
@@ -597,7 +603,8 @@
   "w": 522,
   "h": 646,
   "url": "https://irishnewsarchive.com/?a=d&d=TNT19751108.1.7",
-  "via": "The Nationalist and Munster Times, 8 November 1975, page 7 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "The Nationalist and Munster Times, 8 November 1975, page 7 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-maria-1974-notice",
@@ -616,7 +623,8 @@
   "w": 462,
   "h": 237,
   "url": "https://irishnewsarchive.com/?a=d&d=IND19741223.1.15",
-  "via": "Irish Independent, 23 December 1974, page 15 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "Irish Independent, 23 December 1974, page 15 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-maria-1975-obituary",
@@ -642,7 +650,8 @@
   "w": 424,
   "h": 721,
   "url": "https://irishnewsarchive.com/?a=d&d=KIP19750103.1.9",
-  "via": "Kilkenny People, 3 January 1975, page 9 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "Kilkenny People, 3 January 1975, page 9 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-doreen-1984-notice",
@@ -662,7 +671,8 @@
   "w": 394,
   "h": 262,
   "url": "https://irishnewsarchive.com/?a=d&d=IPR19840410.1.2",
-  "via": "Irish Press, 10 April 1984, page 2 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "Irish Press, 10 April 1984, page 2 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-james-1961-notice",
@@ -681,7 +691,8 @@
   "w": 1190,
   "h": 490,
   "url": "https://irishnewsarchive.com/?a=d&d=IPR19610725.1.2",
-  "via": "Irish Press, 25 July 1961, page 2 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "Irish Press, 25 July 1961, page 2 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-violet-1939-death",
@@ -743,7 +754,8 @@
   "w": 417,
   "h": 445,
   "url": "https://irishnewsarchive.com/?a=d&d=SIN20131215.1.33",
-  "via": "Sunday Independent, 15 December 2013, page 33 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "Sunday Independent, 15 December 2013, page 33 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-william-2004-notice",
@@ -762,7 +774,8 @@
   "w": 422,
   "h": 282,
   "url": "https://irishnewsarchive.com/?a=d&d=IND20040913.1.23",
-  "via": "Irish Independent, 13 September 2004, page 23 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "Irish Independent, 13 September 2004, page 23 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-jim-2009-obituary",
@@ -781,7 +794,8 @@
   "w": 1370,
   "h": 675,
   "url": "https://irishnewsarchive.com/?a=d&d=ARG20090812.1.69",
-  "via": "The Argus (Dundalk), 12 August 2009, page 69 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "The Argus (Dundalk), 12 August 2009, page 69 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-olivia-1972-anniversary",
@@ -801,7 +815,8 @@
   "w": 243,
   "h": 133,
   "url": "https://irishnewsarchive.com/?a=d&d=MEX19720714.1.6",
-  "via": "Munster Express, 14 July 1972, page 6 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "Munster Express, 14 July 1972, page 6 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-olivia-1970-notice",
@@ -821,7 +836,8 @@
   "w": 1175,
   "h": 665,
   "url": "https://irishnewsarchive.com/?a=d&d=IND19700709.1.15",
-  "via": "Irish Independent, 9 July 1970, page 15 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "Irish Independent, 9 July 1970, page 15 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-percy-1993-notice",
@@ -840,7 +856,8 @@
   "w": 452,
   "h": 275,
   "url": "https://irishnewsarchive.com/?a=d&d=IND19931009.1.22",
-  "via": "Irish Independent, 9 October 1993, page 22 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "Irish Independent, 9 October 1993, page 22 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-kennington-percy-1993-obituary",
@@ -864,7 +881,8 @@
   "w": 393,
   "h": 1018,
   "url": "https://irishnewsarchive.com/?a=d&d=KIP19931112.1.4",
-  "via": "Kilkenny People, 12 November 1993, page 4 (Irish Newspaper Archives, read 22 Dec 2026)"
+  "via": "Kilkenny People, 12 November 1993, page 4 (Irish Newspaper Archives, read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-kennington-olive-left-for-england",
@@ -2984,7 +3002,8 @@
   "w": 377,
   "h": 180,
   "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/104-kmccarthy-1963.jpg",
-  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019",
+  "held": true
  },
  {
   "id": "ev-oih-tom-mccarthy-1968",
@@ -3003,7 +3022,8 @@
   "w": 829,
   "h": 784,
   "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/102-thmccarthy-1968.jpg",
-  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019",
+  "held": true
  },
  {
   "id": "ev-oih-pj-mccarthy-1930",
@@ -3061,7 +3081,8 @@
   "w": 298,
   "h": 482,
   "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/42-pmccarthy-1997.jpg",
-  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019",
+  "held": true
  },
  {
   "id": "ev-oih-robert-g-mccarthy-1967",
@@ -3081,7 +3102,8 @@
   "w": 435,
   "h": 660,
   "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/101-rbmccarthy-1967.jpg",
-  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019",
+  "held": true
  },
  {
   "id": "ev-oih-norah-mccarthy-1930",
@@ -3120,7 +3142,8 @@
   "w": 319,
   "h": 190,
   "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/110-nmccarthy-2003.jpg",
-  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019",
+  "held": true
  },
  {
   "id": "ev-oih-jack-maccarthy-1920s",
@@ -3184,7 +3207,8 @@
   "w": 659,
   "h": 472,
   "url": "https://www.ouririshheritage.org/wp-content/uploads/2020/12/100-jkmccarthy-1976.jpg",
-  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019",
+  "held": true
  },
  {
   "id": "ev-oih-mary-anne-fitzgerald-1922",
@@ -3265,7 +3289,8 @@
   "w": 455,
   "h": 208,
   "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/eilyfitzgerald250859.jpg",
-  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019",
+  "held": true
  },
  {
   "id": "ev-oih-mary-t-roche-1966",
@@ -3284,7 +3309,8 @@
   "w": 421,
   "h": 164,
   "url": "https://www.ouririshheritage.org/wp-content/uploads/2019/07/marytroche-1966.jpg",
-  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019"
+  "via": "Kilfinane Coshlea Historical Society, 1911 Census Project (ouririshheritage.org), compiled by Elaine Goggin, 2019",
+  "held": true
  },
  {
   "id": "ev-ahern-michael-1836-killeagh-baptism",
@@ -4526,7 +4552,8 @@
   "w": 858,
   "h": 680,
   "url": "https://irishnewsarchive.com/?a=d&d=IND20031129.1.35",
-  "via": "Irish Independent, 29 November 2003, page 35 (read 22 Dec 2026)"
+  "via": "Irish Independent, 29 November 2003, page 35 (read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-odea-olive-2002-notice",
@@ -4546,7 +4573,8 @@
   "w": 460,
   "h": 715,
   "url": "https://irishnewsarchive.com/?a=d&d=WTO20020123.1.37",
-  "via": "Waterford Today, 23 January 2002, page 37 (read 22 Dec 2026)"
+  "via": "Waterford Today, 23 January 2002, page 37 (read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-power-john-1955-obituary",
@@ -4928,7 +4956,8 @@
   "w": 710,
   "h": 1148,
   "url": "https://irishnewsarchive.com/?a=d&d=EEC19670502.1.2",
-  "via": "Evening Echo, 2 May 1967, page 2 (read 22 Dec 2026)"
+  "via": "Evening Echo, 2 May 1967, page 2 (read 22 Dec 2026)",
+  "held": true
  },
  {
   "id": "ev-news-mccarthy-fitzgerald-1896",
@@ -6008,6 +6037,96 @@
   "w": 702,
   "h": 497,
   "url": "https://irishnewsarchive.com/?a=d&d=KIP19720901.1.9",
-  "via": "Kilkenny People, 1 September 1972, page 9 (Irish Newspaper Archives, read 23 Dec 2026)"
+  "via": "Kilkenny People, 1 September 1972, page 9 (Irish Newspaper Archives, read 23 Dec 2026)",
+  "held": true
+ },
+ {
+  "id": "ev-news-blackbog-1927-lady-riders",
+  "file": "media/evidence/news-blackbog-1927-lady-riders.jpg",
+  "thumb": "media/evidence/thumb/news-blackbog-1927-lady-riders.jpg",
+  "title": "Lady riders at the Blackbog races, May 1927",
+  "cat": "record",
+  "date": "12 May 1927",
+  "place": "Blackbog, Kilmoganny, Kilkenny, Ireland",
+  "desc": "The six riders in the ladies' race, photographed by Poole of Waterford before the start. Five of the six rode astride.",
+  "year": 1927,
+  "people": [],
+  "prim": [],
+  "w": 1399,
+  "h": 1276,
+  "url": "https://irishnewsarchive.com/?a=d&d=KIP19270521.1.4",
+  "via": "Kilkenny People, 21 May 1927, page 4 (Irish Newspaper Archives, read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-news-blackbog-1935-lavery",
+  "file": "media/evidence/news-blackbog-1935-lavery.jpg",
+  "thumb": "media/evidence/thumb/news-blackbog-1935-lavery.jpg",
+  "title": "Sir John Lavery at the races, April 1935",
+  "cat": "record",
+  "date": "Apr 1935",
+  "place": "Blackbog, Kilmoganny, Kilkenny, Ireland",
+  "desc": "The painter, centre, at the Kilmoganny point-to-point with his stepdaughter Mrs McEnery and her husband John McEnery, of Rossenarra House.",
+  "year": 1935,
+  "people": [],
+  "prim": [],
+  "w": 964,
+  "h": 1206,
+  "url": "https://irishnewsarchive.com/?a=d&d=IND19350425.1.5",
+  "via": "Irish Independent, 25 April 1935, page 6 of the paper (Irish Newspaper Archives, read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-news-carr-olivia-1927-no-light",
+  "file": "media/evidence/news-carr-olivia-1927-no-light.jpg",
+  "thumb": "media/evidence/thumb/news-carr-olivia-1927-no-light.jpg",
+  "title": "Olivia Carr fined for having no light, October 1927",
+  "cat": "record",
+  "date": "5 Oct 1927",
+  "place": "Kilmoganny, Kilkenny, Ireland",
+  "desc": "Kilmoganny District Court: among those fined for using unlighted vehicles, Olivia Carr, Raheenarran, two shillings.",
+  "year": 1927,
+  "people": [
+   "I262552053008"
+  ],
+  "prim": [],
+  "w": 862,
+  "h": 1219,
+  "url": "https://irishnewsarchive.com/?a=d&d=KIP19271008.1.8",
+  "via": "Kilkenny People, 8 October 1927, page 8 (Irish Newspaper Archives, read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-emily-1936-camogie",
+  "file": "media/evidence/news-kennington-emily-1936-camogie.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-emily-1936-camogie.jpg",
+  "title": "Emily Kennington, camogie captain, November 1936",
+  "cat": "record",
+  "date": "Nov 1936",
+  "place": "Carrick-on-Suir, Tipperary, Ireland",
+  "desc": "Carrick lost to Mooncoin by 2-0 to 0-1. E. Kennington scored Carrick's only point, from a seventy, and Emily Kennington is named as captain.",
+  "year": 1936,
+  "people": [
+   "IKENEMILY1920"
+  ],
+  "prim": [],
+  "w": 642,
+  "h": 1133,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19361120.1.8",
+  "via": "Munster Express, 20 November 1936, page 8 (Irish Newspaper Archives, read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-1954-grand-national",
+  "file": "media/evidence/news-kennington-1954-grand-national.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-1954-grand-national.jpg",
+  "title": "The Mooncoin Hurling Club draw on the Grand National, March 1954",
+  "cat": "record",
+  "date": "26 Mar 1954",
+  "place": "Mooncoin, Kilkenny, Ireland",
+  "desc": "M. Kennington of Piltown drew Quite Naturally. The initial fits Moses, who followed racing, but others in the family share it.",
+  "year": 1954,
+  "people": [],
+  "prim": [],
+  "w": 559,
+  "h": 1382,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19540326.1.12",
+  "via": "Munster Express, 26 March 1954, page 12 (Irish Newspaper Archives, read 23 Dec 2026)"
  }
 ]

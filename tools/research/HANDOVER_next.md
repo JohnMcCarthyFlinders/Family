@@ -57,3 +57,5 @@ Violet (d. 1939) is settled: she is the Ellen of the 1926 census, Eleanor Violet
 
 ## 6. Where things are
 `HOWTO_sources.md` (reading the record sites), `kennington_weak_links.md`, `newspapers_log.md`, `ancestry_sync.md`, `census_log.md`, `census_gaps.md`, `hints_log.md`, `TODO_later.md`, `README.md` (pipeline and row tracker), `HANDOVER_gen5_Carr.md` (older).
+
+**Newspaper pictures, 23 Dec 2026:** after adding any cutting, run `python3 -I tools/newsprint_rule.py` before `sides.py`. It hides pictures of newsprint less than 70 years old.
