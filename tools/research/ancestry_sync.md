@@ -358,4 +358,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 
 23 Dec, FamilySearch run: images for galleries of Moses 262557289512 (Bessborough 1802, two), Moses 262553185312 (licence 1825), Henry 262557289522 (1810), John 262557289516 (1812), Lizzie 262557103919 (settlement 1904).
 
-23 Dec, full-text run 2: images for galleries of Ralph 262557081310 (probate 1905), John 262557103933 (1908 and 1910 deeds), Robert 262557289518 (1826), and Richard the blacksmith (1912; find his id in the tree). Ralph's death date there NOT changed: 23 Sep 1905, should be 21 Sep.
+23 Dec, full-text run 2: images for galleries of Ralph 262557081310 (probate 1905), John 262557103933 (1908 and 1910 deeds), Robert 262557289518 (1826), and Richard the blacksmith 262823388087 (1912). All uploaded. Ralph's death date there NOT changed: 23 Sep 1905, should be 21 Sep.
