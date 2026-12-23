@@ -359,3 +359,9 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 23 Dec, FamilySearch run: images for galleries of Moses 262557289512 (Bessborough 1802, two), Moses 262553185312 (licence 1825), Henry 262557289522 (1810), John 262557289516 (1812), Lizzie 262557103919 (settlement 1904).
 
 23 Dec, full-text run 2: images for galleries of Ralph 262557081310 (probate 1905), John 262557103933 (1908 and 1910 deeds), Robert 262557289518 (1826), and Richard the blacksmith 262823388087 (1912). All uploaded. Ralph's death date changed there from 23 to 21 Sep 1905 with John's approval; burial left at 23 Sep.
+
+## 23 Dec 2026 (afternoon), with John's yes
+- [x] William Kennington (262558357977, Middlesex baptism 1720) deleted.
+- [x] The Eliza Anne with no surname (262552702876) unlinked from Maurice (1840) and Kate, then merged into Eliza Anne Fitzgerald 262553312193. The Eliza and Grace duplicates had been merged there already.
+- [x] James Hurley (262552702972) moved from husband to father of William Hurley (262823560074), from the 1867 marriage index. The site had James as the husband; corrected in `hurley_23dec2026`.
+- [x] Ellen Kennington (262823366526) renamed Eleanor Violet: death Mar 1939, burial 30 Mar 1939, also known as Violet and Ellen.

@@ -283,6 +283,7 @@ _both("probable", "The civil birth index (26 September 1871) names John McCarthy
 _both("tentative", "From other people's trees. No baptism can prove it: the Catholic registers of Kilfinane begin in June 1832, after he was born.", "I262552336254", "I262552668185")
 _both("proven", "Named as a son in the report of Nora MacCarthy's funeral (1945) and as a brother in Col. J. M. MacCarthy's obituary (1976).", "I262553183441")
 _both("proven", "1926 census, Kilfinnane: daughter of Nora McCarthy, widow of Thomas Patrick; also named as a daughter in the report of Nora's funeral (1945).", "I262553183444")
+_r("probable", "The index of the 1867 marriage names William Hurley's father as James. The register itself has not been read.", "I262823560074>I262552702972")
 _both("probable", "The Catholic register index of the baptism names Maurice Fitzgerald and Mary Gubbins; the original entry hasn't been read.", "I262553312193", "I262553312194")
 _both("probable", "Baptised on 20 December 1846 (Catholic register). He farmed Mortlestown after Maurice, and a William Fitzgerald of Mortlestown was present at Maurice's death in 1878.", "I262553312187")
 _both("probable", "He carried Mary Teresa Gubbins's surname as a middle name, and a J. G. Fitzgerald witnessed the marriage of Maurice's son in 1870. No baptism read yet.", "I262553312188")

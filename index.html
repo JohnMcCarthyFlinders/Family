@@ -324,6 +324,38 @@ details .body a{display:inline-block;margin:2px 10px 2px 0;font-size:14.5px}
 
 body>footer{font-size:12.5px;color:var(--muted);padding:6px 20px;border-top:1px solid var(--rule);background:var(--paper-2)}
 .menu{display:none}
+/* Essays */
+@media (min-width:861px) and (max-width:1480px){ #nav a{padding-left:8px;padding-right:8px} .search input{width:150px} }
+.ecards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.ecard{display:block;background:var(--card);border:1px solid var(--rule);border-radius:6px;overflow:hidden;color:var(--ink)}
+.ecard:hover{border-color:var(--green);text-decoration:none}
+.ecard img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.ecard span{display:block;padding:14px 16px 16px;font-size:15.5px}
+.ecard b{display:block;font:600 25px/1.1 var(--serif);color:var(--green)}
+.ecard i{display:block;color:var(--muted);margin:3px 0 8px}
+.essay{max-width:900px}
+.essay > p,.essay > h3,.essay > .eback,.essay > h2,.essay > .etoc,.essay > .cites,.essay > .etable{max-width:680px;margin-left:auto;margin-right:auto}
+.essay > p{font-size:18px;line-height:1.62;margin-top:0;margin-bottom:18px}
+.essay > h2{font:600 46px/1.05 var(--serif);margin-top:6px;margin-bottom:4px;color:var(--ink)}
+.essay > p.esub{font:italic 500 21px var(--serif);color:var(--muted);margin-bottom:18px}
+.essay > h3{font-size:29px;margin-top:44px;margin-bottom:14px;scroll-margin-top:14px}
+.eback{display:block;font-size:14px;font-weight:600}
+.etoc{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14.5px;padding:10px 0 12px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:26px}
+.ef{margin:26px auto;max-width:680px} .ef.wide{max-width:none} .ef.small{max-width:380px}
+.ef-pic{position:relative} .ef img{display:block;width:100%;height:auto;border:1px solid var(--rule);background:var(--card)}
+.ef.rec img{padding:6px;max-height:560px;object-fit:contain}
+.ef figcaption{font-size:14.5px;line-height:1.45;color:var(--ink);margin-top:7px}
+.ef .cr{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;overflow-wrap:anywhere} .ef .cr a{color:var(--muted);text-decoration:underline}
+.ef-pic i{position:absolute;transform:translate(-50%,-50%);width:20px;height:20px;border-radius:50%;background:#7a1c16;color:#fff;font:600 12.5px/20px var(--sans);text-align:center;box-shadow:0 0 0 2px rgba(255,253,248,.9);pointer-events:none}
+.efrow{display:flex;gap:20px;align-items:flex-start;margin:26px 0} .efrow .ef img{max-height:440px;object-fit:contain} .efrow .ef{flex:1 1 0;min-width:0;margin:0;max-width:none}
+.etable{margin-top:30px;margin-bottom:30px;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px 20px}
+.etable h4{margin:0 0 8px;font:600 21px var(--serif);color:var(--green)} .etable dl{margin:0}
+.etable dl div{display:grid;grid-template-columns:84px 1fr;gap:12px;padding:8px 0;border-top:1px solid var(--paper-2);font-size:15.5px}
+.etable dt{color:var(--gold);font-weight:600} .etable dd{margin:0} .etable dd b{display:block}
+@media (max-width:860px){
+  .essay > h2{font-size:36px} .essay > p{font-size:17px} .efrow{flex-direction:column;gap:24px} .efrow .ef{width:100%}
+  .ef-pic i{width:18px;height:18px;font:600 11px/18px var(--sans)}
+}
 @media (max-width:860px){
   aside{position:fixed;top:0;bottom:0;left:0;z-index:30;transform:translateX(-100%);transition:transform .2s;box-shadow:4px 0 20px rgba(0,0,0,.2)}
   aside.open{transform:none}
@@ -351,6 +383,7 @@ body>footer{font-size:12.5px;color:var(--muted);padding:6px 20px;border-top:1px 
     <a href="#/person" data-v="person">Person</a>
     <a href="#/chart" data-v="chart">Tree chart</a>
     <a href="#/map" data-v="map">Map</a>
+    <a href="#/essays" data-v="essays">Essays</a>
     <a href="#/lifespans" data-v="lifespans">Lifespans</a>
     <a href="#/surnames" data-v="surnames">Surnames</a>
     <a href="#/places" data-v="places">Places</a>
@@ -557,7 +590,7 @@ function viewPerson(id){
       const side = pt ? `<figure class="pic"><img src="${esc(pt.file)}" alt="${esc(pt.title)}" style="aspect-ratio:auto;max-height:340px;object-fit:contain;background:#1d1d1a;cursor:pointer" onclick="toggleCard('m','${pt.id}')"><figcaption>${esc(pt.title)} · family photograph</figcaption></figure>${pl?`<button class="btn" style="margin-top:8px" data-card="pl:${pl.key}" onclick="toggleCard('pl','${pl.key}')">📍 ${esc(pl.name.split(",")[0])}</button>`:""}`
         : picsOf(id)[0] ? (q => `<figure class="pic"><a href="${fileUrl(q.file)}" target="_blank" rel="noopener"><img loading="lazy" src="${imgUrl(q.file)}" alt="${esc(q.title)}" style="aspect-ratio:auto"></a><figcaption>${esc(q.title)} · ${picCredit(q)}</figcaption></figure>`)(picsOf(id)[0]) + (pl?`<button class="btn" style="margin-top:8px" data-card="pl:${pl.key}" onclick="toggleCard('pl','${pl.key}')">Pin place card</button>`:"")
         : pl ? `${figure(pl)}<button class="btn" style="margin-top:8px" data-card="pl:${pl.key}" onclick="toggleCard('pl','${pl.key}')">Pin place card</button>` : "";
-      return `<section class="biosec ${side?"":"noimg"}"><div><h3>Biography</h3><div class="bio">${bioHtml(id)}</div>${linksHtml(id)}</div>${side?`<div>${side}</div>`:""}</section>`; })()}
+      return `<section class="biosec ${side?"":"noimg"}"><div><h3>Biography</h3><div class="bio">${bioHtml(id)}</div>${essaysOn(id).map(e => `<p class="note">Also in the essay <a href="#/essays/${e.id}">${esc(e.title)}</a>.</p>`).join("")}${linksHtml(id)}</div>${side?`<div>${side}</div>`:""}</section>`; })()}
     ${(()=>{ const qs = picsOf(id).slice(portraitOf(id) ? 0 : 1); if (!qs.length) return "";
       return `<section class="gal pics"><h3>Places and times</h3><p class="note">${R[id] ? "Pictures of places and events in this person's life" : "Pictures of a place in this person's life"}, from Wikimedia Commons. Click one to see it full size.</p><div class="picgrid">${qs.map(q => `<figure><a href="${fileUrl(q.file)}" target="_blank" rel="noopener"><img loading="lazy" src="${imgUrl(q.file, 480)}" alt="${esc(q.title)}"></a><figcaption><b>${esc(q.title)}</b><br>${picCredit(q)}</figcaption></figure>`).join("")}</div></section>`; })()}
     ${(()=>{ const all = MEDIA_BY[id]||[], ph = all.filter(m=>m.cat!=="record"), rc = all.filter(m=>m.cat==="record");
@@ -1188,6 +1221,59 @@ function setupDesk(){
 }
 const cardBtn = id => `<button class="cbtn" data-card="p:${id}" title="Pin a card" onclick="event.preventDefault();event.stopPropagation();toggleCard('p','${id}')">❐</button>`;
 
+/* ---------- essays: data/essays.json, written by the scripts in tools/essays/ ---------- */
+let ESSAYS = [];
+const essaysOn = id => ESSAYS.filter(e => e.blocks.some(b => b.x && b.x.includes(`[[${id}|`)));
+function essayText(s){
+  return esc(s)
+    .replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, (m, id, w) => P[id] ? `<a href="#/person/${id}">${w}</a>` : w)
+    .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
+    .replace(/\{(\d+)\}/g, (m, n) => `<sup><a href="#es-${n}" onclick="document.getElementById('es-${n}').scrollIntoView({behavior:'smooth',block:'center'});return false" aria-label="Source ${n}">${n}</a></sup>`);
+}
+const mediaById = id => MEDIA[id];
+function essayFig(b){
+  let src, cap = essayText(b.cap), credit = "", open = "", act = "";
+  if (b.t === "ev"){
+    const m = mediaById(b.ev); if (!m) return "";
+    src = m.file; act = `onclick="toggleCard('m','${m.id}')" style="cursor:zoom-in"`;
+    credit = m.via ? esc(m.via) : "";
+  } else {
+    src = b.file;
+    credit = b.url ? `<a href="${esc(encodeURI(b.url))}" target="_blank" rel="noopener">${esc(b.credit)}</a>` : esc(b.credit || "");
+  }
+  const marks = (b.marks || []).map(([x, y, n]) => `<i style="left:${(x/b.w*100).toFixed(2)}%;top:${(y/b.h*100).toFixed(2)}%">${n}</i>`).join("");
+  const img = `<img loading="lazy" src="${esc(src)}" alt="${esc(b.cap.replace(/\*\*|\{\d+\}/g, ""))}" ${act}>`;
+  const pic = `<div class="ef-pic">${!act ? `<a href="${esc(src)}" target="_blank" rel="noopener" title="Open the picture">${img}</a>` : img}${marks}</div>`;
+  return `<figure class="ef ${b.wide ? "wide" : ""} ${b.small ? "small" : ""} ${b.t === "ev" ? "rec" : ""}">${pic}<figcaption>${cap}${credit ? `<span class="cr">${credit}</span>` : ""}</figcaption></figure>`;
+}
+function viewEssays(id){
+  const e = ESSAYS.find(x => x.id === id);
+  if (!e){
+    $("#main").innerHTML = `<div class="page"><h3>Essays</h3><p class="lede">Longer pieces on the family and the times its people lived through, written from the records on this site.</p>
+      <div class="ecards">${ESSAYS.map(x => `<a class="ecard" href="#/essays/${x.id}"><img src="${esc(x.hero)}" alt=""><span><b>${esc(x.title)}</b><i>${esc(x.sub)}</i>${esc(x.intro)}</span></a>`).join("") || `<p class="empty">No essays on this side of the family yet.</p>`}</div></div>`;
+    $("#main").scrollTop = 0; document.title = `Essays · ${D.name}`; return;
+  }
+  let out = "";
+  for (let i = 0; i < e.blocks.length; i++){
+    const b = e.blocks[i];
+    if (b.t === "h") out += `<h3 id="sec-${b.id}">${esc(b.x)}</h3>`;
+    else if (b.t === "p") out += `<p>${essayText(b.x)}</p>`;
+    else if (b.t === "row") { out += `<div class="efrow">${e.blocks.slice(i+1, i+1+b.n).map(essayFig).join("")}</div>`; i += b.n; }
+    else if (b.t === "table") out += `<div class="etable"><h4>${esc(b.cap)}</h4><dl>${b.rows.map(r => `<div><dt>${esc(r[0])}</dt><dd><b>${esc(r[1])}</b>${esc(r[2])}</dd></div>`).join("")}</dl></div>`;
+    else out += essayFig(b);
+  }
+  const go = h => `document.getElementById('sec-${h}').scrollIntoView({behavior:'smooth'});return false`;
+  $("#main").innerHTML = `<article class="page essay"><a class="eback" href="#/essays">Essays</a>
+    <h2>${esc(e.title)}</h2><p class="esub">${esc(e.sub)}</p>
+    <div class="etoc" role="navigation" aria-label="In this essay">${e.blocks.filter(b => b.t === "h").map(b => `<a href="#" onclick="${go(b.id)}">${esc(b.x)}</a>`).join("")}</div>
+    ${out}
+    <section class="cites"><h3>Sources</h3><p class="note">Facts about family members come from the records on their own pages. These are the other sources, and the main documents.</p>
+      <ol>${e.sources.map((s, i) => `<li id="es-${i+1}">${s[1] ? `<a href="${esc(s[1])}"${s[1][0] === "#" ? "" : ` target="_blank" rel="noopener"`}>${esc(s[0])}</a>` : esc(s[0])}</li>`).join("")}</ol>
+      <p class="note">Written ${esc(e.date)}.</p></section></article>`;
+  $("#main").scrollTop = 0;
+  document.title = `${e.title} · ${D.name}`;
+}
+
 /* ---------- router ---------- */
 function showHelp(){
   const who = esc(P[HOME]?.given || "");
@@ -1199,6 +1285,7 @@ function showHelp(){
       <li><b>The tree.</b> You start on the family tree. Drag to move around and scroll or pinch to zoom. Ancestors spread out to the left.</li>
       <li><b>Click any name</b> to open a short summary card. Click the name at the top of the card, or <b>“Read the full entry”</b>, for the full biography, records and family.</li>
       <li><b>Map</b> shows where everyone was born, married, lived and was buried, coloured by religion. Click a circle to see who was there.</li>
+      <li><b>Essays</b> tell the longer story of a family, with maps and pictures from the time.</li>
       <li><b>Search</b> (top right) finds anyone by name. The list on the left is everyone, grouped by surname.</li>
       <li><b>How sure is each link?</b> On the tree, the line from each person to each parent is coloured and marked: <span class="cb cb-proven">✓</span> <b>proven</b> (an original record names the parent, or the family knows it first-hand), <span class="cb cb-probable">≈</span> <b>probable</b> (a record index or good indirect evidence) and <span class="cb cb-tentative">?</span> <b>tentative</b> (from other people's trees or tradition; needs research). A line of descent is only as strong as its weakest link.</li>
       <li>Each full entry ends with <b>Sources</b> and an optional <b>Research notes</b> panel for anyone who wants to check the evidence.</li>
@@ -1226,6 +1313,7 @@ function route(){
   else if (view === "surnames") viewSurnames();
   else if (view === "places") viewPlaces();
   else if (view === "sources") viewSources(arg);
+  else if (view === "essays") viewEssays(arg);
   else viewPerson(focus);
   markSidebar();
   renderDesk();
@@ -1272,7 +1360,9 @@ const getJSON = async u => {
   if (SITE_KEY) { const r = await fetch(u + ".enc", {cache:"no-cache"}); if (!r.ok) throw 0; return JSON.parse(new TextDecoder().decode(await decryptBuf(await r.arrayBuffer()))); }
   const r = await fetch(u, {cache:"no-cache"}); if (!r.ok) throw 0; return r.json();
 };
-unlock().then(() => Promise.all([DD+"tree.json",DD+"research.json","data/places.json","data/geo.json",DD+"media.json",DD+"religion.json",DD+"evidence.json",DD+"pics.json",DD+"certainty.json"].map(u => getJSON(u).catch(() => (/media|evidence/.test(u) ? [] : {}))))).then(([data, research, places, geo, media, religion, evidence, pics, certainty]) => {
+unlock().then(() => Promise.all([DD+"tree.json",DD+"research.json","data/places.json","data/geo.json",DD+"media.json",DD+"religion.json",DD+"evidence.json",DD+"pics.json",DD+"certainty.json","data/essays.json"].map(u => getJSON(u).catch(() => (/media|evidence|essays/.test(u) ? [] : {}))))).then(([data, research, places, geo, media, religion, evidence, pics, certainty, essays]) => {
+  ESSAYS = (Array.isArray(essays) ? essays : []).filter(e => !SIDE || !e.side || e.side === SIDE);
+  if (!ESSAYS.length) document.querySelector('#nav [data-v="essays"]')?.remove();
   PICS = pics || {}; CERT = certainty || {};
   R = research; PL = places; GEO = geo; REL = religion || {}; indexMedia([...(Array.isArray(media)?media:[]), ...(Array.isArray(evidence)?evidence:[])]);
   D = data; P = D.people; F = D.families; S = D.sources; HOME = D.home; focus = HOME;

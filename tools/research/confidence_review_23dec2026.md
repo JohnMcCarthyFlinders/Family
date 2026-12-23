@@ -34,12 +34,12 @@ Dashed circles fell from 38 to 2 (0 after John's answers below), and 93 of the 9
 ## John's answers (23 Dec 2026, afternoon): all applied on the site
 1. William Kennington (Middlesex, 1720) removed.
 2. Eliza merged into Eliza Anne Fitzgerald, and Grace into Grace Agnes.
-3. The "Eliza Anne" with no surname was the same Eliza Anne, sister of the younger Maurice, not his daughter: both entries had the marriage of 27 November 1867 (James Hurley). Merged; the evidence is in her notes.
+3. The "Eliza Anne" with no surname was the same Eliza Anne, sister of the younger Maurice, not his daughter: both entries had the marriage of 27 November 1867 (Hurley). Merged; the evidence is in her notes.
 4. Ballinvrana is taken to be Ballinvana, by John's rule that these families stayed close together: four of Michael's brothers and sisters are recorded there.
 5. Dunmore Upper placed from John's coordinates, rounded to two decimals because a living relative lives there and the repo is public.
 
 People now 526; links 304 proven, 199 probable, 256 tentative. No circle is dashed on the map except where only a registration district or similar is known.
 
-**Not yet done on Ancestry:** items 1 to 3, and Eleanor Violet's name and burial date. Removing or merging people there needs John's go-ahead.
+**Ancestry:** all done the same afternoon (see `ancestry_sync.md`). It also showed that Eliza Anne's husband was William Hurley, son of James, not James; the site is corrected. People now 527.
 
 **Open:** John asked which two Kennington brothers fought for 50 years. Nothing on file says. The only recorded quarrel is Moses of The Avenue (and his son James) against Richard the blacksmith, 1888-90, first cousins on the tree.

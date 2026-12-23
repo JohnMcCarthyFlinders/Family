@@ -1091,6 +1091,7 @@ def apply(d):
     isaac_1700_23dec2026(d)
     violet_23dec2026(d)
     john_answers_23dec2026(d)
+    hurley_23dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3548,6 +3549,26 @@ def john_answers_23dec2026(d):
             P[EL]["events"] = [e for e in P[EL]["events"] if e["type"] != "MARR"]
     if MI in P and not any("Ballinvana" in n for n in d["notes"].get(MI, [])):
         note(MI, "'Ballinvrana', his birthplace, is taken to be Ballinvana, in the parish of Athneasy: four of his brothers and sisters (Margaret, Mary Teresa, William and Edward, 1843-48) are recorded there. Ballinvreena, about four kilometres away, is the other possibility: his brother Thomas died there in 1920.")
+
+
+def hurley_23dec2026(d):
+    """Eliza Anne Fitzgerald's husband was William Hurley, son of James: the tree had the father as the husband. Runs once."""
+    P, F = d["people"], d["families"]
+    JA, WI, EL = "I262552702972", "I262823560074", "I262553312193"
+    if WI in P or "F49" not in F:
+        return
+    P[WI] = {"id": WI, "given": "William", "surname": "Hurley", "sex": "M", "famc": ["FHURLEYJAMES"], "fams": ["F49"],
+             "events": [{"type": "DEAT", "label": "Death", "date": "bef 31 Mar 1901", "sort": [1901, 3, 30], "note": "Eliza was a widow in the 1901 census"}], "media": []}
+    F["F49"]["husb"] = WI
+    F["FHURLEYJAMES"] = {"id": "FHURLEYJAMES", "husb": JA, "wife": None, "chil": [WI], "events": []}
+    P[JA]["fams"] = ["FHURLEYJAMES"]
+    old = [n for n in d["notes"].get(EL, []) if "the husband there is James Hurley" in n]
+    for n in old:
+        d["notes"][EL].remove(n)
+    note(EL, "The 'Eliza Anne' with no surname or dates, once shown as a daughter of Maurice Fitzgerald the younger and Kate Byrne, was this Eliza Anne, his sister. Both entries had the same marriage, 27 November 1867. A daughter of Maurice and Kate could not have married in 1867: they married in 1870, and the notice of Norah's wedding calls her Maurice's only daughter (Cork Examiner, 8 February 1896).")
+    note(EL, "Her husband was William Hurley, not James. The marriage index (Ireland, Select Marriages, FHL film 101520, cn 42; both entries read 23 Dec 2026) has William Hurley, single, father James Hurley, marrying Elizabeth 'Fitzgrald', single, father Maurice, on 27 November 1867. The tree had taken the groom's father for the groom.")
+    note(EL, "In 1901 she was a widow of 64 living on house property at 55 William O'Brien Street, Tipperary, with her daughters Nora, 24, and Margaret, 22. In 1911 she was at 3 Dunlicky Road, Kilkee, aged 75, with Nora Gubbins Hurley and Margaret Gubbins Hurley; three of her six children were living. The daughters carry the surname of Eliza's mother, Mary Teresa Gubbins, which confirms that Mrs Hurley was this Eliza Anne.")
+    LOG.append("Eliza Anne Fitzgerald's husband (I262553312193) corrected from James Hurley to William Hurley, James's son, from the 1867 marriage index (23 Dec 2026).")
 
 
 def lizzie_birth_21dec2026(d):

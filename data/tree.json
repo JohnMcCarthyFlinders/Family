@@ -4307,7 +4307,7 @@
    "sex": "M",
    "famc": [],
    "fams": [
-    "F49"
+    "FHURLEYJAMES"
    ],
    "events": [],
    "media": []
@@ -24529,6 +24529,32 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "I262823560074": {
+   "id": "I262823560074",
+   "given": "William",
+   "surname": "Hurley",
+   "sex": "M",
+   "famc": [
+    "FHURLEYJAMES"
+   ],
+   "fams": [
+    "F49"
+   ],
+   "events": [
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "bef 31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      30
+     ],
+     "note": "Eliza was a widow in the 1901 census"
+    }
+   ],
+   "media": []
   }
  },
  "families": {
@@ -25432,7 +25458,7 @@
   },
   "F49": {
    "id": "F49",
-   "husb": "I262552702972",
+   "husb": "I262823560074",
    "wife": "I262553312193",
    "chil": [],
    "events": [
@@ -27304,6 +27330,15 @@
      "note": "Post-nuptial settlement, 25 January 1875 (Registry of Deeds, registered 8 February 1875, no. 92; FamilySearch 3Q9M-CSK3-4SXL-4, image read). Her portion was £400"
     }
    ]
+  },
+  "FHURLEYJAMES": {
+   "id": "FHURLEYJAMES",
+   "husb": "I262552702972",
+   "wife": null,
+   "chil": [
+    "I262823560074"
+   ],
+   "events": []
   }
  },
  "sources": {
@@ -28442,7 +28477,9 @@
   ],
   "I262553312193": [
    "Eliza Fitzgerald, baptised 13 October 1835, merged with Eliza Anne: the same date and the same parents (Catholic register index: Maurice Fitzgerald and Mary Gubbins).",
-   "The 'Eliza Anne' with no surname or dates, once shown as a daughter of Maurice Fitzgerald the younger and Kate Byrne, was this Eliza Anne, his sister. Both entries had the same marriage, 27 November 1867, and the husband there is James Hurley; this Eliza Anne was Eliza Hurley in 1901 and 1911. A daughter of Maurice and Kate could not have married in 1867: they married in 1870, and the notice of Norah's wedding calls her Maurice's only daughter (Cork Examiner, 8 February 1896)."
+   "The 'Eliza Anne' with no surname or dates, once shown as a daughter of Maurice Fitzgerald the younger and Kate Byrne, was this Eliza Anne, his sister. Both entries had the same marriage, 27 November 1867. A daughter of Maurice and Kate could not have married in 1867: they married in 1870, and the notice of Norah's wedding calls her Maurice's only daughter (Cork Examiner, 8 February 1896).",
+   "Her husband was William Hurley, not James. The marriage index (Ireland, Select Marriages, FHL film 101520, cn 42; both entries read 23 Dec 2026) has William Hurley, single, father James Hurley, marrying Elizabeth 'Fitzgrald', single, father Maurice, on 27 November 1867. The tree had taken the groom's father for the groom.",
+   "In 1901 she was a widow of 64 living on house property at 55 William O'Brien Street, Tipperary, with her daughters Nora, 24, and Margaret, 22. In 1911 she was at 3 Dunlicky Road, Kilkee, aged 75, with Nora Gubbins Hurley and Margaret Gubbins Hurley; three of her six children were living. The daughters carry the surname of Eliza's mother, Mary Teresa Gubbins, which confirms that Mrs Hurley was this Eliza Anne."
   ],
   "I262553312194": [
    "Grace Fitzgerald, baptised 29 March 1839, merged with Grace Agnes: the same date and the same parents (Catholic register index: Maurice Fitzgerald and Mary Gubbins)."
@@ -28583,7 +28620,8 @@
   "William Kennington, baptised in Middlesex in 1720, removed: the parents he was attached to were dead by 1649 (John agreed, 23 Dec 2026).",
   "Merged Eliza Fitzgerald (I262562602028) into Eliza Anne Fitzgerald (I262553312193): Eliza Fitzgerald, baptised 13 October 1835, merged with Eliza Anne: the same date and the same parents (Catholic register index: Maurice Fitzgerald and Mary Gubbins).",
   "Merged Grace Fitzgerald (I262562601902) into Grace Agnes Fitzgerald (I262553312194): Grace Fitzgerald, baptised 29 March 1839, merged with Grace Agnes: the same date and the same parents (Catholic register index: Maurice Fitzgerald and Mary Gubbins).",
-  "Merged Eliza Anne (I262552702876) into Eliza Anne Fitzgerald (I262553312193): The 'Eliza Anne' with no surname or dates, once shown as a daughter of Maurice Fitzgerald the younger and Kate Byrne, was this Eliza Anne, his sister. Both entries had the same marriage, 27 November 1867, and the husband there is James Hurley; this Eliza Anne was Eliza Hurley in 1901 and 1911. A daughter of Maurice and Kate could not have married in 1867: they married in 1870, and the notice of Norah's wedding calls her Maurice's only daughter (Cork Examiner, 8 February 1896)."
+  "Merged Eliza Anne (I262552702876) into Eliza Anne Fitzgerald (I262553312193): The 'Eliza Anne' with no surname or dates, once shown as a daughter of Maurice Fitzgerald the younger and Kate Byrne, was this Eliza Anne, his sister. Both entries had the same marriage, 27 November 1867, and the husband there is James Hurley; this Eliza Anne was Eliza Hurley in 1901 and 1911. A daughter of Maurice and Kate could not have married in 1867: they married in 1870, and the notice of Norah's wedding calls her Maurice's only daughter (Cork Examiner, 8 February 1896).",
+  "Eliza Anne Fitzgerald's husband (I262553312193) corrected from James Hurley to William Hurley, James's son, from the 1867 marriage index (23 Dec 2026)."
  ],
  "merged": {
   "I262552335896": "I262552335905",

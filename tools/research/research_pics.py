@@ -10,7 +10,7 @@ for line in open("/home/claude/scripts/pics_raw.txt", encoding="utf-8"):
 CAP = {
  "A0.0": "Kilmoganny village, Co. Kilkenny",
  "A0.5": "Kilmoganny today",
- "A4.1": "Indoor servants at Bessborough House, Piltown, about 1900",
+ "A4.1": "Indoor servants at Bessborough House, Piltown, 1908",
  "C8.1": "Bessborough House, the Earl of Bessborough's seat near Piltown, in 1818",
  "A5.0": "The old tower at Piltown",
  "A5.1": "Piltown Church of Ireland church",

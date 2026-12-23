@@ -56,6 +56,20 @@ except FileNotFoundError:
 except Exception as e:
     die(f"data/evidence.json could not be read: {e}")
 
+# 3b. Essays: every picture and every quoted record must exist.
+try:
+    evid = {e["id"] for e in json.load(open("data/evidence.json", encoding="utf-8"))}
+    essays = json.load(open("data/essays.json", encoding="utf-8"))
+    bad = [b.get("file") or b.get("ev") for x in essays for b in x["blocks"]
+           if (b["t"] == "fig" and not os.path.exists(b["file"])) or (b["t"] == "ev" and b["ev"] not in evid)]
+    print(f"essays.json: {len(essays)} essays, {len(bad)} missing pictures")
+    if bad:
+        die(f"essays.json points at pictures that are not in the repo: {bad[:5]}")
+except FileNotFoundError:
+    pass
+except Exception as e:
+    die(f"data/essays.json could not be read: {e}")
+
 # 4. The new site must not be dramatically smaller than the one already live.
 #    This is the guard against publishing a half-built or wrongly-checked-out tree.
 media = sum(len(fs) for _, _, fs in os.walk("media"))
