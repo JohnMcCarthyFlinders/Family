@@ -111,18 +111,36 @@ p(  "The course had its characters. Paddy Power, a trainer and jockey who lodged
   "There was plenty to bet on. In 1951 the farmers' race was settled by a short head. In May 1954 the meeting was first put off for snow and fog, then run in a mist so thick that some horses were said to have gone off the course. In 1955 the Marquis of Waterford won the maiden race on Gundy Guy, by half a length, after three horses had come up the last twenty yards almost abreast. In 1957 Prince Larry, a chestnut from the Magnier stable at Clonmel, won the maiden race and came out about an hour later to win the farmers' race as well. One writer thought no other meeting of its kind in the country had such a name in Leinster and Munster.",
   "The last races found at Blackbog were on 5 May 1958. There were none in 1959. In 1960 the Harriers moved to a new course at Castletown, two miles from Carrick, and later they shared a meeting with the Kilkenny Hunt at Gowran Park.{25}")
 
-h("Prizes, parties and a missing light", "paper")
+h("Prizes and parties", "paper")
 p("Most of what the local papers printed about the family was small and cheerful. At the Piltown show the children of the blacksmith's house at The Avenue were hard to beat. [[IKENMARGARETA1918|Olive]] was second for white bread in 1931, at twelve, and first for sewing the next year. [[IKENEMILY1920|Emily]] was first for sewing in 1933, and won the bread prize in 1936 and 1937. [[IKENETHEL1915|Ethel]] was second for bread in 1935. [[IKENPHYLLIS1926|Phyllis]], the youngest, was first for knitting in 1937, aged eleven, and had a special prize for her sewing in 1938. That year the bread prize went to 'Mrs Kennington', who was probably their mother.{26}",
   "Emily was also captain of the Carrick technical school camogie team. In November 1936 they lost to Mooncoin by two goals to a point, and the point was Emily's. They lost the return match too. That winter a J. Kennington of Piltown, probably her brother [[IKENJOHN1921|Johnny]], was in the school's boys' team, which beat Mooncoin by nine goals to seven.")
-pair()
-ev("ev-news-kennington-emily-1936-camogie", "Emily's match, and her point from a seventy. Munster Express, 20 November 1936.")
-ev("ev-news-carr-olivia-1927-no-light", "Olivia Carr in court, with seven others, for having no light. Kilkenny People, 8 October 1927.")
-p("[[I262552053008|Olivia Carr]] made the paper for another reason. In October 1927, when she was twenty-one, the court at Kilmoganny fined her two shillings for being out in an 'unlighted vehicle'. It was most likely a bicycle. Seven of her neighbours were fined with her, and some of them paid more.",
-  "One Sunday before Christmas 1934 the blacksmith's wife filled her house at The Avenue with more than sixty children. Father Christmas arrived, he said, by aeroplane. There was tea with oranges and sweet cakes. Phyllis, Emily and Olive danced a hornpipe and 'received a big ovation', and Olive and Emily acted in a play about a motor car.")
+ev("ev-news-kennington-emily-1936-camogie", "Emily's match, and her point from a seventy. Munster Express, 20 November 1936.", small=True)
+p("One Sunday before Christmas 1934 the blacksmith's wife filled her house at The Avenue with more than sixty children. Father Christmas arrived, he said, by aeroplane. There was tea with oranges and sweet cakes. Phyllis, Emily and Olive danced a hornpipe and 'received a big ovation', and Olive and Emily acted in a play about a motor car.")
 ev("ev-kennington-olive-1934-concert", "The party at The Avenue. Munster Express, 28 December 1934.", small=True)
+p("At Blackbog the next generation was doing well too. In May 1953 Percy and Olivia's daughter [[I262552052814|Margaret Ellen]], aged thirteen, passed Grade III in the speech examinations of the London Academy of Music and Dramatic Art. She took them with the pupils of the Presentation Convent in Carrick.")
+ev("ev-news-kennington-margaret-1953-speech", "M. E. Kennington in the pass list. Munster Express, 29 May 1953.", small=True)
 p("The grown-ups had their luck as well. [[IKENRICHARD1908|Richard]] of Ballygowan won at card drives, and sat on the committee of the local milk suppliers' association in the 1950s. In December 1949 a T. Kennington of Kildalton, whom we cannot place, went to a card drive at Clogga school and came home with a bottle of whiskey and a Christmas cake.",
   "Then there was the Grand National. In March 1954 Mooncoin Hurling Club drew horses for its sweepstake, and an M. Kennington of Piltown drew one called Quite Naturally. Percy's brother [[I262557654412|Moses]], the racing man, is the likeliest M. A Waterford man drew Royal Tan, who won. Quite Naturally is not among the twenty-nine that ran.{27}")
 ev("ev-news-kennington-1954-grand-national", "The Mooncoin draw, printed the day before the race. Munster Express, 26 March 1954.", small=True)
+
+h("Cycling in the dark", "lights")
+p("If the Kenningtons had a family crime, it was the bicycle lamp. Between 1927 and 1942 they were summoned at least nine times for being out after dark without a light, and those are only the cases a searchable newspaper has given up.",
+  "[[I262552053008|Olivia Carr]] was first, eight years before she became a Kennington. The other culprits came from three neighbouring houses, and they seem to have taken it in turns.{28}")
+E.append({"t": "table", "cap": "The charge sheet", "rows": [
+  ["Oct 1927", "Olivia Carr, 21", "Two shillings, for an 'unlighted vehicle', most likely a bicycle"],
+  ["June 1937", "William, 20, the blacksmith's son", "Caught in 'a big batch of summonses for cycling without lights'"],
+  ["Oct 1937", "James, 64, Percy's father", "'No lights at night'; a nominal fine"],
+  ["Dec 1937", "Moses, 31, James's son", "Two shillings for no light, and another for no reflector"],
+  ["May 1938", "R. Kennington of Ballyglassoon", "Ralph the blacksmith, then 67, or Percy, who was christened Richard. The paper does not say, and neither is confessing"],
+  ["Nov 1939", "Richard of Ballygowan, 31", "No rear light on his motor bicycle, and no number plate either"],
+  ["Nov 1941", "Richard again", "Two shillings"],
+  ["Oct 1942", "James again, at 69, and William again", "Two shillings each, on the same day, side by side in the list"]]})
+pair()
+ev("ev-news-carr-olivia-1927-no-light", "Olivia Carr, last on the list. Kilkenny People, 8 October 1927.")
+ev("ev-news-kennington-1942-no-lights", "James and William, 'do.' for Ballyglassoon. Munster Express, 23 October 1942.")
+p("They were in good company. The lists run to dozens of names, and much of Piltown is in them. In November 1941 the usual fine was two shillings for a man and one for a woman.",
+  "It does not seem to have caused hard feelings. In October 1940 there was a whist drive in Piltown for the Local Security Force. The first prize for men went to Guard Nolan, who had prosecuted unlit cyclists in the district two years before. The second went to Richard Kennington. Thirteen months later Richard was back in court, for having no light.")
+ev("ev-news-kennington-richard-1940-whist", "The law first, the Kenningtons second. Munster Express, 18 October 1940.", small=True)
 
 h("A small congregation", "church")
 p("A minority that married within its Church had a narrow choice. Lyndons, Deacons, Gambles and Daniels recur in the tree for a century. A Henry Kennington took out a licence to marry Margaret Lindon in 1810, and Ralph married Margaret Lyndon in 1860. Two Kennington cousins married two Gambles of Cullinagh. Two sisters from Corloughan married two Daniels, of Dowling and of Blackbog. In July 1906 [[I262552727415|James]], the boy from the Tinakelly road, married his first cousin [[I262552727468|Maggie]].",
@@ -190,7 +208,8 @@ SOURCES = [
  ["Kilkenny People, 12 May 1928, p. 11, and 1 September 1972, p. 9; Munster Express, 26 April 1935, p. 3; Kilkenny People, 27 April 1935, p. 8 (Irish Newspaper Archives)", "https://irishnewsarchive.com/?a=d&d=KIP19720901.1.9"],
  ["Race reports and notices: Munster Express, 21 April 1923, 16 May 1930, 27 April 1934, 17 April 1936, 19 April 1946 and 9 May 1958; Kilkenny People, 21 May 1927, 12 May 1951, 2 May 1953, 15 May 1954, 11 May 1957 and 30 January 1960; The Post, 22 April 1936; The Nation, 1 June 1936; The Nationalist, 11 April 1959 (Irish Newspaper Archives)", "https://irishnewsarchive.com/?a=d&d=KIP19540515.1.2"],
  ["Piltown show prizes: Munster Express, 18 September 1931, 16 September 1932, 15 September 1933, 20 September 1935, 18 September 1936, 17 September 1937 and 2 September 1938. Camogie and the boys' team: 20 November and 4 December 1936. Card drives: 18 October 1940, 30 December 1949, 2 March 1951 and 8 May 1953 (Irish Newspaper Archives)", "https://irishnewsarchive.com/?a=d&d=MEX19370917.1.5"],
- ["Runners in the 1954 Grand National", "https://en.wikipedia.org/wiki/1954_Grand_National"]
+ ["Runners in the 1954 Grand National", "https://en.wikipedia.org/wiki/1954_Grand_National"],
+ ["No lights: Kilkenny People, 8 October 1927; Munster Express, 25 June, 22 October and 24 December 1937, 20 May 1938, 22 December 1939, 21 November 1941 and 23 October 1942. Whist drive: 18 October 1940 (Irish Newspaper Archives)", "https://irishnewsarchive.com/?a=d&d=MEX19421023.1.3"]
 ]
 ESSAY = {"id": "kenningtons-in-ireland", "title": "The Kenningtons in Ireland", "sub": "Chaplains, tenants and blacksmiths, 1649 to 1993",
          "side": "maternal", "date": "23 December 2026", "hero": M+"bessborough-1818.jpg",

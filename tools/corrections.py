@@ -1095,6 +1095,7 @@ def apply(d):
     shows_23dec2026(d)
     races_23dec2026(d)
     papers_23dec2026(d)
+    lights_23dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3611,6 +3612,18 @@ def papers_23dec2026(d):
     note("IKENJOHN1921", "Probably the J. Kennington of Piltown in the Carrick technical school boys' team that beat Mooncoin, late November 1936 (Munster Express, 4 December 1936, page 5).")
     note("IKENRICHARD1908", "Second in the men's whist drive at Piltown in October 1940 (Munster Express, 18 October 1940, page 8). On the committee of the Pioneer branch of the creamery milk suppliers' association, 1954-55 (Munster Express, 12 February 1954 and 8 April 1955).")
     note("I262557654412", "Possibly the 'M. Kennington, Piltown' who drew Quite Naturally in Mooncoin Hurling Club's Grand National sweepstake (Munster Express, 26 March 1954, page 12). Only the initial is given.")
+
+
+def lights_23dec2026(d):
+    """Margaret Ellen's speech exam, the unlit bicycles, and Jim in Dundalk (23 Dec 2026). Runs once."""
+    d["people"]["I262552052814"]["given"] = "Margaret Ellen"
+    LOG.append("Margaret Kennington's full name entered as Margaret Ellen, from her son John McCarthy (23 Dec 2026).")
+    note("I262552052814", "Her full name was Margaret Ellen (John McCarthy, 23 Dec 2026). In May 1953, aged 13, she passed Grade III in the speech examinations of the London Academy of Music and Dramatic Art, with the pupils of the Presentation Convent, Carrick-on-Suir: 'M. E. Kennington' (Munster Express, 29 May 1953, page 3).")
+    note("IKENWILLIAM1917", "Fined for cycling without a light in June 1937, and again in October 1942 (Munster Express, 25 June 1937 and 23 October 1942, page 3).")
+    note("I262552727415", "Fined for having no lights at night in October 1937, aged 64, and very probably again in October 1942, aged 69, both times as James of Ballyglassoon (Munster Express, 22 October 1937, page 6, and 23 October 1942, page 3).")
+    note("I262557654412", "Fined two shillings for an unlighted bicycle and one for no reflector, December 1937 (Munster Express, 24 December 1937, page 7).")
+    note("IKENRICHARD1908", "Fined two shillings for no light, November 1941 (Munster Express, 21 November 1941, page 4).")
+    note("I262552053461", "In Dundalk he very probably played hurling for Naomh Moninne, who lost the Louth junior final of October 1966 (Dundalk Democrat, 29 October 1966, page 4). For the Ulster Bank he presented the under-10 schools' soccer cup in 1982, the ladies' squash prize in 1986, as assistant manager, and the under-12 hurling cup in 1987 (Dundalk Democrat, 12 June 1982, page 20; 26 April 1986, page 17; 10 October 1987, page 25).")
 
 
 def lizzie_birth_21dec2026(d):

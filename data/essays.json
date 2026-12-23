@@ -487,7 +487,7 @@
    },
    {
     "t": "h",
-    "x": "Prizes, parties and a missing light",
+    "x": "Prizes and parties",
     "id": "paper"
    },
    {
@@ -499,24 +499,10 @@
     "x": "Emily was also captain of the Carrick technical school camogie team. In November 1936 they lost to Mooncoin by two goals to a point, and the point was Emily's. They lost the return match too. That winter a J. Kennington of Piltown, probably her brother [[IKENJOHN1921|Johnny]], was in the school's boys' team, which beat Mooncoin by nine goals to seven."
    },
    {
-    "t": "row",
-    "n": 2
-   },
-   {
     "t": "ev",
     "ev": "ev-news-kennington-emily-1936-camogie",
     "cap": "Emily's match, and her point from a seventy. Munster Express, 20 November 1936.",
-    "small": false
-   },
-   {
-    "t": "ev",
-    "ev": "ev-news-carr-olivia-1927-no-light",
-    "cap": "Olivia Carr in court, with seven others, for having no light. Kilkenny People, 8 October 1927.",
-    "small": false
-   },
-   {
-    "t": "p",
-    "x": "[[I262552053008|Olivia Carr]] made the paper for another reason. In October 1927, when she was twenty-one, the court at Kilmoganny fined her two shillings for being out in an 'unlighted vehicle'. It was most likely a bicycle. Seven of her neighbours were fined with her, and some of them paid more."
+    "small": true
    },
    {
     "t": "p",
@@ -526,6 +512,16 @@
     "t": "ev",
     "ev": "ev-kennington-olive-1934-concert",
     "cap": "The party at The Avenue. Munster Express, 28 December 1934.",
+    "small": true
+   },
+   {
+    "t": "p",
+    "x": "At Blackbog the next generation was doing well too. In May 1953 Percy and Olivia's daughter [[I262552052814|Margaret Ellen]], aged thirteen, passed Grade III in the speech examinations of the London Academy of Music and Dramatic Art. She took them with the pupils of the Presentation Convent in Carrick."
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-kennington-margaret-1953-speech",
+    "cap": "M. E. Kennington in the pass list. Munster Express, 29 May 1953.",
     "small": true
    },
    {
@@ -540,6 +536,95 @@
     "t": "ev",
     "ev": "ev-news-kennington-1954-grand-national",
     "cap": "The Mooncoin draw, printed the day before the race. Munster Express, 26 March 1954.",
+    "small": true
+   },
+   {
+    "t": "h",
+    "x": "Cycling in the dark",
+    "id": "lights"
+   },
+   {
+    "t": "p",
+    "x": "If the Kenningtons had a family crime, it was the bicycle lamp. Between 1927 and 1942 they were summoned at least nine times for being out after dark without a light, and those are only the cases a searchable newspaper has given up."
+   },
+   {
+    "t": "p",
+    "x": "[[I262552053008|Olivia Carr]] was first, eight years before she became a Kennington. The other culprits came from three neighbouring houses, and they seem to have taken it in turns.{28}"
+   },
+   {
+    "t": "table",
+    "cap": "The charge sheet",
+    "rows": [
+     [
+      "Oct 1927",
+      "Olivia Carr, 21",
+      "Two shillings, for an 'unlighted vehicle', most likely a bicycle"
+     ],
+     [
+      "June 1937",
+      "William, 20, the blacksmith's son",
+      "Caught in 'a big batch of summonses for cycling without lights'"
+     ],
+     [
+      "Oct 1937",
+      "James, 64, Percy's father",
+      "'No lights at night'; a nominal fine"
+     ],
+     [
+      "Dec 1937",
+      "Moses, 31, James's son",
+      "Two shillings for no light, and another for no reflector"
+     ],
+     [
+      "May 1938",
+      "R. Kennington of Ballyglassoon",
+      "Ralph the blacksmith, then 67, or Percy, who was christened Richard. The paper does not say, and neither is confessing"
+     ],
+     [
+      "Nov 1939",
+      "Richard of Ballygowan, 31",
+      "No rear light on his motor bicycle, and no number plate either"
+     ],
+     [
+      "Nov 1941",
+      "Richard again",
+      "Two shillings"
+     ],
+     [
+      "Oct 1942",
+      "James again, at 69, and William again",
+      "Two shillings each, on the same day, side by side in the list"
+     ]
+    ]
+   },
+   {
+    "t": "row",
+    "n": 2
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-carr-olivia-1927-no-light",
+    "cap": "Olivia Carr, last on the list. Kilkenny People, 8 October 1927.",
+    "small": false
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-kennington-1942-no-lights",
+    "cap": "James and William, 'do.' for Ballyglassoon. Munster Express, 23 October 1942.",
+    "small": false
+   },
+   {
+    "t": "p",
+    "x": "They were in good company. The lists run to dozens of names, and much of Piltown is in them. In November 1941 the usual fine was two shillings for a man and one for a woman."
+   },
+   {
+    "t": "p",
+    "x": "It does not seem to have caused hard feelings. In October 1940 there was a whist drive in Piltown for the Local Security Force. The first prize for men went to Guard Nolan, who had prosecuted unlit cyclists in the district two years before. The second went to Richard Kennington. Thirteen months later Richard was back in court, for having no light."
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-kennington-richard-1940-whist",
+    "cap": "The law first, the Kenningtons second. Munster Express, 18 October 1940.",
     "small": true
    },
    {
@@ -827,6 +912,10 @@
    [
     "Runners in the 1954 Grand National",
     "https://en.wikipedia.org/wiki/1954_Grand_National"
+   ],
+   [
+    "No lights: Kilkenny People, 8 October 1927; Munster Express, 25 June, 22 October and 24 December 1937, 20 May 1938, 22 December 1939, 21 November 1941 and 23 October 1942. Whist drive: 18 October 1940 (Irish Newspaper Archives)",
+    "https://irishnewsarchive.com/?a=d&d=MEX19421023.1.3"
    ]
   ]
  }

@@ -366,3 +366,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - [x] James Hurley (262552702972) moved from husband to father of William Hurley (262823560074), from the 1867 marriage index. The site had James as the husband; corrected in `hurley_23dec2026`.
 - [x] Ellen Kennington (262823366526) renamed Eleanor Violet: death Mar 1939, burial 30 Mar 1939, also known as Violet and Ellen.
 - [ ] John Daniel(s) of Raheenarran `IDANIELJOHN1896` (abt 1896 - Aug 1972), son of George Daniel: added to the site 23 Dec 2026, not yet on Ancestry.
+- 23 Dec 2026: Margaret Kennington (1940-2023) is Margaret Ellen on the site; the Ancestry tree still has Margaret.
