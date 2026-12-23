@@ -6535,17 +6535,17 @@
   "cat": "record",
   "date": "29 Sep 1950",
   "place": "Glanworth, Cork, Ireland",
-  "desc": "Three passages from a typed statement of 24 pages. Page 8: after the ambush at Glenacurrane in December 1920, Jack MacCarthy tells Barry that the fire in one of the lorries has gone out. Page 9: the two columns shelter at Kilclooney, beside the wood where Peter O'Neill Crowley was shot in 1867. Page 23: brigade officers from Munster meet at William Barry's house, Ballylegan, in January 1921. The contrast has been raised, as the typing is faint.",
+  "desc": "Passages from the signed statement of 34 pages and a supplement. Pages 14 and 15: after the ambush at Glenacurrane in December 1920, Jack MacCarthy tells Barry that the fire in one of the lorries has gone out. Page 16: the two columns shelter at Kilclooney, beside the wood where Peter O'Neill Crowley was shot in 1867. Supplement: brigade officers from Munster meet at William Barry's house, Ballylegan, in January 1921. The National Library has a carbon copy, MS 31,321.",
   "year": 1950,
   "people": [
    "I262552326992",
    "IBARRYWILLIAM1889"
   ],
   "prim": [],
-  "w": 1283,
-  "h": 586,
-  "url": "https://catalogue.nli.ie/Record/vtls000669884",
-  "via": "National Library of Ireland, Florence O'Donoghue Papers, MS 31,321, no known copyright (read 24 Dec 2026)"
+  "w": 953,
+  "h": 1283,
+  "url": "https://www.militaryarchives.ie/uploads/bmh/BMH_WS_0430_IO.pdf",
+  "via": "Bureau of Military History, witness statement 430, Military Archives (PDF supplied by John McCarthy, read 24 Dec 2026)"
  },
  {
   "id": "ev-news-barry-david-1947",
@@ -6566,5 +6566,24 @@
   "h": 1422,
   "url": "https://irishnewsarchive.com/?a=d&d=IEX19470317.1.5",
   "via": "Cork Examiner, 17 March 1947, page 5 (Irish Newspaper Archives, read 24 Dec 2026)"
+ },
+ {
+  "id": "ev-barry-david-ws430-1950",
+  "file": "media/evidence/barry-david-ws430-1950.jpg",
+  "thumb": "media/evidence/thumb/barry-david-ws430-1950.jpg",
+  "title": "David Barry of Glanworth in the statement of Thomas Barry, 1950",
+  "cat": "record",
+  "date": "29 Sep 1950",
+  "place": "Glanworth, Cork, Ireland",
+  "desc": "Page 4: David Barry, manager of the co-op, received the brigade's despatches, revolvers and bombs from Dublin in 1919 and 1920. Page 6: Davy Barry was arrested and sent to Wormwood Scrubs, in 1920. Page 33: David Barry of Glanworth, by then dead, had been with the East Limerick column. His obituary of 1947 has the same prison and the same column.",
+  "year": 1950,
+  "people": [
+   "IBARRYDAVID"
+  ],
+  "prim": [],
+  "w": 947,
+  "h": 705,
+  "url": "https://www.militaryarchives.ie/uploads/bmh/BMH_WS_0430_IO.pdf",
+  "via": "Bureau of Military History, witness statement 430, Military Archives (PDF supplied by John McCarthy, read 24 Dec 2026)"
  }
 ]

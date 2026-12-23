@@ -3671,6 +3671,7 @@ def barrys_athletes_24dec2026(d):
     P["IBARRYMARY1859"]["surname"] = ""
     F["FBARRYSTRING"] = {"id": "FBARRYSTRING", "husb": "IBARRYDAVID1853", "wife": "IBARRYMARY1859", "chil": ["IBARRYDAVID"], "events": []}
     note("IBARRYDAVID", "How he was identified: his chief mourners in 1947 were his brothers Patrick, Timothy and Richard and his sisters, with three of Kathleen's MacCarthy brothers. The census house at String, Glanworth, has David, 20, Patrick, 18, Timothy, 16, and Richard, 14, in 1911. The Barrys of Parkclough and of Ballylegan are named together as his relations; how they were related is not known.")
+    note("IBARRYDAVID", "Thomas Barry's signed statement (Bureau of Military History, WS 430) bears out the obituary. David Barry, manager of the co-op, received despatches and arms from Dublin for the brigade in 1919 and 1920 (page 4); Davy Barry was arrested in 1920 and sent to Wormwood Scrubs (page 6); David Barry of Glanworth, dead by 1950, was with the East Limerick column (page 33).")
     note("IBARRYDAVID", "Obituaries (Cork Examiner, 17 March 1947; Kerryman, 22 March 1947, page 7): apprenticed at Dunlea's hardware shop, Fermoy; hunger strike at Wormwood Scrubs; East Limerick flying column, wounded in an ambush; adjutant of the Cork No. 2 Brigade; registrar of the Dail District Court; Gaelic League organiser; county councillor. Captain Thomas Barry's own brother David, interned at Ballykinlar from November 1920, was another man.")
 
 def barrys_24dec2026(d):
