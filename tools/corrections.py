@@ -1099,6 +1099,7 @@ def apply(d):
     feud_23dec2026(d)
     indiana_23dec2026(d)
     indianapolis_23dec2026(d)
+    moses_indiana_23dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3627,6 +3628,59 @@ def lights_23dec2026(d):
     note("I262557654412", "Fined two shillings for an unlighted bicycle and one for no reflector, December 1937 (Munster Express, 24 December 1937, page 7).")
     note("IKENRICHARD1908", "Fined two shillings for no light, November 1941 (Munster Express, 21 November 1941, page 4).")
     note("I262552053461", "In Dundalk he very probably played hurling for Naomh Moninne, who lost the Louth junior final of October 1966 (Dundalk Democrat, 29 October 1966, page 4). For the Ulster Bank he presented the under-10 schools' soccer cup in 1982, the ladies' squash prize in 1986, as assistant manager, and the under-12 hurling cup in 1987 (Dundalk Democrat, 12 June 1982, page 20; 26 April 1986, page 17; 10 October 1987, page 25).")
+
+
+def moses_indiana_23dec2026(d):
+    """Moses of Shelbyville, Robert the councilman's family and Lieutenant Robert E. Kennington (23 Dec 2026, night). Runs once."""
+    P, F = d["people"], d["families"]
+    if "IKENMOSES1840" in P: return
+    IND, SHEL = "Indianapolis, Indiana, USA", "Shelbyville, Shelby, Indiana, USA"
+    SEEN, IDX = "Indiana death certificate (Ancestry, image read 23 Dec 2026)", "Indiana death certificates (Ancestry index)"
+    STAR = "Indianapolis Star, 25 June 1910, page 14, and Indianapolis News, 24 June 1910, page 26 (previews on Newspapers.com; the full notices not read)"
+    def ev(t, label, date, sort, place=None, n=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if n: x["note"] = n
+        return x
+    def person(pid, given, surname, sex, events, famc=(), fams=(), aka=()):
+        P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": list(famc), "fams": list(fams), "events": events, "media": [], "aka": list(aka), "cites": []}
+    def fam(fid, h, w, chil, events=()):
+        F[fid] = {"id": fid, "husb": h, "wife": w, "chil": list(chil), "events": list(events)}
+    J, M, R, L = "FKENJOHN1785", "FKENMOSES1866", "FKENROBERT1854", "FKENRALPH1892"
+    person("IKENMOSES1840", "Moses", "Kennington", "M", [ev("BIRT", "Birth", "abt 1840", [1840, 0, 0], "Ireland", "Aged 30 in 1870 and 38 in 1880. The death index says 60 in 1887"),
+        ev("RESI", "Residence", "1867", [1867, 0, 0], IND, "City directory: blacksmith, 248 West McCarty Street"), ev("RESI", "Residence", "1868", [1868, 0, 0], IND, "City directory: blacksmith, corner of Georgia and West"),
+        ev("RESI", "Residence", "1870", [1870, 0, 0], SHEL, "Census: blacksmith, with his wife Mary"), ev("RESI", "Residence", "1880", [1880, 0, 0], SHEL, "Census (index): blacksmith, East Jackson Street; could not read or write"),
+        ev("DEAT", "Death", "6 Sep 1887", [1887, 9, 6], SHEL, "Indiana WPA death index: Moses Kennington, 60. Probably him, though the age does not fit the censuses")], [J], [M])
+    ch = F[J]["chil"]; ch.insert(ch.index("IKENRICHARD1843"), "IKENMOSES1840")
+    person("IBARRETTMARY", "Mary", "Barrett", "F", [ev("BIRT", "Birth", "Jun 1826", [1826, 6, 0], "Ireland", "Census of 1900; the census of 1870 makes her 36")], fams=[M])
+    person("IKENRICHARD1867W", "Richard", "Kennington", "M", [ev("BIRT", "Birth", "abt 1867", [1867, 0, 0], "Indiana, USA"), ev("DEAT", "Death", "17 Oct 1932", [1932, 10, 17], "Seattle, King, Washington, USA", "Washington death records (Ancestry index): parents Moses Kennington and Mary Barrett")], [M])
+    person("IKENJOSEPHM1871", "Joseph Moses", "Kennington", "M", [ev("BIRT", "Birth", "20 Nov 1871", [1871, 11, 20], SHEL), ev("DEAT", "Death", "31 Jan 1945", [1945, 1, 31], IND, SEEN + ": railway engineer; parents Mose Kennington and Mary Barrett, both born in Ireland; buried at St Joseph's, Shelbyville")], [M])
+    fam(M, "IKENMOSES1840", "IBARRETTMARY", ["IKENRICHARD1867W", "IKENJOSEPHM1871"], [ev("MARR", "Marriage", "16 Jun 1875", [1875, 6, 16], "Marion, Indiana, USA", "Indiana marriages (Ancestry index). Their sons were born before this date")])
+    note("IKENMOSES1840", "Whose son was he? No record found so far names his parents. For John the blacksmith: he was a blacksmith too; he was in Indianapolis in 1867 and 1868 beside Robert, who was very probably John's son; he had sons called Richard, Henry and Joseph; and another member's tree gives John a son Moses, without a source. Against certainty: there were three Moses Kenningtons at Ballyglassoon in 1850, and he could be a son of one of them. A third tree makes him the son of a Moses born in 1827 and a Lyndon, which rests on the age of 60 in the death index.")
+    note("IKENMOSES1840", "The Moses Kennington, 39, who landed at New York on the Parthia on 14 April 1881 is a different man: an English builder travelling with three children (passenger list read).")
+    Z = P["IKENROBERT1832"]; Z["fams"].append(R)
+    Z["events"][0]["place"] = "Kilkenny, Ireland"
+    Z["events"].insert(1, ev("OCCU", "Occupation", "1869 to 1875", [1869, 5, 0], IND, "Member of the Common Council of Indianapolis (Sulgrove, History of Indianapolis and Marion County; city directories of 1869 and 1871; council proceedings)", ))
+    note("IKENROBERT1832", "His obituaries call him one of the best known Democratic politicians of the South Side and a native of Kilkenny, born on 1 January 1832. He landed in 1849, went into blacksmithing, worked for the 'Bee Line' railway, sat on the council for six years, was assistant street commissioner and then a contractor, and retired in 1895. They name two sisters: Mrs Dennis McGrath and Mrs Kate Smith (" + STAR + ").")
+    note("IKENROBERT1832", "Blacksmith in 1860 and 1871, bar-keeper in 1867, saloon and bowling alley in 1868, grocer in 1880, street contractor in 1893 (censuses, directories, and the Indianapolis News, 15 November 1893).")
+    person("IKENBRIDGET1834", "Bridget", "", "F", [ev("BIRT", "Birth", "abt 1833", [1833, 0, 0], "Ireland"), ev("DEAT", "Death", "22 May 1903", [1903, 5, 22], IND, IDX)], fams=[R])
+    person("IKENCATHERINE1858", "Catherine", "Kennington", "F", [ev("BIRT", "Birth", "abt 1858", [1858, 0, 0], "Iowa, USA", "Census of 1860; later censuses say Indiana")], [R], aka=["Catherine Brennan", "Kate Kennington"])
+    person("IKENJOHNR1859", "John R", "Kennington", "M", [ev("BIRT", "Birth", "18 Jul 1859", [1859, 7, 18]), ev("DEAT", "Death", "20 Oct 1931", [1931, 10, 20], IND, IDX + ": son of Robert and Bridget")], [R])
+    person("IKENELIZABETH1865", "Elizabeth", "Kennington", "F", [ev("BIRT", "Birth", "13 Oct 1865", [1865, 10, 13], IND), ev("DEAT", "Death", "22 May 1902", [1902, 5, 22], IND, IDX)], [R], aka=["Lizzie Kennington"])
+    person("IKENANNA1871", "Anna C", "Kennington", "F", [ev("BIRT", "Birth", "abt 1871", [1871, 0, 0], IND)], [R], aka=["Anna Clark"])
+    person("IKENFRANK1875", "Frank", "Kennington", "M", [ev("BIRT", "Birth", "13 Sep 1875", [1875, 9, 13], IND), ev("DEAT", "Death", "Feb 1953", [1953, 2, 0], IND, "Find a Grave index")], [R])
+    fam(R, "IKENROBERT1832", "IKENBRIDGET1834", ["IKENCATHERINE1858", "IKENJOHNR1859", "IKENELIZABETH1865", "IKENANNA1871", "IKENFRANK1875"], [ev("MARR", "Marriage", "1854", [1854, 0, 0], None, "Census of 1900: married 46 years")])
+    person("IKEALINGEFFIE", "Effie Belle", "Kealing", "F", [ev("BIRT", "Birth", "4 Jan 1864", [1864, 1, 4], IND, "Find a Grave index"), ev("DEAT", "Death", "27 Jan 1955", [1955, 1, 27], IND, IDX)], fams=[L])
+    person("IKENROBERTE1893", "Robert Edward", "Kennington", "M", [ev("BIRT", "Birth", "24 May 1893", [1893, 5, 24], IND), ev("DEAT", "Death", "4 Aug 1918", [1918, 8, 4], "Ch\u00e9ry-Chartreuve, Aisne, France", "Gold Star Honor Roll (Indiana Historical Commission, 1921): First Lieutenant, 58th Infantry, 4th Division, killed in action. The Veterans Administration index has 8 August")], [L])
+    note("IKENROBERTE1893", "Attorney. He studied at Butler College, the University of Michigan and Indianapolis Law School, enlisted on 7 May 1917, went overseas in April 1918 and was a liaison officer of his brigade when he was killed. Robert E. Kennington Post 34 of the American Legion, Indianapolis, is named after him (Gold Star Honor Roll; http://genealogytrails.com/ind/marion/ww1_1914-1918.html).")
+    fam(L, "IKENRALPH1861", "IKEALINGEFFIE", ["IKENROBERTE1893"], [ev("MARR", "Marriage", "1892", [1892, 0, 0], None, "Census of 1900: married eight years")])
+    P["IKENRALPH1861"]["fams"].append(L)
+    note("IKENRALPH1861", "Worked for the Monon railway for 39 years and retired in 1937 (Indianapolis Star, seen in part on Newspapers.com).")
+    note("IKENJOHN1829", "Was he Robert's brother? His certificate names his father as John Kennington and his grave record says 'Pilltown'. But Robert's obituaries in 1910 name only two sisters, as far as they can be read, and John was then alive in the same city. He may have been a cousin.")
+    P["IKENJANE1843"]["events"][1]["note"] = SEEN + ": Jane McGrath, widow of Dennis; parents John Kennington and Ann Mathews. Buried at Crown Hill"
+    note("IKENJANE1843", "Named as Robert's sister, Mrs Dennis McGrath, in his obituary of June 1910.")
+    note("IKENCATHERINE1828", "Named as Robert's sister, Mrs Kate Smith, in his obituary of June 1910.")
+    LOG.append("Moses Kennington of Shelbyville, Indiana, added as a tentative son of John the blacksmith. Robert of Indianapolis (1832-1910) was a city councilman from 1869 to 1875; his obituary confirms Catherine and Jane as his sisters. His wife and five children are added, with Lieutenant Robert E. Kennington, killed in France in August 1918 (23 Dec 2026).")
 
 
 def indianapolis_23dec2026(d):

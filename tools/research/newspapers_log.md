@@ -141,6 +141,14 @@ Essay: `tools/essays/kenningtons_of_indianapolis.py`. All from Ancestry unless s
 - **Moses** of Shelbyville: widow Mary with son Joseph Moses (1871-1945) at 127 Leota St in 1900.
 - **Richard and Eliza's children:** John, blacksmith's helper 1900, machinist, Penn RR shops; Robert Henry, blacksmith, Big Four; Susan Roney. All three certificates read.
 - **Firemen:** James D. (son of John) 11 May 1931 - 16 Aug 1968; William C. (his son) 1 Jan 1947 - 20 Mar 1972 (genealogycenter.info roster). The roster's Ralph E., '1890-1926 (see notes)', is not identified.
-- Two deaths in the family were suicides by the certificates; kept off the site.
+- John has the causes of all the deaths read; two are left off the site on purpose.
 - **Blocked:** Library of Congress newspapers (503 errors on every search, 23 Dec; try again), Hoosier State Chronicles (blocks the browser), Newspapers.com (John is signed in but has no subscription; the Star and News need Publisher Extra).
 **Next:** obituaries: Robert Jun 1910, Jane Nov 1914, John May 1915, Eliza Mar 1922, Catherine Dec 1926, John Dec 1950, Robert H Apr 1957; Moses, Shelbyville, Sep 1887; naturalisations and Crown Hill plots.
+
+## Moses of Indiana, and Robert the councilman (23 Dec 2026, late)
+- **Moses, not settled; likely a son of John the blacksmith.** Directories: 1867, blacksmith, 248 W McCarty; 1868, blacksmith, cor. Georgia and West (John and Robert on the same page). Shelbyville 1870 and 1880. Sons Richard (Seattle, d. 17 Oct 1932), Harry H. (1869-1929), Joseph Moses (d. 31 Jan 1945, buried St Joseph's Catholic cemetery, Shelbyville). No parents named anywhere. "Moses Kennington" has no match in Indiana papers 1860-1920 on Newspapers.com. The Moses on the Parthia, 1881, is an English builder: ruled out.
+- **Robert, councilman 1869-75** (Sulgrove's list; council proceedings at journals.indianapolis.iu.edu, series ccci, not searched through). Obituaries: News 24 Jun 1910 p26, Star 25 Jun 1910 p14. Only the free previews were read. They name two sisters, Mrs Dennis McGrath and Mrs Kate Smith, "all of" the city. So Robert, Jane and Catherine are siblings, and from Kilkenny.
+- **Doubt over John senior (d. 1915):** no brother John seen in either notice, though he was alive. Link lowered to tentative. The full notices are needed.
+- Neither notice seems to name Richard, who was alive at The Avenue until September 1910; the list looks to be of relations in the city.
+- **Lt Robert Edward Kennington**, killed 4 Aug 1918; American Legion Post 34 is named after him. A photograph exists on Ancestry (public member photos); not copied.
+**Next, needs Newspapers.com Publisher Extra:** both 1910 notices in full; John, May 1915; Jane, Nov 1914; Catherine, Dec 1926. Shelbyville papers are on NewspaperArchive: Moses, 7-10 Sep 1887. Also Robert's naturalisation, and St Joseph's, Shelbyville, burial register for Moses.

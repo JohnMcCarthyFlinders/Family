@@ -24778,7 +24778,9 @@
    "famc": [
     "FKENJOHN1785"
    ],
-   "fams": [],
+   "fams": [
+    "FKENROBERT1854"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -24789,8 +24791,20 @@
       1,
       1
      ],
-     "place": "Ireland",
+     "place": "Kilkenny, Ireland",
      "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026)"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1869 to 1875",
+     "sort": [
+      1869,
+      5,
+      0
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Member of the Common Council of Indianapolis (Sulgrove, History of Indianapolis and Marion County; city directories of 1869 and 1871; council proceedings)"
     },
     {
      "type": "DEAT",
@@ -24841,7 +24855,7 @@
       15
      ],
      "place": "Indianapolis, Indiana, USA",
-     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026): Jane McGrath, widow of Dennis; parents John Kennington and Ann Mathews"
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026): Jane McGrath, widow of Dennis; parents John Kennington and Ann Mathews. Buried at Crown Hill"
     }
    ],
    "media": [],
@@ -24928,7 +24942,9 @@
    "famc": [
     "FKENJOHN1829"
    ],
-   "fams": [],
+   "fams": [
+    "FKENRALPH1892"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -25349,6 +25365,486 @@
      ],
      "place": "Indianapolis, Indiana, USA",
      "note": "Indiana death certificates (Ancestry index): son of James David"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENMOSES1840": {
+   "id": "IKENMOSES1840",
+   "given": "Moses",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENJOHN1785"
+   ],
+   "fams": [
+    "FKENMOSES1866"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1840",
+     "sort": [
+      1840,
+      0,
+      0
+     ],
+     "place": "Ireland",
+     "note": "Aged 30 in 1870 and 38 in 1880. The death index says 60 in 1887"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1867",
+     "sort": [
+      1867,
+      0,
+      0
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "City directory: blacksmith, 248 West McCarty Street"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1868",
+     "sort": [
+      1868,
+      0,
+      0
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "City directory: blacksmith, corner of Georgia and West"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1870",
+     "sort": [
+      1870,
+      0,
+      0
+     ],
+     "place": "Shelbyville, Shelby, Indiana, USA",
+     "note": "Census: blacksmith, with his wife Mary"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1880",
+     "sort": [
+      1880,
+      0,
+      0
+     ],
+     "place": "Shelbyville, Shelby, Indiana, USA",
+     "note": "Census (index): blacksmith, East Jackson Street; could not read or write"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "6 Sep 1887",
+     "sort": [
+      1887,
+      9,
+      6
+     ],
+     "place": "Shelbyville, Shelby, Indiana, USA",
+     "note": "Indiana WPA death index: Moses Kennington, 60. Probably him, though the age does not fit the censuses"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IBARRETTMARY": {
+   "id": "IBARRETTMARY",
+   "given": "Mary",
+   "surname": "Barrett",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FKENMOSES1866"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "Jun 1826",
+     "sort": [
+      1826,
+      6,
+      0
+     ],
+     "place": "Ireland",
+     "note": "Census of 1900; the census of 1870 makes her 36"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENRICHARD1867W": {
+   "id": "IKENRICHARD1867W",
+   "given": "Richard",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENMOSES1866"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1867",
+     "sort": [
+      1867,
+      0,
+      0
+     ],
+     "place": "Indiana, USA"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "17 Oct 1932",
+     "sort": [
+      1932,
+      10,
+      17
+     ],
+     "place": "Seattle, King, Washington, USA",
+     "note": "Washington death records (Ancestry index): parents Moses Kennington and Mary Barrett"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENJOSEPHM1871": {
+   "id": "IKENJOSEPHM1871",
+   "given": "Joseph Moses",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENMOSES1866"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "20 Nov 1871",
+     "sort": [
+      1871,
+      11,
+      20
+     ],
+     "place": "Shelbyville, Shelby, Indiana, USA"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "31 Jan 1945",
+     "sort": [
+      1945,
+      1,
+      31
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026): railway engineer; parents Mose Kennington and Mary Barrett, both born in Ireland; buried at St Joseph's, Shelbyville"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENBRIDGET1834": {
+   "id": "IKENBRIDGET1834",
+   "given": "Bridget",
+   "surname": "",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FKENROBERT1854"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1833",
+     "sort": [
+      1833,
+      0,
+      0
+     ],
+     "place": "Ireland"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "22 May 1903",
+     "sort": [
+      1903,
+      5,
+      22
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index)"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENCATHERINE1858": {
+   "id": "IKENCATHERINE1858",
+   "given": "Catherine",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENROBERT1854"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1858",
+     "sort": [
+      1858,
+      0,
+      0
+     ],
+     "place": "Iowa, USA",
+     "note": "Census of 1860; later censuses say Indiana"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Catherine Brennan",
+    "Kate Kennington"
+   ],
+   "cites": []
+  },
+  "IKENJOHNR1859": {
+   "id": "IKENJOHNR1859",
+   "given": "John R",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENROBERT1854"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "18 Jul 1859",
+     "sort": [
+      1859,
+      7,
+      18
+     ]
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "20 Oct 1931",
+     "sort": [
+      1931,
+      10,
+      20
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index): son of Robert and Bridget"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENELIZABETH1865": {
+   "id": "IKENELIZABETH1865",
+   "given": "Elizabeth",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENROBERT1854"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "13 Oct 1865",
+     "sort": [
+      1865,
+      10,
+      13
+     ],
+     "place": "Indianapolis, Indiana, USA"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "22 May 1902",
+     "sort": [
+      1902,
+      5,
+      22
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index)"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Lizzie Kennington"
+   ],
+   "cites": []
+  },
+  "IKENANNA1871": {
+   "id": "IKENANNA1871",
+   "given": "Anna C",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENROBERT1854"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1871",
+     "sort": [
+      1871,
+      0,
+      0
+     ],
+     "place": "Indianapolis, Indiana, USA"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Anna Clark"
+   ],
+   "cites": []
+  },
+  "IKENFRANK1875": {
+   "id": "IKENFRANK1875",
+   "given": "Frank",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENROBERT1854"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "13 Sep 1875",
+     "sort": [
+      1875,
+      9,
+      13
+     ],
+     "place": "Indianapolis, Indiana, USA"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "Feb 1953",
+     "sort": [
+      1953,
+      2,
+      0
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Find a Grave index"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKEALINGEFFIE": {
+   "id": "IKEALINGEFFIE",
+   "given": "Effie Belle",
+   "surname": "Kealing",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FKENRALPH1892"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "4 Jan 1864",
+     "sort": [
+      1864,
+      1,
+      4
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Find a Grave index"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "27 Jan 1955",
+     "sort": [
+      1955,
+      1,
+      27
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index)"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENROBERTE1893": {
+   "id": "IKENROBERTE1893",
+   "given": "Robert Edward",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENRALPH1892"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "24 May 1893",
+     "sort": [
+      1893,
+      5,
+      24
+     ],
+     "place": "Indianapolis, Indiana, USA"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "4 Aug 1918",
+     "sort": [
+      1918,
+      8,
+      4
+     ],
+     "place": "Chéry-Chartreuve, Aisne, France",
+     "note": "Gold Star Honor Roll (Indiana Historical Commission, 1921): First Lieutenant, 58th Infantry, 4th Division, killed in action. The Veterans Administration index has 8 August"
     }
    ],
    "media": [],
@@ -27809,6 +28305,7 @@
     "IKENJOHN1829",
     "IKENROBERT1832",
     "IKENMARYDOH",
+    "IKENMOSES1840",
     "IKENRICHARD1843",
     "IKENJANE1843"
    ],
@@ -28202,6 +28699,75 @@
     "IKENWILLIAMC1924"
    ],
    "events": []
+  },
+  "FKENMOSES1866": {
+   "id": "FKENMOSES1866",
+   "husb": "IKENMOSES1840",
+   "wife": "IBARRETTMARY",
+   "chil": [
+    "IKENRICHARD1867W",
+    "IKENJOSEPHM1871"
+   ],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "16 Jun 1875",
+     "sort": [
+      1875,
+      6,
+      16
+     ],
+     "place": "Marion, Indiana, USA",
+     "note": "Indiana marriages (Ancestry index). Their sons were born before this date"
+    }
+   ]
+  },
+  "FKENROBERT1854": {
+   "id": "FKENROBERT1854",
+   "husb": "IKENROBERT1832",
+   "wife": "IKENBRIDGET1834",
+   "chil": [
+    "IKENCATHERINE1858",
+    "IKENJOHNR1859",
+    "IKENELIZABETH1865",
+    "IKENANNA1871",
+    "IKENFRANK1875"
+   ],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "1854",
+     "sort": [
+      1854,
+      0,
+      0
+     ],
+     "note": "Census of 1900: married 46 years"
+    }
+   ]
+  },
+  "FKENRALPH1892": {
+   "id": "FKENRALPH1892",
+   "husb": "IKENRALPH1861",
+   "wife": "IKEALINGEFFIE",
+   "chil": [
+    "IKENROBERTE1893"
+   ],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "1892",
+     "sort": [
+      1892,
+      0,
+      0
+     ],
+     "note": "Census of 1900: married eight years"
+    }
+   ]
   }
  },
  "sources": {
@@ -29395,10 +29961,29 @@
    "The register entry of July 1868 leaves his first name blank, and the index calls him Richard. He was John: John Kennington, born in Ireland in June 1868 by the 1900 census, was in Indianapolis from 1890, and his death entry there names his parents as Richard and Elizabeth. His death entry gives his birth as 1 July 1869."
   ],
   "IKENJOHN1829": [
-   "Teamster in Indianapolis in 1860 and 1880, later a contractor. In 1880 he was at 288 South Alabama Street with Eliza and their sons Ralph, James, John and Oliver."
+   "Teamster in Indianapolis in 1860 and 1880, later a contractor. In 1880 he was at 288 South Alabama Street with Eliza and their sons Ralph, James, John and Oliver.",
+   "Was he Robert's brother? His certificate names his father as John Kennington and his grave record says 'Pilltown'. But Robert's obituaries in 1910 name only two sisters, as far as they can be read, and John was then alive in the same city. He may have been a cousin."
   ],
   "IKENRALPH1861": [
-   "Night yardmaster on the railway in 1900. The Indianapolis Fire Department roster has a Ralph E. Kennington, '1890-1926 (see notes)', without the notes; whether he is meant is not known."
+   "Night yardmaster on the railway in 1900. The Indianapolis Fire Department roster has a Ralph E. Kennington, '1890-1926 (see notes)', without the notes; whether he is meant is not known.",
+   "Worked for the Monon railway for 39 years and retired in 1937 (Indianapolis Star, seen in part on Newspapers.com)."
+  ],
+  "IKENMOSES1840": [
+   "Whose son was he? No record found so far names his parents. For John the blacksmith: he was a blacksmith too; he was in Indianapolis in 1867 and 1868 beside Robert, who was very probably John's son; he had sons called Richard, Henry and Joseph; and another member's tree gives John a son Moses, without a source. Against certainty: there were three Moses Kenningtons at Ballyglassoon in 1850, and he could be a son of one of them. A third tree makes him the son of a Moses born in 1827 and a Lyndon, which rests on the age of 60 in the death index.",
+   "The Moses Kennington, 39, who landed at New York on the Parthia on 14 April 1881 is a different man: an English builder travelling with three children (passenger list read)."
+  ],
+  "IKENROBERT1832": [
+   "His obituaries call him one of the best known Democratic politicians of the South Side and a native of Kilkenny, born on 1 January 1832. He landed in 1849, went into blacksmithing, worked for the 'Bee Line' railway, sat on the council for six years, was assistant street commissioner and then a contractor, and retired in 1895. They name two sisters: Mrs Dennis McGrath and Mrs Kate Smith (Indianapolis Star, 25 June 1910, page 14, and Indianapolis News, 24 June 1910, page 26 (previews on Newspapers.com; the full notices not read)).",
+   "Blacksmith in 1860 and 1871, bar-keeper in 1867, saloon and bowling alley in 1868, grocer in 1880, street contractor in 1893 (censuses, directories, and the Indianapolis News, 15 November 1893)."
+  ],
+  "IKENROBERTE1893": [
+   "Attorney. He studied at Butler College, the University of Michigan and Indianapolis Law School, enlisted on 7 May 1917, went overseas in April 1918 and was a liaison officer of his brigade when he was killed. Robert E. Kennington Post 34 of the American Legion, Indianapolis, is named after him (Gold Star Honor Roll; http://genealogytrails.com/ind/marion/ww1_1914-1918.html)."
+  ],
+  "IKENJANE1843": [
+   "Named as Robert's sister, Mrs Dennis McGrath, in his obituary of June 1910."
+  ],
+  "IKENCATHERINE1828": [
+   "Named as Robert's sister, Mrs Kate Smith, in his obituary of June 1910."
   ]
  },
  "corrections": [
@@ -29538,7 +30123,8 @@
   "John Daniel(s) of Raheenarran (about 1896-1972) added as a son of George Daniel, from the 1911 census and his death notice.",
   "Margaret Kennington's full name entered as Margaret Ellen, from her son John McCarthy (23 Dec 2026).",
   "John the blacksmith's wife is Ann Mathews, and three of their children, Catherine, Robert and Jane, are added from Indianapolis death certificates (23 Dec 2026). Eliza Gamble left Richard for Indianapolis in 1899 and died there on 16 March 1922. Their eldest son, unnamed in the register, was John.",
-  "The Indianapolis Kenningtons (23 Dec 2026): John senior (d. 1915) added as a son of John the blacksmith, with his son Ralph Edward; Richard and Eliza's son John married Helena McGuire, and eight of their children are added, among them James David, an Indianapolis fireman from 1931 to 1968, and his son William, a fireman from 1947 to 1972."
+  "The Indianapolis Kenningtons (23 Dec 2026): John senior (d. 1915) added as a son of John the blacksmith, with his son Ralph Edward; Richard and Eliza's son John married Helena McGuire, and eight of their children are added, among them James David, an Indianapolis fireman from 1931 to 1968, and his son William, a fireman from 1947 to 1972.",
+  "Moses Kennington of Shelbyville, Indiana, added as a tentative son of John the blacksmith. Robert of Indianapolis (1832-1910) was a city councilman from 1869 to 1875; his obituary confirms Catherine and Jane as his sisters. His wife and five children are added, with Lieutenant Robert E. Kennington, killed in France in August 1918 (23 Dec 2026)."
  ],
  "merged": {
   "I262552335896": "I262552335905",

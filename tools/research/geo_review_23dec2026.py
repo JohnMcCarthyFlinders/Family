@@ -154,6 +154,12 @@ at(42.2626, -71.8023, "Worcester", "Worcester, Massachusetts, USA", "Hope Cemete
 at(42.2287, -71.5226, "Hopkinton", "Hopkinton, Middlesex, Massachusetts, USA")
 at(38.5368, -82.6829, "Ironton", "Ironton, Ohio, USA")
 at(39.8745, -85.9547, "Oaklandon", "Oaklandon, Marion, Indiana, USA")
+at(39.5214, -85.7769, "Shelbyville", "Shelbyville, Shelby, Indiana, USA")
+at(47.6062, -122.3321, "Seattle", "Seattle, King, Washington, USA")
+at(49.2533, 3.5939, "Chéry-Chartreuve", "Chéry-Chartreuve, Aisne, France")
+G["Marion, Indiana, USA"] = {"lat": 39.7684, "lon": -86.1581, "approx": True, "q": "Indianapolis", "level": "county", "area": "Marion County, Indiana"}
+G["Indiana, USA"] = {"lat": 39.9, "lon": -86.3, "approx": True, "q": "Indiana", "level": "county", "area": "Indiana"}
+G["Iowa, USA"] = {"lat": 42.0, "lon": -93.5, "approx": True, "q": "Iowa", "level": "county", "area": "Iowa"}
 at(39.7684, -86.1581, "Indianapolis", "Indianapolis, Indiana, USA")
 at(42.0543, -71.7395, "Douglas", "Douglas, Massachusetts, USA")
 same("Chicago, Cook Co., Illinois", "Chicago, Cook, Illinois, USA")

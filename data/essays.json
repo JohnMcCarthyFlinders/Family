@@ -417,7 +417,7 @@
    },
    {
     "t": "p",
-    "x": "Could the reporter have been right? No record names Moses's father, so it is possible. But Richard's father, [[I262557289516|John]] the blacksmith, seems to have had another son called Moses. Three people who died in Indianapolis, [[IKENCATHERINE1828|Catherine]], [[IKENROBERT1832|Robert]] and [[IKENJANE1843|Jane]], had John Kennington and Ann Mathews for parents, and they were very probably his. Another family's tree gives John and Ann eleven children, with a Richard and a Moses among them. By 1870 an Irish blacksmith named Moses Kennington was living at Shelbyville, less than thirty miles from Indianapolis. If he was the smith's son, the farmer at The Avenue was not.{32}"
+    "x": "Could the reporter have been right? No record names Moses's father, so it is possible. But Richard's father, [[I262557289516|John]] the blacksmith, seems to have had another son called Moses. Three people who died in Indianapolis, [[IKENCATHERINE1828|Catherine]], [[IKENROBERT1832|Robert]] and [[IKENJANE1843|Jane]], had John Kennington and Ann Mathews for parents, and they were very probably his. Another family's tree gives John and Ann eleven children, with a Richard and a Moses among them. In 1867 an Irish blacksmith named [[IKENMOSES1840|Moses Kennington]] was living in Indianapolis too. If he was the smith's son, the farmer at The Avenue was not.{32}"
    },
    {
     "t": "ev",
@@ -1050,7 +1050,7 @@
     "https://bmh.militaryarchives.ie/reels/bmh/BMH.WS1335.pdf"
    ],
    [
-    "Indiana death certificates of Robert Kennington, 1910, Jane McGrath, 1914, and Catherine Smyth, 1926; Moses in the United States censuses of 1870 and 1880 (Ancestry). The list of eleven children is in the Speakman-Calkins tree there, without a source",
+    "Indiana death certificates of Robert Kennington, 1910, Jane McGrath, 1914, and Catherine Smyth, 1926; Moses in the Indianapolis directories of 1867 and 1868 and the censuses of 1870 and 1880 (Ancestry). The list of eleven children is in the Speakman-Calkins tree there, without a source",
     "https://www.ancestry.com/imageviewer/collections/60716/images/44494_349837-02674?pId=4899112"
    ],
    [
@@ -1062,40 +1062,32 @@
  {
   "id": "kenningtons-of-indianapolis",
   "title": "The Kenningtons of Indianapolis",
-  "sub": "Blacksmiths, railwaymen and firemen, 1849 to 1972",
+  "sub": "A councilman, railwaymen, a lieutenant and firemen, 1849 to 1972",
   "side": "maternal",
   "date": "23 December 2026",
   "hero": "media/essays/indianapolis-1904.jpg",
-  "intro": "The brothers and sisters who left Bessborough for Indiana, and Eliza, who followed her sons there at 59.",
+  "intro": "The brother and sisters who left Bessborough for Indiana, and Eliza, who followed her sons there at 59.",
   "blocks": [
    {
     "t": "p",
-    "x": "Eliza Kennington was about 59 when she left her husband, his forge and Ireland. She did not go into the unknown. There had been Kenningtons in Indianapolis for forty years by then, and they were very probably her husband's own brothers and sisters."
+    "x": "Eliza Kennington was about 59 when she left her husband, his forge and Ireland. She did not go into the unknown. There had been Kenningtons in Indianapolis for forty years by then. Three of them were very probably her husband's own brother and sisters, and one of the three had sat on the city council."
    },
    {
     "t": "p",
-    "x": "This is the American half of a story that begins in the essay on the Kenningtons in Ireland, with a blacksmith at The Avenue and a fence. It is pieced together from censuses and death certificates. No letters have come to light."
+    "x": "This is the American half of a story that begins in the essay on the Kenningtons in Ireland, with a blacksmith at The Avenue and a fence. It is pieced together from censuses, city directories, newspapers and death certificates. No letters have come to light."
    },
    {
     "t": "h",
-    "x": "The first to go",
+    "x": "The councilman",
     "id": "first"
    },
    {
     "t": "p",
-    "x": "[[I262557289516|John Kennington]] the blacksmith and his wife [[IMATHEWSANN|Ann Mathews]] had a large family at Bessborough. Another family's tree says eleven children. [[IKENROBERT1832|Robert]] told the census of 1900 that he had come to America in 1849, when he was 17 and the Famine was not yet over. He was already a smith, or soon became one. The 1860 census finds him in Indianapolis, a blacksmith with fifty dollars' worth of goods, a wife named Bridget and three small children.{1}"
+    "x": "[[I262557289516|John Kennington]] the blacksmith and his wife [[IMATHEWSANN|Ann Mathews]] had a large family at Bessborough. Another family's tree says eleven children. The one who made a name for himself was [[IKENROBERT1832|Robert]]. He came to America in 1849, when he was 17 and the Famine was not yet over, and by 1860 he was a blacksmith in Indianapolis with a wife named Bridget and three small children.{1}"
    },
    {
     "t": "p",
-    "x": "The children had been born in Iowa. That may be a clue to another brother. Henry M. Kennington, who was born in Kilkenny and had also crossed in 1849, was a machinist by trade, had learned it at home, and ended as a farmer near Newton, Iowa. There is a Henry among the eleven children. He and Robert may well have been brothers, but no record says so.{2}"
-   },
-   {
-    "t": "p",
-    "x": "[[IKENJOHN1829|John]] was in the city by 1860 too, driving a team of horses. His gravestone record says he was born at 'Pilltown', though it puts the place in Cork. He became a contractor, and died in 1915 at about 90. By then the family story had begun to blur: his son [[IKENRALPH1861|Ralph]] told the registrar that John had been born in Scotland.{3}"
-   },
-   {
-    "t": "p",
-    "x": "Two sisters came as well. [[IKENCATHERINE1828|Catherine]] married Andrew Smith, or Smyth, in 1856, and called one of her sons Ralph Kennington Smith. She lived to 98. [[IKENJANE1843|Jane]] married Dennis McGrath. And at Shelbyville, less than thirty miles away, there was Moses, another Irish blacksmith, who may have been another brother. He could neither read nor write. He seems to be the Moses who died there in 1887.{4}"
+    "x": "He did not stay at the anvil. In 1867 he was a bar-keeper, and in 1868 he had a saloon with a bowling alley. The next year the Sixth Ward sent him to the city council, and he sat there until 1875. The Evening News did not take to him. In 1873 its reporter noted that he 'looked sombre and sullen' at a dull meeting, and in March 1875 it advised 'the O'Kennington' to retire to private life.{2}"
    },
    {
     "t": "row",
@@ -1103,15 +1095,54 @@
    },
    {
     "t": "ev",
-    "ev": "ev-kennington-robert-1910-death",
-    "cap": "Robert, 1832 to 1910. His certificate names both parents.",
+    "ev": "ev-kennington-robert-1869-council",
+    "cap": "The city government of 1869, with Robert among the councilmen.",
     "small": false
    },
    {
     "t": "ev",
-    "ev": "ev-kennington-john-1915-death",
-    "cap": "John, who died in 1915. 'Scotland' is probably his son's mistake.",
+    "ev": "ev-kenningtons-indianapolis-1868-directory",
+    "cap": "Three Kenningtons in the directory of 1868.",
     "small": false
+   },
+   {
+    "t": "p",
+    "x": "He took the advice slowly. He kept a grocery, became assistant street commissioner, and then a street contractor. When he died in June 1910 the papers called him one of the best known Democrats on the South Side, and a native of Kilkenny. He left two sons, [[IKENJOHNR1859|John]] and [[IKENFRANK1875|Frank]], and two daughters, Catherine Brennan and Anna Clark. Another daughter, Lizzie, had died in 1902.{3}"
+   },
+   {
+    "t": "p",
+    "x": "The obituary also names two sisters. One was Kate Smith, born [[IKENCATHERINE1828|Catherine Kennington]] in 1828, who called one of her sons Ralph Kennington Smith and lived to 98. The other was [[IKENJANE1843|Jane]], the wife of Dennis McGrath. Jane died in 1914, when she was about 71. Catherine, Robert and Jane are buried in the same cemetery, Crown Hill.{4}"
+   },
+   {
+    "t": "ev",
+    "ev": "ev-kennington-robert-1910-death",
+    "cap": "Robert's death certificate, 1910. It names both parents.",
+    "small": true
+   },
+   {
+    "t": "h",
+    "x": "John, Moses and the lieutenant",
+    "id": "others"
+   },
+   {
+    "t": "p",
+    "x": "Two more men of the name were in the city with Robert. [[IKENJOHN1829|John]] was driving a team of horses there in 1860. He worked at the gas works, and later became a contractor. His grave record says that he was born at 'Pilltown', though it puts the place in Cork, and his death certificate says that his father was a John Kennington. That sounds like another brother. Yet Robert's obituaries, as far as we can read them, mention only the sisters, and John was alive then, in the same city. He may have been a cousin.{5}"
+   },
+   {
+    "t": "p",
+    "x": "The other was [[IKENMOSES1840|Moses]], a blacksmith. The directories have him in Indianapolis in 1867 and 1868. By 1870 he had moved to Shelbyville, less than thirty miles away, with his wife [[IBARRETTMARY|Mary Barrett]], and he was still there in 1880. He could neither read nor write. He had sons called [[IKENRICHARD1867W|Richard]], Harry and [[IKENJOSEPHM1871|Joseph Moses]]. Richard ended his days in Seattle, and Joseph drove railway engines. The Moses who died at Shelbyville in September 1887 was probably him."
+   },
+   {
+    "t": "p",
+    "x": "Was Moses a brother too? It would settle an old question at The Avenue, because a second Moses in the smith's family would make the farmer next door a cousin. Everything about him fits: the trade, the place, the company he kept and the names of his sons. But no record names his parents, and there were three men called Moses Kennington at Ballyglassoon in 1850. For now he is a likely brother and no more.{6}"
+   },
+   {
+    "t": "p",
+    "x": "John's son [[IKENRALPH1861|Ralph]] spent 39 years with the Monon railway. Ralph's only child that we know of, [[IKENROBERTE1893|Robert Edward]], studied at Butler and the University of Michigan and became a lawyer. He enlisted a month after America entered the war. On 4 August 1918 he was killed near Chéry-Chartreuve in France, a first lieutenant of the 58th Infantry, aged 25. His parents gave a house for the use of the men who came back. Robert E. Kennington Post 34 of the American Legion in Indianapolis still bears his name.{7}"
+   },
+   {
+    "t": "p",
+    "x": "Four boys are listed next to John's household in 1880, with no parent beside them: Henry, Robert, Richard and Walter, aged from ten down to two. We do not know whose they were. Walter married, and seems to have lost a son of six in 1922 and his wife Bertha in 1949. He died in November 1950."
    },
    {
     "t": "h",
@@ -1136,7 +1167,7 @@
    },
    {
     "t": "p",
-    "x": "They took the trade with them. In 1900 the census finds both men in railway works, Robert as a blacksmith and John as a blacksmith's helper. John spent his working life in the shops of the Pennsylvania Railroad and ended as a machinist. Robert was a blacksmith on the 'Big Four', the Cleveland, Cincinnati, Chicago and St Louis line. Their father and grandfather had made shoes for horses beside a great house. They made parts for steam engines.{5}"
+    "x": "They took the trade with them. In 1900 the census finds both men in railway works, Robert as a blacksmith and John as a blacksmith's helper. John spent his working life in the shops of the Pennsylvania Railroad and ended as a machinist. Robert was a blacksmith on the 'Big Four', the Cleveland, Cincinnati, Chicago and St Louis line. Their father and grandfather had made shoes for horses beside a great house. They made parts for steam engines.{8}"
    },
    {
     "t": "row",
@@ -1161,7 +1192,7 @@
    },
    {
     "t": "p",
-    "x": "Eliza arrived in 1899, the year after the magistrates at Piltown had failed to settle her separation. The next summer she was living in Deloss Street with Robert, who was not yet married, and keeping his house. John and his wife [[IMCGUIREHELENA|Helena McGuire]] were a few minutes' walk away, with four children under seven. The census-taker asked how long she had been in the country, and wrote down a nought.{6}"
+    "x": "Eliza arrived in 1899, the year after the magistrates at Piltown had failed to settle her separation. The next summer she was living in Deloss Street with Robert, who was not yet married, and keeping his house. John and his wife [[IMCGUIREHELENA|Helena McGuire]] were a few minutes' walk away, with four children under seven. The census-taker asked how long she had been in the country, and wrote down a nought.{9}"
    },
    {
     "t": "p",
@@ -1175,7 +1206,7 @@
    },
    {
     "t": "p",
-    "x": "John and Helena's house had more than its share of grief. A baby, John Joseph, died in 1903. [[IKENMARYALICE1900|Mary Alice]] died in 1914, at 14, and [[IKENEFFIE1897|Effie]] in 1917, at 20. [[IKENROBERTF1899|Robert Francis]] had got as far as college. He was a student at Butler, in Indianapolis, when he fell ill with tuberculosis, and he died in a sanatorium in June 1921. He was 22.{7}"
+    "x": "John and Helena's house had more than its share of grief. A baby, John Joseph, died in 1903. [[IKENMARYALICE1900|Mary Alice]] died in 1914, at 14, and [[IKENEFFIE1897|Effie]] in 1917, at 20. [[IKENROBERTF1899|Robert Francis]] had got as far as college. He was a student at Butler, in Indianapolis, when he fell ill with tuberculosis, and he died in a sanatorium in June 1921. He was 22.{10}"
    },
    {
     "t": "h",
@@ -1184,7 +1215,7 @@
    },
    {
     "t": "p",
-    "x": "One of the sons who lived was [[IKENJAMESD1904|James David]], born in 1904. In May 1931 he joined the Indianapolis Fire Department, and he stayed until August 1968. His son [[IKENWILLIAMC1924|William]] joined on New Year's Day 1947, so for more than twenty years there were two Kenningtons on the strength, father and son. William retired in 1972.{8}"
+    "x": "One of the sons who lived was [[IKENJAMESD1904|James David]], born in 1904. In May 1931 he joined the Indianapolis Fire Department, and he stayed until August 1968. His son [[IKENWILLIAMC1924|William]] joined on New Year's Day 1947, so for more than twenty years there were two Kenningtons on the strength, father and son. William retired in 1972.{11}"
    },
    {
     "t": "p",
@@ -1203,20 +1234,32 @@
   ],
   "sources": [
    [
-    "United States census, 1900 and 1860, Indianapolis (Ancestry); Robert's death certificate, 1910. The eleven children are listed in the Speakman-Calkins tree on Ancestry, without a source",
+    "United States census, 1860 and 1900, Indianapolis (Ancestry); Robert's death certificate, 1910. The eleven children are listed in the Speakman-Calkins tree on Ancestry, without a source",
     "https://www.ancestry.com/search/collections/7602/records/13653438"
    ],
    [
-    "History of Jasper County, Iowa (1878), Sherman township: Henry M. Kennington. The Iowa births are in the 1860 census; later censuses say Indiana",
-    "http://sites.rootsweb.com/~iabiog/jasper/h1878/h1878-sherman.htm"
+    "Indianapolis directories, 1867, 1868, 1869 and 1871 (Ancestry). His years on the council: B. R. Sulgrove, History of Indianapolis and Marion County (1884). Evening News, 29 April 1873, page 3, and 13 March 1875, page 4 (Newspapers.com)",
+    "https://www.ancestry.com/imageviewer/collections/2469/images/11591578?pId=5134755688"
    ],
    [
-    "John's death certificate, 1915, which gives a birth date of 20 April 1825; the Find a Grave record for Crown Hill Cemetery has 20 May 1829; census of 1860 (Ancestry)",
+    "Indianapolis News, 24 June 1910, page 26; Indianapolis Star, 25 June 1910, page 14 (read in part, from the previews on Newspapers.com); United States census, 1880 and 1900",
+    "https://www.newspapers.com/search/?query=Kennington&dr_year=1910-1910&p_province=us-in&p_city=indianapolis"
+   ],
+   [
+    "Death certificates of Jane McGrath, 1914, and Catherine Smyth, 1926. Catherine's children are from other trees on Ancestry",
+    "https://www.ancestry.com/imageviewer/collections/60716/images/44494_350068-01151?pId=4706349"
+   ],
+   [
+    "John's death certificate, 1915, which gives a birth date of 20 April 1825 and, wrongly it seems, a birthplace in Scotland; the Find a Grave record has 20 May 1829; censuses of 1860 and 1880 (Ancestry)",
     "https://www.findagrave.com/memorial/45930111/john-kennington"
    ],
    [
-    "Death certificates of Catherine Smyth, 1926, and Jane McGrath, 1914. Catherine's marriage and children are from other trees on Ancestry. Moses: censuses of 1870 and 1880, and the Shelbyville death index",
-    "https://www.ancestry.com/imageviewer/collections/60716/images/44494_350068-01151?pId=4706349"
+    "Moses: directories of 1867 and 1868; censuses of 1870 and 1880; Shelbyville death index, 1887; Joseph's death certificate, 1945; Washington death records, 1932 (Ancestry). Ballyglassoon: Griffith's Valuation",
+    "https://www.ancestry.com/imageviewer/collections/2469/images/11573279?pId=5134734107"
+   ],
+   [
+    "Gold Star Honor Roll (Indiana Historical Commission, 1921), Marion County. The house: Towne Post Network, 'The American Legion Post #34 Opens Its New Location'",
+    "http://genealogytrails.com/ind/marion/ww1_1914-1918.html"
    ],
    [
     "United States census, 1900; death certificates of John, 1950, and Robert Henry, 1957 (Ancestry)",

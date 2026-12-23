@@ -6429,5 +6429,45 @@
   "h": 508,
   "url": "https://www.ancestry.com/imageviewer/collections/60716/images/44494_351009-01891",
   "via": "Ancestry, Indiana Death Certificates (image read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-kenningtons-indianapolis-1868-directory",
+  "file": "media/evidence/kenningtons-indianapolis-1868-directory.jpg",
+  "thumb": "media/evidence/thumb/kenningtons-indianapolis-1868-directory.jpg",
+  "title": "John, Moses and Robert Kennington in the Indianapolis directory, 1868",
+  "cat": "record",
+  "date": "1868",
+  "place": "Indianapolis, Indiana, USA",
+  "desc": "John, labourer at the gas works, 286 South Alabama Street; Moses, blacksmith, corner of Georgia and West; Robert, saloon and bowling alley, 178 South Delaware Street, living at 325 South Pennsylvania Street.",
+  "year": 1868,
+  "people": [
+   "IKENJOHN1829",
+   "IKENMOSES1840",
+   "IKENROBERT1832"
+  ],
+  "prim": [],
+  "w": 832,
+  "h": 304,
+  "url": "https://www.ancestry.com/imageviewer/collections/2469/images/11573279?pId=5134734107",
+  "via": "Logan's Indianapolis Directory, 1868, page 113 (Ancestry, image read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-robert-1869-council",
+  "file": "media/evidence/kennington-robert-1869-council.jpg",
+  "thumb": "media/evidence/thumb/kennington-robert-1869-council.jpg",
+  "title": "Robert Kennington, councilman for the Sixth Ward, 1869",
+  "cat": "record",
+  "date": "1869",
+  "place": "Indianapolis, Indiana, USA",
+  "desc": "The city government page of Edwards' directory. The councilmen for the Sixth Ward are Henry Gimber and Robert Kennington.",
+  "year": 1869,
+  "people": [
+   "IKENROBERT1832"
+  ],
+  "prim": [],
+  "w": 870,
+  "h": 1257,
+  "url": "https://www.ancestry.com/imageviewer/collections/2469/images/11591578?pId=5134755688",
+  "via": "Edwards' Indianapolis Directory, 1869 (Ancestry, image read 23 Dec 2026)"
  }
 ]
