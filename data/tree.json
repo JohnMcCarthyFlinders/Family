@@ -24555,6 +24555,59 @@
     }
    ],
    "media": []
+  },
+  "IDANIELJOHN1896": {
+   "id": "IDANIELJOHN1896",
+   "given": "John",
+   "surname": "Daniel",
+   "sex": "M",
+   "famc": [
+    "FDANIELGEORGE1891"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1896",
+     "sort": [
+      1896,
+      0,
+      0
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Aged 15 in the 1911 census; 75 at his death in August 1972"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Census 1911: John Daniel, 15, scholar, son of George Daniel, farmer"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "Aug 1972",
+     "sort": [
+      1972,
+      8,
+      0
+     ],
+     "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+     "note": "Kilkenny People, 1 September 1972, page 9: died at home on Friday, probably 25 August"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "John Daniels"
+   ],
+   "cites": []
   }
  },
  "families": {
@@ -26773,7 +26826,9 @@
    "id": "FDANIELGEORGE1891",
    "husb": "IDANIELGEORGE1852",
    "wife": "ISWITZERANNIE1870",
-   "chil": [],
+   "chil": [
+    "IDANIELJOHN1896"
+   ],
    "events": [
     {
      "type": "MARR",
@@ -27574,7 +27629,8 @@
    "Birth date (1 May 1912) and baptism (16 Jun 1912) added from the Piltown register.",
    "Birthplace corrected to the Avenue, Piltown (civil birth register, Piltown district, entry 6, 1912: 'Richard Percy', father James Kennington, farmer, the Avenue; mother Margaret Kennington formerly Kennington; informant Ellie Kennington, present at birth). Ellie was probably Maggie's sister Ellen.",
    "Obituary, Kilkenny People, 12 November 1993, page 4: aged 81, originally from The Avenue, Piltown; a well-known and respected farmer with a keen interest in horse racing and card games. His wife Olivia (née Carr, of Raheenarran), brother Moses and sister Violet died before him. He died at Ardkeen Hospital, Waterford (Irish Independent, 9 October 1993); service at Piltown on Monday 11 October.",
-   "Family memory (John McCarthy, 2026) is that Blackbog came to him from his aunt Ellie, the widow of Robert Daniel. She died there in April 1966."
+   "Family memory (John McCarthy, 2026) is that Blackbog came to him from his aunt Ellie, the widow of Robert Daniel. She died there in April 1966.",
+   "Remembered in the family for attending the races and liking a wager on the horses (John McCarthy, his grandson, 23 Dec 2026)."
   ],
   "I262553185316": [
    "A 1858 marriage to William Godby was attached to this Jane, who was 13 at the time. It belongs to a different Jane Gamble and was detached.",
@@ -28495,6 +28551,10 @@
   ],
   "IKENRALPH1839": [
    "Prizes at the Iverk show, as Ralph Kennington of Ballyglassoon: second for a cow in calf and third for a heifer calf, 1901; third for a heifer calf, 1902; second for a heifer calf, 1904, with a cow highly commended (Munster Express, 14 September 1901, 6 September 1902 and 10 September 1904; Waterford News, 9 September 1904)."
+  ],
+  "IDANIELJOHN1896": [
+   "The 'one time famous Blackbog point to point course ran mostly through his land', and in his earlier years he was prominently associated with the Kilmoganny Harriers (Kilkenny People, 1 September 1972, page 9). He is very probably the J. Daniels who lent land for the races in 1928.",
+   "Identified as George's son because the notice names a brother Joseph and a sister Lily; the 1911 household at Raheenarran has John, 15, Joseph, 8, and Elizabeth, 14. The notice also names a brother Frank, who is not in that household. William Prior Daniel, next door, had only Harry and Elizabeth."
   ]
  },
  "corrections": [
@@ -28630,7 +28690,8 @@
   "Merged Eliza Fitzgerald (I262562602028) into Eliza Anne Fitzgerald (I262553312193): Eliza Fitzgerald, baptised 13 October 1835, merged with Eliza Anne: the same date and the same parents (Catholic register index: Maurice Fitzgerald and Mary Gubbins).",
   "Merged Grace Fitzgerald (I262562601902) into Grace Agnes Fitzgerald (I262553312194): Grace Fitzgerald, baptised 29 March 1839, merged with Grace Agnes: the same date and the same parents (Catholic register index: Maurice Fitzgerald and Mary Gubbins).",
   "Merged Eliza Anne (I262552702876) into Eliza Anne Fitzgerald (I262553312193): The 'Eliza Anne' with no surname or dates, once shown as a daughter of Maurice Fitzgerald the younger and Kate Byrne, was this Eliza Anne, his sister. Both entries had the same marriage, 27 November 1867, and the husband there is James Hurley; this Eliza Anne was Eliza Hurley in 1901 and 1911. A daughter of Maurice and Kate could not have married in 1867: they married in 1870, and the notice of Norah's wedding calls her Maurice's only daughter (Cork Examiner, 8 February 1896).",
-  "Eliza Anne Fitzgerald's husband (I262553312193) corrected from James Hurley to William Hurley, James's son, from the 1867 marriage index (23 Dec 2026)."
+  "Eliza Anne Fitzgerald's husband (I262553312193) corrected from James Hurley to William Hurley, James's son, from the 1867 marriage index (23 Dec 2026).",
+  "John Daniel(s) of Raheenarran (about 1896-1972) added as a son of George Daniel, from the 1911 census and his death notice."
  ],
  "merged": {
   "I262552335896": "I262552335905",

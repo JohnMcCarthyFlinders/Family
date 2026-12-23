@@ -5971,5 +5971,43 @@
   "h": 621,
   "url": "https://irishnewsarchive.com/?a=d&d=KIP19280512.1.11",
   "via": "Kilkenny People, 12 May 1928, page 11 (Irish Newspaper Archives, read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-news-raheenaran-1935-point-to-point",
+  "file": "media/evidence/news-raheenaran-1935-point-to-point.jpg",
+  "thumb": "media/evidence/thumb/news-raheenaran-1935-point-to-point.jpg",
+  "title": "The races 'at Raheenaran', April 1935",
+  "cat": "record",
+  "date": "Apr 1935",
+  "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+  "desc": "A record attendance, with the painter John Lavery among them. The Kilkenny People called the same course Blackbog.",
+  "year": 1935,
+  "people": [
+   "IDANIELJOHN1896"
+  ],
+  "prim": [],
+  "w": 744,
+  "h": 361,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19350426.1.3",
+  "via": "Munster Express, 26 April 1935, page 3 (Irish Newspaper Archives, read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-news-daniels-john-1972-obituary",
+  "file": "media/evidence/news-daniels-john-1972-obituary.jpg",
+  "thumb": "media/evidence/thumb/news-daniels-john-1972-obituary.jpg",
+  "title": "John Daniels of Raheenarran: death notice, 1972",
+  "cat": "record",
+  "date": "Aug 1972",
+  "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
+  "desc": "The Blackbog course 'ran mostly through his land'. The rest of the notice names family members and is not shown.",
+  "year": 1972,
+  "people": [
+   "IDANIELJOHN1896"
+  ],
+  "prim": [],
+  "w": 702,
+  "h": 497,
+  "url": "https://irishnewsarchive.com/?a=d&d=KIP19720901.1.9",
+  "via": "Kilkenny People, 1 September 1972, page 9 (Irish Newspaper Archives, read 23 Dec 2026)"
  }
 ]

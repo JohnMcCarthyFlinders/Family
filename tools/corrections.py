@@ -1093,6 +1093,7 @@ def apply(d):
     john_answers_23dec2026(d)
     hurley_23dec2026(d)
     shows_23dec2026(d)
+    races_23dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3581,6 +3582,23 @@ def shows_23dec2026(d):
     note("IDANIELWILLIAMP1858", "One of those who lent the land for the Kilmoganny Harriers' point-to-point races at Blackbog in May 1928 (Kilkenny People, 12 May 1928, page 11).")
     note("IKENMARGARETA1918", "Second prize for white bread at the Piltown show at twelve (Munster Express, 18 September 1931, page 5).")
     note("IKENEMILY1920", "First prize for bread at the Piltown show in 1936 and 1937 (Munster Express, 18 September 1936 and 17 September 1937, page 5), and captain of the Carrick technical school camogie team in November 1936 (Munster Express, 20 November 1936, page 8).")
+
+
+def races_23dec2026(d):
+    """John Daniel(s) of Raheenarran, whose land the Blackbog course crossed (23 Dec 2026). Runs once."""
+    J, FA = "IDANIELJOHN1896", "FDANIELGEORGE1891"
+    RH = "Raheenarran, Boolyglass, Kilkenny, Ireland"
+    if J not in d["people"]:
+        d["people"][J] = {"id": J, "given": "John", "surname": "Daniel", "sex": "M", "famc": [FA], "fams": [], "events": [
+            {"type": "BIRT", "label": "Birth", "date": "abt 1896", "sort": [1896, 0, 0], "place": RH, "note": "Aged 15 in the 1911 census; 75 at his death in August 1972"},
+            {"type": "RESI", "label": "Residence", "date": "2 Apr 1911", "sort": [1911, 4, 2], "place": RH, "note": "Census 1911: John Daniel, 15, scholar, son of George Daniel, farmer"},
+            {"type": "DEAT", "label": "Death", "date": "Aug 1972", "sort": [1972, 8, 0], "place": RH, "note": "Kilkenny People, 1 September 1972, page 9: died at home on Friday, probably 25 August"}],
+            "media": [], "aka": ["John Daniels"], "cites": []}
+        d["families"][FA]["chil"].append(J)
+        LOG.append("John Daniel(s) of Raheenarran (about 1896-1972) added as a son of George Daniel, from the 1911 census and his death notice.")
+    note(J, "The 'one time famous Blackbog point to point course ran mostly through his land', and in his earlier years he was prominently associated with the Kilmoganny Harriers (Kilkenny People, 1 September 1972, page 9). He is very probably the J. Daniels who lent land for the races in 1928.")
+    note(J, "Identified as George's son because the notice names a brother Joseph and a sister Lily; the 1911 household at Raheenarran has John, 15, Joseph, 8, and Elizabeth, 14. The notice also names a brother Frank, who is not in that household. William Prior Daniel, next door, had only Harry and Elizabeth.")
+    note("I262552053010", "Remembered in the family for attending the races and liking a wager on the horses (John McCarthy, his grandson, 23 Dec 2026).")
 
 
 def lizzie_birth_21dec2026(d):

@@ -395,7 +395,7 @@
    },
    {
     "t": "h",
-    "x": "Shows, ploughing and the Blackbog races",
+    "x": "Shows and ploughing",
     "id": "shows"
    },
    {
@@ -411,20 +411,10 @@
     "x": "The Daniels were the horse people. William Prior Daniel of Raheenarran, a cousin of Olivia Carr's grandfather, took first prize in 1897 with a two-year-old filly called Peg, and second with a brood mare, Nancy Brown, in a class for breeding hunters. In 1901 he won with a bull named May Boy."
    },
    {
-    "t": "row",
-    "n": 2
-   },
-   {
     "t": "ev",
     "ev": "ev-news-kennington-james-1901-iverk-show",
     "cap": "James Kennington of Ballyglassoon wins with his boar. Munster Express, 14 September 1901.",
-    "small": false
-   },
-   {
-    "t": "ev",
-    "ev": "ev-news-blackbog-1928-point-to-point",
-    "cap": "The races at Blackbog, on ground lent by the Daniels and their neighbours. Kilkenny People, 12 May 1928.",
-    "small": false
+    "small": true
    },
    {
     "t": "p",
@@ -432,11 +422,66 @@
    },
    {
     "t": "p",
-    "x": "Blackbog had its own day out. From 1923 the Kilmoganny Harriers held their point-to-point races there each spring, and the paper was soon calling the course 'famous'. The Daniels lent some of the land, and six of them sat on the committee in 1928. Snow stopped the races on 21 April 1936. They were still being run at Blackbog in 1958, by which time [[I262552053010|Percy]] and Olivia were living there.{24} His obituary mentions his keen interest in horse racing. His brother [[I262557654412|Moses]] of The Avenue followed racing and coursing, and their cousin [[I262566991156|Jack]] of Corloughan was rearing two hound puppies for the Harriers in 1944."
+    "x": "Work changed too. In the autumn of 1926, when the British coal strike left the steam threshers without fuel, the Daniels of Blackbog were going round the farms with two petrol-driven ones. In January 1944 Jack Kennington lent a field at Corloughan for the Piltown ploughing match, and nineteen ploughmen entered."
+   },
+   {
+    "t": "h",
+    "x": "Race days at Blackbog",
+    "id": "races"
    },
    {
     "t": "p",
-    "x": "Work changed too. In the autumn of 1926, when the British coal strike left the steam threshers without fuel, the Daniels of Blackbog were going round the farms with two petrol-driven ones. In January 1944 Jack Kennington lent a field at Corloughan for the Piltown ploughing match, and nineteen ploughmen entered."
+    "x": "Once a year, the whole countryside came to the family's door. Almost every spring from 1923 to 1958 the Kilmoganny Harriers held their point-to-point races on what the papers called 'the famous Blackbog course'. At Blackbog the family always spoke of the races as being at Raheenarran, the townland next door, and that is right too. In April 1935 the Munster Express put them at 'Raheenaran' and the Kilkenny People put them at Blackbog, for the same afternoon's racing."
+   },
+   {
+    "t": "p",
+    "x": "It was one course with two names. When [[IDANIELJOHN1896|John Daniels]] of Raheenarran died in 1972, the Kilkenny People recalled that the 'one time famous Blackbog point to point course ran mostly through his land'. In 1928 he, very probably, and his uncle [[IDANIELWILLIAMP1858|William Prior Daniel]] were among five neighbours who lent the ground, and six Daniels sat on the committee.{24} [[I262552053008|Olivia Carr]] grew up at Raheenarran, beside them. She was about sixteen when the races began."
+   },
+   {
+    "t": "row",
+    "n": 2
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-raheenaran-1935-point-to-point",
+    "cap": "The races 'at Raheenaran', with John Lavery in the crowd. Munster Express, 26 April 1935.",
+    "small": false
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-daniels-john-1972-obituary",
+    "cap": "John Daniels, whose land the course crossed. Kilkenny People, 1 September 1972.",
+    "small": false
+   },
+   {
+    "t": "p",
+    "x": "They were jumping races over about three and a half miles of hunting country, with high ground above the start and finish where the crowd could watch. There was a race for members of the hunt, a lightweight and a heavyweight race, a farmers' race, and in the early years one for ladies. In 1927 there were more than sixty entries, and the paper noted with interest that five of the six women rode astride. In 1928 fourteen horses started in the open lightweight, and most of the field had dropped out or fallen before the end."
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-blackbog-1928-point-to-point",
+    "cap": "A fine day at Blackbog, on ground lent by the Daniels and their neighbours. Kilkenny People, 12 May 1928.",
+    "small": true
+   },
+   {
+    "t": "p",
+    "x": "It was a fair as well as a race meeting. In 1934 there were hobby horses and chair-o-planes. In 1935 a record crowd included the painter Sir John Lavery, who was staying with his stepdaughter at Rossenarra House. In 1936 special buses were put on from Waterford, but snow covered the course on the morning of 21 April and everything was put off. When the races were finally run, two local horses fought out the members' race. Mr Cuddihy's All Alone beat Mr Tennyson's Rennie by a head."
+   },
+   {
+    "t": "p",
+    "x": "The course had its characters. Paddy Power, a trainer and jockey who lodged at Blackbog, was about to leave for California in 1930, where he was understood to be claiming a fortune and an estate. No report has been found for 1941 to 1945. The races were back in April 1946, with a dance in Carrick town hall afterwards, to Mick Delahunty's band, from ten at night until four in the morning."
+   },
+   {
+    "t": "p",
+    "x": "[[I262552053010|Percy]] and Olivia made their home at Blackbog after they married in 1935, so the races were on their doorstep. Percy is remembered as a man who loved going to the races and liked a bet, and his obituary mentions his keen interest in horse racing. His brother [[I262557654412|Moses]] followed racing and coursing. Their cousin [[I262566991156|Jack]] of Corloughan was rearing two hound puppies for the Harriers in 1944. No Kennington has been found among the owners or riders."
+   },
+   {
+    "t": "p",
+    "x": "There was plenty to bet on. In 1951 the farmers' race was settled by a short head. In May 1954 the meeting was first put off for snow and fog, then run in a mist so thick that some horses were said to have gone off the course. In 1957 Prince Larry, a chestnut from the Magnier stable at Clonmel, won the maiden race and came out about an hour later to win the farmers' race as well. One writer thought no other meeting of its kind in the country had such a name in Leinster and Munster."
+   },
+   {
+    "t": "p",
+    "x": "The last races found at Blackbog were on 5 May 1958. There were none in 1959. In 1960 the Harriers moved to a new course at Castletown, two miles from Carrick, and later they shared a meeting with the Kilkenny Hunt at Gowran Park.{25}"
    },
    {
     "t": "h",
@@ -600,6 +645,11 @@
       "James and Ralph are farming beside the estate"
      ],
      [
+      "1923–58",
+      "Point-to-point races at Blackbog and Raheenarran",
+      "The Daniels lend the land; Percy and Olivia later live beside the course"
+     ],
+     [
       "1926",
       "Protestant numbers down by a third since 1911",
       "Four Kennington households are still there"
@@ -714,8 +764,12 @@
     "https://irishnewsarchive.com/?a=d&d=MEX19010914.1.8"
    ],
    [
-    "Blackbog races: Munster Express, 21 April 1923, 7 April 1933 and 9 May 1958; Kilkenny People, 12 May 1928; The Post, 22 April 1936 (Irish Newspaper Archives)",
-    "https://irishnewsarchive.com/?a=d&d=KIP19280512.1.11"
+    "Kilkenny People, 12 May 1928, p. 11, and 1 September 1972, p. 9; Munster Express, 26 April 1935, p. 3; Kilkenny People, 27 April 1935, p. 8 (Irish Newspaper Archives)",
+    "https://irishnewsarchive.com/?a=d&d=KIP19720901.1.9"
+   ],
+   [
+    "Race reports and notices: Munster Express, 21 April 1923, 16 May 1930, 27 April 1934, 17 April 1936, 19 April 1946 and 9 May 1958; Kilkenny People, 21 May 1927, 12 May 1951, 2 May 1953, 15 May 1954, 11 May 1957 and 30 January 1960; The Post, 22 April 1936; The Nation, 1 June 1936; The Nationalist, 11 April 1959 (Irish Newspaper Archives)",
+    "https://irishnewsarchive.com/?a=d&d=KIP19540515.1.2"
    ]
   ]
  }

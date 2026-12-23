@@ -81,3 +81,10 @@ Method: proximity searches such as `"kickham enniscorthy"~8` work far better tha
 - **Blackbog point-to-point:** 1923 (MEX19230421.1.2) to at least 1958 (MEX19580509.1.13); land and committee, KIP19280512.1.11; snow, POST19360422.1.2. Coursing club from 1923. Paddy Power, horse trainer and jockey, lived at Blackbog in 1930 (MEX19300516.1.5).
 - **Farming:** Daniels' two motor threshers, MEX19261015.1.5; ploughing match, MEX19440121.1.5; hunt through Daniels's farm, MEX19500127.1.6; Jack's dogs, MEX19441124.1.2.
 - Left out: fines for bicycle lamps and dog licences.
+
+## 23 Dec 2026 (race days: Blackbog and Raheenarran)
+- John McCarthy: at Blackbog the family always spoke of the races as at Raheenarran. **Both names are one course.** "Raheenaran", MEX19350426.1.3; "Blackbog", KIP19350427.1.8, same meeting; course "ran mostly through" John Daniels's land at Raheenarran, KIP19720901.1.9; hunt over the course from Raheenarran, KIP19370403.1.9.
+- Reports read: 1923 (notice only), 1927 (KIP19270521.1.4), 1928, 1934 (MEX19340427.1.8, MEX19340511.1.8), 1935, 1936 (abandoned 21 April; run later, TNAT19360601.1.8), 1937 (notice), 1939 (IND19390508.1.8), 1940 (IEX19400503.1.9), 1946 (dance notice), 1947 (POST19470507.1.1), 1950 (IEX19500508.1.7), 1951, 1953 (preview), 1954, 1957, 1958. Nothing found for 1941-45.
+- Moved: none in 1959 (TNT19590411.1.13); Castletown Demesne from 11 Feb 1960 (KIP19600130.1.5); Gowran Park with the Kilkenny Hunt by 1973.
+- Photographs not copied (press copyright): Lavery at the races, IND19350425.1.5 (James A. Whelan's own account, EEC19780821.1.5); the lady riders of 1927, KIP19270521.1.4.
+- Still to read: 1924-26, 1929-33, 1938, 1948-49, 1952, 1955-56.

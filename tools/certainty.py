@@ -265,6 +265,7 @@ _both("proven", "1901 census, Dowling: daughter in the house of Richard Daniel a
 _r("proven", "Her marriage entry (1893) names her father as Richard Daniel, farmer, of Dowling.", "IDANIELREBECCA1877>IDANIELRICHARDSR")
 _r("probable", "Born about 1877 at Dowling, five years after Richard Daniel married Margaret Leader. Her marriage entry names only her father.", "IDANIELREBECCA1877>IDANIELMARGARET_DW")
 _both("proven", "1901 census, Raheenarran: a child in the house of William Prior Daniel and his wife Dora, who had married in 1897.", "IDANIELHENRYR1899", "IDANIELELIZP1900")
+_both("proven", "1911 census, Raheenarran: son of George Daniel, in the house of George and his wife Annie, who had married in 1891.", "IDANIELJOHN1896")
 _both("proven", "1926 census, Knocklofty Demesne: son in the house of Robert J. Cumming and his wife Sarah, married 29 years.", "ICUMMINGWILLIAMJ1912", "ICUMMINGJAMESJOE1916")
 
 # -- Gambles and Achesons --
