@@ -1100,6 +1100,7 @@ def apply(d):
     indiana_23dec2026(d)
     indianapolis_23dec2026(d)
     moses_indiana_23dec2026(d)
+    nationalists_23dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3629,6 +3630,13 @@ def lights_23dec2026(d):
     note("IKENRICHARD1908", "Fined two shillings for no light, November 1941 (Munster Express, 21 November 1941, page 4).")
     note("I262552053461", "In Dundalk he very probably played hurling for Naomh Moninne, who lost the Louth junior final of October 1966 (Dundalk Democrat, 29 October 1966, page 4). For the Ulster Bank he presented the under-10 schools' soccer cup in 1982, the ladies' squash prize in 1986, as assistant manager, and the under-12 hurling cup in 1987 (Dundalk Democrat, 12 June 1982, page 20; 26 April 1986, page 17; 10 October 1987, page 25).")
 
+
+def nationalists_23dec2026(d):
+    """Jack MacCarthy's own account and the aeroplane, and the Kilclooney claim (23 Dec 2026). Runs once."""
+    note("I262552326992", "In his witness statement of 1953 (Bureau of Military History, WS 883) he says he was born at Sycamore Lodge, Kilfinane, on 8 November 1896, went to Clongowes in 1909 and to St Colman's, Fermoy, in 1911, was elected captain of the Kilfinane company about 1915, and joined the I.R.B. in 1918. In August 1920 he walked out of his shop past a sentry while soldiers were searching it. He was then on the run with cousins, the Barrys of Ballylegan, Glanworth. Text read by machine from the PDF, 23 Dec 2026.")
+    note("I262552326992", "He was in charge of the men who fired on an RAF Bristol Fighter that came down at Bosnetstown, Kilfinane, on 8 or 9 February 1921 (University of Limerick P46; Irish Press, 14 November 1950; Landscapes of Revolution). The account he quotes in WS 883 calls him Sean McCarthy. Sources disagree on whether the shots brought it down. Its propeller is in the National Museum, HE:EW.1557.")
+    note("I262552326992", "Cousins he names, not on the tree: Justin MacCarthy, who took over his battalion in August 1920; D. P. MacCarthy, battalion intelligence officer; Dr David Barry and Thomas Barry of Ballylegan. His sister Kathleen married a David Barry, who may be of the same family.")
+    note("IONEILLJOHN_BOSTON", "Published histories name only Crowley, McClure and Edward Kelly at Kilclooney Wood on 31 March 1867. The claim that John and Philip were 'survivors' of it rests on their nephew's letter of 1933. They may have left the party earlier.")
 
 def moses_indiana_23dec2026(d):
     """Moses of Shelbyville, Robert the councilman's family and Lieutenant Robert E. Kennington (23 Dec 2026, night). Runs once."""

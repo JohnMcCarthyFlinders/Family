@@ -6469,5 +6469,24 @@
   "h": 1257,
   "url": "https://www.ancestry.com/imageviewer/collections/2469/images/11591578?pId=5134755688",
   "via": "Edwards' Indianapolis Directory, 1869 (Ancestry, image read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-news-maccarthy-plane-1950",
+  "file": "media/evidence/news-maccarthy-plane-1950.jpg",
+  "thumb": "media/evidence/thumb/news-maccarthy-plane-1950.jpg",
+  "title": "'Shot Down First Plane': Colonel J. M. MacCarthy, Irish Press, 14 November 1950",
+  "cat": "record",
+  "date": "14 Nov 1950",
+  "place": "Kilfinane, Limerick, Ireland",
+  "desc": "He is editor of An Cosantóir, the army journal. The column recalls the British aeroplane that six of his men fired on near Kilfinane, and says its propeller is in the National Museum. It gives the date as spring 1919; it was February 1921.",
+  "year": 1950,
+  "people": [
+   "I262552326992"
+  ],
+  "prim": [],
+  "w": 788,
+  "h": 502,
+  "url": "https://irishnewsarchive.com/?a=d&d=IPR19501114.1.4",
+  "via": "Irish Press, 14 November 1950, page 4 (Irish Newspaper Archives, read 23 Dec 2026)"
  }
 ]

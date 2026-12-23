@@ -373,3 +373,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 23 Dec 2026, night. Not yet on Ancestry: the Indianapolis family added by `indianapolis_23dec2026()` (John senior and Ralph Edward; Helena McGuire and eight children; William C.) and four more certificate images.
 
 23 Dec 2026, late. Not yet on Ancestry: people and records added by `moses_indiana_23dec2026()`.
+- [ ] 23 Dec 2026: add to Ancestry the cutting 'Shot Down First Plane' (Irish Press, 14 Nov 1950) on John M. MacCarthy (262552326992).
