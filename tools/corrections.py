@@ -1092,6 +1092,7 @@ def apply(d):
     violet_23dec2026(d)
     john_answers_23dec2026(d)
     hurley_23dec2026(d)
+    shows_23dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3569,6 +3570,17 @@ def hurley_23dec2026(d):
     note(EL, "Her husband was William Hurley, not James. The marriage index (Ireland, Select Marriages, FHL film 101520, cn 42; both entries read 23 Dec 2026) has William Hurley, single, father James Hurley, marrying Elizabeth 'Fitzgrald', single, father Maurice, on 27 November 1867. The tree had taken the groom's father for the groom.")
     note(EL, "In 1901 she was a widow of 64 living on house property at 55 William O'Brien Street, Tipperary, with her daughters Nora, 24, and Margaret, 22. In 1911 she was at 3 Dunlicky Road, Kilkee, aged 75, with Nora Gubbins Hurley and Margaret Gubbins Hurley; three of her six children were living. The daughters carry the surname of Eliza's mother, Mary Teresa Gubbins, which confirms that Mrs Hurley was this Eliza Anne.")
     LOG.append("Eliza Anne Fitzgerald's husband (I262553312193) corrected from James Hurley to William Hurley, James's son, from the 1867 marriage index (23 Dec 2026).")
+
+
+def shows_23dec2026(d):
+    """Show prizes, the Blackbog races and the Carrigan case, from the newspapers (23 Dec 2026)."""
+    note("I262552727415", "First prize for the best boar (white breed) in the Waterford bacon curers' class at the Iverk show, open to counties Kilkenny and Waterford (Munster Express, 14 September 1901, page 8).")
+    note("IKENRALPH1839", "Prizes at the Iverk show, as Ralph Kennington of Ballyglassoon: second for a cow in calf and third for a heifer calf, 1901; third for a heifer calf, 1902; second for a heifer calf, 1904, with a cow highly commended (Munster Express, 14 September 1901, 6 September 1902 and 10 September 1904; Waterford News, 9 September 1904).")
+    note("I262553184620", "'The notorious Carrigan' of the 1890 report was very probably Patrick Carrigan of Grannagh, near Kilmacow, boycotted from 1884 for taking a farm from which the O'Hara family had been evicted (Munster Express, 13 September 1884, page 8; 27 June 1885, page 8; 31 May and 19 July 1890, page 1).")
+    note("I262566991156", "In November 1944 he was summoned over dog licences; two of the dogs were hound puppies belonging to the Kilmoganny Harriers (Munster Express, 24 November 1944, page 2).")
+    note("IDANIELWILLIAMP1858", "One of those who lent the land for the Kilmoganny Harriers' point-to-point races at Blackbog in May 1928 (Kilkenny People, 12 May 1928, page 11).")
+    note("IKENMARGARETA1918", "Second prize for white bread at the Piltown show at twelve (Munster Express, 18 September 1931, page 5).")
+    note("IKENEMILY1920", "First prize for bread at the Piltown show in 1936 and 1937 (Munster Express, 18 September 1936 and 17 September 1937, page 5), and captain of the Carrick technical school camogie team in November 1936 (Munster Express, 20 November 1936, page 8).")
 
 
 def lizzie_birth_21dec2026(d):

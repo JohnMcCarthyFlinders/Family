@@ -5933,5 +5933,43 @@
   "h": 725,
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-KS3D-3",
   "via": "FamilySearch full-text search (read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kennington-james-1901-iverk-show",
+  "file": "media/evidence/news-kennington-james-1901-iverk-show.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-james-1901-iverk-show.jpg",
+  "title": "James Kennington's first prize for a boar, Iverk show, 1901",
+  "cat": "record",
+  "date": "Sep 1901",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "First in the Waterford bacon curers' class, open to counties Kilkenny and Waterford. Richard Daniel of Dowling won the class for the best bacon pig.",
+  "year": 1901,
+  "people": [
+   "I262552727415"
+  ],
+  "prim": [],
+  "w": 822,
+  "h": 634,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19010914.1.8",
+  "via": "Munster Express, 14 September 1901, page 8 (Irish Newspaper Archives, read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-news-blackbog-1928-point-to-point",
+  "file": "media/evidence/news-blackbog-1928-point-to-point.jpg",
+  "thumb": "media/evidence/thumb/news-blackbog-1928-point-to-point.jpg",
+  "title": "The point-to-point races at Blackbog, May 1928",
+  "cat": "record",
+  "date": "May 1928",
+  "place": "Blackbog, Kilkenny, Ireland",
+  "desc": "The course was lent by W. P. Daniels, J. Daniels and three neighbours.",
+  "year": 1928,
+  "people": [
+   "IDANIELWILLIAMP1858"
+  ],
+  "prim": [],
+  "w": 783,
+  "h": 621,
+  "url": "https://irishnewsarchive.com/?a=d&d=KIP19280512.1.11",
+  "via": "Kilkenny People, 12 May 1928, page 11 (Irish Newspaper Archives, read 23 Dec 2026)"
  }
 ]

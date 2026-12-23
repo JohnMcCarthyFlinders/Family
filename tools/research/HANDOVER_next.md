@@ -41,7 +41,7 @@ On 23 Dec 2026 GitHub reported this repo as **public**. The live site is encrypt
 - To change data: write a run-once function in `tools/corrections.py` before `lizzie_birth_21dec2026`, register it in `apply()` after `isaac_1700_23dec2026`, and run it once on `data/tree.json` (merge `C.NOTES` and `C.LOG`; keep `indent=1`). The GEDCOM is not in the workspace, so do not rebuild from it. Evidence and biographies: copy the pattern of `tools/research/research_nicholas_within.py`. Then `python3 -I tools/certainty.py` and `python3 tools/sides.py`. Hand decisions go in `OVERRIDES` in `certainty.py`. When rewording a biography paragraph, remove the old one from `research.json` or it appears twice.
 
 ## 5. Research leads, when it resumes
-**Not available:** John cannot get The Irish Builder (Newspapers.com), and said on 23 Dec that he cannot get the Irish newspapers subscription. Ask before relying on irishnewsarchive.com.
+**Not available:** John cannot get The Irish Builder (Newspapers.com), and said on 23 Dec that he could not get the Irish newspapers subscription; later the same day he said it is available, and it worked, signed in on his Chrome.
 
 Free and worth doing:
 1. **Josias's wife and Ralph's baptism in other Dublin churches.** St Nicholas Within is done: John found the typed register on FamilySearch (book 879027), read by eye for baptisms 1683-95 and marriages to 1714. No Ralph. Mrs Jane Kennington, buried 17 March 1712, was probably Josias's wife. Next: irishgenealogy.ie for first name Ralph, 1689-90, any Dublin parish; Dublin marriage licences for Josias about 1675-85.

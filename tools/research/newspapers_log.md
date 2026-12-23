@@ -73,3 +73,11 @@ Method: proximity searches such as `"kickham enniscorthy"~8` work far better tha
 - Edmund O'Neill and Mary McCarthy: no marriage in the Ancestry parish index, any spelling, 1833-1842.
 - Daniel Ahern of the Baths: the Daniel who married Mary Leahy at Killeagh, 13 Jan 1856 (image read; related, married by dispensation) is NOT claimed. A Daniel and Mary Leahy had children in Cork city 1859-1869. The Youghal couple Daniel and Mary Murphy still fits best. No baptism of a Daniel to Michael Ahern and Mary Flyn is indexed.
 - James O'Neill and a Gleeson: no civil marriage or baptism found in the index.
+
+## 23 Dec 2026 (shows, racing, farming and the Carrigan case)
+- **Boycott confirmed.** Patrick Carrigan of Grenagh (Grannagh), Kilmacow, swore on 11 Sept 1884 that he was boycotted; he held the farm from which O'Hara was evicted. Brother-in-law John Tobin's letter defending him: MEX18840614.1.8. Same charge ("speaking to Carrigan the Kilmacow grabber", drinking with him) against Martin Dwyer, P.L.G.: MEX18850627.1.8. Kilmacow branch still at it, 31 May and 19 July 1890 (MEX18900531.1.1, MEX18900719.1.1). That the "notorious Carrigan" of 1890 is Patrick: very probable; the report gives no first name.
+- **Show prizes:** James, Ballyglassoon, 1st boar 1901; Ralph, Ballyglassoon, 1901-04; Richard 1899; Moses "Corlohan", 1st cleanest pasture, 1898 (unplaced: Ralph of Corloughan's son Moses died 1886). W. Prior Daniel, 1897 and 1901. School and bread prizes 1929-39. Mrs E. Kennington, 3rd for jam, 1952.
+- **Racing:** no Kennington found as an owner, rider or trainer of a racehorse. Searches: Kennington with races, race, steeplechase, point-to-point, gymkhana, harriers, hunt, owner, horse, mare, pony, yearling. The OCR is poor, so this is not proof.
+- **Blackbog point-to-point:** 1923 (MEX19230421.1.2) to at least 1958 (MEX19580509.1.13); land and committee, KIP19280512.1.11; snow, POST19360422.1.2. Coursing club from 1923. Paddy Power, horse trainer and jockey, lived at Blackbog in 1930 (MEX19300516.1.5).
+- **Farming:** Daniels' two motor threshers, MEX19261015.1.5; ploughing match, MEX19440121.1.5; hunt through Daniels's farm, MEX19500127.1.6; Jack's dogs, MEX19441124.1.2.
+- Left out: fines for bicycle lamps and dog licences.
