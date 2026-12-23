@@ -43,7 +43,7 @@ fig(M+"dublin-1756.jpg", "The streets Josias knew: Nicholas Street, High Street 
 ev("ev-nicholas-within-burials-1689", "The burials of Theobald and Deborah, in the printed register.")
 fig(M+"st-nicholas-within-1786.jpg", "St Nicholas Within in 1786. This is the church rebuilt in 1707, not the one Josias used.", "Public domain", C+"St-nicholas-within-dublin-1786.jpg")
 p("In 1694 he went back to Kerry, on the winning side. He was a magistrate as well as a clergyman. In June 1714 he signed warrants under the penal laws against Catholics who had sent their sons to France for schooling, and against Catholic schoolmasters.{7} He died in 1716 or early 1717.",
-  "Kenningtons went on living in Josias's old parishes, some of them Catholic and some poor. They included a sergeant in the Kerry Militia and a Tralee shopkeeper. They were probably his kin, but no record joins them to him.")
+  "Kenningtons went on living in Josias's old parishes, some of them Catholic and some poor. They included a sergeant in the Kerry Militia and a Tralee shopkeeper. They were probably his kin, but no record joins them to him. The essay on the Kenningtons of Kerry follows them, to a storyteller at Annascaul and a captain who was there when Crazy Horse was killed.")
 
 h("Ralph of Rathkieran", "ralph")
 p("As far as the records can show, the Kilkenny family begins with [[I262558352597|Ralph Kennington]]. He was born about 1690 and married Frances Norrington in Waterford Cathedral in February 1713. Her family were victuallers in the city. Their first children were born in Waterford, and one lived only a month. By about 1725 they had crossed the Suir to Rathkieran, in the barony of Iverk. Ralph died there in November 1767, aged about 77.",
