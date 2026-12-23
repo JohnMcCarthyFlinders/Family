@@ -25,7 +25,7 @@ John asked for every parent-child link to be checked against the evidence added 
 The Piltown burial list reads "Eleanor Violet Kennington (19 yrs), The Avenue", 30 March 1939. She is the Ellen of the 1926 census. The site now calls her Eleanor Violet. **Not yet changed on Ancestry.**
 
 ## Map: what changed
-Dashed circles fell from 38 to 2, and 97 places (among them "Ballyglassoon, Fiddown", with 28 events) that had no position and were never drawn now are. `tools/research/geo_review_23dec2026.py` lists every decision. A circle is dashed now only when everything in it is approximate.
+Dashed circles fell from 38 to 2, and 93 of the 95 places that had no position (among them "Ballyglassoon, Fiddown", with 28 events), and so were never drawn, now have one. `tools/research/geo_review_23dec2026.py` lists every decision. A circle is dashed now only when everything in it is approximate.
 - Were in the wrong place: Newtown, Tipperary (near Nenagh; it is Castlejohn's census district), Comeragh (east of Tramore), Kilmore (Co. Cavan; William was a curate in Kerry), Dublin South (a registration district drawn at Tallaght).
 - Still dashed: Ballinvrana and Dunmore Upper. Registration districts and a few others are approximate too, but share a circle with a well-located place.
 - Not drawn: "Ballin?" (illegible in the index) and Ballydavid, Tipperary (parish not identified).
