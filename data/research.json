@@ -3416,7 +3416,7 @@
   "refs": []
  },
  "IBARRYDAVID1866": {
-  "bio": "David Barry was born on 23 August 1866 at Ballylegan, near Kilworth, Co. Cork, the son of Timothy Barry, a farmer, and Hannah Byrne. His mother's sister Kate was the great-great-grandmother of John McCarthy, so David was a first cousin of Norah Fitzgerald.\n\nHe qualified in medicine through the Royal College of Physicians and Surgeons. In 1911 he was 45, single, and practising from Killally East, Kilworth, where his aunt Bridget Byrne, then 61, kept house for him.",
+  "bio": "David Barry was born on 23 August 1866 at Ballylegan, near Kilworth, Co. Cork, the son of Timothy Barry, a farmer, and Hannah Byrne. His mother's sister Kate was the great-great-grandmother of John McCarthy, so David was a first cousin of Norah Fitzgerald.\n\nHe was in London in the 1890s, where a brother remembered him as one of the leading figures among the Irish nationalists who took up the Gaelic games (Sunday Independent, 13 February 1966). He qualified in medicine through the Royal College of Physicians and Surgeons. In 1911 he was 45, single, and practising from Killally East, Kilworth, where his aunt Bridget Byrne, then 61, kept house for him.",
   "records": [
    {
     "label": "1911 census return, Killally East, Kilworth, house 3 (Form A)",
@@ -4490,15 +4490,23 @@
   ]
  },
  "IBARRYDAVID": {
-  "bio": "David Barry married Kathleen (Kitty) McCarthy, eldest daughter of Thomas Patrick McCarthy of Kilfinane. He was secretary of the Irish Tourist Association, later its chief executive, and then of Bord Fáilte. During the War of Independence he was one of the men Dr Maurice Fitzgerald of Mortlestown attended. He and Kitty lived at Mount Merrion, Co. Dublin; he died before her (1963).",
+  "bio": "David Barry was born about 1891 at Parkclough, Glanworth, Co. Cork, and learned the hardware trade in Fermoy. He was on hunger strike in Wormwood Scrubs and served with the East Limerick flying column, where he was wounded in an ambush. Dr Maurice Fitzgerald of Mortlestown was one of those who treated him. He was afterwards adjutant of the Cork No. 2 Brigade.\n\nHe married Kathleen (Kitty) McCarthy, eldest daughter of Thomas Patrick McCarthy of Kilfinane and sister of Jack MacCarthy, the column's adjutant. About 1924 he helped to found the Irish Tourist Association in Cork, and he was its general manager when he died at Mount Merrion, Co. Dublin, on 15 March 1947. He was buried at Kilcrumper, Fermoy, with six old comrades as a guard of honour.",
   "records": [
    {
     "label": "Kilfinane Coshlea Historical Society, 1911 Census Project: McCarthy occupants, Mortlestown house no. 2 (photos, notices, biography)",
     "url": "https://www.ouririshheritage.org/content/archive/place/kilfinane-coshlea-historical-society/1911-census-project/mortlestown/mccarthy-occupants-house-no-2"
+   },
+   {
+    "label": "Obituary, Cork Examiner, 17 March 1947, page 5",
+    "url": "https://irishnewsarchive.com/?a=d&d=IEX19470317.1.5"
+   },
+   {
+    "label": "Funeral, Irish Examiner, 18 March 1947, page 4",
+    "url": "https://irishnewsarchive.com/?a=d&d=IEX19470318.1.4"
    }
   ],
   "checks": [
-   "His birth, marriage and death dates are not yet found."
+   "His marriage to Kathleen has not been found in the register. It is probably the Catherine Barry marriage in the Kilmallock district at the end of 1926."
   ],
   "refs": [],
   "searched": []

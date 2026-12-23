@@ -1102,6 +1102,7 @@ def apply(d):
     moses_indiana_23dec2026(d)
     nationalists_23dec2026(d)
     barrys_24dec2026(d)
+    barrys_athletes_24dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3632,6 +3633,46 @@ def lights_23dec2026(d):
     note("I262552053461", "In Dundalk he very probably played hurling for Naomh Moninne, who lost the Louth junior final of October 1966 (Dundalk Democrat, 29 October 1966, page 4). For the Ulster Bank he presented the under-10 schools' soccer cup in 1982, the ladies' squash prize in 1986, as assistant manager, and the under-12 hurling cup in 1987 (Dundalk Democrat, 12 June 1982, page 20; 26 April 1986, page 17; 10 October 1987, page 25).")
 
 
+def barrys_athletes_24dec2026(d):
+    """Tom, Jack and Jim Barry; William's death; who Kathleen MacCarthy's husband was (24 Dec 2026). Runs once."""
+    P, F = d["people"], d["families"]
+    if "IBARRYTHOMAS1879" in P: return
+    B, G = "Ballylegan, Kilworth, Cork, Ireland", "Glanworth, Cork, Ireland"
+    def ev(t, label, date, sort, place, n=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if n: x["note"] = n
+        return x
+    def person(pid, given, sex, events, famc=(), fams=(), aka=()):
+        P[pid] = {"id": pid, "given": given, "surname": "Barry", "sex": sex, "famc": list(famc), "fams": list(fams), "events": events, "media": [], "aka": list(aka), "cites": []}
+    TOM, WM = "Evening Echo, 24 May 1969, page 1", "Irish Examiner, 25 April 1959, page 6"
+    K = "FBARRYBYRNE"
+    person("IBARRYTHOMAS1879", "Thomas J", "M", [ev("BIRT", "Birth", "20 Aug 1879", [1879, 8, 20], B, "Date from Wikipedia. His obituary calls him a native of Ballylegan, aged 89"),
+        ev("OCCU", "Occupation", "1917 to 1969", [1917, 0, 0], "Cork, Ireland", "Auctioneer (" + TOM + ")"), ev("DEAT", "Death", "23 May 1969", [1969, 5, 23], "Cork, Ireland", "Date from Wikipedia; the Cork Weekly Examiner says Saturday, which was the 24th")], [K], aka=["Tom Barry"])
+    person("IBARRYJOHN_HURLER", "John", "M", [], [K], aka=["Jack Barry"])
+    person("IBARRYJAMES_HURLER", "James", "M", [], [K], aka=["Jim Barry"])
+    F[K]["chil"] += ["IBARRYTHOMAS1879", "IBARRYJOHN_HURLER", "IBARRYJAMES_HURLER"]
+    note("IBARRYTHOMAS1879", "Went to London in 1895 as an apprentice in the furniture trade; hurled and played football for London; sworn into the IRB at Dr Mark Ryan's house. In Dublin from 1906, vice-president of the Wolfe Tone Memorial Committee. In Cork from 1911: Volunteers, president of the Young Ireland Society 1912 to 1916, and on the march to Macroom at Easter 1916 (" + TOM + "; Sunday Independent, 13 February 1966, page 2; Holly Bough, 1958, page 66). The 1966 article calls Dr David Barry his brother.")
+    note("IBARRYTHOMAS1879", "Not the Captain Thomas Barry of Glanworth who made the statement of 1950. That man was in the 1910s a farmer's son at home with his mother, a sister and a brother David.")
+    for pid in ("IBARRYJOHN_HURLER", "IBARRYJAMES_HURLER"): note(pid, "William's obituary (" + WM + ") says that his brothers Tom, Jack and Jim were All-Ireland hurlers with London Irish. The team list for the final of 2 August 1903 has T. Barry and one J. Barry.")
+    note("IBARRYJAMES_HURLER", "A James Barry of Ballylegan won the men's hornpipe at a feis in 1902 (Freeman's Journal, 2 July 1902, page 6). Probably him.")
+    P["IBARRYWILLIAM1889"]["events"].append(ev("DEAT", "Death", "20 Apr 1959", [1959, 4, 20], B, "Irish Independent, 21 April 1959, page 1"))
+    note("IBARRYWILLIAM1889", "Obituary (" + WM + "): one of ten brothers, all athletes; Irish mile champion. The title has not been confirmed in the papers of the time. W. Barry of Glanworth was entered for championship races in 1909 (Freeman's Journal, 17 July, page 11).")
+    note("IBARRYWILLIAM1889", "Liam Lynch generally broke his journeys at William Barry's, Ballylegan, and later at P. Reynolds's (notes by Thomas Barry, National Library of Ireland, Florence O'Donoghue Papers).")
+    P["IBARRYEUGENE1871"]["events"].append(ev("DEAT", "Death", "bef 8 Sep 1951", [1951, 9, 0], B, "Vote of sympathy, Irish Examiner, 8 September 1951, page 1"))
+    note("IBARRYHANNAH1893", "'Johanna (Babe), daughter of the late Timothy and Mrs Barry, Ballylegan', is in a notice in the Irish Examiner of 31 October 1928, page 1, which seems to be of her marriage or engagement. Not read in full.")
+    # Kathleen's husband
+    D = P["IBARRYDAVID"]; D["famc"] = ["FBARRYSTRING"]
+    D["events"] = [ev("BIRT", "Birth", "abt 1891", [1891, 0, 0], G, "9 in the census of 1901, 20 in 1911. The Kerryman says he was born at Parkclough"),
+        ev("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], G, "Census 1911 (index), String, house 6: David, 20, with his parents David and Mary")] + D["events"] + [
+        ev("DEAT", "Death", "15 Mar 1947", [1947, 3, 15], "Mount Merrion, Dublin, Ireland", "Irish Press, 18 March 1947, page 10"), ev("BURI", "Burial", "17 Mar 1947", [1947, 3, 17], "Fermoy, Cork, Ireland", "Kilcrumper Cemetery (Irish Examiner, 18 March 1947, page 4)")]
+    person("IBARRYDAVID1853", "David", "M", [ev("BIRT", "Birth", "abt 1852", [1852, 0, 0], "Co Cork, Ireland", "50 in 1901, 58 in 1911"), ev("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], G, "Census 1911 (index), String, house 6")], fams=["FBARRYSTRING"])
+    person("IBARRYMARY1859", "Mary", "F", [ev("BIRT", "Birth", "abt 1860", [1860, 0, 0], "Co Cork, Ireland", "40 in 1901, 52 in 1911"), ev("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], G, "Census 1911 (index), String, house 6")], fams=["FBARRYSTRING"])
+    P["IBARRYMARY1859"]["surname"] = ""
+    F["FBARRYSTRING"] = {"id": "FBARRYSTRING", "husb": "IBARRYDAVID1853", "wife": "IBARRYMARY1859", "chil": ["IBARRYDAVID"], "events": []}
+    note("IBARRYDAVID", "How he was identified: his chief mourners in 1947 were his brothers Patrick, Timothy and Richard and his sisters, with three of Kathleen's MacCarthy brothers. The census house at String, Glanworth, has David, 20, Patrick, 18, Timothy, 16, and Richard, 14, in 1911. The Barrys of Parkclough and of Ballylegan are named together as his relations; how they were related is not known.")
+    note("IBARRYDAVID", "Obituaries (Cork Examiner, 17 March 1947; Kerryman, 22 March 1947, page 7): apprenticed at Dunlea's hardware shop, Fermoy; hunger strike at Wormwood Scrubs; East Limerick flying column, wounded in an ambush; adjutant of the Cork No. 2 Brigade; registrar of the Dail District Court; Gaelic League organiser; county councillor. Captain Thomas Barry's own brother David, interned at Ballykinlar from November 1920, was another man.")
+
 def barrys_24dec2026(d):
     """The Barrys of Ballylegan, from the censuses and Thomas Barry's statement (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]
@@ -3655,7 +3696,6 @@ def barrys_24dec2026(d):
     note("IBARRYWILLIAM1889", "Munster brigade officers met at 'William Barry's, Ballylagan, Glanworth' in January 1921, with Liam Lynch presiding, and the house heads the list of Glanworth billets (" + WS + ", pages 22 and 23). William Barry (String, Glanworth), lieutenant of the company, was another man.")
     note("I262552326992", "How the Barrys were his cousins: Hannah Barry of Ballylegan was born Byrne, sister of his mother's mother, Kate Byrne. Her children, among them Dr David and William, were his mother's first cousins.")
     note("I262552326992", "Thomas Barry, who commanded the Castletownroche battalion, says that Jack led the section at the Mitchelstown end in the ambush at Glenacurrane in December 1920. Afterwards he told Barry that the fire in one lorry had gone out, and the party that went back found two dozen bombs in it (" + WS + ", pages 7 and 8). The two columns then sheltered for a day or two at Kilclooney.")
-    note("IBARRYDAVID", "Which David Barry was he? Not settled. The 1911 census has at least five in Glanworth West. Thomas Barry (" + WS + ") names his own brother David, interned at Ballykinlar from November 1920; a David Barry, manager of the co-op, who passed on despatches; and a David Barry of Glanworth who was with the flying column and was dead by 1950. These may be two men or three.")
 
 def nationalists_23dec2026(d):
     """Jack MacCarthy's own account and the aeroplane, and the Kilclooney claim (23 Dec 2026). Runs once."""

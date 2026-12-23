@@ -6546,5 +6546,25 @@
   "h": 586,
   "url": "https://catalogue.nli.ie/Record/vtls000669884",
   "via": "National Library of Ireland, Florence O'Donoghue Papers, MS 31,321, no known copyright (read 24 Dec 2026)"
+ },
+ {
+  "id": "ev-news-barry-david-1947",
+  "file": "media/evidence/news-barry-david-1947.jpg",
+  "thumb": "media/evidence/thumb/news-barry-david-1947.jpg",
+  "title": "Death of David Barry, General Manager of the Irish Tourist Association, Cork Examiner, 17 March 1947",
+  "cat": "record",
+  "date": "15 Mar 1947",
+  "place": "Mount Merrion, Dublin, Ireland",
+  "desc": "A native of Glanworth. He was on hunger strike in Wormwood Scrubs, served with the East Limerick flying column and was wounded in an ambush, and was later adjutant of the Cork No. 2 Brigade. He was one of the founders of the Irish Tourist Association in Cork. He was buried at Kilcrumper, Fermoy.",
+  "year": 1947,
+  "people": [
+   "IBARRYDAVID",
+   "I262552335783"
+  ],
+  "prim": [],
+  "w": 645,
+  "h": 1422,
+  "url": "https://irishnewsarchive.com/?a=d&d=IEX19470317.1.5",
+  "via": "Cork Examiner, 17 March 1947, page 5 (Irish Newspaper Archives, read 24 Dec 2026)"
  }
 ]

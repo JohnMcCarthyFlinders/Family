@@ -19767,11 +19767,37 @@
    "given": "David",
    "surname": "Barry",
    "sex": "M",
-   "famc": [],
+   "famc": [
+    "FBARRYSTRING"
+   ],
    "fams": [
     "FBARRY"
    ],
    "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1891",
+     "sort": [
+      1891,
+      0,
+      0
+     ],
+     "place": "Glanworth, Cork, Ireland",
+     "note": "9 in the census of 1901, 20 in 1911. The Kerryman says he was born at Parkclough"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Glanworth, Cork, Ireland",
+     "note": "Census 1911 (index), String, house 6: David, 20, with his parents David and Mary"
+    },
     {
      "type": "OCCU",
      "label": "Secretary, Irish Tourist Association",
@@ -19782,6 +19808,30 @@
       0
      ],
      "note": "Chief executive of the Irish Tourist Association, later Bord Fáilte"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "15 Mar 1947",
+     "sort": [
+      1947,
+      3,
+      15
+     ],
+     "place": "Mount Merrion, Dublin, Ireland",
+     "note": "Irish Press, 18 March 1947, page 10"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "17 Mar 1947",
+     "sort": [
+      1947,
+      3,
+      17
+     ],
+     "place": "Fermoy, Cork, Ireland",
+     "note": "Kilcrumper Cemetery (Irish Examiner, 18 March 1947, page 4)"
     }
    ],
    "media": [],
@@ -25944,6 +25994,18 @@
      ],
      "place": "Ballylegan, Kilworth, Cork, Ireland",
      "note": "Census 1911 (Ballylegan house 9, Glanworth West): aged 40, with parents Timothy and Hannah"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "bef 8 Sep 1951",
+     "sort": [
+      1951,
+      9,
+      0
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Vote of sympathy, Irish Examiner, 8 September 1951, page 1"
     }
    ],
    "media": [],
@@ -26177,6 +26239,18 @@
      ],
      "place": "Ballylegan, Kilworth, Cork, Ireland",
      "note": "Census 1911 (Ballylegan house 9, Glanworth West): aged 21, with parents Timothy and Hannah"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "20 Apr 1959",
+     "sort": [
+      1959,
+      4,
+      20
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Irish Independent, 21 April 1959, page 1"
     }
    ],
    "media": [],
@@ -26273,6 +26347,169 @@
    "aka": [
     "Annie Barry"
    ],
+   "cites": []
+  },
+  "IBARRYTHOMAS1879": {
+   "id": "IBARRYTHOMAS1879",
+   "given": "Thomas J",
+   "surname": "Barry",
+   "sex": "M",
+   "famc": [
+    "FBARRYBYRNE"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "20 Aug 1879",
+     "sort": [
+      1879,
+      8,
+      20
+     ],
+     "place": "Ballylegan, Kilworth, Cork, Ireland",
+     "note": "Date from Wikipedia. His obituary calls him a native of Ballylegan, aged 89"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1917 to 1969",
+     "sort": [
+      1917,
+      0,
+      0
+     ],
+     "place": "Cork, Ireland",
+     "note": "Auctioneer (Evening Echo, 24 May 1969, page 1)"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "23 May 1969",
+     "sort": [
+      1969,
+      5,
+      23
+     ],
+     "place": "Cork, Ireland",
+     "note": "Date from Wikipedia; the Cork Weekly Examiner says Saturday, which was the 24th"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Tom Barry"
+   ],
+   "cites": []
+  },
+  "IBARRYJOHN_HURLER": {
+   "id": "IBARRYJOHN_HURLER",
+   "given": "John",
+   "surname": "Barry",
+   "sex": "M",
+   "famc": [
+    "FBARRYBYRNE"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [
+    "Jack Barry"
+   ],
+   "cites": []
+  },
+  "IBARRYJAMES_HURLER": {
+   "id": "IBARRYJAMES_HURLER",
+   "given": "James",
+   "surname": "Barry",
+   "sex": "M",
+   "famc": [
+    "FBARRYBYRNE"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [
+    "Jim Barry"
+   ],
+   "cites": []
+  },
+  "IBARRYDAVID1853": {
+   "id": "IBARRYDAVID1853",
+   "given": "David",
+   "surname": "Barry",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FBARRYSTRING"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1852",
+     "sort": [
+      1852,
+      0,
+      0
+     ],
+     "place": "Co Cork, Ireland",
+     "note": "50 in 1901, 58 in 1911"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Glanworth, Cork, Ireland",
+     "note": "Census 1911 (index), String, house 6"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IBARRYMARY1859": {
+   "id": "IBARRYMARY1859",
+   "given": "Mary",
+   "surname": "",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FBARRYSTRING"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1860",
+     "sort": [
+      1860,
+      0,
+      0
+     ],
+     "place": "Co Cork, Ireland",
+     "note": "40 in 1901, 52 in 1911"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Glanworth, Cork, Ireland",
+     "note": "Census 1911 (index), String, house 6"
+    }
+   ],
+   "media": [],
+   "aka": [],
    "cites": []
   }
  },
@@ -27910,7 +28147,10 @@
     "IBARRYRICHARD1886",
     "IBARRYWILLIAM1889",
     "IBARRYGEORGE1891",
-    "IBARRYHANNAH1893"
+    "IBARRYHANNAH1893",
+    "IBARRYTHOMAS1879",
+    "IBARRYJOHN_HURLER",
+    "IBARRYJAMES_HURLER"
    ],
    "events": []
   },
@@ -29200,6 +29440,15 @@
      "note": "Census of 1900: married eight years"
     }
    ]
+  },
+  "FBARRYSTRING": {
+   "id": "FBARRYSTRING",
+   "husb": "IBARRYDAVID1853",
+   "wife": "IBARRYMARY1859",
+   "chil": [
+    "IBARRYDAVID"
+   ],
+   "events": []
   }
  },
  "sources": {
@@ -30427,13 +30676,28 @@
    "Thomas Barry, who commanded the Castletownroche battalion, says that Jack led the section at the Mitchelstown end in the ambush at Glenacurrane in December 1920. Afterwards he told Barry that the fire in one lorry had gone out, and the party that went back found two dozen bombs in it (Thomas Barry's statement, 29 September 1950 (National Library of Ireland, MS 31,321), pages 7 and 8). The two columns then sheltered for a day or two at Kilclooney."
   ],
   "IBARRYHANNAH1893": [
-   "Taken to be the 'Annie', 7, of 1901 and the 'Hannah', 18, of 1911."
+   "Taken to be the 'Annie', 7, of 1901 and the 'Hannah', 18, of 1911.",
+   "'Johanna (Babe), daughter of the late Timothy and Mrs Barry, Ballylegan', is in a notice in the Irish Examiner of 31 October 1928, page 1, which seems to be of her marriage or engagement. Not read in full."
   ],
   "IBARRYWILLIAM1889": [
-   "Munster brigade officers met at 'William Barry's, Ballylagan, Glanworth' in January 1921, with Liam Lynch presiding, and the house heads the list of Glanworth billets (Thomas Barry's statement, 29 September 1950 (National Library of Ireland, MS 31,321), pages 22 and 23). William Barry (String, Glanworth), lieutenant of the company, was another man."
+   "Munster brigade officers met at 'William Barry's, Ballylagan, Glanworth' in January 1921, with Liam Lynch presiding, and the house heads the list of Glanworth billets (Thomas Barry's statement, 29 September 1950 (National Library of Ireland, MS 31,321), pages 22 and 23). William Barry (String, Glanworth), lieutenant of the company, was another man.",
+   "Obituary (Irish Examiner, 25 April 1959, page 6): one of ten brothers, all athletes; Irish mile champion. The title has not been confirmed in the papers of the time. W. Barry of Glanworth was entered for championship races in 1909 (Freeman's Journal, 17 July, page 11).",
+   "Liam Lynch generally broke his journeys at William Barry's, Ballylegan, and later at P. Reynolds's (notes by Thomas Barry, National Library of Ireland, Florence O'Donoghue Papers)."
   ],
   "IBARRYDAVID": [
-   "Which David Barry was he? Not settled. The 1911 census has at least five in Glanworth West. Thomas Barry (Thomas Barry's statement, 29 September 1950 (National Library of Ireland, MS 31,321)) names his own brother David, interned at Ballykinlar from November 1920; a David Barry, manager of the co-op, who passed on despatches; and a David Barry of Glanworth who was with the flying column and was dead by 1950. These may be two men or three."
+   "How he was identified: his chief mourners in 1947 were his brothers Patrick, Timothy and Richard and his sisters, with three of Kathleen's MacCarthy brothers. The census house at String, Glanworth, has David, 20, Patrick, 18, Timothy, 16, and Richard, 14, in 1911. The Barrys of Parkclough and of Ballylegan are named together as his relations; how they were related is not known.",
+   "Obituaries (Cork Examiner, 17 March 1947; Kerryman, 22 March 1947, page 7): apprenticed at Dunlea's hardware shop, Fermoy; hunger strike at Wormwood Scrubs; East Limerick flying column, wounded in an ambush; adjutant of the Cork No. 2 Brigade; registrar of the Dail District Court; Gaelic League organiser; county councillor. Captain Thomas Barry's own brother David, interned at Ballykinlar from November 1920, was another man."
+  ],
+  "IBARRYTHOMAS1879": [
+   "Went to London in 1895 as an apprentice in the furniture trade; hurled and played football for London; sworn into the IRB at Dr Mark Ryan's house. In Dublin from 1906, vice-president of the Wolfe Tone Memorial Committee. In Cork from 1911: Volunteers, president of the Young Ireland Society 1912 to 1916, and on the march to Macroom at Easter 1916 (Evening Echo, 24 May 1969, page 1; Sunday Independent, 13 February 1966, page 2; Holly Bough, 1958, page 66). The 1966 article calls Dr David Barry his brother.",
+   "Not the Captain Thomas Barry of Glanworth who made the statement of 1950. That man was in the 1910s a farmer's son at home with his mother, a sister and a brother David."
+  ],
+  "IBARRYJOHN_HURLER": [
+   "William's obituary (Irish Examiner, 25 April 1959, page 6) says that his brothers Tom, Jack and Jim were All-Ireland hurlers with London Irish. The team list for the final of 2 August 1903 has T. Barry and one J. Barry."
+  ],
+  "IBARRYJAMES_HURLER": [
+   "William's obituary (Irish Examiner, 25 April 1959, page 6) says that his brothers Tom, Jack and Jim were All-Ireland hurlers with London Irish. The team list for the final of 2 August 1903 has T. Barry and one J. Barry.",
+   "A James Barry of Ballylegan won the men's hornpipe at a feis in 1902 (Freeman's Journal, 2 July 1902, page 6). Probably him."
   ]
  },
  "corrections": [

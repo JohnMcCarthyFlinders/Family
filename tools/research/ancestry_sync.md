@@ -376,3 +376,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - [ ] 23 Dec 2026: add to Ancestry the cutting 'Shot Down First Plane' (Irish Press, 14 Nov 1950) on John M. MacCarthy (262552326992).
 - [ ] 23 Dec 2026: add to Ancestry the two 1867 cuttings on Philip O'Neill (262820889900): Cork Examiner, 1 April, and Cork Constitution, 11 April.
 - [ ] Barrys of Ballylegan (24 Dec 2026): add the children of Timothy Barry and Hannah Byrne from the 1901 and 1911 censuses (Eugene, Edmond, Bridget, Kathleen, Richard, William, George, Hannah), and Thomas Barry's statement (`ev-barry-statement-1950`) to Jack MacCarthy.
+- [ ] 24 Dec 2026: add Thomas J. (Tom), John (Jack) and James (Jim) Barry as children of Timothy Barry and Hannah Byrne; deaths of William (20 Apr 1959) and Eugene (1951); and David Barry (262821485352): born about 1891 Glanworth, died 15 Mar 1947 Mount Merrion, buried Kilcrumper, with the cutting `ev-news-barry-david-1947`.
