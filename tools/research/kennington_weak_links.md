@@ -129,3 +129,10 @@ Open it from the item page with "View inside". Image number = page number + 7. O
 - Fiddown petty sessions, Nov 1914 (9396-7MSQ-R5, 7MSW-7D): James Kennington fined 6d or so; not put on the site.
 - Convict file 1847 (3QS7-89LH-SQB8, SQWB): a newspaper page; text would not load. Unread.
 - Left in the lists: +Kilkenny, deeds 1887-1924 (about 15); +Waterford results 51-101; +Kerry 122; +Ralph 51-95.
+
+## 1798: the bridge story (family tradition from John, 23 Dec 2026)
+"A Catholic neighbour from Piltown allowing a Kennington to leave across a bridge during a siege in Wexford." John's words, "I think there was a story". Who told him, and the neighbour's name: not known yet. Not proved.
+- **Best fit:** New Ross, 5 June 1798 (bridge over the Barrow to Co. Kilkenny; garrison fled over it for a time). Second: Wexford bridge, 20 June 1798.
+- **Who:** Moses (d. about 1795 on the tree, certainly before Dec 1802) and his sons (b. about 1783-90) do not fit. A brother or cousin.
+- **Searched 23 Dec 2026, no Kilkenny Kennington:** TNA Discovery WO 97 (18 hits for "Kennington AND born", all read: only Joshua, Kerry Militia, 1798-1835, WO 97/1101/201, and James, Kerry Militia, disch. 1829, WO 97/1101/200, are Irish); WO 119 (0 hits); "Protestants massacred in the Diocese of Ferns" (igp-web.com; partial list).
+- **Not done:** Findmypast 1798 Claimants and Surrenders (bot check; John was doing it himself); Rebellion Papers database on the Virtual Treasury (site partly down after the cyber incident, notice of 17 Dec 2026); Kilkenny Militia roll, March 1800, WO 13/2945 (Kew, not online); yeomanry pay lists in the Bessborough and Langrishe papers. Capt. Richard Langrishe had a Knocktopher yeomanry corps about 1810-14 (Bolger thesis, Maynooth, ch. 5; the last 53,000 characters of the PDF text, and 100,000-400,000, not read). No Iverk or Piltown corps found in the parts read.
