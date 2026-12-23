@@ -374,3 +374,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 
 23 Dec 2026, late. Not yet on Ancestry: people and records added by `moses_indiana_23dec2026()`.
 - [ ] 23 Dec 2026: add to Ancestry the cutting 'Shot Down First Plane' (Irish Press, 14 Nov 1950) on John M. MacCarthy (262552326992).
+- [ ] 23 Dec 2026: add to Ancestry the two 1867 cuttings on Philip O'Neill (262820889900): Cork Examiner, 1 April, and Cork Constitution, 11 April.

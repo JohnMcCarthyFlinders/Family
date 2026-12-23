@@ -1563,6 +1563,18 @@
     "x": "This is the story of those three families, the [[I262552326992|McCarthys]], the [[IONEILLPHILIP|O'Neills]] and the [[I262557483291|Kickhams]], from 1848 to 1921. The Fenians among them came by way of the Kickham marriage. We have looked for a McCarthy of Kilfinane in the rising and have not found one.{1}"
    },
    {
+    "t": "fig",
+    "file": "media/essays/fenians-map.png",
+    "cap": "Where it happened. The wood where Crowley was killed in 1867 is only about six miles from the McCarthys' shop in Kilfinane.",
+    "credit": "Drawn for this site; outline from Natural Earth, public domain",
+    "url": "",
+    "wide": true,
+    "small": false,
+    "marks": [],
+    "w": null,
+    "h": null
+   },
+   {
     "t": "h",
     "x": "The kinsman from Mullinahone",
     "id": "kickham"
@@ -1588,6 +1600,10 @@
     "x": "He was twenty when the Young Irelanders came through Mullinahone in July 1848, looking for a rebellion. He had been making pikes, and he rang the chapel bell to call the people out. The rising came to nothing, and he turned to writing. He joined the Fenians about 1861, though he would not take their secret oath, and then helped to edit their paper, the Irish People.{2}"
    },
    {
+    "t": "row",
+    "n": 2
+   },
+   {
     "t": "fig",
     "file": "media/essays/mullinahone-1848.jpg",
     "cap": "The muster at Mullinahone, July 1848, as an artist imagined it sixty years later. The bell is ringing behind the crowd.",
@@ -1600,8 +1616,32 @@
     "h": null
    },
    {
+    "t": "fig",
+    "file": "media/essays/irish-people-1863.jpg",
+    "cap": "The first number of the Irish People, 28 November 1863. Kickham moved to Dublin to help edit it.",
+    "credit": "Wikimedia Commons, CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Irish_People_1863.jpg",
+    "wide": false,
+    "small": false,
+    "marks": [],
+    "w": null,
+    "h": null
+   },
+   {
     "t": "p",
     "x": "The police took him in November 1865, in the same house as the Fenian chief James Stephens. He sent his barrister away and defended himself, almost deaf and nearly blind, and was given fourteen years. 'I have endeavoured to serve Ireland, and now I am prepared to suffer for Ireland,' he told the court. After more than three years in English prisons he was let out in March 1869. The next year he lost an election for Tipperary by four votes, without campaigning. Knocknagow, the novel that people still remember, came out as a book in 1873. From that year until he died in 1882 he was president of the Irish Republican Brotherhood.{3}"
+   },
+   {
+    "t": "fig",
+    "file": "media/essays/knocknagow-1918.jpg",
+    "cap": "A still from the silent film of Knocknagow, released in 1918.",
+    "credit": "Film Company of Ireland, public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Knocknagow.jpg",
+    "wide": false,
+    "small": true,
+    "marks": [],
+    "w": null,
+    "h": null
    },
    {
     "t": "p",
@@ -1644,23 +1684,29 @@
    },
    {
     "t": "p",
-    "x": "Philip hid in the hills. When he thought it was safe he went home, and within days the police had him, with fourteen others from the parish. They were lined up in the yard of Midleton bridewell for an informer to look over. The man had spoken to Philip on the night of the rising, but he did not pick him out. Philip was let go, and went straight back to America until things were quiet."
+    "x": "Philip hid in the hills. When he thought it was safe he went home, and on the evening of Friday 29 March the Killeagh police came for him. His is the first name on the list of arrests in the Cork Examiner."
    },
    {
-    "t": "fig",
-    "file": "media/essays/notable-fenian-1911.jpg",
-    "cap": "The head of the Southern Star's report of Philip's funeral, 26 August 1911. All of his story comes from it.",
-    "credit": "Irish Newspaper Archives",
-    "url": "https://irishnewsarchive.com/?a=d&d=SST19110826.1.1",
-    "wide": false,
-    "small": true,
-    "marks": [],
-    "w": null,
-    "h": null
+    "t": "ev",
+    "ev": "ev-news-oneill-philip-1867-inquiry",
+    "cap": "The Cork Constitution's report of the identity parade, 11 April 1867. Philip is the first man named.",
+    "small": true
    },
    {
     "t": "p",
-    "x": "He ended his days farming at Ballycarnane, 'a quiet, unassuming individual' who had to be pressed to talk about any of it. He died in August 1911. Old comrades carried him to his grave at Killeagh, beside Tim Daly's. Among the mourners were his niece Brigid and her husband Patrick Kickham.{4}"
+    "x": "**The informer.** When Philip died in 1911 the Southern Star told how an informer had failed to pick him out. The Cork Constitution had reported it at the time, and it was a closer thing than that. The informer was a blacksmith, Daniel Doyle, and Philip was one of the men he had sworn against. At Midleton, on 10 April, the prisoners' solicitor talked the magistrate into fetching eight strangers in from the street and standing them among the thirteen accused."
+   },
+   {
+    "t": "p",
+    "x": "Doyle picked out eleven. He missed Philip and a man named Connell. The magistrate said that the evidence against O'Neill was strong, and over the solicitor's protest he let Doyle try again. Doyle missed him again, and Philip was free to go. The other eleven were sent to the county gaol in Cork to await trial.{5}"
+   },
+   {
+    "t": "p",
+    "x": "Philip went back to America until things were quiet, then came home to farm."
+   },
+   {
+    "t": "p",
+    "x": "At Ballycarnane he was known as 'a quiet, unassuming individual' who had to be pressed to talk about any of it. He died in August 1911, and the Southern Star gave him most of a column. Old comrades carried him to his grave at Killeagh, beside Tim Daly's. Among the mourners were his niece Brigid and her husband Patrick Kickham.{4}"
    },
    {
     "t": "h",
@@ -1669,11 +1715,17 @@
    },
    {
     "t": "p",
-    "x": "The best-known Fenian of east Cork was Peter O'Neill Crowley of Ballymacoda. On the night of the rising he and Captain John McClure, an Irish American officer, took the coastguard station at Knockadoon. When nobody else rose they made for the mountains. On 31 March soldiers surrounded them in Kilclooney Wood, near Mitchelstown, and Crowley was shot as he tried to cross the river.{5}"
+    "x": "The best-known Fenian of east Cork was Peter O'Neill Crowley of Ballymacoda. His great-uncle, Father Peter O'Neill, had been flogged at Youghal in 1798 and transported to New South Wales. On the night of the rising he and Captain John McClure, an Irish American officer, took the coastguard station at Knockadoon. When nobody else rose they made for the mountains. On 31 March soldiers surrounded them in Kilclooney Wood, near Mitchelstown, and Crowley was shot as he tried to cross the river. His coffin was carried home on men's shoulders, and lay overnight at Killeagh.{6}"
    },
    {
     "t": "p",
-    "x": "The O'Neills of Ballycarnane called him a kinsman. When Philip's younger brother [[IONEILLJOHN_BOSTON|John]] died in South Boston in 1877, the Irish World said that he had been the 'companion-in-arms' of Crowley and McClure. In 1933 a nephew went further, and called both brothers 'survivors of Kilclooney Wood'. The histories name only three men there at the end, Crowley, McClure and Edward Kelly. John may have been with the party earlier in the month. Philip's own funeral report puts him at Castlemartyr, and says nothing of the wood.{6}"
+    "x": "The O'Neills of Ballycarnane called him a kinsman. When Philip's younger brother [[IONEILLJOHN_BOSTON|John]] died in South Boston in 1877, the Irish World said that he had been the 'companion-in-arms' of Crowley and McClure. In 1933 a nephew went further, and called both brothers 'survivors of Kilclooney Wood'. That cannot be true of Philip. On the Sunday that Crowley was killed he was locked up in Midleton. John could have been with the party earlier in the month, but the first telegram and the later histories agree that there were only three men in the wood at the end: Crowley, McClure and Edward Kelly.{7}"
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-oneill-philip-1867-arrest",
+    "cap": "One column of the Cork Examiner, 1 April 1867: the first telegram about Kilclooney Wood and, further down, Philip's arrest two days before it.",
+    "small": true
    },
    {
     "t": "ev",
@@ -1703,7 +1755,7 @@
    },
    {
     "t": "p",
-    "x": "When Cork was putting up its National Monument, the committee asked James for a photograph of Crowley. None had ever been taken. He wrote down what he remembered and sent it to one of his sons at boarding school, who drew face after face from the description. One morning James looked through the sketches and shouted: 'There he is!' The sculptor worked from that drawing.{7}"
+    "x": "When Cork was putting up its National Monument, the committee asked James for a photograph of Crowley. None had ever been taken. He wrote down what he remembered and sent it to one of his sons at boarding school, who drew face after face from the description. One morning James looked through the sketches and shouted: 'There he is!' The sculptor worked from that drawing.{8}"
    },
    {
     "t": "h",
@@ -1718,15 +1770,15 @@
    },
    {
     "t": "p",
-    "x": "Kilclooney Wood is only a few miles from Kilfinane, where the McCarthys kept a big shop on the main street. [[I262552326992|Jack MacCarthy]], as he spelt it, was born in 1896, the eldest son of [[I262552053966|Thomas]] and [[I262552335782|Norah]]. In 1953 he wrote a long statement for the Bureau of Military History. He remembered a town with 'an underlying Fenian tradition', and a father who was a nationalist but had no time for the Irish Party at Westminster. Like James O'Neill in Kinsale, he followed William O'Brien."
+    "x": "Kilclooney Wood is only a few miles from Kilfinane, where the McCarthys kept a big shop on the main street. [[I262552326992|Jack MacCarthy]], as he spelt it, was born in 1896, the eldest son of [[I262552053966|Thomas]] and [[I262552335782|Norah]]. In 1953 he wrote a long statement for the Bureau of Military History. He remembered a town with 'an underlying Fenian tradition', and a father who was a nationalist but had no time for the Irish Party at Westminster. Like James O'Neill in Kinsale, he followed William O'Brien. In 1910 a landlord's dispute with his tenants brought in extra police, and the townspeople boycotted them. There were baton charges, and tenants threw boiling water over bailiffs and police."
    },
    {
     "t": "p",
-    "x": "At Clongowes in 1910 the boys were expected to stand in mourning for King Edward VII. Jack was one of the few who stayed in their seats. He joined the Irish Volunteers when they began, and in 1915 the Kilfinane company elected him captain. On Easter Sunday 1916 he marched about thirty men to Ballylanders. Between them they had two small revolvers and a pair of shotguns. They were sent home. A second order came in the middle of the Thursday night, and that was cancelled before dawn.{8}"
+    "x": "At Clongowes in 1910 the boys were expected to stand in mourning for King Edward VII. Jack was one of the few who stayed in their seats. He joined the Irish Volunteers when they began, and in 1915 the Kilfinane company elected him captain. On Easter Sunday 1916 he marched about thirty men to Ballylanders. Between them they had two small revolvers and a pair of shotguns. They were sent home. A second order came in the middle of the Thursday night, and that was cancelled before dawn. Later he bought a rifle for £5 from an Australian soldier who was home on leave.{9}"
    },
    {
     "t": "p",
-    "x": "In May 1920 he was with the men who attacked and burned the police barrack at Kilmallock. He was in the house across the street, and the injury he records is from a curtain pole that fell on his head.{9}"
+    "x": "On the night of 27 May 1920 he was with the men who attacked and burned the police barrack at Kilmallock. Two policemen died there, and one of the attackers. Jack was in the house across the street, and the injury he records is from a curtain pole that fell on his head.{10}"
    },
    {
     "t": "h",
@@ -1753,7 +1805,7 @@
    },
    {
     "t": "p",
-    "x": "Jack was at the funeral next morning. After that he could not go home, and he lived with cousins, the Barrys of Ballylegan in County Cork, until he joined the brigade's flying column in December.{10}"
+    "x": "Jack was at the funeral next morning. After that he could not go home, and he lived with cousins, the Barrys of Ballylegan, near Glanworth in County Cork, until he joined the brigade's flying column in December. He wrote letters meant to persuade the police that he had left the country. The Barrys ran a real risk. On 6 January 1921 officers of six IRA brigades, from Cork, Tipperary and Limerick, met in their house, and a David Barry of Glanworth, probably one of them, fought at Dromkeen.{11}"
    },
    {
     "t": "h",
@@ -1761,12 +1813,24 @@
     "id": "column"
    },
    {
-    "t": "p",
-    "x": "He became adjutant of the column, and then of the brigade. He was at the ambush at Glenacurrane that December, and at Dromkeen on 3 February 1921, where eleven policemen were killed and only two got away. Two of the dead had been taken alive and were shot afterwards. Jack put that in his statement. He said that he had been at the other end of the position, and that it was over when he reached them.{11}"
+    "t": "fig",
+    "file": "media/essays/flying-column-1921.jpg",
+    "cap": "No photograph of Jack's column has been found. These are its neighbours, Seán Hogan's column of the 3rd Tipperary Brigade.",
+    "credit": "Unknown photographer, about 1921, public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Hogan's_Flying_Column.gif",
+    "wide": true,
+    "small": false,
+    "marks": [],
+    "w": null,
+    "h": null
    },
    {
     "t": "p",
-    "x": "His mother's cousin [[IFITZMAURICEDR|Dr Maurice Fitzgerald]] of Mortlestown looked after the brigade's wounded, driving out at night through the curfew. Liam Hayes, who was hit at Dromkeen, had seventy visits from him. Once, when soldiers raided a house where he was treating a man, the doctor had the patient dressed and stood him by a thatcher's ladder, as if he were at work on the roof.{12}"
+    "x": "He became adjutant of the column, and then of the brigade. He was at the ambush at Glenacurrane that December, and at Dromkeen on 3 February 1921, where eleven policemen were killed and only two got away. Two of the dead had been taken alive and were shot afterwards. Jack had written about Dromkeen in print and left that out. In his statement he put it in. The column commander had given the order, he said, as an answer to a British proclamation, and it was over by the time he came up from the other end of the position.{12}"
+   },
+   {
+    "t": "p",
+    "x": "His mother's cousin [[IFITZMAURICEDR|Dr Maurice Fitzgerald]] of Mortlestown looked after the brigade's wounded, driving out at night through the curfew. Liam Hayes, who was hit at Dromkeen, had seventy visits from him. Once, when soldiers raided a house where he was treating a man, the doctor had the patient dressed and stood him by a thatcher's ladder, as if he were at work on the roof.{13}"
    },
    {
     "t": "ev",
@@ -1779,8 +1843,24 @@
     "x": "**The aeroplane.** A few days after Dromkeen an RAF Bristol Fighter came down in a field at Bosnetstown, outside Kilfinane. Jack was in charge of the half-dozen men who had fired on it. The British said that it was already in trouble, and nobody can now say whether the shots made any difference. One airman had gone for help. The other, Andrew Mackay, was taken prisoner, and the column set the machine on fire."
    },
    {
+    "t": "fig",
+    "file": "media/essays/waterford-aeroplane-1920.jpg",
+    "cap": "It was not the only one. This RAF machine from Fermoy, where Jack's aeroplane was also bound, came down on two houses in Waterford in November 1920.",
+    "credit": "National Library of Ireland, P_WP_2891, no known copyright restrictions",
+    "url": "https://commons.wikimedia.org/wiki/File:Aeroplane_on_roof_at_Barrack_Street,_Waterford_(5730990316).jpg",
+    "wide": false,
+    "small": true,
+    "marks": [],
+    "w": null,
+    "h": null
+   },
+   {
     "t": "p",
-    "x": "About twenty aeroplanes came over the town and dropped leaflets. If Mackay was not back in 48 hours there would be 'official reprisals'. The column answered that if Kilfinane burned he would be shot. The parish priest, Canon Lee, went out to see Jack and argued for him, and on 13 February he was let go. He had left Jack a letter, saying that he had been 'treated with every possible consideration and respect'. The propeller came through the fire. It is on display in the National Museum at Collins Barracks in Dublin.{13}"
+    "x": "About twenty aeroplanes came over the town and dropped leaflets. If Mackay was not back in 48 hours there would be 'official reprisals'. The column answered that if Kilfinane burned he would be shot. The parish priest, Canon Lee, cycled out to see Jack and argued for the man, and on 13 February he was let go. He had left Jack a letter, saying that he had been 'treated with every possible consideration and respect'. The propeller came through the fire. It is on display in the National Museum at Collins Barracks in Dublin.{14}"
+   },
+   {
+    "t": "p",
+    "x": "Jack spent the last months of the war in a dug-out at Stephenstown, near Elton: a wooden hut sunk into a ditch, roofed with sods and entered by a trap-door. This was brigade headquarters, and it had four bunks. When he looked back in 1953 he gave the credit to the country people who had fed and hidden them. They were, he wrote, 'the true heroes'.{15}"
    },
    {
     "t": "h",
@@ -1789,7 +1869,7 @@
    },
    {
     "t": "p",
-    "x": "When the Treaty split the movement Jack took the government's side, because he did not think the IRA could fight the British again and win. He stayed in the army, edited its journal, An Cosantóir, and wrote the brigade's history. His papers are at the University of Limerick. He died a retired colonel in 1976. James O'Neill's son [[IONEILLEAMONN|Eamonn]] took the same side. He sat in the Dáil for West Cork, and was its deputy chairman from 1939 to 1943.{14}"
+    "x": "When the Treaty split the movement Jack took the government's side, because he did not think the IRA could fight the British again and win. He stayed in the army, edited its journal, An Cosantóir, and wrote the brigade's history. His papers are at the University of Limerick. He died a retired colonel in 1976. James O'Neill's son [[IONEILLEAMONN|Eamonn]] took the same side. He sat in the Dáil for West Cork, and was its deputy chairman from 1939 to 1943.{16}"
    },
    {
     "t": "p",
@@ -1820,11 +1900,15 @@
     "https://irishnewsarchive.com/?a=d&d=SST19110826.1.1"
    ],
    [
+    "Cork Examiner, 1 April 1867, page 2, for the arrests, and Cork Constitution, 11 April 1867, page 3, for the inquiry (Irish Newspaper Archives). The Constitution says thirteen men, the Southern Star fifteen",
+    "https://irishnewsarchive.com/?a=d&d=CCON18670411.1.3"
+   ],
+   [
     "Ballymacoda.ie, Peter O'Neill Crowley and the 1867 Fenian Rising; Cork County Council, Heritage Centenary Sites of Rebel County Cork",
     "https://ballymacoda.ie/?p=866"
    ],
    [
-    "Cork Examiner, 29 October 1877; The Liberator (Tralee), 4 February 1933 (Irish Newspaper Archives); Boston registers of marriages, 1869, and deaths, 1877",
+    "Cork Examiner, 1 April 1867 and 29 October 1877; The Liberator (Tralee), 4 February 1933 (Irish Newspaper Archives); Boston registers of marriages, 1869, and deaths, 1877",
     "https://irishnewsarchive.com/?a=d&d=TRL19330204.1.4"
    ],
    [
@@ -1832,19 +1916,19 @@
     "https://irishnewsarchive.com/?a=d&d=SST19001020.1.2"
    ],
    [
-    "Bureau of Military History, witness statement 883, Colonel John M. MacCarthy, 1953, pages 1 to 23",
+    "Bureau of Military History, witness statement 883, Colonel John M. MacCarthy, 1953, pages 1 to 23 and 40",
     "https://bmh.militaryarchives.ie/reels/bmh/BMH.WS0883.pdf"
    ],
    [
-    "Witness statement 883, pages 46 to 48",
-    "https://bmh.militaryarchives.ie/reels/bmh/BMH.WS0883.pdf"
+    "Witness statement 883, pages 46 to 48; Century Ireland (RTÉ), on the attack at Kilmallock",
+    "https://www.rte.ie/centuryireland/index.php/articles/two-policemen-killed-in-kilmallock-barracks-attack"
    ],
    [
-    "Witness statement 883, pages 56 to 65",
-    "https://bmh.militaryarchives.ie/reels/bmh/BMH.WS0883.pdf"
+    "Witness statement 883, pages 56 to 65; Irish History 1919-1923 Chronology, 6 January 1921; The Wild Geese, on Dromkeen, for David Barry of Glanworth",
+    "http://irishhistory1919-1923chronology.ie/january_1921.htm"
    ],
    [
-    "Witness statement 883, pages 66 to 68, 81 and 82; the number killed at Dromkeen from Wikipedia and the UK Police Memorial",
+    "Witness statement 883, pages 66 to 68, 81 and 82; the number killed at Dromkeen from Wikipedia and the UK Police Memorial. The Wild Geese compares his accounts",
     "https://bmh.militaryarchives.ie/reels/bmh/BMH.WS0883.pdf"
    ],
    [
@@ -1854,6 +1938,10 @@
    [
     "National Museum of Ireland, HE:EW.1557; Landscapes of Revolution, on Kilfinane; University of Limerick, P46/1/4/1 (Mackay's letter); witness statement 883, pages 82 to 85. The sources give 8, 9 and 10 February for the landing",
     "https://landscapesofrevolution.com/2023/03/15/revolutionary-archaeology-in-your-area-kilfinane-co-limerick/"
+   ],
+   [
+    "Witness statement 883, pages 89, 90 and 94",
+    "https://bmh.militaryarchives.ie/reels/bmh/BMH.WS0883.pdf"
    ],
    [
     "University of Limerick, East Limerick Brigade Papers, P46; Irish Press, 14 November 1950; on Eamonn O'Neill, Wikipedia and Wikidata",
