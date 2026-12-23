@@ -5715,5 +5715,126 @@
   "h": 832,
   "url": "https://www.familysearch.org/library/books/records/item/879027-the-parish-registers-of-st-nicholas-within-dublin-city-diocese-and-county-1671-1866",
   "via": "Typed register, FamilySearch digital library 879027"
+ },
+ {
+  "id": "ev-bessborough-1802-moses-kennington",
+  "file": "media/evidence/bessborough-1802-moses-kennington.jpg",
+  "thumb": "media/evidence/thumb/bessborough-1802-moses-kennington.jpg",
+  "title": "'The Representative of Moses Kennington', Bessborough estate, 1802",
+  "cat": "record",
+  "date": "9 Dec 1802",
+  "place": "Bessborough estate, Kilkenny, Ireland",
+  "desc": "A tenant at £16 4s a year, dead by December 1802. From the family settlement of Frederick, Earl of Bessborough.",
+  "year": 1802,
+  "people": [
+   "I262557289512"
+  ],
+  "prim": [],
+  "w": 1380,
+  "h": 310,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-XJ2F",
+  "via": "FamilySearch full-text search (read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-bessborough-1802-lyndon-brownrigg",
+  "file": "media/evidence/bessborough-1802-lyndon-brownrigg.jpg",
+  "thumb": "media/evidence/thumb/bessborough-1802-lyndon-brownrigg.jpg",
+  "title": "The Representatives of John Lyndon and Henry Brownrigg, Bessborough estate, 1802",
+  "cat": "record",
+  "date": "9 Dec 1802",
+  "place": "Bessborough estate, Kilkenny, Ireland",
+  "desc": "John Lyndon's rent was £43 a year and Henry Brownrigg's £37 0s 3d. Both were dead by December 1802. Deacon, Oates, Furness and Norwood are in the same list.",
+  "year": 1802,
+  "people": [
+   "I262557289513",
+   "ILYNDONTHOMAS1811"
+  ],
+  "prim": [],
+  "w": 1380,
+  "h": 470,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-XJ2F",
+  "via": "FamilySearch full-text search (read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-licence-1825-moses-kennington-rose-deacon",
+  "file": "media/evidence/licence-1825-moses-kennington-rose-deacon.jpg",
+  "thumb": "media/evidence/thumb/licence-1825-moses-kennington-rose-deacon.jpg",
+  "title": "Marriage licence index: Moses Kennington and Rose Deacon, 1825",
+  "cat": "record",
+  "date": "1825",
+  "place": "Diocese of Ossory, Kilkenny, Ireland",
+  "desc": "Diocese of Ossory.",
+  "year": 1825,
+  "people": [
+   "I262553185312",
+   "I262553185313"
+  ],
+  "prim": [],
+  "w": 940,
+  "h": 410,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94X-BR7G",
+  "via": "FamilySearch full-text search (read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-licence-1810-henry-kenington-margaret-lindon",
+  "file": "media/evidence/licence-1810-henry-kenington-margaret-lindon.jpg",
+  "thumb": "media/evidence/thumb/licence-1810-henry-kenington-margaret-lindon.jpg",
+  "title": "Marriage licence index: Henry Kenington and Margaret Lindon, 1810",
+  "cat": "record",
+  "date": "1810",
+  "place": "Diocese of Ossory, Kilkenny, Ireland",
+  "desc": "Diocese of Ossory.",
+  "year": 1810,
+  "people": [
+   "I262557289522",
+   "ILINDONMARGARET1810"
+  ],
+  "prim": [],
+  "w": 935,
+  "h": 270,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994X-B538",
+  "via": "FamilySearch full-text search (read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-licence-1812-john-kennington-ann-mathews",
+  "file": "media/evidence/licence-1812-john-kennington-ann-mathews.jpg",
+  "thumb": "media/evidence/thumb/licence-1812-john-kennington-ann-mathews.jpg",
+  "title": "Marriage licence index: John Kennington and Ann Mathews, 1812",
+  "cat": "record",
+  "date": "1812",
+  "place": "Diocese of Waterford and Lismore, Ireland",
+  "desc": "Diocese of Waterford and Lismore. Probably John the blacksmith.",
+  "year": 1812,
+  "people": [
+   "I262557289516"
+  ],
+  "prim": [],
+  "w": 940,
+  "h": 380,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994X-YRDN",
+  "via": "FamilySearch full-text search (read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-settlement-1904-daniel-kennington",
+  "file": "media/evidence/settlement-1904-daniel-kennington.jpg",
+  "thumb": "media/evidence/thumb/settlement-1904-daniel-kennington.jpg",
+  "title": "Marriage settlement of Richard Daniel and Eliza Kennington, 28 September 1904",
+  "cat": "record",
+  "date": "28 Sep 1904",
+  "place": "Dowling, Fiddown, Kilkenny, Ireland",
+  "desc": "The Daniel farm at Dowling and a house in Carrick-on-Suir, put in trust with Ralph and James Kennington of Corloughan.",
+  "year": 1904,
+  "people": [
+   "IDANIELRICHARD1904",
+   "I262557103919",
+   "IDANIELRICHARDSR",
+   "IDANIELMARGARET_DW",
+   "I262557081310"
+  ],
+  "prim": [],
+  "w": 1095,
+  "h": 820,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-99NB-K",
+  "via": "FamilySearch full-text search (read 23 Dec 2026)"
  }
 ]

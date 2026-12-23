@@ -625,6 +625,10 @@
    {
     "label": "1911 census: Ralph Kennington, 72, single farmer, Ballyglassoon (FamilySearch index)",
     "url": "https://www.familysearch.org/ark:/61903/1:1:QYLJ-7JW2"
+   },
+   {
+    "label": "Marriage settlement of Richard Daniel and Eliza Kennington, 28 September 1904",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-99NB-K"
    }
   ],
   "checks": [
@@ -1293,8 +1297,13 @@
   ]
  },
  "I262557289512": {
-  "bio": "Moses Kennington, son of Robert Kennington of Polrone, is the first of the many Moses Kenningtons of south Kilkenny. He is placed in the tree with a birth about 1750 and a death about 1795. He married Mary Brownrigg, and the tree gives them five sons born between 1783 and 1790: Robert, John, Moses, Ralph and Henry. John became a blacksmith and Henry a shoemaker, both at Piltown.\n\nThe family burial ground in this period was Rathkieran, near Mooncoin. Burials of Kenningtons there run from the 1760s into the 1850s.",
-  "records": [],
+  "bio": "Moses Kennington, son of Robert Kennington of Polrone, is the first of the many Moses Kenningtons of south Kilkenny. He is placed in the tree with a birth about 1750 and a death about 1795. He married Mary Brownrigg, and the tree gives them five sons born between 1783 and 1790: Robert, John, Moses, Ralph and Henry. John became a blacksmith and Henry a shoemaker, both at Piltown.\n\nThe family burial ground in this period was Rathkieran, near Mooncoin. Burials of Kenningtons there run from the 1760s into the 1850s.\n\n**The first record of him.** Until December 2026 this Moses was known only from the family's own notes. He now has a record. On 9 December 1802 Frederick, Earl of Bessborough, and his son Lord Duncannon made a family settlement of their estates, and it lists the tenants. Among them is \"the Representative of Moses Kennington at the yearly rent of £16:4\".\n\nA tenant's representative was his heir or executor, so Moses had died by then, as the family notes say. His neighbours in the list include Deacon, Oates, Furness and Norwood, all names that later married into the family. \"The Representative of Henry Brownrigg\" is there too, which gives some support to the name of Moses's wife. The deed does not say which townland was his, or who his parents and children were.",
+  "records": [
+   {
+    "label": "'The Representative of Moses Kennington', Bessborough estate, 1802",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-XJ2F"
+   }
+  ],
   "checks": [
    "This early line rests partly on other members' trees. Details confirmed by a printed register, a clergy list or a professional researcher's report are named in the text; treat everything else as a working reconstruction.",
    "The link between this Moses and the later Piltown families rests on the tree. The burial register makes the younger Moses (died 1894) about 17 years too young to be his son."
@@ -1310,7 +1319,12 @@
  },
  "I262557289513": {
   "bio": "Mary Brownrigg married Moses Kennington and had at least five sons in the 1780s. One of them was Moses (born about 1787), from whom the Corloughan and Ballyglassoon Kenningtons descend. She was widowed around 1795 and is said to have lived until about 1830.",
-  "records": [],
+  "records": [
+   {
+    "label": "The Representatives of John Lyndon and Henry Brownrigg, Bessborough estate, 1802",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-XJ2F"
+   }
+  ],
   "checks": [
    "This early line rests partly on other members' trees. Details confirmed by a printed register, a clergy list or a professional researcher's report are named in the text; treat everything else as a working reconstruction."
   ],
@@ -1330,6 +1344,10 @@
    {
     "label": "Calendar of Wills and Administrations 1909, p. 294: Moses Kennington of Ballyglassoon (FamilySearch image)",
     "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GTMJ-B9B"
+   },
+   {
+    "label": "Marriage licence index: Moses Kennington and Rose Deacon, 1825",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94X-BR7G"
    }
   ],
   "checks": [
@@ -1349,7 +1367,12 @@
  },
  "I262553185313": {
   "bio": "Rose was the wife of Moses Kennington, the Piltown shoemaker, and the mother of Moses, Mary and Ralph. She was born Rose Deacon: the index of marriage licence bonds records the licence for Moses Kennington and Rose Deacon in 1825. The Deacons and Kenningtons intermarried more than once; another Moses Kenington married Susanna Deacon in Co. Waterford in 1838. She died on 29 November 1858, aged 58, while living at Bessborough, the estate beside Piltown, and was buried at Rathkieran. Her granddaughters Rosanna and Rosana, born in the 1860s, were named after her.\n\nTwo details tie Moses of Ballyglassoon to Rose and so to Ralph of Corloughan. First, in 1862 Moses was living at Bessborough, where Rose had died four years earlier. Second, the two men named their children the same way. Irish families commonly named the first daughter after the father's mother and the first son after the father's father, and both men's first daughter was a Rosanna (born 1862 and 1864) and both had a son Moses (1863 and 1866). Both families also used Richard, Sarah, James and Mary. That is what you would expect of two brothers who were both sons of Moses and Rose.",
-  "records": [],
+  "records": [
+   {
+    "label": "Marriage licence index: Moses Kennington and Rose Deacon, 1825",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94X-BR7G"
+   }
+  ],
   "checks": [
    "This early line rests partly on other members' trees. Details confirmed by a printed register, a clergy list or a professional researcher's report are named in the text; treat everything else as a working reconstruction."
   ],
@@ -1495,11 +1518,15 @@
   ]
  },
  "I262557103919": {
-  "bio": "Elizabeth (\"Lizzie\") Kennington, a daughter of Ralph and Margaret Kennington, was born at Corlahan (Corloughan) on 11 April 1871, her grandmother Ellen Lyndon of Gurtrush present at the birth. Online trees give 1880, and her census ages point to about 1874; the register settles it. On 6 October 1904, in Piltown Church, she married Richard Daniel, a farmer of Dowling, the son of Richard Daniel, with James and Maggie Kennington as witnesses. The Daniels of Dowling and the Daniels of Blackbog married into the Corloughan Kenningtons twice within fifteen years.",
+  "bio": "Elizabeth (\"Lizzie\") Kennington, a daughter of Ralph and Margaret Kennington, was born at Corlahan (Corloughan) on 11 April 1871, her grandmother Ellen Lyndon of Gurtrush present at the birth. Online trees give 1880, and her census ages point to about 1874; the register settles it. On 6 October 1904, in Piltown Church, she married Richard Daniel, a farmer of Dowling, the son of Richard Daniel, with James and Maggie Kennington as witnesses. The Daniels of Dowling and the Daniels of Blackbog married into the Corloughan Kenningtons twice within fifteen years.\n\n**The marriage settlement.** On 28 September 1904, eight days before the wedding, Richard's parents put their property into trust for the marriage. It was the farm at Dowling, a little over 64 acres, held from Viscount Duncannon at £38 a year, and a house and yard in New Street, Carrick-on-Suir. The trustees were Ralph and James Kennington of Corloughan.",
   "records": [
    {
     "label": "Civil birth register, Carrick-on-Suir 1871, entry 81 (Eliza Kennington)",
     "url": "https://www.irishgenealogy.ie/view?record_id=cibi-10742709"
+   },
+   {
+    "label": "Marriage settlement of Richard Daniel and Eliza Kennington, 28 September 1904",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-99NB-K"
    }
   ],
   "checks": [
@@ -1625,6 +1652,10 @@
    {
     "label": "Griffith's Valuation, Fiddown parish, Co. Kilkenny (printed 1850): Ballyglassoon and Tinnakilly",
     "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Kennington&firstname=&baronyname=&countyname=KILKENNY&unionname=&parishname="
+   },
+   {
+    "label": "Marriage licence index: John Kennington and Ann Mathews, 1812",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994X-YRDN"
    }
   ],
   "checks": [
@@ -1647,6 +1678,10 @@
    {
     "label": "Griffith's Valuation, Fiddown parish, Co. Kilkenny (printed 1850): Ballyglassoon and Tinnakilly",
     "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Kennington&firstname=&baronyname=&countyname=KILKENNY&unionname=&parishname="
+   },
+   {
+    "label": "Marriage licence index: Henry Kenington and Margaret Lindon, 1810",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994X-B538"
    }
   ],
   "checks": [
@@ -3626,8 +3661,13 @@
   "refs": []
  },
  "ILYNDONTHOMAS1811": {
-  "bio": "Thomas Lyndon was a farmer at Gurtrush (Gortrush), Fiddown, on the Earl of Bessborough's estate. On 15 May 1811 he and Richard Lyndon senior, also a farmer of Gurtrush, made marriage articles for Thomas's son **Richard**, a cabinet maker in Waterford, who was about to marry Sarah Taylor of Silverspring. On the marriage they made over to Richard their right in the farm of about 20 acres, held by lease from the Earl of Bessborough, \"with their houses, household furniture, beds and bedding, stock, farming utensils\".\n\nThe deed does not say how Richard senior was related to Thomas. He may have been his father or his brother.\n\nThe Lyndons had been tenants of the Ponsonbys, Viscounts Duncannon and later Earls of Bessborough, for a long time. In 1737 Lord Duncannon re-let the townland of Tibberaghny (Tybroughney), the land around Tybroughney Castle, \"as Richard Furness and John Lyndon lately held the same\". That John Lyndon may well have been a kinsman of Thomas, perhaps an ancestor, but no record joins them (see the 15 December 2026 search below).\n\n**What the 1737 lease tells us about Tybroughney.**\n- **The holding.** \"Richard Furness and John Lyndon lately held\" the whole townland of Tibrid (Tibberaghny), 210 plantation acres in the barony of Iverk.\n- **The timing.** The new lease to Robert Elliott of Clonmore ran from 1 May 1737, so the Lyndon–Furness tenancy had ended by then. It was let for the lives of Edward Elliott \"of said Tibrid\", his son Richard, and John Elliott of Garrangibbon, at £42 a year.\n- **The standing.** A joint tenancy of a whole townland at that rent was a substantial holding. John Lyndon was a large tenant farmer, or a middleman who sublet, not a cottier.\n- **The likely end of the tenancy.** \"Lately held\" usually means a lease had expired or a tenant had died.\n\n**Not there in 1659.** The 1659 \"census\" lists Tibraghny with 37 people, none English and all Irish, and no titulado. Colonel John Ponsonby held Kildalton (\"Killmodaly\"), the later Bessborough. No Lyndon appears anywhere in Co. Kilkenny. So the Lyndons came to Tybroughney between 1659 and the early 1730s, as tenants under the Ponsonbys. They were probably among the Protestant tenants that settler landlords brought in after the Restoration.\n\n**Can the Tybroughney Lyndon be joined to Thomas? (15 December 2026)** Not on the records found so far. No record names John Lyndon of Tibrid again after 1737, and none names both him and the Gurtrush Lyndons. The case for kinship is circumstantial: the same landlord (the Ponsonbys), the same barony (Iverk), and a rare surname. Up to 1860 the Registry of Deeds index has only two Lyndon families in Co. Kilkenny: John of Tibrid in 1737, and Thomas and Richard of Gurtrush in 1811. The nearest others were in Waterford city (Richard Lyndon, a Broad Street lease, 1722) and Dungarvan (George Lyndon, 1716; the Rev. Edward Lyndon, curate, 1747 to the 1770s). Thomas's son Richard was himself a cabinet maker in Waterford city in 1811, which may point to a Waterford connection as much as to Tybroughney. So the link stays a possibility and is not entered in the tree.\n\n**What happened at Tybroughney.** Robert Elliott of Clonmore took the townland from Lord Duncannon in 1737. The Briscoes were also of Tibraghny: Henry Briscoe in 1722-23 and John Briscoe Esq in 1763. The Furness family, John Lyndon's co-tenants, stayed nearby: in 1779 Richard and Joseph Furness were farmers at Corlahan, Co. Kilkenny, when Richard's youngest son William married Grace Hayden (born Vass), a widow of Carrick-on-Suir (memorial 234165). No Lyndon appears in that deed.\n\n**A Lyndon who married a Gamble (found 15 December 2026).** Richard Gamble of Cullenagh, parish of Kilmeadan, Co. Waterford, gent, made his will on 31 December 1764 (registered 17 November 1778, memorial 217717). He left his daughter Mary Lyndon a copper pan and a shilling, and her husband John Lyndon a shilling. One of the witnesses was Benjamin Lyndon of Co. Waterford, gent. So a John Lyndon had married Mary Gamble of Cullinagh by 1764. He could be Thomas's father: the dates fit for a son born in the 1750s or 1760s; Thomas's son and the Richard Lyndon senior of the 1811 deed both carry Richard Gamble's first name; and Thomas's son worked in Waterford city. Nothing yet names Thomas as John and Mary's son, so this is a tentative lead, not a link. If it holds, and Jane Gamble's Gambles of Cullinagh Cottage are the same family, the tree reaches the Cullinagh Gambles twice, through the Lyndons and through Jane.",
-  "records": [],
+  "bio": "Thomas Lyndon was a farmer at Gurtrush (Gortrush), Fiddown, on the Earl of Bessborough's estate. On 15 May 1811 he and Richard Lyndon senior, also a farmer of Gurtrush, made marriage articles for Thomas's son **Richard**, a cabinet maker in Waterford, who was about to marry Sarah Taylor of Silverspring. On the marriage they made over to Richard their right in the farm of about 20 acres, held by lease from the Earl of Bessborough, \"with their houses, household furniture, beds and bedding, stock, farming utensils\".\n\nThe deed does not say how Richard senior was related to Thomas. He may have been his father or his brother.\n\nThe Lyndons had been tenants of the Ponsonbys, Viscounts Duncannon and later Earls of Bessborough, for a long time. In 1737 Lord Duncannon re-let the townland of Tibberaghny (Tybroughney), the land around Tybroughney Castle, \"as Richard Furness and John Lyndon lately held the same\". That John Lyndon may well have been a kinsman of Thomas, perhaps an ancestor, but no record joins them (see the 15 December 2026 search below).\n\n**What the 1737 lease tells us about Tybroughney.**\n- **The holding.** \"Richard Furness and John Lyndon lately held\" the whole townland of Tibrid (Tibberaghny), 210 plantation acres in the barony of Iverk.\n- **The timing.** The new lease to Robert Elliott of Clonmore ran from 1 May 1737, so the Lyndon–Furness tenancy had ended by then. It was let for the lives of Edward Elliott \"of said Tibrid\", his son Richard, and John Elliott of Garrangibbon, at £42 a year.\n- **The standing.** A joint tenancy of a whole townland at that rent was a substantial holding. John Lyndon was a large tenant farmer, or a middleman who sublet, not a cottier.\n- **The likely end of the tenancy.** \"Lately held\" usually means a lease had expired or a tenant had died.\n\n**Not there in 1659.** The 1659 \"census\" lists Tibraghny with 37 people, none English and all Irish, and no titulado. Colonel John Ponsonby held Kildalton (\"Killmodaly\"), the later Bessborough. No Lyndon appears anywhere in Co. Kilkenny. So the Lyndons came to Tybroughney between 1659 and the early 1730s, as tenants under the Ponsonbys. They were probably among the Protestant tenants that settler landlords brought in after the Restoration.\n\n**Can the Tybroughney Lyndon be joined to Thomas? (15 December 2026)** Not on the records found so far. No record names John Lyndon of Tibrid again after 1737, and none names both him and the Gurtrush Lyndons. The case for kinship is circumstantial: the same landlord (the Ponsonbys), the same barony (Iverk), and a rare surname. Up to 1860 the Registry of Deeds index has only two Lyndon families in Co. Kilkenny: John of Tibrid in 1737, and Thomas and Richard of Gurtrush in 1811. The nearest others were in Waterford city (Richard Lyndon, a Broad Street lease, 1722) and Dungarvan (George Lyndon, 1716; the Rev. Edward Lyndon, curate, 1747 to the 1770s). Thomas's son Richard was himself a cabinet maker in Waterford city in 1811, which may point to a Waterford connection as much as to Tybroughney. So the link stays a possibility and is not entered in the tree.\n\n**What happened at Tybroughney.** Robert Elliott of Clonmore took the townland from Lord Duncannon in 1737. The Briscoes were also of Tibraghny: Henry Briscoe in 1722-23 and John Briscoe Esq in 1763. The Furness family, John Lyndon's co-tenants, stayed nearby: in 1779 Richard and Joseph Furness were farmers at Corlahan, Co. Kilkenny, when Richard's youngest son William married Grace Hayden (born Vass), a widow of Carrick-on-Suir (memorial 234165). No Lyndon appears in that deed.\n\n**A Lyndon who married a Gamble (found 15 December 2026).** Richard Gamble of Cullenagh, parish of Kilmeadan, Co. Waterford, gent, made his will on 31 December 1764 (registered 17 November 1778, memorial 217717). He left his daughter Mary Lyndon a copper pan and a shilling, and her husband John Lyndon a shilling. One of the witnesses was Benjamin Lyndon of Co. Waterford, gent. So a John Lyndon had married Mary Gamble of Cullinagh by 1764. He could be Thomas's father: the dates fit for a son born in the 1750s or 1760s; Thomas's son and the Richard Lyndon senior of the 1811 deed both carry Richard Gamble's first name; and Thomas's son worked in Waterford city. Nothing yet names Thomas as John and Mary's son, so this is a tentative lead, not a link. If it holds, and Jane Gamble's Gambles of Cullinagh Cottage are the same family, the tree reaches the Cullinagh Gambles twice, through the Lyndons and through Jane.\n\n**A John Lyndon before 1802.** The Earl of Bessborough's settlement of 9 December 1802 lists \"the Representative of Jno Lyndon\" as a tenant at £43 a year. So a John Lyndon had held a good farm on the estate and had died by then. He may have been Thomas's father or grandfather, but the deed does not say.",
+  "records": [
+   {
+    "label": "The Representatives of John Lyndon and Henry Brownrigg, Bessborough estate, 1802",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-XJ2F"
+   }
+  ],
   "checks": [
    "Thomas's own parents, wife and dates are unknown. A 'John Lyndon and Alice Clifford' took out an Ossory marriage licence in 1765; they could be Thomas's parents (unproven).",
    "Searched without result (11 Dec 2026): Registry of Deeds index (only memorial 62809 names a Lyndon at Tibrid); FamilySearch full text of the deed books for Tibrid, Tibberaghny, Furness and Lyndon in the 1700s (the machine reading of the early volumes is patchy); Phillimore's Ossory wills index to 1800 (no Lyndon wills in Ossory).",
@@ -4814,6 +4854,46 @@
    {
     "label": "Baptism of Catherine Kennington, St Nicholas Within, Dublin, 20 March 1691",
     "url": "https://www.familysearch.org/library/books/records/item/879027-the-parish-registers-of-st-nicholas-within-dublin-city-diocese-and-county-1671-1866"
+   }
+  ],
+  "checks": []
+ },
+ "ILINDONMARGARET1810": {
+  "bio": "",
+  "records": [
+   {
+    "label": "Marriage licence index: Henry Kenington and Margaret Lindon, 1810",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994X-B538"
+   }
+  ],
+  "checks": []
+ },
+ "IDANIELRICHARD1904": {
+  "bio": "",
+  "records": [
+   {
+    "label": "Marriage settlement of Richard Daniel and Eliza Kennington, 28 September 1904",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-99NB-K"
+   }
+  ],
+  "checks": []
+ },
+ "IDANIELRICHARDSR": {
+  "bio": "",
+  "records": [
+   {
+    "label": "Marriage settlement of Richard Daniel and Eliza Kennington, 28 September 1904",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-99NB-K"
+   }
+  ],
+  "checks": []
+ },
+ "IDANIELMARGARET_DW": {
+  "bio": "",
+  "records": [
+   {
+    "label": "Marriage settlement of Richard Daniel and Eliza Kennington, 28 September 1904",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-99NB-K"
    }
   ],
   "checks": []

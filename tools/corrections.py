@@ -1091,6 +1091,8 @@ def apply(d):
     isaac_1700_23dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
+    bessborough_1802_23dec2026(d)
+    settlement_1904_23dec2026(d)
     merge_duplicate_families(d)
     drop_unconnected(d)
     # Nobody can be their own parent.
@@ -3454,6 +3456,36 @@ def nicholas_typescript_23dec2026(d):
     d["notes"][R] = [n for n in d["notes"].get(R, []) if not n.startswith("Josias as his father, corrected")]
     note(R, "Josias as his father, 23 Dec 2026: possible again. Josias's daughter Catherine was born on 13 March 1691, not 1690, so Ralph could be her older brother if he was born between about November 1689 and May 1690, which fits his age at death (77 in November 1767). The baptisms of St Nicholas Within were read from October 1683 to September 1695, except for a few entries of spring 1688, and he is not there. That does not rule him out: of Josias's children only Catherine is there, although the second Jane, buried in 1692, must have been born in 1690-92. No record names Ralph's father.")
     LOG.append("Catherine Kennington's birth corrected to 13 March 1691 from the typed register of St Nicholas Within.")
+
+
+def bessborough_1802_23dec2026(d):
+    """Bessborough settlement of 9 Dec 1802 and the marriage licence bond index pages. Runs once."""
+    P, F, M = d["people"], d["families"], "I262557289512"
+    if any("9 December 1802" in n for n in d["notes"].get(M, [])):
+        return
+    SRC = "Registry of Deeds, settlement of 9 December 1802, registered 30 June 1803 (FamilySearch 3Q9M-CSJW-XJL1 and 3Q9M-CSJW-XJ2F, images 224-225)"
+    P[M]["events"].append({"type": "RESI", "label": "Tenant of the Earl of Bessborough, dead by December 1802", "date": "bef 9 Dec 1802", "sort": [1802, 12, 9], "place": "Bessborough estate, Kilkenny, Ireland", "note": "'The Representative of Moses Kennington at the yearly rent of £16:4'. " + SRC})
+    note(M, "The first record found of this Moses, 23 Dec 2026. The Bessborough family settlement of 9 December 1802 lists the tenants of the Kilkenny estate, among them 'the Representative of Moses Kennington at the yearly rent of £16:4'. A tenant's 'representative' was his heir or executor, so Moses had died by then, which fits the tree's date of about 1795. The list does not give each tenant's townland. It proves that a Moses Kennington lived and died a generation before the three of Ballyglassoon; it does not name his father or his children.")
+    note("I262557289513", "The Bessborough settlement of 9 December 1802 lists 'the Representative of Henry Brownrigg' at £37 0s 3d a year among the same tenants as the representative of Moses Kennington. So there was a Brownrigg family on the estate, as the tree's name for Moses's wife needs. Henry's relationship to Mary is not known.")
+    note("ILYNDONTHOMAS1811", "The Bessborough settlement of 9 December 1802 lists 'the Representative of Jno Lyndon' at £43 a year among the Kilkenny tenants. So the holder of a Lyndon farm on the estate had been called John, and had died by then. He may have been the father or grandfather of Thomas and Richard senior of Gurtrush, but the list does not say.")
+    note(M, "Possible daughters, not added: Elizabeth Kenington and Henry Mons (perhaps Morris), 1798, and Mary Kennington and James Thornton, 1803, both in the marriage licence bond index of Waterford and Lismore. The dates fit, but the index gives no parents.")
+    for e in F["F41"]["events"]:
+        if e["type"] == "MARR" and "Ossory and Ferns" in (e.get("note") or ""):
+            e["note"] = "Marriage licence bonds index, Diocese of Ossory: Moses Kennington and Rose Deacon, 1825, entered under both surnames (images read 23 Dec 2026: FamilySearch 3QS7-L94X-BR7G and 3QSQ-G94X-18BG). The first film is labelled Ferns, but the page is headed Ossory. PROBABLE: name, date and diocese fit; Rose is shown as born about 1800."
+    LOG.append("Moses Kennington (d. about 1795): first record found, as a deceased tenant in the Bessborough settlement of December 1802.")
+
+
+def settlement_1904_23dec2026(d):
+    """Marriage settlement of Richard Daniel and Eliza Kennington, 28 Sept 1904. Runs once."""
+    T = ("The marriage settlement of Richard Daniel junior and Eliza (Lizzie) Kennington, 28 September 1904, eight days before their wedding (registered 10 October 1904; FamilySearch 3Q9M-CSK3-99NB-K, image read 23 Dec 2026). "
+         "Richard Daniel senior and his wife Margaret, 'nee Leader', put into trust their farm at Dowling, 64 acres 1 rood 6 perches, held from Viscount Duncannon at £38 a year, and a house and yard in New Street, Carrick-on-Suir, let to Denis O'Kelly. "
+         "The trustees were Ralph Kennington and James Kennington, both farmers of Corloughan. Charlotte Daniel of Dowling, spinster, was also a party.")
+    P = d["people"]
+    if any("marriage settlement of Richard Daniel" in n for n in d["notes"].get("IDANIELRICHARD1904", [])):
+        return
+    for k in ("IDANIELRICHARD1904", "I262557103919", "IDANIELRICHARDSR", "IDANIELMARGARET_DW", "I262557081310"):
+        assert k in P, k
+        note(k, T)
 
 
 def lizzie_birth_21dec2026(d):

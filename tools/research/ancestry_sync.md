@@ -355,3 +355,5 @@ Not yet put on Ancestry: the notes, and the three register images (they are alre
 Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, Catherine 262823614579 (probable), Jane (d. 1690) 262823614597, Jane (d. 1692) 262823614642, Thomas (d. 1694) 262823614668. Deaths entered as 'bef' the burial date. The three register pages are in Josias's gallery only, not yet in the children's.
 
 23 Dec, later: Catherine Kennington (262823614579) birth corrected to 13 Mar 1691; her baptism pages added to her gallery; Mrs Jane's burial (1712) and Thomas's typed entry added to Josias's gallery.
+
+23 Dec, FamilySearch run: images for galleries of Moses 262557289512 (Bessborough 1802, two), Moses 262553185312 (licence 1825), Henry 262557289522 (1810), John 262557289516 (1812), Lizzie 262557103919 (settlement 1904).
