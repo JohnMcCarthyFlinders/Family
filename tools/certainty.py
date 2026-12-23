@@ -54,6 +54,7 @@ OVERRIDES = {
     "I262557289516>I262557289513": ("tentative", "From the family's own notes and other trees. The 1812 licence index names him and his bride, not his parents."),
     "I262553185312>I262557289513": ("tentative", "From the family's own notes and other trees. The 1825 licence index names him and his bride, not his parents."),
     "I262557289512>I262558352450": ("tentative", "From the family's own notes. The deed of 1802 proves that this Moses lived, but does not name his father."),
+    "I262557103932>I262557081310": ("proven", "His birth entry of 1867 (Piltown register, entry 483) names his parents as Ralph Kennington of Corloughan and Margaret Lyndon."),
     "IONEILLTHOMAS1842>IONEILLEDMUND": ("proven", "His death return (1909) names Edmund O'Neill and Mary McCarthy, and his Killeagh baptism (1842) agrees."),
     "IONEILLTHOMAS1842>IMCCARTHYMARY_ON": ("proven", "His death return (1909) names Edmund O'Neill and Mary McCarthy, and his Killeagh baptism (1842) agrees."),
     "IONEILLJOHN_BOSTON>IONEILLEDMUND": ("proven", "His Boston death (1877) and marriage (1869) records name his parents as Edmund and Mary; the date and street match the newspaper's John O'Neill of Killeagh."),
