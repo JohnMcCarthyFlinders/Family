@@ -36,7 +36,7 @@ On 23 Dec 2026 GitHub reported this repo as **public**. The live site is encrypt
 
 ## 4. State of the tree
 - 530 people, 152 families, 291 record images. Parent links: **217 proven, 145 probable, 405 tentative**.
-- Ancestry is up to date for people, dates and most images (`ancestry_sync.md`). Ralph Kennington (262557081310) still has 23 Sep 1905 as his death there; it should be 21 Sep (ask John before overwriting). Not there: marriage facts, occupations, wills and notes for people added on 22-23 Dec; the register pages on the galleries of Josias Kennington's six Dublin children (they are on Josias's).
+- Ancestry is up to date for people, dates and most images (`ancestry_sync.md`). Not there: marriage facts, occupations, wills and notes for people added on 22-23 Dec; the register pages on the galleries of Josias Kennington's six Dublin children (they are on Josias's).
 - To change data: write a run-once function in `tools/corrections.py` before `lizzie_birth_21dec2026`, register it in `apply()` after `isaac_1700_23dec2026`, and run it once on `data/tree.json` (merge `C.NOTES` and `C.LOG`; keep `indent=1`). The GEDCOM is not in the workspace, so do not rebuild from it. Evidence and biographies: copy the pattern of `tools/research/research_nicholas_within.py`. Then `python3 -I tools/certainty.py` and `python3 tools/sides.py`. Hand decisions go in `OVERRIDES` in `certainty.py`. When rewording a biography paragraph, remove the old one from `research.json` or it appears twice.
 
 ## 5. Research leads, when it resumes
