@@ -6233,7 +6233,7 @@
   "cat": "record",
   "date": "Apr 1900",
   "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
-  "desc": "Richard sued Moses for £5 at Carrick for knocking down the fence between their holdings. The judge said he would go and look at it. The paper calls them brothers; by the tree they were first cousins.",
+  "desc": "Richard sued Moses for £5 at Carrick for knocking down the fence between their holdings. The judge said he would go and look at it. The paper calls them brothers, but they were more likely first cousins.",
   "year": 1900,
   "people": [
    "IKENRICHARD1843",
@@ -6282,5 +6282,68 @@
   "h": 1272,
   "url": "https://irishnewsarchive.com/?a=d&d=MEX18880901.1.8",
   "via": "Munster Express, 1 September 1888, page 8 (Irish Newspaper Archives, read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-eliza-1922-death",
+  "file": "media/evidence/kennington-eliza-1922-death.jpg",
+  "thumb": "media/evidence/thumb/kennington-eliza-1922-death.jpg",
+  "title": "Elizabeth (Eliza) Kennington: death certificate, Indianapolis, 16 March 1922",
+  "cat": "record",
+  "date": "16 Mar 1922",
+  "place": "Indianapolis, Indiana, USA",
+  "desc": "Widow of Richard Kennington, born in Ireland on 18 March 1840, aged 81. Parents Francis Gamble and Mary Jane Atchison. The informant was her son Robert.",
+  "year": 1922,
+  "people": [
+   "IGAMBLEELIZA1845",
+   "IKENROBERT1871",
+   "IGAMBLEFRANCIS"
+  ],
+  "prim": [],
+  "w": 1072,
+  "h": 932,
+  "url": "https://www.ancestry.com/imageviewer/collections/60716/images/44494_350187-01949?pId=4859866",
+  "via": "Ancestry, Indiana Death Certificates (image read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-robert-1910-death",
+  "file": "media/evidence/kennington-robert-1910-death.jpg",
+  "thumb": "media/evidence/thumb/kennington-robert-1910-death.jpg",
+  "title": "Robert Kennington: death certificate, Indianapolis, 23 June 1910",
+  "cat": "record",
+  "date": "23 Jun 1910",
+  "place": "Indianapolis, Indiana, USA",
+  "desc": "Born in Ireland on 1 January 1832; widower of Bridget. Parents John Kennington, born in Ireland, and Ann Mathews, born in England. Buried at Crown Hill.",
+  "year": 1910,
+  "people": [
+   "IKENROBERT1832",
+   "I262557289516",
+   "IMATHEWSANN"
+  ],
+  "prim": [],
+  "w": 875,
+  "h": 825,
+  "url": "https://www.ancestry.com/imageviewer/collections/60716/images/44494_349837-02674?pId=4899112",
+  "via": "Ancestry, Indiana Death Certificates (image read 23 Dec 2026)"
+ },
+ {
+  "id": "ev-kennington-catherine-1926-death",
+  "file": "media/evidence/kennington-catherine-1926-death.jpg",
+  "thumb": "media/evidence/thumb/kennington-catherine-1926-death.jpg",
+  "title": "Catherine Smyth, born Kennington: death certificate, Indianapolis, 7 December 1926",
+  "cat": "record",
+  "date": "7 Dec 1926",
+  "place": "Indianapolis, Indiana, USA",
+  "desc": "Born in Ireland on 25 August 1828; widow of Andrew Smyth or Smith. Parents John Kennington and Ann Mathews. She was 98. Her son Ralph was the informant.",
+  "year": 1926,
+  "people": [
+   "IKENCATHERINE1828",
+   "I262557289516",
+   "IMATHEWSANN"
+  ],
+  "prim": [],
+  "w": 1010,
+  "h": 952,
+  "url": "https://www.ancestry.com/imageviewer/collections/60716/images/44494_350068-01151?pId=4706349",
+  "via": "Ancestry, Indiana Death Certificates (image read 23 Dec 2026)"
  }
 ]

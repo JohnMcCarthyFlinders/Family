@@ -115,5 +115,21 @@ Method: proximity searches such as `"kickham enniscorthy"~8` work far better tha
 - **Drink:** no run of drunkenness charges found against Richard. He is said to have had drink taken in 1890 and 1898. The only Kennington fined for drunkenness is a Ralph, Fiddown, June 1900 (MEX19000721.1.5), and a Ralph was fined for furious driving, May 1891 (MEX18910523.1.1). There were four or five Ralphs, so neither is placed. The Piltown petty sessions books are not in the Ancestry or FamilySearch index, which is where a regular would show up.
 - Petty sessions index (Ancestry 61938, FamilySearch 2487287): Richard of The Avenue as complainant, Waterford City, 14 May 1869 (Ancestry record 21636538): image not read. James, Corloghan, 23 Dec 1914.
 - J. and Jas. Kennington were stewards of Piltown races, April 1899 (MEX18990415.1.1). Not placed.
-- **Arms raid:** James Leahy, BMH WS 1335, pp 9-11. John Kirwan of Kilmoganny (WS 1705) does not mention it. John recalls 1922; the brigade activity reports and the Irish Grants Committee files (Kew, CO 762) are still to be searched for a second raid.
+- **Arms raid:** James Leahy, BMH WS 1335, pp 9-11. John Kirwan of Kilmoganny (WS 1705) does not mention it. John thinks 1920 is right for the family's record of the raid too, so no second raid is looked for (23 Dec 2026). The recording at Irish Life and Lore is not wanted.
 - Sound recording made at the site of the Black Bog races with a John Daniels of Raheenarran, by Maurice O'Keeffe: https://www.irishlifeandlore.com/product/john-daniels-raheenarran-kilmorgan/ (paid download; not heard).
+
+## Moses and Richard: brothers or cousins? (23 Dec 2026, evening)
+Asked by John. **Answer: more likely first cousins; not proved.**
+- For brothers: only the Munster Express, 21 Apr 1900 ("his brother, Moses Kennington"). Moses's marriage entry (1862) leaves his father's name blank, so nothing contradicts it outright.
+- For cousins: the family chronology (Richard put up John's stone); nobody calls them brothers in the long 1890 case; Moses's children include no John or Ann; James and Maggie are held to have been first cousins through Ralph.
+- **New, Indianapolis.** Death certificates, images read: Robert (1 Jan 1832 - 23 Jun 1910), Catherine Smyth (25 Aug 1828 - 7 Dec 1926), Jane McGrath (c. 1843 - 15 Nov 1914), all children of John Kennington and Ann Mathews. Eliza (18 Mar 1840 - 16 Mar 1922), widow of Richard, daughter of Francis Gamble and Mary Jane Atchison. Index only: her children John (d. 25 Dec 1950), Robert Henry (d. 18 Apr 1957), Susan Roney (d. 6 Oct 1972). 1900 census: Eliza arrived 1899, the sons 1890.
+- Speakman-Calkins tree (Ancestry 20491380): John's eleven children include Moses AND Richard; no source.
+- Moses Kennington, blacksmith, Shelbyville, Indiana: 30 in 1870, 38 in 1880; m. Mary Barrett, Marion Co., 16 Jun 1875; a Moses died there 6 Sep 1887, age given as 60. The Raymond tree makes this two men, father and son, and gives the elder a wife Lyndon. Not settled.
+- A John Kennington (b. about 1826-32) and wife Eliza were in Indianapolis 1860-80: probably another of John's sons. Henry M. Kennington, blacksmith, of Newton, Iowa (b. Kilkenny 1825 or 1827), may be another. Neither added.
+- Doubt: the chronology has John's wife Anne dying on 1 Apr 1861 aged 50. A woman married in 1812 must have been nearer 70, so the age or the wife is wrong.
+- Tried without result: irishgenealogy.ie, no John Kennington death 1864-67; the Fiddown church page of Kilkenny Graveyards (inside memorials only). Hoosier State Chronicles (Indiana newspapers) blocks this browser.
+**Next:** obituaries of Robert (June 1910), Jane (Nov 1914) and Catherine (Dec 1926) in the Indianapolis News and Star, and Moses at Shelbyville (Sept 1887), for brothers named in Ireland; John's stone at Fiddown. DNA could settle it if John wishes: descendants of the Indianapolis family would be a generation closer if Moses was John's son.
+
+## The forge, and maps (23 Dec 2026)
+- Schools' Collection, vol. 0842, pp 79-80, Tobernabrone school, collector Sean Mac Fhactna: 'Rafe Kennington' of The Avenue = Ralph the blacksmith (1870-1947).
+- War Office one-inch, G.S.G.S. 4136, 1940-42 (National Library of Scotland, CC BY) marks a Smithy north of Bessborough and names Blackbog and Raheenarran. Ordnance Survey 25-inch scans are sold under licence by Tailte Eireann, so not copied.

@@ -80,7 +80,7 @@ OVERRIDES = {
     "IPOWERWILLIAM_TB>IPOWERMARGARET1858": ("probable", "John Power's wife in 1901; the obituary of 1955 does not name the mother."),
     "IPOWERKATHLEEN_TB>IPOWERJOHN1859": ("proven", "Named as a child of John Power of Tobernabrone in his obituary, Munster Express, 22 April 1955."),
     "IPOWERKATHLEEN_TB>IPOWERMARGARET1858": ("probable", "John Power's wife in 1901; the obituary of 1955 does not name the mother."),
-    "I262553184620>I262553185312": ("probable", "The 1862 marriage register leaves the father's name blank. The link rests on the family notes, his home at Bessborough, where Rose died, and the names both brothers gave their children."),
+    "I262553184620>I262553185312": ("probable", "The 1862 marriage register leaves the father's name blank. The link rests on the family notes, his home at Bessborough, where Rose died, and the names both brothers gave their children. A newspaper of 1900 calls him the brother of Richard the blacksmith, who was John's son, but John seems to have had another son Moses, in Indiana."),
     "IKENMARGARETA1918>*": ("probable", "The 1926 census lists her in Ralph and Maria's household, and the birth index gives her mother's surname as Power. The original birth entry hasn't been read here."),
     # ---- Worcester, Massachusetts Kenningtons, 22 Dec 2026 ----
     "IKENMOSES1814>I262557289522": ("probable", "The Fiddown marriage of 1847 and the Worcester death entry of 1866 both name his father as Henry, a shoemaker. That this is the Henry born about 1790 rests on the place and the family's names."),
@@ -213,6 +213,9 @@ _both("proven", "Record seen: the baptism extract (Jim Kennington's notes) lists
 # -- The blacksmiths and the bachelor Ralph's family --
 _both("proven", "Record seen: the birth entry in the Piltown register names Richard Kennington of the Avenue and Eliza formerly Gamble.", "IKENSON1868", "IKENRALPH1870_BG", "IKENROBERT1871", "IKENMARYANNE1873", "IKENELIZABETH1876", "IKENSUSAN1880")
 _both("proven", "1926 census, Ballyglassoon: listed with Ralph and Maria Kennington, who had six children, all living; Maria's obituary (Kilkenny People, 3 January 1975) names all six.", "IKENETHEL1915", "IKENWILLIAM1917", "IKENMARGARETA1918", "IKENEMILY1920", "IKENJOHN1921", "IKENPHYLLIS1926")
+_r("probable", "The Indianapolis death certificate names the parents as John Kennington and Ann Mathews. That he was the blacksmith of The Avenue rests on Richard's wife and children joining the same family in the same city.", *[f"{c}>{p}" for c in ("IKENCATHERINE1828", "IKENROBERT1832", "IKENJANE1843") for p in ("I262557289516", "IMATHEWSANN")])
+_r("tentative", "Richard was John's son by the family chronology, and Ann Mathews was the mother of John's other children. No record names Richard's own mother.", "IKENRICHARD1843>IMATHEWSANN")
+_r("tentative", "She was a daughter of John the blacksmith by her marriage entry. No record names her mother.", "IKENMARYDOH>IMATHEWSANN")
 _r("probable", "The family's chronology says that the gravestone of John, blacksmith of The Avenue, in Fiddown churchyard was put up by his son Richard. The stone itself has not been seen.", "IKENRICHARD1843>I262557289516")
 _r("proven", "Record seen: the death entry of Moses Kennington (6 October 1894) has Ralph as informant, 'son, present at death'.", "IKENRALPH1839>IKENMOSES1812")
 _r("probable", "1901 census: sister of Ralph Kennington, whose father was this Moses.", "IKENCATHERINE1849>IKENMOSES1812")

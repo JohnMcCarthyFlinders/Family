@@ -5,7 +5,7 @@ Started 22 Dec 2026; paused the same day so that the newspaper subscription (one
 ## State of each link
 | Link | State |
 |---|---|
-| Moses of The Avenue (d. 1906) > Moses the shoemaker | Family notes, residence and naming only. The 1862 register leaves the father's name BLANK, so it is not proven |
+| Moses of The Avenue (d. 1906) > Moses the shoemaker | Family notes, residence and naming only. The 1862 register leaves the father's name BLANK, so it is not proven. The Munster Express (1900) calls him brother to Richard the blacksmith, John's son; more likely cousins, see `newspapers_log.md` |
 | Moses the shoemaker (c. 1787) > Moses (c. 1750-1795) | No record. In 1998 Tony Kennington's list believed this older Moses was born near the Humber in LINCOLNSHIRE |
 | Moses (c. 1750) > Robert of Polrone (d. by 1759) | No record. Robert is known from the 1759 administration to his widow Anstace |
 | Robert > Ralph (d. 1767) | No record. The 1998 list of Ralph's children (Jone 1714, Elizabeth 1715, Jone 1718) has no Robert |

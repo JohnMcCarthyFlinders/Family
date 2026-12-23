@@ -22667,6 +22667,18 @@
    ],
    "events": [
     {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "18 Mar 1840",
+     "sort": [
+      1840,
+      3,
+      18
+     ],
+     "place": "Ireland",
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026)"
+    },
+    {
      "type": "RESI",
      "label": "Residence",
      "date": "1867",
@@ -22677,10 +22689,37 @@
      ],
      "place": "Cullenagh, Kilmeaden, Waterford, Ireland",
      "note": "Of Cullenagh when she married; daughter of Francis Gamble, farmer"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "Jun 1900",
+     "sort": [
+      1900,
+      6,
+      0
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "United States census, 1900: Lisa G Kennington, 60, born March 1840 in Ireland, married 33 years, arrived 1899; mother, in the house of Robert Henry Kennington, 1114 Deloss Street"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "16 Mar 1922",
+     "sort": [
+      1922,
+      3,
+      16
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026): Elizabeth Kennington, widow of Richard, aged 81; father Francis Gamble, mother Mary Jane Atchison; informant Robert Kennington"
     }
    ],
    "media": [],
-   "aka": [],
+   "aka": [
+    "Elizabeth Gamble",
+    "Elizabeth Kennington"
+   ],
    "cites": []
   },
   "IKENELIZABETH1876": {
@@ -22723,7 +22762,7 @@
   },
   "IKENSON1868": {
    "id": "IKENSON1868",
-   "given": "Richard",
+   "given": "John",
    "surname": "Kennington",
    "sex": "M",
    "famc": [
@@ -22742,15 +22781,29 @@
      ],
      "place": "The Avenue, Bessborough, Piltown, Kilkenny, Ireland",
      "note": "Civil birth register, Piltown district, Carrick-on-Suir union (image read 21 Dec 2026): 1868, entry 180: male, no name entered, born 9 July 1868 at the Avenue; father Richard Kennington, Avenue, farmer; mother Eliza formerly Gamble. Indexed as Richard (cibi-7388389)."
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "25 Dec 1950",
+     "sort": [
+      1950,
+      12,
+      25
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index): John Kennington, born 1 July 1869, son of Richard and Elizabeth"
     }
    ],
    "media": [],
-   "aka": [],
+   "aka": [
+    "Richard Kennington (civil birth index)"
+   ],
    "cites": []
   },
   "IKENROBERT1871": {
    "id": "IKENROBERT1871",
-   "given": "Robert",
+   "given": "Robert Henry",
    "surname": "Kennington",
    "sex": "M",
    "famc": [
@@ -22769,6 +22822,30 @@
      ],
      "place": "The Avenue, Bessborough, Piltown, Kilkenny, Ireland",
      "note": "Civil birth register, Piltown district, Carrick-on-Suir union (image read 21 Dec 2026): 1871: Robert, born 5 December 1871 at the Avenue; father Richard Kennington, Avenue, farmer; mother Eliza formerly Gamble; informant Eliza Kennington, her mark, mother (cibi-10743929)."
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "Jun 1900",
+     "sort": [
+      1900,
+      6,
+      0
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "United States census, 1900: arrived 1890; his mother kept house for him"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "18 Apr 1957",
+     "sort": [
+      1957,
+      4,
+      18
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index): Robert Henry Kennington, son of Richard and Elizabeth"
     }
    ],
    "media": [],
@@ -22823,10 +22900,24 @@
      ],
      "place": "The Avenue, Bessborough, Piltown, Kilkenny, Ireland",
      "note": "Civil birth register, Piltown district, Carrick-on-Suir union (image read 21 Dec 2026): 1880: Susan, born 9 March 1880 at the Avenue; father Richard Kennington, Avenue, farmer; mother Eliza Kennington formerly Gamble; informant Eliza Kennington, mother; registered 30 April 1880 (cibi-8788460)."
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "6 Oct 1972",
+     "sort": [
+      1972,
+      10,
+      6
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificates (Ancestry index): Susan Roney, daughter of Richard and Elizabeth"
     }
    ],
    "media": [],
-   "aka": [],
+   "aka": [
+    "Susan Roney"
+   ],
    "cites": []
   },
   "IPOWERMARIA1894": {
@@ -24606,6 +24697,142 @@
    "media": [],
    "aka": [
     "John Daniels"
+   ],
+   "cites": []
+  },
+  "IMATHEWSANN": {
+   "id": "IMATHEWSANN",
+   "given": "Ann",
+   "surname": "Mathews",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FKENJOHN1785"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENCATHERINE1828": {
+   "id": "IKENCATHERINE1828",
+   "given": "Catherine",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENJOHN1785"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "25 Aug 1828",
+     "sort": [
+      1828,
+      8,
+      25
+     ],
+     "place": "Ireland",
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026)"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "7 Dec 1926",
+     "sort": [
+      1926,
+      12,
+      7
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026): Catherine K. Smyth (Smith), widow of Andrew, aged 98; parents John Kennington and Ann Mathews; informant Ralph Smith"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Catherine Smyth",
+    "Catherine Smith"
+   ],
+   "cites": []
+  },
+  "IKENROBERT1832": {
+   "id": "IKENROBERT1832",
+   "given": "Robert",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENJOHN1785"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "1 Jan 1832",
+     "sort": [
+      1832,
+      1,
+      1
+     ],
+     "place": "Ireland",
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026)"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "23 Jun 1910",
+     "sort": [
+      1910,
+      6,
+      23
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026): widower of Bridget, aged 78; parents John Kennington and Ann Mathews; informant Frank Kennington"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKENJANE1843": {
+   "id": "IKENJANE1843",
+   "given": "Jane",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENJOHN1785"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1843",
+     "sort": [
+      1843,
+      0,
+      0
+     ],
+     "place": "Ireland",
+     "note": "Year on her death certificate"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "15 Nov 1914",
+     "sort": [
+      1914,
+      11,
+      15
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Indiana death certificate (Ancestry, image read 23 Dec 2026): Jane McGrath, widow of Dennis; parents John Kennington and Ann Mathews"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Jane McGrath"
    ],
    "cites": []
   }
@@ -27057,12 +27284,27 @@
   "FKENJOHN1785": {
    "id": "FKENJOHN1785",
    "husb": "I262557289516",
-   "wife": null,
+   "wife": "IMATHEWSANN",
    "chil": [
+    "IKENCATHERINE1828",
+    "IKENROBERT1832",
     "IKENMARYDOH",
-    "IKENRICHARD1843"
+    "IKENRICHARD1843",
+    "IKENJANE1843"
    ],
-   "events": []
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage licence",
+     "date": "1812",
+     "sort": [
+      1812,
+      0,
+      0
+     ],
+     "note": "Marriage licence bond, diocese of Waterford and Lismore: John Kennington and Ann Mathews"
+    }
+   ]
   },
   "FKENRALPH1915": {
    "id": "FKENRALPH1915",
@@ -27747,7 +27989,7 @@
    "He is almost certainly the Moses Kennington whose place was 35 to 40 yards from Richard Kennington's forge in the report of the Tinakelly assault case (Munster Express, 24 May 1890, page 1; found by John). An older Moses Kennington (c.1812-1894) also lived at Ballyglassoon, but no son James is known for him.",
    "Moses of The Avenue appears in the Munster Express in 1888, against Richard Kennington over a boundary fence, and in July 1890, when the Templeorum branch charged him with being in the company of 'the notorious Carrigan'; he said he had 'a sup taken' and promised never to offend again (19 July 1890).",
    "'The notorious Carrigan' of the 1890 report was very probably Patrick Carrigan of Grannagh, near Kilmacow, boycotted from 1884 for taking a farm from which the O'Hara family had been evicted (Munster Express, 13 September 1884, page 8; 27 June 1885, page 8; 31 May and 19 July 1890, page 1).",
-   "In April 1900 Richard Kennington sued Moses for 5 pounds at Carrick for knocking down the fence between their holdings. Richard's solicitor said they had been 'quarrelling for the last fifty years'. The judge said he would go and see the place, and adjourned the case; the result has not been found (Munster Express, 21 April 1900, page 1). The paper calls them brothers, but the Fiddown gravestone and the family chronology make Richard a son of John and Moses a son of Moses."
+   "In April 1900 Richard Kennington sued Moses for 5 pounds at Carrick for knocking down the fence between their holdings. Richard's solicitor said they had been 'quarrelling for the last fifty years'. The judge said he would go and see the place, and adjourned the case; the result has not been found (Munster Express, 21 April 1900, page 1). The paper calls them brothers. They were more likely first cousins: the family chronology makes Richard a son of John the blacksmith and Moses a son of Moses the shoemaker, and John seems to have had another son Moses, who went to Indiana. No record names this Moses's father, so it is not proved."
   ],
   "I262557103929": [
    "Removed 'Kenmare' as her birthplace (a mix-up with the Kerry Kenningtons); she was of Corloughan."
@@ -27800,7 +28042,7 @@
    "Marriage of William Warren Carr and Sarah Daniel: 9 Nov 1891 in Kilmoganny Church (Callan was the registration district).",
    "Death corrected from September 1922 at Carrick-on-Suir to 31 Mar 1922 at Raheenarran, from Valerie Daniels' notes on the Daniel family (2023).",
    "Parents added: Henry Carr and Mary Warren, married at Abbeyleix on 6 December 1855. William's 1891 marriage names his father as Henry Carr, farmer; his middle name is Mary's maiden name; and he gave his birthplace as Lisbigney, in the Abbeyleix registration district. The link to Mary Warren is a strong inference, not yet read from a baptism.",
-   "In 1920, some time before the middle of August, James Leahy and four other men of the 7th Battalion, Kilkenny Brigade, IRA, raided 'the Daniels and Carrs of Blackbog' for arms. The sons were said to have formed an anti-IRA group (Bureau of Military History, witness statement 1335, pages 9-11: https://bmh.militaryarchives.ie/reels/bmh/BMH.WS1335.pdf). At the Carrs' they took a shotgun, some cartridges and a revolver. The Carrs lived at Raheenarran, next door. John McCarthy recalls a record that puts a raid in about 1922, so this may not have been the only one."
+   "In 1920, some time before the middle of August, James Leahy and four other men of the 7th Battalion, Kilkenny Brigade, IRA, raided 'the Daniels and Carrs of Blackbog' for arms. The sons were said to have formed an anti-IRA group (Bureau of Military History, witness statement 1335, pages 9-11: https://bmh.militaryarchives.ie/reels/bmh/BMH.WS1335.pdf). At the Carrs' they took a shotgun, some cartridges and a revolver. The Carrs lived at Raheenarran, next door."
   ],
   "I262552053123": [
    "Marriage of William Warren Carr and Sarah Daniel: 9 Nov 1891 in Kilmoganny Church (Callan was the registration district).",
@@ -28252,7 +28494,8 @@
    "John (21 Dec 2026): certainly a relative and should be placed on the tree in time; his parents are still to be established.",
    "Placed 21 Dec 2026: son of Richard Kennington, blacksmith, and Eliza Gamble. He found his father drowned in Clover Pond, Bessborough Park, in September 1910. In 1915 he married Maria Power; all six children in the 1926 census have been matched to civil birth entries.",
    "Gave evidence for his father Richard in the Tinakelly assault case at Piltown Petty Sessions, saying Moses Kennington's place was 35 to 40 yards from their forge door (Munster Express, 24 May 1890, page 1; found by John).",
-   "Obituary, Munster Express, 5 December 1947, page 8: a skilled blacksmith and farrier with a cheery word for everyone; in his youth the outstanding bowler of the Bessborough cricket team. In January 1930 he won £4 from William Carroll for damage done by ten straying cattle (Munster Express, 24 January 1930)."
+   "Obituary, Munster Express, 5 December 1947, page 8: a skilled blacksmith and farrier with a cheery word for everyone; in his youth the outstanding bowler of the Bessborough cricket team. In January 1930 he won £4 from William Carroll for damage done by ten straying cattle (Munster Express, 24 January 1930).",
+   "'Rafe Kennington' of The Avenue is the smith in 'The Local Forge', written by Seán Mac Fhactna of Tobernabrone school for the Schools' Collection of the late 1930s (vol. 0842, pages 79-80: https://www.duchas.ie/en/cbes/4758487/4747984/4780304). It was the only forge in the district, near a crossroads and a stream, with a slate roof and a door shaped like a horseshoe. His people had been smiths for many years. A 'Smithy' is marked in just such a spot on the War Office map of 1940-42."
   ],
   "IKENPHYLLIS1926": [
    "Added 20 Dec 2026 from the 1926 census as the infant daughter of Ralph Kennington, blacksmith, of Ballyglassoon. Not attached to the tree, because Ralph himself is not yet placed.",
@@ -28357,9 +28600,9 @@
   ],
   "IGAMBLEELIZA1845": [
    "Searched 21 Dec 2026: no death 1868–1945 under Kennington, Kenington or Kinnington in Carrick-on-Suir, Waterford, Thomastown, Kilkenny, Callan, Clonmel or Dungarvan, and not found in the 1901 or 1911 census. Richard was 'married' in 1901 but she was not in his house. Her father Francis is not yet placed among the Cullenagh Gambles; a son of George Gamble (d. 1813), and so a brother of Richard Gamble (1812–1907), would fit, but this is unproven.",
-   "No death found for her 1868–1925 under Kennington or Kenington. She was the informant at her son Ralph's birth in 1870. Her father Francis Gamble of Cullenagh is probably connected to the Gambles of Cullenagh already in the tree (Richard Gamble, 1812–1907), but this has not been checked.",
+   "No Irish death found for her 1868–1925 under Kennington or Kenington. She was the informant at her son Ralph's birth in 1870. Her father Francis Gamble of Cullenagh is probably connected to the Gambles of Cullenagh already in the tree (Richard Gamble, 1812–1907), but this has not been checked.",
    "Gave evidence as 'Mrs. Eliza Kennington', wife of the complainant, when Richard charged James Kennington with assault at Piltown Petty Sessions (Munster Express, 24 May 1890, page 1; found by John).",
-   "Lead: a family tree at bellsite.id.au has her dying at Indianapolis, USA, in 1922, aged 82, with her children John (1868-1950), Robert Henry (1872-1957) and Susan (1881-1972) also dying there. That would explain why no Irish death can be found and why Richard was alone at Ballyglassoon in 1901. The same tree names her parents as Francis Gamble and Mary Acheson. American records are needed.",
+   "She left Richard and went to America in 1899, the year after the separation case. The 1900 census finds her at Deloss Street, Indianapolis, keeping house for her son Robert Henry, with no full year yet in the country; it gives seven children born and four living. She died in Indianapolis on 16 March 1922. The certificate calls her the widow of Richard and names her parents as Francis Gamble and Mary Jane Atchison (image read 23 Dec 2026).",
    "Her father Francis Gamble is now identified, 22 Dec 2026. He was one of the three Gambles to whom Lord Doneraile granted Cullinagh in 1855, with Stephen and Richard. He made his will on 24 May 1873 and died on 3 May 1874. When his heir William settled the farm in January 1875, the other parties included Richard Kennington of Bessborough, farmer and blacksmith, with his wife Elizabeth; Richard Power of the Black Bog, farmer, with his wife Anne; and Joseph Thompson, baker, of John Street, Waterford, with his wife Sarah. Anne Power and Sarah Thompson were probably Eliza's sisters, with claims on the farm under their father's will. The deed does not say so.",
    "The case of April 1898 went on in May. The magistrates tried to arrange a separation: Eliza asked for ten shillings a week, Richard refused, and it was agreed to auction the property and divide the money. Richard then refused to sell both the forge and his other plot, and the case was adjourned for another month (Munster Express, 28 May 1898, page 1). No later report was found. She swore that she had six children and had been married 31 years, which fits Eliza Gamble and no one else on the tree.",
    "In August 1888 Eliza Kennington was sent to gaol for seven days after a fight at Ballyglassoon with a neighbouring Daniel family, one of whom got fourteen days and another seven (Munster Express, 1 September 1888, page 8). These Daniels have not been placed on the tree."
@@ -28374,7 +28617,7 @@
    "The papers show an unhappy house. The assault case against young James Kennington next door is from the Munster Express of 24 May 1890, page 1. In April 1898 his wife, married to him for 31 years, summoned him for beating her and putting her out on 25 April; the case was adjourned for a month (Munster Express, 30 April 1898). The report calls her Bridget, but the length of the marriage points to Eliza Gamble, whom he married in 1867. It also names a daughter Catherine, about 22, whose name does not match the birth register; she may be Elizabeth, born 1876.",
    "Neighbours' quarrels: in 1888 Moses Kennington summoned him for destroying a boundary fence (Munster Express, 31 March 1888). Second prize for a heifer calf at the Iverk Show in 1899 (The Nationalist, 6 September 1899).",
    "Administration of his estate was granted at Kilkenny on 4 July 1912 to Ralph Kennington, blacksmith, his son; effects £72. The calendar gives 10 September 1910 as the date of death; the civil register says 11 September (will calendar 1912, no. 44; FamilySearch 33S7-9TMC-T2V, image read 23 Dec 2026).",
-   "In April 1900 Richard Kennington sued Moses for 5 pounds at Carrick for knocking down the fence between their holdings. Richard's solicitor said they had been 'quarrelling for the last fifty years'. The judge said he would go and see the place, and adjourned the case; the result has not been found (Munster Express, 21 April 1900, page 1). The paper calls them brothers, but the Fiddown gravestone and the family chronology make Richard a son of John and Moses a son of Moses.",
+   "In April 1900 Richard Kennington sued Moses for 5 pounds at Carrick for knocking down the fence between their holdings. Richard's solicitor said they had been 'quarrelling for the last fifty years'. The judge said he would go and see the place, and adjourned the case; the result has not been found (Munster Express, 21 April 1900, page 1). The paper calls them brothers. They were more likely first cousins: the family chronology makes Richard a son of John the blacksmith and Moses a son of Moses the shoemaker, and John seems to have had another son Moses, who went to Indiana. No record names this Moses's father, so it is not proved.",
    "In February 1907 Thomas O'Donnell complained that Richard had abused him, run him into the ditch with his ass and cart and raced him for half a mile on 5 January. Richard called it 'only a friendly dispute' and said they had lived forty years together. He was cautioned (Munster Express, 16 February 1907, page 6).",
    "The case of April 1898 went on in May. The magistrates tried to arrange a separation: Eliza asked for ten shillings a week, Richard refused, and it was agreed to auction the property and divide the money. Richard then refused to sell both the forge and his other plot, and the case was adjourned for another month (Munster Express, 28 May 1898, page 1). No later report was found. She swore that she had six children and had been married 31 years, which fits Eliza Gamble and no one else on the tree."
   ],
@@ -28443,7 +28686,9 @@
   ],
   "I262557289516": [
    "The date of death is unsettled: this tree has 29 September 1863, while the notes on his son Richard and another member's tree have September 1865.",
-   "His wife may have been Ann Mathews. A John Kennington and Ann Mathews took out a marriage licence bond in the diocese of Waterford and Lismore in 1812, and another member's tree gives this John's wife as Anne Matthews. Richard, born about 1843, looks too late to be her son, so John may have married twice, or a generation may be missing."
+   "His wife was Ann Mathews. A John Kennington and Ann Mathews took out a marriage licence bond in the diocese of Waterford and Lismore in 1812, and the Indianapolis death certificates of three children, Catherine, Robert and Jane, name their parents as John Kennington and Ann Mathews. Richard, born about 1843, would be one of the youngest, close in age to Jane.",
+   "Three of his children died in Indianapolis: Catherine Smyth in 1926, Robert in 1910 and Jane McGrath in 1914. Their certificates name their parents as John Kennington and Ann Mathews. That this is the blacksmith of The Avenue is probable, not proved: Richard's wife and children went to the same city, and no other John Kennington with a wife Ann Mathews is known. Another member's tree (Speakman-Calkins, on Ancestry) lists eleven children: Catherine, John, Ann, Fanny, Henry, Jane, Mary, Moses, Ralph, Richard and Robert. It gives no source for the full list.",
+   "The Moses on that list may be Moses Kennington, a blacksmith born in Ireland about 1840, at Shelbyville, Indiana, in the censuses of 1870 and 1880. He married Mary Barrett in Marion County (Indianapolis) in 1875, and had sons Richard, Henry and Joseph. A Moses died at Shelbyville on 6 September 1887; the index gives his age as 60. If he was John's son, Moses of The Avenue was not."
   ],
   "IKENMARYDOH": [
    "Added 22 Dec 2026 from Jim Kennington's register notes. Her father, John the blacksmith of Ballynametagh, is probably this John, who is in the tithe book there in 1828."
@@ -28579,6 +28824,9 @@
   ],
   "I262552052814": [
    "Her full name was Margaret Ellen (John McCarthy, 23 Dec 2026). In May 1953, aged 13, she passed Grade III in the speech examinations of the London Academy of Music and Dramatic Art, with the pupils of the Presentation Convent, Carrick-on-Suir: 'M. E. Kennington' (Munster Express, 29 May 1953, page 3)."
+  ],
+  "IKENSON1868": [
+   "The register entry of July 1868 leaves his first name blank, and the index calls him Richard. He was John: John Kennington, born in Ireland in June 1868 by the 1900 census, was in Indianapolis from 1890, and his death entry there names his parents as Richard and Elizabeth. His death entry gives his birth as 1 July 1869."
   ]
  },
  "corrections": [
@@ -28716,7 +28964,8 @@
   "Merged Eliza Anne (I262552702876) into Eliza Anne Fitzgerald (I262553312193): The 'Eliza Anne' with no surname or dates, once shown as a daughter of Maurice Fitzgerald the younger and Kate Byrne, was this Eliza Anne, his sister. Both entries had the same marriage, 27 November 1867, and the husband there is James Hurley; this Eliza Anne was Eliza Hurley in 1901 and 1911. A daughter of Maurice and Kate could not have married in 1867: they married in 1870, and the notice of Norah's wedding calls her Maurice's only daughter (Cork Examiner, 8 February 1896).",
   "Eliza Anne Fitzgerald's husband (I262553312193) corrected from James Hurley to William Hurley, James's son, from the 1867 marriage index (23 Dec 2026).",
   "John Daniel(s) of Raheenarran (about 1896-1972) added as a son of George Daniel, from the 1911 census and his death notice.",
-  "Margaret Kennington's full name entered as Margaret Ellen, from her son John McCarthy (23 Dec 2026)."
+  "Margaret Kennington's full name entered as Margaret Ellen, from her son John McCarthy (23 Dec 2026).",
+  "John the blacksmith's wife is Ann Mathews, and three of their children, Catherine, Robert and Jane, are added from Indianapolis death certificates (23 Dec 2026). Eliza Gamble left Richard for Indianapolis in 1899 and died there on 16 March 1922. Their eldest son, unnamed in the register, was John."
  ],
  "merged": {
   "I262552335896": "I262552335905",

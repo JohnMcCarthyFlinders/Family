@@ -42,4 +42,4 @@ People now 526; links 304 proven, 199 probable, 256 tentative. No circle is dash
 
 **Ancestry:** all done the same afternoon (see `ancestry_sync.md`). It also showed that Eliza Anne's husband was William Hurley, son of James, not James; the site is corrected. People now 527.
 
-**Open:** John asked which two Kennington brothers fought for 50 years. Nothing on file says. The only recorded quarrel is Moses of The Avenue (and his son James) against Richard the blacksmith, 1888-90, first cousins on the tree.
+**Answered later the same day (see `newspapers_log.md`):** Moses of The Avenue and Richard the blacksmith, Munster Express, 21 April 1900. Earlier note: John asked which two Kennington brothers fought for 50 years. Nothing on file said. The only recorded quarrel is Moses of The Avenue (and his son James) against Richard the blacksmith, 1888-90, first cousins on the tree.

@@ -386,11 +386,38 @@
    },
    {
     "t": "p",
-    "x": "The longest war in this story was fought over a ditch. Two Kennington houses stood at Ballyglassoon, beside The Avenue, about forty yards apart. [[I262553184620|Moses]] the farmer lived in one, and [[IKENRICHARD1843|Richard]] the blacksmith in the other. By the tree they were first cousins, though one reporter took them for brothers."
+    "x": "The longest war in this story was fought over a ditch. Two Kennington houses stood at Ballyglassoon, beside The Avenue, about forty yards apart. [[I262553184620|Moses]] the farmer lived in one, and [[IKENRICHARD1843|Richard]] the blacksmith in the other. A reporter took them for brothers. They were more likely first cousins."
    },
    {
     "t": "p",
-    "x": "In April 1900 Richard sued Moses for £5 at Carrick, for knocking down the fence between them. His own solicitor told the judge that the two had been 'quarrelling for the last fifty years'. That takes it back to about 1850, when Richard was a small boy. He can hardly have started it, so the quarrel was probably handed down from their fathers. The judge said he would go and see the fence for himself. What he made of it has not been found."
+    "x": "In April 1900 Richard sued Moses for £5 at Carrick, for knocking down the fence between them. His own solicitor told the judge that the two had been 'quarrelling for the last fifty years'. That takes it back to about 1850, when Richard was a small boy. He can hardly have started it. If they were cousins, it may have been handed down from their fathers. The judge said he would go and see the fence for himself. What he made of it has not been found."
+   },
+   {
+    "t": "fig",
+    "file": "media/essays/smithy-1941.jpg",
+    "cap": "The battlefield, on a War Office map of 1940 to 1942. The smithy (1), probably the Kennington forge, stands by a stream and a crossroads, a little over half a mile north of Bessborough House (2).",
+    "credit": "War Office, One-inch Ireland, G.S.G.S. 4136 (detail). National Library of Scotland, CC BY",
+    "url": "https://maps.nls.uk/geo/explore/#zoom=14.0&lat=52.35917&lon=-7.30139&layers=14&b=1",
+    "wide": true,
+    "small": false,
+    "marks": [
+     [
+      652,
+      236,
+      1
+     ],
+     [
+      506,
+      462,
+      2
+     ]
+    ],
+    "w": 1512,
+    "h": 811
+   },
+   {
+    "t": "p",
+    "x": "Could the reporter have been right? No record names Moses's father, so it is possible. But Richard's father, [[I262557289516|John]] the blacksmith, seems to have had another son called Moses. Three people who died in Indianapolis, [[IKENCATHERINE1828|Catherine]], [[IKENROBERT1832|Robert]] and [[IKENJANE1843|Jane]], had John Kennington and Ann Mathews for parents, and they were very probably his. Another family's tree gives John and Ann eleven children, with a Richard and a Moses among them. By 1870 an Irish blacksmith named Moses Kennington was living at Shelbyville, less than thirty miles from Indianapolis. If he was the smith's son, the farmer at The Avenue was not.{32}"
    },
    {
     "t": "ev",
@@ -428,7 +455,7 @@
    },
    {
     "t": "p",
-    "x": "She was no stranger to that court herself. In 1888 she had been sent to gaol for a week after a fight with the family next door. This time she wanted to be kept from her husband, not to be reconciled with him. In May the magistrates took the couple into a back room, and an agreement was drawn up to sell the property, divide the money and part. Then Richard refused to let both his holdings go. The case was put back again, and there the reports stop. In 1901 he was living without her. Another family's tree has her dying in Indianapolis in 1922, near three of her children. If that is right, she got away.{30}"
+    "x": "She was no stranger to that court herself. In 1888 she had been sent to gaol for a week after a fight with the family next door. This time she wanted to be kept from her husband, not to be reconciled with him. In May the magistrates took the couple into a back room, and an agreement was drawn up to sell the property, divide the money and part. Then Richard refused to let both his holdings go. The case was put back again, and there the reports stop. But Eliza got away. In 1899, when she was about 59, she crossed to Indianapolis, where her sons [[IKENSON1868|John]] and [[IKENROBERT1871|Robert]] had gone in 1890. The American census of 1900 finds her keeping house for Robert. She died there in 1922, two days short of her eighty-second birthday.{30}"
    },
    {
     "t": "p",
@@ -710,7 +737,19 @@
    },
    {
     "t": "p",
-    "x": "The Carrs were the family of [[I262552053008|Olivia]], who was fourteen that summer. Leahy believed that the young men had all served with the British forces in the Great War. One of the Carrs certainly had. Olivia's brother [[I262552053397|Albert]] died of wounds in France in January 1918, aged 21. We have only the raiders' side of the story. The family also knows of a record that puts a raid here in about 1922, so there may have been a second one."
+    "x": "The Carrs were the family of [[I262552053008|Olivia]], who was fourteen that summer. Leahy believed that the young men had all served with the British forces in the Great War. One of the Carrs certainly had. Olivia's brother [[I262552053397|Albert]] died of wounds in France in January 1918, aged 21. We have only the raiders' side of the story."
+   },
+   {
+    "t": "fig",
+    "file": "media/essays/blackbog-1941.jpg",
+    "cap": "Raheenarran and Blackbog on the same map, twenty years after the raid. They lie little more than half a mile apart.",
+    "credit": "War Office, One-inch Ireland, G.S.G.S. 4136 (detail). National Library of Scotland, CC BY",
+    "url": "https://maps.nls.uk/geo/explore/#zoom=14.0&lat=52.43500&lon=-7.32500&layers=14&b=1",
+    "wide": true,
+    "small": false,
+    "marks": [],
+    "w": 1456,
+    "h": 815
    },
    {
     "t": "h",
@@ -720,6 +759,10 @@
    {
     "t": "p",
     "x": "The estate was a village in itself, and the family were part of it. [[IKENRICHARD1843|Richard's]] forge stood by the avenue. In September 1910 his son found him drowned in the Clover Pond in Bessborough Park. That son, [[IKENRALPH1870_BG|Ralph]], shod horses there for the rest of his life, and in his youth had been the best bowler in the Bessborough cricket team."
+   },
+   {
+    "t": "p",
+    "x": "In the late 1930s, when schoolchildren all over Ireland were asked to write down what they knew of their own places, a boy at Tobernabrone school named Seán Mac Fhactna chose the forge. It was the only one in the district. It had a slate roof and a door shaped like a horseshoe, and it stood near a crossroads and a stream. The owner was 'Rafe Kennington', whose people had been smiths for many years. He shod horses and donkeys and made parts for farm machinery. There were no stories connected with the forge, the boy wrote. Nobody seems to have told him about the fence.{33}"
    },
    {
     "t": "fig",
@@ -829,6 +872,11 @@
       "1890",
       "Boycotts and the National League",
       "Moses answers to the Templeorum committee"
+     ],
+     [
+      "1899",
+      "",
+      "Eliza Kennington leaves the forge for Indianapolis"
      ],
      [
       "1900",
@@ -994,12 +1042,20 @@
     "https://irishnewsarchive.com/?a=d&d=MEX19000421.1.1"
    ],
    [
-    "Richard and Eliza: Munster Express, 30 April and 28 May 1898; Eliza in 1888, 1 September 1888 (Irish Newspaper Archives). The Indianapolis lead is from a tree at bellsite.id.au and is not checked",
+    "Richard and Eliza: Munster Express, 30 April and 28 May 1898; Eliza in 1888, 1 September 1888 (Irish Newspaper Archives). Indianapolis: her death certificate, 16 March 1922, and the United States census of 1900 (Ancestry)",
     "https://irishnewsarchive.com/?a=d&d=MEX18980528.1.1"
    ],
    [
     "James Leahy, Bureau of Military History witness statement 1335, pages 9 to 11 (Military Archives)",
     "https://bmh.militaryarchives.ie/reels/bmh/BMH.WS1335.pdf"
+   ],
+   [
+    "Indiana death certificates of Robert Kennington, 1910, Jane McGrath, 1914, and Catherine Smyth, 1926; Moses in the United States censuses of 1870 and 1880 (Ancestry). The list of eleven children is in the Speakman-Calkins tree there, without a source",
+    "https://www.ancestry.com/imageviewer/collections/60716/images/44494_349837-02674?pId=4899112"
+   ],
+   [
+    "The Schools' Collection, vol. 0842, pp. 79-80: 'The Local Forge', Tobernabrone school, Piltown (Dúchas, National Folklore Collection, UCD, CC BY-NC 4.0)",
+    "https://www.duchas.ie/en/cbes/4758487/4747984/4780304"
    ]
   ]
  }

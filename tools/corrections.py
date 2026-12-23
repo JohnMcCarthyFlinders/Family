@@ -1097,6 +1097,7 @@ def apply(d):
     papers_23dec2026(d)
     lights_23dec2026(d)
     feud_23dec2026(d)
+    indiana_23dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -2595,7 +2596,7 @@ def ballyglassoon_kenningtons_21dec2026(d):
     note("IKENMOSES1812", "Proven 21 Dec 2026 to be the father of Ralph Kennington, the bachelor farmer of Ballyglassoon: Ralph registered his death as \"son, present at death\". Probably \"Moses Kennington (Ralph)\" of Griffith's Valuation, so a son of Ralph Kennington (b. about 1789); that link is probable, not proven. Not the Piltown shoemaker Moses.")
     note("IKENRICHARD1843", "Son of John Kennington, blacksmith of The Avenue (d. 1865): the Fiddown gravestone to John was put up by his son Richard, and the family chronology names Richard, blacksmith and farmer at The Avenue, as the husband of Eliza Gamble. John was dead by 1867, which is why the marriage entry leaves the father's first name blank. He worked beside his cousin Ralph, the bachelor farmer, at Ballyglassoon.")
     note("IKENRICHARD1843", "Children found in the Piltown birth registers (images read 21 Dec 2026), all born at the Avenue to Richard Kennington and Eliza formerly Gamble: an unnamed son 9 July 1868 (entry 180, indexed as Richard), Ralph 15 July 1870, Robert 5 December 1871, Mary Anne 2 November 1873 (father first written 'Kennedy', corrected), Elizabeth 13 March 1876 and Susan 9 March 1880 (informant Eliza, mother).")
-    note("IGAMBLEELIZA1845", "No death found for her 1868\u20131925 under Kennington or Kenington. She was the informant at her son Ralph's birth in 1870. Her father Francis Gamble of Cullenagh is probably connected to the Gambles of Cullenagh already in the tree (Richard Gamble, 1812\u20131907), but this has not been checked.")
+    note("IGAMBLEELIZA1845", "No Irish death found for her 1868\u20131925 under Kennington or Kenington. She was the informant at her son Ralph's birth in 1870. Her father Francis Gamble of Cullenagh is probably connected to the Gambles of Cullenagh already in the tree (Richard Gamble, 1812\u20131907), but this has not been checked.")
     note("IKENRALPH1870_BG", "Placed 21 Dec 2026: son of Richard Kennington, blacksmith, and Eliza Gamble. He found his father drowned in Clover Pond, Bessborough Park, in September 1910. In 1915 he married Maria Power; all six children in the 1926 census have been matched to civil birth entries.")
     LOG.append("Ballyglassoon Kenningtons placed (21 Dec 2026): Moses (d. 1894) proven father of the bachelor Ralph; Richard Kennington and Eliza Gamble (m. 1867) proven parents of Ralph the blacksmith (b. 1870), whose 1915 marriage to Maria Power and six children were added.")
 
@@ -3136,8 +3137,8 @@ def ellie_jenny_josias_22dec2026(d):
     P["IKENAL"]["given"] = "Albert Edward (Al)"
     note("IKENAL", "Full name Albert Edward Kennington; he died at home in Monkton, Pembroke, on 21 February 2016 aged 79 (https://www.tenby-today.co.uk/news/obituary-columns-462251). Name and death confirmed by his nephew John McCarthy, 22 Dec 2026. He shared the name with his mother's brother, Albert Edward Carr. His age puts his birth in 1936 or early 1937, so he was probably the second child of Percy and Olivia, after Bobby (order from John McCarthy).")
     # John the blacksmith
-    note("I262557289516", "His wife may have been Ann Mathews. A John Kennington and Ann Mathews took out a marriage licence bond in the diocese of Waterford and Lismore in 1812, and another member's tree gives this John's wife as Anne Matthews. Richard, born about 1843, looks too late to be her son, so John may have married twice, or a generation may be missing.")
-    note("IGAMBLEELIZA1845", "Lead: a family tree at bellsite.id.au has her dying at Indianapolis, USA, in 1922, aged 82, with her children John (1868-1950), Robert Henry (1872-1957) and Susan (1881-1972) also dying there. That would explain why no Irish death can be found and why Richard was alone at Ballyglassoon in 1901. The same tree names her parents as Francis Gamble and Mary Acheson. American records are needed.")
+    note("I262557289516", "His wife was Ann Mathews. A John Kennington and Ann Mathews took out a marriage licence bond in the diocese of Waterford and Lismore in 1812, and the Indianapolis death certificates of three children, Catherine, Robert and Jane, name their parents as John Kennington and Ann Mathews. Richard, born about 1843, would be one of the youngest, close in age to Jane.")
+    note("IGAMBLEELIZA1845", "She left Richard and went to America in 1899, the year after the separation case. The 1900 census finds her at Deloss Street, Indianapolis, keeping house for her son Robert Henry, with no full year yet in the country; it gives seven children born and four living. She died in Indianapolis on 16 March 1922. The certificate calls her the widow of Richard and names her parents as Francis Gamble and Mary Jane Atchison (image read 23 Dec 2026).")
     # Ralph and Josias
     note("I262558352597", "Probably this Ralph: a Ralph Kennington is the first defendant in a bill in the Court of Exchequer entered on 14 August 1733 by Pierce Hughes. The others were George Nixon, Walter Power and his wife, Redmond Fitzgerald and his wife, and Mary, widow of Edmond Prendergast. The bill book does not say what the case was about.")
     note("I262558356155", "He spent years at law with Thomas Palmer, his father's successor at Kenmare. As 'Josias Kennington, clerk' he sued Palmer and several Kerry men in the Exchequer on 2 May 1684; Palmer sued him and Nicholas Mahony on 27 November 1699; and he sued Palmer again on 9 May 1702 (Exchequer bill books, images read 22 Dec 2026). Both held or claimed the livings around Kenmare and Kilgarvan, so tithes or church lands were probably at stake.")
@@ -3627,17 +3628,56 @@ def lights_23dec2026(d):
     note("I262552053461", "In Dundalk he very probably played hurling for Naomh Moninne, who lost the Louth junior final of October 1966 (Dundalk Democrat, 29 October 1966, page 4). For the Ulster Bank he presented the under-10 schools' soccer cup in 1982, the ladies' squash prize in 1986, as assistant manager, and the under-12 hurling cup in 1987 (Dundalk Democrat, 12 June 1982, page 20; 26 April 1986, page 17; 10 October 1987, page 25).")
 
 
+def indiana_23dec2026(d):
+    """John the blacksmith's children in Indianapolis, Eliza Gamble's later life, and the forge in the Schools' Collection (23 Dec 2026). Runs once."""
+    P, F = d["people"], d["families"]
+    if "IKENROBERT1832" in P: return
+    IND, BG = "Indianapolis, Indiana, USA", "Ballyglassoon, Fiddown, Kilkenny, Ireland"
+    CERT = "Indiana death certificate (Ancestry, image read 23 Dec 2026)"
+    def ev(t, label, date, sort, place=None, n=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if n: x["note"] = n
+        return x
+    def person(pid, given, surname, sex, events, famc=(), fams=(), aka=()):
+        P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": list(famc), "fams": list(fams), "events": events, "media": [], "aka": list(aka), "cites": []}
+    J = "FKENJOHN1785"
+    person("IMATHEWSANN", "Ann", "Mathews", "F", [], fams=[J])
+    F[J]["wife"] = "IMATHEWSANN"
+    F[J]["events"].append(ev("MARR", "Marriage licence", "1812", [1812, 0, 0], None, "Marriage licence bond, diocese of Waterford and Lismore: John Kennington and Ann Mathews"))
+    person("IKENCATHERINE1828", "Catherine", "Kennington", "F", [ev("BIRT", "Birth", "25 Aug 1828", [1828, 8, 25], "Ireland", CERT), ev("DEAT", "Death", "7 Dec 1926", [1926, 12, 7], IND, CERT + ": Catherine K. Smyth (Smith), widow of Andrew, aged 98; parents John Kennington and Ann Mathews; informant Ralph Smith")], [J], aka=["Catherine Smyth", "Catherine Smith"])
+    person("IKENROBERT1832", "Robert", "Kennington", "M", [ev("BIRT", "Birth", "1 Jan 1832", [1832, 1, 1], "Ireland", CERT), ev("DEAT", "Death", "23 Jun 1910", [1910, 6, 23], IND, CERT + ": widower of Bridget, aged 78; parents John Kennington and Ann Mathews; informant Frank Kennington")], [J])
+    person("IKENJANE1843", "Jane", "Kennington", "F", [ev("BIRT", "Birth", "abt 1843", [1843, 0, 0], "Ireland", "Year on her death certificate"), ev("DEAT", "Death", "15 Nov 1914", [1914, 11, 15], IND, CERT + ": Jane McGrath, widow of Dennis; parents John Kennington and Ann Mathews")], [J], aka=["Jane McGrath"])
+    F[J]["chil"] = ["IKENCATHERINE1828", "IKENROBERT1832"] + [x for x in F[J]["chil"] if x != "IKENRICHARD1843"] + ["IKENRICHARD1843", "IKENJANE1843"]
+    note("I262557289516", "Three of his children died in Indianapolis: Catherine Smyth in 1926, Robert in 1910 and Jane McGrath in 1914. Their certificates name their parents as John Kennington and Ann Mathews. That this is the blacksmith of The Avenue is probable, not proved: Richard's wife and children went to the same city, and no other John Kennington with a wife Ann Mathews is known. Another member's tree (Speakman-Calkins, on Ancestry) lists eleven children: Catherine, John, Ann, Fanny, Henry, Jane, Mary, Moses, Ralph, Richard and Robert. It gives no source for the full list.")
+    note("I262557289516", "The Moses on that list may be Moses Kennington, a blacksmith born in Ireland about 1840, at Shelbyville, Indiana, in the censuses of 1870 and 1880. He married Mary Barrett in Marion County (Indianapolis) in 1875, and had sons Richard, Henry and Joseph. A Moses died at Shelbyville on 6 September 1887; the index gives his age as 60. If he was John's son, Moses of The Avenue was not.")
+    R, EL = "IKENRICHARD1843", "IGAMBLEELIZA1845"
+    P[EL]["events"] = [ev("BIRT", "Birth", "18 Mar 1840", [1840, 3, 18], "Ireland", CERT)] + P[EL]["events"] + [
+        ev("RESI", "Residence", "Jun 1900", [1900, 6, 0], IND, "United States census, 1900: Lisa G Kennington, 60, born March 1840 in Ireland, married 33 years, arrived 1899; mother, in the house of Robert Henry Kennington, 1114 Deloss Street"),
+        ev("DEAT", "Death", "16 Mar 1922", [1922, 3, 16], IND, CERT + ": Elizabeth Kennington, widow of Richard, aged 81; father Francis Gamble, mother Mary Jane Atchison; informant Robert Kennington")]
+    P[EL]["aka"] = ["Elizabeth Gamble", "Elizabeth Kennington"]
+    z = P["IKENSON1868"]; z["given"] = "John"; z["aka"] = ["Richard Kennington (civil birth index)"]
+    z["events"].append(ev("DEAT", "Death", "25 Dec 1950", [1950, 12, 25], IND, "Indiana death certificates (Ancestry index): John Kennington, born 1 July 1869, son of Richard and Elizabeth"))
+    note("IKENSON1868", "The register entry of July 1868 leaves his first name blank, and the index calls him Richard. He was John: John Kennington, born in Ireland in June 1868 by the 1900 census, was in Indianapolis from 1890, and his death entry there names his parents as Richard and Elizabeth. His death entry gives his birth as 1 July 1869.")
+    P["IKENROBERT1871"]["given"] = "Robert Henry"
+    P["IKENROBERT1871"]["events"] += [ev("RESI", "Residence", "Jun 1900", [1900, 6, 0], IND, "United States census, 1900: arrived 1890; his mother kept house for him"), ev("DEAT", "Death", "18 Apr 1957", [1957, 4, 18], IND, "Indiana death certificates (Ancestry index): Robert Henry Kennington, son of Richard and Elizabeth")]
+    P["IKENSUSAN1880"]["events"].append(ev("DEAT", "Death", "6 Oct 1972", [1972, 10, 6], IND, "Indiana death certificates (Ancestry index): Susan Roney, daughter of Richard and Elizabeth"))
+    P["IKENSUSAN1880"]["aka"] = ["Susan Roney"]
+    note("IKENRALPH1870_BG", "'Rafe Kennington' of The Avenue is the smith in 'The Local Forge', written by Se\u00e1n Mac Fhactna of Tobernabrone school for the Schools' Collection of the late 1930s (vol. 0842, pages 79-80: https://www.duchas.ie/en/cbes/4758487/4747984/4780304). It was the only forge in the district, near a crossroads and a stream, with a slate roof and a door shaped like a horseshoe. His people had been smiths for many years. A 'Smithy' is marked in just such a spot on the War Office map of 1940-42.")
+    LOG.append("John the blacksmith's wife is Ann Mathews, and three of their children, Catherine, Robert and Jane, are added from Indianapolis death certificates (23 Dec 2026). Eliza Gamble left Richard for Indianapolis in 1899 and died there on 16 March 1922. Their eldest son, unnamed in the register, was John.")
+
+
 def feud_23dec2026(d):
     """The fifty years' quarrel, the 1898 separation case, the arms raid of 1920 and the Freshford raid (23 Dec 2026). Runs once."""
     R, M, EL = "IKENRICHARD1843", "I262553184620", "IGAMBLEELIZA1845"
-    q = "In April 1900 Richard Kennington sued Moses for 5 pounds at Carrick for knocking down the fence between their holdings. Richard's solicitor said they had been 'quarrelling for the last fifty years'. The judge said he would go and see the place, and adjourned the case; the result has not been found (Munster Express, 21 April 1900, page 1). The paper calls them brothers, but the Fiddown gravestone and the family chronology make Richard a son of John and Moses a son of Moses."
+    q = "In April 1900 Richard Kennington sued Moses for 5 pounds at Carrick for knocking down the fence between their holdings. Richard's solicitor said they had been 'quarrelling for the last fifty years'. The judge said he would go and see the place, and adjourned the case; the result has not been found (Munster Express, 21 April 1900, page 1). The paper calls them brothers. They were more likely first cousins: the family chronology makes Richard a son of John the blacksmith and Moses a son of Moses the shoemaker, and John seems to have had another son Moses, who went to Indiana. No record names this Moses's father, so it is not proved."
     note(R, q); note(M, q)
     note(R, "In February 1907 Thomas O'Donnell complained that Richard had abused him, run him into the ditch with his ass and cart and raced him for half a mile on 5 January. Richard called it 'only a friendly dispute' and said they had lived forty years together. He was cautioned (Munster Express, 16 February 1907, page 6).")
     s = "The case of April 1898 went on in May. The magistrates tried to arrange a separation: Eliza asked for ten shillings a week, Richard refused, and it was agreed to auction the property and divide the money. Richard then refused to sell both the forge and his other plot, and the case was adjourned for another month (Munster Express, 28 May 1898, page 1). No later report was found. She swore that she had six children and had been married 31 years, which fits Eliza Gamble and no one else on the tree."
     note(R, s); note(EL, s)
     note(EL, "In August 1888 Eliza Kennington was sent to gaol for seven days after a fight at Ballyglassoon with a neighbouring Daniel family, one of whom got fourteen days and another seven (Munster Express, 1 September 1888, page 8). These Daniels have not been placed on the tree.")
     g = "In 1920, some time before the middle of August, James Leahy and four other men of the 7th Battalion, Kilkenny Brigade, IRA, raided 'the Daniels and Carrs of Blackbog' for arms. The sons were said to have formed an anti-IRA group (Bureau of Military History, witness statement 1335, pages 9-11: https://bmh.militaryarchives.ie/reels/bmh/BMH.WS1335.pdf)."
-    note("I262552053402", g + " At the Carrs' they took a shotgun, some cartridges and a revolver. The Carrs lived at Raheenarran, next door. John McCarthy recalls a record that puts a raid in about 1922, so this may not have been the only one.")
+    note("I262552053402", g + " At the Carrs' they took a shotgun, some cartridges and a revolver. The Carrs lived at Raheenarran, next door.")
     note("IDANIELROBERT1919", g + " At the Daniels' they took two shotguns, two miniature rifles, a revolver and ammunition from a bedroom. The statement does not say which Daniel house it was: Robert's, at Blackbog itself, or one of the two at Raheenarran, where there were sons in their twenties.")
     note("I262552053461", "Jim was in the Ulster Bank's sub-office at Freshford when three men robbed it, probably on Wednesday 23 May 1990. A gun was pointed at him and the customers. He was hit on the back of the neck with it when he said there was no more money, and later kicked. The raiders took 2,000 pounds and got away in a stolen Mazda. The bank porter was outside in Jim's car, and told a raider that he did not have the keys (Kilkenny People, 1 June 1990, page 1).")
 

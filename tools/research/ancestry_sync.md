@@ -367,3 +367,5 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - [x] Ellen Kennington (262823366526) renamed Eleanor Violet: death Mar 1939, burial 30 Mar 1939, also known as Violet and Ellen.
 - [ ] John Daniel(s) of Raheenarran `IDANIELJOHN1896` (abt 1896 - Aug 1972), son of George Daniel: added to the site 23 Dec 2026, not yet on Ancestry.
 - 23 Dec 2026: Margaret Kennington (1940-2023) is Margaret Ellen on the site; the Ancestry tree still has Margaret.
+
+23 Dec 2026, evening. Not yet on Ancestry: Ann Mathews and Catherine, Robert and Jane Kennington (Indianapolis); Eliza Gamble's birth, 1900 census and death; first name John for Richard and Eliza's eldest son; deaths of John, Robert Henry and Susan; the three certificate images; the Schools' Collection note on Ralph the blacksmith.
