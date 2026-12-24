@@ -2045,7 +2045,7 @@
  {
   "id": "the-sporting-mccarthys",
   "title": "The Sporting McCarthys",
-  "sub": "Hurling, handball, horses and a little rugby, 1896 to 1968",
+  "sub": "Hurling, handball, horses and a little rugby, 1896 to 2018",
   "side": "paternal",
   "date": "24 December 2026",
   "hero": "media/essays/limerick-1934.jpg",
@@ -2228,7 +2228,11 @@
    },
    {
     "t": "p",
-    "x": "In the summer of 1938 Tom gave it up and went to America. The town made him a presentation, and so did the County Board. On Saturday 30 July he sailed from Cobh, on the same ship as before. He was a few days short of thirty-three."
+    "x": "On 1 March 1938 Tom married Christina Rodgers in the church at Kilfinane, with a Patrick McCarthy, probably his brother, as a witness.{18} She went to America ahead of him.{19} That summer he gave up the game to follow her. The town made him a presentation, and so did the County Board. On Saturday 30 July he sailed from Cobh, on the same ship as before. He was a few days short of thirty-three."
+   },
+   {
+    "t": "p",
+    "x": "Two girls at the convent school wrote essays about him for the national folklore collection just before he left. One of them counted his prizes at about sixty silver medals, ten gold ones and two silver cups. The other said that he would take with him the 'fondest love' of everyone who followed hurling.{19}"
    },
    {
     "t": "ev",
@@ -2238,7 +2242,7 @@
    },
    {
     "t": "p",
-    "x": "In America he married, and he stayed with the game. In 1951 he led the men who put the Limerick team there back together. He managed it for years, and in 1962 it won the New York championship.{8}"
+    "x": "In America he stayed with the game. In 1951 he led the men who put the Limerick team there back together. He managed it for years, and in 1962 it won the New York championship.{8}"
    },
    {
     "t": "p",
@@ -2269,6 +2273,19 @@
    {
     "t": "p",
     "x": "He married into a golfing family. His father-in-law, [[I262552054140|Patrick Kickham]], played off 17 at Enniscorthy in the 1930s, and Patrick's wife [[I262552054143|Brigid]] was a leading member of the club."
+   },
+   {
+    "t": "h",
+    "x": "Full-back again",
+    "id": "full-back-again"
+   },
+   {
+    "t": "p",
+    "x": "In August 2018 Limerick won the All-Ireland for the first time in forty-five years. For the last twenty minutes of the final they had a McCarthy from Kilfinane in the defence. Richie McCarthy of the Blackrock club had been the county's full-back for years and an All-Star in 2013.{20}"
+   },
+   {
+    "t": "p",
+    "x": "His brother, who is a journalist, wrote that Tommy McCarthy was a cousin. We have not worked out how the two families join. Tom's plaque is on the wall of their parents' pub, and the Liam MacCarthy Cup was brought there that week. A grandson of Tom's had once come from America to see the place, and showed them Tom's All-Ireland medal.{21}"
    }
   ],
   "sources": [
@@ -2339,6 +2356,22 @@
    [
     "Limerick Leader, 10 June 1936, page 3, which also has the Boston match",
     "https://irishnewsarchive.com/?a=d&d=LML19360610.1.3"
+   ],
+   [
+    "Certificate of marriage from the register of Kilfinane parish, copied 26 July 1988, in the family's album",
+    ""
+   ],
+   [
+    "Schools' Collection, National Folklore Collection, volume 510, pages 265 to 267, Clochar San Pól, Kilfinane",
+    "https://www.duchas.ie/en/cbes/4922045/4847093"
+   ],
+   [
+    "RTÉ, 25 November 2019",
+    "https://www.rte.ie/sport/gaa/2019/1125/1094994-mccarthy-announces-end-of-limerick-career/"
+   ],
+   [
+    "Barry McCarthy, 'The making of All-Ireland winner Richie McCarthy', Irish Examiner, 25 August 2018",
+    "https://www.irishexaminer.com/sport/gaa/arid-30864409.html"
    ]
   ]
  }

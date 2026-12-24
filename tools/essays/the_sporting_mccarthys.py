@@ -56,9 +56,10 @@ ev("ev-news-limerick-1936-american-tour", "The Limerick team on the tour, Kerrym
 p("Bonfires were lit when they got back to Limerick on 9 June. The Mayor met the bus in his robes. He told the crowd that the county had had great teams before, 'such as that of Kilfinane, away back in 1897', and that this was the greatest of them all.{17} Kilfinane's treasurer in 1897 was the father of the full-back he was welcoming home.")
 
 h("The Manhattan", "manhattan")
-p("In the summer of 1938 Tom gave it up and went to America. The town made him a presentation, and so did the County Board. On Saturday 30 July he sailed from Cobh, on the same ship as before. He was a few days short of thirty-three.")
+p("On 1 March 1938 Tom married Christina Rodgers in the church at Kilfinane, with a Patrick McCarthy, probably his brother, as a witness.{18} She went to America ahead of him.{19} That summer he gave up the game to follow her. The town made him a presentation, and so did the County Board. On Saturday 30 July he sailed from Cobh, on the same ship as before. He was a few days short of thirty-three.",
+  "Two girls at the convent school wrote essays about him for the national folklore collection just before he left. One of them counted his prizes at about sixty silver medals, ten gold ones and two silver cups. The other said that he would take with him the 'fondest love' of everyone who followed hurling.{19}")
 ev("ev-news-mccarthy-tom-1938-sailed", "A cutting from the family's album, August 1938.", True)
-p("In America he married, and he stayed with the game. In 1951 he led the men who put the Limerick team there back together. He managed it for years, and in 1962 it won the New York championship.{8}",
+p("In America he stayed with the game. In 1951 he led the men who put the Limerick team there back together. He managed it for years, and in 1962 it won the New York championship.{8}",
   "He kept greyhounds all his life. In September 1964 he wrote from Long Island to a friend in Kilfinane, offering to sell the man's dogs for him. An American buyer, he explained, would want them timed over 550 yards, not the Irish 525.{9}",
   "**The dinner.** He had just been home, for a holiday with his wife. The men of the 1930s gave him a dinner at the Shannon Arms in Limerick, and it was almost certainly on that visit. Every dish was named after a club. They ate Mayonnaise of Croom Salmon and Roast Ahane Chicken with Bread Sauce Kilfinane, then Sweet Fedamore Trifle, and finished with New York Coffee. Mick Mackey spoke for the team. When it was Tom's turn he could hardly speak. 'The memory of this night will live with me forever,' he said.{2}")
 h("The youths' hero", "hero")
@@ -67,6 +68,10 @@ p("Tom died in New York in June 1968, aged 62, and Kilfinane held a memorial Mas
 h("Other games", "others")
 p("Tom's younger brother [[I262552053082|Robert]] went into the bank and took up rugby. He played with the Dolphin club, by his obituary, probably when he worked in Cork.{12} We have looked for his name in the match reports and not found it, though there are far too many R. McCarthys to be sure.",
   "He married into a golfing family. His father-in-law, [[I262552054140|Patrick Kickham]], played off 17 at Enniscorthy in the 1930s, and Patrick's wife [[I262552054143|Brigid]] was a leading member of the club.")
+
+h("Full-back again", "full-back-again")
+p("In August 2018 Limerick won the All-Ireland for the first time in forty-five years. For the last twenty minutes of the final they had a McCarthy from Kilfinane in the defence. Richie McCarthy of the Blackrock club had been the county's full-back for years and an All-Star in 2013.{20}",
+  "His brother, who is a journalist, wrote that Tommy McCarthy was a cousin. We have not worked out how the two families join. Tom's plaque is on the wall of their parents' pub, and the Liam MacCarthy Cup was brought there that week. A grandson of Tom's had once come from America to see the place, and showed them Tom's All-Ireland medal.{21}")
 
 SOURCES = [
  ["Kerryman, 13 October 1934, 'Kilfinane Notes'", "https://irishnewsarchive.com/?a=d&d=KER19341013.1.26"],
@@ -86,9 +91,13 @@ SOURCES = [
  ["Irish Independent, 25 May 1936, page 16; Evening Echo, 25 May 1936, page 8", "https://irishnewsarchive.com/?a=d&d=IND19360525.1.16"],
  ["British Pathé film of 1936, shown by IrishCentral", "https://www.irishcentral.com/roots/history/hurling-yankee-stadium.amp"],
  ["Limerick Leader, 10 June 1936, page 3, which also has the Boston match", "https://irishnewsarchive.com/?a=d&d=LML19360610.1.3"],
+ ["Certificate of marriage from the register of Kilfinane parish, copied 26 July 1988, in the family's album", ""],
+ ["Schools' Collection, National Folklore Collection, volume 510, pages 265 to 267, Clochar San Pól, Kilfinane", "https://www.duchas.ie/en/cbes/4922045/4847093"],
+ ["RTÉ, 25 November 2019", "https://www.rte.ie/sport/gaa/2019/1125/1094994-mccarthy-announces-end-of-limerick-career/"],
+ ["Barry McCarthy, 'The making of All-Ireland winner Richie McCarthy', Irish Examiner, 25 August 2018", "https://www.irishexaminer.com/sport/gaa/arid-30864409.html"],
 ]
 
-ESSAY = {"id": "the-sporting-mccarthys", "title": "The Sporting McCarthys", "sub": "Hurling, handball, horses and a little rugby, 1896 to 1968",
+ESSAY = {"id": "the-sporting-mccarthys", "title": "The Sporting McCarthys", "sub": "Hurling, handball, horses and a little rugby, 1896 to 2018",
          "side": "paternal", "date": "24 December 2026", "hero": M+"limerick-1934.jpg",
          "intro": "A shopkeeper who ran the first Limerick team to win the All-Ireland, and the son who won it twice more.",
          "blocks": E, "sources": SOURCES}
