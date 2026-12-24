@@ -6662,5 +6662,43 @@
   ],
   "url": "https://irishnewsarchive.com/?a=d&d=KER19360530.1.23",
   "via": "Kerryman, 30 May 1936, page 23 of the scan (Irish Newspaper Archives, read 24 Dec 2026)"
+ },
+ {
+  "id": "ev-census-1659-bennettsbridge",
+  "file": "media/evidence/census-1659-bennettsbridge.jpg",
+  "thumb": "media/evidence/thumb/census-1659-bennettsbridge.jpg",
+  "title": "1659 'census': Henry Fogg and 'John Keneslon', gentlemen, at Bennettsbridge, Co. Kilkenny (Pender ed., p. 416)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "22 people: 2 English, 20 Irish. 'Keneslon' is printed so in both the page and the index. It may be a slip for Kenneston or Kennington, but that is not proved, and no link to the family is known.",
+  "year": 1659,
+  "people": [
+   "I262558356274"
+  ],
+  "prim": [],
+  "w": 890,
+  "h": 419,
+  "url": "https://www.irishmanuscripts.ie/digital/censusofireland1659/Census%20Of%20Ireland%201659.pdf",
+  "via": "Pender, A Census of Ireland c.1659 (Irish Manuscripts Commission)"
+ },
+ {
+  "id": "ev-census-1659-waterford-wade",
+  "file": "media/evidence/census-1659-waterford-wade.jpg",
+  "thumb": "media/evidence/thumb/census-1659-waterford-wade.jpg",
+  "title": "1659 'census': Samuel Wade in Waterford city (Pender ed., p. 349)",
+  "cat": "record",
+  "date": "",
+  "place": "",
+  "desc": "Samuell Wade Esq, in the west ward. A Captain Samuel Wade was one of the six captains, with John Kenington, sent to Ireland as planters in March 1651. Probably the same man. No Kennington is among the city's gentlemen and merchants.",
+  "year": 1659,
+  "people": [
+   "I262558356274"
+  ],
+  "prim": [],
+  "w": 910,
+  "h": 250,
+  "url": "https://www.irishmanuscripts.ie/digital/censusofireland1659/Census%20Of%20Ireland%201659.pdf",
+  "via": "Pender, A Census of Ireland c.1659 (Irish Manuscripts Commission)"
  }
 ]

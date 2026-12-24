@@ -1243,6 +1243,7 @@ const essaysOn = id => ESSAYS.filter(e => e.blocks.some(b => b.x && b.x.includes
 function essayText(s){
   return esc(s)
     .replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, (m, id, w) => P[id] ? `<a href="#/person/${id}">${w}</a>` : w)
+    .replace(/\[([^\]]+)\]\(#\/essays\/([a-z-]+)\)/g, (m, w, id) => ESSAYS.some(x => x.id === id) ? `<a href="#/essays/${id}">${w}</a>` : w)
     .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
     .replace(/\{(\d+)\}/g, (m, n) => `<sup><a href="#es-${n}" onclick="document.getElementById('es-${n}').scrollIntoView({behavior:'smooth',block:'center'});return false" aria-label="Source ${n}">${n}</a></sup>`);
 }

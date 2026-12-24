@@ -101,3 +101,12 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 - Rev. William Rice, Memoir of Rev. Peter O'Neill (Cork: Eagle Works, 1900): the O'Neills of Aghavine and Ballymacoda, for Edmund O'Neill's parents (National Library, Cork City Library).
 - Chief Secretary's Office papers, 1831-32: families of the police killed at Carrickshock, for Edward Boyle's widow and daughters (National Archives, Dublin).
 - The Irish Builder, vols 31-32 (1889-90), "The Church of St. Nicholas Within": baptisms from 1671, for Ralph and Catherine Kennington (National Library, Dublin). John cannot get it online (23 Dec 2026).
+
+## Captain John Kenington and the 1651 planters (added 25 Dec 2026)
+Essay: "With Cromwell's Army" (`tools/essays/with_cromwells_army.py`).
+- The National Archives, Kew, SP 25/65, pp. 135-9 (20 March 1651) and the letter of 31 March: do they name Colonel Lawrence, Waterford, Ross or Carrick? The printed calendar (CSPD 1651, pp. 120 and 522) does not.
+- Pay or muster papers of Lawrence's regiment (SP 28), 1651 onwards: Kenington, Wade, Noone, Grice, Tomlinson, Skinner.
+- Manuscript of the 1659 census (Royal Irish Academy), Gowran barony, folio 7: is the Bennettsbridge name Keneslon, Keneston or something else?
+- Waterford registers and corporation books, 1651-1713, for any Kennington.
+- Firth and Davies, Regimental History of Cromwell's Army, for Slade's regiment between Lisburn (December 1649) and Clonmel (April 1650), and for Le Hunt's.
+Read without result on 25 Dec 2026: Murphy, Cromwell in Ireland (no Le Hunt or Slade in the parts read); CSPD 1651, 12 March to 8 May, for Lawrence or Waterford by name.
