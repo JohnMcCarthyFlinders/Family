@@ -232,7 +232,7 @@
    },
    {
     "t": "p",
-    "x": "The Council's papers, as printed, do not say which towns the six captains were bound for. But the purpose, the terms and the timing all match, and no other such regiment has been found. There is one more sign. In the 'census' of about 1659, a **Samuel Wade**, esquire, is living in Waterford city. Captain Samuel Wade was one of the six.{20}"
+    "x": "The orders to the six captains, as printed, do not name their towns. But the Council's minutes join the two ends. On 20 February its Irish Committee reported on 'sending a regiment of planters over to Ireland'. The next day the Council told Major Salwey to take to Parliament the Lord Deputy's propositions 'concerning the planting of sea ports in Ireland'. What Salwey read to the House four days later was the plan for Lawrence's regiment.{26} The regiment of planters and Lawrence's regiment were very probably one and the same. There is one more sign. In the 'census' of about 1659, a **Samuel Wade**, esquire, is living in Waterford city. Captain Samuel Wade was one of the six.{20}"
    },
    {
     "t": "ev",
@@ -242,7 +242,7 @@
    },
    {
     "t": "p",
-    "x": "So Captain John Kenington probably brought his company, with their families, to Waterford, New Ross or Carrick in 1651. The barony of Iverk lies along the Suir between Carrick and Waterford. Rathkieran, where [[I262558352597|Ralph Kennington]] lived in the 1720s, is about six miles from Waterford and nine from Carrick."
+    "x": "So Captain John Kenington very probably brought his company, with their families, to Waterford, New Ross or Carrick in 1651. The barony of Iverk lies along the Suir between Carrick and Waterford. Rathkieran, where [[I262558352597|Ralph Kennington]] lived in the 1720s, is about six miles from Waterford and nine from Carrick."
    },
    {
     "t": "p",
@@ -260,6 +260,14 @@
    {
     "t": "p",
     "x": "It is not a surname found anywhere else in the census. The printed book was made from old handwritten copies, and an uncrossed t is easily read as an l, which would give 'Keneston'. The Kennington captain was once written 'Kinningstone' in Louth. So this could be John Kenington, eight years on, living as a gentleman a day's walk north of Iverk. It could as well be a Keniston or a Kynaston, which are separate families. It cannot be settled from the printed page."
+   },
+   {
+    "t": "p",
+    "x": "The place itself suggests what he was. Bennettsbridge had been confiscated in 1653 from the Blanchvilles, who had been prominent Confederates. Colonel Axtell, the governor of Kilkenny, had built 'one good stone house' there.{27} So in 1659 Fogg and Keneslon were newcomers on a Catholic family's land. In April 1663 the Blanchvilles won it back. Fogg can be followed a little further, as one of the county's poll-tax commissioners in March 1661. Keneslon cannot. He is not on that list, nor in the hearth tax roll for Kilkenny city in 1665.{28} If he was a tenant at Bennettsbridge, he may have had to leave when the Blanchvilles returned."
+   },
+   {
+    "t": "p",
+    "x": "The 1661 list holds one more name to follow: Henry Slade, esquire, a few names before Fogg.{29} Thomas Kennington's colonel was a Henry Slade. He had been dead for eleven years, so this was another man, perhaps a son. If so, the chaplain's old regiment had left a family in Co. Kilkenny too."
    },
    {
     "t": "ev",
@@ -291,7 +299,7 @@
    },
    {
     "t": "p",
-    "x": "There is no record of a Kennington in Waterford between 1651 and 1713 to join the two, and until one turns up this remains a theory. Four things could test it: the manuscript of the 1659 census, for the Bennettsbridge name; the Council of State's order book for March 1651, for the towns; the pay and muster papers of Lawrence's regiment; and Waterford's surviving parish registers and corporation books from the 1650s on."
+    "x": "There is no record of a Kennington in Waterford between 1651 and 1713 to join the two, and until one turns up this remains a theory. Five things could test it: the hearth tax of 1664 for the barony of Gowran, printed in the Irish Genealogist, for whoever was then at Bennettsbridge; the manuscript of the 1659 census, for the Bennettsbridge name; the Council of State's order book for March 1651, for the towns; the pay and muster papers of Lawrence's regiment; and Waterford's surviving parish registers and corporation books from the 1650s on."
    }
   ],
   "sources": [
@@ -394,6 +402,22 @@
    [
     "Templeorum parish history",
     "http://homepage.eircom.net/~templeorum/historyone.htm"
+   ],
+   [
+    "Calendar of State Papers Domestic, 1651, pp. 55-6 (20 and 21 February); House of Commons Journal, 25 February 1651, as note 18",
+    "https://archive.org/details/abd6186.0003.001.umich.edu/page/56/mode/1up"
+   ],
+   [
+    "Mary Breen, The Civil Parish of Treadingstown (In the Shadow of the Steeple, vol. 1)",
+    "http://homepage.tinet.ie/~duchas/steeples/SteepleVol1/treadingstown.htm"
+   ],
+   [
+    "T.G. Fewer, 'The hearth money roll of 1665 for the City of Kilkenny', Old Kilkenny Review (2001)",
+    "https://kilkennyarchaeologicalsociety.ie/wp-content/uploads/2025/06/OKR2001-89-T-G-Fewer-The-hearth-money-roll-of-1665-for-the-City-of-Kilkenny-extracted-from-the-Kilkenny-Moderator-1892.pdf"
+   ],
+   [
+    "Poll-money ordinance of 1 March 1660/1, printed in Pender, p. 640",
+    "https://www.irishmanuscripts.ie/digital/censusofireland1659/Census%20Of%20Ireland%201659.pdf"
    ]
   ]
  },

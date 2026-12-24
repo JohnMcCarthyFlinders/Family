@@ -110,3 +110,6 @@ Essay: "With Cromwell's Army" (`tools/essays/with_cromwells_army.py`).
 - Waterford registers and corporation books, 1651-1713, for any Kennington.
 - Firth and Davies, Regimental History of Cromwell's Army, for Slade's regiment between Lisburn (December 1649) and Clonmel (April 1650), and for Le Hunt's.
 Read without result on 25 Dec 2026: Murphy, Cromwell in Ireland (no Le Hunt or Slade in the parts read); CSPD 1651, 12 March to 8 May, for Lawrence or Waterford by name.
+- **First to try:** J.C. Walton, 'The hearth money rolls of Co. Kilkenny extracted from the Carrigan MSS', Irish Genealogist 5 (1974-5), pp. 33-47 and 169-80. Gowran barony 1664, principal residents only: who is at Bennettsbridge, and is there a Kenn- name? Also Iverk.
+- Henry Slade Esq., Co. Kilkenny poll-tax commissioner, March 1661 (Pender p. 640): son of Colonel Henry Slade, d. 1650?
+Round 2, 25 Dec 2026: CSPD 1651 pp. 55-6 read on the page (planters, 20 Feb; sea ports by Major Salwey, 21 Feb). Colonel Cooke of Wexford also had planting proposals that day, but the letter of 31 March says the planters were the Lord Deputy's proposal. Kilkenny city hearth roll 1665 (Fewer): no Kenn-, Kinas- or Fogg. Rootsweb list of Kilkenny grantees: none.
