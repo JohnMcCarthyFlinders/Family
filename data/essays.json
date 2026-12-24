@@ -1805,7 +1805,15 @@
    },
    {
     "t": "p",
-    "x": "Jack was at the funeral next morning. After that he could not go home, and he lived with cousins, the Barrys of Ballylegan, near Glanworth in County Cork, until he joined the brigade's flying column in December. His cousin [[IMCCJUSTIN1893|Justin McCarthy]], from another shop on the main street, took over the battalion. Justin's brother [[IMCCDANIELP1897|Dan]] was its intelligence officer, and read police telegrams that were passed to him through the post office. Jack wrote letters meant to persuade the police that he had left the country. Hannah Barry of Ballylegan was his grandmother's sister, and her son [[IBARRYWILLIAM1889|William]], who had the house, was his mother's first cousin.{11}"
+    "x": "Jack was at the funeral next morning. After that he could not go home, and he lived with cousins, the Barrys of Ballylegan, near Glanworth in County Cork, until he joined the brigade's flying column in December. Jack wrote letters meant to persuade the police that he had left the country. Hannah Barry of Ballylegan was his grandmother's sister, and her son [[IBARRYWILLIAM1889|William]], who had the house, was his mother's first cousin.{11}"
+   },
+   {
+    "t": "p",
+    "x": "His cousin [[IMCCJUSTIN1893|Justin McCarthy]], from another shop on the main street, took over the battalion that October. Justin had been at Bruree in 1917 when de Valera arrived, fresh from an English gaol. By his account de Valera's uncle, a local councillor, sat on the wagonette whispering 'State your policy', and de Valera seemed not to notice. The next year Justin was having pikes made. In the last months before the Truce he led a column of fifteen men, who took up positions at night and went underground by day.{22}"
+   },
+   {
+    "t": "p",
+    "x": "Justin's brother [[IMCCDANIELP1897|Dan]] was the battalion's intelligence officer, and dealt with police telegrams that were passed out through the post office."
    },
    {
     "t": "h",
@@ -2039,6 +2047,10 @@
    [
     "University of Limerick, East Limerick Brigade Papers, P46; Irish Press, 14 November 1950; on Eamonn O'Neill, Wikipedia and Wikidata",
     "https://specialcollections.ul.ie/wp-content/uploads/2021/07/P46_East-Limerick-Brigade.pdf"
+   ],
+   [
+    "Bureau of Military History, witness statement 659, Justin A. McCarthy, 21 March 1952",
+    "https://www.militaryarchives.ie/uploads/bmh/BMH_WS_0659_IO.pdf"
    ]
   ]
  },
@@ -2285,7 +2297,7 @@
    },
    {
     "t": "p",
-    "x": "His brother, who is a journalist, wrote that Tommy McCarthy was a cousin. The two families probably join at Tom's grandfather, [[I262552336254|John McCarthy]], and his brother [[I262552668185|Henry]], both born in Kilfinane in the 1820s. Richie's parents' pub is the shop that Tom's father and Tom himself used to run. The McCarthys have had it since 1819, and Tom's plaque is on the wall.{22} The sign says John McCarthy and Sons, and that is probably Tom's grandfather. The shop still traded in his name in 1904, seventeen years after he died.{23} The Liam MacCarthy Cup was brought there that week. A grandson of Tom's had once come from America to see the place, and showed them Tom's All-Ireland medal.{21}"
+    "x": "His brother, who is a journalist, wrote that Tommy McCarthy was a cousin. Richie's parents' pub is the shop that Tom's father and Tom himself used to run. The McCarthys have had it since 1819, and Tom's plaque is on the wall.{22} The sign says John McCarthy and Sons, and that is probably Tom's grandfather, [[I262552336254|John McCarthy]]. The shop still traded in his name in 1904, seventeen years after he died.{23} The Liam MacCarthy Cup was brought there that week. A grandson of Tom's had once come from America to see the place, and showed them Tom's All-Ireland medal.{21}"
    }
   ],
   "sources": [
@@ -2374,7 +2386,7 @@
     "https://www.irishexaminer.com/sport/gaa/arid-30864409.html"
    ],
    [
-    "Kilfinane Coshlea Historical Society, 'John McCarthy and Sons, Funeral Directors'. The join between the families is worked out from gravestones and the census of 1911; the last step, to the present owners, is not proved",
+    "Kilfinane Coshlea Historical Society, 'John McCarthy and Sons, Funeral Directors'",
     "https://www.ouririshheritage.org/content/archive/place/kilfinane-coshlea-historical-society/topics-kilfinane-coshlea-historical-society/john-mccarthy-and-sons-funeral-directors"
    ],
    [

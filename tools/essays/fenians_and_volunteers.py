@@ -125,7 +125,7 @@ SOURCES = [
  ["Cork Examiner, 17 and 18 March 1947; Kerryman, 22 March 1947, page 7; Thomas Barry's statement, 1950, pages 4, 6 and 33; report of Dr Fitzgerald's funeral, 1940; The Wild Geese, on Dromkeen", "https://irishnewsarchive.com/?a=d&d=IEX19470317.1.5"],
  ["National Museum of Ireland, HE:EW.1557; Landscapes of Revolution, on Kilfinane; University of Limerick, P46/1/4/1 (Mackay's letter); witness statement 883, pages 82 to 85. The sources give 8, 9 and 10 February for the landing", "https://landscapesofrevolution.com/2023/03/15/revolutionary-archaeology-in-your-area-kilfinane-co-limerick/"],
  ["Witness statement 883, pages 89, 90 and 94", WS],
- ["University of Limerick, East Limerick Brigade Papers, P46; Irish Press, 14 November 1950; on Eamonn O'Neill, Wikipedia and Wikidata", "https://specialcollections.ul.ie/wp-content/uploads/2021/07/P46_East-Limerick-Brigade.pdf"]
+ ["University of Limerick, East Limerick Brigade Papers, P46; Irish Press, 14 November 1950; on Eamonn O'Neill, Wikipedia and Wikidata", "https://specialcollections.ul.ie/wp-content/uploads/2021/07/P46_East-Limerick-Brigade.pdf"],
  ["Bureau of Military History, witness statement 659, Justin A. McCarthy, 21 March 1952", "https://www.militaryarchives.ie/uploads/bmh/BMH_WS_0659_IO.pdf"],
 ]
 ESSAY = {"id": "fenians-and-volunteers", "title": "Fenians and Volunteers", "sub": "The McCarthys, the O'Neills and the Kickhams, 1848 to 1921",
