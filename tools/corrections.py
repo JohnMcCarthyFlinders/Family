@@ -1106,6 +1106,7 @@ def apply(d):
     sport_24dec2026(d)
     tour_24dec2026(d)
     marriage_24dec2026(d)
+    pub_24dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3636,13 +3637,20 @@ def lights_23dec2026(d):
     note("I262552053461", "In Dundalk he very probably played hurling for Naomh Moninne, who lost the Louth junior final of October 1966 (Dundalk Democrat, 29 October 1966, page 4). For the Ulster Bank he presented the under-10 schools' soccer cup in 1982, the ladies' squash prize in 1986, as assistant manager, and the under-12 hurling cup in 1987 (Dundalk Democrat, 12 June 1982, page 20; 26 April 1986, page 17; 10 October 1987, page 25).")
 
 
+def pub_24dec2026(d):
+    """The McCarthy shop in Kilfinane, and Henry McCarthy's descendants (24 Dec 2026). Notes only."""
+    note("I262552668185", "Probably the father of Patrick Henry McCarthy (1849 to 1904), merchant, who had his mother Ellen living with him in 1901 and married Mary Ann Power (Historic Graves LI-KLFN-0076). In 1911 Mary Anne, a widow and shopkeeper, was at 84 Main Street with her sons Henry, 28, Thomas, 19, Daniel, 14, and Patrick, 10. Thomas E. McCarthy of Castle Farm, who died on 23 March 1966, is named on the stone that Ellen put up for Henry (LI-KLFN-0077), which supports the link. The present owners of the McCarthy pub are probably from this line, but that step is not proved.")
+    note("I262552510714", "On 7 July 1819 Patrick McCarthy, shopkeeper, agreed to buy a house and yard on the south side of the street in Kilfinane from Timothy Horgan, victualler, for 46 pounds (deed memorial registered 7 July 1824, quoted by the Kilfinane Coshlea Historical Society, 'John McCarthy and Sons, Funeral Directors'). The society says that six generations of McCarthys followed him there. Almost certainly this Patrick.")
+    note("I262552053966", "He began the firm's funeral ledgers in 1907. They run to 1981 and record 3,274 funerals (Kilfinane Coshlea Historical Society, 'John McCarthy and Sons, Funeral Directors').")
+    note("I262552337659", "A plaque on the family's old premises in Kilfinane calls him proprietor in the 1920s and 30s (Kilfinane Coshlea Historical Society).")
+
 def marriage_24dec2026(d):
     """Tom McCarthy the hurler married at Kilfinane, not in America (24 Dec 2026). Runs once."""
     p = d["people"]["I262552337659"]
     if any(e["type"] == "MARR" for e in p["events"]): return
     p["events"].append({"type": "MARR", "label": "Marriage", "date": "1 Mar 1938", "sort": [1938, 3, 1], "place": "Kilfinane, Limerick, Ireland", "note": "To Christina Rodgers; witnesses Patrick McCarthy and Rose Riordan (certificate from the Kilfinane register, copied 26 July 1988, in the family album)"})
     note("I262552337659", "Two essays about him in the Schools' Collection (National Folklore Collection, volume 510, pages 265 to 267, Kilfinane convent school) were written shortly before he left for America in 1938. One gives his birth as 1903; the records say 1905. One says that his wife had gone to America before him.")
-    note("I262552337659", "Richie McCarthy of Kilfinane, who won an All-Ireland with Limerick in 2018, is a cousin according to an article by his brother (Irish Examiner, 25 August 2018). How the families join is not known.")
+    note("I262552337659", "Richie McCarthy of Kilfinane, who won an All-Ireland with Limerick in 2018, is a cousin according to an article by his brother (Irish Examiner, 25 August 2018). The families probably join at Henry McCarthy (died 1871) and John McCarthy (died 1887), who were brothers.")
 
 def tour_24dec2026(d):
     """Tom McCarthy on Limerick's American tour of May and June 1936 (24 Dec 2026). Runs once."""

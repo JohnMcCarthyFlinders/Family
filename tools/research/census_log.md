@@ -369,3 +369,7 @@ All three Raheenarran brothers are now shown by original records to be Henry's s
 4. **Sarah Richardson's first marriage**, and whether Michael and Sarah had children.
 
 **Note on image URLs:** only the full file path works. The directory on its own, such as `.../marriages_1898/10408/`, returns 403; there is no index page.
+
+
+## Henry McCarthy's line, Kilfinane (24 Dec 2026)
+1911, 84 Main Street (image group 621076): Mary Anne, 50, widow, shopkeeper; sons Henry 28, Thomas 19, Daniel 14, Patrick 10; Birdie, 12, relative, b. Co. Cork. No son John at home. To find: which of the sons was father of the John McCarthy of 'John McCarthy & Sons', and when Thomas P.'s shop passed to that side. Also Ellen's surname: Delane in the tree, but Dillon as an alias and in the 1848 marriage picture. The census data address opens in the cloud browser.

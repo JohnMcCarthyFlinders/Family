@@ -71,7 +71,7 @@ p("Tom's younger brother [[I262552053082|Robert]] went into the bank and took up
 
 h("Full-back again", "full-back-again")
 p("In August 2018 Limerick won the All-Ireland for the first time in forty-five years. For the last twenty minutes of the final they had a McCarthy from Kilfinane in the defence. Richie McCarthy of the Blackrock club had been the county's full-back for years and an All-Star in 2013.{20}",
-  "His brother, who is a journalist, wrote that Tommy McCarthy was a cousin. We have not worked out how the two families join. Tom's plaque is on the wall of their parents' pub, and the Liam MacCarthy Cup was brought there that week. A grandson of Tom's had once come from America to see the place, and showed them Tom's All-Ireland medal.{21}")
+  "His brother, who is a journalist, wrote that Tommy McCarthy was a cousin. The two families probably join at Tom's grandfather, [[I262552336254|John McCarthy]], and his brother [[I262552668185|Henry]], both born in Kilfinane in the 1820s. Richie's parents' pub is the shop that Tom's father and Tom himself used to run. The McCarthys have had it since 1819, and Tom's plaque is on the wall.{22} The Liam MacCarthy Cup was brought there that week. A grandson of Tom's had once come from America to see the place, and showed them Tom's All-Ireland medal.{21}")
 
 SOURCES = [
  ["Kerryman, 13 October 1934, 'Kilfinane Notes'", "https://irishnewsarchive.com/?a=d&d=KER19341013.1.26"],
@@ -95,6 +95,7 @@ SOURCES = [
  ["Schools' Collection, National Folklore Collection, volume 510, pages 265 to 267, Clochar San Pól, Kilfinane", "https://www.duchas.ie/en/cbes/4922045/4847093"],
  ["RTÉ, 25 November 2019", "https://www.rte.ie/sport/gaa/2019/1125/1094994-mccarthy-announces-end-of-limerick-career/"],
  ["Barry McCarthy, 'The making of All-Ireland winner Richie McCarthy', Irish Examiner, 25 August 2018", "https://www.irishexaminer.com/sport/gaa/arid-30864409.html"],
+ ["Kilfinane Coshlea Historical Society, 'John McCarthy and Sons, Funeral Directors'. The join between the families is worked out from gravestones and the census of 1911; the last step, to the present owners, is not proved", "https://www.ouririshheritage.org/content/archive/place/kilfinane-coshlea-historical-society/topics-kilfinane-coshlea-historical-society/john-mccarthy-and-sons-funeral-directors"],
 ]
 
 ESSAY = {"id": "the-sporting-mccarthys", "title": "The Sporting McCarthys", "sub": "Hurling, handball, horses and a little rugby, 1896 to 2018",
