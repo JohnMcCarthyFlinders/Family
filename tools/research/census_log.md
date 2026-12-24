@@ -373,3 +373,12 @@ All three Raheenarran brothers are now shown by original records to be Henry's s
 
 ## Henry McCarthy's line, Kilfinane (24 Dec 2026)
 1911, 84 Main Street (image group 621076): Mary Anne, 50, widow, shopkeeper; sons Henry 28, Thomas 19, Daniel 14, Patrick 10; Birdie, 12, relative, b. Co. Cork. No son John at home. To find: which of the sons was father of the John McCarthy of 'John McCarthy & Sons', and when Thomas P.'s shop passed to that side. Also Ellen's surname: Delane in the tree, but Dillon as an alias and in the 1848 marriage picture. The census data address opens in the cloud browser.
+
+Second look, same day (24 Dec 2026), 1901/1911/1926 indexes in the cloud browser:
+- 1901, house 186 (image group 1492461): Ellen 70, widow, mother; Patrick H 51, merchant; Maryanne 40, b. Thomastown; Thomas H 46, brother, merchant, single; sons Henry 15, Thomas 10, Justin 7, Daniel 4; three servants.
+- 1901, house 184 (1492459): Patrick J. McCarthy, 39, shopkeeper, and family. Not linked to anyone yet.
+- 1926, Main Street (451036): Daniel P 29, Helena 28, mother Marianne 66, brother Patrick 24, daughters Mary 1 and Bridget 0. Thomas, 36, farmer, Bosnetstown (97661). Henry P, 41, boarder, Ballyroe Upper (67843). Justin H, 65, Ballyeagogue (49712).
+- Jack MacCarthy's statement (WS 883) calls Justin and D. P. MacCarthy his cousins, so the link does not rest on names alone.
+- **'John McCarthy & Sons' is probably the John who died in 1887**: the shop was 'John McCarthy and Son' in 1904 (ev-news-mccarthy-doyle-1904).
+- Still to find: how the shop passed from Tom (left 1938) to its present owner, and who the owner's father was. Not Daniel's sons Donal, Liam, John or Justin, who were priests; his sons Tom or Pat are possible. Thomas E.'s son Tommy of Castle Farm (d. 2023) left a sister and a nephew.
+- To read: Justin A. McCarthy's statement, WS 659 (could not be opened from here).

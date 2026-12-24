@@ -380,3 +380,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - [ ] 24 Dec 2026: Tom McCarthy (262552337659): birth 10 Aug 1905 Kilfinane; sailed from Cobh 30 July 1938 on the Manhattan. Remove the 1930 Manhattan census if it was attached: that is another man. Add the cutting `ev-news-mccarthy-tom-1934-homecoming`.
 - Tom McCarthy (hurler): add the American tour, May to June 1936, with the Evening Echo portrait of 9 May 1936 and the Kerryman team picture of 30 May 1936.
 - Tom McCarthy (hurler): marriage to Christina Rodgers, Kilfinane, 1 March 1938 (certificate already in the gallery as 'Marriage License').
+- Henry McCarthy (d. 1871) and Ellen: add sons Patrick Henry (1849-1904) and Thomas H., and Patrick Henry's wife Mary Ann Power and sons Henry, Thomas E., Justin, Daniel Patrick (wife Helena O'Rourke) and Patrick.

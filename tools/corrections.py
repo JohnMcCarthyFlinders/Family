@@ -1107,6 +1107,7 @@ def apply(d):
     tour_24dec2026(d)
     marriage_24dec2026(d)
     pub_24dec2026(d)
+    henry_line_24dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3637,9 +3638,47 @@ def lights_23dec2026(d):
     note("I262552053461", "In Dundalk he very probably played hurling for Naomh Moninne, who lost the Louth junior final of October 1966 (Dundalk Democrat, 29 October 1966, page 4). For the Ulster Bank he presented the under-10 schools' soccer cup in 1982, the ladies' squash prize in 1986, as assistant manager, and the under-12 hurling cup in 1987 (Dundalk Democrat, 12 June 1982, page 20; 26 April 1986, page 17; 10 October 1987, page 25).")
 
 
+def henry_line_24dec2026(d):
+    """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
+    P, F = d["people"], d["families"]
+    if "IMCCPATRICKHENRY1849" in P: return
+    K, B = "Kilfinane, Limerick, Ireland", "Bosnetstown, Kilfinane, Limerick, Ireland"
+    C01, C11, C26 = "Census 1901 (index), Kilfinnane town, house 186", "Census 1911 (index), Main Street, house 84", "Census 1926 (index), Main Street, Kilfinane"
+    G76, G77 = "Historic Graves LI-KLFN-0076, Kilfinane Old", "Historic Graves LI-KLFN-0077, Kilfinane Old"
+    def ev(t, label, date, sort, place, n=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if n: x["note"] = n
+        return x
+    def r01(n): return ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], K, C01 + ": " + n)
+    def r11(n): return ev("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], K, C11 + ": " + n)
+    def r26(n, pl=K): return ev("RESI", "Residence", "18 Apr 1926", [1926, 4, 18], pl, n)
+    def person(pid, given, sur, sex, events, famc=(), fams=(), aka=()):
+        P[pid] = {"id": pid, "given": given, "surname": sur, "sex": sex, "famc": list(famc), "fams": list(fams), "events": events, "media": [], "aka": list(aka), "cites": []}
+    A, D = "FMCCPOWER", "FMCCOROURKE"
+    person("IMCCPATRICKHENRY1849", "Patrick Henry", "McCarthy", "M", [ev("BIRT", "Birth", "1849", [1849, 0, 0], K, G76), ev("OCCU", "Merchant", "", None, K, C01), r01("51, with his mother Ellen, 70, a widow, his wife, his brother Thomas H. and four sons"), ev("DEAT", "Death", "1904", [1904, 0, 0], K, G76)], ["F10"], [A])
+    person("IMCCTHOMASH1855", "Thomas H", "McCarthy", "M", [ev("BIRT", "Birth", "abt 1855", [1855, 0, 0], K, "From his age in 1901"), r01("46, merchant, single, brother of Patrick H.")], ["F10"])
+    person("IPOWERMARYANN1861", "Mary Ann", "Power", "F", [ev("BIRT", "Birth", "abt 1861", [1861, 0, 0], "Thomastown, Kilfinane, Limerick, Ireland", "40 in 1901, 50 in 1911 and 66 in 1926. Her gravestone says 1866. Birthplace from the 1901 census"), r01("40, merchant"), r11("50, widow, shopkeeper"), r26(C26 + ": 66, widow, in her son Daniel's house"), ev("DEAT", "Death", "1947", [1947, 0, 0], K, G76)], [], [A], ["Marianne McCarthy"])
+    F["F10"]["chil"] += ["IMCCPATRICKHENRY1849", "IMCCTHOMASH1855"]
+    KIDS = ["IMCCHENRY1885", "IMCCTHOMASE1890", "IMCCJUSTIN1893", "IMCCDANIELP1897", "IMCCPATRICK1901"]
+    F[A] = {"id": A, "husb": "IMCCPATRICKHENRY1849", "wife": "IPOWERMARYANN1861", "chil": KIDS, "events": []}
+    person(KIDS[0], "Henry", "McCarthy", "M", [ev("BIRT", "Birth", "1885", [1885, 0, 0], K, G76), r01("15, scholar"), r11("28, shopkeeper, single"), r26("Census 1926 (index), Ballyroe Upper: Henry P., 41, single, boarder. Probably him", "Ballyroe Upper, Kilfinane, Limerick, Ireland"), ev("DEAT", "Death", "1926", [1926, 0, 0], K, G76)], [A])
+    person(KIDS[1], "Thomas E", "McCarthy", "M", [ev("BIRT", "Birth", "abt 1891", [1891, 0, 0], K, "10 in 1901, 19 in 1911, 36 in 1926"), r01("10, scholar"), r11("19, shopkeeper, single"), r26("Census 1926 (index): 36, farmer, single", B), ev("DEAT", "Death", "23 Mar 1966", [1966, 3, 23], B, "Of Castle Farm; named on the stone put up for Henry McCarthy (" + G77 + ")")], [A])
+    person(KIDS[2], "Justin", "McCarthy", "M", [ev("BIRT", "Birth", "abt 1894", [1894, 0, 0], K, "From his age in 1901"), r01("7, scholar"), ev("MILI", "Volunteer officer", "1915 to 1921", [1915, 0, 0], K, "First lieutenant of the Kilfinane company from 1915; commanded the 5th (Galtee) Battalion after his cousin Jack went on the run in August 1920 (Bureau of Military History, WS 883)")], [A], aka=["Justin MacCarthy"])
+    person(KIDS[3], "Daniel Patrick", "McCarthy", "M", [ev("BIRT", "Birth", "4 Feb 1897", [1897, 2, 4], K, "Date from a public tree on Ancestry; the censuses agree with the year"), r01("4"), r11("14, scholar"), ev("MILI", "Battalion intelligence officer", "1920", [1920, 0, 0], K, "'My cousin, Mr. D.P. MacCarthy' in Jack MacCarthy's statement (Bureau of Military History, WS 883)"), r26(C26 + ": 29, with his wife Helena, his mother, his brother Patrick and two small daughters"), ev("DEAT", "Death", "Aug 1986", [1986, 8, 0], K, "From a public tree on Ancestry")], [A], [D], ["Dan MacCarthy"])
+    person(KIDS[4], "Patrick", "McCarthy", "M", [ev("BIRT", "Birth", "abt 1901", [1901, 0, 0], K, "10 in 1911, 24 in 1926"), r11("10, scholar"), r26(C26 + ": 24, single, in his brother Daniel's house")], [A])
+    person("IOROURKEHELENA1897", "Helena", "O'Rourke", "F", [ev("BIRT", "Birth", "abt 1897", [1897, 0, 0], "Limerick, Ireland", "28 in 1926"), r26(C26 + ": 28, married two years"), ev("DEAT", "Death", "1971", [1971, 0, 0], K, "From a public tree on Ancestry")], [], [D], ["Lena O'Rourke"])
+    F[D] = {"id": D, "husb": KIDS[3], "wife": "IOROURKEHELENA1897", "chil": [], "events": []}
+    note(KIDS[3], "Nine children are named in the death notice of his son Monsignor Justin MacCarthy, who died in California on 2 January 2025: Sister Frances Colombiere, Breeda, Helen, Tom, Pat, Father Donal, Father Liam, Father John and Justin. Four of the six sons were priests (rip.ie). The two daughters of 1926 were Mary, 1, and Bridget, a baby.")
+    note(KIDS[2], "A 'Justin A. McCarthy, Commandant IRA, Limerick, 1921' gave a statement to the Bureau of Military History (WS 659). Probably him; it has not been read yet.")
+    note(KIDS[2], "Not the Justin of Ballyeagogue, a farmer's son of 11 in 1911. That boy's father, Justin H., aged 65 in 1926, may be another son of Henry (died 1871): Patrick H. and Thomas H. have the same initial. No record says so.")
+    note("I262552668185", "His son Patrick Henry's family are confirmed as kin by Jack MacCarthy, grandson of Henry's brother John. In his statement of 1953 Jack calls both Justin and D. P. MacCarthy of Kilfinane 'my cousin'. If Henry and John were brothers, they were second cousins.")
+    note("I262552336254", "The sign 'John McCarthy and Sons' in Kilfinane is probably his name. A customer wrote to 'Messrs John McCarthy and Son, Kilfinane' on 1 June 1904, seventeen years after he died, when his son Thomas had the shop (Nationalist and Leinster Times, 25 June 1904). The firm still had the name in 2025.")
+    note("I262552326992", "Justin and D. P. MacCarthy, the cousins he names, are now on the tree: sons of Patrick Henry McCarthy of Main Street. The arms dump that the police found at Thomastown in May 1921 was in the farmyard of 'relatives of mine' (WS 883). Mary Ann Power, Justin's mother, was born at Thomastown, so they may have been her people.")
+
 def pub_24dec2026(d):
     """The McCarthy shop in Kilfinane, and Henry McCarthy's descendants (24 Dec 2026). Notes only."""
-    note("I262552668185", "Probably the father of Patrick Henry McCarthy (1849 to 1904), merchant, who had his mother Ellen living with him in 1901 and married Mary Ann Power (Historic Graves LI-KLFN-0076). In 1911 Mary Anne, a widow and shopkeeper, was at 84 Main Street with her sons Henry, 28, Thomas, 19, Daniel, 14, and Patrick, 10. Thomas E. McCarthy of Castle Farm, who died on 23 March 1966, is named on the stone that Ellen put up for Henry (LI-KLFN-0077), which supports the link. The present owners of the McCarthy pub are probably from this line, but that step is not proved.")
+    note("I262552668185", "Father of Patrick Henry McCarthy (1849 to 1904), merchant, who had his mother Ellen living with him in 1901 and married Mary Ann Power (Historic Graves LI-KLFN-0076). In 1911 Mary Anne, a widow and shopkeeper, was at 84 Main Street with her sons Henry, 28, Thomas, 19, Daniel, 14, and Patrick, 10. Thomas E. McCarthy of Castle Farm, who died on 23 March 1966, is named on the stone that Ellen put up for Henry (LI-KLFN-0077), which supports the link. The present owners of the McCarthy pub are probably from this line, but that step is not proved.")
     note("I262552510714", "On 7 July 1819 Patrick McCarthy, shopkeeper, agreed to buy a house and yard on the south side of the street in Kilfinane from Timothy Horgan, victualler, for 46 pounds (deed memorial registered 7 July 1824, quoted by the Kilfinane Coshlea Historical Society, 'John McCarthy and Sons, Funeral Directors'). The society says that six generations of McCarthys followed him there. Almost certainly this Patrick.")
     note("I262552053966", "He began the firm's funeral ledgers in 1907. They run to 1981 and record 3,274 funerals (Kilfinane Coshlea Historical Society, 'John McCarthy and Sons, Funeral Directors').")
     note("I262552337659", "A plaque on the family's old premises in Kilfinane calls him proprietor in the 1920s and 30s (Kilfinane Coshlea Historical Society).")
@@ -3738,7 +3777,7 @@ def nationalists_23dec2026(d):
     """Jack MacCarthy's own account and the aeroplane, and the Kilclooney claim (23 Dec 2026). Runs once."""
     note("I262552326992", "In his witness statement of 1953 (Bureau of Military History, WS 883) he says he was born at Sycamore Lodge, Kilfinane, on 8 November 1896, went to Clongowes in 1909 and to St Colman's, Fermoy, in 1911, was elected captain of the Kilfinane company about 1915, and joined the I.R.B. in 1918. In August 1920 he walked out of his shop past a sentry while soldiers were searching it. He was then on the run with cousins, the Barrys of Ballylegan, Glanworth. Text read by machine from the PDF, 23 Dec 2026.")
     note("I262552326992", "He was in charge of the men who fired on an RAF Bristol Fighter that came down at Bosnetstown, Kilfinane, on 8 or 9 February 1921 (University of Limerick P46; Irish Press, 14 November 1950; Landscapes of Revolution). The account he quotes in WS 883 calls him Sean McCarthy. Sources disagree on whether the shots brought it down. Its propeller is in the National Museum, HE:EW.1557.")
-    note("I262552326992", "Cousins he names, not on the tree: Justin MacCarthy, who took over his battalion in August 1920; D. P. MacCarthy, battalion intelligence officer; Dr David Barry and Thomas Barry of Ballylegan. His sister Kathleen married a David Barry, who may be of the same family. The Barrys are now explained: see the note of 24 Dec 2026.")
+    note("I262552326992", "Cousins he names: Justin MacCarthy, who took over his battalion in August 1920; D. P. MacCarthy, battalion intelligence officer; Dr David Barry and Thomas Barry of Ballylegan. His sister Kathleen married a David Barry, who may be of the same family. The Barrys are now explained: see the note of 24 Dec 2026.")
     note("IONEILLPHILIP", "Reported in 1867, which bears out the Southern Star's story of 1911: arrested at Killeagh on Friday 29 March (Cork Examiner, 1 April 1867, page 2) and brought before Mr Ryan, R.M., at Midleton on 10 April, where the informer Daniel Doyle, a blacksmith, twice failed to pick him out and he was discharged (Cork Constitution, 11 April 1867, page 3). Philip O'Neill of Ballydaniel, a Crown witness at the trials that May, was a different man.")
     note("IONEILLJOHN_BOSTON", "Only Crowley, McClure and Edward Kelly were at Kilclooney Wood on 31 March 1867 (Cork Examiner, 1 April 1867, and later histories). The claim that John and a brother were 'survivors' of it rests on their nephew's letter of 1933. The brother cannot have been Philip, who had been arrested on 29 March and was in Midleton bridewell. Thomas, who also went to Boston, is possible, but nothing says so.")
 

@@ -26548,6 +26548,581 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "IMCCPATRICKHENRY1849": {
+   "id": "IMCCPATRICKHENRY1849",
+   "given": "Patrick Henry",
+   "surname": "McCarthy",
+   "sex": "M",
+   "famc": [
+    "F10"
+   ],
+   "fams": [
+    "FMCCPOWER"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "1849",
+     "sort": [
+      1849,
+      0,
+      0
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Historic Graves LI-KLFN-0076, Kilfinane Old"
+    },
+    {
+     "type": "OCCU",
+     "label": "Merchant",
+     "date": "",
+     "sort": null,
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1901 (index), Kilfinnane town, house 186"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1901 (index), Kilfinnane town, house 186: 51, with his mother Ellen, 70, a widow, his wife, his brother Thomas H. and four sons"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1904",
+     "sort": [
+      1904,
+      0,
+      0
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Historic Graves LI-KLFN-0076, Kilfinane Old"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IMCCTHOMASH1855": {
+   "id": "IMCCTHOMASH1855",
+   "given": "Thomas H",
+   "surname": "McCarthy",
+   "sex": "M",
+   "famc": [
+    "F10"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1855",
+     "sort": [
+      1855,
+      0,
+      0
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "From his age in 1901"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1901 (index), Kilfinnane town, house 186: 46, merchant, single, brother of Patrick H."
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IPOWERMARYANN1861": {
+   "id": "IPOWERMARYANN1861",
+   "given": "Mary Ann",
+   "surname": "Power",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FMCCPOWER"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1861",
+     "sort": [
+      1861,
+      0,
+      0
+     ],
+     "place": "Thomastown, Kilfinane, Limerick, Ireland",
+     "note": "40 in 1901, 50 in 1911 and 66 in 1926. Her gravestone says 1866. Birthplace from the 1901 census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1901 (index), Kilfinnane town, house 186: 40, merchant"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1911 (index), Main Street, house 84: 50, widow, shopkeeper"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1926 (index), Main Street, Kilfinane: 66, widow, in her son Daniel's house"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1947",
+     "sort": [
+      1947,
+      0,
+      0
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Historic Graves LI-KLFN-0076, Kilfinane Old"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Marianne McCarthy"
+   ],
+   "cites": []
+  },
+  "IMCCHENRY1885": {
+   "id": "IMCCHENRY1885",
+   "given": "Henry",
+   "surname": "McCarthy",
+   "sex": "M",
+   "famc": [
+    "FMCCPOWER"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "1885",
+     "sort": [
+      1885,
+      0,
+      0
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Historic Graves LI-KLFN-0076, Kilfinane Old"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1901 (index), Kilfinnane town, house 186: 15, scholar"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1911 (index), Main Street, house 84: 28, shopkeeper, single"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Ballyroe Upper, Kilfinane, Limerick, Ireland",
+     "note": "Census 1926 (index), Ballyroe Upper: Henry P., 41, single, boarder. Probably him"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1926",
+     "sort": [
+      1926,
+      0,
+      0
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Historic Graves LI-KLFN-0076, Kilfinane Old"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IMCCTHOMASE1890": {
+   "id": "IMCCTHOMASE1890",
+   "given": "Thomas E",
+   "surname": "McCarthy",
+   "sex": "M",
+   "famc": [
+    "FMCCPOWER"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1891",
+     "sort": [
+      1891,
+      0,
+      0
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "10 in 1901, 19 in 1911, 36 in 1926"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1901 (index), Kilfinnane town, house 186: 10, scholar"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1911 (index), Main Street, house 84: 19, shopkeeper, single"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Bosnetstown, Kilfinane, Limerick, Ireland",
+     "note": "Census 1926 (index): 36, farmer, single"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "23 Mar 1966",
+     "sort": [
+      1966,
+      3,
+      23
+     ],
+     "place": "Bosnetstown, Kilfinane, Limerick, Ireland",
+     "note": "Of Castle Farm; named on the stone put up for Henry McCarthy (Historic Graves LI-KLFN-0077, Kilfinane Old)"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IMCCJUSTIN1893": {
+   "id": "IMCCJUSTIN1893",
+   "given": "Justin",
+   "surname": "McCarthy",
+   "sex": "M",
+   "famc": [
+    "FMCCPOWER"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1894",
+     "sort": [
+      1894,
+      0,
+      0
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "From his age in 1901"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1901 (index), Kilfinnane town, house 186: 7, scholar"
+    },
+    {
+     "type": "MILI",
+     "label": "Volunteer officer",
+     "date": "1915 to 1921",
+     "sort": [
+      1915,
+      0,
+      0
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "First lieutenant of the Kilfinane company from 1915; commanded the 5th (Galtee) Battalion after his cousin Jack went on the run in August 1920 (Bureau of Military History, WS 883)"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Justin MacCarthy"
+   ],
+   "cites": []
+  },
+  "IMCCDANIELP1897": {
+   "id": "IMCCDANIELP1897",
+   "given": "Daniel Patrick",
+   "surname": "McCarthy",
+   "sex": "M",
+   "famc": [
+    "FMCCPOWER"
+   ],
+   "fams": [
+    "FMCCOROURKE"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "4 Feb 1897",
+     "sort": [
+      1897,
+      2,
+      4
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Date from a public tree on Ancestry; the censuses agree with the year"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1901 (index), Kilfinnane town, house 186: 4"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1911 (index), Main Street, house 84: 14, scholar"
+    },
+    {
+     "type": "MILI",
+     "label": "Battalion intelligence officer",
+     "date": "1920",
+     "sort": [
+      1920,
+      0,
+      0
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "'My cousin, Mr. D.P. MacCarthy' in Jack MacCarthy's statement (Bureau of Military History, WS 883)"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1926 (index), Main Street, Kilfinane: 29, with his wife Helena, his mother, his brother Patrick and two small daughters"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "Aug 1986",
+     "sort": [
+      1986,
+      8,
+      0
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "From a public tree on Ancestry"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Dan MacCarthy"
+   ],
+   "cites": []
+  },
+  "IMCCPATRICK1901": {
+   "id": "IMCCPATRICK1901",
+   "given": "Patrick",
+   "surname": "McCarthy",
+   "sex": "M",
+   "famc": [
+    "FMCCPOWER"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1901",
+     "sort": [
+      1901,
+      0,
+      0
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "10 in 1911, 24 in 1926"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1911 (index), Main Street, house 84: 10, scholar"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1926 (index), Main Street, Kilfinane: 24, single, in his brother Daniel's house"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IOROURKEHELENA1897": {
+   "id": "IOROURKEHELENA1897",
+   "given": "Helena",
+   "surname": "O'Rourke",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FMCCOROURKE"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1897",
+     "sort": [
+      1897,
+      0,
+      0
+     ],
+     "place": "Limerick, Ireland",
+     "note": "28 in 1926"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "Census 1926 (index), Main Street, Kilfinane: 28, married two years"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1971",
+     "sort": [
+      1971,
+      0,
+      0
+     ],
+     "place": "Kilfinane, Limerick, Ireland",
+     "note": "From a public tree on Ancestry"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Lena O'Rourke"
+   ],
+   "cites": []
   }
  },
  "families": {
@@ -26729,7 +27304,10 @@
    "id": "F10",
    "husb": "I262552668185",
    "wife": "I262553184122",
-   "chil": [],
+   "chil": [
+    "IMCCPATRICKHENRY1849",
+    "IMCCTHOMASH1855"
+   ],
    "events": [
     {
      "type": "MARR",
@@ -29486,6 +30064,26 @@
     "IBARRYDAVID"
    ],
    "events": []
+  },
+  "FMCCPOWER": {
+   "id": "FMCCPOWER",
+   "husb": "IMCCPATRICKHENRY1849",
+   "wife": "IPOWERMARYANN1861",
+   "chil": [
+    "IMCCHENRY1885",
+    "IMCCTHOMASE1890",
+    "IMCCJUSTIN1893",
+    "IMCCDANIELP1897",
+    "IMCCPATRICK1901"
+   ],
+   "events": []
+  },
+  "FMCCOROURKE": {
+   "id": "FMCCOROURKE",
+   "husb": "IMCCDANIELP1897",
+   "wife": "IOROURKEHELENA1897",
+   "chil": [],
+   "events": []
   }
  },
  "sources": {
@@ -30170,7 +30768,8 @@
    "He farmed at Clareen, Ardmayle, Co. Tipperary. In 1901 he was 40 and unmarried in his widowed father Daniel's house. By 1911 he was head of it, married about 1905 to Johanna, with three young children. That matters for the tree: he had married Mary Teresa McCarthy in 1887, and she died in 1892, so Johanna is a second wife and the 1911 children are not Mary Teresa's."
   ],
   "I262552336254": [
-   "Commemorated on the family headstone in Kilfinane Old graveyard, put up by his widow Kate: 'John McCarthy who departed this life on the 4th Sept 1887 aged 61 years' (Historic Graves LI-KLFN-0078). The same stone names their daughter Mary Teresa Coman, their son Thomas P. and his wife Nora."
+   "Commemorated on the family headstone in Kilfinane Old graveyard, put up by his widow Kate: 'John McCarthy who departed this life on the 4th Sept 1887 aged 61 years' (Historic Graves LI-KLFN-0078). The same stone names their daughter Mary Teresa Coman, their son Thomas P. and his wife Nora.",
+   "The sign 'John McCarthy and Sons' in Kilfinane is probably his name. A customer wrote to 'Messrs John McCarthy and Son, Kilfinane' on 1 June 1904, seventeen years after he died, when his son Thomas had the shop (Nationalist and Leinster Times, 25 June 1904). The firm still had the name in 2025."
   ],
   "I262552053966": [
    "Commemorated on his parents' headstone in Kilfinane Old graveyard: 'Thomas P. McCarthy who died on the 9th Oct 1913 ... his beloved wife Nora (nee Fitzgerald) died March 29 1945' (Historic Graves LI-KLFN-0078).",
@@ -30714,9 +31313,10 @@
   "I262552326992": [
    "In his witness statement of 1953 (Bureau of Military History, WS 883) he says he was born at Sycamore Lodge, Kilfinane, on 8 November 1896, went to Clongowes in 1909 and to St Colman's, Fermoy, in 1911, was elected captain of the Kilfinane company about 1915, and joined the I.R.B. in 1918. In August 1920 he walked out of his shop past a sentry while soldiers were searching it. He was then on the run with cousins, the Barrys of Ballylegan, Glanworth. Text read by machine from the PDF, 23 Dec 2026.",
    "He was in charge of the men who fired on an RAF Bristol Fighter that came down at Bosnetstown, Kilfinane, on 8 or 9 February 1921 (University of Limerick P46; Irish Press, 14 November 1950; Landscapes of Revolution). The account he quotes in WS 883 calls him Sean McCarthy. Sources disagree on whether the shots brought it down. Its propeller is in the National Museum, HE:EW.1557.",
-   "Cousins he names, not on the tree: Justin MacCarthy, who took over his battalion in August 1920; D. P. MacCarthy, battalion intelligence officer; Dr David Barry and Thomas Barry of Ballylegan. His sister Kathleen married a David Barry, who may be of the same family. The Barrys are now explained: see the note of 24 Dec 2026.",
+   "Cousins he names: Justin MacCarthy, who took over his battalion in August 1920; D. P. MacCarthy, battalion intelligence officer; Dr David Barry and Thomas Barry of Ballylegan. His sister Kathleen married a David Barry, who may be of the same family. The Barrys are now explained: see the note of 24 Dec 2026.",
    "How the Barrys were his cousins: Hannah Barry of Ballylegan was born Byrne, sister of his mother's mother, Kate Byrne. Her children, among them Dr David and William, were his mother's first cousins.",
-   "Thomas Barry, who commanded the Castletownroche battalion, says that Jack led the section at the Mitchelstown end in the ambush at Glenacurrane in December 1920. Afterwards he told Barry that the fire in one lorry had gone out, and the party that went back found two dozen bombs in it (Thomas Barry's statement, 29 September 1950 (National Library of Ireland, MS 31,321), pages 7 and 8). The two columns then sheltered for a day or two at Kilclooney."
+   "Thomas Barry, who commanded the Castletownroche battalion, says that Jack led the section at the Mitchelstown end in the ambush at Glenacurrane in December 1920. Afterwards he told Barry that the fire in one lorry had gone out, and the party that went back found two dozen bombs in it (Thomas Barry's statement, 29 September 1950 (National Library of Ireland, MS 31,321), pages 7 and 8). The two columns then sheltered for a day or two at Kilclooney.",
+   "Justin and D. P. MacCarthy, the cousins he names, are now on the tree: sons of Patrick Henry McCarthy of Main Street. The arms dump that the police found at Thomastown in May 1921 was in the farmyard of 'relatives of mine' (WS 883). Mary Ann Power, Justin's mother, was born at Thomastown, so they may have been her people."
   ],
   "IBARRYHANNAH1893": [
    "Taken to be the 'Annie', 7, of 1901 and the 'Hannah', 18, of 1911.",
@@ -30744,10 +31344,18 @@
    "A James Barry of Ballylegan won the men's hornpipe at a feis in 1902 (Freeman's Journal, 2 July 1902, page 6). Probably him."
   ],
   "I262552668185": [
-   "Probably the father of Patrick Henry McCarthy (1849 to 1904), merchant, who had his mother Ellen living with him in 1901 and married Mary Ann Power (Historic Graves LI-KLFN-0076). In 1911 Mary Anne, a widow and shopkeeper, was at 84 Main Street with her sons Henry, 28, Thomas, 19, Daniel, 14, and Patrick, 10. Thomas E. McCarthy of Castle Farm, who died on 23 March 1966, is named on the stone that Ellen put up for Henry (LI-KLFN-0077), which supports the link. The present owners of the McCarthy pub are probably from this line, but that step is not proved."
+   "Father of Patrick Henry McCarthy (1849 to 1904), merchant, who had his mother Ellen living with him in 1901 and married Mary Ann Power (Historic Graves LI-KLFN-0076). In 1911 Mary Anne, a widow and shopkeeper, was at 84 Main Street with her sons Henry, 28, Thomas, 19, Daniel, 14, and Patrick, 10. Thomas E. McCarthy of Castle Farm, who died on 23 March 1966, is named on the stone that Ellen put up for Henry (LI-KLFN-0077), which supports the link. The present owners of the McCarthy pub are probably from this line, but that step is not proved.",
+   "His son Patrick Henry's family are confirmed as kin by Jack MacCarthy, grandson of Henry's brother John. In his statement of 1953 Jack calls both Justin and D. P. MacCarthy of Kilfinane 'my cousin'. If Henry and John were brothers, they were second cousins."
   ],
   "I262552510714": [
    "On 7 July 1819 Patrick McCarthy, shopkeeper, agreed to buy a house and yard on the south side of the street in Kilfinane from Timothy Horgan, victualler, for 46 pounds (deed memorial registered 7 July 1824, quoted by the Kilfinane Coshlea Historical Society, 'John McCarthy and Sons, Funeral Directors'). The society says that six generations of McCarthys followed him there. Almost certainly this Patrick."
+  ],
+  "IMCCDANIELP1897": [
+   "Nine children are named in the death notice of his son Monsignor Justin MacCarthy, who died in California on 2 January 2025: Sister Frances Colombiere, Breeda, Helen, Tom, Pat, Father Donal, Father Liam, Father John and Justin. Four of the six sons were priests (rip.ie). The two daughters of 1926 were Mary, 1, and Bridget, a baby."
+  ],
+  "IMCCJUSTIN1893": [
+   "A 'Justin A. McCarthy, Commandant IRA, Limerick, 1921' gave a statement to the Bureau of Military History (WS 659). Probably him; it has not been read yet.",
+   "Not the Justin of Ballyeagogue, a farmer's son of 11 in 1911. That boy's father, Justin H., aged 65 in 1926, may be another son of Henry (died 1871): Patrick H. and Thomas H. have the same initial. No record says so."
   ]
  },
  "corrections": [
