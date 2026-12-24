@@ -31,7 +31,7 @@ for n, d, la, lo, c, dx, dy, ha in P:
     ax.annotate(n, (lo, la), (dx, dy), textcoords="offset points", ha=ha, va="bottom", fontsize=13, color="#26302a", zorder=5, path_effects=halo)
     ax.annotate(d, (lo, la), (dx, dy), textcoords="offset points", ha=ha, va="top", fontsize=10, color="#5d5a4a", zorder=4, path_effects=halo, linespacing=1.05)
 for c, l in [(R, "Taken by Cromwell's army"), (B, "Taken, then named for planters in 1651"), (G, "Later places in this essay")]: ax.plot([], [], "o", ms=9, mfc=c, mec="white", label=l)
-ax.legend(loc="upper right", fontsize=11.5, frameon=True, facecolor="white", edgecolor="none", framealpha=.9)
+ax.legend(loc="upper left", fontsize=11.5, frameon=True, facecolor="white", edgecolor="none", framealpha=.9)
 k = 1/(111.32*cos(radians(52.4))); x0 = -6.72; ax.plot([x0, x0+20*k], [52.10, 52.10], color="#26302a", lw=2); ax.text(x0+10*k, 52.107, "20 km", ha="center", fontsize=11)
 ax.set_xlim(-8.02, -6.28); ax.set_ylim(52.03, 52.83); ax.set_aspect("auto"); ax.axis("off"); fig.subplots_adjust(0, 0, 1, 1)
 W = (8.02-6.28)*cos(radians(52.4)); fig.set_size_inches(9.6*W/W, 9.6*(52.83-52.03)/W)
