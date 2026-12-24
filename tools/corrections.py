@@ -1104,6 +1104,7 @@ def apply(d):
     barrys_24dec2026(d)
     barrys_athletes_24dec2026(d)
     sport_24dec2026(d)
+    tour_24dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -3633,6 +3634,13 @@ def lights_23dec2026(d):
     note("IKENRICHARD1908", "Fined two shillings for no light, November 1941 (Munster Express, 21 November 1941, page 4).")
     note("I262552053461", "In Dundalk he very probably played hurling for Naomh Moninne, who lost the Louth junior final of October 1966 (Dundalk Democrat, 29 October 1966, page 4). For the Ulster Bank he presented the under-10 schools' soccer cup in 1982, the ladies' squash prize in 1986, as assistant manager, and the under-12 hurling cup in 1987 (Dundalk Democrat, 12 June 1982, page 20; 26 April 1986, page 17; 10 October 1987, page 25).")
 
+
+def tour_24dec2026(d):
+    """Tom McCarthy on Limerick's American tour of May and June 1936 (24 Dec 2026). Runs once."""
+    p = d["people"]["I262552337659"]
+    if any(e["label"] == "American tour" for e in p["events"]): return
+    p["events"].append({"type": "EVEN", "label": "American tour", "date": "May 1936", "sort": [1936, 5, 9], "place": "Yankee Stadium, New York, USA", "note": "With the Limerick hurlers. Sailed from Cobh on the Manhattan on 9 May; beat New York at Yankee Stadium on 17 and 24 May for the Reeves Cup, then a Boston team; back in Limerick on 9 June (Cork Examiner, 9 May 1936, page 10; Kerryman, 30 May 1936; Limerick Leader, 10 June 1936, page 3)"})
+    note("I262552337659", "New York also had a McCarthy in the matches of May 1936, Teddy. The Kerryman's line-ups of 30 May list one McCarthy on each side.")
 
 def sport_24dec2026(d):
     """Tom McCarthy the hurler: birth date, sailing, medals checked against the GAA's record book (24 Dec 2026). Runs once."""

@@ -6624,5 +6624,43 @@
   ],
   "url": "",
   "via": "Family album on Ancestry; the newspaper is not named"
+ },
+ {
+  "id": "ev-news-mccarthy-tom-1936-portrait",
+  "file": "media/evidence/news-mccarthy-tom-1936-portrait.jpg",
+  "thumb": "media/evidence/thumb/news-mccarthy-tom-1936-portrait.jpg",
+  "cat": "record",
+  "prim": [],
+  "w": 460,
+  "h": 694,
+  "title": "Tom McCarthy, Evening Echo, 9 May 1936",
+  "date": "9 May 1936",
+  "place": "Cobh, Cork, Ireland",
+  "desc": "One of a row of portraits of the Limerick hurlers, printed on the day they sailed for New York on the Manhattan.",
+  "year": 1936,
+  "people": [
+   "I262552337659"
+  ],
+  "url": "https://irishnewsarchive.com/?a=d&d=EEC19360509.1.8",
+  "via": "Evening Echo, 9 May 1936, page 8 (Irish Newspaper Archives, read 24 Dec 2026)"
+ },
+ {
+  "id": "ev-news-limerick-1936-american-tour",
+  "file": "media/evidence/news-limerick-1936-american-tour.jpg",
+  "thumb": "media/evidence/thumb/news-limerick-1936-american-tour.jpg",
+  "cat": "record",
+  "prim": [],
+  "w": 1120,
+  "h": 833,
+  "title": "The Limerick hurlers on their American tour, Kerryman, 30 May 1936",
+  "date": "May 1936",
+  "place": "New York, New York, USA",
+  "desc": "The team that beat New York twice and won the Reeves Cup. The paper does not name the men in the picture or say where it was taken. Tom McCarthy was in the team; the report beside it describes his play in the first match.",
+  "year": 1936,
+  "people": [
+   "I262552337659"
+  ],
+  "url": "https://irishnewsarchive.com/?a=d&d=KER19360530.1.23",
+  "via": "Kerryman, 30 May 1936, page 23 of the scan (Irish Newspaper Archives, read 24 Dec 2026)"
  }
 ]

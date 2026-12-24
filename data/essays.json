@@ -2190,12 +2190,45 @@
    },
    {
     "t": "h",
+    "x": "Yankee Stadium",
+    "id": "yankee-stadium"
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-mccarthy-tom-1936-portrait",
+    "cap": "Tom in the Evening Echo on the day the team sailed, 9 May 1936.",
+    "small": true
+   },
+   {
+    "t": "p",
+    "x": "In May 1936 the Limerick team went to America. They drove into Cork in a bus done up in green and white, with the Irish and American flags, and sailed from Cobh the next morning on a liner called the Manhattan.{13} About five thousand people met the ship in New York, and some of them had last seen the hurlers when they were boys together at home.{14}"
+   },
+   {
+    "t": "p",
+    "x": "They played New York twice, at Yankee Stadium. In the first match, on 17 May, Limerick were ahead at half-time, and then New York came at them. The Kerryman's man in New York wrote that for ten minutes they could not break down 'this desperate defense by Cross, McCarthy, etc.' At one point a ball ran past Tom while he was diving at the New York forwards to keep them off his goalkeeper. Limerick won by 16 points to 9.{14}"
+   },
+   {
+    "t": "p",
+    "x": "A week later fifteen thousand people sat in blazing sun and saw them win again, by 6-3 to 0-8. That gave them the Reeves Cup.{15} They went on to Boston and won there more easily. British Pathé filmed a match at Yankee Stadium on that tour, and the film can be seen online.{16} We have not yet gone through it to look for Tom."
+   },
+   {
+    "t": "ev",
+    "ev": "ev-news-limerick-1936-american-tour",
+    "cap": "The Limerick team on the tour, Kerryman, 30 May 1936. The paper does not name the men.",
+    "small": false
+   },
+   {
+    "t": "p",
+    "x": "Bonfires were lit when they got back to Limerick on 9 June. The Mayor met the bus in his robes. He told the crowd that the county had had great teams before, 'such as that of Kilfinane, away back in 1897', and that this was the greatest of them all.{17} Kilfinane's treasurer in 1897 was the father of the full-back he was welcoming home."
+   },
+   {
+    "t": "h",
     "x": "The Manhattan",
     "id": "manhattan"
    },
    {
     "t": "p",
-    "x": "In the summer of 1938 Tom gave it up and went to America. The town made him a presentation, and so did the County Board. On Saturday 30 July he sailed from Cobh on the Manhattan. He was a few days short of thirty-three."
+    "x": "In the summer of 1938 Tom gave it up and went to America. The town made him a presentation, and so did the County Board. On Saturday 30 July he sailed from Cobh, on the same ship as before. He was a few days short of thirty-three."
    },
    {
     "t": "ev",
@@ -2286,6 +2319,26 @@
    [
     "'Bank Manager's Fatal Collapse', 3 May 1967, copied by the Kilfinane Coshlea Historical Society",
     "https://www.ouririshheritage.org/content/archive/place/kilfinane-coshlea-historical-society/1911-census-project/mortlestown/mccarthy-occupants-house-no-2"
+   ],
+   [
+    "Cork Examiner, 9 May 1936, page 10; Evening Echo, 9 May 1936, page 8",
+    "https://irishnewsarchive.com/?a=d&d=IEX19360509.1.10"
+   ],
+   [
+    "Tomás Bairéad, 'Came to Conquer', Kerryman, 30 May 1936. New York had a McCarthy of their own, Teddy, but this report marks him 'N.Y.'",
+    "https://irishnewsarchive.com/?a=d&d=KER19360530.1.23"
+   ],
+   [
+    "Irish Independent, 25 May 1936, page 16; Evening Echo, 25 May 1936, page 8",
+    "https://irishnewsarchive.com/?a=d&d=IND19360525.1.16"
+   ],
+   [
+    "British Pathé film of 1936, shown by IrishCentral",
+    "https://www.irishcentral.com/roots/history/hurling-yankee-stadium.amp"
+   ],
+   [
+    "Limerick Leader, 10 June 1936, page 3, which also has the Boston match",
+    "https://irishnewsarchive.com/?a=d&d=LML19360610.1.3"
    ]
   ]
  }

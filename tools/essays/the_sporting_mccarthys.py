@@ -47,8 +47,16 @@ p("By 1933 he was the full-back on one of the great teams. Limerick, with Mick M
 p("**The medals.** He had two All-Irelands, and four Munster championships from 1933 to 1936. He also won the Railway Cup with Munster four times, on St Patrick's Day at Croke Park, in 1934, 1935, 1937 and 1938. His obituary adds five National Leagues in a row. The GAA's record book puts him in the winning teams of 1935 to 1938 but not in the one for 1934, so it may have been four.{6}")
 fig(M+"tom-maurice-mccarthy.jpg", "Tom, on the left, with his brother Maurice, who became a colonel in the army.", "From the family's album; the book it was copied from is not named", "", small=True)
 
+h("Yankee Stadium", "yankee-stadium")
+ev("ev-news-mccarthy-tom-1936-portrait", "Tom in the Evening Echo on the day the team sailed, 9 May 1936.", True)
+p("In May 1936 the Limerick team went to America. They drove into Cork in a bus done up in green and white, with the Irish and American flags, and sailed from Cobh the next morning on a liner called the Manhattan.{13} About five thousand people met the ship in New York, and some of them had last seen the hurlers when they were boys together at home.{14}",
+  "They played New York twice, at Yankee Stadium. In the first match, on 17 May, Limerick were ahead at half-time, and then New York came at them. The Kerryman's man in New York wrote that for ten minutes they could not break down 'this desperate defense by Cross, McCarthy, etc.' At one point a ball ran past Tom while he was diving at the New York forwards to keep them off his goalkeeper. Limerick won by 16 points to 9.{14}",
+  "A week later fifteen thousand people sat in blazing sun and saw them win again, by 6-3 to 0-8. That gave them the Reeves Cup.{15} They went on to Boston and won there more easily. British Pathé filmed a match at Yankee Stadium on that tour, and the film can be seen online.{16} We have not yet gone through it to look for Tom.")
+ev("ev-news-limerick-1936-american-tour", "The Limerick team on the tour, Kerryman, 30 May 1936. The paper does not name the men.")
+p("Bonfires were lit when they got back to Limerick on 9 June. The Mayor met the bus in his robes. He told the crowd that the county had had great teams before, 'such as that of Kilfinane, away back in 1897', and that this was the greatest of them all.{17} Kilfinane's treasurer in 1897 was the father of the full-back he was welcoming home.")
+
 h("The Manhattan", "manhattan")
-p("In the summer of 1938 Tom gave it up and went to America. The town made him a presentation, and so did the County Board. On Saturday 30 July he sailed from Cobh on the Manhattan. He was a few days short of thirty-three.")
+p("In the summer of 1938 Tom gave it up and went to America. The town made him a presentation, and so did the County Board. On Saturday 30 July he sailed from Cobh, on the same ship as before. He was a few days short of thirty-three.")
 ev("ev-news-mccarthy-tom-1938-sailed", "A cutting from the family's album, August 1938.", True)
 p("In America he married, and he stayed with the game. In 1951 he led the men who put the Limerick team there back together. He managed it for years, and in 1962 it won the New York championship.{8}",
   "He kept greyhounds all his life. In September 1964 he wrote from Long Island to a friend in Kilfinane, offering to sell the man's dogs for him. An American buyer, he explained, would want them timed over 550 yards, not the Irish 525.{9}",
@@ -73,6 +81,11 @@ SOURCES = [
  ["Evening Echo, 21 August 1968, page 8; Tipperary Star, 14 September 1968, page 3", "https://irishnewsarchive.com/?a=d&d=EEC19680821.1.8"],
  ["Limerick Leader, 24 August 2011, as cited by Wikipedia", "https://en.wikipedia.org/wiki/Tommy_McCarthy_(hurler)"],
  ["'Bank Manager's Fatal Collapse', 3 May 1967, copied by the Kilfinane Coshlea Historical Society", "https://www.ouririshheritage.org/content/archive/place/kilfinane-coshlea-historical-society/1911-census-project/mortlestown/mccarthy-occupants-house-no-2"],
+ ["Cork Examiner, 9 May 1936, page 10; Evening Echo, 9 May 1936, page 8", "https://irishnewsarchive.com/?a=d&d=IEX19360509.1.10"],
+ ["Tomás Bairéad, 'Came to Conquer', Kerryman, 30 May 1936. New York had a McCarthy of their own, Teddy, but this report marks him 'N.Y.'", "https://irishnewsarchive.com/?a=d&d=KER19360530.1.23"],
+ ["Irish Independent, 25 May 1936, page 16; Evening Echo, 25 May 1936, page 8", "https://irishnewsarchive.com/?a=d&d=IND19360525.1.16"],
+ ["British Pathé film of 1936, shown by IrishCentral", "https://www.irishcentral.com/roots/history/hurling-yankee-stadium.amp"],
+ ["Limerick Leader, 10 June 1936, page 3, which also has the Boston match", "https://irishnewsarchive.com/?a=d&d=LML19360610.1.3"],
 ]
 
 ESSAY = {"id": "the-sporting-mccarthys", "title": "The Sporting McCarthys", "sub": "Hurling, handball, horses and a little rugby, 1896 to 1968",
