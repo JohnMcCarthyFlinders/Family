@@ -65,6 +65,7 @@ jobs:
       - name: Build and publish
         env:
           SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
         run: python3 tools/publish.py --push
 
       - name: Done

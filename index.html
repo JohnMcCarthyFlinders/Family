@@ -375,6 +375,19 @@ body>footer{font-size:12.5px;color:var(--muted);padding:6px 20px;border-top:1px 
 #gate label{display:block;font-size:14px;color:#555;margin-bottom:14px}
 #gate button{padding:9px 18px;font-size:15px;border-radius:6px;border:1px solid #2f4a3c;background:#2f4a3c;color:#fff;cursor:pointer}
 #gate .err{margin:12px 0 0;color:#a33;min-height:1em}
+/* "Add what you know": visitors send information about one person by email */
+#tell{position:fixed;inset:0;z-index:9000;background:rgba(30,35,28,.5);display:flex;align-items:center;justify-content:center;padding:14px}
+#tell .box{background:#fffdf7;border-radius:10px;max-width:560px;width:100%;padding:22px 26px;box-sizing:border-box;box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:94vh;overflow:auto;line-height:1.45}
+#tell h2{margin:0 0 4px;font-family:var(--serif);color:var(--green);font-size:26px}
+#tell p{margin:0 0 12px} #tell .sm{font-size:14px;color:var(--muted)}
+#tell fieldset{border:0;padding:0;margin:0 0 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:4px 14px}
+#tell legend,#tell .fl{display:block;font-weight:600;margin:0 0 4px}
+#tell .ck{display:flex;gap:8px;align-items:center;min-height:32px}
+#tell textarea,#tell input[type=text]{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:9px;border:1px solid var(--rule);border-radius:6px;background:#fff;color:var(--ink);margin-bottom:12px}
+#tell textarea{min-height:130px;resize:vertical}
+#tell .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px} #tell .btn{font-size:15px;padding:9px 16px}
+#tell .go{background:var(--green);color:#fff} #tell .err{color:#a33;margin:6px 0 0;min-height:1.2em}
+#tell pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:14px;background:#f5f0e6;border-radius:6px;padding:10px 12px;max-height:200px;overflow:auto}
 </style>
 </head>
 <body>
@@ -585,6 +598,7 @@ function viewPerson(id){
       <div class="actions">
         <button class="btn" data-card="p:${id}" onclick="toggleCard('p','${id}')">Pin card</button>
         <a class="btn" href="#/chart/${id}">Tree chart</a>
+        ${CONTACT && !p.placeholder ? `<button class="btn" onclick="tellForm('${id}')">Add what you know</button>` : ""}
         ${id!==HOME?`<a class="btn" href="#/person/${HOME}">Home person</a>`:""}
       </div>
     </div>
@@ -1276,6 +1290,56 @@ function viewEssays(id){
   document.title = `${e.title} · ${D.name}`;
 }
 
+/* ---------- "Add what you know" ----------
+   Writes an email in the visitor's own mail app; nothing is sent or stored by the site.
+   The address comes from data/contact.json, which publish.py makes from the CONTACT_EMAIL
+   secret. It is never in the repository. Without it the button does not appear. */
+let CONTACT = "";
+const TELL_KINDS = ["A correction", "A story or memory", "A missing date, place or relative", "A photo or document"];
+function tellForm(id){
+  const p = P[id], back = document.activeElement;
+  document.getElementById("tell")?.remove();
+  const el = document.createElement("div"); el.id = "tell";
+  const close = () => { el.remove(); document.removeEventListener("keydown", key); back?.focus?.(); };
+  const key = e => { if (e.key === "Escape") close(); };
+  el.innerHTML = `<form class="box" role="dialog" aria-modal="true" aria-labelledby="tellH"><h2 id="tellH">Add what you know</h2>
+    <p>About <b>${esc(name(p))}</b>${years(p) ? ` (${esc(years(p))})` : ""}</p>
+    <fieldset><legend>What are you sending?</legend>${TELL_KINDS.map(k => `<label class="ck"><input type="checkbox" name="kind" value="${esc(k)}"> ${esc(k)}</label>`).join("")}</fieldset>
+    <label class="fl" for="tellMsg">What would you like to tell us?</label><textarea id="tellMsg"></textarea>
+    <label class="fl" for="tellHow">How do you know?</label><input type="text" id="tellHow" placeholder="A family story, a letter, a gravestone…">
+    <label class="fl" for="tellWho">Your name, and how you are related</label><input type="text" id="tellWho" autocomplete="name">
+    <label class="ck"><input type="checkbox" id="tellCredit"> You may name me on the site as the source</label>
+    <p class="sm">Please leave out private details about anyone living. John reads everything before it goes on the site.</p>
+    <div class="row"><button class="btn go">Write the email</button><button type="button" class="btn" data-x>Cancel</button></div><p class="err" role="alert"></p></form>`;
+  const $$ = q => el.querySelector(q);
+  el.addEventListener("click", e => { if (e.target.closest("[data-x]")) close(); });
+  $$("form").onsubmit = e => {
+    e.preventDefault();
+    const kinds = [...el.querySelectorAll("[name=kind]:checked")].map(i => i.value), msg = $$("#tellMsg").value.trim(), photo = kinds.includes(TELL_KINDS[3]);
+    if (!msg && !photo) { $$(".err").textContent = "Please write something first, or tick the photo box."; $$("#tellMsg").focus(); return; }
+    const link = location.origin + location.pathname + location.search + "#/person/" + id;
+    const subject = `Family site: ${name(p)}${years(p) ? ` (${years(p)})` : ""}`;
+    const text = [`About: ${name(p)}${years(p) ? ` (${years(p)})` : ""}`, link, "", kinds.length ? `Sending: ${kinds.join("; ")}` : "", msg, "",
+      `How I know: ${$$("#tellHow").value.trim() || "(not given)"}`, `From: ${$$("#tellWho").value.trim() || "(not given)"}`,
+      `Name me as the source: ${$$("#tellCredit").checked ? "yes" : "no"}`, `Entry: ${id}`].filter((l, i) => l || i === 2 || i === 5).join("\r\n");
+    const url = b => `mailto:${CONTACT}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(b)}`;
+    // Some mail apps cut off links longer than about 2,000 characters, so a long message is copied for pasting instead.
+    const long = url(text).length > 1900;
+    const copy = b => (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(() => { if (b) b.textContent = "Copied"; return true; }, () => { if (b) b.textContent = "Select the text above to copy it"; return false; });
+    if (long) copy();
+    $$(".box").innerHTML = `<h2 id="tellH">Now press send in your email</h2>
+      <p>${long ? "Your message is long, so the email opens nearly empty. <b>Paste your message into it</b>; it has been copied if your browser allows that." : "Your email app should have opened with the message written out."} ${photo ? "<b>Attach your photo or document</b> before you send it." : ""}</p>
+      <p>If no email opened, copy the message and send it to <b>${esc(CONTACT)}</b>.</p><pre></pre>
+      <div class="row"><button type="button" class="btn go" data-c>Copy the message</button><a class="btn" data-m>Open the email again</a><button type="button" class="btn" data-x>Close</button></div>`;
+    $$("pre").textContent = text;
+    const href = url(long ? `About: ${name(p)}\r\n${link}\r\n\r\n(Paste your message here)` : text);
+    $$("[data-m]").href = href; $$("[data-c]").onclick = ev => copy(ev.target); $$("[data-c]").focus();
+    location.href = href;
+  };
+  document.addEventListener("keydown", key);
+  document.body.appendChild(el); $$("[name=kind]").focus();
+}
+
 /* ---------- router ---------- */
 function showHelp(){
   const who = esc(P[HOME]?.given || "");
@@ -1290,6 +1354,7 @@ function showHelp(){
       <li><b>Essays</b> tell the longer story of a family, with maps and pictures from the time.</li>
       <li><b>Search</b> (top right) finds anyone by name. The list on the left is everyone, grouped by surname.</li>
       <li><b>How sure is each link?</b> On the tree, the line from each person to each parent is coloured and marked: <span class="cb cb-proven">✓</span> <b>proven</b> (an original record names the parent, or the family knows it first-hand), <span class="cb cb-probable">≈</span> <b>probable</b> (a record index or good indirect evidence) and <span class="cb cb-tentative">?</span> <b>tentative</b> (from other people's trees or tradition; needs research). A line of descent is only as strong as its weakest link.</li>
+      ${CONTACT ? `<li><b>Add what you know.</b> Every full entry has a button for sending John a correction, a story, a missing detail or a photo.</li>` : ""}
       <li>Each full entry ends with <b>Sources</b> and an optional <b>Research notes</b> panel for anyone who wants to check the evidence.</li>
     </ol>
     <button class="btn" onclick="document.getElementById('welcome').remove()">Start exploring</button></div>`;
@@ -1362,7 +1427,8 @@ const getJSON = async u => {
   if (SITE_KEY) { const r = await fetch(u + ".enc", {cache:"no-cache"}); if (!r.ok) throw 0; return JSON.parse(new TextDecoder().decode(await decryptBuf(await r.arrayBuffer()))); }
   const r = await fetch(u, {cache:"no-cache"}); if (!r.ok) throw 0; return r.json();
 };
-unlock().then(() => Promise.all([DD+"tree.json",DD+"research.json","data/places.json","data/geo.json",DD+"media.json",DD+"religion.json",DD+"evidence.json",DD+"pics.json",DD+"certainty.json","data/essays.json"].map(u => getJSON(u).catch(() => (/media|evidence|essays/.test(u) ? [] : {}))))).then(([data, research, places, geo, media, religion, evidence, pics, certainty, essays]) => {
+unlock().then(() => Promise.all([DD+"tree.json",DD+"research.json","data/places.json","data/geo.json",DD+"media.json",DD+"religion.json",DD+"evidence.json",DD+"pics.json",DD+"certainty.json","data/essays.json","data/contact.json"].map(u => getJSON(u).catch(() => (/media|evidence|essays/.test(u) ? [] : {}))))).then(([data, research, places, geo, media, religion, evidence, pics, certainty, essays, contact]) => {
+  CONTACT = /^[^\s@?&]+@[^\s@?&]+$/.test(contact?.email || "") ? contact.email : "";
   ESSAYS = (Array.isArray(essays) ? essays : []).filter(e => !SIDE || !e.side || e.side === SIDE);
   if (!ESSAYS.length) document.querySelector('#nav [data-v="essays"]')?.remove();
   PICS = pics || {}; CERT = certainty || {};

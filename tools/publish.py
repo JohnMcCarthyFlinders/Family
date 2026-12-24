@@ -55,6 +55,12 @@ def main():
                 src = os.path.join(root, f)
                 rel = os.path.relpath(src, REPO)
                 enc(open(src, "rb").read(), os.path.join(OUT, rel + ".enc")); n += 1
+    # The address behind "Add what you know" comes from a secret, because the repository is public.
+    contact = os.environ.get("CONTACT_EMAIL", "").strip()
+    if contact:
+        enc(json.dumps({"email": contact}).encode(), OUT + "/data/contact.json.enc")
+    else:
+        print('Note: CONTACT_EMAIL is not set, so the "Add what you know" button will not appear.', file=sys.stderr)
     shutil.copy(os.path.join(REPO, "index.html"), OUT)
     shutil.copytree(os.path.join(REPO, "media"), OUT + "/media")
     open(OUT + "/robots.txt", "w").write("User-agent: *\nDisallow: /\n")

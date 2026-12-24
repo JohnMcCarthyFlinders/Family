@@ -30,6 +30,10 @@ A side link loads filtered copies of the data from `data/paternal/` or `data/mat
 
 Rebuild order after any change: `tools/gedcom2json.py`, then the research and evidence scripts, then `python3 tools/sides.py`.
 
+## Visitors' information ("Add what you know")
+
+Every person's entry has a button that opens a short form. It writes an email in the visitor's own mail app; the site itself sends and stores nothing. The address comes from the `CONTACT_EMAIL` repository secret, which `tools/publish.py` encrypts into the published copy, so it is never in this repository. Without the secret the button does not appear. To test locally, make `data/contact.json` with `{"email": "test@example.com"}`; git ignores it.
+
 ## Records seen (screen captures)
 
 Some person pages have a **Records seen** section: screen captures of the index entries (FamilySearch, irishgenealogy.ie) that the biography rests on, each linked to the original record. They are kept in `media/evidence/` and listed in `data/evidence.json` (same fields as `data/media.json`, plus `url` and `via`).
