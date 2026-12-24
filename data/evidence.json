@@ -6585,5 +6585,44 @@
   "h": 705,
   "url": "https://www.militaryarchives.ie/uploads/bmh/BMH_WS_0430_IO.pdf",
   "via": "Bureau of Military History, witness statement 430, Military Archives (PDF supplied by John McCarthy, read 24 Dec 2026)"
+ },
+ {
+  "id": "ev-news-mccarthy-tom-1934-homecoming",
+  "file": "media/evidence/news-mccarthy-tom-1934-homecoming.jpg",
+  "thumb": "media/evidence/thumb/news-mccarthy-tom-1934-homecoming.jpg",
+  "cat": "record",
+  "prim": [],
+  "w": 550,
+  "h": 1687,
+  "title": "Tommy McCarthy's homecoming, Kerryman, 13 October 1934",
+  "date": "6 Oct 1934",
+  "place": "Kilfinane, Limerick, Ireland",
+  "desc": "Two reports from one page. Limerick's full-back is met outside Kilfinane by about 3,000 people, a band and torch bearers. The chairman of the hurling club tells the crowd that his father, who had died in 1913, would have been a proud man.",
+  "year": 1934,
+  "people": [
+   "I262552337659",
+   "I262552053966"
+  ],
+  "url": "https://irishnewsarchive.com/?a=d&d=KER19341013.1.26",
+  "via": "Kerryman, 13 October 1934, page 26 of the scan (Irish Newspaper Archives, read 24 Dec 2026)"
+ },
+ {
+  "id": "ev-news-mccarthy-tom-1938-sailed",
+  "file": "media/evidence/news-mccarthy-tom-1938-sailed.jpg",
+  "thumb": "media/evidence/thumb/news-mccarthy-tom-1938-sailed.jpg",
+  "cat": "record",
+  "prim": [],
+  "w": 617,
+  "h": 451,
+  "title": "'Sailed for U.S.': Tom McCarthy leaves Cobh, August 1938",
+  "date": "30 Jul 1938",
+  "place": "Cobh, Cork, Ireland",
+  "desc": "A cutting in the family album, dated there 2 August 1938. Limerick's full-back sailed on the Manhattan on the Saturday before. He had been given many presents, one of them from the Limerick County Board of the GAA.",
+  "year": 1938,
+  "people": [
+   "I262552337659"
+  ],
+  "url": "",
+  "via": "Family album on Ancestry; the newspaper is not named"
  }
 ]

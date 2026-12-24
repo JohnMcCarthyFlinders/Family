@@ -1103,6 +1103,7 @@ def apply(d):
     nationalists_23dec2026(d)
     barrys_24dec2026(d)
     barrys_athletes_24dec2026(d)
+    sport_24dec2026(d)
     catherine_1691_23dec2026(d)
     nicholas_typescript_23dec2026(d)
     bessborough_1802_23dec2026(d)
@@ -2773,7 +2774,7 @@ HINTS_SIBLINGS_22DEC = [
   "NOTE",
   None,
   None,
-  "US records via Ancestry hints (22 Dec 2026): Thomas Patrick McCarthy, born 10 August 1905 in Limerick (Social Security Death Index and his 1940 WWII draft card), arrived in the US in 1926 (1930 census, Manhattan); in Kings County, New York, in 1950; married Christine M. Rogers (Social Security claims index, which names a son Anthony); died June 1968, living at Hempstead/Levittown, Nassau County, Long Island (death record gives 13 June 1968)."
+  "US records via Ancestry hints (22 Dec 2026): Thomas Patrick McCarthy, born 10 August 1905 in Limerick (Social Security Death Index and his 1940 WWII draft card); in Kings County, New York, in 1950; married Christine M. Rogers (Social Security claims index, which names a son Anthony); died June 1968, living at Hempstead/Levittown, Nassau County, Long Island (death record gives 13 June 1968). A man of the name in the 1930 census of Manhattan, who had come to the US in 1926, is someone else: ours was at Mortlestown on census night 1926, played for Limerick until 1938, and sailed from Cobh on 30 July 1938."
  ],
  [
   "I262552335783",
@@ -3632,6 +3633,16 @@ def lights_23dec2026(d):
     note("IKENRICHARD1908", "Fined two shillings for no light, November 1941 (Munster Express, 21 November 1941, page 4).")
     note("I262552053461", "In Dundalk he very probably played hurling for Naomh Moninne, who lost the Louth junior final of October 1966 (Dundalk Democrat, 29 October 1966, page 4). For the Ulster Bank he presented the under-10 schools' soccer cup in 1982, the ladies' squash prize in 1986, as assistant manager, and the under-12 hurling cup in 1987 (Dundalk Democrat, 12 June 1982, page 20; 26 April 1986, page 17; 10 October 1987, page 25).")
 
+
+def sport_24dec2026(d):
+    """Tom McCarthy the hurler: birth date, sailing, medals checked against the GAA's record book (24 Dec 2026). Runs once."""
+    p = d["people"]["I262552337659"]
+    if any("Manhattan" in (e.get("note") or "") for e in p["events"]): return
+    for e in p["events"]:
+        if e["type"] == "BIRT": e.update(date="10 Aug 1905", sort=[1905, 8, 10], place="Kilfinane, Limerick, Ireland", note="Social Security Death Index and his draft card of 1940")
+        if e["label"] == "Hurler": e["note"] = "Full-back for Limerick. All-Ireland medals 1934 and 1936, Munster 1933 to 1936, Railway Cups 1934, 1935, 1937 and 1938. His obituary gives five League medals, 1934 to 1938; the GAA's record book has him in the winning teams of 1935 to 1938. In New York he led the reorganisation of the Limerick team in 1951 and managed it to the 1962 championship"
+    p["events"].append({"type": "EMIG", "label": "Emigration", "date": "30 Jul 1938", "sort": [1938, 7, 30], "place": "Cobh, Cork, Ireland", "note": "Sailed on the Manhattan for the United States (cutting in the family album)"})
+    note("I262552337659", "Handball: with Willie Hannon, runner-up in the county junior hard ball doubles of 1926 (Seamus O Ceallaigh, 'Great Limerick Sportsmen: Tommy McCarthy of Kilfinane', Limerick Leader, 1960s). He was home with his wife in September 1964 (Evening Echo, 2 September, page 4). In 1968 the Kilfinane under-14 club named its 'Youths' Hero' award after him (Evening Echo, 21 August, page 8).")
 
 def barrys_athletes_24dec2026(d):
     """Tom, Jack and Jim Barry; William's death; who Kathleen MacCarthy's husband was (24 Dec 2026). Runs once."""

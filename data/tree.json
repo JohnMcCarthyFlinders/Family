@@ -3426,18 +3426,19 @@
     {
      "type": "BIRT",
      "label": "Birth",
-     "date": "abt 1906",
+     "date": "10 Aug 1905",
      "sort": [
-      1906,
-      0,
-      0
+      1905,
+      8,
+      10
      ],
-     "place": "Co Limerick",
+     "place": "Kilfinane, Limerick, Ireland",
      "cites": [
       {
        "s": "S908185575"
       }
-     ]
+     ],
+     "note": "Social Security Death Index and his draft card of 1940"
     },
     {
      "type": "RESI",
@@ -3472,7 +3473,7 @@
      "label": "Hurler",
      "date": "",
      "sort": null,
-     "note": "Limerick: All-Ireland medals 1934 and 1936; Munster 1933-36; five National Leagues 1934-38; four Railway Cups. In New York he reorganised the Limerick team in 1951 and managed it to the 1962 New York championship"
+     "note": "Full-back for Limerick. All-Ireland medals 1934 and 1936, Munster 1933 to 1936, Railway Cups 1934, 1935, 1937 and 1938. His obituary gives five League medals, 1934 to 1938; the GAA's record book has him in the winning teams of 1935 to 1938. In New York he led the reorganisation of the Limerick team in 1951 and managed it to the 1962 championship"
     },
     {
      "type": "RESI",
@@ -3485,6 +3486,18 @@
      ],
      "place": "Mortlestown, Ardpatrick, Limerick, Ireland",
      "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Thomas McCarthy, 20, head, 'assisting in mother's shop'; Patrick J., 18, law student; Robert G., 17. The three brothers were alone in the house on census night"
+    },
+    {
+     "type": "EMIG",
+     "label": "Emigration",
+     "date": "30 Jul 1938",
+     "sort": [
+      1938,
+      7,
+      30
+     ],
+     "place": "Cobh, Cork, Ireland",
+     "note": "Sailed on the Manhattan for the United States (cutting in the family album)"
     }
    ],
    "media": [
@@ -30469,7 +30482,8 @@
    "Emigrated to Australia (probably arriving at Melbourne in 1872) and settled in New South Wales. He married Matilda Emily Webster in 1884 — the newspaper notice names him as the son of Mr R. Gamble of Kilmeaden, Co. Waterford, which ties him to this family — and died at Campbelltown in 1923. Found through Ancestry record hints, 21 Dec 2026."
   ],
   "I262552337659": [
-   "US records via Ancestry hints (22 Dec 2026): Thomas Patrick McCarthy, born 10 August 1905 in Limerick (Social Security Death Index and his 1940 WWII draft card), arrived in the US in 1926 (1930 census, Manhattan); in Kings County, New York, in 1950; married Christine M. Rogers (Social Security claims index, which names a son Anthony); died June 1968, living at Hempstead/Levittown, Nassau County, Long Island (death record gives 13 June 1968)."
+   "US records via Ancestry hints (22 Dec 2026): Thomas Patrick McCarthy, born 10 August 1905 in Limerick (Social Security Death Index and his 1940 WWII draft card); in Kings County, New York, in 1950; married Christine M. Rogers (Social Security claims index, which names a son Anthony); died June 1968, living at Hempstead/Levittown, Nassau County, Long Island (death record gives 13 June 1968). A man of the name in the 1930 census of Manhattan, who had come to the US in 1926, is someone else: ours was at Mortlestown on census night 1926, played for Limerick until 1938, and sailed from Cobh on 30 July 1938.",
+   "Handball: with Willie Hannon, runner-up in the county junior hard ball doubles of 1926 (Seamus O Ceallaigh, 'Great Limerick Sportsmen: Tommy McCarthy of Kilfinane', Limerick Leader, 1960s). He was home with his wife in September 1964 (Evening Echo, 2 September, page 4). In 1968 the Kilfinane under-14 club named its 'Youths' Hero' award after him (Evening Echo, 21 August, page 8)."
   ],
   "I262553312188": [
    "Became a doctor in London (Ancestry hints, 22 Dec 2026): in the UK Medical Registers at 108 Milkwood Road, Brixton, in 1877; married in the July quarter of 1876 (St George district); listed in directories from 1878 and on the Surrey electoral register in 1906; there are records of a divorce case (England and Wales Civil Divorce Records, 1858–1918) and a probate entry. Died 7 May 1926 at Beddington, Surrey. The divorce file and the marriage entry have not yet been read."
