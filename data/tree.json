@@ -26889,14 +26889,14 @@
     {
      "type": "BIRT",
      "label": "Birth",
-     "date": "abt 1894",
+     "date": "1893",
      "sort": [
-      1894,
+      1893,
       0,
       0
      ],
      "place": "Kilfinane, Limerick, Ireland",
-     "note": "From his age in 1901"
+     "note": "His own statement of 1952 (Bureau of Military History, WS 659)"
     },
     {
      "type": "RESI",
@@ -26920,7 +26920,19 @@
       0
      ],
      "place": "Kilfinane, Limerick, Ireland",
-     "note": "First lieutenant of the Kilfinane company from 1915; commanded the 5th (Galtee) Battalion after his cousin Jack went on the run in August 1920 (Bureau of Military History, WS 883)"
+     "note": "First lieutenant of the Kilfinane company from 1915; commanded the 5th (Galtee) Battalion from October 1920, after his cousin Jack had gone on the run (Bureau of Military History, WS 883 and WS 659)"
+    },
+    {
+     "type": "OCCU",
+     "label": "Civil servant",
+     "date": "1952",
+     "sort": [
+      1952,
+      3,
+      21
+     ],
+     "place": "Monkstown, Dublin, Ireland",
+     "note": "Of 1 Belgrave Square (WS 659)"
     }
    ],
    "media": [],
@@ -31110,7 +31122,7 @@
    "Handball: with Willie Hannon, runner-up in the county junior hard ball doubles of 1926 (Seamus O Ceallaigh, 'Great Limerick Sportsmen: Tommy McCarthy of Kilfinane', Limerick Leader, 1960s). He was home with his wife in September 1964 (Evening Echo, 2 September, page 4). In 1968 the Kilfinane under-14 club named its 'Youths' Hero' award after him (Evening Echo, 21 August, page 8).",
    "New York also had a McCarthy in the matches of May 1936, Teddy. The Kerryman's line-ups of 30 May list one McCarthy on each side.",
    "Two essays about him in the Schools' Collection (National Folklore Collection, volume 510, pages 265 to 267, Kilfinane convent school) were written shortly before he left for America in 1938. One gives his birth as 1903; the records say 1905. One says that his wife had gone to America before him.",
-   "Richie McCarthy of Kilfinane, who won an All-Ireland with Limerick in 2018, is a cousin according to an article by his brother (Irish Examiner, 25 August 2018). The families probably join at Henry McCarthy (died 1871) and John McCarthy (died 1887), who were brothers.",
+   "Richie McCarthy of Kilfinane, who won an All-Ireland with Limerick in 2018, is a cousin according to an article by his brother (Irish Examiner, 25 August 2018).",
    "A plaque on the family's old premises in Kilfinane calls him proprietor in the 1920s and 30s (Kilfinane Coshlea Historical Society)."
   ],
   "I262553312188": [
@@ -31344,7 +31356,7 @@
    "A James Barry of Ballylegan won the men's hornpipe at a feis in 1902 (Freeman's Journal, 2 July 1902, page 6). Probably him."
   ],
   "I262552668185": [
-   "Father of Patrick Henry McCarthy (1849 to 1904), merchant, who had his mother Ellen living with him in 1901 and married Mary Ann Power (Historic Graves LI-KLFN-0076). In 1911 Mary Anne, a widow and shopkeeper, was at 84 Main Street with her sons Henry, 28, Thomas, 19, Daniel, 14, and Patrick, 10. Thomas E. McCarthy of Castle Farm, who died on 23 March 1966, is named on the stone that Ellen put up for Henry (LI-KLFN-0077), which supports the link. The present owners of the McCarthy pub are probably from this line, but that step is not proved.",
+   "Father of Patrick Henry McCarthy (1849 to 1904), merchant, who had his mother Ellen living with him in 1901 and married Mary Ann Power (Historic Graves LI-KLFN-0076). In 1911 Mary Anne, a widow and shopkeeper, was at 84 Main Street with her sons Henry, 28, Thomas, 19, Daniel, 14, and Patrick, 10. Thomas E. McCarthy of Castle Farm, who died on 23 March 1966, is named on the stone that Ellen put up for Henry (LI-KLFN-0077), which supports the link.",
    "His son Patrick Henry's family are confirmed as kin by Jack MacCarthy, grandson of Henry's brother John. In his statement of 1953 Jack calls both Justin and D. P. MacCarthy of Kilfinane 'my cousin'. If Henry and John were brothers, they were second cousins."
   ],
   "I262552510714": [
@@ -31354,7 +31366,7 @@
    "Nine children are named in the death notice of his son Monsignor Justin MacCarthy, who died in California on 2 January 2025: Sister Frances Colombiere, Breeda, Helen, Tom, Pat, Father Donal, Father Liam, Father John and Justin. Four of the six sons were priests (rip.ie). The two daughters of 1926 were Mary, 1, and Bridget, a baby."
   ],
   "IMCCJUSTIN1893": [
-   "A 'Justin A. McCarthy, Commandant IRA, Limerick, 1921' gave a statement to the Bureau of Military History (WS 659). Probably him; it has not been read yet.",
+   "His statement of 21 March 1952 (Bureau of Military History, WS 659) says he was born at Kilfinane in 1893 and went to St Munchin's College, Limerick. Secretary of the Kilfinane Sinn Fein club and Gaelic League branch from 1917; quartermaster of the company in 1918; on outpost duty at the attacks on Ballylanders and Kilmallock barracks; joined the East Limerick column in July 1920; commanded the battalion from October 1920, and a battalion column of fifteen from May 1921 to the Truce. He was then a civil servant. Text read by machine from the PDF, 24 Dec 2026.",
    "Not the Justin of Ballyeagogue, a farmer's son of 11 in 1911. That boy's father, Justin H., aged 65 in 1926, may be another son of Henry (died 1871): Patrick H. and Thomas H. have the same initial. No record says so."
   ]
  },
