@@ -89,6 +89,7 @@ def main(root="."):
     evid = json.load(open(os.path.join(D, "evidence.json")))
     pics = json.load(open(os.path.join(D, "pics.json"))) if os.path.exists(os.path.join(D, "pics.json")) else {}
     cert = json.load(open(os.path.join(D, "certainty.json"))) if os.path.exists(os.path.join(D, "certainty.json")) else {}
+    essays = json.load(open(os.path.join(D, "essays.json"))) if os.path.exists(os.path.join(D, "essays.json")) else []
     for side, role in SIDES.items():
         DROP.clear()
         keep, blood = people_for(d, role)
@@ -103,11 +104,17 @@ def main(root="."):
                     m2 = dict(m); m2["people"] = ppl; m2["prim"] = [p for p in m.get("prim", []) if p in keep]
                     out.append(m2)
             return out
+        ev = mfilt(evid)             # plus records tagged to nobody, if an essay on this side shows them
+        shown = json.dumps([e for e in essays if e.get("side") in (None, "", side)])
+        have = {m["id"] for m in ev}
+        extra = [m for m in evid if not m.get("people") and m["id"] not in have and '"%s"' % m["id"] in shown]
+        order = {m["id"]: n for n, m in enumerate(evid)}
+        ev = sorted(ev + extra, key=lambda m: order[m["id"]])
         files = {"tree.json": t,
                  "research.json": {k: v for k, v in research.items() if k in keep},
                  "religion.json": {k: v for k, v in religion.items() if k in keep},
                  "pics.json": {k: v for k, v in pics.items() if k in keep},
-                 "media.json": mfilt(media), "evidence.json": mfilt(evid),
+                 "media.json": mfilt(media), "evidence.json": ev,
                  "certainty.json": {k: v for k, v in cert.items() if all(x in t["people"] for x in k.split(">"))}}
         for name, obj in files.items():
             json.dump(obj, open(os.path.join(D, side, name), "w"), ensure_ascii=False, separators=(",", ":"))
