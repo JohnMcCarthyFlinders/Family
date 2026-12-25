@@ -457,6 +457,9 @@ function siblingsOf(id){
   (P[id]?.famc || []).forEach(f => (F[f]?.chil || []).forEach(c => c !== id && P[c] && s.add(c)));
   return [...s];
 }
+/* children of one parent but not the other, where both couples are known */
+const coupleKnown = id => P[id].famc.some(f => F[f] && (F[f].apart || (F[f].husb && F[f].wife)));
+const halfOf = id => { const full = siblingsOf(id); return !coupleKnown(id) ? [] : [...new Set(parentsOf(id).flatMap(childrenOf))].filter(x => x !== id && !full.includes(x) && coupleKnown(x)); };
 const spouseIn = (f, id) => { const fam = F[f]; if (!fam) return null; const o = fam.husb === id ? fam.wife : fam.husb; return P[o] ? o : null; };
 const bySort = (a, b) => (birthKey(a) - birthKey(b));
 const birthKey = id => { const e = birthEv(P[id]); return e && e.sort ? e.sort[0]*10000 + e.sort[1]*100 + e.sort[2] : 99999999; };
@@ -482,7 +485,7 @@ function bloodRel(id){
     return greats(b-2)+g("grandson","granddaughter","grandchild"); }
   if (b === 0){ if (a===1) return g("father","mother","parent"); if (a===2) return g("grandfather","grandmother","grandparent");
     return greats(a-2)+g("grandfather","grandmother","grandparent"); }
-  if (a===1 && b===1) return g("brother","sister","sibling");
+  if (a===1 && b===1) return (halfOf(HOME).includes(id) ? "half-" : "") + g("brother","sister","sibling");
   if (a===1) return (b===2?"":b===3?"grand-":greats(b-3)+"grand-")+g("nephew","niece","nibling");
   if (b===1) return (a===2?"":greats(a-2))+g("uncle","aunt","aunt/uncle");
   const deg = Math.min(a,b)-1, rem = Math.abs(a-b);
@@ -573,7 +576,7 @@ function viewPerson(id){
       ${e.note?`<div class="desc">${esc(e.note)}</div>`:""}
     </li>`).join("")}</ul>` : `<p class="empty">No events recorded.</p>`;
 
-  const parents = parentsOf(id), sibs = siblingsOf(id).sort(bySort);
+  const parents = parentsOf(id), sibs = siblingsOf(id).sort(bySort), halves = halfOf(id).sort(bySort);
   const unions = p.fams.map(f => {
     const fam = F[f]; if (!fam) return "";
     const s = spouseIn(f,id), m = fam.events.find(e=>e.type==="MARR");
@@ -621,7 +624,7 @@ function viewPerson(id){
           const same = i > 0 && (q => q && q.lv === c.lv && q.why === c.why)(certOf(id,parents[i-1]));
           return chip(x) + `<div class="pcert">${certBadge(id,x)}<span><b>${esc(CERT_LV[c.lv].name)}${same ? " (both parents)" : ""}.</b> ${esc(c.why.replace(/^probable[,:.]?\s*(parents added:\s*)?/i, ""))}</span></div>`; }).join(""):`<p class="empty">Not recorded</p>`}
         <h4>Spouses &amp; children</h4>${unions || `<p class="empty">None recorded</p>`}
-        <h4>Siblings</h4>${sibs.length?sibs.map(chip).join(""):`<p class="empty">None recorded</p>`}
+        <h4>Siblings</h4>${sibs.length?sibs.map(chip).join(""):`<p class="empty">None recorded</p>`}${halves.length?`<h4>${halves.every(x=>P[x].sex==="M")?"Half-brothers":halves.every(x=>P[x].sex==="F")?"Half-sisters":"Half-brothers and half-sisters"}</h4>${halves.map(chip).join("")}`:""}
       </section>
     </div>
     ${notesHtml(id)}

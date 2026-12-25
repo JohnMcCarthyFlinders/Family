@@ -1000,6 +1000,14 @@ def apply(d):
             h, w = (sp, pid) if sx == "F" else (pid, sp)
             addfam(fid, h, w, None, None, None)
 
+    # ---- Rory's later marriage (stated by his son John, 25 Dec 2026): names and links only ----
+    # Whether Chris and Kevin are adults is not known here, so no home town goes in this public file.
+    if "I262552052830" in d["people"] and "IMCCNARCY" not in d["people"]:
+        living("IMCCNARCY", "Narcy", "McCarthy", "F")
+        addfam("FMCCNARCY", "I262552052830", "IMCCNARCY", None, None, None)
+        for pid, g in [("IMCCCHRIS", "Chris"), ("IMCCKEVIN", "Kevin")]:
+            living(pid, g, "McCarthy", "M"); kid("FMCCNARCY", pid)
+
     # ---- Town-level residence for living relatives (stated by John McCarthy, 12 Dec 2026) ----
     TOWN = {"IKENBOBBY": "Blackbog, Kilkenny, Ireland", "IKENGEORGE": "Dublin, Ireland", "IKENIRENE": "Dublin, Ireland",
             "IKENROBERTB": "Blackbog, Kilkenny, Ireland", "IKENOLIVIAB": "Blackbog, Kilkenny, Ireland", "ICOMERFORDGERRY": "Blackbog, Kilkenny, Ireland",

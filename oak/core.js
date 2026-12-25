@@ -87,6 +87,9 @@ export const childrenOf = id => [...new Set((P()[id]?.fams || []).flatMap(f => F
 export const birthKey = id => { const e = birthEv(P()[id]); return e?.sort ? e.sort[0] * 1e4 + e.sort[1] * 100 + e.sort[2] : 1e9; };
 export const byBirth = (a, b) => birthKey(a) - birthKey(b);
 export const siblingsOf = id => [...new Set((P()[id]?.famc || []).flatMap(f => F()[f]?.chil || []))].filter(x => x !== id && P()[x]).sort(byBirth);
+/* children of one parent but not the other, where both couples are known */
+const coupleKnown = id => P()[id].famc.some(f => F()[f] && (F()[f].apart || (F()[f].husb && F()[f].wife)));
+export const halfOf = id => { const full = new Set(siblingsOf(id)); return !coupleKnown(id) ? [] : [...new Set(parentsOf(id).flatMap(childrenOf))].filter(x => x !== id && !full.has(x) && coupleKnown(x)).sort(byBirth); };
 export const spouseIn = (f, id) => { const o = F()[f] && (F()[f].husb === id ? F()[f].wife : F()[f].husb); return P()[o] ? o : null; };
 export const portraitOf = id => { const a = T.MBY[id] || []; return a.find(m => m.prim?.includes(id) && m.cat !== "document" && m.cat !== "record") || a.find(m => m.cat === "photo" || m.cat === "portrait"); };
 export const mayBeLiving = p => p.living || (!deathEv(p) && (yr(birthEv(p)) ?? 0) > 1925);
@@ -104,7 +107,7 @@ export function blood(from, id) {
   const [a, b] = best, sx = P()[id].sex, g = (m, f, u) => sx === "M" ? m : sx === "F" ? f : u;
   if (a === 0) return b === 1 ? g("son", "daughter", "child") : greats(b - 2) + g("grandson", "granddaughter", "grandchild");
   if (b === 0) return a === 1 ? g("father", "mother", "parent") : greats(a - 2) + g("grandfather", "grandmother", "grandparent");
-  if (a === 1 && b === 1) return g("brother", "sister", "sibling");
+  if (a === 1 && b === 1) return (halfOf(from).includes(id) ? "half-" : "") + g("brother", "sister", "sibling");
   if (a === 1) return (b === 2 ? "" : b === 3 ? "grand-" : greats(b - 3) + "grand-") + g("nephew", "niece", "niece or nephew");
   if (b === 1) return (a === 2 ? "" : greats(a - 2)) + g("uncle", "aunt", "aunt or uncle");
   const r = Math.abs(a - b); return `${ordinal(Math.min(a, b) - 1)} cousin${r ? ` ${r === 1 ? "once" : r === 2 ? "twice" : r + " times"} removed` : ""}`;

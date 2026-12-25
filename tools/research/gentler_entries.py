@@ -35,7 +35,7 @@ In July 1972 she placed a notice in the Munster Express in loving memory of her 
 He is buried at Piltown.""",
 "I262552052830": """Rory McCarthy was born in Cork in 1944, the son of Robert Gerald McCarthy and Catherine Kickham. His father worked for the Munster and Leinster Bank.
 
-He married Margaret Kennington, of Blackbog, Co. Kilkenny, in 1976, and they had four children, Sonja, Thomas, John and Sarah. He later lived at Coralstown, Co. Westmeath.""",
+He married Margaret Kennington, of Blackbog, Co. Kilkenny, in 1976, and they had four children, Sonja, Thomas, John and Sarah. He later married Narcy, and they had two sons, Chris and Kevin. His home in later years was at Coralstown, Co. Westmeath.""",
 "IKENWILLIAMC1924": """William Christian Kennington was born in Indianapolis on 10 October 1924. He followed his father, James David Kennington, into the Indianapolis Fire Department, and served the city as a fireman for twenty-five years, from 1947 to 1972.""",
 "IJONESDOREEN": """Doreen Jones, known as Dodie, came from John's Hill, Waterford, a daughter of Thomas Benjamin Jones, a quay supervisor with the Clyde Shipping Company. She married Moses Kennington at Piltown on 25 February 1949. They raised a large family at Ballyglassoon and The Avenue.
 

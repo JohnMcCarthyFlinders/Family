@@ -57,6 +57,7 @@ def filt(d, keep, blood):
         if (h in blood) or (w in blood) or any(c in blood for c in f["chil"]):
             if (h in keep or not h) and (w in keep or not w):
                 g = dict(f); g["husb"], g["wife"] = h, w
+                if (h, w) != (f["husb"], f["wife"]): g["apart"] = True      # another parent is known, but belongs to the other side
                 g["chil"] = [c for c in f["chil"] if c in keep]
                 fams[k] = g
     ppl = {}

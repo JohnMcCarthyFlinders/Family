@@ -1,4 +1,4 @@
-import { T, TREE, TITLE, title, nameOf, SIDE, load, esc, store, resolve, name, short, years, ev, birthEv, deathEv, yr, parentsOf, childrenOf, siblingsOf, spouseIn, byBirth, birthKey, portraitOf, mayBeLiving, relation, blood, LEVELS, certOf, geo, placeFor, commons, commonsPage, safeUrl, media } from "./core.js";
+import { T, TREE, TITLE, title, nameOf, SIDE, load, esc, store, resolve, name, short, years, ev, birthEv, deathEv, yr, parentsOf, childrenOf, siblingsOf, halfOf, spouseIn, byBirth, birthKey, portraitOf, mayBeLiving, relation, blood, LEVELS, certOf, geo, placeFor, commons, commonsPage, safeUrl, media } from "./core.js";
 import { INITIALS } from "./initials.js";
 import { weaveBand } from "./weave.js";
 import { mountOak, music } from "./oak.js";
@@ -126,7 +126,7 @@ function viewPerson(id) {
   const fig = pt && !pt.held ? `<figure class="portrait"><button data-img="${esc(pt.id)}" aria-label="Enlarge the picture"><img src="${esc(media(pt.file))}" alt="${esc(pt.title)}"></button><figcaption>${esc(pt.title)}</figcaption></figure>` : "";
   const all = (T.MBY[id] || []).filter(m => m !== pt), ph = all.filter(m => m.cat !== "record"), rc = all.filter(m => m.cat === "record");
   const thumbs = l => `<div class="thumbs">${l.map(m => `<button data-img="${esc(m.id)}">${m.held ? `<span class="held">Newspaper of ${esc(m.year)}: summary only</span>` : `<img loading="lazy" src="${esc(media(m.thumb || m.file))}" alt="">`}<span>${esc(m.title)}</span></button>`).join("")}</div>`;
-  const par = parentsOf(id), sib = siblingsOf(id), why = [...new Map(par.map(x => certOf(id, x)).filter(Boolean).map(c => [c.why, c])).values()];
+  const par = parentsOf(id), sib = siblingsOf(id), half = halfOf(id), why = [...new Map(par.map(x => certOf(id, x)).filter(Boolean).map(c => [c.why, c])).values()];
   const fams = p.fams.map(f => { const s = spouseIn(f, id), kids = T.F[f].chil.filter(c => T.P[c]).sort(byBirth); return `<div class="union">${s ? person(s) : ""}${kids.length ? `<p class="kl">${s ? "Their children" : "Children"}</p><div class="kids">${kids.map(c => person(c, cert(c, id))).join("")}</div>` : ""}</div>`; }).join("");
   const link = x => x.url ? `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.label)}</a></li>` : `<li>${esc(x.label)}</li>`;
   const extra = r ? r.bio.split(/\n\s*\n/).filter(t => NOTE.test(t.trim())) : [], fx = T.D.notes?.[id] || [], nNotes = (r?.checks?.length || 0) + (r?.searched?.length || 0) + fx.length + extra.length;
@@ -139,7 +139,7 @@ function viewPerson(id) {
     ${stops.length ? `<section class="life"><h2>${esc(first)}’s places</h2><div class="maprow"><div class="mapbox"><div class="eras" role="group" aria-label="Choose the map"></div><div id="map"></div></div><ol class="events">${life}</ol></div></section>`
       : !living && life ? `<section><h2>${esc(first)}’s life</h2><ol class="events wide">${life}</ol></section>` : ""}
     <section class="fam"><h2>Family</h2><div class="famgrid"><div><h3>Parents</h3>${par.length ? par.map(x => person(x, cert(id, x))).join("") + why.map(c => `<p class="why ${c.lv}">${esc(c.why.replace(/^probable[,:.]?\s*(parents added:\s*)?/i, ""))}</p>`).join("") : `<p class="nt">Not known yet</p>`}
-      ${sib.length ? `<h3>Brothers and sisters</h3>${sib.map(x => person(x)).join("")}` : ""}</div><div><h3>${p.fams.length > 1 ? "Marriages and children" : "Husband, wife and children".replace("Husband, wife", p.sex === "M" ? "Wife" : p.sex === "F" ? "Husband" : "Partner")}</h3>${fams || `<p class="nt">None recorded</p>`}</div></div>
+      ${sib.length ? `<h3>Brothers and sisters</h3>${sib.map(x => person(x)).join("")}` : ""}${half.length ? `<h3>${half.every(x => T.P[x].sex === "M") ? "Half-brothers" : half.every(x => T.P[x].sex === "F") ? "Half-sisters" : "Half-brothers and half-sisters"}</h3>${half.map(x => person(x)).join("")}` : ""}</div><div><h3>${p.fams.length > 1 ? "Marriages and children" : "Husband, wife and children".replace("Husband, wife", p.sex === "M" ? "Wife" : p.sex === "F" ? "Husband" : "Partner")}</h3>${fams || `<p class="nt">None recorded</p>`}</div></div>
       <p><button class="btn" data-act="centre" data-id="${id}">See ${esc(first)} at the centre of the oak</button></p></section>
     ${ph.length ? `<section><h2>Photographs and documents</h2>${thumbs(ph)}</section>` : ""}
     ${rc.length ? `<section><h2>Records seen</h2><p class="lead">Pictures of the records this page relies on. Choose one to enlarge it.</p>${thumbs(rc)}</section>` : ""}

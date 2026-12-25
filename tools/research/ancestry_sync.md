@@ -381,3 +381,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - Tom McCarthy (hurler): add the American tour, May to June 1936, with the Evening Echo portrait of 9 May 1936 and the Kerryman team picture of 30 May 1936.
 - Tom McCarthy (hurler): marriage to Christina Rodgers, Kilfinane, 1 March 1938 (certificate already in the gallery as 'Marriage License').
 - Henry McCarthy (d. 1871) and Ellen: add sons Patrick Henry (1849-1904) and Thomas H., and Patrick Henry's wife Mary Ann Power and sons Henry, Thomas E., Justin, Daniel Patrick (wife Helena O'Rourke) and Patrick.
+- [ ] 25 Dec 2026: Rory McCarthy (262552052830): add his later marriage to Narcy McCarthy, and their sons Chris and Kevin (all living, names and links only).
