@@ -17,7 +17,9 @@ It has no data of its own: it reads `data/` and `media/`, so a correction shows 
 | `layout.js` | works out where each person goes on the oak, from the data |
 | `lands.js` | the three landscapes and the home places in the opening (add or change a stop here) |
 | `world.js`, `minis.js` | draw the land, sky, oak and small buildings (three.js) |
-| `oak.js` | the opening film, camera, labels, touch and mouse |
+| `post.js` | the camera's eye: focus, glow, sunbeams, film colour (dropped by itself on slow devices) |
+| `weave.js` | the three-strand plait on the title cards and page header |
+| `oak.js` | the opening film (plays by itself once a visit, with a Skip button), camera, labels, touch and mouse |
 | `flat.js` | the plain drawing, for devices without 3D |
 | `app.js`, `style.css` | the pages, windows and look |
 | `maps.js` | the old maps on people's pages (tiles from the National Library of Scotland, loaded by the visitor's browser) |

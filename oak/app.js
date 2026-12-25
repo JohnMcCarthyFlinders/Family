@@ -1,5 +1,6 @@
 import { T, TREE, TITLE, title, nameOf, SIDE, load, esc, store, resolve, name, short, years, ev, birthEv, deathEv, yr, parentsOf, childrenOf, siblingsOf, spouseIn, byBirth, birthKey, portraitOf, mayBeLiving, relation, blood, LEVELS, certOf, geo, placeFor, commons, commonsPage, safeUrl, media } from "./core.js";
 import { INITIALS } from "./initials.js";
+import { weaveBand } from "./weave.js";
 import { mountOak, music } from "./oak.js";
 import { lifeMap, roundel, topPlaces } from "./maps.js";
 const $ = (s, e = document) => e.querySelector(s), main = $("#main"), dlg = $("#dlg");
@@ -44,7 +45,7 @@ const KEY = () => `<details class="key"><summary>What the leaf colours mean</sum
 const isStart = () => focus === T.START;
 function introText() {
   return `<h1>${title()}</h1><p>The branches are cousins and their families. Under the ground, the roots are ancestors. Choose any leaf or root to meet someone.</p>
-    <p class="ctr">The tree is centred on <b>${esc(nameOf(focus))}</b>.</p><div class="row"><button class="btn gold" data-act="self">Find yourself</button>${!isStart() ? `<button class="btn" data-act="home">Centre on ${esc(nameOf(T.START))}</button>` : ""}<button class="btn only3d" data-act="play">Play the opening</button></div>${KEY()}`;
+    <p class="ctr">The tree is centred on <b>${esc(nameOf(focus))}</b>.</p><div class="row"><button class="btn gold" data-act="self">Find yourself</button>${!isStart() ? `<button class="btn" data-act="home">Centre on ${esc(nameOf(T.START))}</button>` : ""}<button class="btn only3d" data-act="play">Play the opening again</button></div>${KEY()}`;
 }
 function pickText(id) {
   const pt = portraitOf(id), pl = birthEv(T.P[id])?.place || T.P[id].events.find(e => e.place)?.place, bio = T.R[id]?.bio?.replace(/\*\*/g, "").split(/\n\s*\n/)[0], rel = relation(focus, id);
@@ -55,10 +56,10 @@ function pickText(id) {
 async function viewOak(id) {
   if (id && id !== focus) { focus = id; store.set(`oak-focus-${TREE.land}`, id); }
   document.title = TITLE; document.body.classList.add("dark");
-  const poster = !id && !store.get(`oak-seen-${TREE.land}`, 0);
-  main.innerHTML = `<section class="stage" data-mode="${poster ? "poster" : "tree"}"><div id="oak"></div>
-      <div class="poster"><h1>${title()}</h1><div class="row"><button class="btn gold" data-act="play">Watch the opening</button><button class="btn" data-act="enter">Go straight to the tree</button></div><p>The opening lasts about a minute and has music.</p></div>
-      <button class="btn skip2" data-act="enter">Skip the opening</button>
+  // The opening plays by itself on arrival, once a visit, and can always be skipped.
+  let want = !id && !played(); played(true); skipped = false;
+  main.innerHTML = `<section class="stage" data-mode="${want && !store.get("oak-flat", false) && !matchMedia("(prefers-reduced-motion: reduce)").matches ? "film" : "tree"}"><div id="oak"></div>
+      <div class="filmbar"><button class="btn" data-act="sound" id="soundBtn" hidden>Turn the music on</button><button class="btn gold" data-act="enter">Skip the opening</button></div>
       <div class="intro" id="intro">${introText()}</div><div id="picked"></div>
       <div class="views" role="group" aria-label="Move around the tree"><button data-v3="whole" aria-pressed="true">The oak</button><button data-v3="branches" aria-pressed="false">Branches</button><button data-v3="roots" aria-pressed="false">Roots</button><button data-v3="land" aria-pressed="false" class="only3d">The land</button><span class="turn"><button data-turn="-1" aria-label="Turn left">↶</button><button data-turn="1" aria-label="Turn right">↷</button><button data-zoom=".8" aria-label="Closer">+</button><button data-zoom="1.25" aria-label="Further away">−</button></span></div>
     </section>
@@ -67,13 +68,14 @@ async function viewOak(id) {
       <div class="places">${topPlaces(6).map(x => `<a href="#/place/${x.pl.key}">${roundel(x.at, 250)}<b>${esc(x.pl.name)}</b><small>${plural(x.n, "person", "people")}</small></a>`).join("")}</div></section>
     ${T.ESSAYS.length ? `<section class="ground"><h2>Family stories</h2>${essayCards()}</section>` : ""}`;
   const stage = $(".stage"), run = ++turn;
-  const o = await mountOak($("#oak"), { focus, poster, onPlace: k => { location.hash = `#/place/${k}`; }, onPick: i => { $("#picked").innerHTML = pickText(i); stage.classList.add("has-pick"); },
-    onState: s => { if (s.mode) { stage.dataset.mode = s.mode; document.body.classList.toggle("film", s.mode === "film"); if (s.mode === "film") ACTS.unpick(); } if (s.view) stage.dataset.view = s.view; if (s.view) document.querySelectorAll("[data-v3]").forEach(x => x.setAttribute("aria-pressed", x.dataset.v3 === s.view)); } });
+  const o = await mountOak($("#oak"), { focus, auto: () => want && !skipped, onPlace: k => { location.hash = `#/place/${k}`; }, onPick: i => { $("#picked").innerHTML = pickText(i); stage.classList.add("has-pick"); },
+    onState: s => { if (s.mode) { stage.dataset.mode = s.mode; document.body.classList.toggle("film", s.mode === "film"); if (s.mode === "film") ACTS.unpick(); } if ("sound" in s && $("#soundBtn")) { $("#soundBtn").hidden = false; $("#soundBtn").textContent = s.sound ? "Turn the music off" : "Turn the music on"; $("#soundBtn").dataset.on = s.sound ? 1 : ""; } if (s.view) stage.dataset.view = s.view; if (s.view) document.querySelectorAll("[data-v3]").forEach(x => x.setAttribute("aria-pressed", x.dataset.v3 === s.view)); } });
   if (run !== turn || !o) { o?.destroy(); return; }
   oak = o; if (oak.kind === "flat") stage.dataset.mode = "tree";
   $("#foot .flat")?.remove(); $("#foot").insertAdjacentHTML("afterbegin", `<p class="flat"><button class="btn" data-act="flat">${oak.kind === "3d" ? "Show the tree flat" : "Show the tree in 3D"}</button></p>`);
 }
-let turn = 0;
+let turn = 0, skipped = false;
+const played = set => { const k = `oak-played-${TREE.land}`; try { if (set) sessionStorage.setItem(k, 1); return !!sessionStorage.getItem(k); } catch (e) { return false; } };
 
 /* ---------- essays ---------- */
 const essayCards = () => `<div class="ecards">${T.ESSAYS.map(x => `<a href="#/essays/${x.id}"><img loading="lazy" src="${esc(media(x.hero))}" alt=""><b>${esc(x.title)}</b><i>${esc(x.sub)}</i><span>${esc(x.intro)}</span></a>`).join("")}</div>`;
@@ -202,7 +204,7 @@ function tell(id) {
 const ACTS = {
   find: findPerson, share, self: findSelf, close: () => dlg.close(),
   bigger() { const on = !document.documentElement.classList.contains("big"); document.documentElement.classList.toggle("big", on); store.set("oak-big", on); $("#bigBtn").setAttribute("aria-pressed", on); oak?.relabel(); },
-  home: () => { location.hash = `#/oak/${T.START}`; }, play: () => { ACTS.unpick(); oak?.play(); }, enter: () => oak?.enter(), centre: b => { dlg.open && dlg.close(); const h = `#/oak/${b.dataset.id}`; location.hash === h ? route() : location.hash = h; },
+  home: () => { location.hash = `#/oak/${T.START}`; }, play: () => { ACTS.unpick(); oak?.play(); }, enter: () => { skipped = true; if (oak) oak.enter(); else { $(".stage").dataset.mode = "tree"; document.body.classList.remove("film"); } }, sound: b => { const on = !b.dataset.on; store.set("oak-quiet", !on); oak?.sound(on); }, centre: b => { dlg.open && dlg.close(); const h = `#/oak/${b.dataset.id}`; location.hash === h ? route() : location.hash = h; },
   unpick() { oak?.clear(); if ($("#picked")) $("#picked").innerHTML = ""; $(".stage")?.classList.remove("has-pick"); },
   "find-pick": b => { dlg.close(); location.hash = `#/person/${b.dataset.id}`; }, "self-pick": b => ACTS.centre(b),
   copy: async b => { try { await navigator.clipboard.writeText(b.dataset.u); b.textContent = "Copied"; } catch (e) { b.insertAdjacentHTML("afterend", `<code>${esc(b.dataset.u)}</code>`); b.remove(); } },
@@ -227,10 +229,10 @@ function route() {
 document.addEventListener("keydown", e => { if (e.key === "Escape" && oak?.mode === "film") oak.enter(); });
 window.__oak = () => oak;      // used by the picture tests
 if (store.get("oak-big", false)) { document.documentElement.classList.add("big"); $("#bigBtn").setAttribute("aria-pressed", true); }
-document.title = TITLE; $(".brand").textContent = TREE.brand;
+document.documentElement.style.setProperty("--weave", weaveBand("#f4f2e9", "#c08f24")); document.title = TITLE; $(".brand").textContent = TREE.brand;
 load().then(() => {
   focus = store.get(`oak-focus-${TREE.land}`, ""); focus = T.P[focus] || T.F[focus] ? focus : T.START; if (!T.ESSAYS.length) $("[data-v=essays]").remove();
   $("#foot").innerHTML = `<p>Compiled by John McCarthy from family papers, archives and record indexes. Tree data updated ${esc(T.D.exported)}.${SIDE ? "" : ` <a href="../">Open the original site</a>`}</p>
     <p>Maps: Ordnance Survey of Ireland and John Bartholomew (1940), from the collections of the <a href="https://maps.nls.uk/" target="_blank" rel="noopener">National Library of Scotland</a>. Shape of the land: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Terrain Tiles</a>. The opening music was made for this site. Census returns: National Archives of Ireland. Record pictures link to their originals. Place photographs are credited beside each one.</p>`;
-  addEventListener("hashchange", route); route(); if (!store.get(`oak-seen-${TREE.land}`, 0)) music();
+  addEventListener("hashchange", route); if (!played()) music(); route();
 }).catch(e => { console.error(e); main.innerHTML = `<p class="loading">The family tree could not be opened. Check your internet connection, then reload the page.</p>`; });
