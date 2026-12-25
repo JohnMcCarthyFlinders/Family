@@ -48,7 +48,7 @@ body.locked{background:linear-gradient(#0d141d 20%,#2a2a2c 52%,#6b4327 74%,#1a15
 
 /* the oak: a dusk scene with the page's own panels laid over it */
 body.dark{background:#10161c}
-body.dark>header{position:absolute;left:0;right:0;top:0;z-index:5;border:0;color:#f4ecd8;background:linear-gradient(rgba(10,14,19,.78),rgba(10,14,19,0));padding-bottom:1.6rem}
+body.dark>header{position:absolute;left:0;right:0;top:0;z-index:5;border:0;color:#f4ecd8;background:linear-gradient(rgba(10,14,19,.84),rgba(10,14,19,.62) 55%,rgba(10,14,19,0));padding-bottom:1.6rem}
 body.dark>header .brand,body.dark>header nav a,body.dark>header nav button{color:#f4ecd8}
 body.dark>header nav a:hover,body.dark>header nav button:hover,body.dark>header [aria-pressed=true]{background:rgba(244,236,216,.16)}
 body.film>header,body.film #foot,.film .ground{visibility:hidden}
@@ -56,7 +56,7 @@ body.dark #foot,body.dark .ground{background:var(--vellum)}body.dark .ground{max
 .stage{position:relative;height:100svh;min-height:34rem;overflow:hidden;background:linear-gradient(#0d141d 20%,#2a2a2c 48%,#6b4327 60%,#1a1511 75%);color:#f4ecd8}
 #oak{position:absolute;inset:0}
 #oak canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
-.stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,transparent 52%,rgba(6,8,12,.62))}
+.stage canvas{position:relative;z-index:-2}.stage #oak::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,transparent 60%,rgba(6,8,12,.42)),linear-gradient(0deg,rgba(7,9,12,.42),transparent 34%)}@media (min-width:900px){.stage #oak::after{background:radial-gradient(ellipse at 50% 46%,transparent 60%,rgba(6,8,12,.42)),radial-gradient(ellipse 46rem 34rem at 0 100%,rgba(7,9,12,.80),rgba(7,9,12,.55) 45%,transparent 78%)}}
 .stage>*{z-index:2}.stage #oak{z-index:0}#picked{z-index:3!important}.card{z-index:3}
 .stage .btn{border-color:rgba(244,236,216,.6);color:#f4ecd8;background:rgba(16,20,25,.5)}.stage .btn:hover{background:rgba(244,236,216,.2)}
 .stage .btn.gold{background:#d9a63a;border-color:#d9a63a;color:#221a0c;font-weight:700}.stage .btn.gold:hover{background:#ebbd57}

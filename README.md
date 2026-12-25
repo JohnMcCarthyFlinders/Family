@@ -5,7 +5,7 @@ A bespoke viewer for the McCarthy Family Tree, exported from Ancestry as GEDCOM.
 **Live site:** https://johnmccarthyflinders.github.io/Family/
 **The illustrated site (same data, three addresses):**
 - https://johnmccarthyflinders.github.io/Family/kennington/ : The Irish Kennington family tree
-- https://johnmccarthyflinders.github.io/Family/mccarthy/ : The Irish McCarthy family tree
+- https://johnmccarthyflinders.github.io/Family/mccarthy/ : The McCarthy family tree
 - https://johnmccarthyflinders.github.io/Family/oak/ : both together (John's own)
 
 ## The illustrated site (`oak/`, `kennington/`, `mccarthy/`)
@@ -17,13 +17,14 @@ It has no data of its own: it reads `data/` and `media/`, so a correction shows 
 | `layout.js` | works out where each person goes on the oak, from the data |
 | `lands.js` | the three landscapes and the home places in the opening (add or change a stop here) |
 | `world.js`, `minis.js` | draw the land, sky, oak and small buildings (three.js) |
+| `shade.js` | light, air and materials: sun, sky, cloud, water, stone, slate, thatch, bark, leaves |
 | `post.js` | the camera's eye: focus, glow, sunbeams, film colour (dropped by itself on slow devices) |
 | `weave.js` | the three-strand plait on the title cards and page header |
 | `oak.js` | the opening film (plays by itself once a visit, with a Skip button), camera, labels, touch and mouse |
 | `flat.js` | the plain drawing, for devices without 3D |
 | `app.js`, `style.css` | the pages, windows and look |
 | `maps.js` | the old maps on people's pages (tiles from the National Library of Scotland, loaded by the visitor's browser) |
-| `land/`, `audio/` | relief maps (made by `tools/land/bake.py`) and the opening music (written for the site: `tools/land/music.py`) |
+| `land/`, `audio/` | printed map, satellite picture and heights (made by `tools/land/bake.py`, then `tools/land/land.py`; the satellite pictures are EOxCloudless 2023, CC BY-NC-SA 4.0, so keep the site non-commercial and keep the credit at the foot of the page) and the opening music (written for the site: `tools/land/music.py`) |
 | `initials.js` | dotted capitals, made by `tools/oak_initials.py` |
 
 No build step. Text is never smaller than 12 pt (16 px). `lib/three.min.js` is three.js 0.188 cut down with esbuild to the parts `world.js` imports: to use another part, rebuild it.

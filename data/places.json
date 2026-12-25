@@ -418,5 +418,15 @@
    "blackbog"
   ],
   "blurb": "A farm near Kilmoganny, and the home of Percy Kennington and Olivia Carr, who raised their six children here. The Daniel family farmed it before them: Robert Daniel married Ellie Kennington in 1919, and Blackbog later passed to her nephew Percy. The Kilmoganny Harriers held their point-to-point races here in the 1920s and 1930s."
+ },
+ {
+  "key": "slievenamon",
+  "own": true,
+  "name": "Slievenamon, Co. Tipperary",
+  "match": [
+   "slievenamon"
+  ],
+  "blurb": "The mountain that stands over this country, 721 metres high. In Irish it is Sliabh na mBan, the mountain of the women: the story goes that Fionn mac Cumhaill promised to marry whichever woman was first to reach the top, and showed Gráinne a short cut. An ancient burial cairn stands on the summit, and the song “Slievenamon” is the anthem of Tipperary.",
+  "at": [52.43, -7.563]
  }
 ]

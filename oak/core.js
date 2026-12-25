@@ -5,8 +5,8 @@ export const T = {};                       // P people, F families, S sources, H
    family's own tree never mentions the other. */
 export const TREE = {
   maternal: { side: "maternal", land: "kennington", dir: "kennington", brand: "Kennington", a: "The Irish", big: "Kennington", b: "family tree" },
-  paternal: { side: "paternal", land: "mccarthy", dir: "mccarthy", brand: "McCarthy", a: "The Irish", big: "McCarthy", b: "family tree" },
-  "": { side: "", land: "both", dir: "oak", brand: "Our family", a: "The Irish", big: "Kennington and McCarthy", b: "family tree" },
+  paternal: { side: "paternal", land: "mccarthy", dir: "mccarthy", brand: "McCarthy", a: "The", big: "McCarthy", b: "family tree" },
+  "": { side: "", land: "both", dir: "oak", brand: "Our family", a: "The", big: "Kennington and McCarthy", b: "family tree" },
 }[document.documentElement.dataset.side || ""];
 export const SIDE = TREE.side;
 export const TITLE = `${TREE.a} ${TREE.big} ${TREE.b}`;

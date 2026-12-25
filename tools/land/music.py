@@ -1,6 +1,6 @@
-"""The opening music: an original slow air in D dorian for harp, low whistle, strings, voices and bodhran. 54 seconds."""
+"""The opening music: an original slow air in D dorian for harp, low whistle, strings, voices and bodhran. 58 seconds."""
 import numpy as np, wave, sys
-SR=44100; LEN=56; n=SR*LEN; rng=np.random.default_rng(7)
+SR=44100; LEN=60; n=SR*LEN; rng=np.random.default_rng(7)
 dry=np.zeros((n,2)); wet=np.zeros((n,2))
 f=lambda m:440*2**((m-69)/12)
 def put(x,t,g,pan=0,send=.4):
@@ -55,35 +55,35 @@ def drone(t0,d,g):
     x=lp(x,520)*(1+.18*np.sin(2*np.pi*.11*t)); put(x*env(L,3.5,5),t0,g*.05,0,.35)
 B=2.0; q=B/6                                       # a bar of 6/8 lasts two seconds
 CH={'Dm':(38,50,57,62,65),'C':(36,48,55,60,64),'G':(43,50,55,59,62),'Am':(45,52,57,60,64),'F':(41,48,53,57,60),'Bb':(46,53,58,62,65),'D5':(38,50,57,62,69)}
-seq=['Dm','Dm','C','Dm','Dm','C','G','Am','Dm','F','C','G','Dm','F','G','Am','Am','Dm','F','C','G','D5','D5','D5']
-drone(0,47,1.0)
+seq=['Dm','Dm','C','Dm','Dm','C','G','Am','Dm','F','C','G','Dm','F','Bb','C','Dm','G','Am','Dm','F','C','G','D5','D5','D5']
+drone(0,51,1.0)
 for b,c in enumerate(seq):
     ch=CH[c]; t=b*B
-    if b<22:
+    if b<24:
         pat=[0,2,3,4,3,2] if b%2==0 else [0,2,4,3,2,3]; g=.17 if b<8 else .15
         for k,p in enumerate(pat):
             if b<1 and k%2: continue
-            put(harp(ch[p]+12,b=.5 if b<16 else .62),t+k*q+rng.normal(0,.008),g*(1 if k in(0,3) else .72),(-.45+k*.16),.7)
+            put(harp(ch[p]+12,b=.5 if b<18 else .62),t+k*q+rng.normal(0,.008),g*(1 if k in(0,3) else .72),(-.45+k*.16),.7)
 # the air: eighth notes, D dorian (no C sharp, B natural)
 A1=[(69,2),(67,1),(65,2),(64,1),(62,3),(60,1),(62,1),(64,1),(65,2),(67,1),(69,2),(65,1),(64,5),(None,1)]
 A2=[(69,2),(72,1),(74,2),(72,1),(69,2),(67,1),(65,2),(67,1),(69,1),(67,1),(64,1),(60,2),(64,1),(62,5),(None,1)]
 whistle([(m,d*q) for m,d in A1],4*B,.115); whistle([(m,d*q) for m,d in A2],8*B,.125)
-for b,c in list(enumerate(seq))[6:17]:
-    ch=CH[c]; strings([ch[1],ch[2],ch[3]],b*B-.35,B+1.5,.5+.045*(b-6),.8,1.2,900+90*(b-6))
-for b in range(7,17):                              # the bodhran: a heartbeat, then a gathering
-    g=.16+.022*(b-7); drum(b*B,g); drum(b*B+3*q,g*.62)
-    if b>11: [drum(b*B+k*q,g*.33,96,True) for k in(1,2,4,5)]
-for k in range(12): drum(16.5*B+k*q/2*.5+0,.10+.02*k,88,True)
+for b,c in list(enumerate(seq))[6:19]:
+    ch=CH[c]; strings([ch[1],ch[2],ch[3]],b*B-.35,B+1.5,.5+.038*(b-6),.8,1.2,900+76*(b-6))
+for b in range(7,19):                              # the bodhran: a heartbeat, then a gathering
+    g=.16+.019*(b-7); drum(b*B,g); drum(b*B+3*q,g*.62)
+    if b>13: [drum(b*B+k*q,g*.33,96,True) for k in(1,2,4,5)]
+for k in range(12): drum(18.5*B+k*q/2*.5+0,.10+.02*k,88,True)
 # the oak rises
-T=17*B
+T=19*B
 drum(T,.62,58); drum(T+.02,.4,46)
-for b,c in list(enumerate(seq))[17:21]:
+for b,c in list(enumerate(seq))[19:23]:
     ch=CH[c]; strings([ch[0],ch[1],ch[2],ch[3]],b*B-.25,B+1.4,1.15,.5,1.2,2300); strings([ch[3]+12,ch[4]+12],b*B-.25,B+1.4,.55,.6,1.2,2600); voices([ch[3],ch[4],ch[2]+12],b*B-.3,B+1.9,.8)
     drum(b*B,.42,64); drum(b*B+3*q,.27); [drum(b*B+k*q,.12,96,True) for k in(1,2,4,5)]
 C1=[(74,2),(72,1),(69,2),(67,1),(69,2),(72,1),(74,2),(77,1),(76,2),(74,1),(72,2),(71,1),(74,2),(71,1),(67,2),(69,1)]
 whistle([(m,d*q) for m,d in C1],T,.15); whistle([(m-12,d*q) for m,d in C1],T,.06)
 # the title: an open fifth, then only the harp
-T=21*B; drum(T,.55,55); strings([38,50,57,62],T-.1,9.5,1.1,.4,7.5,1900); strings([69,74],T-.1,9,.5,.8,7,2300); voices([62,69,74],T-.2,9,.75)
+T=23*B; drum(T,.55,55); strings([38,50,57,62],T-.1,9.5,1.1,.4,7.5,1900); strings([69,74],T-.1,9,.5,.8,7,2300); voices([62,69,74],T-.2,9,.75)
 whistle([(74,5*q),(72,q),(69,8*q)],T+.4,.10)
 for k,m in enumerate([50,57,62,69,74,69,62,57,50]): put(harp(m,5),T+6.2+k*.42,.15*(1-.04*k),-.4+.1*k,.9)
 put(harp(38,6),T+10.2,.2,0,.8)

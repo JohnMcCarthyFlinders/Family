@@ -146,12 +146,12 @@ function viewPerson(id) {
 function viewPlace(key) {
   const pl = T.PL.find(x => x.key === key); if (!pl) return viewOak();
   const here = e => e.place && (pl.own ? pl.match.some(m => e.place.toLowerCase().includes(m)) : placeFor(e.place) === pl), who = Object.keys(T.P).filter(i => !T.P[i].living && T.P[i].events.some(here)).sort(byBirth);
-  const spots = new Map(); who.forEach(i => T.P[i].events.forEach(e => { const g = geo(e.place); if (g && here(e)) { const k = `${g.lat},${g.lon}`; if (!spots.has(k)) spots.set(k, { g, place: e.place, n: spots.size + 1, evs: [] }); } }));
+  const spots = new Map(); if (pl.at) { T.GEO[pl.name] ??= { lat: pl.at[0], lon: pl.at[1], q: pl.name }; spots.set("at", { g: T.GEO[pl.name], place: pl.name, n: 1, evs: [] }); } who.forEach(i => T.P[i].events.forEach(e => { const g = geo(e.place); if (g && here(e)) { const k = `${g.lat},${g.lon}`; if (!spots.has(k)) spots.set(k, { g, place: e.place, n: spots.size + 1, evs: [] }); } }));
   document.title = `${pl.name}: ${TITLE}`;
   main.innerHTML = `<article class="page"><header class="ph"><p class="crumb"><a href="#/">Back to the oak</a></p><h1>${esc(pl.name.split(",")[0])}</h1><p class="yrs">${esc(pl.name.split(",").slice(1).join(",").trim())}</p></header>
     <div class="top ${pl.img ? "" : "one"}"><div class="bio">${opening(pl.blurb || pl.name)}</div>${pl.img ? `<figure class="portrait"><img src="${esc(commons(pl.img.file, 640))}" alt="${esc(pl.name)}"><figcaption>${esc(pl.name)}<small>${esc(pl.img.author)}, ${esc(pl.img.licence)}, <a href="${esc(commonsPage(pl.img.file))}" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure>` : ""}</div>
     ${spots.size ? `<section class="life"><h2>On the old maps</h2><div class="mapbox tall"><div class="eras" role="group" aria-label="Choose the map"></div><div id="map"></div></div></section>` : ""}
-    <section class="fam"><h2>${plural(who.length, "person", "people")} with a record here</h2><div class="kids many">${who.map(i => person(i)).join("")}</div></section></article>`;
+    ${who.length ? `<section class="fam"><h2>${plural(who.length, "person", "people")} with a record here</h2><div class="kids many">${who.map(i => person(i)).join("")}</div></section>` : ""}</article>`;
   if (spots.size) lifeMap($("#map"), $(".eras"), [...spots.values()], { path: false }).then(m => lifemap = m).catch(() => {});
 }
 
@@ -233,6 +233,6 @@ document.documentElement.style.setProperty("--weave", weaveBand("#f4f2e9", "#c08
 load().then(() => {
   focus = store.get(`oak-focus-${TREE.land}`, ""); focus = T.P[focus] || T.F[focus] ? focus : T.START; if (!T.ESSAYS.length) $("[data-v=essays]").remove();
   $("#foot").innerHTML = `<p>Compiled by John McCarthy from family papers, archives and record indexes. Tree data updated ${esc(T.D.exported)}.${SIDE ? "" : ` <a href="../">Open the original site</a>`}</p>
-    <p>Maps: Ordnance Survey of Ireland and John Bartholomew (1940), from the collections of the <a href="https://maps.nls.uk/" target="_blank" rel="noopener">National Library of Scotland</a>. Shape of the land: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Terrain Tiles</a>. The opening music was made for this site. Census returns: National Archives of Ireland. Record pictures link to their originals. Place photographs are credited beside each one.</p>`;
+    <p>Maps: Ordnance Survey of Ireland and John Bartholomew (1940), from the collections of the <a href="https://maps.nls.uk/" target="_blank" rel="noopener">National Library of Scotland</a>. Satellite picture of the land: EOxCloudless <a href="https://cloudless.eox.at" target="_blank" rel="noopener">https://cloudless.eox.at</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data [2023]), <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>, retouched for this site. Shape of the land: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Terrain Tiles</a>. The opening music was made for this site. Census returns: National Archives of Ireland. Record pictures link to their originals. Place photographs are credited beside each one.</p>`;
   addEventListener("hashchange", route); if (!played()) music(); route();
 }).catch(e => { console.error(e); main.innerHTML = `<p class="loading">The family tree could not be opened. Check your internet connection, then reload the page.</p>`; });

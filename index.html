@@ -1390,7 +1390,7 @@ function route(){
 const SIDE = (() => { const s = new URLSearchParams(location.search).get("side"); return s === "paternal" || s === "maternal" ? s : ""; })();
 const SIDE_NAME = {paternal: "Father's side", maternal: "Mother's side"};
 /* A link to one side is that family's own tree, and does not name the other. */
-const TREE_NAME = {paternal: "The Irish McCarthy Family Tree", maternal: "The Irish Kennington Family Tree"}[SIDE] || "";
+const TREE_NAME = {paternal: "The McCarthy Family Tree", maternal: "The Irish Kennington Family Tree"}[SIDE] || "";
 if (TREE_NAME) document.title = TREE_NAME;
 const DD = SIDE ? `data/${SIDE}/` : "data/";
 /* ---- Password gate. The published copy of the site (gh-pages branch) holds only encrypted data

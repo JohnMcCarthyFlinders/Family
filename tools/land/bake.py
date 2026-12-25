@@ -1,4 +1,5 @@
-"""How the relief maps in oak/land/ were made (25 Dec 2026). Kept as a record; it needs its captures to run again.
+"""First step for oak/land/ (25 Dec 2026): stitches the printed map and a first elevation grid. land.py makes the final
+pictures from them. The relief pictures this script itself drew are no longer used. Kept as a record; it needs its captures to run again.
 
 Print:  John Bartholomew's quarter-inch map of Ireland, 1940, from the National Library of Scotland
         (https://mapseries-tilesets.s3.amazonaws.com/ireland/bartholomew/{z}/{x}/{-y}.png, zoom 12).

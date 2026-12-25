@@ -78,7 +78,7 @@ def main():
                 low = " | ".join(spots).lower()
                 d.update(essays=[e for e in whole["essays"] if e.get("side") in (None, "", side)], places=[p for p in whole["places"] if any(m in low for m in p["match"])],
                          geo={k: v for k, v in whole["geo"].items() if k in {s.strip() for s in spots}})
-                d["tree"]["name"] = {"paternal": "The Irish McCarthy Family Tree", "maternal": "The Irish Kennington Family Tree"}[side]
+                d["tree"]["name"] = {"paternal": "The McCarthy Family Tree", "maternal": "The Irish Kennington Family Tree"}[side]
             blob = json.dumps({**whole, **d}, ensure_ascii=False, separators=(",", ":")).encode()
             enc(gzip.compress(blob, 9), f"{OUT}/oak/data/{side or 'all'}.bin")
         for family in ("kennington", "mccarthy"):      # one small page each; everything else is shared with oak/
