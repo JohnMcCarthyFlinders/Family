@@ -3,6 +3,23 @@
 A bespoke viewer for the McCarthy Family Tree, exported from Ancestry as GEDCOM.
 
 **Live site:** https://johnmccarthyflinders.github.io/Family/
+**The family oak (second site, same data):** https://johnmccarthyflinders.github.io/Family/oak/
+
+## The family oak (`oak/`)
+An illustrated alternative to the original site. It has no data of its own: it reads `data/` and `media/`, so a correction shows on both sites after one publish. Same password, same `?side=paternal` and `?side=maternal` links, same `#/person/<id>` addresses.
+
+| File | What it does |
+|---|---|
+| `core.js` | password gate, reading the data, relationships, places |
+| `layout.js` | works out where each person goes on the tree, from the data |
+| `oak3d.js`, `flat.js` | draw that layout in 3D (three.js) or flat |
+| `oak.js` | camera, labels, touch and mouse |
+| `app.js`, `style.css` | the pages, windows and look |
+| `maps.js` | old Ordnance Survey maps (tiles from the National Library of Scotland, loaded by the visitor's browser) |
+| `initials.js` | dotted capitals, made by `tools/oak_initials.py` |
+
+No build step. Text is never smaller than 12 pt (16 px); `1rem` is 18 px. Libraries, fonts and the ground maps are kept in the folder. `lib/three.min.js` is three.js 0.188 cut down with esbuild to the parts `oak3d.js` imports: to use another part, rebuild it.
+`tools/publish.py` copies the folder and adds `oak/data/*.bin` (the data compressed, then encrypted). Essays still open on the original site.
 
 ## Views
 - **Person** – life events with sources, parents, spouses, children, siblings, and relationship to the home person

@@ -11,7 +11,6 @@ Repo `JohnMcCarthyFlinders/Family`, clone at `/home/claude/family` (`add_repo` i
 - "Add what you know" is live: a button on each full entry opens the visitor's own email app, addressed to John, subject "Family site: ...". His address is only in the `CONTACT_EMAIL` secret. **Never commit it: the repo is public.** John was offered help going through the emails as they arrive.
 - **The repo is public** and holds the data unencrypted; only the live site has the password. Whether to change that is John's decision. Making it private may stop GitHub Pages, depending on his plan.
 - Offered and not answered: a check in mid-January of the Virtual Record Treasury (section 5). Nothing is scheduled.
-- A redesign of the site was once mentioned. No brief was given.
 
 ## 2. Standing rules
 - **Never publish the live site.** John runs https://github.com/JohnMcCarthyFlinders/Family/actions/workflows/publish.yml himself.
@@ -44,6 +43,8 @@ Repo `JohnMcCarthyFlinders/Family`, clone at `/home/claude/family` (`add_repo` i
 - One file, `index.html` (CSS, HTML, plain JavaScript, no build step); D3 7.9, Leaflet 1.9.4. Views are chosen by the address hash in `route()`.
 - `publish.py` copies only `index.html`, `media/` and `data/**/*.json`. If CSS, JS or other files are added, teach it to copy them.
 - Any redesign must keep: the password gate; `?side=paternal` and `?side=maternal`; `#/person/<id>`, `#/chart/<id>`, `#/essays/<id>` and merged ids; certainty colours (dark green proven, bright green probable, orange tentative, never red); the map showing only people linked to John; "Tidied in this viewer"; the "Add what you know" button; original photographs, not colourised.
+
+**The family oak** (`oak/`, begun 25 Dec 2026) is a second site on the same data, at `/Family/oak/`; the original stays as it is. See "The family oak" in `README.md`. John's brief: oak with roots (ancestors) and branches (cousins), pale vellum, Irish manuscript touches, nothing under 12 pt, old townland maps, "Find yourself" with the note that most living relatives are not on the tree. Pages for his parents, grandparents and all their descendants carry the "older generations so far" note (`recentRelatives` in `core.js`). First version: opening page, 3D oak, person and place pages. Still to come if he likes the style: essays, whole-family map, lifespans and indexes.
 
 ## 5. Open research
 Full lists: `TODO_later.md` (Ireland trip; websites to recheck).

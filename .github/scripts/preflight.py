@@ -76,6 +76,15 @@ except FileNotFoundError:
 except Exception as e:
     die(f"data/essays.json could not be read: {e}")
 
+# 3c. The oak (second site) must be whole.
+if os.path.isdir("oak"):
+    need = ["index.html", "style.css", "app.js", "core.js", "oak.js", "oak3d.js", "flat.js", "layout.js", "maps.js", "initials.js",
+            "lib/three.min.js", "lib/leaflet.js", "lib/leaflet.css", "img/ground-both.webp", "img/ground-paternal.webp", "img/ground-maternal.webp"]
+    gone = [f for f in need if not os.path.exists("oak/" + f)]
+    print(f"oak: {len(need) - len(gone)} of {len(need)} files present")
+    if gone:
+        die(f"the oak site is missing files: {gone}")
+
 # 4. The new site must not be dramatically smaller than the one already live.
 #    This is the guard against publishing a half-built or wrongly-checked-out tree.
 media = sum(len(fs) for _, _, fs in os.walk("media"))

@@ -3,6 +3,8 @@
 The working repo (main) keeps the plain data and all research files. The repo is PUBLIC (checked 25 Dec 2026).
 GitHub Pages serves only the gh-pages branch, which this script rebuilds from scratch:
   index.html, media/, robots.txt, and every data/**/*.json encrypted as *.json.enc.
+  oak/ (the second site, "The McCarthy family oak") with its data as three small files,
+  oak/data/{all,paternal,maternal}.bin: the same JSON, compressed and then encrypted.
 Encryption: AES-256-GCM with a key from the family password (PBKDF2-SHA256), as the
 browser code in index.html expects. data/crypt.json holds the salt and iteration count;
 data/check.enc lets the page test a password.
@@ -12,7 +14,7 @@ The script asks for the family password (typed twice, hidden). SITE_PASSWORD=...
 for scripted runs, but typing it at the prompt keeps it out of the shell history.
 The password is John McCarthy's choice; ask him for it. It is never written to the repo.
 """
-import base64, getpass, json, os, shutil, subprocess, sys
+import base64, getpass, gzip, json, os, shutil, subprocess, sys
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.hazmat.primitives import hashes
@@ -63,11 +65,22 @@ def main():
         print('Note: CONTACT_EMAIL is not set, so the "Add what you know" button will not appear.', file=sys.stderr)
     shutil.copy(os.path.join(REPO, "index.html"), OUT)
     shutil.copytree(os.path.join(REPO, "media"), OUT + "/media")
+    # The oak: the same data and media, so the two sites can never disagree.
+    oak = os.path.join(REPO, "oak")
+    if os.path.isdir(oak):
+        shutil.copytree(oak, OUT + "/oak", ignore=shutil.ignore_patterns("data"))
+        read = lambda *p: json.load(open(os.path.join(REPO, "data", *p), encoding="utf-8"))
+        whole = {k: read(k + ".json") for k in ("places", "geo", "essays")}
+        for side in ("", "paternal", "maternal"):
+            d = {k: read(side, k + ".json") for k in ("tree", "research", "media", "religion", "evidence", "pics", "certainty")}
+            blob = json.dumps({**d, **whole}, ensure_ascii=False, separators=(",", ":")).encode()
+            enc(gzip.compress(blob, 9), f"{OUT}/oak/data/{side or 'all'}.bin")
     open(OUT + "/robots.txt", "w").write("User-agent: *\nDisallow: /\n")
     open(OUT + "/.nojekyll", "w").write("")
     # Nothing readable may leave: the only plain JSON allowed is crypt.json (salt and iteration count).
     plain = [os.path.relpath(os.path.join(r, f), OUT) for r, _, fs in os.walk(OUT + "/data") for f in fs
              if not f.endswith(".enc") and f != "crypt.json"]
+    plain += [os.path.relpath(os.path.join(r, f), OUT) for r, _, fs in os.walk(OUT + "/oak") for f in fs if f.endswith((".json", ".gz", ".ged"))]
     if plain:
         sys.exit(f"Refusing to publish: unencrypted files in the output: {plain}")
     chk = open(OUT + "/data/check.enc", "rb").read()
