@@ -100,7 +100,7 @@ export async function mountOak(box, { focus, auto, onPick, onPlace, onState }) {
   const wanted = g => g.cls === "town" ? cur === "land" : cur === "land" ? false : cur === "roots" ? g.cls === "anc" || !D3 : g.cls === "me" ? cur === "whole" : g.cls === "anc" ? !D3 : cur === "branches" || g.rank < 20;
   function place() {
     const used = [], still = !anim || anim.at + anim.ms * .8 < performance.now();
-    for (const g of tags) { const s = eng.project(g.p, W, H, g.world), x = s[0] - g.w / 2, y = s[1] - g.h / 2 + g.dy, ok = grow > .95 && still && wanted(g) && s[2] < 1 && x > 4 && x + g.w < W - 4 && y > 64 && y + g.h < H - 70 && !used.some(u => x < u[2] + 6 && x + g.w > u[0] - 6 && y < u[3] + 3 && y + g.h > u[1] - 3);
+    for (const g of tags) { const s = eng.project(g.p, W, H, g.world), x = g.cls === "town" ? clamp(s[0] - g.w / 2, 6, W - g.w - 6) : s[0] - g.w / 2, y = s[1] - g.h / 2 + g.dy, ok = grow > .95 && still && wanted(g) && s[2] < 1 && x > 4 && x + g.w < W - 4 && y > 64 && y + g.h < H - 70 && !used.some(u => x < u[2] + 6 && x + g.w > u[0] - 6 && y < u[3] + 3 && y + g.h > u[1] - 3);
       if (ok) { used.push([x, y, x + g.w, y + g.h]); g.b.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; } g.b.classList.toggle("off", !ok); }
     if (tip.i >= 0) { const s = eng.project(lay.nodes[tip.i].p, W, H); tip.el.style.transform = `translate(${clamp(s[0] - tip.el.offsetWidth / 2, 6, W - tip.el.offsetWidth - 6)}px,${Math.max(66, s[1] - tip.el.offsetHeight - 22)}px)`; }
   }
