@@ -1,4 +1,4 @@
-/* Works out where everyone goes on the oak. No drawing here: oak3d.js and flat.js both use the result.
+/* Works out where everyone goes on the oak. No drawing here: world.js draws the result.
 
    Roots     the direct ancestors of the person at the centre, father's side to the left, mother's to the right
    Branches  everyone descended from those ancestors: own children, brothers and sisters, cousins, and their partners
@@ -8,6 +8,7 @@
    tubes  {pts:[[x,y,z]...], r0, r1, t0, t1}                                 t  = 0 at the trunk, 1 at the tips
    limbs  {p, a, b, n}                                                      the couple a branch descends from */
 
+import { tidy } from "./tidy.js";
 const add = (a, b, k = 1) => [a[0] + b[0] * k, a[1] + b[1] * k, a[2] + b[2] * k];
 const len = a => Math.hypot(a[0], a[1], a[2]);
 const unit = a => { const l = len(a) || 1; return [a[0] / l, a[1] / l, a[2] / l]; };
@@ -53,27 +54,20 @@ export function layout(P, F, focus, cert) {
     return { id, g, ch, w: Math.max(1, ch.reduce((s, c) => s + c.w, 0)) };
   };
   const pedigree = weigh(focus, 0, new Set([focus]));
-  const depth = g => g <= 5 ? 1.6 * g : 8 + .42 * (g - 5);
-  const width = g => [0, 2.7, 5, 7, 8, 8.6][Math.min(g, 5)];
-  let wob = 0;
+  // every generation is the same distance below the last, however old
+  const STEP = 1.62, flat = tidy(pedigree), k = Math.min(1.16, 17.5 / Math.max(1, flat.max - flat.min));
   nodes.push({ id: focus, p: [0, 1.75, .82], kind: "focus", gen: 0, lv: linkUp(focus), t: 0 });
-  const oneSide = pedigree.ch.length === 1;
-  (function dig(n, a, b, pos, r) {
-    if (!n.ch.length) return;
-    const tot = n.ch.reduce((s, c) => s + c.w ** .8, 0); let at = a;
-    // the two parents always have half the ground each, so the sides stay left and right
-    n.ch.forEach((c, i) => {
-      const share = n.g === 0 && n.ch.length === 2 ? .5 : c.w ** .8 / tot, a1 = at, b1 = at + (b - a) * share; at = b1;
-      const g = c.g, mid = (a1 + b1) / 2;
-      const p = [mid * width(g) * (oneSide && g === 1 ? 0 : 1) + (g > 5 ? Math.sin(g * 1.3) * .35 : Math.sin(g * 5 + mid * 9) * .12), -depth(g), g < 2 ? .3 : (((wob++ % 3) - 1) * .8 + .2 + (g > 5 ? Math.sin(g * 1.9) * .5 : 0))];
-      const rr = Math.min(.3, .036 * Math.sqrt(1 + c.w * 1.9)), l = depth(g) - depth(g - 1);
+  const oneSide = pedigree.ch.length === 1, last = Math.max(1, flat.depth); let wob = 0;
+  (function dig(n, pos, r) {
+    n.ch.forEach(c => {
+      const g = c.g, p = [c.x * k * (g === 1 ? .6 : g === 2 ? .84 : 1), -STEP * g, g < 2 ? .3 : ((wob++ % 3) - 1) * .5 + .2], rr = Math.min(.3, .040 * Math.sqrt(1 + c.w * 1.9));
       seen.add(c.id); order.push(c.id);
-      nodes.push({ id: c.id, p, kind: "root", gen: g, lv: link(n.id, c.id), t: Math.min(1, g / 7) });
-      const start = n.g ? pos : [oneSide ? 0 : mid * .8, .05, 0];
-      tubes.push({ pts: bez(start, add(start, [0, -l * .55, 0]), add(p, [0, l * .5, 0]), p, 12), r0: n.g ? Math.min(r * .92, rr * 1.5) : .46, r1: rr * .82, t0: Math.min(1, (g - 1) / 7), t1: Math.min(1, g / 7), root: 1 });
-      dig(c, a1, b1, p, rr);
+      nodes.push({ id: c.id, p, kind: "root", gen: g, lv: link(n.id, c.id), t: Math.min(1, g / last) });
+      const start = n.g ? pos : [oneSide ? 0 : Math.sign(c.x) * .42, .05, 0];
+      tubes.push({ pts: bez(start, add(start, [0, -STEP * .55, 0]), add(p, [0, STEP * .5, 0]), p, 12), r0: n.g ? Math.min(r * .92, rr * 1.5) : .46, r1: rr * .82, t0: (g - 1) / last, t1: g / last, root: 1 });
+      dig(c, p, rr);
     });
-  })(pedigree, -1, 1, [0, 0, 0], .5);
+  })(pedigree, [0, 0, 0], .5);
 
   /* ---- branches ---- */
   const size = new Map();
@@ -148,5 +142,5 @@ export function layout(P, F, focus, cert) {
     if (n.kind === "leaf") n.t = tt(n.p);
     if (n.kind === "spouse") { const m = n.mate, a = 2.2 + n.k * 1.9; n.p = add(m.p, [Math.cos(a) * .36, -.16, .3 * Math.sin(a)]); n.t = tt(n.p); delete n.mate; }
   }
-  return { nodes, tubes, limbs: limbs.map(l => ({ p: l.node.p, a: l.a, b: l.b, n: l.n, gen: l.gen, side: l.side })), count: seen.size, sided: oneSide };
+  return { nodes, tubes, limbs: limbs.map(l => ({ p: l.node.p, a: l.a, b: l.b, n: l.n, gen: l.gen, side: l.side })), count: seen.size, sided: oneSide, deep: flat.depth, step: STEP, mid: (flat.min + flat.max) / 2 * k };
 }

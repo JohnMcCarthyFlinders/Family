@@ -105,7 +105,6 @@ b.long{font-size:.66em!important}.titles.main b.long{font-size:clamp(2.4rem,6.6v
 /* a wide-screen frame while the opening plays */
 .stage::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border:solid #05070a;border-width:0;transition:border-width 1.4s ease}
 @media (min-width:900px){.stage[data-mode=film]::before{border-width:8vh 0}.film .filmbar{bottom:1.6vh}.film .filmbar .btn{padding:.5rem 1rem}}
-.stage[data-kind=flat]{background:#efe9d8}.stage[data-kind=flat]::after{display:none}.stage[data-kind=flat] .only3d{display:none}.stage[data-kind=flat] .intro{background:rgba(16,20,25,.86);padding:1.1rem 1.2rem;border-radius:3px}
 .yrs{font-size:1.35rem;margin-bottom:.2rem}.rel{font-style:italic;font-size:1.15rem}
 
 .ground{padding:4rem 2rem 4.5rem;max-width:74rem;margin:0 auto}
@@ -125,6 +124,19 @@ b.long{font-size:.66em!important}.titles.main b.long{font-size:clamp(2.4rem,6.6v
 .places small{color:var(--soft)}
 .roundel{display:block;position:relative;overflow:hidden;border-radius:50%;background:#e6d9b8;box-shadow:0 0 0 2px var(--vellum),0 0 0 5px var(--gold)}
 .roundel img{position:absolute;width:256px;height:256px;max-width:none;filter:sepia(.25) contrast(1.06)}
+
+/* the simple tree */
+.wide{padding:1.8rem 2rem 4rem}.wide .ph h1{font-size:clamp(2rem,4vw,3rem)}.wide .ph p{max-width:44rem}.cbar{margin:1.2rem 0}.cbar .btn:disabled{opacity:.4;cursor:default}
+.chart{overflow:auto;height:min(74vh,56rem);min-height:26rem;border:1px solid var(--line);background:#fbf9f1;cursor:grab;overscroll-behavior-x:contain}.chart.drag{cursor:grabbing;user-select:none}
+.ctop{position:sticky;top:0;z-index:2;height:2.9rem;background:#fbf9f1;border-bottom:1px solid var(--line)}.ctop span{position:absolute;top:0;line-height:2.9rem;font:500 1.05rem/2.9rem var(--ui);color:var(--soft);white-space:nowrap}
+.cin{position:relative}.cin svg{position:absolute;left:0;top:0}.cin path,.ckey path{fill:none;stroke:#a59c86;stroke-width:2.4}.cin .proven,.ckey .proven{stroke:#2f7a4b}.cin .probable,.ckey .probable{stroke:#7fae3a}.cin .tentative,.ckey .tentative{stroke:#d9822b;stroke-dasharray:2 7;stroke-linecap:round}.cin .wed{stroke:var(--gold);stroke-width:4}
+.cbox{position:absolute;display:flex;flex-direction:column;justify-content:center;text-align:left;padding:.3rem .7rem;background:#fff;border:1px solid #cfc7b2;border-left:5px solid #9c9484;border-radius:3px;color:var(--ink);font:1rem/1.25 var(--ui)}.cbox b{font-size:1.04rem;line-height:1.2;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}.cbox span{color:var(--soft)}.cbox:hover,.cbox:focus-visible{border-color:var(--verd);background:var(--leaf)}.cbox.me{border:2px solid var(--gold);border-left-width:6px;background:#fdf6e2}.cbox.mate{border-style:dashed}
+.cbox.same{border-style:dashed;border-left-width:1px;background:none}.cbox.same span{color:var(--verd);text-decoration:underline}
+@media (max-width:899px){.wideonly{display:none}.wide{padding:1rem .8rem 3rem}.wide .ph h1{font-size:1.7rem;margin:0 0 .3rem}.wide .ph p{margin:0}.cbar{margin:.8rem 0;gap:.4rem}.cbar .btn{padding:.6rem .8rem}.card .face{max-height:7.5rem;margin-bottom:.6rem}.card .go .btn{padding:.6rem .75rem}.chart{height:68vh}}
+.khead{font-size:1.4rem;margin:1.6rem 0 .5rem}.ckey{list-style:none;padding:0;margin:0;font:1.02rem/1.4 var(--ui);max-width:56rem}.ckey li{display:flex;gap:.8rem;margin-bottom:.4rem}.ckey svg{flex:none;margin-top:.4rem}
+.see{display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;font-family:var(--ui);margin:.8rem 0 0}.look .face{display:block;max-height:14rem;max-width:60%;margin-bottom:.9rem}
+.card .go{position:sticky;bottom:-1.4rem;background:var(--vellum);padding:.7rem 0 1.4rem;margin-bottom:-1.4rem}.deep{display:flex;gap:.4rem}.deep [hidden]{display:none}
+[data-view=roots] .turn button[data-turn]{display:none}@media (max-width:899px){[data-view=roots] .turn{display:none}}
 
 /* a person's page */
 .page{max-width:70rem;margin:0 auto;padding:1.8rem 2rem 4rem}

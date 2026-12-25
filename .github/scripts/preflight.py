@@ -78,7 +78,7 @@ except Exception as e:
 
 # 3c. The oak (second site) must be whole.
 if os.path.isdir("oak"):
-    need = ["index.html", "style.css", "app.js", "core.js", "oak.js", "world.js", "shade.js", "lands.js", "minis.js", "post.js", "weave.js", "flat.js", "layout.js", "maps.js", "initials.js",
+    need = ["index.html", "style.css", "app.js", "core.js", "oak.js", "world.js", "shade.js", "lands.js", "minis.js", "post.js", "weave.js", "chart.js", "tidy.js", "layout.js", "maps.js", "initials.js",
             "lib/three.min.js", "lib/leaflet.js", "lib/leaflet.css", "audio/opening.mp3", "../kennington/index.html", "../mccarthy/index.html"]
     need += [f"land/{n}{k}" for n in ("kennington", "mccarthy", "both") for k in (".webp", "-sat.webp", "-sat-s.webp", "-shape.webp", "-mask.webp", "-h.png")]
     gone = [f for f in need if not os.path.exists("oak/" + f)]

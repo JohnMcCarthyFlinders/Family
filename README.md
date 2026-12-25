@@ -21,7 +21,7 @@ It has no data of its own: it reads `data/` and `media/`, so a correction shows 
 | `post.js` | the camera's eye: focus, glow, sunbeams, film colour (dropped by itself on slow devices) |
 | `weave.js` | the three-strand plait on the title cards and page header |
 | `oak.js` | the opening film (plays by itself once a visit, with a Skip button), camera, labels, touch and mouse |
-| `flat.js` | the plain drawing, for devices without 3D |
+| `chart.js`, `tidy.js` | the simple tree (a plain chart, evenly spaced; also what a device without 3D gets), and the spacing it shares with the roots |
 | `app.js`, `style.css` | the pages, windows and look |
 | `maps.js` | the old maps on people's pages (tiles from the National Library of Scotland, loaded by the visitor's browser) |
 | `land/`, `audio/` | printed map, satellite picture and heights (made by `tools/land/bake.py`, then `tools/land/land.py`; the satellite pictures are EOxCloudless 2023, CC BY-NC-SA 4.0, so keep the site non-commercial and keep the credit at the foot of the page) and the opening music (written for the site: `tools/land/music.py`) |

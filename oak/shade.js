@@ -2,10 +2,11 @@
    finished picture into film. Each material writes its distance from the camera into alpha (the sky writes 1000). */
 export const GLSL = `
   precision highp float; precision highp sampler2DShadow;
-  uniform float uTime, uUnder, uDay, uSil, uTone, uShK, uFog; uniform vec3 uSun, uDisc; uniform sampler2DShadow uShad; uniform mat4 uSh;
+  uniform float uTime, uUnder, uDay, uSil, uTone, uShK, uFog; uniform vec3 uSun, uDisc; uniform sampler2DShadow uShad; uniform mat4 uSh; uniform sampler2D uNoise;
   float h21(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
   float ns(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(h21(i), h21(i + vec2(1, 0)), f.x), mix(h21(i + vec2(0, 1)), h21(i + vec2(1, 1)), f.x), f.y); }
-  float fbm(vec2 p){ float a = .5, s = 0.; for (int i = 0; i < 5; i++) { s += a * ns(p); p = mat2(1.6, 1.2, -1.2, 1.6) * p + 7.; a *= .5; } return s; }
+  float nt(vec2 p){ vec2 i = floor(p), f = p - i; return textureLod(uNoise, (i + f * f * (3. - 2. * f) + .5) / 256., 0.).r; }      // the same noise, looked up instead of worked out
+  float fbm(vec2 p){ float a = .5, s = 0.; for (int i = 0; i < 5; i++) { s += a * nt(p); p = mat2(1.6, 1.2, -1.2, 1.6) * p + 7.; a *= .5; } return s; }
   vec3 L(vec3 c){ return pow(max(c, 0.), vec3(2.2)); }
   vec3 air(vec3 d){ float s = .5 + .5 * dot(normalize(d.xz + 1e-5), normalize(uDisc.xz)), h = max(d.y, 0.);
     vec3 lo = mix(vec3(.066, .118, .200), vec3(.140, .122, .165), smoothstep(.30, .90, s)); lo = mix(lo, vec3(.56, .200, .072), pow(s, 12.));
@@ -23,7 +24,7 @@ export const GLSL = `
   vec3 skyl(vec3 n){ return mix(vec3(.085, .072, .055), vec3(.29, .40, .56), n.y * .5 + .5) + vec3(.62, .30, .13) * (.5 + .5 * dot(n, normalize(vec3(uSun.x, .1, uSun.z)))) * .55; }
   vec3 bump(vec3 n, vec3 w, float h, float k){ vec3 dx = dFdx(w), dy = dFdy(w), a = cross(dy, n), b = cross(n, dx); float det = dot(dx, a); vec3 g = sign(det) * (dFdx(h) * a + dFdy(h) * b); return normalize(abs(det) * n - k * g + 1e-9 * n); }
   vec3 film(vec3 x){ x *= .92; return clamp((x * (2.51 * x + .03)) / (x * (2.43 * x + .59) + .14), 0., 1.); }
-  vec4 done(vec3 c, float d){ return uTone > .5 ? vec4(pow(film(c), vec3(1. / 2.2)), 1.) : vec4(min(c, vec3(60.)), d); }
+  vec4 done(vec3 c, float d){ if (!(c.r >= 0. && c.g >= 0. && c.b >= 0. && c.r + c.g + c.b < 1e5)) c = vec3(.02); return uTone > .5 ? vec4(pow(film(c), vec3(1. / 2.2)), 1.) : vec4(min(c, vec3(60.)), d); }
 `;
 export const SKYF = GLSL + `varying vec3 vD;
   float cum(vec2 q){ float a = fbm(q * vec2(.62, 1.25) + vec2(uTime * .004, 0.)), b = fbm(q * vec2(2.3, 3.8) - vec2(uTime * .007, 3.)); return a * .78 + b * .30; }
@@ -55,11 +56,11 @@ export const landF = N => GLSL + `uniform sampler2D map, sat, shape, mask; unifo
     vec3 c = a * li;
     if (wt > .01) { vec2 q = vW.xz * 3.1; float e = .10, h0 = fbm(q + uTime * .10), hx = fbm(q + vec2(e, 0.) + uTime * .10), hz = fbm(q + vec2(0., e) + uTime * .10); float cal = mix(.10, .035, smoothstep(20., 70., dist)); vec3 nw = normalize(vec3((h0 - hx) / e * cal, 1., (h0 - hz) / e * cal)), r = reflect(dir, nw); r.y = abs(r.y);
       float fr = .03 + .97 * pow(1. - max(dot(-dir, nw), 0.), 5.), gl = max(dot(r, uDisc), 0.); vec3 w = mix(vec3(.008, .022, .026), air(r), clamp(fr * 1.15 + .10, 0., .96)) + vec3(9., 4.6, 1.7) * (pow(gl, 260.) * 2.2 + pow(gl, 28.) * .10) * vis; c = mix(c, w, wt); }
-    // the printed sheet, before the land wakes
-    vec3 page = L(texture2D(map, vU).rgb) * 1.05; float dk = clamp(vR * 1.5 - .1, 0., 1.); page *= mix(vec3(1.), vec3(.50, .40, .30), clamp(uRise * 3., 0., 1.)); c = mix(page, c, smoothstep(0., 1., dk) * (1. - uDay)); float ed = 1. - abs(dk * 2. - 1.); c += vec3(3.4, 1.5, .42) * pow(ed, 9.) * (1. - uDay) * (.35 + .9 * smoothstep(.45, .75, fbm(vW.xz * 2.2)));
-    for (int i = 0; i < ${N}; i++) { vec2 q = vW.xz - uPl[i].xy; float e = exp(-dot(q, q) / (uPl[i].z * uPl[i].z)); c += (a * 1.2 + .012) * vec3(3.2, 1.45, .46) * uPl[i].w * e; }
-    float mist = smoothstep(.55, .03, vW.y) * smoothstep(.40, .72, fbm(vW.xz * .12 + vec2(uTime * .012, uTime * .005))) * vR * smoothstep(5., 22., dist); c = mix(c, air(vec3(dir.x, .02, dir.z)) * .85 + .03, mist * .46 * (1. - uDay));
-    c = haze(c, vW); vec2 b = min(vU, 1. - vU); float edge = 1. - smoothstep(.004, .058, min(b.x, b.y) + (fbm(vW.xz * .09) - .5) * .025); gl_FragColor = done(mix(c, air(vec3(dir.x, .015, dir.z)), clamp(edge * (1. - uDay * .5), 0., 1.)), dist); }`;
+    if (vR < .999 || uDay > 0.) { // the printed sheet, before the land wakes
+    vec3 page = L(texture2D(map, vU).rgb) * 1.05; float dk = clamp(vR * 1.5 - .1, 0., 1.); page *= mix(vec3(1.), vec3(.50, .40, .30), clamp(uRise * 3., 0., 1.)); c = mix(page, c, smoothstep(0., 1., dk) * (1. - uDay)); float ed = 1. - abs(dk * 2. - 1.); c += vec3(3.4, 1.5, .42) * pow(ed, 9.) * (1. - uDay) * (.35 + .9 * smoothstep(.45, .75, fbm(vW.xz * 2.2))); }
+    for (int i = 0; i < ${N}; i++) { if (uPl[i].w <= 0.) continue; vec2 q = vW.xz - uPl[i].xy; float e = exp(-dot(q, q) / (uPl[i].z * uPl[i].z)); c += (a * 1.2 + .012) * vec3(3.2, 1.45, .46) * uPl[i].w * e; }
+    if (vW.y < .55 && dist > 5.) { float mist = smoothstep(.55, .03, vW.y) * smoothstep(.40, .72, fbm(vW.xz * .12 + vec2(uTime * .012, uTime * .005))) * vR * smoothstep(5., 22., dist); c = mix(c, air(vec3(dir.x, .02, dir.z)) * .85 + .03, mist * .46 * (1. - uDay)); }
+    c = haze(c, vW); vec2 b = min(vU, 1. - vU); float edge = min(b.x, b.y) < .075 ? 1. - smoothstep(.004, .058, min(b.x, b.y) + (fbm(vW.xz * .09) - .5) * .025) : 0.; gl_FragColor = done(mix(c, air(vec3(dir.x, .015, dir.z)), clamp(edge * (1. - uDay * .5), 0., 1.)), dist); }`;
 /* one frame for all solid things: BODY sets "vec3 a" (surface colour), may bend "n", and may add to "glow" */
 export const solidF = (head, body, thru = "vec3(0.)") => GLSL + `varying vec3 vN, vW, vC; ${head}
   void main(){ if (uSil > .5) { gl_FragColor = vec4(1.); return; } vec3 V = normalize(cameraPosition - vW), n = normalize(vN), g0; if (dot(n, V) < 0.) n = -n; g0 = n; float ds = distance(vW, cameraPosition), nr = 1. - smoothstep(7., 26., ds), ao = 1.; vec3 a = L(vC), glow = vec3(0.); float gloss = 0.;

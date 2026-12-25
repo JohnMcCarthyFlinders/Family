@@ -2,6 +2,7 @@ import { T, TREE, TITLE, title, nameOf, SIDE, load, esc, store, resolve, name, s
 import { INITIALS } from "./initials.js";
 import { weaveBand } from "./weave.js";
 import { mountOak, music } from "./oak.js";
+import { chart, dragger } from "./chart.js";
 import { lifeMap, roundel, topPlaces } from "./maps.js";
 const $ = (s, e = document) => e.querySelector(s), main = $("#main"), dlg = $("#dlg");
 const cap = s => s ? s[0].toUpperCase() + s.slice(1) : s, plural = (n, a, b) => `${n} ${n === 1 ? a : b || a + "s"}`;
@@ -47,21 +48,20 @@ function introText() {
   return `<h1>${title()}</h1><p>The branches are cousins and their families. Under the ground, the roots are ancestors. Choose any leaf or root to meet someone.</p>
     <p class="ctr">The tree is centred on <b>${esc(nameOf(focus))}</b>.</p><div class="row"><button class="btn gold" data-act="self">Find yourself</button>${!isStart() ? `<button class="btn" data-act="home">Centre on ${esc(nameOf(T.START))}</button>` : ""}<button class="btn only3d" data-act="play">Play the opening again</button></div>${KEY()}`;
 }
-function pickText(id) {
-  const pt = portraitOf(id), pl = birthEv(T.P[id])?.place || T.P[id].events.find(e => e.place)?.place, bio = T.R[id]?.bio?.replace(/\*\*/g, "").split(/\n\s*\n/)[0], rel = relation(focus, id);
-  return `<div class="card" aria-live="polite"><button class="btn x" data-act="unpick">Close</button>${pt && !pt.held ? `<img class="face" src="${esc(media(pt.file))}" alt="${esc(pt.title)}">` : ""}
-    <h2 class="nm">${esc(name(id))}</h2><p class="yrs">${esc(years(id))}</p>${rel ? `<p class="rel">${esc(cap(rel))}</p>` : ""}${pl ? `<p class="where">${esc(pl.replace(/, (United )?Ireland$/, ""))}</p>` : ""}${bio && !mayBeLiving(T.P[id]) ? `<p class="bit">${esc(bio.length > 230 ? bio.slice(0, bio.lastIndexOf(" ", 230)) + "…" : bio)}</p>` : ""}
-    <div class="row"><a class="btn main" href="#/person/${id}">Read ${esc(short(id))}’s page</a>${id !== focus ? `<button class="btn" data-act="centre" data-id="${id}">Centre the tree here</button>` : ""}</div></div>`;
+function pickText(id, inside = "oak") {
+  const go = `<div class="row go"><a class="btn main" href="#/person/${id}">Read ${esc(short(id))}’s page</a>${id !== focus ? `<button class="btn" data-act="centre" data-id="${id}">${innerWidth < 900 ? "Centre here" : "Centre the tree here"}</button>` : ""}</div>`, most = innerWidth < 900 ? 130 : 230, pt = portraitOf(id), pl = birthEv(T.P[id])?.place || T.P[id].events.find(e => e.place)?.place, bio = T.R[id]?.bio?.replace(/\*\*/g, "").split(/\n\s*\n/)[0], rel = relation(focus, id);
+  return `<div class="${inside === "oak" ? "card" : "look"}" aria-live="polite">${inside === "oak" ? `<button class="btn x" data-act="unpick">Close</button>` : ""}${pt && !pt.held ? `<img class="face" src="${esc(media(pt.file))}" alt="${esc(pt.title)}">` : ""}
+    <h2 class="nm"${inside === "oak" ? "" : ` id="dlgH"`}>${esc(name(id))}</h2><p class="yrs">${esc(years(id))}</p>${rel ? `<p class="rel">${esc(cap(rel))}</p>` : ""}${pl ? `<p class="where">${esc(pl.replace(/, (United )?Ireland$/, ""))}</p>` : ""}${bio && !mayBeLiving(T.P[id]) ? `<p class="bit">${esc(bio.length > most ? bio.slice(0, bio.lastIndexOf(" ", most)) + "…" : bio)}</p>` : ""}${go}</div>`;
 }
 async function viewOak(id) {
   if (id && id !== focus) { focus = id; store.set(`oak-focus-${TREE.land}`, id); }
   document.title = TITLE; document.body.classList.add("dark");
   // The opening plays by itself on arrival, once a visit, and can always be skipped.
   let want = !id && !played(); played(true); skipped = false;
-  main.innerHTML = `<section class="stage" data-mode="${want && !store.get("oak-flat", false) && !matchMedia("(prefers-reduced-motion: reduce)").matches ? "film" : "tree"}"><div id="oak"></div>
+  main.innerHTML = `<section class="stage" data-mode="${want && !matchMedia("(prefers-reduced-motion: reduce)").matches ? "film" : "tree"}"><div id="oak"></div>
       <div class="filmbar"><button class="btn" data-act="sound" id="soundBtn" hidden>Turn the music on</button><button class="btn gold" data-act="enter">Skip the opening</button></div>
       <div class="intro" id="intro">${introText()}</div><div id="picked"></div>
-      <div class="views" role="group" aria-label="Move around the tree"><button data-v3="whole" aria-pressed="true">The oak</button><button data-v3="branches" aria-pressed="false">Branches</button><button data-v3="roots" aria-pressed="false">Roots</button><button data-v3="land" aria-pressed="false" class="only3d">The land</button><span class="turn"><button data-turn="-1" aria-label="Turn left">↶</button><button data-turn="1" aria-label="Turn right">↷</button><button data-zoom=".8" aria-label="Closer">+</button><button data-zoom="1.25" aria-label="Further away">−</button></span></div>
+      <div class="views" role="group" aria-label="Move around the tree"><button data-v3="whole" aria-pressed="true">The oak</button><button data-v3="branches" aria-pressed="false">Branches</button><button data-v3="roots" aria-pressed="false">Roots</button><button data-v3="land" aria-pressed="false" class="only3d">The land</button><span class="deep"><button data-deep="-1" hidden>Newer generations</button><button data-deep="1" hidden>Older generations</button></span><span class="turn"><button data-turn="-1" aria-label="Turn left">↶</button><button data-turn="1" aria-label="Turn right">↷</button><button data-zoom=".8" aria-label="Closer">+</button><button data-zoom="1.25" aria-label="Further away">−</button></span></div>
     </section>
     <section class="ground below"><p>The branches are cousins and their families. Under the ground, the roots are ancestors. Choose any leaf or root to meet someone.</p><div class="row"><button class="btn main" data-act="self">Find yourself</button><button class="btn" data-act="play">Play the opening</button></div></section>
     <section class="ground"><h2>The ground they grew in</h2><p class="lead">These are the places with the most people on the tree, as the first six-inch Ordnance Survey maps showed them. The survey began before the Famine.</p>
@@ -69,12 +69,21 @@ async function viewOak(id) {
     ${T.ESSAYS.length ? `<section class="ground"><h2>Family stories</h2>${essayCards()}</section>` : ""}`;
   const stage = $(".stage"), run = ++turn;
   const o = await mountOak($("#oak"), { focus, auto: () => want && !skipped, onPlace: k => { location.hash = `#/place/${k}`; }, onPick: i => { $("#picked").innerHTML = pickText(i); stage.classList.add("has-pick"); },
-    onState: s => { if (s.mode) { stage.dataset.mode = s.mode; document.body.classList.toggle("film", s.mode === "film"); if (s.mode === "film") ACTS.unpick(); } if ("sound" in s && $("#soundBtn")) { $("#soundBtn").hidden = false; $("#soundBtn").textContent = s.sound ? "Turn the music off" : "Turn the music on"; $("#soundBtn").dataset.on = s.sound ? 1 : ""; } if (s.view) stage.dataset.view = s.view; if (s.view) document.querySelectorAll("[data-v3]").forEach(x => x.setAttribute("aria-pressed", x.dataset.v3 === s.view)); } });
+    onState: s => { if (s.mode) { stage.dataset.mode = s.mode; document.body.classList.toggle("film", s.mode === "film"); if (s.mode === "film") ACTS.unpick(); } if ("sound" in s && $("#soundBtn")) { $("#soundBtn").hidden = false; $("#soundBtn").textContent = s.sound ? "Turn the music off" : "Turn the music on"; $("#soundBtn").dataset.on = s.sound ? 1 : ""; } if (s.view) stage.dataset.view = s.view; if (s.view) { const d = s.view === "roots" && s.deep || {}; $("[data-deep='-1']").hidden = !d.up; $("[data-deep='1']").hidden = !d.down; } if (s.view) document.querySelectorAll("[data-v3]").forEach(x => x.setAttribute("aria-pressed", x.dataset.v3 === s.view)); } });
   if (run !== turn || !o) { o?.destroy(); return; }
-  oak = o; if (oak.kind === "flat") stage.dataset.mode = "tree";
-  $("#foot .flat")?.remove(); $("#foot").insertAdjacentHTML("afterbegin", `<p class="flat"><button class="btn" data-act="flat">${oak.kind === "3d" ? "Show the tree flat" : "Show the tree in 3D"}</button></p>`);
+  if (o.no3d) { NO3D = true; location.replace("#/chart"); return; }
+  oak = o;
 }
-let turn = 0, skipped = false;
+let turn = 0, skipped = false, NO3D = false;
+
+/* ---------- the simple tree ---------- */
+let plan = null;
+function viewChart(id) {
+  if (id && id !== focus) { focus = id; store.set(`oak-focus-${TREE.land}`, id); } document.title = `The simple tree: ${TITLE}`; plan = chart(focus);
+  main.innerHTML = `<article class="wide"><header class="ph"><h1>The simple tree</h1><p>Centred on <b>${esc(nameOf(focus))}</b>. Each column is one generation, with the oldest to the right.</p>${NO3D ? `<p class="nt">This device cannot show the oak in 3D, so the simple tree is shown instead. Everything else works as usual.</p>` : ""}</header>
+    <div class="row cbar"><button class="btn" data-gen="-1">Newer<span class="wideonly"> generations</span></button><button class="btn" data-gen="1">Older<span class="wideonly"> generations</span></button><button class="btn main" data-act="self">Find yourself</button>${!isStart() ? `<button class="btn" data-act="home">Centre on ${esc(nameOf(T.START))}</button>` : ""}</div>${plan.html}<h2 class="khead">How sure is each link?</h2>${plan.key}</article>`;
+  const el = $(".chart"), ends = () => { $("[data-gen='-1']").disabled = el.scrollLeft < 4; $("[data-gen='1']").disabled = el.scrollLeft > el.scrollWidth - el.clientWidth - 4; }; dragger(el); plan.start(el); el.onscroll = ends; ends();
+}
 const played = set => { const k = `oak-played-${TREE.land}`; try { if (set) sessionStorage.setItem(k, 1); return !!sessionStorage.getItem(k); } catch (e) { return false; } };
 
 /* ---------- essays ---------- */
@@ -124,7 +133,7 @@ function viewPerson(id) {
   const essays = T.ESSAYS.filter(e => JSON.stringify(e.blocks).includes(`[[${id}|`));
   main.innerHTML = `<article class="page person">
     <header class="ph"><p class="crumb"><a href="#/">Back to the oak</a></p><h1>${esc(name(id))}</h1><p class="yrs">${esc(years(id))}${nameSup}</p>${rel ? `<p class="rel">${esc(cap(rel))}</p>` : ""}
-      ${p.aka?.length ? `<p class="aka">Also recorded as ${p.aka.map(esc).join("; ")}</p>` : ""}${p.placeholder ? `<p class="aka">The name of this ancestor is not known yet. The page keeps the research done so far.</p>` : ""}</header>
+      ${p.aka?.length ? `<p class="aka">Also recorded as ${p.aka.map(esc).join("; ")}</p>` : ""}${p.placeholder ? `<p class="aka">The name of this ancestor is not known yet. The page keeps the research done so far.</p>` : ""}<p class="see"><a href="#/oak/${id}">See ${esc(first)} on the oak</a><a href="#/chart/${id}">See ${esc(first)} in the simple tree</a></p></header>
     <div class="top ${fig ? "" : "one"}"><div class="bio">${bio}${essays.map(e => `<p>There is more in the story <a href="#/essays/${e.id}">${esc(e.title)}</a>.</p>`).join("")}
       ${T.RECENT.has(id) ? `<aside class="recent"><p>So far this work has concentrated on the older generations. More will be done on recent relatives in future. If there is anything you would like included here, please email it in. There is only room for a few photos on each entry.</p>${T.CONTACT ? `<button class="btn main" data-act="tell" data-id="${id}">Add what you know</button>` : ""}</aside>` : T.CONTACT && !p.placeholder ? `<p><button class="btn" data-act="tell" data-id="${id}">Add what you know</button></p>` : ""}</div>${fig}</div>
     ${stops.length ? `<section class="life"><h2>${esc(first)}’s places</h2><div class="maprow"><div class="mapbox"><div class="eras" role="group" aria-label="Choose the map"></div><div id="map"></div></div><ol class="events">${life}</ol></div></section>`
@@ -159,16 +168,18 @@ function viewPlace(key) {
 const openDlg = (h, cls = "") => { dlg.className = cls; dlg.innerHTML = `<button class="btn x" data-act="close">Close</button>${h}`; if (!dlg.open) dlg.showModal(); };
 const plain = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 let INDEX = null;
-function finder({ title, lead, note, act, first }) {
+/* people with the same name are told apart by their parents, or else by whom they married */
+const kin = i => { const ps = parentsOf(i).map(x => T.P[x].given || name(x)); if (ps.length) return `${T.P[i].sex === "F" ? "daughter" : T.P[i].sex === "M" ? "son" : "child"} of ${ps.join(" and ")}`; const m = T.P[i].fams.map(f => spouseIn(f, i)).find(x => T.P[x]); return m ? `married ${name(m)}` : ""; };
+function finder({ title, lead, note, act, first, hint }) {
   INDEX ??= Object.keys(T.P).map(i => ({ i, t: plain([name(i), ...(T.P[i].aka || []), ...T.P[i].events.map(e => e.place || "")].join(" ")), n: plain(name(i)) }));
   openDlg(`<h2 id="dlgH">${title}</h2>${lead}<label for="fq">${act === "self" ? "Your name, or the name of your nearest ancestor on the tree" : "Name or place"}</label><input id="fq" type="search" autocomplete="off"><div class="hits" id="hits" aria-live="polite"></div>${note || ""}`, "finder");
   const q = $("#fq"), hits = $("#hits"), draw = () => {
     const w = plain(q.value.trim()).split(/\s+/).filter(Boolean);
     const l = w.length ? INDEX.filter(x => w.every(k => x.t.includes(k))).sort((a, b) => w.filter(k => b.n.includes(k)).length - w.filter(k => a.n.includes(k)).length || birthKey(b.i) - birthKey(a.i)).slice(0, 40).map(x => x.i) : first || [];
-    hits.innerHTML = l.length ? l.map(i => `<button data-act="${act}-pick" data-id="${i}"><b>${esc(name(i))}</b><small>${esc([years(i), birthEv(T.P[i])?.place?.split(",").slice(0, 2).join(",")].filter(Boolean).join(", "))}</small></button>`).join("") : w.length ? `<p>No one on the tree matches “${esc(q.value)}”. Try only a surname, or a different spelling.</p>` : ""; };
+    hits.innerHTML = (l.length && !w.length && hint ? `<p class="nt">${hint}</p>` : "") + (l.length ? l.map(i => `<button data-act="${act}-pick" data-id="${i}"><b>${esc(name(i))}</b><small>${esc([years(i), birthEv(T.P[i])?.place?.split(",").slice(0, 2).join(",")].filter(Boolean).join(", "))}${kin(i) ? `<br>${esc(cap(kin(i)))}` : ""}</small></button>`).join("") : w.length ? `<p>No one on the tree matches “${esc(q.value)}”. Try only a surname, or a different spelling.</p>` : ""); };
   q.oninput = draw; q.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); $("button", hits)?.click(); } }; draw(); q.focus();
 }
-const findPerson = () => finder({ title: "Find a person", lead: "", act: "find" });
+const findPerson = () => finder({ title: "Find a person", lead: "", act: "find", hint: "Closest family", first: T.F[T.START] ? [T.F[T.START].husb, T.F[T.START].wife, ...[T.F[T.START].husb, T.F[T.START].wife].flatMap(parentsOf), ...T.F[T.START].chil].filter(x => T.P[x]) : [T.START, ...parentsOf(T.START)].flatMap(x => [x, ...parentsOf(x)]).filter((x, i, a) => a.indexOf(x) === i) });
 const findSelf = () => finder({ title: "Find yourself", act: "self",
   lead: `<p class="priv"><b>Most living relatives are not on the tree, to protect their privacy.</b> If you are not here, choose your nearest direct ancestor instead: a parent, a grandparent or a great-grandparent. The tree will then grow from them.</p>`,
   first: [...T.RECENT].filter(i => i === T.HOME || blood(T.HOME, i)).sort(byBirth).slice(0, 60) });
@@ -204,29 +215,31 @@ function tell(id) {
 const ACTS = {
   find: findPerson, share, self: findSelf, close: () => dlg.close(),
   bigger() { const on = !document.documentElement.classList.contains("big"); document.documentElement.classList.toggle("big", on); store.set("oak-big", on); $("#bigBtn").setAttribute("aria-pressed", on); oak?.relabel(); },
-  home: () => { location.hash = `#/oak/${T.START}`; }, play: () => { ACTS.unpick(); oak?.play(); }, enter: () => { skipped = true; if (oak) oak.enter(); else { $(".stage").dataset.mode = "tree"; document.body.classList.remove("film"); } }, sound: b => { const on = !b.dataset.on; store.set("oak-quiet", !on); oak?.sound(on); }, centre: b => { dlg.open && dlg.close(); const h = `#/oak/${b.dataset.id}`; location.hash === h ? route() : location.hash = h; },
+  home: () => { location.hash = `#/${location.hash.startsWith("#/chart") ? "chart" : "oak"}/${T.START}`; }, play: () => { ACTS.unpick(); oak?.play(); }, enter: () => { skipped = true; if (oak) oak.enter(); else { $(".stage").dataset.mode = "tree"; document.body.classList.remove("film"); } }, sound: b => { const on = !b.dataset.on; store.set("oak-quiet", !on); oak?.sound(on); }, centre: b => { dlg.open && dlg.close(); const h = `#/${location.hash.startsWith("#/chart") ? "chart" : "oak"}/${b.dataset.id}`; location.hash === h ? route() : location.hash = h; },
   unpick() { oak?.clear(); if ($("#picked")) $("#picked").innerHTML = ""; $(".stage")?.classList.remove("has-pick"); },
   "find-pick": b => { dlg.close(); location.hash = `#/person/${b.dataset.id}`; }, "self-pick": b => ACTS.centre(b),
   copy: async b => { try { await navigator.clipboard.writeText(b.dataset.u); b.textContent = "Copied"; } catch (e) { b.insertAdjacentHTML("afterend", `<code>${esc(b.dataset.u)}</code>`); b.remove(); } },
-  tell: b => tell(b.dataset.id), flat() { store.set("oak-flat", oak?.kind === "3d"); route(); },
+  tell: b => tell(b.dataset.id),
+  look: b => openDlg(pickText(b.dataset.id, "chart")), jump: b => { const t = $(`.cbox[data-id="${b.dataset.id}"]`); t.scrollIntoView({ block: "center", inline: "center", behavior: "smooth" }); t.focus({ preventScroll: true }); },
 };
 document.addEventListener("click", e => {
-  const b = e.target.closest("[data-act],[data-v3],[data-turn],[data-zoom],[data-img],[data-stop],[data-cite],[data-go]"); if (e.target === dlg) return dlg.close(); if (!b) { if (e.target.closest("dialog a[href^='#']")) dlg.close(); return; }
+  const b = e.target.closest("[data-act],[data-v3],[data-turn],[data-deep],[data-gen],[data-zoom],[data-img],[data-stop],[data-cite],[data-go]"); if (e.target === dlg) return dlg.close(); if (!b) { if (e.target.closest("dialog a[href^='#']")) dlg.close(); return; }
   const d = b.dataset; if (!T.P && d.act !== "bigger") return;
   if (d.act) ACTS[d.act]?.(b);
   else if (d.v3) oak?.show(d.v3); else if (d.go) document.getElementById(d.go).scrollIntoView();
+  else if (d.deep) oak?.older(+d.deep); else if (d.gen) plan.move($(".chart"), +d.gen);
   else if (d.turn) oak?.turn(+d.turn); else if (d.zoom) oak?.zoom(+d.zoom);
   else if (d.img) picture(d.img); else if (d.stop) lifemap?.go(+d.stop);
   else if (d.cite) { e.preventDefault(); const t = document.getElementById(`cite-${d.cite}`); t.closest("details").open = true; t.scrollIntoView({ block: "center" }); }
 });
 
 function route() {
-  turn++; oak?.destroy(); oak = null; lifemap?.destroy(); lifemap = null; $("#foot .flat")?.remove(); if (dlg.open) dlg.close();
+  turn++; oak?.destroy(); oak = null; lifemap?.destroy(); lifemap = null; if (dlg.open) dlg.close();
   const [, v, a] = location.hash.split("/"), id = a && (T.F[a] && T.F[a].husb && T.F[a].wife ? a : resolve(a)); document.body.classList.remove("dark", "film"); scrollTo(0, 0);
-  if (v === "person" && T.P[id]) viewPerson(id); else if (v === "place") viewPlace(a); else if (v === "essays") viewEssays(a); else viewOak((v === "oak" || v === "chart") && id);
-  const at = v === "essays" ? "essays" : v === "person" || v === "place" ? "" : "oak"; document.querySelectorAll("nav [data-v]").forEach(x => x.toggleAttribute("aria-current", x.dataset.v === at));
+  if (v === "person" && T.P[id]) viewPerson(id); else if (v === "place") viewPlace(a); else if (v === "essays") viewEssays(a); else if (v === "chart" || NO3D) viewChart(id); else viewOak(v === "oak" && id);
+  const at = v === "essays" ? "essays" : v === "person" || v === "place" ? "" : v === "chart" || NO3D ? "chart" : "oak"; document.querySelectorAll("nav [data-v]").forEach(x => x.toggleAttribute("aria-current", x.dataset.v === at));
 }
-document.addEventListener("keydown", e => { if (e.key === "Escape" && oak?.mode === "film") oak.enter(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && oak?.mode === "film") oak.enter(); else if (oak?.mode === "tree" && !dlg.open && /^Arrow(Left|Right)$/.test(e.key) && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) oak.turn(e.key === "ArrowLeft" ? -1 : 1); });
 window.__oak = () => oak;      // used by the picture tests
 if (store.get("oak-big", false)) { document.documentElement.classList.add("big"); $("#bigBtn").setAttribute("aria-pressed", true); }
 document.documentElement.style.setProperty("--weave", weaveBand("#f4f2e9", "#c08f24")); document.title = TITLE; $(".brand").textContent = TREE.brand;
