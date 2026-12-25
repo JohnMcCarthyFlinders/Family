@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>/* old links with ?side= go to each family's own address */{const s=new URLSearchParams(location.search).get("side"),d={maternal:"kennington",paternal:"mccarthy"}[s];if(d)location.replace("../"+d+"/"+location.hash)}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10161c">
+<meta name="robots" content="noindex, nofollow">
+<title>Our family tree</title>
+<link rel="preload" href="fonts/uncial-antiqua-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/alegreya-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header>
+  <a class="brand" href="#/"></a>
+  <nav aria-label="Main">
+    <a href="#/" data-v="oak">The oak</a>
+    <a href="#/chart" data-v="chart">Simple tree</a>
+    <button type="button" data-act="find">Find a person</button>
+    <a href="#/essays" data-v="essays">Stories</a>
+    <button type="button" data-act="share" id="shareBtn">Share</button>
+    <button type="button" data-act="bigger" id="bigBtn" aria-pressed="false">Larger text</button>
+  </nav>
+</header>
+<main id="main" tabindex="-1"><p class="loading">Opening the family tree…</p></main>
+<footer id="foot"></footer>
+<dialog id="dlg" aria-labelledby="dlgH"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
