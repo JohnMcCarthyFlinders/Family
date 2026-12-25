@@ -69,6 +69,7 @@ body.dark #foot,body.dark .ground{background:var(--vellum)}body.dark .ground{max
 .tag.town{font-size:1.02rem;padding:.35rem .8rem;text-align:center}.tag.town b{display:block;font:400 1.35rem/1.15 var(--head);color:#f3ca6c}.tag.town:hover b{color:inherit}
 .tag.anc{text-align:center;line-height:1.08;font-size:1rem;padding:.12rem .4rem}
 [data-view=roots] .intro>:not(h1,.key),[data-view=land] .intro>:not(h1),[data-view=branches] .intro>:not(h1,.key){display:none}
+.lead-line{position:absolute;left:0;top:0;height:2px;background:linear-gradient(90deg,#d9a63a,#f7dc8d);transform-origin:0 50%;box-shadow:0 0 4px rgba(8,10,14,.9);pointer-events:none}.lead-line.off{opacity:0}
 .tag.off{opacity:0;pointer-events:none}
 .tip{position:absolute;left:0;top:0;pointer-events:none;background:#f7efdc;color:var(--ink);padding:.4rem .8rem;border-radius:3px;font:1.05rem/1.3 var(--ui);z-index:3;text-align:center;max-width:18rem}.tip[hidden]{display:none}.tip span{display:block}
 .stage h1{font-family:var(--text);line-height:1}.stage h1 i{display:block;font:italic 500 .46em/1.25 var(--text);color:#e9dcc0}.stage h1 b{display:block;font:400 1em/1.04 var(--head);color:#f3ca6c}

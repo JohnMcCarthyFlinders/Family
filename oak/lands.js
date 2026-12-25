@@ -22,8 +22,8 @@ export const LANDS = {
       { at: [51.9536, -7.8505], name: "Youghal", county: "Co. Cork", who: "The Aherns", kind: "harbour", key: "youghal" },
       { at: [52.3592, -8.4724], name: "Kilfinane", county: "Co. Limerick", who: "The McCarthys and Fitzgeralds", kind: "motte", key: "kilfinane" },
       { at: [52.5086, -7.5], name: "Mullinahone", county: "Co. Tipperary", who: "The Kickhams", kind: "village", key: "mullinahone" },
-      { at: [52.3581, -7.2981], name: "Piltown", county: "Co. Kilkenny", who: "The Kenningtons and Daniels", kind: "church", dy: 108, key: "piltown" },
-      { at: [52.4233, -7.3186], name: "Blackbog", county: "Co. Kilkenny", who: "The home of Percy and Olivia", kind: "blackbog", dy: 40, turn: 1.0, clear: 2.5, key: "blackbog" }] },
+      { at: [52.3581, -7.2981], name: "Piltown", county: "Co. Kilkenny", who: "The Kenningtons and Daniels", kind: "church", key: "piltown" },
+      { at: [52.4233, -7.3186], name: "Blackbog", county: "Co. Kilkenny", who: "The home of Percy and Olivia", kind: "blackbog", turn: 1.0, clear: 2.5, key: "blackbog" }] },
 };
 const Y = la => Math.asinh(Math.tan(la * Math.PI / 180));
 /* latitude and longitude to a spot on the model: x east, z south */

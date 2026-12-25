@@ -94,14 +94,20 @@ export async function mountOak(box, { focus, auto, onPick, onPlace, onState }) {
     labels.innerHTML = ""; tags = []; const put = (html, p, rank, cls, act, dy = 0, world = false) => { const b = document.createElement("button"); b.type = "button"; b.className = "tag " + cls; b.innerHTML = html; b.tabIndex = -1; b.onclick = act; labels.append(b); tags.push({ b, p, rank, dy, cls, world, w: b.offsetWidth, h: b.offsetHeight }); };
     for (const n of lay.nodes) if (n.kind === "focus") put(text(nameOf(n.id)), n.p, 0, "me", () => T.P[n.id] && choose(n.id), 28); else if (n.kind === "root" && n.gen < 7) put(`${text(T.P[n.id].given || "Unknown")}<br>${text(T.P[n.id].surname || "")}`, n.p, n.gen * 10, "anc", () => choose(n.id), 34);
     lay.limbs.sort((a, b) => b.n - a.n).forEach((l, i) => { const a = [l.a, l.b].filter(Boolean); if (l.n < 4 || l.gen < 2 || !a.length) return; const man = a.find(x => T.P[x]?.sex === "M") || a[0]; put(`Family of ${text(a.map(short).join(" and "))} ${text(T.P[man].surname || "")}`, l.p, 15 + i, "limb", () => choose(a[0])); });
-    (eng.stops || []).forEach((s, i) => put(`<b>${text(s.name)}</b>${text(s.who)}`, [s.xz[0], eng.hAt(...s.xz) + 2.6, s.xz[1]], 5 + i, "town", () => onPlace(s.key), s.dy || 0, true));
+    (eng.stops || []).forEach((s, i) => { put(`<b>${text(s.name)}</b>${text(s.who)}`, [s.xz[0], eng.hAt(...s.xz) + 2.6, s.xz[1]], 15 - i, "town", () => onPlace(s.key), 0, true); const t = tags[tags.length - 1]; t.at = [s.xz[0], eng.hAt(...s.xz) + .35, s.xz[1]]; t.line = Object.assign(document.createElement("i"), { className: "lead-line off" }); labels.prepend(t.line); });
     tags.sort((a, b) => a.rank - b.rank);
   }
   const wanted = g => g.cls === "town" ? cur === "land" : cur === "land" ? false : cur === "roots" ? g.cls === "anc" || !D3 : g.cls === "me" ? cur === "whole" : g.cls === "anc" ? !D3 : cur === "branches" || g.rank < 20;
   function place() {
-    const used = [], still = !anim || anim.at + anim.ms * .8 < performance.now();
-    for (const g of tags) { const s = eng.project(g.p, W, H, g.world), x = g.cls === "town" ? clamp(s[0] - g.w / 2, 6, W - g.w - 6) : s[0] - g.w / 2, y = s[1] - g.h / 2 + g.dy, ok = grow > .95 && still && wanted(g) && s[2] < 1 && x > 4 && x + g.w < W - 4 && y > 64 && y + g.h < H - 70 && !used.some(u => x < u[2] + 6 && x + g.w > u[0] - 6 && y < u[3] + 3 && y + g.h > u[1] - 3);
-      if (ok) { used.push([x, y, x + g.w, y + g.h]); g.b.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; } g.b.classList.toggle("off", !ok); }
+    const phone = W < 900, TOP = phone ? 128 : 64, LOWER = phone ? 128 : 70;
+    const used = cur === "land" ? tags.filter(g => g.at).map(g => { const q = eng.project(g.at, W, H, true); return [q[0] - 26, q[1] - 16, q[0] + 26, q[1] + 14]; }) : [], still = !anim || anim.at + anim.ms * .8 < performance.now();
+    for (const g of tags) { const s = eng.project(g.p, W, H, g.world), town = g.cls === "town"; let x = s[0] - g.w / 2, y = s[1] - g.h / 2 + g.dy;
+      const room = () => y > TOP && y + g.h < H - LOWER && !used.some(u => x < u[2] + 6 && x + g.w > u[0] - 6 && y < u[3] + 3 && y + g.h > u[1] - 3);
+      let ok = grow > .95 && still && wanted(g) && s[2] < 1 && (town || (x > 4 && x + g.w < W - 4));
+      // home places never hide one another: a crowded label steps to the nearest free spot
+      if (ok && town) { const x0 = x, y0 = y, a = g.h + 6, b = g.w * .55 + 6; ok = [[0, 0], [0, a], [0, -a], [b, 0], [-b, 0], [b, a], [-b, a], [b, -a], [-b, -a], [0, 2 * a], [0, -2 * a], [2 * b, 0], [-2 * b, 0], [2 * b, a], [-2 * b, a], [2 * b, -a], [-2 * b, -a], [0, 3 * a], [0, -3 * a]].some(([dx, dy]) => { x = clamp(x0 + dx, 6, W - g.w - 6); y = y0 + dy; return room(); }); } else if (ok) ok = room();
+      if (ok) { used.push([x, y, x + g.w, y + g.h]); g.b.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; } g.b.classList.toggle("off", !ok);
+      if (g.line) { g.line.classList.toggle("off", !ok); if (ok) { const q = eng.project(g.at, W, H, true), ex = clamp(q[0], x + 8, x + g.w - 8), ey = q[1] > y + g.h / 2 ? y + g.h : y, dx = q[0] - ex, dy = q[1] - ey; g.line.style.width = `${Math.hypot(dx, dy).toFixed(1)}px`; g.line.style.transform = `translate(${ex.toFixed(1)}px,${ey.toFixed(1)}px) rotate(${Math.atan2(dy, dx).toFixed(3)}rad)`; } } }
     if (tip.i >= 0) { const s = eng.project(lay.nodes[tip.i].p, W, H); tip.el.style.transform = `translate(${clamp(s[0] - tip.el.offsetWidth / 2, 6, W - tip.el.offsetWidth - 6)}px,${Math.max(66, s[1] - tip.el.offsetHeight - 22)}px)`; }
   }
   const point = i => { tip.i = i; tip.el.hidden = i < 0; if (i >= 0) { const id = lay.nodes[i].id; tip.el.innerHTML = "<b></b><span></span>"; tip.el.children[0].textContent = nameOf(id); tip.el.children[1].textContent = T.P[id] ? years(id) : ""; } };
