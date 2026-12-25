@@ -6,7 +6,7 @@ const CREDIT = `Map: <a href="https://maps.nls.uk/" target="_blank" rel="noopene
 const ERAS = [["first", "First maps, 1840s on"], ["second", "Around 1900"], ["now", "Today"]];
 
 export async function lifeMap(box, bar, stops, { born = null, path = true } = {}) {
-  await Promise.all([css("lib/leaflet.css"), js("lib/leaflet.js")]); if (!box.isConnected) return null;
+  await Promise.all([css(new URL("lib/leaflet.css", import.meta.url).href), js(new URL("lib/leaflet.js", import.meta.url).href)]); if (!box.isConnected) return null;
   const L = window.L, irish = stops.filter(s => sheets(s.place).length), map = L.map(box, { zoomControl: true, scrollWheelZoom: false, maxZoom: 18, attributionControl: true }); map.attributionControl.setPrefix(false);
   const counties = [...new Set(stops.flatMap(s => sheets(s.place)))]; let layers = [], era = !irish.length ? "now" : born && born > 1875 ? "second" : "first";
   const lay = () => {

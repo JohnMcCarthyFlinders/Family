@@ -78,8 +78,9 @@ except Exception as e:
 
 # 3c. The oak (second site) must be whole.
 if os.path.isdir("oak"):
-    need = ["index.html", "style.css", "app.js", "core.js", "oak.js", "oak3d.js", "flat.js", "layout.js", "maps.js", "initials.js",
-            "lib/three.min.js", "lib/leaflet.js", "lib/leaflet.css", "img/ground-both.webp", "img/ground-paternal.webp", "img/ground-maternal.webp"]
+    need = ["index.html", "style.css", "app.js", "core.js", "oak.js", "world.js", "lands.js", "minis.js", "flat.js", "layout.js", "maps.js", "initials.js",
+            "lib/three.min.js", "lib/leaflet.js", "lib/leaflet.css", "audio/opening.mp3", "../kennington/index.html", "../mccarthy/index.html"]
+    need += [f"land/{n}{k}" for n in ("kennington", "mccarthy", "both") for k in (".webp", "-light.webp", "-h.png")]
     gone = [f for f in need if not os.path.exists("oak/" + f)]
     print(f"oak: {len(need) - len(gone)} of {len(need)} files present")
     if gone:

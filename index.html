@@ -561,7 +561,7 @@ function viewPerson(id){
   const sup = list => list && list.length ? `<sup>${list.map(c=>{const n=citeIx(c);return `<a href="#cite-${n}" onclick="document.getElementById('cite-${n}').scrollIntoView({behavior:'smooth'});return false">[${n}]</a>`}).join("")}</sup>` : "";
 
   // events: own + marriages
-  const evs = p.events.map(e => ({...e}));
+  const evs = p.events.filter(e => !e.quiet).map(e => ({...e}));
   p.fams.forEach(f => (F[f]?.events||[]).forEach(e => { const s = spouseIn(f,id); evs.push({...e, label: e.label + (s ? ` to ${name(P[s])}` : ""), spouse: s}); }));
   evs.sort((a,b) => (a.sort ? a.sort[0]*1e4+a.sort[1]*100+a.sort[2] : 1e9) - (b.sort ? b.sort[0]*1e4+b.sort[1]*100+b.sort[2] : 1e9));
 
@@ -1113,7 +1113,7 @@ function autoBio(id){
     if (kids.length) out.push(`${kids.length===1?"One child is":kids.length+" children are"} recorded${s2?"":" from this union"}: ${kids.map(c=>esc(P[c].given||"Unknown")+(yr(birthEv(P[c]))?` (${yr(birthEv(P[c]))})`:"")).join(", ")}.`);
   });
   const d = ev(p,"DEAT"), bu = ev(p,"BURI");
-  if (d){ const age = (yr(d)&&yr(b)) ? yr(d)-yr(b) : null; out.push(`${he} died${on(d)}${at(d)}${age!=null&&age>0&&age<110?`, aged about ${age}`:""}.`); }
+  if (d && (d.date || d.place)){ const age = (yr(d)&&yr(b)) ? yr(d)-yr(b) : null; out.push(`${he} died${on(d)}${at(d)}${age!=null&&age>0&&age<110?`, aged about ${age}`:""}.`); }
   if (bu) out.push(`${he} ${d?"was buried":"is buried"}${at(bu)}.`);
   return `<p>${out.join(" ")}</p><p class="note">A short summary drawn from the family-tree data. A fuller biography has not yet been written.</p>`;
 }
@@ -1344,7 +1344,7 @@ function tellForm(id){
 /* ---------- router ---------- */
 function showHelp(){
   const who = esc(P[HOME]?.given || "");
-  const side = SIDE ? ` This link shows <b>${SIDE_NAME[SIDE].toLowerCase()}</b> of the family only.` : "";
+  const side = "";
   const el = document.createElement("div"); el.id = "welcome";
   el.innerHTML = `<div class="box" role="dialog" aria-label="How to use this site"><h2>Welcome</h2>
     <p>This is a family history built around ${who} McCarthy and his ancestors, with biographies, records, photographs and a map.${side}</p>
@@ -1389,6 +1389,9 @@ function route(){
 
 const SIDE = (() => { const s = new URLSearchParams(location.search).get("side"); return s === "paternal" || s === "maternal" ? s : ""; })();
 const SIDE_NAME = {paternal: "Father's side", maternal: "Mother's side"};
+/* A link to one side is that family's own tree, and does not name the other. */
+const TREE_NAME = {paternal: "The Irish McCarthy Family Tree", maternal: "The Irish Kennington Family Tree"}[SIDE] || "";
+if (TREE_NAME) document.title = TREE_NAME;
 const DD = SIDE ? `data/${SIDE}/` : "data/";
 /* ---- Password gate. The published copy of the site (gh-pages branch) holds only encrypted data
    (AES-GCM, key from the family password via PBKDF2); data/crypt.json says how. Without crypt.json
@@ -1412,7 +1415,7 @@ async function unlock(){
   if (saved && await tryKey(saved)) return;
   await new Promise(done => {
     const g = document.createElement("div"); g.id = "gate";
-    g.innerHTML = `<form><h1>McCarthy Family Tree</h1><p>This site is for the family. Please enter the password.</p>
+    g.innerHTML = `<form><h1>${TREE_NAME || "McCarthy Family Tree"}</h1><p>This site is for the family. Please enter the password.</p>
       <input type="password" autocomplete="current-password" placeholder="Password" autofocus>
       <label><input type="checkbox" checked> Remember on this device</label>
       <button>Open</button><p class="err"></p></form>`;
@@ -1434,12 +1437,11 @@ unlock().then(() => Promise.all([DD+"tree.json",DD+"research.json","data/places.
   if (!ESSAYS.length) document.querySelector('#nav [data-v="essays"]')?.remove();
   PICS = pics || {}; CERT = certainty || {};
   R = research; PL = places; GEO = geo; REL = religion || {}; indexMedia([...(Array.isArray(media)?media:[]), ...(Array.isArray(evidence)?evidence:[])]);
-  D = data; P = D.people; F = D.families; S = D.sources; HOME = D.home; focus = HOME;
+  D = data; if (TREE_NAME) D.name = TREE_NAME; P = D.people; F = D.families; S = D.sources; HOME = D.home; focus = HOME;
   homeAnc = ancestorsMap(HOME);
   $("#treeName").textContent = D.name;
-  $("#treeMeta").textContent = `${SIDE ? SIDE_NAME[SIDE] + " · " : ""}${Object.keys(P).length} people`;
-  if (SIDE) document.title = `${D.name} (${SIDE_NAME[SIDE]})`;
-  else {
+  $("#treeMeta").textContent = `${Object.keys(P).length} people`;
+  if (!SIDE) {
     const base = location.origin + location.pathname;
     const lnk = s => `${base}?side=${s}`;
     $("#sideBox").innerHTML = `<button id="shareBtn" title="Links that show only one side of the family">Share ▾</button>

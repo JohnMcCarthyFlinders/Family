@@ -1,102 +1,128 @@
-/* The oak on the opening page: camera, labels, touch and the choice between 3D and flat. */
-import { T, name, years, store, groundFor } from "./core.js";
+/* The stage: opening sequence, camera, labels, touch, and the choice between 3D and flat. */
+import { T, TREE, title, nameOf, name, years, store, short, birthGeo, familyPeople } from "./core.js";
 import { layout } from "./layout.js";
 const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
-const ease = t => t < .5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;
+const ease = t => t < .5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2, clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), span = (t, a, b) => { const k = clamp((t - a) / (b - a)); return k * k * (3 - 2 * k); };
+const text = s => { const e = document.createElement("i"); e.textContent = s; return e.innerHTML; };
+let MUSIC = null;
+export const music = () => MUSIC ??= Object.assign(new Audio(new URL("audio/opening.mp3", import.meta.url)), { preload: "auto" });
 
-export async function mountOak(box, { focus, onPick }) {
-  let eng = null, lay = null, W = 1, H = 1, view = null, pick = -1, grow = 1, raf = 0, anim = null, gone = false, extent = null;
-  let canvas = document.createElement("canvas"); const labels = document.createElement("div"); labels.className = "labels";
-  canvas.setAttribute("role", "img"); canvas.setAttribute("aria-label", "The family oak. Use Find a person to reach anyone by name.");
-  box.append(canvas, labels);
-  const flat = store.get("oak-flat", false);
-  const start = async want3d => {
-    if (want3d) try {
-      const t = document.createElement("canvas"); if (!(t.getContext("webgl2"))) throw new Error("no WebGL");
-      return (await import("./oak3d.js")).make(canvas);
-    } catch (e) { console.warn("Showing the flat oak:", e.message); const c = canvas.cloneNode(); canvas.replaceWith(c); canvas = c; }
-    return (await import("./flat.js")).make(canvas);
-  };
-  eng = await start(!flat); if (gone) return;
-  box.dataset.kind = eng.kind;
+export async function mountOak(box, { focus, poster, onPick, onPlace, onState }) {
+  let eng = null, lay = null, W = 1, H = 1, view = null, cur = "whole", pick = -1, raf = 0, anim = null, gone = false, seen = true, extent = null, film = null, mode = "tree", last = 0, clock = 0, grow = 1, wake = 0;
+  let canvas = document.createElement("canvas"); canvas.setAttribute("role", "img"); canvas.setAttribute("aria-label", "The family oak standing in the country the family came from. Use Find a person to reach anyone by name.");
+  const labels = Object.assign(document.createElement("div"), { className: "labels" }), card = Object.assign(document.createElement("div"), { className: "titles" }), tip = { i: -1, el: Object.assign(document.createElement("div"), { className: "tip", hidden: true }) };
+  card.setAttribute("aria-live", "polite"); box.append(canvas, labels, card, tip.el);
+  try {
+    if (store.get("oak-flat", false)) throw new Error("flat chosen"); if (!document.createElement("canvas").getContext("webgl2")) throw new Error("no 3D on this device");
+    eng = await (await import("./world.js")).make(canvas, TREE.land);
+  } catch (e) { console.info("Showing the flat oak:", e.message); const c = canvas.cloneNode(); canvas.replaceWith(c); canvas = c; eng = (await import("./flat.js")).make(canvas); }
+  if (gone || !box.isConnected) { eng.dispose?.(); return null; }
+  const D3 = eng.kind === "3d", still = calm(); box.closest(".stage").dataset.kind = eng.kind; await document.fonts?.ready;
 
-  const tan = Math.tan(Math.PI / 12);                                  // half of the 30 degree field of view
-  const frame = (x0, x1, y0, y1, el) => { const a = W / H; return { az: 0, el: eng.kind === "flat" ? 0 : el, x: (x0 + x1) / 2, y: (y0 + y1) / 2, dist: Math.max((y1 - y0) / 2 / tan, (x1 - x0) / 2 / tan / a) + 1.9, cut: 13 }; };
+  /* ---- places to stand ---- */
+  const fov = 38, tan = Math.tan(fov / 2 * Math.PI / 180), O = eng.oak || [0, 0, 0];
+  const fit = (w, h) => Math.max(h / 2 / tan, w / 2 / tan / (W / H));
+  const narrow = () => W / H < .8, SHIFT = () => W >= 900 ? .13 : 0;
   const VIEWS = {
-    whole: () => { const e = extent, low = e.y0 - .5, narrow = W / H < .8; return frame(narrow ? -5.6 : e.x0 - .6, narrow ? 5.6 : e.x1 + .6, narrow ? -8.6 : low, e.y1 + .7, .2); },
-    roots: () => { const e = extent, n = W / H < .8; return frame(n ? -4.6 : -8, n ? 4.6 : 8, n ? -7.4 : e.y0 - .5 , 1.6, .03); },
-    branches: () => { const e = extent, n = W / H < .8; return frame(n ? -5 : e.x0 - .4, n ? 5 : e.x1 + .4, .5, e.y1 + .5, .1); },
-    ground: () => ({ ...frame(-4.8, 4.8, -3.6, 3.6, .92), cut: eng.kind === "flat" ? 13 : -.05 }),
+    whole: () => { const w = narrow() ? 12.5 : 23, h = extent.y1 + 3.2; return { az: .30, el: D3 ? .13 : 0, dist: fit(w, D3 ? h : h - extent.y0), x: 0, y: D3 ? h / 2 - 1.0 : (extent.y1 + extent.y0) / 2, z: 0, under: 0 }; },
+    branches: () => ({ az: .30, el: D3 ? .05 : 0, dist: fit(narrow() ? 11 : 19, extent.y1 - 1.5), x: 0, y: extent.y1 / 2 + 1.4, z: 0, under: 0 }),
+    roots: () => { const h = -extent.y0 + 2.2; return { az: 0, el: 0, dist: fit(narrow() ? 10.5 : 19.5, narrow() ? 9 : h), x: 0, y: narrow() ? -4.2 : extent.y0 / 2 - .1, z: .5, under: 1 }; },
+    land: () => { const xs = [...eng.stops.map(s => s.xz), [O[0], O[2]]], x0 = Math.min(...xs.map(p => p[0])), x1 = Math.max(...xs.map(p => p[0])), z0 = Math.min(...xs.map(p => p[1])), z1 = Math.max(...xs.map(p => p[1])); return { az: .06, el: .82, dist: Math.max(20, fit((x1 - x0) * 1.25 + 7, (z1 - z0) * 1.05 + 9)), x: (x0 + x1) / 2 - O[0], y: 0, z: (z0 + z1) / 2 - O[2] + 1.5, under: 0 }; },
   };
-  const ask = () => { if (!raf && !gone) raf = requestAnimationFrame(tick); };
-  function tick(now) {
-    raf = 0; if (gone) return;
-    if (anim) { const t = Math.min(1, (now - anim.at) / anim.ms), k = ease(t); if (anim.from) for (const p in anim.to) view[p] = anim.from[p] + (anim.to[p] - anim.from[p]) * k; if (anim.grow) grow = k; if (t < 1) ask(); else anim = null; }
-    eng.draw(view, grow, pick); place();
-  }
-  const go = (to, ms = 900, g = false) => { if (calm()) ms = 1; const from = { ...view }; anim = { at: performance.now(), ms, from, to: { ...from, ...to }, grow: g }; ask(); };
-  let cur = "whole";
-  const show = v => { cur = v; go(VIEWS[v]()); };
+  const stand = v => { const c = Math.cos(v.el), look = [O[0] + v.x, O[1] + v.y, O[2] + v.z], pos = [look[0] + Math.sin(v.az) * c * v.dist, look[1] + Math.sin(v.el) * v.dist, look[2] + Math.cos(v.az) * c * v.dist]; if (D3 && !v.under) pos[1] = Math.max(pos[1], eng.hAt(pos[0], pos[2]) + .9); return { pos, look }; };
+  const fogFor = v => v.under ? 90 : Math.max(38, v.dist * 1.55 + 18);
 
-  /* ---- labels: plain HTML, so they stay sharp and at least 12 pt ---- */
-  let tags = [], land = "both";
+  /* ---- the film ---- */
+  function makeFilm() {
+    const S = eng.stops, n = S.length, t0 = 7, gap = (32 - t0) / n, at = S.map((_, i) => t0 + i * gap), keys = [], st = eng.start || S[0].xz, g = (x, z, h) => eng.hAt(x, z) + h;
+    const key = (t, p, l) => keys.push({ t, p, l }), s0 = eng.from;
+    key(0, [s0[0] + 1.6, 11, s0[1] + 5], [s0[0] + .4, 0, s0[1] - 1.5]); key(4, [s0[0] - 1, 7.4, s0[1] + 6.5], [s0[0] - 2, 0, s0[1] - 3.5]);
+    let from = s0;
+    // stand where no hill is in the way: try angles round the south-east, then climb
+    const wide = clamp(1.25 / (W / H), 1, 2.1), R1 = 6.4 * wide, R2 = 5.6 * wide, clear = (x, z, a, r, h) => { const px = x + Math.sin(a) * r, pz = z + Math.cos(a) * r, y0 = g(px, pz, h), y1 = g(x, z, .35); let m = 9; for (let k = 1; k < 24; k++) { const f = k / 24; m = Math.min(m, y0 + (y1 - y0) * f - eng.hAt(px + (x - px) * f, pz + (z - pz) * f)); } return m; };
+    const best = (x, z, want) => { for (const h of [2.5, 3.2, 4, 5]) for (const d of [0, .3, -.3, .6, -.6, .9]) if (clear(x, z, want + d, R1, h * wide) > .3 && clear(x, z, want + d + .42, R2, (h - .3) * wide) > .3) return [want + d, h * wide]; return [want, 5.5 * wide]; };
+    S.forEach((s, i) => { const [x, z] = s.xz, [a, up] = best(x, z, [.55, .15, .75, .3, .6][i]), dx = x - from[0], dz = z - from[1], d = Math.hypot(dx, dz), m = [(x + from[0]) / 2, (z + from[1]) / 2];
+      if (i || d > 6) key(at[i] - gap * .27, [m[0] + dz / d * d * .12 + 1.5, g(m[0], m[1], 3.6 + d * .17), m[1] - dx / d * d * .12 + 4.5], [x - (x - m[0]) * .25, g(x, z, 1.2), z - (z - m[1]) * .25]);
+      const e = a + .42; key(at[i], [x + Math.sin(a) * R1, g(x + Math.sin(a) * R1, z + Math.cos(a) * R1, up), z + Math.cos(a) * R1], [x, g(x, z, .85), z]); key(at[i] + gap * .44, [x + Math.sin(e) * R2, g(x + Math.sin(e) * R2, z + Math.cos(e) * R2, up - .3), z + Math.cos(e) * R2], [x, g(x, z, .95), z]); from = s.xz; });
+    const o = O, w = stand(VIEWS.whole());
+    key(34.4, [o[0] + 9.5, g(o[0] + 9.5, o[2] + 8, 2.4), o[2] + 8], [o[0], o[1] + .6, o[2]]); key(37, [o[0] + 8.5, g(o[0] + 8.5, o[2] + 11, 2.2), o[2] + 11], [o[0], o[1] + 3.2, o[2]]);
+    key(42.5, [o[0] + 5, o[1] + 6.5, o[2] + 21], [o[0], o[1] + 5.2, o[2]]); key(48.5, w.pos.map((x, i) => x + [1.6, 2.2, 3.5][i]), [w.look[0], w.look[1] + 2.6, w.look[2]]); key(54, w.pos, w.look);
+    const mix = (k, t) => { let i = 0; while (i < keys.length - 2 && t > keys[i + 1].t) i++; const A = keys[i], B = keys[i + 1], h = B.t - A.t, u = clamp((t - A.t) / h), P = keys[i - 1], Q = keys[i + 2]; return [0, 1, 2].map(j => { const v0 = (B[k][j] - A[k][j]) / h, lim = (a, b) => a * b <= 0 ? 0 : 2 * a * b / (a + b), m0 = P ? lim((A[k][j] - P[k][j]) / (A.t - P.t), v0) : 0, m1 = Q ? lim(v0, (Q[k][j] - B[k][j]) / (Q.t - B.t)) : 0, u2 = u * u, u3 = u2 * u; return (2 * u3 - 3 * u2 + 1) * A[k][j] + (u3 - 2 * u2 + u) * h * m0 + (-2 * u3 + 3 * u2) * B[k][j] + (u3 - u2) * h * m1; }); };
+    const cards = [...S.map((s, i) => ({ a: at[i] + .5, b: at[i] + Math.min(gap * .72, 4.4), h: `<b>${text(s.name)}</b><span>${text(s.county)}</span><em>${text(s.who)}</em>`, c: "halt" })), { a: 42.8, b: 52.6, h: title(true), c: "main" }];
+    return { len: 54, at, cards, now: -1, frame(t) {
+      const pos = mix("p", t), look = mix("l", t); pos[1] = Math.max(pos[1], eng.hAt(pos[0], pos[2]) + .75);
+      const c = cards.findIndex(c => t >= c.a && t < c.b); if (c !== this.now) { this.now = c; if (c < 0) card.classList.remove("on"); else { card.className = `titles ${cards[c].c}`; card.innerHTML = cards[c].h; void card.offsetWidth; card.classList.add("on"); } }
+      const far = span(t, 42, 53); return { pos, look, day: 1 - span(t, 2.5, 9.5), rise: clamp((t - 2) / 11), places: S.map((_, i) => clamp((t - at[i] + .9) / 3)), pull: span(t, 30.5, 35.5), grow: clamp((t - 34.4) / 9), fire: span(t, 9, 14), fog: 30 + 8 * span(t, 28, 36) + (fogFor(view) - 38) * span(t, 36, 46), fov: 40 - 2 * far, roll: Math.sin(t * .35) * .018 * (1 - far), shift: SHIFT() * (far + .95 * span(t, 6, 8) * (1 - span(t, 31.5, 36))) }; } };
+  }
+
+  /* ---- drawing ---- */
+  const ask = () => { if (!raf && !gone && seen) raf = requestAnimationFrame(tick); };
+  function tick(now) {
+    raf = 0; if (gone) return; const dt = Math.min(100, now - last); if (D3 && !anim && mode === "tree" && !drag && dt < 30) return ask();      // resting: about 30 pictures a second is plenty
+    last = now; clock += dt / 1000; let s;
+    if (mode === "film") { const t = (now - film.start) / 1000; if (t >= film.len) return finish(); s = film.frame(t); }
+    else if (mode === "poster") { const a = .5 + Math.sin(clock * .045) * .35, q = eng.stops[eng.stops.length - 1].xz, r = 15; s = { pos: [q[0] + Math.sin(a) * r, 0, q[1] + Math.cos(a) * r], look: [q[0] - 1.5, O[1] + 1.6, q[1] - 2], grow: 0, pull: 1, fog: 34, fov: 40 }; s.pos[1] = eng.hAt(s.pos[0], s.pos[2]) + 3.1; }
+    else {
+      if (anim) { const t = clamp((now - anim.at) / anim.ms), k = ease(t); for (const p in anim.to) view[p] = anim.from[p] + (anim.to[p] - anim.from[p]) * k; if (anim.grow) grow = clamp((now - anim.at) / anim.grow); if (t >= 1 && (!anim.grow || grow >= 1)) { anim = null; grow = 1; } }
+      if (D3) { const sway = still || view.under ? 0 : Math.sin(clock * .11) * .035, v = { ...view, az: view.az + sway, under: view.under > .5 ? 1 : 0 }; s = { ...stand(v), under: clamp(view.under * 2 - .5), grow, fog: fogFor(v), fov, pull: 1, shift: SHIFT() }; }
+      else { eng.draw({ ...view, dist: view.dist * tan / Math.tan(Math.PI / 12) }, grow, pick); place(); if (anim) ask(); return; }
+    }
+    eng.draw({ time: clock, pick, ...s }); if (mode === "tree") place(); if (mode !== "tree" || dt < 95) eng.pace(dt);
+    if (!still || anim || mode === "film") ask();
+  }
+  const go = (to, ms = 1500, g = 0) => { if (still) { ms = 1; g = 0; } anim = { at: performance.now(), ms, from: { ...view }, to: { ...view, ...to }, grow: g }; if (g) grow = 0; ask(); };
+  const show = v => { if (!VIEWS[v]) return; cur = v; go(VIEWS[v](), v === "roots" || view.under ? 1900 : 1500); onState?.({ view: v }); };
+  function finish() { mode = "tree"; card.classList.remove("on"); film = null; Object.assign(view, VIEWS.whole()); cur = "whole"; grow = 1; store.set(`oak-seen-${TREE.land}`, 1); onState?.({ mode, view: cur }); ask(); }
+  function play() {
+    if (!D3) return; window.scrollTo(0, 0); film = makeFilm(); mode = "film"; anim = null; grow = 0; point(-1); tags.forEach(t => t.b.classList.add("off")); onState?.({ mode });
+    const m = music(); m.currentTime = 0; m.volume = 1; film.start = performance.now() + 400; const sync = () => { if (film && mode === "film" && performance.now() - film.start < 2500) film.start = performance.now() - m.currentTime * 1000; };
+    m.addEventListener("playing", sync, { once: true }); m.play().catch(() => {}); ask();
+  }
+  function hush() { if (!MUSIC || MUSIC.paused) return; const m = MUSIC, k = setInterval(() => { m.volume = Math.max(0, m.volume - .06); if (m.volume <= 0) { m.pause(); clearInterval(k); } }, 60); }
+  function enter() { if (mode === "film") hush(); mode = "tree"; card.classList.remove("on"); film = null; store.set(`oak-seen-${TREE.land}`, 1); cur = "whole"; Object.assign(view, VIEWS.whole()); if (!still) { view.dist *= 1.25; view.az += .25; } go(VIEWS.whole(), 2600, 2600); onState?.({ mode, view: cur }); }
+
+  /* ---- labels: plain text, so they stay sharp and never smaller than 12 pt ---- */
+  let tags = [], drag = null;
   function tagList() {
-    labels.innerHTML = ""; tags = [];
-    const put = (html, p, rank, cls, id, dy = 0) => { const b = document.createElement("button"); b.type = "button"; b.className = "tag " + cls; b.innerHTML = html; b.tabIndex = -1; b.onclick = () => id && choose(id); labels.append(b); tags.push({ b, p, rank, dy, cls, w: b.offsetWidth, h: b.offsetHeight }); };
-    const e = document.createElement("i"), t = s => { e.textContent = s; return e.innerHTML; };
-    for (const n of lay.nodes) if (n.kind === "focus") put(t(name(n.id)), n.p, 0, "me", n.id, 26); else if (n.kind === "root" && n.gen < 7) put(t(name(n.id)), n.p, n.gen * 10, "anc", n.id, 24);
-    if (land !== "maternal") put("Kilfinane, Co. Limerick", [land !== "both" ? -.6 : -2, .05, land !== "both" ? .2 : -.2], 0, "town", 0, -14);
-    if (land !== "paternal") put("Piltown, Co. Kilkenny", [land !== "both" ? -.2 : 2.2, .05, land !== "both" ? .6 : .1], 0, "town", 0, -16);
-    const nick = id => { const g = T.P[id].given || "?", m = /\((\w+)\)/.exec(g); return m ? m[1] : g.split(" ")[0]; };
-    const sur = id => T.P[id]?.surname || "";
-    lay.limbs.sort((a, b) => b.n - a.n).forEach((l, i) => { if (l.n < 4) return; const a = [l.a, l.b].filter(Boolean); if (l.gen < 2) return;
-      put(`Family of ${t(a.map(nick).join(" & "))} ${t(sur(a.find(x => T.P[x]?.sex === "M") || a[0]))}`, l.p, 15 + i, "limb", a[0]); });
+    labels.innerHTML = ""; tags = []; const put = (html, p, rank, cls, act, dy = 0, world = false) => { const b = document.createElement("button"); b.type = "button"; b.className = "tag " + cls; b.innerHTML = html; b.tabIndex = -1; b.onclick = act; labels.append(b); tags.push({ b, p, rank, dy, cls, world, w: b.offsetWidth, h: b.offsetHeight }); };
+    for (const n of lay.nodes) if (n.kind === "focus") put(text(nameOf(n.id)), n.p, 0, "me", () => T.P[n.id] && choose(n.id), 28); else if (n.kind === "root" && n.gen < 7) put(`${text(T.P[n.id].given || "Unknown")}<br>${text(T.P[n.id].surname || "")}`, n.p, n.gen * 10, "anc", () => choose(n.id), 34);
+    lay.limbs.sort((a, b) => b.n - a.n).forEach((l, i) => { const a = [l.a, l.b].filter(Boolean); if (l.n < 4 || l.gen < 2 || !a.length) return; const man = a.find(x => T.P[x]?.sex === "M") || a[0]; put(`Family of ${text(a.map(short).join(" and "))} ${text(T.P[man].surname || "")}`, l.p, 15 + i, "limb", () => choose(a[0])); });
+    (eng.stops || []).forEach((s, i) => put(`<b>${text(s.name)}</b>${text(s.who)}`, [s.xz[0], eng.hAt(...s.xz) + 2.6, s.xz[1]], 5 + i, "town", () => onPlace(s.key), 0, true));
     tags.sort((a, b) => a.rank - b.rank);
   }
+  const wanted = g => g.cls === "town" ? cur === "land" : cur === "land" ? false : cur === "roots" ? g.cls === "anc" || !D3 : g.cls === "me" ? cur === "whole" : g.cls === "anc" ? !D3 : cur === "branches" || g.rank < 20;
   function place() {
-    const used = [];
-    for (const g of tags) {
-      const s = eng.project(g.p, W, H), x = s[0] - g.w / 2, y = s[1] - g.h / 2 + g.dy;
-      const vis = grow > .97 && x > 4 && x + g.w < W - 4 && y > 4 && y + g.h < H - 4 && (cur === "ground") === (g.cls === "town") && !(cur !== "branches" && g.cls === "limb" && g.rank > 18) && !used.some(u => x < u[2] + 6 && x + g.w > u[0] - 6 && y < u[3] + 2 && y + g.h > u[1] - 2);
-      if (vis) { used.push([x, y, x + g.w, y + g.h]); g.b.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; }
-      g.b.classList.toggle("off", !vis);
-    }
-    if (tip.i >= 0) { const s = eng.project(lay.nodes[tip.i].p, W, H); tip.el.style.transform = `translate(${Math.min(W - tip.el.offsetWidth - 6, Math.max(6, s[0] - tip.el.offsetWidth / 2))}px,${Math.max(4, s[1] - tip.el.offsetHeight - 20)}px)`; }
+    const used = [], still = !anim || anim.at + anim.ms * .8 < performance.now();
+    for (const g of tags) { const s = eng.project(g.p, W, H, g.world), x = s[0] - g.w / 2, y = s[1] - g.h / 2 + g.dy, ok = grow > .95 && still && wanted(g) && s[2] < 1 && x > 4 && x + g.w < W - 4 && y > 64 && y + g.h < H - 70 && !used.some(u => x < u[2] + 6 && x + g.w > u[0] - 6 && y < u[3] + 3 && y + g.h > u[1] - 3);
+      if (ok) { used.push([x, y, x + g.w, y + g.h]); g.b.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; } g.b.classList.toggle("off", !ok); }
+    if (tip.i >= 0) { const s = eng.project(lay.nodes[tip.i].p, W, H); tip.el.style.transform = `translate(${clamp(s[0] - tip.el.offsetWidth / 2, 6, W - tip.el.offsetWidth - 6)}px,${Math.max(66, s[1] - tip.el.offsetHeight - 22)}px)`; }
   }
-  const tip = { i: -1, el: document.createElement("div") }; tip.el.className = "tip"; tip.el.hidden = true; box.append(tip.el);
-  const point = i => { tip.i = i; tip.el.hidden = i < 0; if (i >= 0) { const id = lay.nodes[i].id; tip.el.innerHTML = "<b></b><span></span>"; tip.el.children[0].textContent = name(id); tip.el.children[1].textContent = years(id); } };
-  const near = (x, y, max) => { let best = -1, d = max * max; lay.nodes.forEach((n, i) => { const s = eng.project(n.p, W, H), q = (s[0] - x) ** 2 + (s[1] - y) ** 2 + (s[2] || 0) * 40; if (q < d) { d = q; best = i; } }); return best; };
-  function choose(id) { pick = lay.nodes.findIndex(n => n.id === id); point(pick); onPick(id); ask(); }
+  const point = i => { tip.i = i; tip.el.hidden = i < 0; if (i >= 0) { const id = lay.nodes[i].id; tip.el.innerHTML = "<b></b><span></span>"; tip.el.children[0].textContent = nameOf(id); tip.el.children[1].textContent = T.P[id] ? years(id) : ""; } };
+  const near = (x, y, max) => { let best = -1, d = max * max; if (cur === "land") return -1; lay.nodes.forEach((n, i) => { if (!T.P[n.id] || (D3 && (n.kind === "root") !== (cur === "roots"))) return; const s = eng.project(n.p, W, H), q = (s[0] - x) ** 2 + (s[1] - y) ** 2 + (s[2] || 0) * 40; if (q < d) { d = q; best = i; } }); return best; };
+  function choose(id) { pick = lay.nodes.findIndex(n => n.id === id); point(pick); if (D3) { const n = lay.nodes[pick], g = n && birthGeo(id); eng.arc(n && n.kind !== "root" ? n.p : null, g && [g.lat, g.lon]); } onPick(id); ask(); }
 
-  /* ---- touch and mouse: drag to turn; the page still scrolls normally ---- */
-  let down = null;
+  /* ---- touch and mouse: drag sideways to turn; the page still scrolls normally ---- */
   const at = e => { const r = canvas.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
-  canvas.addEventListener("pointerdown", e => { down = { x: e.clientX, y: e.clientY, v: { ...view }, moved: 0 }; try { canvas.setPointerCapture(e.pointerId); } catch (_) {} });
-  canvas.addEventListener("pointermove", e => {
-    if (down) { const dx = e.clientX - down.x, dy = e.clientY - down.y; down.moved = Math.max(down.moved, Math.hypot(dx, dy)); if (down.moved < 6) return; anim = null; const k = 2 * tan * view.dist / H;
-      if (eng.kind === "flat") { view.x = down.v.x - dx * k; if (e.pointerType === "mouse") view.y = down.v.y + dy * k; }
-      else { view.az = down.v.az - dx * .006; if (e.pointerType === "mouse") view.el = Math.max(-.12, Math.min(1.25, down.v.el + dy * .004)); } ask(); return; }
-    if (e.pointerType === "mouse") { const i = near(...at(e), 20); canvas.style.cursor = i >= 0 ? "pointer" : "grab"; if (i !== tip.i) { point(i >= 0 ? i : pick); ask(); } }
-  });
-  const up = e => { if (down && down.moved < 6 && e.type === "pointerup") { const i = near(...at(e), 32); if (i >= 0) choose(lay.nodes[i].id); } down = null; };
-  canvas.addEventListener("pointerup", up); canvas.addEventListener("pointercancel", up);
-  canvas.addEventListener("pointerleave", () => { if (!down && tip.i !== pick) { point(pick); ask(); } });
-
-  const ro = new ResizeObserver(() => { const w = box.clientWidth, h = box.clientHeight; if (!w || !h || (w === W && h === H)) return; W = w; H = h; eng.size(W, H); if (view) { Object.assign(view, VIEWS[cur]()); ask(); } });
+  canvas.addEventListener("pointerdown", e => { if (mode !== "tree") return; drag = { x: e.clientX, y: e.clientY, v: { ...view }, moved: 0 }; try { canvas.setPointerCapture(e.pointerId); } catch (_) {} });
+  canvas.addEventListener("pointermove", e => { if (mode !== "tree") return;
+    if (drag) { const dx = e.clientX - drag.x, dy = e.clientY - drag.y, k = 2 * tan * view.dist / H; drag.moved = Math.max(drag.moved, Math.hypot(dx, dy)); if (drag.moved < 6) return; anim = null; grow = 1;
+      if (!D3 || view.under) { view.x = drag.v.x - dx * k; if (e.pointerType === "mouse") view.y = drag.v.y + dy * k; } else { view.az = drag.v.az - dx * .005; if (e.pointerType === "mouse") view.el = clamp(drag.v.el + dy * .004, .02, 1.3); } return ask(); }
+    if (e.pointerType === "mouse") { const i = near(...at(e), 22); canvas.style.cursor = i >= 0 ? "pointer" : "grab"; if (i !== tip.i) { point(i >= 0 ? i : pick); ask(); } } });
+  const up = e => { if (drag && drag.moved < 6 && e.type === "pointerup") { const i = near(...at(e), 34); if (i >= 0) choose(lay.nodes[i].id); } drag = null; }; canvas.addEventListener("pointerup", up); canvas.addEventListener("pointercancel", up); canvas.addEventListener("pointerleave", () => { if (!drag && tip.i !== pick) { point(pick); ask(); } });
+  const io = new IntersectionObserver(e => { seen = e[0].isIntersecting && !document.hidden; ask(); }), vis = () => { seen = !document.hidden; if (document.hidden && mode === "film") hush(); ask(); }; io.observe(box); document.addEventListener("visibilitychange", vis);
+  const ro = new ResizeObserver(() => { const w = box.clientWidth, h = box.clientHeight; if (!w || !h || (w === W && h === H)) return; W = w; H = h; eng.size(W, H); if (view) { anim = null; Object.assign(view, VIEWS[cur]()); ask(); } });
   function plant(id, first) {
-    lay = layout(T.P, T.F, id, T.CERT); eng.build(lay); eng.stand(land = groundFor(id)); pick = -1; point(-1);
-    extent = { x0: -7, x1: 7, y0: 0, y1: 6 }; lay.nodes.forEach(n => { extent.x0 = Math.min(extent.x0, n.p[0]); extent.x1 = Math.max(extent.x1, n.p[0]); extent.y0 = Math.min(extent.y0, n.p[1]); extent.y1 = Math.max(extent.y1, n.p[1]); });
-    cur = "whole"; view = VIEWS.whole(); tagList(); grow = calm() ? 1 : 0; if (first) view.az = -.35; go(VIEWS.whole(), 1800, true);
-    return lay;
+    lay = T.F[id] ? layout({ ...T.P, [id]: { id, famc: [id], fams: [] } }, T.F, id, T.CERT) : layout(T.P, T.F, id, T.CERT); eng.build(lay); pick = -1; point(-1);
+    extent = { y0: 0, y1: 6 }; lay.nodes.forEach(n => { extent.y0 = Math.min(extent.y0, n.p[1]); extent.y1 = Math.max(extent.y1, n.p[1]); }); cur = "whole"; view = VIEWS.whole(); tagList();
+    if (first && poster && D3) { mode = "poster"; grow = 0; onState?.({ mode }); return ask(); } mode = "tree"; if (!still) view.az += .3; go(VIEWS.whole(), 2200, 2400); onState?.({ mode, view: cur });
   }
-  W = box.clientWidth || 1; H = box.clientHeight || 1; eng.size(W, H); eng.onReady(ask);
-  await document.fonts?.ready; plant(focus, true); ro.observe(box);
+  W = box.clientWidth || 1; H = box.clientHeight || 1; eng.size(W, H); plant(focus, true); ro.observe(box);
   return {
-    get layout() { return lay; }, kind: eng.kind, plant, show, choose,
-    has: id => lay.nodes.some(n => n.id === id),
-    relabel() { tagList(); ask(); }, turn: d => go(eng.kind === "flat" ? { x: view.x + d * 3 } : { az: view.az + d * .6 }, 500),
-    zoom: k => go({ dist: Math.max(6, Math.min(70, view.dist * k)) }, 350),
-    clear() { pick = -1; point(-1); ask(); },
-    destroy() { gone = true; ro.disconnect(); cancelAnimationFrame(raf); canvas.getContext("webgl2")?.getExtension("WEBGL_lose_context")?.loseContext(); box.innerHTML = ""; },
+    get layout() { return lay; }, get mode() { return mode; }, kind: eng.kind, show, choose, play, enter, relabel() { tagList(); ask(); },
+    count: () => familyPeople(lay), turn: d => go(D3 && !view.under ? { az: view.az + d * .6 } : { x: view.x + d * 3 }, 600), zoom: k => go({ dist: clamp(view.dist * k, 7, 80) }, 450),
+    clear() { pick = -1; point(-1); eng.arc?.(null); ask(); },
+    /* for tests: draw one moment of the film or the present view */
+    still(t) { cancelAnimationFrame(raf); raf = 0; if (t != null) { film ??= makeFilm(); mode = "film"; eng.draw({ time: t, pick: -1, ...film.frame(t) }); } else { anim = null; grow = 1; Object.assign(view, VIEWS[cur]()); mode = "tree"; const v = view; eng.draw({ time: 5, pick, ...stand(v), under: v.under, grow: 1, fog: fogFor(v), fov, pull: 1, shift: SHIFT() }); place(); } },
+    destroy() { gone = true; hush(); io.disconnect(); ro.disconnect(); document.removeEventListener("visibilitychange", vis); cancelAnimationFrame(raf); eng.dispose?.(); box.innerHTML = ""; },
   };
 }

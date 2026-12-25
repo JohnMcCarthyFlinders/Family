@@ -381,5 +381,33 @@
    "author": "Alexander P Kapp",
    "licence": "CC BY-SA 2.0"
   }
+ },
+ {
+  "key": "raheenarran",
+  "own": true,
+  "name": "Raheenarran, Co. Kilkenny",
+  "match": [
+   "raheenarran"
+  ],
+  "blurb": "A townland near Boolyglass, in the hills of south Kilkenny. William Warren Carr and Sarah Daniel farmed here, and their family is at Raheenarran in the censuses of 1901, 1911 and 1926. Their youngest child, Olivia, married Percy Kennington."
+ },
+ {
+  "key": "dowling",
+  "own": true,
+  "name": "Dowling, Co. Kilkenny",
+  "match": [
+   "dowling"
+  ],
+  "blurb": "A townland in the parish of Fiddown, on the high ground above Piltown. The Daniel family lived and farmed here through the nineteenth century."
+ },
+ {
+  "key": "glanworth",
+  "own": true,
+  "name": "Glanworth, Co. Cork",
+  "match": [
+   "glanworth",
+   "ballylegan"
+  ],
+  "blurb": "A village on the River Funshion, in the country between Fermoy and Mitchelstown. The Byrne children were baptised in this parish in the 1830s and 1840s. Hannah Byrne married into the Barry family of Ballylegan, close by."
  }
 ]

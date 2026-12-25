@@ -3,23 +3,29 @@
 A bespoke viewer for the McCarthy Family Tree, exported from Ancestry as GEDCOM.
 
 **Live site:** https://johnmccarthyflinders.github.io/Family/
-**The family oak (second site, same data):** https://johnmccarthyflinders.github.io/Family/oak/
+**The illustrated site (same data, three addresses):**
+- https://johnmccarthyflinders.github.io/Family/kennington/ : The Irish Kennington family tree
+- https://johnmccarthyflinders.github.io/Family/mccarthy/ : The Irish McCarthy family tree
+- https://johnmccarthyflinders.github.io/Family/oak/ : both together (John's own)
 
-## The family oak (`oak/`)
-An illustrated alternative to the original site. It has no data of its own: it reads `data/` and `media/`, so a correction shows on both sites after one publish. Same password, same `?side=paternal` and `?side=maternal` links, same `#/person/<id>` addresses.
+## The illustrated site (`oak/`, `kennington/`, `mccarthy/`)
+It has no data of its own: it reads `data/` and `media/`, so a correction shows on both sites after one publish. Same password and same `#/person/<id>` addresses as the original. The two families hardly know each other, so **each family's tree has its own name, opening, landscape, stories and data file, and does not mention the other**. `kennington/index.html` and `mccarthy/index.html` are one small page each that says which tree it is (`data-side`); everything else is shared in `oak/`. Links with `?side=` still work.
 
 | File | What it does |
 |---|---|
-| `core.js` | password gate, reading the data, relationships, places |
-| `layout.js` | works out where each person goes on the tree, from the data |
-| `oak3d.js`, `flat.js` | draw that layout in 3D (three.js) or flat |
-| `oak.js` | camera, labels, touch and mouse |
+| `core.js` | the three trees' names, password gate, reading the data, relationships, places |
+| `layout.js` | works out where each person goes on the oak, from the data |
+| `lands.js` | the three landscapes and the home places in the opening (add or change a stop here) |
+| `world.js`, `minis.js` | draw the land, sky, oak and small buildings (three.js) |
+| `oak.js` | the opening film, camera, labels, touch and mouse |
+| `flat.js` | the plain drawing, for devices without 3D |
 | `app.js`, `style.css` | the pages, windows and look |
-| `maps.js` | old Ordnance Survey maps (tiles from the National Library of Scotland, loaded by the visitor's browser) |
+| `maps.js` | the old maps on people's pages (tiles from the National Library of Scotland, loaded by the visitor's browser) |
+| `land/`, `audio/` | relief maps (made by `tools/land/bake.py`) and the opening music (written for the site: `tools/land/music.py`) |
 | `initials.js` | dotted capitals, made by `tools/oak_initials.py` |
 
-No build step. Text is never smaller than 12 pt (16 px); `1rem` is 18 px. Libraries, fonts and the ground maps are kept in the folder. `lib/three.min.js` is three.js 0.188 cut down with esbuild to the parts `oak3d.js` imports: to use another part, rebuild it.
-`tools/publish.py` copies the folder and adds `oak/data/*.bin` (the data compressed, then encrypted). Essays still open on the original site.
+No build step. Text is never smaller than 12 pt (16 px). `lib/three.min.js` is three.js 0.188 cut down with esbuild to the parts `world.js` imports: to use another part, rebuild it.
+`tools/publish.py` copies the folders and adds `oak/data/*.bin` (the data compressed, then encrypted).
 
 ## Views
 - **Person** – life events with sources, parents, spouses, children, siblings, and relationship to the home person

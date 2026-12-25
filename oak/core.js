@@ -1,8 +1,16 @@
 /* Data, the password gate and the family rules shared by every page.
    Nothing here holds family data: it is all read from ../data, the same files the original site uses. */
 export const T = {};                       // P people, F families, S sources, HOME, R research, ...
-export const SIDE = (() => { const s = new URLSearchParams(location.search).get("side"); return s === "paternal" || s === "maternal" ? s : ""; })();
-export const SIDE_NAME = { paternal: "Father's side", maternal: "Mother's side" };
+/* Three trees, one set of files. Each address (../kennington/, ../mccarthy/, ../oak/) says which it is, and a
+   family's own tree never mentions the other. */
+export const TREE = {
+  maternal: { side: "maternal", land: "kennington", dir: "kennington", brand: "Kennington", a: "The Irish", big: "Kennington", b: "family tree" },
+  paternal: { side: "paternal", land: "mccarthy", dir: "mccarthy", brand: "McCarthy", a: "The Irish", big: "McCarthy", b: "family tree" },
+  "": { side: "", land: "both", dir: "oak", brand: "Our family", a: "The Irish", big: "Kennington and McCarthy", b: "family tree" },
+}[document.documentElement.dataset.side || ""];
+export const SIDE = TREE.side;
+export const TITLE = `${TREE.a} ${TREE.big} ${TREE.b}`;
+export const title = () => `<i>${TREE.a}</i><b${SIDE ? "" : ' class="long"'}>${TREE.big}</b><i>${TREE.b}</i>`;
 export const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 export const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 
@@ -18,7 +26,7 @@ async function unlock() {
   let saved = null; try { saved = localStorage.getItem("ftKey") || sessionStorage.getItem("ftKey"); } catch (e) {}   // the same key as the original site, so one password opens both
   if (saved && await attempt(saved)) return;
   const main = document.getElementById("main"); document.body.classList.add("locked");
-  main.innerHTML = `<form class="gate"><h1>The McCarthy family oak</h1><p>This site is for the family. Please enter the password.</p>
+  main.innerHTML = `<form class="gate"><h1>${TITLE}</h1><p>This site is for the family. Please enter the password.</p>
     <label for="pw">Family password</label><input id="pw" type="password" autocomplete="current-password">
     <label class="ck"><input type="checkbox" id="keep" checked> Remember it on this device</label>
     <button class="btn main">Open the tree</button><p class="err" role="alert"></p></form>`;
@@ -34,7 +42,7 @@ const json = async u => { if (!KEY) return (await get(u)).json(); return JSON.pa
 const SIDED = ["tree", "research", "media", "religion", "evidence", "pics", "certainty"], WHOLE = ["places", "geo", "essays"];
 async function all() {
   if (KEY && "DecompressionStream" in window) try {          // one small compressed file, made by tools/publish.py
-    const plain = await open(await (await get(`data/${SIDE || "all"}.bin`)).arrayBuffer());
+    const plain = await open(await (await get(new URL(`data/${SIDE || "all"}.bin`, import.meta.url))).arrayBuffer());
     return await new Response(new Blob([plain]).stream().pipeThrough(new DecompressionStream("gzip"))).json();
   } catch (e) { console.warn("Reading the separate files instead:", e.message); }
   const dir = SIDE ? `../data/${SIDE}/` : "../data/", out = {};
@@ -51,12 +59,18 @@ export async function load() {
   const rank = m => m.cat === "photo" || m.cat === "portrait" ? 0 : m.cat === "headstone" ? 1 : m.cat === "record" ? 3 : 2;
   Object.values(T.MBY).forEach(a => a.sort((x, y) => rank(x) - rank(y) || (x.year || 9999) - (y.year || 9999)));
   recentRelatives();
+  // A family's own tree opens on the couple its living relatives share: Percy and Olivia, or Robert and Catherine.
+  const pa = parentsOf(T.HOME)[0]; T.START = SIDE ? P()[pa].famc[0] : T.HOME;
 }
 
-/* ---- people ---- */
+/* ---- people (and couples, whose id is their family's) ---- */
 const P = () => T.P, F = () => T.F;
 export const resolve = id => P()[id] ? id : T.D.merged?.[id] && P()[T.D.merged[id]] ? T.D.merged[id] : null;
 export const name = id => { const p = P()[id]; return p ? [p.given, p.surname].filter(Boolean).join(" ") || "Name unknown" : "Name unknown"; };
+export const couple = f => [T.F[f]?.husb, T.F[f]?.wife].filter(x => x && T.P[x]);
+export const nameOf = id => T.P[id] ? name(id) : `${couple(id).map(short).join(" and ")} ${T.P[couple(id)[0]]?.surname || ""}`;
+export const birthGeo = id => { const p = T.P[id]; if (!p || p.living) return null; const e = [birthEv(p), ...p.events].find(e => geo(e?.place)); return e ? geo(e.place) : null; };
+export const familyPeople = lay => lay.nodes.filter(n => T.P[n.id]).length;
 export const short = id => /\((\w+)\)/.exec(P()[id]?.given || "")?.[1] || (P()[id]?.given || "").split(" ")[0] || name(id);
 export const ev = (p, t) => p.events.find(e => e.type === t);
 export const birthEv = p => ev(p, "BIRT") || ev(p, "BAPM") || ev(p, "CHR");
@@ -96,14 +110,10 @@ export function blood(from, id) {
   const r = Math.abs(a - b); return `${ordinal(Math.min(a, b) - 1)} cousin${r ? ` ${r === 1 ? "once" : r === 2 ? "twice" : r + " times"} removed` : ""}`;
 }
 export function relation(from, id) {
+  if (T.F[from]) { const from0 = from, c = couple(from), r = c.map(x => blood(x, id)); if (r.includes("self")) return ""; if (r[0] && r[0] === r[1]) return `${r[0]} of ${nameOf(from)}`; const i = r.findIndex(Boolean); if (i >= 0) return `${r[i]} of ${name(c[i])}`; from = c[0]; for (const f of P()[id].fams) { const s = spouseIn(f, id); if (s && c.some(x => blood(x, s))) return `married to ${name(s)}, ${relation(from0, s)}`; } return "related by marriage"; }
   let r = blood(from, id); if (r) return r === "self" ? "" : `${r} of ${name(from)}`;
   for (const f of P()[id].fams) { const s = spouseIn(f, id); if (s) { r = blood(from, s); if (r) return r === "self" ? `partner of ${name(from)}` : `married to ${name(s)}, ${r} of ${name(from)}`; } }
   return "related by marriage";
-}
-/* Which old map the oak stands on: Kilfinane for John's father's people, Piltown for his mother's, both for those who come from both. */
-export function groundFor(id) {
-  if (SIDE) return SIDE; const [fa, mo] = ["M", "F"].map(s => parentsOf(T.HOME).find(x => P()[x].sex === s)), a = ancestors(id);
-  if (id === T.HOME || !fa || !mo || (a.has(fa) && a.has(mo))) return "both"; const f = blood(fa, id), m = blood(mo, id); return f && !m ? "paternal" : m && !f ? "maternal" : "both";
 }
 /* John's parents, grandparents and all their descendants, with partners: their pages say the work on them is still to come. */
 function recentRelatives() {

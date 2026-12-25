@@ -1,0 +1,27 @@
+/* The three landscapes, and the home places that rise from them. Places are given by latitude and longitude;
+   the pictures in land/ were made by tools/land/bake.py for exactly these edges. */
+export const LANDS = {
+  kennington: { w: 66, d: 63.438, gw: 330, gh: 317, relief: 3.6, lon: [-7.735, -6.925], lat: [52.165, 52.64], oak: [52.3515, -7.3335],
+    start: [52.262, -7.02], stops: [
+      { at: [52.2453, -7.2698], name: "Cullinagh", county: "Co. Waterford", who: "The Gambles", kind: "farm", key: "kilmeaden" },
+      { at: [52.432, -7.3201], name: "Raheenarran", county: "Co. Kilkenny", who: "The Carrs", kind: "farm", key: "raheenarran" },
+      { at: [52.3581, -7.2781], name: "Dowling", county: "Co. Kilkenny", who: "The Daniels", kind: "village", scale: .72, key: "dowling" },
+      { at: [52.3565, -7.3135], name: "Piltown", county: "Co. Kilkenny", who: "The Kenningtons", kind: "church", scale: .85, key: "piltown" }] },
+  mccarthy: { w: 92, d: 77.852, gw: 440, gh: 372, relief: 3.9, lon: [-9.02, -7.27], lat: [51.875, 52.78], oak: [52.3705, -8.4724],
+    start: [51.90, -7.66], stops: [
+      { at: [51.9536, -7.8505], name: "Youghal", county: "Co. Cork", who: "The Aherns", kind: "harbour", key: "youghal" },
+      { at: [52.2053, -8.3728], name: "Glanworth", county: "Co. Cork", who: "The Byrnes", kind: "tower", key: "glanworth" },
+      { at: [52.5086, -7.5], name: "Mullinahone", county: "Co. Tipperary", who: "The Kickhams", kind: "village", key: "mullinahone" },
+      { at: [52.3413, -8.5255], name: "Ardpatrick", county: "Co. Limerick", who: "The Fitzgeralds", kind: "round", key: "ardpatrick" },
+      { at: [52.3592, -8.4724], name: "Kilfinane", county: "Co. Limerick", who: "The McCarthys", kind: "motte", key: "kilfinane" }] },
+  both: { w: 104, d: 73.569, gw: 460, gh: 325, relief: 4.2, lon: [-8.9, -6.9], lat: [51.875, 52.74], oak: [52.43, -7.6],
+    start: [51.90, -7.62], stops: [
+      { at: [51.9536, -7.8505], name: "Youghal", county: "Co. Cork", who: "The Aherns", kind: "harbour", key: "youghal" },
+      { at: [52.3592, -8.4724], name: "Kilfinane", county: "Co. Limerick", who: "The McCarthys and Fitzgeralds", kind: "motte", key: "kilfinane" },
+      { at: [52.5086, -7.5], name: "Mullinahone", county: "Co. Tipperary", who: "The Kickhams", kind: "village", key: "mullinahone" },
+      { at: [52.3581, -7.2981], name: "Piltown", county: "Co. Kilkenny", who: "The Kenningtons, Carrs and Daniels", kind: "church", key: "piltown" }] },
+};
+const Y = la => Math.asinh(Math.tan(la * Math.PI / 180));
+/* latitude and longitude to a spot on the model: x east, z south */
+export function spot(L, [la, lo]) { const t = Y(L.lat[1]), b = Y(L.lat[0]); return [((lo - L.lon[0]) / (L.lon[1] - L.lon[0]) - .5) * L.w, ((t - Y(la)) / (t - b) - .5) * L.d]; }
+export const inside = (L, [la, lo], m = .03) => { const [x, z] = spot(L, [la, lo]); return Math.abs(x) < L.w * (.5 - m) && Math.abs(z) < L.d * (.5 - m); };

@@ -3,7 +3,7 @@
 The working repo (main) keeps the plain data and all research files. The repo is PUBLIC (checked 25 Dec 2026).
 GitHub Pages serves only the gh-pages branch, which this script rebuilds from scratch:
   index.html, media/, robots.txt, and every data/**/*.json encrypted as *.json.enc.
-  oak/ (the second site, "The McCarthy family oak") with its data as three small files,
+  oak/, kennington/ and mccarthy/ (the illustrated site: the whole tree, and each family's own) with the data as three small files,
   oak/data/{all,paternal,maternal}.bin: the same JSON, compressed and then encrypted.
 Encryption: AES-256-GCM with a key from the family password (PBKDF2-SHA256), as the
 browser code in index.html expects. data/crypt.json holds the salt and iteration count;
@@ -73,8 +73,16 @@ def main():
         whole = {k: read(k + ".json") for k in ("places", "geo", "essays")}
         for side in ("", "paternal", "maternal"):
             d = {k: read(side, k + ".json") for k in ("tree", "research", "media", "religion", "evidence", "pics", "certainty")}
-            blob = json.dumps({**d, **whole}, ensure_ascii=False, separators=(",", ":")).encode()
+            if side:      # a family's own file says nothing about the other family
+                spots = {(e.get("place") or "") for p in d["tree"]["people"].values() for e in p["events"]} | {(e.get("place") or "") for f in d["tree"]["families"].values() for e in f["events"]}
+                low = " | ".join(spots).lower()
+                d.update(essays=[e for e in whole["essays"] if e.get("side") in (None, "", side)], places=[p for p in whole["places"] if any(m in low for m in p["match"])],
+                         geo={k: v for k, v in whole["geo"].items() if k in {s.strip() for s in spots}})
+                d["tree"]["name"] = {"paternal": "The Irish McCarthy Family Tree", "maternal": "The Irish Kennington Family Tree"}[side]
+            blob = json.dumps({**whole, **d}, ensure_ascii=False, separators=(",", ":")).encode()
             enc(gzip.compress(blob, 9), f"{OUT}/oak/data/{side or 'all'}.bin")
+        for family in ("kennington", "mccarthy"):      # one small page each; everything else is shared with oak/
+            shutil.copytree(os.path.join(REPO, family), os.path.join(OUT, family))
     open(OUT + "/robots.txt", "w").write("User-agent: *\nDisallow: /\n")
     open(OUT + "/.nojekyll", "w").write("")
     # Nothing readable may leave: the only plain JSON allowed is crypt.json (salt and iteration count).
