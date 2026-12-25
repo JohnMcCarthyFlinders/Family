@@ -1,6 +1,6 @@
 """Publish the password-protected copy of the site to the gh-pages branch.
 
-The working repo (main) keeps the plain data and all research files. It is private.
+The working repo (main) keeps the plain data and all research files. The repo is PUBLIC (checked 25 Dec 2026).
 GitHub Pages serves only the gh-pages branch, which this script rebuilds from scratch:
   index.html, media/, robots.txt, and every data/**/*.json encrypted as *.json.enc.
 Encryption: AES-256-GCM with a key from the family password (PBKDF2-SHA256), as the

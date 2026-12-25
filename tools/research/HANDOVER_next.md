@@ -1,61 +1,63 @@
-# Handover: next chat (written 23 Dec 2026)
+# Handover: next chat (written 25 Dec 2026)
 
 Repo `JohnMcCarthyFlinders/Family`, clone at `/home/claude/family` (`add_repo` if missing). Ancestry: "McCarthy Family Tree", id 195534832, ancestry.com.au.
 
-**What John wants next: a redesign of the website, "and other things".** Research is paused, not finished. Ask him what he wants from the redesign before building: the brief has not been given.
+**John will bring a new challenge.** Everything below is finished and pushed; nothing is half done. Do not start on the leads in section 5 unless he asks.
 
-## 1. Raise with John first: the repository is public
-On 23 Dec 2026 GitHub reported this repo as **public**. The live site is encrypted behind the family password, but `main` holds the same data unencrypted, so anyone who finds the repo can read it all without the password. `tools/publish.py` says in its header that the repo is private; that is wrong. John chose "public for now" on 15 Dec, but he may think the password now covers everything. Images in `media/` are not encrypted on `gh-pages` either.
-- Making it private may stop GitHub Pages, depending on his GitHub plan. Check the plan before changing anything. It is his decision; do not change it yourself.
+## 1. State on 25 Dec 2026
+- John published at 17:19 Adelaide time on 25 Dec. The live site held everything up to `7d62494`; only this handover and two helper scripts came after, so there is nothing to publish.
+- 579 people, 162 families, 329 record images. Parent links: 346 proven, 237 probable, 264 tentative.
+- Six essays, in this order: With Cromwell's Army; The Kenningtons in Ireland; of Indianapolis; of Kerry (all maternal); Fenians and Volunteers; The Sporting McCarthys (paternal).
+- "Add what you know" is live: a button on each full entry opens the visitor's own email app, addressed to John, subject "Family site: ...". His address is only in the `CONTACT_EMAIL` secret. **Never commit it: the repo is public.** John was offered help going through the emails as they arrive.
+- **The repo is public** and holds the data unencrypted; only the live site has the password. Whether to change that is John's decision. Making it private may stop GitHub Pages, depending on his plan.
+- Offered and not answered: a check in mid-January of the Virtual Record Treasury (section 5). Nothing is scheduled.
+- A redesign of the site was once mentioned. No brief was given.
 
-## 2. The website as it stands
-- One file, `index.html` (about 1,300 lines: CSS, HTML and plain JavaScript; no build step). D3 7.9 for the chart, Leaflet 1.9.4 for the map, fonts Cormorant Garamond and Source Sans 3. Colours are CSS variables at the top of the `<style>` block.
-- Views, chosen by the address hash in `route()`: `viewPerson`, `viewChart` (landing view), `viewMap`, `viewLifespans`, `viewSurnames`, `viewPlaces`, `viewSources`. Also a sidebar list, search, pinned cards ("desk"), a help box and the Share menu.
-- **Essays** (added 23 Dec 2026): tab and view `viewEssays`, addresses `#/essays` and `#/essays/<id>`. Text lives in a script per essay in `tools/essays/`, which writes `data/essays.json`; pictures in `media/essays/`. An essay with `side` shows only on that side's link. First one: the Kenningtons in Ireland.
-- Data, all in `data/`: `tree.json` (people, families, notes, corrections), `research.json` (biographies, records, checks, searches), `evidence.json` (record images), `media.json` (family photos), `pics.json`, `certainty.json`, `religion.json`, `places.json`, `geo.json`. `data/paternal/` and `data/maternal/` are filtered copies made by `tools/sides.py`.
-- Two breakpoints only, both at 860 px. Relatives will open it on phones, so test there.
-- **Preview:** `python3 -m http.server` in the repo root. With no `data/crypt.json` the page reads the plain files and shows no password box. Playwright works in the workspace for screenshots (person pages tested 23 Dec). The workspace cannot reach cdnjs or Google Fonts, so the chart and map fail there and fonts fall back: `npm install d3@7.9.0 leaflet@1.9.4` outside the repo and use Playwright's `page.route` to serve those files for the cdnjs addresses.
-- `publish.py` copies only `index.html`, `media/` and `data/**/*.json`. **If the redesign adds CSS, JS or other files, publish.py must be taught to copy them** or the live site will break. `.github/scripts/preflight.py` also checks the build.
+## 2. Standing rules
+- **Never publish the live site.** John runs https://github.com/JohnMcCarthyFlinders/Family/actions/workflows/publish.yml himself.
+- Commit as John: `git -c user.name="John McCarthy" -c user.email="john.mccarthy@flinders.edu.au" commit`. Then `git pull -q --rebase` and `git -c push.negotiate=true push -q origin HEAD:main`. The "repository moved" notice is harmless.
+- Never sign in or type passwords; no CAPTCHA workarounds; Ancestry at human pace; ask before deleting or overwriting on Ancestry. John has given general permission to use public heritage websites.
+- Never record DNA match names. Living people: name, family links and town only. Name nobody living in an essay.
+- Kilfinane pub and the McCarthys connected with it: **public records only**. Do not suggest that John contacts that family, and do not research living people there.
+- The causes of death of Jane McGrath and Walter Kennington stay off the site.
+- Read the image before attaching a parent. Log every search. Record images go on the person's entry. In-person work goes in `TODO_later.md`.
+- Newspaper pictures: only those 70 years old or more are shown (1956 or earlier in 2026). Newer ones go in `withheld/newsprint/`. Run `python3 -I tools/newsprint_rule.py` after adding any cutting, before `sides.py`.
+- Copyright articles John sends (JSTOR and so on): cite and paraphrase. Do not put their pages in the repo.
+- British spelling. Say how sure each link is, and label guesses as guesses.
 
-### Things a redesign must keep
-- The password gate (`unlock()`, `getJSON()`), and `?side=paternal` / `?side=maternal` links, which relatives may already have.
-- Old addresses: `#/person/<id>`, `#/chart/<id>`, and merged ids (`D.merged`).
-- Living people: name, family links and town only; no dates.
-- Certainty colours: dark green proven, bright green probable, orange tentative. Not red: John thinks red would suggest a known error.
-- Map: only people linked to John, not those related only by marriage; no large county areas.
-- Record images on people's pages with links to the original; searches already done; "Tidied in this viewer".
-- Photos: only where people are clearly named; original scans, not colourised; pictures from the person's own time preferred.
-- British spelling. A form for relatives to add themselves was put off, not dropped.
+## 3. How to change things
+**A fact in the tree.** Write a run-once function in `tools/corrections.py` (pattern: `henry_line_24dec2026`), then `python3 tools/checks/apply_correction.py <function>`. Never run an old one again. New places need an entry in `data/geo.json`. The GEDCOM is not here, so do not rebuild from it.
 
-## 3. Standing rules
-- Commit as John: `git -c user.name="John McCarthy" -c user.email="john.mccarthy@flinders.edu.au"`. `git pull --rebase`, then `git -c push.negotiate=true push -q origin HEAD:main`.
-- **Never publish the live site.** John runs https://github.com/JohnMcCarthyFlinders/Family/actions/workflows/publish.yml himself. He last did so on 23 Dec at about 08:13 Adelaide time, after the last research commit, so the live site held everything up to `ed25005`.
-- Never sign in or type passwords; no CAPTCHA workarounds; Ancestry at human pace; ask before deleting or overwriting on Ancestry.
-- Site and Ancestry carry the same people, dates and images. Add record images to site entries.
-- Never record DNA match names. Keep living people's private details off the site.
-- Read the image before attaching a parent. Log every search. In-person archive work goes in `TODO_later.md`.
+**A person's page.** Biography, records, checks and references are in `data/research.json` (indent 1, `ensure_ascii=False`). Pattern: `tools/research/research_jstor_dec2026.py`. Remove the old paragraph when rewording, or it appears twice.
 
-## 4. State of the tree
-- 527 people, 153 families, 291 record images. Parent links, after the full review of 23 Dec: **304 proven, 200 probable, 256 tentative**. See `confidence_review_23dec2026.md`, which also covers the map places; John's answers are applied there.
-- Ancestry is up to date for people, dates and most images (`ancestry_sync.md`). The merges, the removal and Eleanor Violet's details were done there on 23 Dec 2026. Not there: marriage facts, occupations, wills and notes for people added on 22-23 Dec; the register pages on the galleries of Josias Kennington's six Dublin children (they are on Josias's).
-- To change data: write a run-once function in `tools/corrections.py` before `lizzie_birth_21dec2026`, register it in `apply()` after `isaac_1700_23dec2026`, and run it once on `data/tree.json` (merge `C.NOTES` and `C.LOG`; keep `indent=1`). The GEDCOM is not in the workspace, so do not rebuild from it. Evidence and biographies: copy the pattern of `tools/research/research_nicholas_within.py`. Then `python3 -I tools/certainty.py` and `python3 tools/sides.py`. Hand decisions go in `OVERRIDES` in `certainty.py`. When rewording a biography paragraph, remove the old one from `research.json` or it appears twice.
+**A record image.** Entry in `data/evidence.json`; file in `media/evidence/`, thumbnail 360 px in `media/evidence/thumb/`.
 
-## 5. Research leads, when it resumes
-**Not available:** John cannot get The Irish Builder (Newspapers.com), and said on 23 Dec that he could not get the Irish newspapers subscription; later the same day he said it is available, and it worked, signed in on his Chrome.
+**An essay.** One script per essay in `tools/essays/`, which writes `data/essays.json`; pictures in `media/essays/`. Each script moves its essay to the end, except `with_cromwells_army.py`, which goes to the front. After changing one, run those that follow it, in this order, to restore the order: `kenningtons_in_ireland`, `kenningtons_of_indianapolis`, `kenningtons_of_kerry`, `fenians_and_volunteers`, `the_sporting_mccarthys`, `with_cromwells_army`. Markup: `[[personId|words]]`, `[words](#/essays/id)`, `{n}` for one source, `**bold**` (not in tables). A missing comma in `SOURCES` stops the script. `map_cromwell.py` needs `countries-10m.json` from npm `world-atlas@2`.
 
-Free and worth doing:
-1. **Josias's wife and Ralph's baptism in other Dublin churches.** St Nicholas Within is done: John found the typed register on FamilySearch (book 879027), read by eye for baptisms 1683-95 and marriages to 1714. No Ralph. Mrs Jane Kennington, buried 17 March 1712, was probably Josias's wife. Next: irishgenealogy.ie for first name Ralph, 1689-90, any Dublin parish; Dublin marriage licences for Josias about 1675-85.
-   - **Best new lead: FamilySearch full text with + signs** (see the end of `kennington_weak_links.md`). It gave the first record of Moses (d. about 1795): a Bessborough deed of 1802. A second run found Ralph's probate (1905) and four more; earlier Bessborough settlements (1739, 1780) list no tenants, so that lead is closed. The lists still to finish are named there.
-2. When William Godfrey of Bushfield died, and whether his widow Deborah married Captain Charles Monck in 1700. That would show that "Isaac" Kennington was Josias.
-3. NAI tithe books and the Virtual Treasury, both down in December: recheck.
-4. Philip O'Neill of Ballydaniel as a relative of Edmund; John O'Neill's four children in Boston; Killeagh marriages 1822-36 and 1840-45.
-5. Paid or in person: Anglesey estate papers, Rice's memoir of Father Peter O'Neill, the Abbeyleix register (`TODO_later.md`).
+**Then, every time:**
+1. `python3 -I tools/certainty.py` (hand decisions go in `OVERRIDES`)
+2. `python3 tools/sides.py`. It shuffles `data/paternal/tree.json` and `data/maternal/tree.json`; if only the order changed, `git checkout` those two.
+3. `python3 -I .github/scripts/preflight.py`
+4. `python3 tools/checks/page_test.py "#/essays/<id>" "#/person/<id>"` (its header gives the one-off npm install)
 
-**Kennington line, honestly:** Ralph (d. 1767) is the earliest proven ancestor. Josias as his father is possible but unproved: his daughter Catherine was born 13 March 1691, so Ralph fits if born by about May 1690. Thomas and Hannah (1697) are only a guess. Full detail: `kennington_weak_links.md`.
+## 4. The website
+- One file, `index.html` (CSS, HTML, plain JavaScript, no build step); D3 7.9, Leaflet 1.9.4. Views are chosen by the address hash in `route()`.
+- `publish.py` copies only `index.html`, `media/` and `data/**/*.json`. If CSS, JS or other files are added, teach it to copy them.
+- Any redesign must keep: the password gate; `?side=paternal` and `?side=maternal`; `#/person/<id>`, `#/chart/<id>`, `#/essays/<id>` and merged ids; certainty colours (dark green proven, bright green probable, orange tentative, never red); the map showing only people linked to John; "Tidied in this viewer"; the "Add what you know" button; original photographs, not colourised.
 
-Violet (d. 1939) is settled: she is the Ellen of the 1926 census, Eleanor Violet in the burial list. Question for John: what was Al's exact birth date?
+## 5. Open research
+Full lists: `TODO_later.md` (Ireland trip; websites to recheck).
+1. **Who was Ralph's father?** Ralph (d. 1767) is still the earliest proven Kennington ancestor. Josias is possible, unproved. Captain John's planters of 1651, probably at Waterford, Ross or Carrick, are a rival origin. Next: St Bride's, Dublin, registers of the 1680s, where Josias lived in Sir William Domvile's house. See `kennington_weak_links.md`.
+2. **The Kerry account of about 1682.** Credited in print to Thomas Kennington, who died in 1673; very probably by Josias. The manuscript should be on the Virtual Record Treasury, whose pages were not loading on 25 Dec (cyber incident at Trinity). Check whether it gives a first name.
+3. **"John Keneslon gent", Bennettsbridge, about 1659:** Kennington or another name? First to try: Walton's hearth money rolls article (Irish Genealogist 5).
+4. **Ireland trip:** the 1657 Fermanagh lease (Westport Estate Papers) and O'Sullivan's 1971 article, both at the National Library. John cannot get either from Australia.
+5. Kerry Kenningtons: no proven link to Thomas or Josias. See `kerry_kenningtons.md`.
+6. Down when last tried: the National Archives tithe books and wills calendars (mid-December).
 
-## 6. Where things are
-`HOWTO_sources.md` (reading the record sites), `kennington_weak_links.md`, `newspapers_log.md`, `ancestry_sync.md`, `census_log.md`, `census_gaps.md`, `hints_log.md`, `TODO_later.md`, `README.md` (pipeline and row tracker), `HANDOVER_gen5_Carr.md` (older).
+## 6. Ancestry still to catch up
+`ancestry_sync.md` lists what the site has and Ancestry does not, with boxes to tick. Mostly 24 Dec: the Barrys of Ballylegan, Tom McCarthy's facts and cuttings, and Henry McCarthy's Kilfinane descendants. The Indianapolis people added on 23 Dec should be checked against it too. John signs in himself, in his own Chrome.
 
-**Newspaper pictures, 23 Dec 2026:** after adding any cutting, run `python3 -I tools/newsprint_rule.py` before `sides.py`. It hides pictures of newsprint less than 70 years old.
+## 7. Where things are
+`HOWTO_sources.md` (reading the record sites), `kennington_weak_links.md`, `kerry_kenningtons.md`, `newspapers_log.md`, `ancestry_sync.md`, `census_log.md`, `census_gaps.md`, `hints_log.md`, `confidence_review_23dec2026.md`, `TODO_later.md`, `README.md` (pipeline and row tracker), `HANDOVER_gen5_Carr.md` (older).
+
+Question still open for John: what was Al's exact birth date?
