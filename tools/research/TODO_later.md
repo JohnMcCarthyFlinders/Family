@@ -31,6 +31,8 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 - **Kilmoganny Church of Ireland baptisms, 1820s-1830s:** transcribed by the Kilkenny centre (RootsIreland, paid login, or ask Rothe House directly). They should give the mother of James (about 1824), Thomas (about 1826), Samuel, Abraham (about 1832) and John Daniel, sons of John Daniel of Raheen (`IUNK_DANIEL_M`). Also Henry Daniel senior's family (`IDANHENSR`).
 
 ### National Library of Ireland, Kildare Street (manuscripts)
+- **Westport Estate Papers** (MSS 40,883-41,112, Collection List 78; formerly Sligo Papers 3/116): the lease of 26 October 1657 from Arthur and Mary Weldon to Thomas Kennington of Belturbet, merchant, and others. Find the new number in the collection list first. Who were the partners? Is it signed? How did it reach Westport?
+- **Printed, not online:** W. O'Sullivan, 'William Molyneux's geographical collections for Kerry', Journal of the Kerry Archaeological and Historical Society 4 (1971), pp. 28-47. The Kennington account of Kerry is at p. 46. John cannot get it from Australia (25 Dec 2026). Not needed if the manuscript turns up online first (section 2).
 - **De Vesci (Abbeyleix) estate papers:**
   - MS 39,239/1–7 (summary rentals, 1815–1875), especially /2 (1820s);
   - MS 39,238/1–2 (receiving rentals, 1819–1824);
@@ -79,6 +81,10 @@ First check which registers survive: RCB "List of Parish Registers", https://www
 | HathiTrust (bot check) | 14 Dec 2026 | Not needed |
 | irishgenealogy.ie register PDFs, from this workspace | 15 Dec 2026 | Not a site outage: the workspace's network settings refuse the host, so the PDFs cannot be downloaded or converted here. Its search and view pages read fine. John reads the register pages himself. |
 
+### Virtual Record Treasury: the Molyneux papers (added 25 Dec 2026)
+- https://virtualtreasury.ie/curated-collections/local-history has the county descriptions sent to William Molyneux in the 1680s (Trinity College Dublin MS 883), free to view. Look for the Kerry account by a Kennington, c.1682: is the first name Thomas or Josias?
+- Tried 25 Dec 2026: item pages (TCD-MS-883-1-2, -1-2-46, -1-3) never load. The site's notice of 17 Dec blames a cyber incident on Trinity's network. We have not confirmed that the Kerry account is among the items.
+
 ### Added 19 Dec 2026 (for John to read, or for a later session)
 - **(Done 20 Dec 2026: John sent both images; see README) Patrick Daniel's death register image** (died 1895, aged 84, Carrick-on-Suir; `IDANHENRYSR` / `I262553837161` pages): https://www.irishgenealogy.ie/view/?record_id=cide-4018025 then "View record image". Look for: townland, occupation, informant (a child?), and the exact date. Then the marriage of Rebecca Daniel to John Power, 29 Apr 1893: https://www.irishgenealogy.ie/view/?record_id=cima-2583222 (father's name and occupation).
 - **Killeagh marriages 04992/04 (NLI viewer):** 1837 and 1838-39 read, no Edmund O'Neill. Still to read: 1822-36 and 1840-45. https://registers.nli.ie/registers/vtls000634263 (Filter Events/Dates, pick the year, Apply).
@@ -115,6 +121,5 @@ Read without result on 25 Dec 2026: Murphy, Cromwell in Ireland (no Le Hunt or S
 Round 2, 25 Dec 2026: CSPD 1651 pp. 55-6 read on the page (planters, 20 Feb; sea ports by Major Salwey, 21 Feb). Colonel Cooke of Wexford also had planting proposals that day, but the letter of 31 March says the planters were the Lord Deputy's proposal. Kilkenny city hearth roll 1665 (Fewer): no Kenn-, Kinas- or Fogg. Rootsweb list of Kilkenny grantees: none.
 
 ## From the articles John sent, 25 Dec 2026
-- National Library of Ireland, Westport Estate Papers (Collection List 78; formerly Sligo Papers 3/116): the lease of 26 October 1657. Who were the partners? Is it signed? How did it reach Westport?
-- O'Sullivan (1971), JKAHS 4, pp. 28-47: the full Kennington account of Kerry, and whether the first name is in the manuscript (Trinity College Dublin, Molyneux papers).
+- The 1657 lease and O'Sullivan's article are on the Ireland trip list (section 1); the Molyneux manuscripts are under websites to recheck (section 2).
 - St Bride's, Dublin, baptisms and burials in the 1680s: Josias and his wife lived in Domvile's house in that parish. William (born about 1685) and Ralph (about 1690) should be looked for there and at St Nicholas Within.
