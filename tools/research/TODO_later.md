@@ -113,3 +113,8 @@ Read without result on 25 Dec 2026: Murphy, Cromwell in Ireland (no Le Hunt or S
 - **First to try:** J.C. Walton, 'The hearth money rolls of Co. Kilkenny extracted from the Carrigan MSS', Irish Genealogist 5 (1974-5), pp. 33-47 and 169-80. Gowran barony 1664, principal residents only: who is at Bennettsbridge, and is there a Kenn- name? Also Iverk.
 - Henry Slade Esq., Co. Kilkenny poll-tax commissioner, March 1661 (Pender p. 640): son of Colonel Henry Slade, d. 1650?
 Round 2, 25 Dec 2026: CSPD 1651 pp. 55-6 read on the page (planters, 20 Feb; sea ports by Major Salwey, 21 Feb). Colonel Cooke of Wexford also had planting proposals that day, but the letter of 31 March says the planters were the Lord Deputy's proposal. Kilkenny city hearth roll 1665 (Fewer): no Kenn-, Kinas- or Fogg. Rootsweb list of Kilkenny grantees: none.
+
+## From the articles John sent, 25 Dec 2026
+- National Library of Ireland, Westport Estate Papers (Collection List 78; formerly Sligo Papers 3/116): the lease of 26 October 1657. Who were the partners? Is it signed? How did it reach Westport?
+- O'Sullivan (1971), JKAHS 4, pp. 28-47: the full Kennington account of Kerry, and whether the first name is in the manuscript (Trinity College Dublin, Molyneux papers).
+- St Bride's, Dublin, baptisms and burials in the 1680s: Josias and his wife lived in Domvile's house in that parish. William (born about 1685) and Ralph (about 1690) should be looked for there and at St Nicholas Within.
