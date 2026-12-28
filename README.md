@@ -28,6 +28,8 @@ It has no data of its own: it reads `data/` and `media/`, so a correction shows 
 | `initials.js` | dotted capitals, made by `tools/oak_initials.py` |
 
 No build step. Text is never smaller than 12 pt (16 px). `lib/three.min.js` is three.js 0.188 cut down with esbuild to the parts `world.js` imports: to use another part, rebuild it.
+**The map (`oak/atlas.js`, `#/map`, `#/map/<lat,lon>`, `#/map/<person id>` to follow one life).** The original map's records and rules, on the real shape of the land, drawn with MapLibre (`oak/lib/maplibre*`, 6.23.1, BSD). Everything it shows comes live from free services with no key: Sentinel-2 pictures (EOX), closer pictures from zoom 12 (Esri World Imagery; to do without them, delete the `near` source and layer), heights (AWS Terrain Tiles), old maps (National Library of Scotland), and townlands (Tailte Éireann, CC BY 4.0, Republic of Ireland only). If a service is down the rest still works, and the list of places needs none of them. The original site's map is untouched.
+
 `tools/publish.py` copies the folders and adds `oak/data/*.bin` (the data compressed, then encrypted).
 
 ## Views

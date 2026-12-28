@@ -19079,7 +19079,7 @@
   },
   "IBRISCOESHAYLEE": {
    "id": "IBRISCOESHAYLEE",
-   "given": "Shaylee",
+   "given": "Freda Ellis (Shayle)",
    "surname": "Briscoe",
    "sex": "F",
    "famc": [],
@@ -19096,7 +19096,10 @@
     }
    ],
    "media": [],
-   "aka": [],
+   "aka": [
+    "Freda Ellis Shayle Briscoe",
+    "Shayle Kennington"
+   ],
    "cites": [],
    "living": true
   },
@@ -27183,6 +27186,68 @@
    "aka": [],
    "cites": [],
    "living": true
+  },
+  "IKENWILLIAM1965": {
+   "id": "IKENWILLIAM1965",
+   "given": "William",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENAL"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1965",
+     "sort": [
+      1965,
+      0,
+      0
+     ]
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IMCCLYNN": {
+   "id": "IMCCLYNN",
+   "given": "Lynn",
+   "surname": "McCarthy",
+   "sex": "F",
+   "famc": [
+    "F18"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1967",
+     "sort": [
+      1967,
+      0,
+      0
+     ],
+     "place": "Cashel, Tipperary, Ireland",
+     "desc": "Munster and Leinster Bank, Cashel branch"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "abt 2000",
+     "sort": [
+      2000,
+      0,
+      0
+     ]
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -27496,7 +27561,8 @@
    "husb": "I262552053082",
    "wife": "I262552053080",
    "chil": [
-    "I262552052830"
+    "I262552052830",
+    "IMCCLYNN"
    ],
    "events": [
     {
@@ -29148,9 +29214,22 @@
    "wife": "IBRISCOESHAYLEE",
    "chil": [
     "IKENROSE",
+    "IKENWILLIAM1965",
     "IKENCLIVE"
    ],
-   "events": []
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "1963",
+     "sort": [
+      1963,
+      0,
+      0
+     ],
+     "place": "St Paul's Church, Piltown, Kilkenny, Ireland"
+    }
+   ]
   },
   "FKENJIMMY": {
    "id": "FKENJIMMY",

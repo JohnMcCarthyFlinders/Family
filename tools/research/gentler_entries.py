@@ -15,10 +15,12 @@ tree, research, evidence = load("tree.json"), load("research.json"), load("evide
 P, N = tree["people"], tree["notes"]
 
 BIO = {
-"IKENAL": """Albert Kennington, known as Al, grew up at Blackbog, near Kilmoganny, one of the six children of Percy Kennington and Olivia Carr. He went to Stoneyford School with Bobby, Jimmy and Margaret, and he is with Bobby and Jimmy in a family snapshot of 1945. He shared his name with his mother's brother, Albert Edward Carr.
+"IMCCLYNN": """Lynn McCarthy was the daughter of Robert Gerald McCarthy and Catherine Kickham, known as Kit, and the sister of Rory. In 1967 she was working for the Munster and Leinster Bank at Cashel, Co. Tipperary, where her father was the manager.""",
+"IKENWILLIAM1965": """William Kennington was the son of Al and Shayle Kennington, and brother of Rose and Clive. His life was a short one, ending in 1965, and he keeps his place here among his family.""",
+"IKENAL": """Albert Kennington, known as Al, grew up at Blackbog, near Kilmoganny, one of the six children of Percy Kennington and Olivia Carr. He went to the Flood Memorial School in Stoneyford with Bobby and Jimmy, and the three brothers are together in a family snapshot of 1945. He shared his name with his mother's brother, Albert Edward Carr.
 
-Al made his home in Pembrokeshire, in south-west Wales, where his sister Sara also settled. He and Shaylee had two children, Rose and Clive.""",
-"I262552053461": """James Kennington, known as Jimmy or Jim, was born in 1938, a son of Percy Kennington and Olivia Carr. He grew up at Blackbog, near Kilmoganny, and went to Stoneyford School with his brothers and his sister Margaret.
+Al made his home in Pembrokeshire, in south-west Wales, where his sister Sara also settled. In 1963 he married Shayle Briscoe in St Paul's Church, Piltown, and they had three children, Rose, William and Clive.""",
+"I262552053461": """James Kennington, known as Jimmy or Jim, was born in 1938, a son of Percy Kennington and Olivia Carr. He grew up at Blackbog, near Kilmoganny, and went to the Flood Memorial School in Stoneyford with his brothers Al and Bobby.
 
 In 1963 he joined the Ulster Bank in Clanbrassil Street, Dundalk, where he rose to be deputy manager. He was a keen golfer and a friend to the town's football and hurling clubs, and over the years he presented the bank's cups to young soccer players, hurlers and squash players. He came home to Kilkenny in 1988, and he and Miriam lived at Dunmore with their children, Neil, Ruth and Alan.
 
@@ -33,7 +35,7 @@ In July 1972 she placed a notice in the Munster Express in loving memory of her 
 "I262552053539": """William Kennington was born in 1943, a son of Percy Kennington and Olivia Carr. He grew up with his brothers and sisters, Jimmy, Margaret, Al, Bobby and Sara, at Blackbog, near Kilmoganny, and Blackbog remained his home.
 
 He is buried at Piltown.""",
-"I262552052830": """Rory McCarthy was born in Cork in 1944, the son of Robert Gerald McCarthy and Catherine Kickham. His father worked for the Munster and Leinster Bank.
+"I262552052830": """Rory McCarthy was born in Cork in 1944, the son of Robert Gerald McCarthy and Catherine Kickham, and brother of Lynn. His father worked for the Munster and Leinster Bank.
 
 He married Margaret Kennington, of Blackbog, Co. Kilkenny, in 1976, and they had four children, Sonja, Thomas, John and Sarah. He later married Narcy, and they had two sons, Chris and Kevin. His home in later years was at Coralstown, Co. Westmeath.""",
 "IKENWILLIAMC1924": """William Christian Kennington was born in Indianapolis on 10 October 1924. He followed his father, James David Kennington, into the Indianapolis Fire Department, and served the city as a fireman for twenty-five years, from 1947 to 1972.""",

@@ -57,6 +57,8 @@ Full lists: `TODO_later.md` (Ireland trip; websites to recheck).
 5. Kerry Kenningtons: no proven link to Thomas or Josias. See `kerry_kenningtons.md`.
 6. Down when last tried: the National Archives tithe books and wills calendars (mid-December).
 
+**28 Dec 2026:** the illustrated site has its own 3D map with townlands (`oak/atlas.js`, see `README.md`). Google was not used: it needs a billing account and a key that anyone could read in the page. The cloud browser has no 3D graphics, so the map can only be checked with stand-in pictures or on John's own machine. From relatives, the same day: Shayle Briscoe's full name, her marriage to Al (1963, St Paul's, Piltown), their son William (d. 1965), the Flood Memorial School, and Lynn McCarthy (d. about 2000), Rory's sister. The branch `map-test` holds no family data and can be deleted.
+
 ## 6. Ancestry still to catch up
 `ancestry_sync.md` lists what the site has and Ancestry does not, with boxes to tick. Mostly 24 Dec: the Barrys of Ballylegan, Tom McCarthy's facts and cuttings, and Henry McCarthy's Kilfinane descendants. The Indianapolis people added on 23 Dec should be checked against it too. John signs in himself, in his own Chrome.
 

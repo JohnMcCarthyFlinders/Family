@@ -4,10 +4,11 @@ import { weaveBand } from "./weave.js";
 import { mountOak, music } from "./oak.js";
 import { chart, dragger } from "./chart.js";
 import { lifeMap, roundel, topPlaces } from "./maps.js";
+import { atlasPage, mountAtlas, lifeOf } from "./atlas.js";
 const $ = (s, e = document) => e.querySelector(s), main = $("#main"), dlg = $("#dlg");
 const cap = s => s ? s[0].toUpperCase() + s.slice(1) : s, plural = (n, a, b) => `${n} ${n === 1 ? a : b || a + "s"}`;
 const oldSite = h => `../${SIDE ? `?side=${SIDE}` : ""}${h}`;
-let focus, oak = null, lifemap = null;
+let focus, oak = null, lifemap = null, atlas = null;
 
 /* ---------- small pieces ---------- */
 const person = (id, note = "") => { const pt = portraitOf(id); return `<a class="who" href="#/person/${id}">${pt && !pt.held ? `<img src="${esc(media(pt.thumb || pt.file))}" alt="" loading="lazy">` : `<span class="ini" aria-hidden="true">${esc((T.P[id].given || "?")[0])}</span>`}<span><b>${esc(name(id))}</b><small>${esc(years(id) || "Dates not known")}</small>${note}</span></a>`; };
@@ -211,13 +212,19 @@ function tell(id) {
   };
 }
 
+/* ---------- the map ---------- */
+async function viewMap(at) {
+  document.title = `The family map: ${TITLE}`; const mine = turn; main.innerHTML = atlasPage(); document.body.classList.add("mapped"); const m = await mountAtlas(main, at); if (mine !== turn) m.destroy(); else atlas = m;
+}
+const follow = () => finder({ title: "Follow one life", lead: "<p>Choose someone, and the map will take you from place to place in the order they lived there.</p>", act: "follow", hint: "Lives with the most places", first: Object.keys(T.P).map(i => [i, lifeOf(i).length]).filter(x => x[1] > 2 && blood(T.HOME, x[0])).sort((a, b) => b[1] - a[1]).slice(0, 14).map(x => x[0]) });
+
 /* ---------- everything clickable ---------- */
 const ACTS = {
   find: findPerson, share, self: findSelf, close: () => dlg.close(),
   bigger() { const on = !document.documentElement.classList.contains("big"); document.documentElement.classList.toggle("big", on); store.set("oak-big", on); $("#bigBtn").setAttribute("aria-pressed", on); oak?.relabel(); },
   home: () => { location.hash = `#/${location.hash.startsWith("#/chart") ? "chart" : "oak"}/${T.START}`; }, play: () => { ACTS.unpick(); oak?.play(); }, enter: () => { skipped = true; if (oak) oak.enter(); else { $(".stage").dataset.mode = "tree"; document.body.classList.remove("film"); } }, sound: b => { const on = !b.dataset.on; store.set("oak-quiet", !on); oak?.sound(on); }, centre: b => { dlg.open && dlg.close(); const h = `#/${location.hash.startsWith("#/chart") ? "chart" : "oak"}/${b.dataset.id}`; location.hash === h ? route() : location.hash = h; },
   unpick() { oak?.clear(); if ($("#picked")) $("#picked").innerHTML = ""; $(".stage")?.classList.remove("has-pick"); },
-  "find-pick": b => { dlg.close(); location.hash = `#/person/${b.dataset.id}`; }, "self-pick": b => ACTS.centre(b),
+  "find-pick": b => { dlg.close(); location.hash = `#/person/${b.dataset.id}`; }, "self-pick": b => ACTS.centre(b), follow, "follow-pick": b => { dlg.close(); const h = `#/map/${b.dataset.id}`; location.hash === h ? route() : location.hash = h; },
   copy: async b => { try { await navigator.clipboard.writeText(b.dataset.u); b.textContent = "Copied"; } catch (e) { b.insertAdjacentHTML("afterend", `<code>${esc(b.dataset.u)}</code>`); b.remove(); } },
   tell: b => tell(b.dataset.id),
   look: b => openDlg(pickText(b.dataset.id, "chart")), jump: b => { const t = $(`.cbox[data-id="${b.dataset.id}"]`); t.scrollIntoView({ block: "center", inline: "center", behavior: "smooth" }); t.focus({ preventScroll: true }); },
@@ -234,13 +241,13 @@ document.addEventListener("click", e => {
 });
 
 function route() {
-  turn++; oak?.destroy(); oak = null; lifemap?.destroy(); lifemap = null; if (dlg.open) dlg.close();
-  const [, v, a] = location.hash.split("/"), id = a && (T.F[a] && T.F[a].husb && T.F[a].wife ? a : resolve(a)); document.body.classList.remove("dark", "film"); scrollTo(0, 0);
-  if (v === "person" && T.P[id]) viewPerson(id); else if (v === "place") viewPlace(a); else if (v === "essays") viewEssays(a); else if (v === "chart" || NO3D) viewChart(id); else viewOak(v === "oak" && id);
-  const at = v === "essays" ? "essays" : v === "person" || v === "place" ? "" : v === "chart" || NO3D ? "chart" : "oak"; document.querySelectorAll("nav [data-v]").forEach(x => x.toggleAttribute("aria-current", x.dataset.v === at));
+  turn++; oak?.destroy(); oak = null; lifemap?.destroy(); lifemap = null; atlas?.destroy(); atlas = null; if (dlg.open) dlg.close();
+  const [, v, a] = location.hash.split("/"), id = a && (T.F[a] && T.F[a].husb && T.F[a].wife ? a : resolve(a)); document.body.classList.remove("dark", "film", "mapped"); scrollTo(0, 0);
+  if (v === "person" && T.P[id]) viewPerson(id); else if (v === "place") viewPlace(a); else if (v === "essays") viewEssays(a); else if (v === "map") viewMap(resolve(a) || a); else if (v === "chart" || NO3D) viewChart(id); else viewOak(v === "oak" && id);
+  const at = v === "essays" ? "essays" : v === "person" || v === "place" ? "" : v === "map" ? "map" : v === "chart" || NO3D ? "chart" : "oak"; document.querySelectorAll("nav [data-v]").forEach(x => x.toggleAttribute("aria-current", x.dataset.v === at));
 }
 document.addEventListener("keydown", e => { if (e.key === "Escape" && oak?.mode === "film") oak.enter(); else if (oak?.mode === "tree" && !dlg.open && /^Arrow(Left|Right)$/.test(e.key) && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) oak.turn(e.key === "ArrowLeft" ? -1 : 1); });
-window.__oak = () => oak;      // used by the picture tests
+window.__atlas = () => atlas; window.__oak = () => oak;      // used by the picture tests
 if (store.get("oak-big", false)) { document.documentElement.classList.add("big"); $("#bigBtn").setAttribute("aria-pressed", true); }
 document.documentElement.style.setProperty("--weave", weaveBand("#f4f2e9", "#c08f24")); document.title = TITLE; $(".brand").textContent = TREE.brand;
 load().then(() => {

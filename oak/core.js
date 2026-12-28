@@ -80,7 +80,7 @@ const yl = e => { const m = /^(bef|aft)\.?\s*(?:\S+\s+)*?(\d{4})/i.exec(e?.date 
 export function years(id) {
   const p = P()[id]; if (!p) return ""; if (p.living) return "Living";
   const b = yl(birthEv(p)), d = yl(deathEv(p)), dead = deathEv(p);
-  if (b == null && d == null) return ""; if (b == null) return `Died ${d}`; if (d == null) return dead ? `Born ${b}` : `Born ${b}`; return `${b} to ${d}`;
+  if (b == null && d == null) return ""; if (b == null) return `Died ${/^(abt|about|est|cal)/i.test(dead.date || "") ? "about " : ""}${d}`; if (d == null) return dead ? `Born ${b}` : `Born ${b}`; return `${b} to ${d}`;
 }
 export const parentsOf = id => [...new Set((P()[id]?.famc || []).flatMap(f => F()[f] ? [F()[f].husb, F()[f].wife] : []))].filter(x => x && P()[x]);
 export const childrenOf = id => [...new Set((P()[id]?.fams || []).flatMap(f => F()[f]?.chil || []))].filter(x => P()[x]);

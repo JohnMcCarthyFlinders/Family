@@ -979,10 +979,13 @@ def apply(d):
         living("IKILGANNONMICHAEL", "Michael", "Kilgannon", "M")
         addfam("FKILGANNON", "IKILGANNONMICHAEL", "IBREENJACKIE", None, None, None)
     if "IKENAL" in d["people"] and "IBRISCOESHAYLEE" not in d["people"]:
-        living("IBRISCOESHAYLEE", "Shaylee", "Briscoe", "F")
-        addfam("FKENAL", "IKENAL", "IBRISCOESHAYLEE", None, None, None)
+        living("IBRISCOESHAYLEE", "Freda Ellis (Shayle)", "Briscoe", "F")
+        d["people"]["IBRISCOESHAYLEE"]["aka"] = ["Freda Ellis Shayle Briscoe", "Shayle Kennington"]      # relatives, 28 Dec 2026
+        addfam("FKENAL", "IKENAL", "IBRISCOESHAYLEE", "1963", [1963, 0, 0], "St Paul's Church, Piltown, Kilkenny, Ireland")
+        addp("IKENWILLIAM1965", "William", "Kennington", "M", [ev("DEAT", "Death", "1965", [1965, 0, 0])])
         for pid, g, sx in [("IKENROSE", "Rose", "F"), ("IKENCLIVE", "Clive", "M")]:
             living(pid, g, "Kennington", sx); kid("FKENAL", pid)
+            if pid == "IKENROSE": kid("FKENAL", "IKENWILLIAM1965")
     if "I262552053461" in d["people"] and "IKENMIRIAM" not in d["people"]:
         living("IKENMIRIAM", "Miriam", "", "F")
         addfam("FKENJIMMY", "I262552053461", "IKENMIRIAM", None, None, None)
@@ -999,6 +1002,12 @@ def apply(d):
             living(pid, g, sn, sx)
             h, w = (sp, pid) if sx == "F" else (pid, sp)
             addfam(fid, h, w, None, None, None)
+
+    # ---- Rory's sister Lynn (stated by John, 28 Dec 2026; "father of Lynn and Rory", death notice of 3 May 1967) ----
+    if "F18" in d["families"] and "IMCCLYNN" not in d["people"]:
+        addp("IMCCLYNN", "Lynn", "McCarthy", "F", [ev("OCCU", "Occupation", "1967", [1967, 0, 0], "Cashel, Tipperary, Ireland"), ev("DEAT", "Death", "abt 2000", [2000, 0, 0])])
+        d["people"]["IMCCLYNN"]["events"][0]["desc"] = "Munster and Leinster Bank, Cashel branch"
+        kid("F18", "IMCCLYNN")
 
     # ---- Rory's later marriage (stated by his son John, 25 Dec 2026): names and links only ----
     # Whether Chris and Kevin are adults is not known here, so no home town goes in this public file.

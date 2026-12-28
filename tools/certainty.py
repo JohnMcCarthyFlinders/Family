@@ -395,6 +395,7 @@ def main():
         known.update(c for c in F[f]["chil"] if c in P)
         for x in (F[f].get("husb"), F[f].get("wife")):
             if x: known.update(kids(x))                                      # and their children from any other marriage
+            for g in (P[x]["famc"] if x in P else []): known.update(c for c in F[g]["chil"] if c in P)      # his parents' own brothers and sisters
         known.update(x for x in (F[f].get("husb"), F[f].get("wife")) if x)   # Rory and Margaret, with their own parents
 
     # register captures John sent, Jim Kennington's extracts, census captures

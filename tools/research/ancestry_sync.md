@@ -382,3 +382,5 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - Tom McCarthy (hurler): marriage to Christina Rodgers, Kilfinane, 1 March 1938 (certificate already in the gallery as 'Marriage License').
 - Henry McCarthy (d. 1871) and Ellen: add sons Patrick Henry (1849-1904) and Thomas H., and Patrick Henry's wife Mary Ann Power and sons Henry, Thomas E., Justin, Daniel Patrick (wife Helena O'Rourke) and Patrick.
 - [ ] 25 Dec 2026: Rory McCarthy (262552052830): add his later marriage to Narcy McCarthy, and their sons Chris and Kevin (all living, names and links only).
+- [ ] 28 Dec 2026: Shaylee Briscoe is Freda Ellis Shayle Briscoe (known as Shayle): correct her name. Add her marriage to Al Kennington, 1963, St Paul's Church, Piltown, and their son William (d. 1965; Rose and Clive are already there).
+- [ ] 28 Dec 2026: add Lynn McCarthy (d. about 2000), daughter of Robert Gerald McCarthy and Catherine Kickham, sister of Rory. Named with him in their father's death notice, 3 May 1967.
