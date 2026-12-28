@@ -73,7 +73,7 @@ Full lists: `TODO_later.md` (Ireland trip; websites to recheck).
 3. **"John Keneslon gent", Bennettsbridge, about 1659:** Kennington or another name? First to try: Walton's hearth money rolls article (Irish Genealogist 5).
 4. **Ireland trip:** the 1657 Fermanagh lease (Westport Estate Papers) and O'Sullivan's 1971 article, both at the National Library. John cannot get either from Australia.
 5. Kerry Kenningtons: no proven link to Thomas or Josias. See `kerry_kenningtons.md`.
-6. Down when last tried: the National Archives tithe books and wills calendars (mid-December).
+6. Still out on 28 Dec, 23:40: the Virtual Treasury's search and record pages. The National Archives tithe books and wills calendars were withdrawn in July 2026 for rebuilding, with no return date. Details, a quick test and the order of work are in `TODO_later.md`, section 2.
 7. **The Briscoes of Harristown** (new). The Schools' Collection of the 1930s (vol. 0842, p. 176, duchas.ie) puts the dolmen, Leac an Scáil, on Dick Briscoe's land; how he was related to Shayle is not known. They are very probably the Briscoes raided for arms with the Daniels and Carrs in 1920, in "The Kenningtons in Ireland", so her family may have stories. The same collection (p. 187) remembers a "Whippy Briscoe" as a harsh landlord: hearsay, told to John, **not on the site**.
 8. Where was **Monteen**, "near Blackbog", where the Daniel children were born from 1854? It shares the Blackbog marker for now.
 
