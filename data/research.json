@@ -5009,7 +5009,7 @@
   "checks": []
  },
  "IKENAL": {
-  "bio": "Albert Kennington, known as Al, grew up at Blackbog, near Kilmoganny, one of the six children of Percy Kennington and Olivia Carr. He went to the Flood Memorial School in Stoneyford with Bobby and Jimmy, and the three brothers are together in a family snapshot of 1945. He shared his name with his mother's brother, Albert Edward Carr.\n\nAl made his home in Pembrokeshire, in south-west Wales, where his sister Sara also settled. In 1963 he married Shayle Briscoe in St Paul's Church, Piltown, and they had three children, Rose, William and Clive. Shayle is a daughter of Joseph Rivers Briscoe and Ida Barnes of Harristown House, less than three miles from Blackbog. Ireland's tallest dolmen, Leac an Scáil, stands there, and local schoolchildren of the 1930s wrote that it was on Dick Briscoe's land.",
+  "bio": "Albert Kennington, known as Al, grew up at Blackbog, near Kilmoganny, one of the six children of Percy Kennington and Olivia Carr. He went to the Flood Memorial School in Stoneyford with Bobby and Jimmy, and the three brothers are together in a family snapshot of 1945. He shared his name with his mother's brother, Albert Edward Carr.\n\nAl made his home in Pembrokeshire, in south-west Wales, where his sister Sara also settled. In 1963 he married Shayle Briscoe in St Paul's Church, Piltown, and they had three children, Rose, William and Clive. Shayle is a daughter of Joseph Rivers Briscoe (about 1882 to 1970) and Ida Barnes (died 1944) of Harristown House, less than three miles from Blackbog. Joseph had grown up there in a large family, a son of Edward Whitby Briscoe and Ellen Hearne, and he is buried at Piltown. Ireland's tallest dolmen, Leac an Scáil, stands there, and local schoolchildren of the 1930s wrote that it was on Dick Briscoe's land.",
   "records": [
    {
     "label": "Obituary columns, Tenby Observer, 26 February 2016",
@@ -5018,6 +5018,14 @@
    {
     "label": "The Harristown cromlech on Dick Briscoe's land: Schools' Collection, 1930s, vol. 0842, p. 176",
     "url": "https://www.duchas.ie/en/cbes/4758488/4748081/4780594"
+   },
+   {
+    "label": "Death notice of Shayle's brother Rivers Briscoe, Harristown House, rip.ie, January 2018",
+    "url": "https://rip.ie/death-notice/joseph-rivers-briscoe-kilkenny-mullinavat-330039"
+   },
+   {
+    "label": "Shayle's father, Joseph Rivers Briscoe, in Rowan Morrison's 'Morrison Family Connections'",
+    "url": "https://www.morrisons.id.au/g0/p90.htm"
    }
   ],
   "checks": [
@@ -5098,33 +5106,5 @@
  "IKENWILLIAM1965": {
   "bio": "William Kennington was the son of Al and Shayle Kennington, and brother of Rose and Clive. He died in 1965, when he was very young, and he keeps his place here among his family.",
   "records": []
- },
- "IBRISCOEJOSEPH1882": {
-  "bio": "Joseph Rivers Briscoe was born about 1882, a son of Edward Whitby Briscoe and Ellen Hearne of Harristown, Co. Kilkenny. He grew up there in a large family, and in 1911 he was at home with his parents.\n\nHe married Ida Barnes, and they lived at Harristown House. Their daughter Shayle married Al Kennington of Blackbog in 1963. His son Rivers, who had his name, lived at Harristown House after him.\n\nHe lived to a good age, dying in 1970, and is buried at Piltown.",
-  "records": [
-   {
-    "label": "Death notice of his son Rivers Briscoe, Harristown House, rip.ie, January 2018, naming Shayle as his sister",
-    "url": "https://rip.ie/death-notice/joseph-rivers-briscoe-kilkenny-mullinavat-330039"
-   },
-   {
-    "label": "Joseph Rivers Briscoe, in Rowan Morrison's 'Morrison Family Connections'",
-    "url": "https://www.morrisons.id.au/g0/p90.htm"
-   }
-  ],
-  "checks": [
-   "The names of his parents and his birth year come from an index to the 1911 census and from Rowan Morrison's family pages; the census return itself has not been read."
-  ]
- },
- "IBARNESIDA": {
-  "bio": "Ida Barnes married Joseph Rivers Briscoe, and their home was Harristown House, in the hills of south Kilkenny, near Ireland's tallest dolmen. Their daughter Shayle married Al Kennington of Blackbog. Ida died in 1944. Her name has been carried on in the Briscoe family.",
-  "records": [
-   {
-    "label": "Joseph Rivers Briscoe, in Rowan Morrison's 'Morrison Family Connections'",
-    "url": "https://www.morrisons.id.au/g0/p90.htm"
-   }
-  ],
-  "checks": [
-   "Where Ida came from, and who her parents were, is not known yet. The family may be able to say."
-  ]
  }
 }

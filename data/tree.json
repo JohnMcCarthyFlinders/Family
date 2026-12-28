@@ -19086,9 +19086,7 @@
    "given": "Freda Ellis (Shayle)",
    "surname": "Briscoe",
    "sex": "F",
-   "famc": [
-    "FBRISCOEBARNES"
-   ],
+   "famc": [],
    "fams": [
     "FKENAL"
    ],
@@ -27254,96 +27252,6 @@
    "media": [],
    "aka": [],
    "cites": []
-  },
-  "IBRISCOEJOSEPH1882": {
-   "id": "IBRISCOEJOSEPH1882",
-   "given": "Joseph Rivers",
-   "surname": "Briscoe",
-   "sex": "M",
-   "famc": [],
-   "fams": [
-    "FBRISCOEBARNES"
-   ],
-   "events": [
-    {
-     "type": "BIRT",
-     "label": "Birth",
-     "date": "abt 1882",
-     "sort": [
-      1882,
-      0,
-      0
-     ],
-     "place": "Kilkenny, Ireland",
-     "note": "From his age in the 1911 census (index)"
-    },
-    {
-     "type": "RESI",
-     "label": "Residence",
-     "date": "2 Apr 1911",
-     "sort": [
-      1911,
-      4,
-      2
-     ],
-     "place": "Harristown, Kilkenny, Ireland",
-     "note": "Census 1911 (index), Harristown, Muckalee: son of Edward Whitby and Ellen Briscoe"
-    },
-    {
-     "type": "DEAT",
-     "label": "Death",
-     "date": "Aug 1970",
-     "sort": [
-      1970,
-      8,
-      0
-     ],
-     "place": "Harristown House, Harristown, Kilkenny, Ireland",
-     "note": "Year and place from the family; month from Rowan Morrison's Briscoe pages"
-    },
-    {
-     "type": "BURI",
-     "label": "Burial",
-     "date": "Aug 1970",
-     "sort": [
-      1970,
-      8,
-      0
-     ],
-     "place": "Piltown, Kilkenny, Ireland",
-     "note": "Rowan Morrison's Briscoe pages"
-    }
-   ],
-   "media": [],
-   "aka": [],
-   "cites": []
-  },
-  "IBARNESIDA": {
-   "id": "IBARNESIDA",
-   "given": "Ida",
-   "surname": "Barnes",
-   "sex": "F",
-   "famc": [],
-   "fams": [
-    "FBRISCOEBARNES"
-   ],
-   "events": [
-    {
-     "type": "DEAT",
-     "label": "Death",
-     "date": "1944",
-     "sort": [
-      1944,
-      0,
-      0
-     ],
-     "place": "Harristown House, Harristown, Kilkenny, Ireland",
-     "note": "From the family"
-    }
-   ],
-   "media": [],
-   "aka": [],
-   "cites": []
   }
  },
  "families": {
@@ -30327,15 +30235,6 @@
    "chil": [
     "IMCCCHRIS",
     "IMCCKEVIN"
-   ],
-   "events": []
-  },
-  "FBRISCOEBARNES": {
-   "id": "FBRISCOEBARNES",
-   "husb": "IBRISCOEJOSEPH1882",
-   "wife": "IBARNESIDA",
-   "chil": [
-    "IBRISCOESHAYLEE"
    ],
    "events": []
   }
