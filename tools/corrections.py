@@ -3655,10 +3655,25 @@ def lights_23dec2026(d):
     note("I262552053461", "In Dundalk he very probably played hurling for Naomh Moninne, who lost the Louth junior final of October 1966 (Dundalk Democrat, 29 October 1966, page 4). For the Ulster Bank he presented the under-10 schools' soccer cup in 1982, the ladies' squash prize in 1986, as assistant manager, and the under-12 hurling cup in 1987 (Dundalk Democrat, 12 June 1982, page 20; 26 April 1986, page 17; 10 October 1987, page 25).")
 
 
-def graigavine_29dec2026(d):
-    """Where Percy's parents are buried, after a message from Al's daughter (29 Dec 2026). Runs once."""
-    P = d["people"]
-    G = "Graigavine, Clonmore, Kilkenny, Ireland"
+def briscoe_29dec2026(d):
+    """Shayle's parents, and where Percy's parents are buried, after a message from Al's daughter (29 Dec 2026). Runs once."""
+    P, F = d["people"], d["families"]
+    if "IBRISCOEJOSEPH1882" in P: return
+    H, G = "Harristown House, Harristown, Kilkenny, Ireland", "Graigavine, Clonmore, Kilkenny, Ireland"
+    def ev(t, label, date, sort, place, n=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort, "place": place}
+        if n: x["note"] = n
+        return x
+    def person(pid, given, sur, sex, events):
+        P[pid] = {"id": pid, "given": given, "surname": sur, "sex": sex, "famc": [], "fams": ["FBRISCOEBARNES"], "events": events, "media": [], "aka": [], "cites": []}
+    person("IBRISCOEJOSEPH1882", "Joseph Rivers", "Briscoe", "M", [
+        ev("BIRT", "Birth", "abt 1882", [1882, 0, 0], "Kilkenny, Ireland", "From his age in the 1911 census (index)"),
+        ev("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], "Harristown, Kilkenny, Ireland", "Census 1911 (index), Harristown, Muckalee: son of Edward Whitby and Ellen Briscoe"),
+        ev("DEAT", "Death", "Aug 1970", [1970, 8, 0], H, "Year and place from the family; month from Rowan Morrison's Briscoe pages"),
+        ev("BURI", "Burial", "Aug 1970", [1970, 8, 0], "Piltown, Kilkenny, Ireland", "Rowan Morrison's Briscoe pages")])
+    person("IBARNESIDA", "Ida", "Barnes", "F", [ev("DEAT", "Death", "1944", [1944, 0, 0], H, "From the family")])
+    F["FBRISCOEBARNES"] = {"id": "FBRISCOEBARNES", "husb": "IBRISCOEJOSEPH1882", "wife": "IBARNESIDA", "chil": ["IBRISCOESHAYLEE"], "events": []}
+    P["IBRISCOESHAYLEE"]["famc"] = ["FBRISCOEBARNES"]
     for e in P["I262552727415"]["events"]:
         if e["type"] == "BURI": e.update(place=G, note="Irish Press, 25 July 1961: funeral to Graigavine Cemetery")
     for e in P["I262552727468"]["events"]:

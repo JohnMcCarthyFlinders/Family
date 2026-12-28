@@ -49,6 +49,8 @@ OVERRIDES = {
     "IKENJANE1692>I262558356155": ("proven", "The burial register of St Nicholas Within, Dublin, names Josias Kennington as the father."),
     "IKENTHOMAS1694>I262558356155": ("proven", "The burial register of St Nicholas Within, Dublin, names Josias Kennington as the father."),
     "IKENCATHERIN1690>I262558356155": ("proven", "The baptism record names the father as the Rev. Kennington, in the parish where the Rev. Josias Kennington was burying his children in the same years."),
+    "IBRISCOESHAYLEE>IBRISCOEJOSEPH1882": ("proven", "Known first-hand to the family; her brother Rivers's death notice (2018), from Harristown House, names her as his sister."),
+    "IBRISCOESHAYLEE>IBARNESIDA": ("proven", "Known first-hand to the family."),
     "I262557289516>I262557289512": ("tentative", "From the family's own notes and other trees. The 1812 licence index names him and his bride, not his parents."),
     "I262553185312>I262557289512": ("tentative", "From the family's own notes and other trees. The 1825 licence index names him and his bride, not his parents."),
     "I262557289516>I262557289513": ("tentative", "From the family's own notes and other trees. The 1812 licence index names him and his bride, not his parents."),

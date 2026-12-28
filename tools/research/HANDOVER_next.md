@@ -29,7 +29,7 @@ Repo `JohnMcCarthyFlinders/Family`, clone at `/home/claude/family` (`add_repo` i
 - Read the image before attaching a parent. Log every search. Record images go on the person's entry. In-person work goes in `TODO_later.md`.
 - Newspaper pictures: only those 70 years old or more are shown (1956 or earlier in 2026). Newer ones go in `withheld/newsprint/`. Run `python3 -I tools/newsprint_rule.py` after adding any cutting, before `sides.py`.
 - Copyright articles John sends (JSTOR and so on): cite and paraphrase. Do not put their pages in the repo.
-- **The parents of anyone who married in do not go on the tree** (John, 29 Dec 2026: it would grow too chaotic). Name them in the text of the couple's entry instead.
+- **Someone who married in: their parents may go on the tree, but no further back** (John, 29 Dec 2026: it is his family's tree and must not grow chaotic). Earlier generations go in the text of an entry. The Kennington and McCarthy trees leave in-laws' parents out altogether (`sides.py`), so name them in the couple's entry as well. Three grandparents were already there and were left: Patrick Daniel of Dowling, John Nicholas Leader, William Power (1825).
 - British spelling. Say how sure each link is, and label guesses as guesses.
 
 ## 3. How to change things
@@ -77,7 +77,7 @@ Full lists: `TODO_later.md` (Ireland trip; websites to recheck).
 4. **Ireland trip:** the 1657 Fermanagh lease (Westport Estate Papers) and O'Sullivan's 1971 article, both at the National Library. John cannot get either from Australia.
 5. Kerry Kenningtons: no proven link to Thomas or Josias. See `kerry_kenningtons.md`.
 6. Still out on 28 Dec, 23:40: the Virtual Treasury's search and record pages. The National Archives tithe books and wills calendars were withdrawn in July 2026 for rebuilding, with no return date. Details, a quick test and the order of work are in `TODO_later.md`, section 2.
-7. **The Briscoes of Harristown** (new). The Schools' Collection of the 1930s (vol. 0842, p. 176, duchas.ie) puts the dolmen, Leac an Scáil, on Dick Briscoe's land; how he was related to Shayle is not known. Her parents, Joseph Rivers Briscoe and Ida Barnes of Harristown House, are named in Al's entry, not on the tree. They are very probably the Briscoes raided for arms with the Daniels and Carrs in 1920, in "The Kenningtons in Ireland", so her family may have stories. The same collection (p. 187) remembers a "Whippy Briscoe" as a harsh landlord: hearsay, told to John, **not on the site**.
+7. **The Briscoes of Harristown** (new). The Schools' Collection of the 1930s (vol. 0842, p. 176, duchas.ie) puts the dolmen, Leac an Scáil, on Dick Briscoe's land; how he was related to Shayle is not known. Her parents, Joseph Rivers Briscoe and Ida Barnes of Harristown House, are on the full tree and named in Al's entry. They are very probably the Briscoes raided for arms with the Daniels and Carrs in 1920, in "The Kenningtons in Ireland", so her family may have stories. The same collection (p. 187) remembers a "Whippy Briscoe" as a harsh landlord: hearsay, told to John, **not on the site**.
 8. Where was **Monteen**, "near Blackbog", where the Daniel children were born from 1854? It shares the Blackbog marker for now.
 
 ## 7. Ancestry still to catch up

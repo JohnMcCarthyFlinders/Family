@@ -5106,5 +5106,33 @@
  "IKENWILLIAM1965": {
   "bio": "William Kennington was the son of Al and Shayle Kennington, and brother of Rose and Clive. He died in 1965, when he was very young, and he keeps his place here among his family.",
   "records": []
+ },
+ "IBRISCOEJOSEPH1882": {
+  "bio": "Joseph Rivers Briscoe was born about 1882, a son of Edward Whitby Briscoe and Ellen Hearne of Harristown, Co. Kilkenny. He grew up there in a large family, and in 1911 he was at home with his parents.\n\nHe married Ida Barnes, and they lived at Harristown House. Their daughter Shayle married Al Kennington of Blackbog in 1963. His son Rivers, who had his name, lived at Harristown House after him.\n\nHe lived to a good age, dying in 1970, and is buried at Piltown.",
+  "records": [
+   {
+    "label": "Death notice of his son Rivers Briscoe, Harristown House, rip.ie, January 2018, naming Shayle as his sister",
+    "url": "https://rip.ie/death-notice/joseph-rivers-briscoe-kilkenny-mullinavat-330039"
+   },
+   {
+    "label": "Joseph Rivers Briscoe, in Rowan Morrison's 'Morrison Family Connections'",
+    "url": "https://www.morrisons.id.au/g0/p90.htm"
+   }
+  ],
+  "checks": [
+   "The names of his parents and his birth year come from an index to the 1911 census and from Rowan Morrison's family pages; the census return itself has not been read."
+  ]
+ },
+ "IBARNESIDA": {
+  "bio": "Ida Barnes married Joseph Rivers Briscoe, and their home was Harristown House, in the hills of south Kilkenny, near Ireland's tallest dolmen. Their daughter Shayle married Al Kennington of Blackbog. Ida died in 1944. Her name has been carried on in the Briscoe family.",
+  "records": [
+   {
+    "label": "Joseph Rivers Briscoe, in Rowan Morrison's 'Morrison Family Connections'",
+    "url": "https://www.morrisons.id.au/g0/p90.htm"
+   }
+  ],
+  "checks": [
+   "Where Ida came from, and who her parents were, is not known yet. The family may be able to say."
+  ]
  }
 }
