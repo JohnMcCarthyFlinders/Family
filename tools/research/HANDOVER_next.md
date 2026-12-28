@@ -61,6 +61,8 @@ Full lists: `TODO_later.md` (Ireland trip; websites to recheck).
 
 John placed the Blackbog marker himself, at 52.426626, -7.327160 (`data/geo.json`, five spellings), and the Grangemore one at 53.120871, -6.711444. Keep them there.
 
+**Waiting: the Down Survey (1650s) on the 3D map.** John says he has cleared this with Trinity. On 28 Dec 2026 downsurvey.ie and the Virtual Treasury's maps were both down after the cyber incident on Trinity's network. When they are back: take the barony maps for the family's places (start with Iverk and Kells in Kilkenny, and Coshlea in Limerick), line them up by hand using churches, rivers and barony edges, and add them as a "1650s" button in `OLD` and `look()` in `oak/atlas.js`, with credit to Trinity and to the Bibliothèque nationale de France, which holds the originals. The 1940s map and the monuments were added the same day. John decided against the 25-inch maps.
+
 ## 6. Ancestry still to catch up
 `ancestry_sync.md` lists what the site has and Ancestry does not, with boxes to tick. Mostly 24 Dec: the Barrys of Ballylegan, Tom McCarthy's facts and cuttings, and Henry McCarthy's Kilfinane descendants. The Indianapolis people added on 23 Dec should be checked against it too. John signs in himself, in his own Chrome.
 
