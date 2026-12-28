@@ -980,7 +980,7 @@ def apply(d):
         addfam("FKILGANNON", "IKILGANNONMICHAEL", "IBREENJACKIE", None, None, None)
     if "IKENAL" in d["people"] and "IBRISCOESHAYLEE" not in d["people"]:
         living("IBRISCOESHAYLEE", "Freda Ellis (Shayle)", "Briscoe", "F")
-        d["people"]["IBRISCOESHAYLEE"]["aka"] = ["Freda Ellis Shayle Briscoe", "Shayle Kennington", "Shaylee"]      # relatives, 28 Dec 2026
+        d["people"]["IBRISCOESHAYLEE"]["aka"] = ["Freda Ellis Shayle Briscoe", "Shayle Kennington"]      # relatives, 28 Dec 2026
         addfam("FKENAL", "IKENAL", "IBRISCOESHAYLEE", "1963", [1963, 0, 0], "St Paul's Church, Piltown, Kilkenny, Ireland")
         addp("IKENWILLIAM1965", "William", "Kennington", "M", [ev("DEAT", "Death", "1965", [1965, 0, 0])])
         for pid, g, sx in [("IKENROSE", "Rose", "F"), ("IKENCLIVE", "Clive", "M")]:
