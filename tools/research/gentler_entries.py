@@ -16,10 +16,10 @@ P, N = tree["people"], tree["notes"]
 
 BIO = {
 "IMCCLYNN": """Lynn McCarthy was the daughter of Robert Gerald McCarthy and Catherine Kickham, known as Kit, and the sister of Rory. In 1967 she was working for the Munster and Leinster Bank at Cashel, Co. Tipperary, where her father was the manager.""",
-"IKENWILLIAM1965": """William Kennington was the son of Al and Shayle Kennington, and brother of Rose and Clive. His life was a short one, ending in 1965, and he keeps his place here among his family.""",
+"IKENWILLIAM1965": """William Kennington was the son of Al and Shayle Kennington, and brother of Rose and Clive. He died in 1965, when he was very young, and he keeps his place here among his family.""",
 "IKENAL": """Albert Kennington, known as Al, grew up at Blackbog, near Kilmoganny, one of the six children of Percy Kennington and Olivia Carr. He went to the Flood Memorial School in Stoneyford with Bobby and Jimmy, and the three brothers are together in a family snapshot of 1945. He shared his name with his mother's brother, Albert Edward Carr.
 
-Al made his home in Pembrokeshire, in south-west Wales, where his sister Sara also settled. In 1963 he married Shayle Briscoe in St Paul's Church, Piltown, and they had three children, Rose, William and Clive.""",
+Al made his home in Pembrokeshire, in south-west Wales, where his sister Sara also settled. In 1963 he married Shayle Briscoe in St Paul's Church, Piltown, and they had three children, Rose, William and Clive. Shayle comes from the Briscoe family of Harristown, less than three miles from Blackbog. Ireland's tallest dolmen, Leac an Scáil, stands there, and local schoolchildren of the 1930s wrote that it was on Dick Briscoe's land.""",
 "I262552053461": """James Kennington, known as Jimmy or Jim, was born in 1938, a son of Percy Kennington and Olivia Carr. He grew up at Blackbog, near Kilmoganny, and went to the Flood Memorial School in Stoneyford with his brothers Al and Bobby.
 
 In 1963 he joined the Ulster Bank in Clanbrassil Street, Dundalk, where he rose to be deputy manager. He was a keen golfer and a friend to the town's football and hurling clubs, and over the years he presented the bank's cups to young soccer players, hurlers and squash players. He came home to Kilkenny in 1988, and he and Miriam lived at Dunmore with their children, Neil, Ruth and Alan.
