@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>why</title><pre id="o"></pre><script type="module">
+const o=document.getElementById("o"),l=s=>o.textContent+=s+"\n";const c=document.createElement("canvas");for(const k of["webgl2","webgl"]){const g=document.createElement("canvas").getContext(k);l(k+" "+(g?g.getParameter(g.VERSION):"none"))}
+try{const r=await fetch("lib/maplibre-gl.mjs");l(r.status+" "+r.headers.get("content-type"));const m=await import("./lib/maplibre-gl.mjs");l("import ok "+Object.keys(m).length)}catch(e){l("import: "+e.message)}
+for(const u of["https://elevation-tiles-prod.s3.amazonaws.com/terrarium/9/245/168.png","https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2023_3857/default/g/9/168/245.jpg","https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/14/5389/7863"])try{const r=await fetch(u);l(r.status+" "+(await r.blob()).size+" "+u.slice(8,40))}catch(e){l(e.message+" "+u)}
+</script>
