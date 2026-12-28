@@ -2,7 +2,7 @@ import { T, TREE, TITLE, title, nameOf, SIDE, load, esc, store, resolve, name, s
 import { INITIALS } from "./initials.js";
 import { weaveBand } from "./weave.js";
 import { mountOak, music } from "./oak.js";
-import { chart, dragger } from "./chart.js";
+import { chart, roam } from "./chart.js";
 import { lifeMap, roundel, topPlaces } from "./maps.js";
 import { atlasPage, mountAtlas, lifeOf } from "./atlas.js";
 const $ = (s, e = document) => e.querySelector(s), main = $("#main"), dlg = $("#dlg");
@@ -78,12 +78,12 @@ async function viewOak(id) {
 let turn = 0, skipped = false, NO3D = false;
 
 /* ---------- the simple tree ---------- */
-let plan = null;
+let plan = null, tree = null;
 function viewChart(id) {
-  if (id && id !== focus) { focus = id; store.set(`oak-focus-${TREE.land}`, id); } document.title = `The simple tree: ${TITLE}`; plan = chart(focus);
-  main.innerHTML = `<article class="wide"><header class="ph"><h1>The simple tree</h1><p>Centred on <b>${esc(nameOf(focus))}</b>. Each column is one generation, with the oldest to the right.</p>${NO3D ? `<p class="nt">This device cannot show the oak in 3D, so the simple tree is shown instead. Everything else works as usual.</p>` : ""}</header>
-    <div class="row cbar"><button class="btn" data-gen="-1">Newer<span class="wideonly"> generations</span></button><button class="btn" data-gen="1">Older<span class="wideonly"> generations</span></button><button class="btn main" data-act="self">Find yourself</button>${!isStart() ? `<button class="btn" data-act="home">Centre on ${esc(nameOf(T.START))}</button>` : ""}</div>${plan.html}<h2 class="khead">How sure is each link?</h2>${plan.key}</article>`;
-  const el = $(".chart"), ends = () => { $("[data-gen='-1']").disabled = el.scrollLeft < 4; $("[data-gen='1']").disabled = el.scrollLeft > el.scrollWidth - el.clientWidth - 4; }; dragger(el); plan.start(el); el.onscroll = ends; ends();
+  if (id && id !== focus) { focus = id; store.set(`oak-focus-${TREE.land}`, id); } document.title = `The simple tree: ${TITLE}`; plan = chart(focus); document.body.classList.add("charted");
+  main.innerHTML = `<article class="cwrap"><header class="cbar"><div class="ctit"><h1>The simple tree</h1><p>Centred on <b>${esc(nameOf(focus))}</b>. Oldest to the right.</p></div><div class="row"><button class="btn" data-gen="-1">Newer<span class="wideonly"> generations</span></button><button class="btn" data-gen="1">Older<span class="wideonly"> generations</span></button><button class="btn main" data-act="self">Find yourself</button>${!isStart() ? `<button class="btn wideonly" data-act="home">Centre on ${esc(nameOf(T.START))}</button>` : ""}<details class="ckeys"><summary class="btn"><span class="wideonly">Line colours</span><span class="slim">Key</span></summary><div><h2>How sure is each link?</h2>${plan.key}</div></details></div></header>
+    <div class="cfield">${plan.html}<div class="czoom"><button type="button" data-tree="in" aria-label="Closer">+</button><button type="button" data-tree="out" aria-label="Further away">−</button><button type="button" data-tree="all">Whole tree</button></div>${NO3D ? `<p class="nt c3d">This device cannot show the oak in 3D, so the simple tree is shown instead.</p>` : ""}</div></article>`;
+  tree = roam($(".chart"), plan, v => { $("[data-gen='-1']").disabled = v.start; $("[data-gen='1']").disabled = v.end; $("[data-tree=in]").disabled = v.near; $("[data-tree=out]").disabled = v.far; }); const c = $(".chart"); if (innerWidth > 899) { c.classList.add("quiet"); c.focus({ preventScroll: true }); c.addEventListener("blur", () => c.classList.remove("quiet"), { once: true }); }
 }
 const played = set => { const k = `oak-played-${TREE.land}`; try { if (set) sessionStorage.setItem(k, 1); return !!sessionStorage.getItem(k); } catch (e) { return false; } };
 
@@ -227,14 +227,14 @@ const ACTS = {
   "find-pick": b => { dlg.close(); location.hash = `#/person/${b.dataset.id}`; }, "self-pick": b => ACTS.centre(b), follow, "follow-pick": b => { dlg.close(); const h = `#/map/${b.dataset.id}`; location.hash === h ? route() : location.hash = h; },
   copy: async b => { try { await navigator.clipboard.writeText(b.dataset.u); b.textContent = "Copied"; } catch (e) { b.insertAdjacentHTML("afterend", `<code>${esc(b.dataset.u)}</code>`); b.remove(); } },
   tell: b => tell(b.dataset.id),
-  look: b => openDlg(pickText(b.dataset.id, "chart")), jump: b => { const t = $(`.cbox[data-id="${b.dataset.id}"]`); t.scrollIntoView({ block: "center", inline: "center", behavior: "smooth" }); t.focus({ preventScroll: true }); },
+  look: b => openDlg(pickText(b.dataset.id, "chart")), jump: b => { tree.to(b.dataset.id); $(`.cbox[data-act=look][data-id="${b.dataset.id}"]`).focus({ preventScroll: true }); },
 };
 document.addEventListener("click", e => {
-  const b = e.target.closest("[data-act],[data-v3],[data-turn],[data-deep],[data-gen],[data-zoom],[data-img],[data-stop],[data-cite],[data-go]"); if (e.target === dlg) return dlg.close(); if (!b) { if (e.target.closest("dialog a[href^='#']")) dlg.close(); return; }
+  const b = e.target.closest("[data-act],[data-v3],[data-turn],[data-deep],[data-gen],[data-tree],[data-zoom],[data-img],[data-stop],[data-cite],[data-go]"); if (e.target === dlg) return dlg.close(); if (!b) { if (e.target.closest("dialog a[href^='#']")) dlg.close(); return; }
   const d = b.dataset; if (!T.P && d.act !== "bigger") return;
   if (d.act) ACTS[d.act]?.(b);
   else if (d.v3) oak?.show(d.v3); else if (d.go) document.getElementById(d.go).scrollIntoView();
-  else if (d.deep) oak?.older(+d.deep); else if (d.gen) plan.move($(".chart"), +d.gen);
+  else if (d.deep) oak?.older(+d.deep); else if (d.gen) tree.gen(+d.gen); else if (d.tree) d.tree === "all" ? tree.whole() : tree.zoom(d.tree === "in" ? 1.4 : 1 / 1.4);
   else if (d.turn) oak?.turn(+d.turn); else if (d.zoom) oak?.zoom(+d.zoom);
   else if (d.img) picture(d.img); else if (d.stop) lifemap?.go(+d.stop);
   else if (d.cite) { e.preventDefault(); const t = document.getElementById(`cite-${d.cite}`); t.closest("details").open = true; t.scrollIntoView({ block: "center" }); }
@@ -242,12 +242,12 @@ document.addEventListener("click", e => {
 
 function route() {
   turn++; oak?.destroy(); oak = null; lifemap?.destroy(); lifemap = null; atlas?.destroy(); atlas = null; if (dlg.open) dlg.close();
-  const [, v, a] = location.hash.split("/"), id = a && (T.F[a] && T.F[a].husb && T.F[a].wife ? a : resolve(a)); document.body.classList.remove("dark", "film", "mapped"); scrollTo(0, 0);
+  const [, v, a] = location.hash.split("/"), id = a && (T.F[a] && T.F[a].husb && T.F[a].wife ? a : resolve(a)); document.body.classList.remove("dark", "film", "mapped", "charted"); scrollTo(0, 0);
   if (v === "person" && T.P[id]) viewPerson(id); else if (v === "place") viewPlace(a); else if (v === "essays") viewEssays(a); else if (v === "map") viewMap(resolve(a) || a); else if (v === "chart" || NO3D) viewChart(id); else viewOak(v === "oak" && id);
   const at = v === "essays" ? "essays" : v === "person" || v === "place" ? "" : v === "map" ? "map" : v === "chart" || NO3D ? "chart" : "oak"; document.querySelectorAll("nav [data-v]").forEach(x => x.toggleAttribute("aria-current", x.dataset.v === at));
 }
 document.addEventListener("keydown", e => { if (e.key === "Escape" && oak?.mode === "film") oak.enter(); else if (oak?.mode === "tree" && !dlg.open && /^Arrow(Left|Right)$/.test(e.key) && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) oak.turn(e.key === "ArrowLeft" ? -1 : 1); });
-window.__atlas = () => atlas; window.__oak = () => oak;      // used by the picture tests
+window.__atlas = () => atlas; window.__tree = () => tree; window.__oak = () => oak;      // used by the picture tests
 if (store.get("oak-big", false)) { document.documentElement.classList.add("big"); $("#bigBtn").setAttribute("aria-pressed", true); }
 document.documentElement.style.setProperty("--weave", weaveBand("#f4f2e9", "#c08f24")); document.title = TITLE; $(".brand").textContent = TREE.brand;
 load().then(() => {
