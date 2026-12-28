@@ -4,7 +4,8 @@ import { tidy } from "./tidy.js";
 const HEAD = g => g < 0 ? "Children" : ["", "Parents", "Grandparents", "Great-grandparents", "Great-great-grandparents"][g] ?? `${g - 2} × great-grandparents`;
 const SHORT = g => g < 0 ? "Children" : ["", "Parent", "Grand", "Great"][g] ?? `${g - 2} × gt`;      // when the columns are narrow
 export function chart(focus) {
-  const small = innerWidth < 900, BW = small ? 212 : 236, BH = 84, CW = BW + (small ? 40 : 60), RH = BH + 16, seen = new Map();
+  /* k: the boxes grow with the "Larger text" button */
+  const k = parseFloat(getComputedStyle(document.documentElement).fontSize) / 18 || 1, small = innerWidth < 900, BW = Math.round((small ? 250 : 300) * k), BH = Math.round(112 * k), CW = BW + (small ? 40 : 64), RH = BH + 18, seen = new Map();
   const up = (id, g) => { const n = { id, g, ch: [] }; seen.set(id, n); for (const p of parentsOf(id)) { /* cousins who married: the shared ancestors are drawn once, and the second child points to them */ if (!seen.has(p)) n.ch.push(up(p, g + 1)); else { const m = n.ch.find(c => c.note); if (m) m.note.push(p); else n.ch.push({ note: [p], id: `${id}+`, g: g + 1, ch: [] }); } } return n; };
   const F = T.F[focus], heads = F ? [F.husb, F.wife].filter(x => T.P[x]) : [focus], roots = heads.map(id => up(id, 0)), pair = { ch: roots }, size = tidy(F ? pair : roots[0], .18), all = []; if (F) size.depth--; if (roots.length === 2) { roots[0].x = -.54; roots[1].x = .54; }
   (function list(n) { if (n.id) all.push(n); n.ch.forEach(list); })(F ? pair : roots[0]);
@@ -23,22 +24,22 @@ export function chart(focus) {
     : `<button class="cbox ${b.cls} ${T.P[b.id].sex || ""}" data-act="look" data-id="${b.id}" ${at(b)}><b>${esc(name(b.id))}</b><span>${b.cls === "mate" ? ({ F: "Wife. ", M: "Husband. " }[T.P[b.id].sex] || "Married. ") : ""}${esc(years(b.id) || "Dates not known")}</span></button>`;
   const cols = []; for (let g = first; g <= size.depth; g++) cols.push(`<span data-g="${g}" data-long="${HEAD(g) || ""}" data-short="${SHORT(g)}">${HEAD(g) || ""}</span>`);
   const mini = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${boxes.filter(b => !b.note).map(b => `<rect class="${b.cls}" x="${X(b.g)}" y="${Y(b.y)}" width="${BW}" height="${BH}"/>`).join("")}</svg><i></i>`;
-  return { focus, W, H, CW, BW, BH, boxes: boxes.map(b => ({ id: b.id, x: X(b.g), y: Y(b.y) })), left: X(first), col: X, begin: { x: first < 0 && small ? X(0) - 16 : 0, y: own }, depth: size.depth,
+  return { focus, k, W, H, CW, BW, BH, boxes: boxes.map(b => ({ id: b.id, x: X(b.g), y: Y(b.y) })), left: X(first), col: X, begin: { x: first < 0 && small ? X(0) - 16 : 0, y: own }, depth: size.depth,
     html: `<div class="chart" tabindex="0" role="application" aria-label="Family tree chart. Arrow keys move it, plus and minus zoom, and Tab goes from person to person."><div class="cin" style="width:${W}px;height:${H}px"><svg width="${W}" height="${H}" aria-hidden="true">${lines.join("")}</svg>${boxes.map(box).join("")}</div><div class="ctop">${cols.join("")}</div></div><div class="cmini" aria-hidden="true">${mini}</div>`,
     key: `<ul class="ckey">${["proven", "probable", "tentative"].map(k => `<li><svg width="46" height="12" aria-hidden="true"><path class="${k}" d="M2,6H44"/></svg><span><b>${LEVELS[k][0]}</b> ${esc(LEVELS[k][1].charAt(0).toLowerCase() + LEVELS[k][1].slice(1))}</span></li>`).join("")}</ul>` };
 }
 /* Moving about the tree as one moves about a map: drag, wheel or pinch, buttons, arrow keys, and the little overview.
    Nothing here ever scrolls the page. The place reached is kept, so coming back from someone's page returns to it. */
-const TOP = 46, kept = new Map(), clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const TOP = 54, kept = new Map(), clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 export function roam(el, plan, onMove) {
-  const inn = el.querySelector(".cin"), heads = [...el.querySelectorAll(".ctop span")], mini = el.parentNode.querySelector(".cmini"), frame = mini.querySelector("i"), { W, H, CW, BW, BH } = plan, calm = matchMedia("(prefers-reduced-motion: reduce)").matches, MAX = 1.8;
+  const inn = el.querySelector(".cin"), heads = [...el.querySelectorAll(".ctop span")], mini = el.parentNode.querySelector(".cmini"), frame = mini.querySelector("i"), { W, H, CW, BW, BH } = plan, SLIM = 275 * plan.k, spot = `${plan.focus} ${BW}`, calm = matchMedia("(prefers-reduced-motion: reduce)").matches, MAX = 1.8;
   let vw = 1, vh = 1, now = null, goal = null, raf = 0, last = 0; const size = () => { vw = el.clientWidth; vh = Math.max(80, el.clientHeight - TOP); }, fit = () => Math.min((vw - 24) / W, (vh - 24) / H, 1), low = () => Math.min(fit(), .5);
   /* x, y: where the tree's own corner sits on the screen, below the headings; s: the scale */
   const tame = v => { const s = clamp(v.s, low(), MAX), w = W * s, h = H * s, mx = vw * .4, my = vh * .4; return { s, x: w < vw - 24 ? clamp(v.x, 0, vw - w) : clamp(v.x, vw - w - mx, mx), y: h < vh - 24 ? clamp(v.y, 0, vh - h) : clamp(v.y, vh - h - my, my) }; };
   function draw() {
-    inn.style.transform = `translate(${now.x}px,${now.y + TOP}px) scale(${now.s})`; for (const h of heads) { h.style.transform = `translateX(${plan.col(+h.dataset.g) * now.s + now.x}px)`; h.style.width = `${Math.max(0, CW * now.s - 4)}px`; const t = CW * now.s < 215 ? h.dataset.short : h.dataset.long; if (h.textContent !== t) h.textContent = t; h.classList.toggle("slimmed", CW * now.s < 215); }
+    inn.style.transform = `translate(${now.x}px,${now.y + TOP}px) scale(${now.s})`; inn.style.setProperty("--s", now.s.toFixed(2)); /* lines stay visible from far away */ for (const h of heads) { h.style.transform = `translateX(${plan.col(+h.dataset.g) * now.s + now.x}px)`; h.style.width = `${Math.max(0, CW * now.s - 4)}px`; const t = CW * now.s < SLIM ? h.dataset.short : h.dataset.long; if (h.textContent !== t) h.textContent = t; h.classList.toggle("slimmed", CW * now.s < SLIM); }
     const a = clamp(-now.x / now.s / W, 0, 1), b = clamp((vw - now.x) / now.s / W, 0, 1), c = clamp(-now.y / now.s / H, 0, 1), d = clamp((vh - now.y) / now.s / H, 0, 1); frame.style.cssText = `left:${a * 100}%;top:${c * 100}%;width:${(b - a) * 100}%;height:${(d - c) * 100}%`; mini.hidden = b - a > .97 && d - c > .97;
-    kept.set(plan.focus, { ...now }); onMove?.({ start: -now.x / now.s <= plan.left + 4, end: (vw - now.x) / now.s >= W - 28, near: now.s >= MAX - .01, far: now.s <= low() + .005 });
+    kept.set(spot, { ...now }); onMove?.({ start: -now.x / now.s <= plan.left + 4, end: (vw - now.x) / now.s >= W - 28, near: now.s >= MAX - .01, far: now.s <= low() + .005 });
   }
   /* never leave anyone looking at an empty patch: slide to the nearest person */
   let lost = 0; const find = () => { clearTimeout(lost); lost = setTimeout(() => { if (!el.isConnected || on.size || raf) return; const pos = plan.boxes.map(b => { const x = (b.x + BW / 2) * now.s + now.x, y = (b.y + BH / 2) * now.s + now.y; return { x, y, off: Math.hypot(Math.max(0, 40 - x, x - vw + 40), Math.max(0, 20 - y, y - vh + 20)) }; }).sort((a, b) => a.off - b.off)[0]; if (pos.off > 0) go({ ...now, x: now.x + clamp(vw / 2 - pos.x, -pos.off - 160, pos.off + 160), y: now.y + clamp(vh / 2 - pos.y, -pos.off - 120, pos.off + 120) }); }, 320); };
@@ -82,7 +83,7 @@ export function roam(el, plan, onMove) {
   const point = e => { const r = mini.getBoundingClientRect(); centre((e.clientX - r.left) / r.width * W, (e.clientY - r.top) / r.height * H, goal.s, true); };
   mini.addEventListener("pointerdown", e => { e.preventDefault(); mini.setPointerCapture(e.pointerId); point(e); }); mini.addEventListener("pointermove", e => { if (mini.hasPointerCapture(e.pointerId)) point(e); }); mini.addEventListener("wheel", e => { e.preventDefault(); zoom(Math.exp(-clamp(e.deltaY, -240, 240) * .0019)); }, { passive: false });
 
-  size(); const was = kept.get(plan.focus); go(was || { s: 1, x: -plan.begin.x, y: vh / 2 - plan.begin.y }, true); new ResizeObserver(() => { if (!el.isConnected) return; const a = (vw / 2 - now.x) / now.s, b = (vh / 2 - now.y) / now.s; size(); centre(a, b, now.s, true); }).observe(el);
+  size(); const was = kept.get(spot); go(was || { s: 1, x: -plan.begin.x, y: vh / 2 - plan.begin.y }, true); new ResizeObserver(() => { if (!el.isConnected) return; const a = (vw / 2 - now.x) / now.s, b = (vh / 2 - now.y) / now.s; size(); centre(a, b, now.s, true); }).observe(el);
   return { zoom, whole, get at() { return { ...now }; }, reset() { go({ s: 1, x: -plan.begin.x, y: vh / 2 - plan.begin.y }); },
     to(id) { const b = plan.boxes.find(x => x.id === id); if (b) centre(b.x + BW / 2, b.y + BH / 2, Math.max(.9, goal.s)); },
     /* a few columns on or back, and up or down to wherever most people are */

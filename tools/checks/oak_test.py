@@ -61,7 +61,7 @@ def look(tree, size, steps):
 
 def tree():
     at = "() => { const a = __tree().at; return [Math.round(a.x), Math.round(a.y), +a.s.toFixed(3), scrollY] }"; ok = lambda what, yes: print("ok  " if yes else "FAIL", what)
-    under = "([x, y]) => { const a = __tree().at, r = document.querySelector('.chart').getBoundingClientRect(); return [(x - r.left - a.x) / a.s, (y - r.top - 46 - a.y) / a.s] }"
+    under = "([x, y]) => { const a = __tree().at, r = document.querySelector('.chart').getBoundingClientRect(); return [(x - r.left - a.x) / a.s, (y - r.top - 54 - a.y) / a.s] }"
     with sync_playwright() as p:
         b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1366, "height": 768}); bad = []; pg.on("pageerror", lambda e: bad.append(str(e)[:200])); pg.route(re.compile("^https://"), lambda r: r.abort()); wait = pg.wait_for_timeout
         pg.goto(URL + "kennington/#/chart"); pg.wait_for_selector(".cbox"); wait(700); pg.mouse.move(800, 500); a, u = pg.evaluate(at), pg.evaluate(under, [800, 500]); pg.mouse.wheel(0, -240); wait(900); c, v = pg.evaluate(at), pg.evaluate(under, [800, 500])
