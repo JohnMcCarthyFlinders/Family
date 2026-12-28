@@ -227,7 +227,7 @@ const ACTS = {
   "find-pick": b => { dlg.close(); location.hash = `#/person/${b.dataset.id}`; }, "self-pick": b => ACTS.centre(b), follow, "follow-pick": b => { dlg.close(); const h = `#/map/${b.dataset.id}`; location.hash === h ? route() : location.hash = h; },
   copy: async b => { try { await navigator.clipboard.writeText(b.dataset.u); b.textContent = "Copied"; } catch (e) { b.insertAdjacentHTML("afterend", `<code>${esc(b.dataset.u)}</code>`); b.remove(); } },
   tell: b => tell(b.dataset.id),
-  look: b => openDlg(pickText(b.dataset.id, "chart")), jump: b => { tree.to(b.dataset.id); $(`.cbox[data-act=look][data-id="${b.dataset.id}"]`).focus({ preventScroll: true }); },
+  look: b => openDlg(pickText(b.dataset.id, "chart")),
 };
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-act],[data-v3],[data-turn],[data-deep],[data-gen],[data-tree],[data-zoom],[data-img],[data-stop],[data-cite],[data-go]"); if (e.target === dlg) return dlg.close(); if (!b) { if (e.target.closest("dialog a[href^='#']")) dlg.close(); return; }
