@@ -1,5 +1,5 @@
 /* The simple tree: a plain chart. One column for each generation, all the same distance apart, the oldest to the right. */
-import { T, name, years, esc, parentsOf, childrenOf, spouseIn, certOf, LEVELS } from "./core.js";
+import { T, name, years, esc, parentsOf, spouseIn, certOf, LEVELS } from "./core.js";
 import { tidy } from "./tidy.js";
 const HEAD = g => g < 0 ? "Children" : ["", "Parents", "Grandparents", "Great-grandparents", "Great-great-grandparents"][g] ?? `${g - 2} × great-grandparents`;
 const SHORT = g => g < 0 ? "Children" : ["", "Parent", "Grand", "Great"][g] ?? `${g - 2} × gt`;      // when the columns are narrow
@@ -8,15 +8,19 @@ export function chart(focus) {
   const up = (id, g) => { const n = { id, g, ch: [] }; seen.set(id, n); for (const p of parentsOf(id)) { /* cousins who married: the shared ancestors are drawn once, and the second child points to them */ if (!seen.has(p)) n.ch.push(up(p, g + 1)); else { const m = n.ch.find(c => c.note); if (m) m.note.push(p); else n.ch.push({ note: [p], id: `${id}+`, g: g + 1, ch: [] }); } } return n; };
   const F = T.F[focus], heads = F ? [F.husb, F.wife].filter(x => T.P[x]) : [focus], roots = heads.map(id => up(id, 0)), pair = { ch: roots }, size = tidy(F ? pair : roots[0], .18), all = []; if (F) size.depth--; if (roots.length === 2) { roots[0].x = -.54; roots[1].x = .54; }
   (function list(n) { if (n.id) all.push(n); n.ch.forEach(list); })(F ? pair : roots[0]);
-  const kids = F ? F.chil.filter(c => T.P[c]) : childrenOf(focus), mates = F ? [] : T.P[focus].fams.map(f => spouseIn(f, focus)).filter(x => T.P[x]), first = kids.length ? -1 : 0;
+  /* each marriage with its own children; children whose other parent is not on the tree come first */
+  const homes = F ? [] : T.P[focus].fams.map(f => ({ mate: spouseIn(f, focus), kids: T.F[f].chil.filter(c => T.P[c]) })).sort((a, b) => !!a.mate - !!b.mate), mates = homes.map(h => h.mate).filter(Boolean), kids = F ? F.chil.filter(c => T.P[c]) : [...new Set(homes.flatMap(h => h.kids))], first = kids.length ? -1 : 0;
   const boxes = all.map(n => ({ id: n.id, g: n.g, y: n.x, note: n.note, cls: n.g ? "" : "me" })); mates.forEach((id, i) => boxes.push({ id, g: 0, y: i + 1, cls: "mate" })); kids.forEach((id, i) => boxes.push({ id, g: -1, y: i - (kids.length - 1) / 2, cls: "" }));
   const lo = Math.min(...boxes.map(b => b.y)), hi = Math.max(...boxes.map(b => b.y)), X = g => (g - first) * CW + 16, Y = y => (y - lo) * RH + 14, W = X(size.depth) + BW + 24, H = Y(hi) + BH + 24, by = new Map(boxes.map(b => [b.id, b])), lines = [];
-  const join = (x0, y0, x1, y1, c) => { const m = (x0 + x1) / 2, r = Math.min(9, Math.abs(y1 - y0) / 2), s = Math.sign(y1 - y0); lines.push(`<path class="${c}" d="M${x0},${y0}${r < 1 ? `H${x1}` : `H${m - r}Q${m},${y0} ${m},${y0 + r * s}V${y1 - r * s}Q${m},${y1} ${m + r},${y1}H${x1}`}"/>`); }, mid = b => Y(b.y) + BH / 2;
+  const join = (x0, y0, x1, y1, c, shift = 0) => { const m = (x0 + x1) / 2 + shift, r = Math.min(9, Math.abs(y1 - y0) / 2), s = Math.sign(y1 - y0); lines.push(`<path class="${c}" d="M${x0},${y0}${r < 1 ? `H${x1}` : `H${m - r}Q${m},${y0} ${m},${y0 + r * s}V${y1 - r * s}Q${m},${y1} ${m + r},${y1}H${x1}`}"/>`); }, mid = b => Y(b.y) + BH / 2;
   for (const n of all) for (const c of n.ch) join(X(n.g) + BW, mid(by.get(n.id)), X(c.g), mid(by.get(c.id)), certOf(n.id, c.note?.[0] || c.id)?.lv || "");
-  const own = F ? Y((roots[0].x + roots[roots.length - 1].x) / 2) + BH / 2 : mid(by.get(focus)); for (const k of kids) join(X(-1) + BW, mid(by.get(k)), X(0), own, "proven");
+  const own = F ? Y((roots[0].x + roots[roots.length - 1].x) / 2) + BH / 2 : mid(by.get(focus)); if (F) for (const k of kids) join(X(-1) + BW, mid(by.get(k)), X(0), own, "proven");
+  /* the couple are joined in gold, and their children's lines come from between the two of them */
+  homes.forEach(h => { const i = mates.indexOf(h.mate), y = h.mate ? Y(i + 1) - 8 : own, x = h.mate ? X(0) + 8 : X(0); for (const k of h.kids) if (by.get(k)) join(X(-1) + BW, mid(by.get(k)), x, y, certOf(k, focus)?.lv || "proven", h.mate ? (i - (mates.length - 1) / 2) * -13 : 0); });
+  if (mates.length) lines.push(`<path class="wed" d="M${X(0) + 8},${Y(0) + BH}V${Y(mates.length)}"/>`);
   if (F && roots.length > 1) lines.push(`<path class="wed" d="M${X(0) + 8},${Y(roots[0].x) + BH}V${Y(roots[1].x)}"/>`);
   const at = b => `style="left:${X(b.g)}px;top:${Y(b.y)}px;width:${BW}px;height:${BH}px"`, box = b => b.note ? `<button class="cbox same" data-act="jump" data-id="${b.note[0]}" data-from="${b.id.slice(0, -1)}" ${at(b)}><span>${b.note.length > 1 ? "Parents" : "Parent"} already shown: ${esc(b.note.map(x => T.P[x].given || name(x)).join(" and "))}</span></button>`
-    : `<button class="cbox ${b.cls} ${T.P[b.id].sex || ""}" data-act="look" data-id="${b.id}" ${at(b)}><b>${esc(name(b.id))}</b><span>${b.cls === "mate" ? "Married. " : ""}${esc(years(b.id) || "Dates not known")}</span></button>`;
+    : `<button class="cbox ${b.cls} ${T.P[b.id].sex || ""}" data-act="look" data-id="${b.id}" ${at(b)}><b>${esc(name(b.id))}</b><span>${b.cls === "mate" ? ({ F: "Wife. ", M: "Husband. " }[T.P[b.id].sex] || "Married. ") : ""}${esc(years(b.id) || "Dates not known")}</span></button>`;
   const cols = []; for (let g = first; g <= size.depth; g++) cols.push(`<span data-g="${g}" data-long="${HEAD(g) || ""}" data-short="${SHORT(g)}">${HEAD(g) || ""}</span>`);
   const mini = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${boxes.filter(b => !b.note).map(b => `<rect class="${b.cls}" x="${X(b.g)}" y="${Y(b.y)}" width="${BW}" height="${BH}"/>`).join("")}</svg><i></i>`;
   return { focus, W, H, CW, BW, BH, boxes: boxes.map(b => ({ id: b.id, x: X(b.g), y: Y(b.y) })), left: X(first), col: X, begin: { x: first < 0 && small ? X(0) - 16 : 0, y: own }, depth: size.depth,
