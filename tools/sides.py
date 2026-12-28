@@ -12,6 +12,7 @@ Run after gedcom2json.py, research.py and evidence.py.
 import json, os, re, sys
 
 SIDES = {"paternal": "husb", "maternal": "wife"}
+SHOW = {"FBRISCOEBARNES"}   # families of people who married in that relatives asked to see: their parents are kept
 DROP = set()   # the other parent, removed from a side but blanked (not dropped) in the parents' family
 
 
@@ -44,6 +45,8 @@ def people_for(d, role):
         x = F[f][other]
         if x and x not in blood:
             keep.discard(x); DROP.add(x)
+    for k in SHOW:
+        if k in F and any(c in keep for c in F[k]["chil"]): keep |= {x for x in (F[k]["husb"], F[k]["wife"]) if x}
     return keep, blood
 
 
@@ -54,7 +57,7 @@ def filt(d, keep, blood):
         h, w = f["husb"], f["wife"]
         if h in DROP: h = None
         if w in DROP: w = None
-        if (h in blood) or (w in blood) or any(c in blood for c in f["chil"]):
+        if (h in blood) or (w in blood) or any(c in blood for c in f["chil"]) or (k in SHOW and any(c in keep for c in f["chil"])):
             if (h in keep or not h) and (w in keep or not w):
                 g = dict(f); g["husb"], g["wife"] = h, w
                 if (h, w) != (f["husb"], f["wife"]): g["apart"] = True      # another parent is known, but belongs to the other side
@@ -63,7 +66,7 @@ def filt(d, keep, blood):
     ppl = {}
     for i in keep:
         p = dict(P[i])
-        p["famc"] = [f for f in p["famc"] if f in fams and (i in blood)]
+        p["famc"] = [f for f in p["famc"] if f in fams and (i in blood or f in SHOW)]
         p["fams"] = [f for f in p["fams"] if f in fams]
         ppl[i] = p
     used = {c["s"] for p in ppl.values() for c in p.get("cites", []) if isinstance(c, dict) and "s" in c}

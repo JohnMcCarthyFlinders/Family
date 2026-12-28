@@ -128,3 +128,10 @@ Round 2, 25 Dec 2026: CSPD 1651 pp. 55-6 read on the page (planters, 20 Feb; sea
 ## From the articles John sent, 25 Dec 2026
 - The 1657 lease and O'Sullivan's article are on the Ireland trip list (section 1); the Molyneux manuscripts are under websites to recheck (section 2).
 - St Bride's, Dublin, baptisms and burials in the 1680s: Josias and his wife lived in Domvile's house in that parish. William (born about 1685) and Ralph (about 1690) should be looked for there and at St Nicholas Within.
+
+## From a cousin's message, 29 Dec 2026
+- **The graveyard with the huge cross**, high on the right of the road from Waterford to Piltown: said at the Avenue to hold the first Kenningtons. Rathkieran (Find a Grave 2544145, 52.28948, -7.23003) is the best guess, from the burials of the 1760s to 1850s. Not Graigavine: its church was only built in 1818. Ask for a photograph or a map pin; then look for Kennington stones there.
+- **"The school on the New Line"** (Al, Bobby, Jimmy, Margaret): its name is being asked locally. There is a New Line at Hugginstown. The album says Stoneyford and Flood Memorial; change the entries only when the answer comes.
+- **Fiddown graveyard:** an elderly Carr relative is said to know it very well (John knows who). Worth asking soon.
+- **Ida Barnes:** where she came from, and her parents.
+- **Dick Briscoe** of the dolmen (1930s): not among the brothers of Joseph Rivers Briscoe on Rowan Morrison's page. A nephew or cousin?

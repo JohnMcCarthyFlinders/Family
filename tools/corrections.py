@@ -3655,6 +3655,33 @@ def lights_23dec2026(d):
     note("I262552053461", "In Dundalk he very probably played hurling for Naomh Moninne, who lost the Louth junior final of October 1966 (Dundalk Democrat, 29 October 1966, page 4). For the Ulster Bank he presented the under-10 schools' soccer cup in 1982, the ladies' squash prize in 1986, as assistant manager, and the under-12 hurling cup in 1987 (Dundalk Democrat, 12 June 1982, page 20; 26 April 1986, page 17; 10 October 1987, page 25).")
 
 
+def briscoe_29dec2026(d):
+    """Shayle's parents, and where Percy's parents are buried, after a message from Al's daughter (29 Dec 2026). Runs once."""
+    P, F = d["people"], d["families"]
+    if "IBRISCOEJOSEPH1882" in P: return
+    H, G = "Harristown House, Harristown, Kilkenny, Ireland", "Graigavine, Clonmore, Kilkenny, Ireland"
+    def ev(t, label, date, sort, place, n=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort, "place": place}
+        if n: x["note"] = n
+        return x
+    def person(pid, given, sur, sex, events):
+        P[pid] = {"id": pid, "given": given, "surname": sur, "sex": sex, "famc": [], "fams": ["FBRISCOEBARNES"], "events": events, "media": [], "aka": [], "cites": []}
+    person("IBRISCOEJOSEPH1882", "Joseph Rivers", "Briscoe", "M", [
+        ev("BIRT", "Birth", "abt 1882", [1882, 0, 0], "Kilkenny, Ireland", "From his age in the 1911 census (index)"),
+        ev("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], "Harristown, Kilkenny, Ireland", "Census 1911 (index), Harristown, Muckalee: son of Edward Whitby and Ellen Briscoe"),
+        ev("DEAT", "Death", "Aug 1970", [1970, 8, 0], H, "Year and place from the family; month from Rowan Morrison's Briscoe pages"),
+        ev("BURI", "Burial", "Aug 1970", [1970, 8, 0], "Piltown, Kilkenny, Ireland", "Rowan Morrison's Briscoe pages")])
+    person("IBARNESIDA", "Ida", "Barnes", "F", [ev("DEAT", "Death", "1944", [1944, 0, 0], H, "From the family")])
+    F["FBRISCOEBARNES"] = {"id": "FBRISCOEBARNES", "husb": "IBRISCOEJOSEPH1882", "wife": "IBARNESIDA", "chil": ["IBRISCOESHAYLEE"], "events": []}
+    P["IBRISCOESHAYLEE"]["famc"] = ["FBRISCOEBARNES"]
+    for e in P["I262552727415"]["events"]:
+        if e["type"] == "BURI": e.update(place=G, note="Irish Press, 25 July 1961: funeral to Graigavine Cemetery")
+    for e in P["I262552727468"]["events"]:
+        if e["type"] == "BURI": e.update(place=G, note="Find a Grave (Ancestry index) says Turkstown, which is the same graveyard: the site of Clonmore church is at Graigavine, Turkstown")
+    note("I262552727468", "Her burial place is settled as Graigavine (29 Dec 2026). The National Inventory of Architectural Heritage puts Clonmore church and its graveyard at 'Graigavine, Turkstown' (no. 12404219), so the Turkstown of Find a Grave and the Graigavine of the newspapers are one place. Her husband James was buried there in 1961. A granddaughter thought they were at Fiddown, which is the next village.")
+    note("I262552727415", "Buried at Graigavine with others of the family. A granddaughter of Percy thought his parents were at Fiddown (29 Dec 2026); the newspaper of 1961 says Graigavine, a couple of miles away.")
+    note("I262558352597", "Family tradition at the Avenue, passed on in December 2026, is that the first Kenningtons were in Waterford and are buried in a graveyard high on the right of the road from Waterford to Piltown, marked by a very large cross. The Waterford part agrees with the records of his marriage and his first children. The graveyard may be Rathkieran, near Mooncoin, where the family were buried from the 1760s to the 1850s, but the cross has not been identified.")
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]

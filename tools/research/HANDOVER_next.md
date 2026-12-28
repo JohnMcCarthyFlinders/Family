@@ -62,6 +62,8 @@ Repo `JohnMcCarthyFlinders/Family`, clone at `/home/claude/family` (`add_repo` i
 
 **The simple tree** (`#/chart`, `oak/chart.js`, 28 Dec) fills the screen and moves like a map; **the page itself must never scroll there** (John). Wheel zooms, dragging moves, pinch, arrow keys, an overview, "Whole tree". Children are joined to both parents, marriage by marriage. Since late on 28 Dec (John) it has large text (names about 24 px, more with "Larger text") on the Knockroe passage tomb at dusk, with lighter line colours so that they show on the dark. Ancestors reached twice (cousins who married) get ordinary boxes both times, never a marker or label (John). **The simple tree is not published yet in this form.**
 
+**Clicking a place, townland or numbered stop on the map never moves the view** (John, 29 Dec); choosing from the list flies there but keeps the visitor's direction and tilt.
+
 **Testing it.** The workspace cannot reach the map services, and the cloud browser has no 3D graphics. `tools/checks/oak_test.py` opens any page with stand-in maps and saves pictures (`look`), and tries the simple tree with mouse, keys and touch (`tree`). The real maps can only be judged on John's own machine.
 
 **Entries that living relatives may read** (John's rule, 25 Dec 2026): for his parents' generation, and anyone whose children may be living, an entry may be short but never blunt or cold, and never only one or two negative facts. Lead with home, family, work and what they enjoyed. No "recorded as deceased", "died suddenly", "names no relatives", hospital names, causes of death or court fines in the text. `tools/research/gentler_entries.py` did the first review (20 entries); `kept_off_the_site.md` lists what was left out.
@@ -74,7 +76,7 @@ Full lists: `TODO_later.md` (Ireland trip; websites to recheck).
 4. **Ireland trip:** the 1657 Fermanagh lease (Westport Estate Papers) and O'Sullivan's 1971 article, both at the National Library. John cannot get either from Australia.
 5. Kerry Kenningtons: no proven link to Thomas or Josias. See `kerry_kenningtons.md`.
 6. Still out on 28 Dec, 23:40: the Virtual Treasury's search and record pages. The National Archives tithe books and wills calendars were withdrawn in July 2026 for rebuilding, with no return date. Details, a quick test and the order of work are in `TODO_later.md`, section 2.
-7. **The Briscoes of Harristown** (new). The Schools' Collection of the 1930s (vol. 0842, p. 176, duchas.ie) puts the dolmen, Leac an Scáil, on Dick Briscoe's land; how he was related to Shayle is not known. They are very probably the Briscoes raided for arms with the Daniels and Carrs in 1920, in "The Kenningtons in Ireland", so her family may have stories. The same collection (p. 187) remembers a "Whippy Briscoe" as a harsh landlord: hearsay, told to John, **not on the site**.
+7. **The Briscoes of Harristown** (new). The Schools' Collection of the 1930s (vol. 0842, p. 176, duchas.ie) puts the dolmen, Leac an Scáil, on Dick Briscoe's land; how he was related to Shayle is not known. Her parents, Joseph Rivers Briscoe and Ida Barnes, were added on 29 Dec. They are very probably the Briscoes raided for arms with the Daniels and Carrs in 1920, in "The Kenningtons in Ireland", so her family may have stories. The same collection (p. 187) remembers a "Whippy Briscoe" as a harsh landlord: hearsay, told to John, **not on the site**.
 8. Where was **Monteen**, "near Blackbog", where the Daniel children were born from 1854? It shares the Blackbog marker for now.
 
 ## 7. Ancestry still to catch up

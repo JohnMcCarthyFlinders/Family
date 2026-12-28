@@ -4429,7 +4429,9 @@
       1961,
       7,
       26
-     ]
+     ],
+     "place": "Graigavine, Clonmore, Kilkenny, Ireland",
+     "note": "Irish Press, 25 July 1961: funeral to Graigavine Cemetery"
     },
     {
      "type": "RESI",
@@ -4569,7 +4571,9 @@
       1930,
       5,
       2
-     ]
+     ],
+     "place": "Graigavine, Clonmore, Kilkenny, Ireland",
+     "note": "Find a Grave (Ancestry index) says Turkstown, which is the same graveyard: the site of Clonmore church is at Graigavine, Turkstown"
     },
     {
      "type": "RESI",
@@ -19082,7 +19086,9 @@
    "given": "Freda Ellis (Shayle)",
    "surname": "Briscoe",
    "sex": "F",
-   "famc": [],
+   "famc": [
+    "FBRISCOEBARNES"
+   ],
    "fams": [
     "FKENAL"
    ],
@@ -27248,6 +27254,96 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "IBRISCOEJOSEPH1882": {
+   "id": "IBRISCOEJOSEPH1882",
+   "given": "Joseph Rivers",
+   "surname": "Briscoe",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FBRISCOEBARNES"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1882",
+     "sort": [
+      1882,
+      0,
+      0
+     ],
+     "place": "Kilkenny, Ireland",
+     "note": "From his age in the 1911 census (index)"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Harristown, Kilkenny, Ireland",
+     "note": "Census 1911 (index), Harristown, Muckalee: son of Edward Whitby and Ellen Briscoe"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "Aug 1970",
+     "sort": [
+      1970,
+      8,
+      0
+     ],
+     "place": "Harristown House, Harristown, Kilkenny, Ireland",
+     "note": "Year and place from the family; month from Rowan Morrison's Briscoe pages"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "Aug 1970",
+     "sort": [
+      1970,
+      8,
+      0
+     ],
+     "place": "Piltown, Kilkenny, Ireland",
+     "note": "Rowan Morrison's Briscoe pages"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IBARNESIDA": {
+   "id": "IBARNESIDA",
+   "given": "Ida",
+   "surname": "Barnes",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FBRISCOEBARNES"
+   ],
+   "events": [
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1944",
+     "sort": [
+      1944,
+      0,
+      0
+     ],
+     "place": "Harristown House, Harristown, Kilkenny, Ireland",
+     "note": "From the family"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -30233,6 +30329,15 @@
     "IMCCKEVIN"
    ],
    "events": []
+  },
+  "FBRISCOEBARNES": {
+   "id": "FBRISCOEBARNES",
+   "husb": "IBRISCOEJOSEPH1882",
+   "wife": "IBARNESIDA",
+   "chil": [
+    "IBRISCOESHAYLEE"
+   ],
+   "events": []
   }
  },
  "sources": {
@@ -30461,7 +30566,8 @@
    "Twins Ellen and Margaret were born and baptised on the same day, 3 Mar 1877 (Piltown register).",
    "Marriage of James and Maggie Kennington: 11 Jul 1906, Piltown.",
    "Buried 2 May 1930, aged 52 (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
-   "Find a Grave (Ancestry index) gives her death as 30 April 1930, buried at Turkstown; the tree has 2 May 1930, the date of her burial in Jim Kennington's register notes. The civil index puts the death in the June quarter of 1930 (Thomastown district). The register entry would settle the day."
+   "Find a Grave (Ancestry index) gives her death as 30 April 1930, buried at Turkstown; the tree has 2 May 1930, the date of her burial in Jim Kennington's register notes. The civil index puts the death in the June quarter of 1930 (Thomastown district). The register entry would settle the day.",
+   "Her burial place is settled as Graigavine (29 Dec 2026). The National Inventory of Architectural Heritage puts Clonmore church and its graveyard at 'Graigavine, Turkstown' (no. 12404219), so the Turkstown of Find a Grave and the Graigavine of the newspapers are one place. Her husband James was buried there in 1961. A granddaughter thought they were at Fiddown, which is the next village."
   ],
   "I262552053010": [
    "His parents' family was split in two in the tree (one with James only, one with Maggie only); it was rejoined to James and Maggie's family.",
@@ -30538,7 +30644,8 @@
    "Death date corrected from 25 to 24 July 1961: the notice was printed on the 25th and gives the 24th.",
    "The Tinakelly assault case is dated: Munster Express, 24 May 1890, page 1, about an incident of 31 March 1890, when James was 17.",
    "First prize for the best boar (white breed) in the Waterford bacon curers' class at the Iverk show, open to counties Kilkenny and Waterford (Munster Express, 14 September 1901, page 8).",
-   "Fined for having no lights at night in October 1937, aged 64, and very probably again in October 1942, aged 69, both times as James of Ballyglassoon (Munster Express, 22 October 1937, page 6, and 23 October 1942, page 3)."
+   "Fined for having no lights at night in October 1937, aged 64, and very probably again in October 1942, aged 69, both times as James of Ballyglassoon (Munster Express, 22 October 1937, page 6, and 23 October 1942, page 3).",
+   "Buried at Graigavine with others of the family. A granddaughter of Percy thought his parents were at Fiddown (29 Dec 2026); the newspaper of 1961 says Graigavine, a couple of miles away."
   ],
   "I262557654412": [
    "Duplicate Moses Kennington (born about 1907) merged.",
@@ -30573,7 +30680,8 @@
    "Marriage place (Waterford Cathedral) added from Tony Kennington's research.",
    "Probably this Ralph: a Ralph Kennington is the first defendant in a bill in the Court of Exchequer entered on 14 August 1733 by Pierce Hughes. The others were George Nixon, Walter Power and his wife, Redmond Fitzgerald and his wife, and Mary, widow of Edmond Prendergast. The bill book does not say what the case was about.",
    "Probably this Ralph, 22 Dec 2026: on 28 June 1748 George Nixon of Newtown, Co. Wexford, leased the towns and lands of Milltown and Mocully, in the barony of Knocktopher, to John Tovey of Lismatigue, 'in as full and ample manner as the same was lately held by Ralph Kennington'. The rent was £90 a year. The lease says 612 plantation acres, but deeds of 1703 and 1761 give 170 acres with 200 acres of common, so much of it was rough ground. George Nixon was also sued with Ralph Kennington in the Exchequer in 1733, so the Exchequer defendant and the Milltown tenant were surely the same man. No other Ralph Kennington is known in Kilkenny then, but no record ties this one to Rathkieran by name.",
-   "Josias as his father, 23 Dec 2026: possible again. Josias's daughter Catherine was born on 13 March 1691, not 1690, so Ralph could be her older brother if he was born between about November 1689 and May 1690, which fits his age at death (77 in November 1767). The baptisms of St Nicholas Within were read from October 1683 to September 1695, except for a few entries of spring 1688, and he is not there. That does not rule him out: of Josias's children only Catherine is there, although the second Jane, buried in 1692, must have been born in 1690-92. No record names Ralph's father."
+   "Josias as his father, 23 Dec 2026: possible again. Josias's daughter Catherine was born on 13 March 1691, not 1690, so Ralph could be her older brother if he was born between about November 1689 and May 1690, which fits his age at death (77 in November 1767). The baptisms of St Nicholas Within were read from October 1683 to September 1695, except for a few entries of spring 1688, and he is not there. That does not rule him out: of Josias's children only Catherine is there, although the second Jane, buried in 1692, must have been born in 1690-92. No record names Ralph's father.",
+   "Family tradition at the Avenue, passed on in December 2026, is that the first Kenningtons were in Waterford and are buried in a graveyard high on the right of the road from Waterford to Piltown, marked by a very large cross. The Waterford part agrees with the records of his marriage and his first children. The graveyard may be Rathkieran, near Mooncoin, where the family were buried from the 1760s to the 1850s, but the cross has not been identified."
   ],
   "I262553185312": [
    "Removed a death date of 6 Oct 1895. It comes from a 1909 will-calendar entry for a different Moses Kennington, a farmer of Ballyglassoon who died on 6 Oct 1894 aged 82 and whose estate was administered by Ralph Kennington, probably his son, a bachelor farmer (about 1839-1917). This Moses is the shoemaker whose son Ralph married at Fiddown in 1860; his own death date is not yet known."

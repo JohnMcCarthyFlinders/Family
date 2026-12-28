@@ -4722,7 +4722,8 @@
   "bio": "Margaret Kennington, a daughter of Percy Kennington and Olivia Carr, was born on 2 January 1940 and registered at Thomastown, Co. Kilkenny. She grew up at Blackbog, near Kilmoganny, with her brothers, and went to school at the Flood Memorial School and at Stoneyford. She married in Piltown Church, and had four children, Sonja, Thomas, John and Sarah. Margaret taught English and Irish at primary and secondary schools over a long career. She passed on December 25th 2023.",
   "records": [],
   "checks": [
-   "Photographs: the Kennington family album (Facebook, 2022) has her at the Flood Memorial School (possibly 1948), at Stoneyford School with her brothers, a 1960s studio portrait, a graduation photo (about 1958 by the album, though the clothes look 1960s; only a MyHeritage-enhanced copy survives) and several 1960s snapshots, including one with Tilley Quigley, wife of Albert Carr. Where and what she studied, and the year, are still to be recorded."
+   "Photographs: the Kennington family album (Facebook, 2022) has her at the Flood Memorial School (possibly 1948), at Stoneyford School with her brothers, a 1960s studio portrait, a graduation photo (about 1958 by the album, though the clothes look 1960s; only a MyHeritage-enhanced copy survives) and several 1960s snapshots, including one with Tilley Quigley, wife of Albert Carr. Where and what she studied, and the year, are still to be recorded.",
+   "The school: the family album calls it Stoneyford School and has Margaret at the Flood Memorial School, which was in Stoneyford. In December 2026 Al's family remembered that Al, Bobby, Jimmy and Margaret all went to 'the school on the New Line'. Whether that is the same school or another one is being asked."
   ]
  },
  "I262552053461": {
@@ -4739,7 +4740,9 @@
     "label": "Dundalk Democrat, 12 June 1982, 26 April 1986 and 10 October 1987: the Ulster Bank's cups"
    }
   ],
-  "checks": []
+  "checks": [
+   "The school: the family album calls it Stoneyford School and has Margaret at the Flood Memorial School, which was in Stoneyford. In December 2026 Al's family remembered that Al, Bobby, Jimmy and Margaret all went to 'the school on the New Line'. Whether that is the same school or another one is being asked."
+  ]
  },
  "I262552053539": {
   "bio": "William Kennington was born in 1943, a son of Percy Kennington and Olivia Carr. He grew up with his brothers and sisters, Jimmy, Margaret, Al, Bobby and Sara, at Blackbog, near Kilmoganny, and Blackbog remained his home.\n\nHe is buried at Piltown.",
@@ -5006,7 +5009,7 @@
   "checks": []
  },
  "IKENAL": {
-  "bio": "Albert Kennington, known as Al, grew up at Blackbog, near Kilmoganny, one of the six children of Percy Kennington and Olivia Carr. He went to the Flood Memorial School in Stoneyford with Bobby and Jimmy, and the three brothers are together in a family snapshot of 1945. He shared his name with his mother's brother, Albert Edward Carr.\n\nAl made his home in Pembrokeshire, in south-west Wales, where his sister Sara also settled. In 1963 he married Shayle Briscoe in St Paul's Church, Piltown, and they had three children, Rose, William and Clive. Shayle comes from the Briscoe family of Harristown, less than three miles from Blackbog. Ireland's tallest dolmen, Leac an Scáil, stands there, and local schoolchildren of the 1930s wrote that it was on Dick Briscoe's land.",
+  "bio": "Albert Kennington, known as Al, grew up at Blackbog, near Kilmoganny, one of the six children of Percy Kennington and Olivia Carr. He went to the Flood Memorial School in Stoneyford with Bobby and Jimmy, and the three brothers are together in a family snapshot of 1945. He shared his name with his mother's brother, Albert Edward Carr.\n\nAl made his home in Pembrokeshire, in south-west Wales, where his sister Sara also settled. In 1963 he married Shayle Briscoe in St Paul's Church, Piltown, and they had three children, Rose, William and Clive. Shayle is a daughter of Joseph Rivers Briscoe and Ida Barnes of Harristown House, less than three miles from Blackbog. Ireland's tallest dolmen, Leac an Scáil, stands there, and local schoolchildren of the 1930s wrote that it was on Dick Briscoe's land.",
   "records": [
    {
     "label": "Obituary columns, Tenby Observer, 26 February 2016",
@@ -5016,6 +5019,9 @@
     "label": "The Harristown cromlech on Dick Briscoe's land: Schools' Collection, 1930s, vol. 0842, p. 176",
     "url": "https://www.duchas.ie/en/cbes/4758488/4748081/4780594"
    }
+  ],
+  "checks": [
+   "The school: the family album calls it Stoneyford School and has Margaret at the Flood Memorial School, which was in Stoneyford. In December 2026 Al's family remembered that Al, Bobby, Jimmy and Margaret all went to 'the school on the New Line'. Whether that is the same school or another one is being asked."
   ]
  },
  "IKENJANEBOBBY": {
@@ -5092,5 +5098,33 @@
  "IKENWILLIAM1965": {
   "bio": "William Kennington was the son of Al and Shayle Kennington, and brother of Rose and Clive. He died in 1965, when he was very young, and he keeps his place here among his family.",
   "records": []
+ },
+ "IBRISCOEJOSEPH1882": {
+  "bio": "Joseph Rivers Briscoe was born about 1882, a son of Edward Whitby Briscoe and Ellen Hearne of Harristown, Co. Kilkenny. He grew up there in a large family, and in 1911 he was at home with his parents.\n\nHe married Ida Barnes, and they lived at Harristown House. Their daughter Shayle married Al Kennington of Blackbog in 1963. His son Rivers, who had his name, lived at Harristown House after him.\n\nHe lived to a good age, dying in 1970, and is buried at Piltown.",
+  "records": [
+   {
+    "label": "Death notice of his son Rivers Briscoe, Harristown House, rip.ie, January 2018, naming Shayle as his sister",
+    "url": "https://rip.ie/death-notice/joseph-rivers-briscoe-kilkenny-mullinavat-330039"
+   },
+   {
+    "label": "Joseph Rivers Briscoe, in Rowan Morrison's 'Morrison Family Connections'",
+    "url": "https://www.morrisons.id.au/g0/p90.htm"
+   }
+  ],
+  "checks": [
+   "The names of his parents and his birth year come from an index to the 1911 census and from Rowan Morrison's family pages; the census return itself has not been read."
+  ]
+ },
+ "IBARNESIDA": {
+  "bio": "Ida Barnes married Joseph Rivers Briscoe, and their home was Harristown House, in the hills of south Kilkenny, near Ireland's tallest dolmen. Their daughter Shayle married Al Kennington of Blackbog. Ida died in 1944. Her name has been carried on in the Briscoe family.",
+  "records": [
+   {
+    "label": "Joseph Rivers Briscoe, in Rowan Morrison's 'Morrison Family Connections'",
+    "url": "https://www.morrisons.id.au/g0/p90.htm"
+   }
+  ],
+  "checks": [
+   "Where Ida came from, and who her parents were, is not known yet. The family may be able to say."
+  ]
  }
 }
