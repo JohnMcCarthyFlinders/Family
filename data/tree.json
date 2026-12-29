@@ -8639,7 +8639,7 @@
    "surname": "Kickham",
    "sex": "M",
    "famc": [
-    "F33"
+    "FKICKHAMCOOLQUILL"
    ],
    "fams": [
     "F24",
@@ -8649,36 +8649,13 @@
     {
      "type": "BIRT",
      "label": "Birth",
-     "date": "8 May 1816",
+     "date": "abt 1810",
      "sort": [
-      1816,
-      5,
-      8
-     ],
-     "place": "Mullinahone, Tipperary, Ireland"
-    },
-    {
-     "type": "BAPM",
-     "label": "Baptism",
-     "date": "8 May 1816",
-     "sort": [
-      1816,
-      5,
-      8
-     ],
-     "place": "Tipperary, Ireland"
-    },
-    {
-     "type": "RESI",
-     "label": "Residence",
-     "date": "1850",
-     "sort": [
-      1850,
+      1810,
       0,
       0
      ],
-     "place": "Castlejohn, County Tipperary, Ireland",
-     "note": "Griffith's Valuation, printed 1850: Lawrence Kickham, Castlejohn, Templemichael; lessor John Maher"
+     "note": "Estimated from his marriage in 1835"
     },
     {
      "type": "RESI",
@@ -8691,6 +8668,18 @@
      ],
      "place": "Coolquill, Crohane, Tipperary, Ireland",
      "note": "Ballingarry register, baptism of his son John"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1850",
+     "sort": [
+      1850,
+      0,
+      0
+     ],
+     "place": "Castlejohn, County Tipperary, Ireland",
+     "note": "Griffith's Valuation, printed 1850: Lawrence Kickham, Castlejohn, Templemichael; lessor John Maher"
     }
    ],
    "media": [],
@@ -10869,7 +10858,9 @@
    "famc": [
     "F43"
    ],
-   "fams": [],
+   "fams": [
+    "FKICKHAMCOOLQUILL"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -10881,6 +10872,18 @@
       0
      ],
      "place": "Kilvemnon, Mullihahone, County Tipperary, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1 Feb 1821",
+     "sort": [
+      1821,
+      2,
+      1
+     ],
+     "place": "Coolquill, Crohane, Tipperary, Ireland",
+     "note": "Deed: farmer of Coolquill, to his eldest son Thomas"
     }
    ],
    "media": [],
@@ -28037,6 +28040,59 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "IKICKHAMLAURENCE1816": {
+   "id": "IKICKHAMLAURENCE1816",
+   "given": "Laurence",
+   "surname": "Kickham",
+   "sex": "M",
+   "famc": [
+    "F33"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BAPM",
+     "label": "Baptism",
+     "date": "8 May 1816",
+     "sort": [
+      1816,
+      5,
+      8
+     ],
+     "place": "Mullinahone, Tipperary, Ireland"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKICKHAMTHOMAS_CQ": {
+   "id": "IKICKHAMTHOMAS_CQ",
+   "given": "Thomas",
+   "surname": "Kickham",
+   "sex": "M",
+   "famc": [
+    "FKICKHAMCOOLQUILL"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1 Feb 1821",
+     "sort": [
+      1821,
+      2,
+      1
+     ],
+     "place": "Coolquill, Crohane, Tipperary, Ireland",
+     "note": "Deed: eldest son of Edmund Kickham of Coolquill"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -28618,7 +28674,7 @@
    "chil": [
     "I262557481469",
     "I262557481470",
-    "I262556942324",
+    "IKICKHAMLAURENCE1816",
     "I262557481472",
     "I262557481474"
    ],
@@ -31139,6 +31195,16 @@
      "note": "Civil marriage register, Callan district (cima-2973218): Bridget, 22, of Coolquill, daughter of Lawrence Kickham, farmer"
     }
    ]
+  },
+  "FKICKHAMCOOLQUILL": {
+   "id": "FKICKHAMCOOLQUILL",
+   "husb": "I262557482024",
+   "wife": null,
+   "chil": [
+    "IKICKHAMTHOMAS_CQ",
+    "I262556942324"
+   ],
+   "events": []
   }
  },
  "sources": {
@@ -31580,9 +31646,6 @@
    "The burial list gives her age as 62 at her burial on 10 July 1970, from Blackbog, which would put her birth about 1908, two years later than the 26 June 1906 in Valerie Daniels' notes; her civil birth registration would settle it (Jim Kennington's notes from the Fiddown and Piltown Church of Ireland registers).",
    "At home at Raheenarran, aged 18, in the 1926 census, nine years before she married Percy Kennington.",
    "Irish Independent, 9 July 1970, page 15, and an anniversary notice from her daughter Sara in the Munster Express, 14 July 1972."
-  ],
-  "I262556942324": [
-   "Laurence's mother is Ellen (Ellenor) Neill, not Joan Cleary: so says the Mullinahone Catholic baptism register (Laurence, 8 May 1816: 'Thos Kickham and Ellenor Neill'). The second set of parents was removed."
   ],
   "ICARRHENRY1828": [
    "Father added: Henry Carr, named as the groom's father in the civil register of Henry's marriage at Abbeyleix on 6 December 1855.",
@@ -32416,6 +32479,12 @@
   ],
   "IJONESDOREEN": [
    "Report of her death, Munster Express, 27 April 1984, page 13: died in St Patrick's Hospital, Waterford, after a brief illness, survived by three sons and six daughters and by her brother, the Rev. Warren Jones of Lisburn, Co. Antrim, who assisted Canon Hazelton at the funeral in Piltown Church."
+  ],
+  "IKICKHAMLAURENCE1816": [
+   "Laurence's mother is Ellen (Ellenor) Neill, not Joan Cleary: so says the Mullinahone Catholic baptism register (Laurence, 8 May 1816: 'Thos Kickham and Ellenor Neill'). The second set of parents was removed."
+  ],
+  "I262556942324": [
+   "Father changed on 29 Dec 2026 from Thomas Kickham of Mullinahone (with Ellen Neill) to Edmund Kickham of Coolquill, needing verification. The Laurence baptised at Mullinahone in 1816 is now a separate person."
   ]
  },
  "corrections": [

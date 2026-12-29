@@ -3807,6 +3807,27 @@ def coolquill_civil_marriages_29dec2026(d):
     F["FBRETTKICKHAM"]["events"][0]["note"] = "Civil marriage register, Callan district (cima-2973218): Bridget, 22, of Coolquill, daughter of Lawrence Kickham, farmer"
     F["FRYANKICKHAM"]["events"][0]["note"] = "Civil marriage register, Callan district (cima-2811139): Catherine, of Coolquill, daughter of Laurence Kickham, farmer, dead"
 
+def laurence_of_coolquill_29dec2026(d):
+    """Laurence Kickham's father changed to Edmund of Coolquill at John's word; the Laurence baptised in 1816 becomes his own person. Runs once."""
+    P, F = d["people"], d["families"]
+    L, E, T, N = "I262556942324", "I262557482024", "IKICKHAMTHOMAS_CQ", "IKICKHAMLAURENCE1816"
+    if N in P: return
+    CQ = "Coolquill, Crohane, Tipperary, Ireland"
+    def ev(t, label, date, sort, place, n): return {"type": t, "label": label, "date": date, "sort": sort, "place": place, "note": n}
+    old = [e for e in P[L]["events"] if e["type"] in ("BIRT", "BAPM")]
+    P[L]["events"] = [ev("BIRT", "Birth", "abt 1810", [1810, 0, 0], None, "Estimated from his marriage in 1835")] + sorted((e for e in P[L]["events"] if e not in old), key=lambda e: e["sort"])
+    del P[L]["events"][0]["place"]
+    P[N] = {"id": N, "given": "Laurence", "surname": "Kickham", "sex": "M", "famc": ["F33"], "fams": [], "events": [e for e in old if e["type"] == "BAPM"], "media": [], "aka": [], "cites": []}
+    P[N]["events"][0]["place"] = "Mullinahone, Tipperary, Ireland"
+    F["F33"]["chil"] = [N if c == L else c for c in F["F33"]["chil"]]
+    P[T] = {"id": T, "given": "Thomas", "surname": "Kickham", "sex": "M", "famc": ["FKICKHAMCOOLQUILL"], "fams": [], "events": [ev("RESI", "Residence", "1 Feb 1821", [1821, 2, 1], CQ, "Deed: eldest son of Edmund Kickham of Coolquill")], "media": [], "aka": [], "cites": []}
+    F["FKICKHAMCOOLQUILL"] = {"id": "FKICKHAMCOOLQUILL", "husb": E, "wife": None, "chil": [T, L], "events": []}
+    P[E]["fams"].append("FKICKHAMCOOLQUILL")
+    P[E]["events"].append(ev("RESI", "Residence", "1 Feb 1821", [1821, 2, 1], CQ, "Deed: farmer of Coolquill, to his eldest son Thomas"))
+    P[L]["famc"] = ["FKICKHAMCOOLQUILL"]
+    if L in d["notes"]: d["notes"][N] = d["notes"].pop(L)
+    note(L, "Father changed on 29 Dec 2026 from Thomas Kickham of Mullinahone (with Ellen Neill) to Edmund Kickham of Coolquill, needing verification. The Laurence baptised at Mullinahone in 1816 is now a separate person.")
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]

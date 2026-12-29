@@ -1014,10 +1014,10 @@
   "cat": "record",
   "date": "",
   "place": "",
-  "desc": "Parents 'Thos Kickham' and 'Ellenor Neill'. This settles Laurence's mother; the tree's alternative, Joan Cleary, was wrong.",
+  "desc": "Parents 'Thos Kickham' and 'Ellenor Neill'. Once thought to be the Laurence who married Catherine Rice; now shown as a different man.",
   "year": 1816,
   "people": [
-   "I262556942324",
+   "IKICKHAMLAURENCE1816",
    "I262557480968",
    "I262557481467"
   ],
@@ -1449,7 +1449,7 @@
   "desc": "Thomas, son of Laurence Kickham (of Kilvemnon) and Joan Cleary, sponsors Pat Magrath and Ellen Kickham; then Laurence, son of Thomas Kickham and Ellenor Neill, sponsors James Neill and Honor Neill.",
   "year": 1816,
   "people": [
-   "I262556942324",
+   "IKICKHAMLAURENCE1816",
    "I262557480968",
    "I262557481717"
   ],
@@ -7011,6 +7011,8 @@
   "desc": "For 100 pounds, and to advance Thomas in the world, Edmund gave him his farm of 96 acres at Garrysalla and Tarsna, with 13 milch cows, 3 heifers, yearlings, 4 horses and 40 sheep.",
   "year": 1821,
   "people": [
+   "I262557482024",
+   "IKICKHAMTHOMAS_CQ",
    "I262556942324",
    "IKICKHAMEDMOND1836"
   ],
