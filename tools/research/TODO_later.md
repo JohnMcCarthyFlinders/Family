@@ -135,3 +135,10 @@ Round 2, 25 Dec 2026: CSPD 1651 pp. 55-6 read on the page (planters, 20 Feb; sea
 - **Fiddown graveyard:** an elderly Carr relative is said to know it very well (John knows who). Worth asking soon.
 - **Ida Barnes:** where she came from, and her parents.
 - **Dick Briscoe** of the dolmen (1930s): not among the brothers of Joseph Rivers Briscoe on Rowan Morrison's page. A nephew or cousin?
+
+## Whose son was Laurence Kickham? (29 Dec 2026)
+The Laurence who married Catherine Rice in 1835 is a direct ancestor (`I262556942324`), and his link to the 1816 Mullinahone baptism is an assumption. The Coolquill family may be his. In order:
+1. Edmond Kickham and Margaret Maher's marriage (about 1870 to 1878, Grangemockler; irishgenealogy.ie, Carrick-on-Suir or Callan district): father's name.
+2. Griffith's Valuation, Crohane parish, Tarsna, Garrysallagh and Coolquill: any Laurence.
+3. Tithe book, Crohane (when the National Archives site is back).
+4. Deed 520376, book 767, page 241 (1821), Edmund Kickham and his eldest son Thomas: any younger sons named.

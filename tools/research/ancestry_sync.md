@@ -390,3 +390,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - [ ] 29 Dec 2026: Moses (262557654412) and Dodie Kennington: add their nine children, marked living: Jim, Tom, Robert, Aileen, Sarah, Jane, Violet, Ann, Ellen.
 - [ ] 29 Dec 2026: James O'Neill of Kinsale (1850-1922): add the cuttings `ev-news-oneill-bread-1913` and `ev-news-oneill-seeds-1914`.
 - [ ] 29 Dec 2026: William Kickham (262557481484): add wife Catherine Kelly, son John (abt 1881 to Jul 1945) and John's wife Bridget, with the cutting `ev-news-kickham-john-1945`.
+- [ ] 29 Dec 2026: Laurence Kickham (262556942324) and Catherine Rice: add son Edmond of Coolquill (bap. 6 Feb 1836, Callan; probable), wife Margaret Maher (d. Apr 1903), sons Laurence (abt 1879 to 25 May 1955) and Patrick (b. abt 1883), with the cuttings `ev-news-kickham-coolquill-1903` and `ev-news-kickham-laurence-1955`.

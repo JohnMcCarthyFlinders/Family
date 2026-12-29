@@ -348,6 +348,10 @@
    {
     "label": "Mrs Brigid Kickham, née Ahearne: obituary, The Nationalist, 1 June 1940",
     "url": "https://irishnewsarchive.com/?a=d&d=TNT19400601.1.5"
+   },
+   {
+    "label": "Mrs Brigid Kickham, Enniscorthy: obituary, Tipperary Star, 8 June 1940, page 8 (the same obituary)",
+    "url": "https://irishnewsarchive.com/?a=d&d=TIS19400608.1.8"
    }
   ],
   "checks": [
@@ -431,7 +435,7 @@
   "searched": []
  },
  "I262552579584": {
-  "bio": "John Kickham was baptised at Ballingarry, Co. Tipperary, on 3 May 1839, the son of Laurence Kickham and Catherine Rice. The tree gives his birthplace as Coolgeric, presumably a townland in Ballingarry parish. He married Mary Walsh in the Catholic chapel at Ballyneale on 24 September 1866. The civil register gives him as 28, a slate master living at Castlejohn, and her as 25, a servant at Mullennaglogh; both their fathers were dead, and the witnesses were Patrick Phelan and Mary Sheehan. They had at least nine children, including twins Thomas and James in 1867 and Patrick Joseph in 1878.\n\nIn 1901 the family lived at Castlejohn in the Newtown district of south Tipperary. John, 63, and his son Michael were slate makers, and his daughter Mary kept house. John and his wife both spoke Irish and English, while their grown children were recorded as English-speaking only, a pattern typical of the period. John died at Carrick-on-Suir on 8 December 1907.",
+  "bio": "John Kickham was baptised at Ballingarry, Co. Tipperary, on 3 May 1839, the son of Laurence Kickham and Catherine Rice. The tree gives his birthplace as Coolgeric. No such place has been found, and it may be a slip for Coolquill, near Ballingarry, where his probable brother Edmond farmed. He married Mary Walsh in the Catholic chapel at Ballyneale on 24 September 1866. The civil register gives him as 28, a slate master living at Castlejohn, and her as 25, a servant at Mullennaglogh; both their fathers were dead, and the witnesses were Patrick Phelan and Mary Sheehan. They had at least nine children, including twins Thomas and James in 1867 and Patrick Joseph in 1878.\n\nIn 1901 the family lived at Castlejohn in the Newtown district of south Tipperary. John, 63, and his son Michael were slate makers, and his daughter Mary kept house. John and his wife both spoke Irish and English, while their grown children were recorded as English-speaking only, a pattern typical of the period. John died at Carrick-on-Suir on 8 December 1907.",
   "records": [
    {
     "label": "1901 census return, Castlejohn (Form A)",
@@ -2240,7 +2244,8 @@
   ],
   "checks": [
    "Weak point: the Laurence baptised in 1816 would have been only 18 when he married Catherine Rice in 1835, very young for a rural Irishman of the time. Catherine was born about 1806, ten years older. There was more than one Laurence Kickham in the district: another, with a wife Mary Sandy, had a daughter Betty baptised at Mullinahone in 1832. So the Laurence who married Catherine Rice may have been an older cousin. The link between the 1816 baptism and the 1835 marriage is the tree's assumption, not a record.",
-   "Edward (1836) and Catherine (1841) are not yet in the tree."
+   "LEAD (29 Dec 2026): if Edmond of Coolquill was his son, the Laurence who married Catherine Rice may himself have been a Coolquill Kickham, a son or nephew of the Edmund of Coolquill in the deed of 1821, and not the boy baptised at Mullinahone in 1816. That would change his parents and the exact kinship with Charles J. Kickham. To test: Edmond's marriage entry, the tithe book for Tarsna and Coolquill, Griffith's Valuation for Crohane, and Ballingarry baptisms of about 1800 to 1815.",
+   "Catherine (1841) is not yet in the tree. Edward (1836) is very probably Edmond Kickham of Coolquill, added 29 Dec 2026."
   ],
   "refs": [
    {
@@ -5195,6 +5200,91 @@
   ],
   "checks": [
    "The census widow and Catherine Kelly are taken to be the same person from the place, the county of birth and the date of William's death."
+  ]
+ },
+ "IKICKHAMEDMOND1836": {
+  "bio": "Edmond Kickham farmed at Tarsna, beside Coolquill in the parish of Crohane, Co. Tipperary. He was very probably the Edward baptised at Callan, Co. Kilkenny, on 6 February 1836, a son of Laurence Kickham and Catherine Rice, and so an elder brother of John Kickham, the slate maker of Castlejohn. Edward and Edmond were often one name: the 1901 census calls him Edward, and that of 1911 Edmond, aged 75 and born in Kilkenny.\n\nHe married Margaret Maher of Blenalin, Grangemockler. They had at least two sons, Laurence and Patrick, and two daughters, one of whom married P. Dillon of Mullinahone. Margaret died in April 1903, and in 1911 Edmond was a widower, at home with his son Laurence.\n\nThere were Kickhams on this land long before him. An Edmund Kickham of Coolquill and his eldest son Thomas made a deed about Tarsna and Garrysallagh in 1821.",
+  "records": [
+   {
+    "label": "Death of Mrs Kickham, Coolquill, The Nationalist, 25 April 1903",
+    "url": "https://irishnewsarchive.com/?a=d&d=TNT19030425.1.3"
+   },
+   {
+    "label": "1901 and 1911 census, Tarsna, Crohane: the Kickham household (National Archives of Ireland)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/"
+   },
+   {
+    "label": "Baptism of Edward Kickham, Callan, 6 Feb 1836 (FamilySearch index)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:62ZY-HNXR"
+   },
+   {
+    "label": "Mark Humphrys, Miscellaneous Kickhams: Edmund Kickham of Coolquill and the deed of 1821",
+    "url": "https://humphrysfamilytree.com/Kickham/misc.html"
+   },
+   {
+    "label": "Tarsna townland, which borders Coolquill (townlands.ie)",
+    "url": "https://www.townlands.ie/tipperary/slievardagh/crohane/crohane/tarsna/"
+   }
+  ],
+  "checks": [
+   "That he was the Edward of 1836 is probable, not proven. For it: the age and the Kilkenny birthplace in 1911, a son named Laurence, and John of Castlejohn's birthplace, 'Coolgeric' on the tree, which may be Coolquill. Against: the 1901 census has him 62 and born in Tipperary. His marriage entry should name his father.",
+   "He could instead descend from Thomas Kickham of Coolquill, the eldest son in the deed of 1821."
+  ]
+ },
+ "IMAHERMARGARET_CQ": {
+  "bio": "Margaret Maher came from Blenalin, in the parish of Grangemockler, Co. Tipperary, a daughter of P. Maher. Her brother James was the Catholic Bishop of Port Augusta in South Australia.\n\nShe married Edmond Kickham of Coolquill, and they had at least two sons and two daughters. The Nationalist called her 'a respected and beloved lady', most popular with all classes, and it took most of a column to name the people at her funeral. She was buried with the Kickhams at Ballingarry in April 1903.",
+  "records": [
+   {
+    "label": "Death of Mrs Kickham, Coolquill, The Nationalist, 25 April 1903",
+    "url": "https://irishnewsarchive.com/?a=d&d=TNT19030425.1.3"
+   },
+   {
+    "label": "James Maher, Bishop of Port Augusta (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/James_Maher_(cleric)"
+   },
+   {
+    "label": "1901 and 1911 census, Tarsna, Crohane: the Kickham household (National Archives of Ireland)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/"
+   }
+  ],
+  "checks": [
+   "The Nationalist gives the day as 'Sunday, 18th inst.', but the Sunday was 19 April 1903."
+  ]
+ },
+ "IKICKHAMLAURENCE1879": {
+  "bio": "Laurence Kickham was born about 1879, a son of Edmond Kickham and Margaret Maher, and lived on the family farm at Coolquill, in the parish of Crohane, Co. Tipperary. He was at home with his parents in 1901, and with his widowed father in 1911.\n\nHe died at home on 25 May 1955 and was buried beside Ballingarry Church on the Friday, 27 May.\n\nHe is easily confused with his cousin Laurence Kickham, born at Castlejohn in 1875, the brother of Patrick Kickham of Enniscorthy.",
+  "records": [
+   {
+    "label": "Death of Mr Laurence Kickham, Coolquill, Tipperary Star, 4 June 1955",
+    "url": "https://irishnewsarchive.com/?a=d&d=TIS19550604.1.6"
+   },
+   {
+    "label": "Death of Mrs Kickham, Coolquill, The Nationalist, 25 April 1903",
+    "url": "https://irishnewsarchive.com/?a=d&d=TNT19030425.1.3"
+   },
+   {
+    "label": "1901 and 1911 census, Tarsna, Crohane: the Kickham household (National Archives of Ireland)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/"
+   }
+  ]
+ },
+ "IKICKHAMPATRICK1883": {
+  "bio": "Patrick Kickham was born about 1883, a son of Edmond Kickham and Margaret Maher of Coolquill, and was working on the family farm in 1901. He was among the chief mourners at his mother's funeral in 1903.",
+  "records": [
+   {
+    "label": "Death of Mrs Kickham, Coolquill, The Nationalist, 25 April 1903",
+    "url": "https://irishnewsarchive.com/?a=d&d=TNT19030425.1.3"
+   },
+   {
+    "label": "1901 and 1911 census, Tarsna, Crohane: the Kickham household (National Archives of Ireland)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/"
+   }
+  ]
+ },
+ "I262554450816": {
+  "bio": "Laurence Kickham was born at Castlejohn, Co. Tipperary, on 20 June 1875, a son of John Kickham, the slate maker, and Mary Walsh. What became of him is not known yet.",
+  "checks": [
+   "He is not the Laurence Kickham of Coolquill who died on 25 May 1955: that was a son of Edmond Kickham and Margaret Maher, and probably his first cousin."
   ]
  }
 }

@@ -3736,6 +3736,36 @@ def castlejohn_kickhams_29dec2026(d):
     P["I262557481484"]["fams"].append("FKICKHAMKELLY")
     note("I262552579584", "The Kickham widow a few doors away, Catherine, with her son John, was very probably the wife of his brother William: placed 29 Dec 2026.")
 
+def coolquill_kickhams_29dec2026(d):
+    """Edmond Kickham of Coolquill and his family, from the census and newspaper reports of 1903 and 1955 sent by John. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IKICKHAMEDMOND1836" in P: return
+    CQ, TA = "Coolquill, Crohane, Tipperary, Ireland", "Tarsna, Crohane, Tipperary, Ireland"
+    N03, N55 = "The Nationalist, 25 April 1903, page 3", "Tipperary Star, 4 June 1955, page 6"
+    C01, C11 = ["31 Mar 1901", [1901, 3, 31]], ["2 Apr 1911", [1911, 4, 2]]
+    def ev(t, label, date, sort, place, n): return {"type": t, "label": label, "date": date, "sort": sort, "place": place, "note": n}
+    def person(pid, given, sur, sex, famc, fams, events, aka=()): P[pid] = {"id": pid, "given": given, "surname": sur, "sex": sex, "famc": famc, "fams": fams, "events": events, "media": [], "aka": list(aka), "cites": []}
+    person("IKICKHAMEDMOND1836", "Edmond", "Kickham", "M", ["F24"], ["FKICKHAMMAHER"], [
+        ev("BAPM", "Baptism", "6 Feb 1836", [1836, 2, 6], "Callan, Kilkenny, Ireland", "FamilySearch index: Edward, son of Laurence Kickham and Catherine Rice; very probably this man"),
+        ev("RESI", "Residence", *C01, TA, "1901 census, Tarsna, house 1: Edward Kickham, 62, farmer, married"),
+        ev("RESI", "Residence", *C11, TA, "1911 census, Tarsna, house 1: Edmond Kickham, 75, farmer, widower, born Kilkenny")], ["Edward Kickham"])
+    person("IMAHERMARGARET_CQ", "Margaret", "Maher", "F", [], ["FKICKHAMMAHER"], [
+        ev("BIRT", "Birth", "abt 1845", [1845, 0, 0], "Blenalin, Grangemockler, Tipperary, Ireland", f"In her 58th year when she died ({N03}); 57 in the 1901 census"),
+        ev("RESI", "Residence", *C01, TA, "1901 census, Tarsna: Margret Kickham, 57, wife"),
+        ev("DEAT", "Death", "19 Apr 1903", [1903, 4, 19], CQ, f"{N03}: 'Sunday, 18th inst.'; the Sunday was the 19th"),
+        ev("BURI", "Burial", "Apr 1903", [1903, 4, 21], "Ballingarry, County Tipperary, Ireland", N03)])
+    person("IKICKHAMLAURENCE1879", "Laurence", "Kickham", "M", ["FKICKHAMMAHER"], [], [
+        ev("BIRT", "Birth", "abt 1879", [1879, 0, 0], TA, "From his census ages, 22 in 1901 and 32 in 1911"),
+        ev("RESI", "Residence", *C01, TA, "1901 census, Tarsna: Laurence Kickham, 22, son"),
+        ev("RESI", "Residence", *C11, TA, "1911 census, Tarsna: Laurence Kickham, 32, son, single"),
+        ev("DEAT", "Death", "25 May 1955", [1955, 5, 25], CQ, N55),
+        ev("BURI", "Burial", "27 May 1955", [1955, 5, 27], "Ballingarry, County Tipperary, Ireland", f"{N55}: 'on Friday'")])
+    person("IKICKHAMPATRICK1883", "Patrick", "Kickham", "M", ["FKICKHAMMAHER"], [], [
+        ev("BIRT", "Birth", "abt 1883", [1883, 0, 0], TA, "Aged 18 in the 1901 census"),
+        ev("RESI", "Residence", *C01, TA, "1901 census, Tarsna: Patrick Kickham, 18, son")])
+    F["F24"]["chil"].insert(0, "IKICKHAMEDMOND1836")
+    F["FKICKHAMMAHER"] = {"id": "FKICKHAMMAHER", "husb": "IKICKHAMEDMOND1836", "wife": "IMAHERMARGARET_CQ", "chil": ["IKICKHAMLAURENCE1879", "IKICKHAMPATRICK1883"], "events": []}
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]

@@ -6757,5 +6757,46 @@
   "h": 840,
   "url": "https://irishnewsarchive.com/?a=d&d=TNT19450721.1.3",
   "via": "The Nationalist (Clonmel), 21 July 1945, page 3 (found by John McCarthy, 29 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kickham-coolquill-1903",
+  "file": "media/evidence/news-kickham-coolquill-1903.jpg",
+  "thumb": "media/evidence/thumb/news-kickham-coolquill-1903.jpg",
+  "title": "Death of Mrs Kickham, Coolquill, The Nationalist, 25 April 1903",
+  "cat": "record",
+  "date": "25 Apr 1903",
+  "place": "Coolquill, Crohane, Tipperary, Ireland",
+  "desc": "A daughter of P. Maher of Blenalin and sister of the Bishop of Port Augusta, South Australia. The chief mourners include her husband E. Kickham, sons L. and P., and two daughters.",
+  "year": 1903,
+  "people": [
+   "IMAHERMARGARET_CQ",
+   "IKICKHAMEDMOND1836",
+   "IKICKHAMLAURENCE1879",
+   "IKICKHAMPATRICK1883"
+  ],
+  "prim": [],
+  "w": 530,
+  "h": 2045,
+  "url": "https://irishnewsarchive.com/?a=d&d=TNT19030425.1.3",
+  "via": "The Nationalist (Clonmel), 25 April 1903, page 3 (found by John McCarthy, 29 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kickham-laurence-1955",
+  "file": "media/evidence/news-kickham-laurence-1955.jpg",
+  "thumb": "media/evidence/thumb/news-kickham-laurence-1955.jpg",
+  "title": "Death of Mr Laurence Kickham, Coolquill, Tipperary Star, 4 June 1955",
+  "cat": "record",
+  "date": "4 Jun 1955",
+  "place": "Coolquill, Crohane, Tipperary, Ireland",
+  "desc": "He died at home at Coolquill on 25 May and was buried at Ballingarry on the Friday.",
+  "year": 1955,
+  "people": [
+   "IKICKHAMLAURENCE1879"
+  ],
+  "prim": [],
+  "w": 1025,
+  "h": 585,
+  "url": "https://irishnewsarchive.com/?a=d&d=TIS19550604.1.6",
+  "via": "Tipperary Star, 4 June 1955, page 6 (found by John McCarthy, 29 Dec 2026)"
  }
 ]

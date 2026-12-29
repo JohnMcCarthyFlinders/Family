@@ -27636,6 +27636,238 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "IKICKHAMEDMOND1836": {
+   "id": "IKICKHAMEDMOND1836",
+   "given": "Edmond",
+   "surname": "Kickham",
+   "sex": "M",
+   "famc": [
+    "F24"
+   ],
+   "fams": [
+    "FKICKHAMMAHER"
+   ],
+   "events": [
+    {
+     "type": "BAPM",
+     "label": "Baptism",
+     "date": "6 Feb 1836",
+     "sort": [
+      1836,
+      2,
+      6
+     ],
+     "place": "Callan, Kilkenny, Ireland",
+     "note": "FamilySearch index: Edward, son of Laurence Kickham and Catherine Rice; very probably this man"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Tarsna, Crohane, Tipperary, Ireland",
+     "note": "1901 census, Tarsna, house 1: Edward Kickham, 62, farmer, married"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Tarsna, Crohane, Tipperary, Ireland",
+     "note": "1911 census, Tarsna, house 1: Edmond Kickham, 75, farmer, widower, born Kilkenny"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Edward Kickham"
+   ],
+   "cites": []
+  },
+  "IMAHERMARGARET_CQ": {
+   "id": "IMAHERMARGARET_CQ",
+   "given": "Margaret",
+   "surname": "Maher",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FKICKHAMMAHER"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1845",
+     "sort": [
+      1845,
+      0,
+      0
+     ],
+     "place": "Blenalin, Grangemockler, Tipperary, Ireland",
+     "note": "In her 58th year when she died (The Nationalist, 25 April 1903, page 3); 57 in the 1901 census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Tarsna, Crohane, Tipperary, Ireland",
+     "note": "1901 census, Tarsna: Margret Kickham, 57, wife"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "19 Apr 1903",
+     "sort": [
+      1903,
+      4,
+      19
+     ],
+     "place": "Coolquill, Crohane, Tipperary, Ireland",
+     "note": "The Nationalist, 25 April 1903, page 3: 'Sunday, 18th inst.'; the Sunday was the 19th"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "Apr 1903",
+     "sort": [
+      1903,
+      4,
+      21
+     ],
+     "place": "Ballingarry, County Tipperary, Ireland",
+     "note": "The Nationalist, 25 April 1903, page 3"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKICKHAMLAURENCE1879": {
+   "id": "IKICKHAMLAURENCE1879",
+   "given": "Laurence",
+   "surname": "Kickham",
+   "sex": "M",
+   "famc": [
+    "FKICKHAMMAHER"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1879",
+     "sort": [
+      1879,
+      0,
+      0
+     ],
+     "place": "Tarsna, Crohane, Tipperary, Ireland",
+     "note": "From his census ages, 22 in 1901 and 32 in 1911"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Tarsna, Crohane, Tipperary, Ireland",
+     "note": "1901 census, Tarsna: Laurence Kickham, 22, son"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Tarsna, Crohane, Tipperary, Ireland",
+     "note": "1911 census, Tarsna: Laurence Kickham, 32, son, single"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "25 May 1955",
+     "sort": [
+      1955,
+      5,
+      25
+     ],
+     "place": "Coolquill, Crohane, Tipperary, Ireland",
+     "note": "Tipperary Star, 4 June 1955, page 6"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "27 May 1955",
+     "sort": [
+      1955,
+      5,
+      27
+     ],
+     "place": "Ballingarry, County Tipperary, Ireland",
+     "note": "Tipperary Star, 4 June 1955, page 6: 'on Friday'"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKICKHAMPATRICK1883": {
+   "id": "IKICKHAMPATRICK1883",
+   "given": "Patrick",
+   "surname": "Kickham",
+   "sex": "M",
+   "famc": [
+    "FKICKHAMMAHER"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1883",
+     "sort": [
+      1883,
+      0,
+      0
+     ],
+     "place": "Tarsna, Crohane, Tipperary, Ireland",
+     "note": "Aged 18 in the 1901 census"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Tarsna, Crohane, Tipperary, Ireland",
+     "note": "1901 census, Tarsna: Patrick Kickham, 18, son"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -28067,6 +28299,7 @@
    "husb": "I262556942324",
    "wife": "I262557481475",
    "chil": [
+    "IKICKHAMEDMOND1836",
     "I262557481482",
     "I262552579584",
     "I262557481484"
@@ -30668,6 +30901,16 @@
    "husb": "IKICKHAMJOHN1881",
    "wife": "IKICKHAMBRIDGET_CJ",
    "chil": [],
+   "events": []
+  },
+  "FKICKHAMMAHER": {
+   "id": "FKICKHAMMAHER",
+   "husb": "IKICKHAMEDMOND1836",
+   "wife": "IMAHERMARGARET_CQ",
+   "chil": [
+    "IKICKHAMLAURENCE1879",
+    "IKICKHAMPATRICK1883"
+   ],
    "events": []
   }
  },
