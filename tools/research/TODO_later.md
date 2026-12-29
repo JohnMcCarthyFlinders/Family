@@ -179,3 +179,6 @@ Deeds of 30 Sept 1834 (FamilySearch CSJW-C9W4-B, -C9WF-H, -C9W9-Y): Thomas (coro
 2. +Gamble +Doneraile, +Gamble +Otterington: renewals of the 1695 lease name lives, often sons with ages. BEST CHANCE for the elder line.
 3. Francis Gamble (d. 1874): whose son? A grantee of 1855 with Stephen, Richard and Robert Gunston.
 4. Railway deed 1876 (CSK3-3SDQ-K): already known, image now added.
+5. Deed of 24 May 1873 (CSKS-PNWX, -PN9N): Richard Gamble bought 4a 1r Irish at Cullinagh from the Powers and Mary Nolan. Supports the bible's 'about five and a half acres' in part.
+6. Bible's weak point: 'great great grandfather Thomas made another division ... about seventy years ago' (1819) is impossible as written.
+7. Read the will of Richard Gamble of Cullenagh, 31 Dec 1764 (memorial 217717, film 008093387, image 296) again, for ALL the children named: it could test the bible's Richard, Thomas, Richard, Richard.
