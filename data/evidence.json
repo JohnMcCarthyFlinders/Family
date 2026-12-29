@@ -7488,26 +7488,6 @@
   "via": "Tithe Applotment Books, National Archives of Ireland (shared on Ancestry, 2014)"
  },
  {
-  "id": "ev-rice-westcourt-administration",
-  "file": "media/evidence/rice-westcourt-administration.jpg",
-  "thumb": "media/evidence/thumb/rice-westcourt-administration.jpg",
-  "title": "Administration of Richard Rice to his widow Bridget, of Westcourt, 1832-33",
-  "cat": "record",
-  "date": "24 Jan 1832-33",
-  "place": "Tullamaine, Callan, Kilkenny, Ireland",
-  "desc": "Diocese of Ossory: Richard Rice, 92 pounds, to Bridget Rice of Westcourt, widow. Possibly Richard Rice of Tullamaine and Bridget Healy, but not proved.",
-  "year": 1833,
-  "people": [
-   "IRICERICHARD1770",
-   "IHEALYBRIDGET_TM"
-  ],
-  "prim": [],
-  "w": 1377,
-  "h": 270,
-  "url": "https://www.ancestry.com.au/imageviewer/collections/62076/images/62076_b959514-00177",
-  "via": "Inland Revenue register of administrations, National Archives of Ireland (Ancestry)"
- },
- {
   "id": "ev-kickham-margaret-1814-marriage",
   "file": "media/evidence/kickham-margaret-1814-marriage.jpg",
   "thumb": "media/evidence/thumb/kickham-margaret-1814-marriage.jpg",
@@ -7726,5 +7706,24 @@
   "h": 1130,
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8K-ZNXY?view=fullText",
   "via": "Primary Valuation of Ireland, Tullamaine parish, page 42 (FamilySearch; found by John McCarthy, 29 Dec 2026)"
+ },
+ {
+  "id": "ev-rice-richard-1827-vestry",
+  "file": "media/evidence/rice-richard-1827-vestry.jpg",
+  "thumb": "media/evidence/thumb/rice-richard-1827-vestry.jpg",
+  "title": "Richard Rice signs the tithe agreement for Tullamaine, 9 April 1827",
+  "cat": "record",
+  "date": "9 Apr 1827",
+  "place": "Callan, Kilkenny, Ireland",
+  "desc": "A vestry at Callan agrees a tithe of 105 pounds a year for the parish. 'Rich Rice' is second of the farmers who sign, after John Ryan, the chairman.",
+  "year": 1827,
+  "people": [
+   "IRICERICHARD1770"
+  ],
+  "prim": [],
+  "w": 1053,
+  "h": 1246,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:939F-GMSH-4H?view=fullText",
+  "via": "Tithe papers, National Archives of Ireland (FamilySearch)"
  }
 ]

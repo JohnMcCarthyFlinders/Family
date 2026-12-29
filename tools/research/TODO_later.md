@@ -163,7 +163,14 @@ Richard Rice and Bridget Healy added as Catherine Rice's parents, TENTATIVE, fro
 1. DONE 29 Dec: John Rice, d. 5 Jan 1883, Gympie (Queensland death index 1297, on Ancestry 1779/5381640): parents Richard Rice and Bridget Healy. Still worth buying the image. The Queensland index site refuses the cloud browser.
 2. DONE 29 Dec 2026: tithe book 1827 and Griffith's May 1849 (James and John, 100 acres from Viscount Ashbrook). NEXT: cancelled valuation books for the date the Rices left; Ashbrook estate papers. Not ours: the 1863 Landed Estates Court deed for Tullamaine CASTLE is in Middlethird, Co. Tipperary, and the Stephen Henry Rice in the next deed is of Co. Kerry (FamilySearch 3Q9M-CSK3-SQDS-M).
 3. Grove graveyard: Richard Rice, 1834.
-4. Edmund Rice's uncles and cousins: is Richard among them?
+4. Edmund Rice's uncles and cousins: is Richard among them? SEARCHED 29 Dec 2026, no link found yet.
+   - BEST LEAD: M. C. Normoyle, A Tree is Planted (private circulation, 1975; 2nd ed. 1976): 'The House of Rice', 'Genealogy of the Rice Family', maps of Killaloe, Grove, Callan and TULLAMAINE cemeteries. Not online. On AbeBooks 29 Dec 2026, including one seller in Melbourne (1975 edition; ask whether it has the genealogy). Also his Memories of Edmund Rice (1979), testimonies of 1912-14.
+   - Edmund's brothers: Thomas, Patrick, William, Edmund, Richard (Killaloe, m. Bridget EGAN), John (Augustinian), Michael. Uncle Michael of Waterford d. 1785. Grandfather Edmond of Westcourt.
+   - Deeds read (FamilySearch): Lord Desart to Edmond Rice of Callan, farmer, 6 Nov 1757, memorial 133315, and to PATRICK Rice of Callan, skinner, 22 Aug 1759, 133316, next to Edmond Rice's holding, witness Edmond Rice, brogmaker (3Q9M-CSH3-SS2Q-T); Desart to Edmond Rice, 1765, memorial 152905 (CSH3-SWWM-C); Edmund Rice's own deeds 1796 (CSJW-19HQ-T), 1804-05 (CSJW-WG7Z), 1806 (CSJ4-HSJ1-D), and his trust deed of 19 Jan 1815 (CSJ9-RFKM), where he holds part of Westcourt as executor of his father Robert. Thomas Rice of Callan, publican, 1809 (CSJ4-9WTL). None mentions Tullamaine.
+   - Is Patrick the skinner a brother of Robert, and could he be Richard's father? Grove tomb 118: a Patrick Rice d. 9 Aug 1780 aged 54, wife Mary Maher, son Thomas.
+   - Grove (KAS transcript): Rices of Carlon, tombs 26-28; Patrick Rice of Sunhill d. 1800, tomb 117. No Richard d. 1834.
+   - Forum posters 2016: djbw (descends from brother Richard and Bridget Egan), mjellis (from brother Michael).
+   - Edmund Rice centre, Mount Sion, Waterford: reception@edmundrice.ie.
 
 ## Lyndons of Gurtrush (29 Dec 2026)
 Settlement of 3 April 1783, memorial 237931 (FamilySearch 3Q9M-CSJ4-7Y2J): John Lyndon (d. before 1783), widow Mary, sons Richard, Thomas, John (m. Mary Sloan). The 1767 rent of 43 pounds matches the 1802 list.

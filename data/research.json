@@ -5733,7 +5733,7 @@
   ]
  },
  "IRICERICHARD1770": {
-  "bio": "Richard Rice farmed at Tullamaine, near Callan, Co. Kilkenny. The tithe book of 1827 gives him 60 acres at Tullamaine Ashbrook, one of the largest farms there. His sons John and James shared a farm of just over 100 acres in the same place in 1849. If the 60 acres were Irish acres, as tithe books usually gave, they come to about 97 statute acres, so it was probably the same farm. Other researchers give his dates as about 1770 to 6 February 1834, his burial place as Grove, and his wife as Bridget Healy. They name nine children: Margaret, James, John, Catherine, Patrick, Mary, Laurence, Bridget and Ellen. His son John's death registration (Queensland, 1883) names him and Bridget Healy as the parents. He was very probably also the father of Catherine Rice, who married Laurence Kickham in 1835.\n\n**Edmund Rice.** Richard is reported to have been a first cousin of Blessed Edmund Rice of Westcourt, Callan, founder of the Christian Brothers. This is a family tradition. No source is given for it, and it has not been checked.\n\nTwo of his sons, James and John, are said to have been evicted from holdings at Tullamaine in the 1840s or 1850s. Both were still there in May 1849.",
+  "bio": "Richard Rice farmed at Tullamaine, near Callan, Co. Kilkenny. The tithe book of 1827 gives him 60 acres at Tullamaine Ashbrook, one of the largest farms there. His sons John and James shared a farm of just over 100 acres in the same place in 1849. If the 60 acres were Irish acres, as tithe books usually gave, they come to about 97 statute acres, so it was probably the same farm. Other researchers give his dates as about 1770 to 6 February 1834, his burial place as Grove, and his wife as Bridget Healy. They name nine children: Margaret, James, John, Catherine, Patrick, Mary, Laurence, Bridget and Ellen. His son John's death registration (Queensland, 1883) names him and Bridget Healy as the parents. He was very probably also the father of Catherine Rice, who married Laurence Kickham in 1835.\n\nOn 9 April 1827 he was one of seven farmers who signed for the parish when its tithe was fixed at a vestry in Callan.\n\n**Blessed Edmund Rice.** Richard is said to have been a first cousin of Edmund Rice of Westcourt, Callan, founder of the Christian Brothers. It is a family tradition, reported by a descendant in 2013, and no record of it has been found yet. If it is true, Richard's father was a brother of Edmund's father, Robert, and both were sons of the Edmond Rice who passed Westcourt to Robert in 1757.\n\nHe was not Edmund's own brother Richard, although some trees mix the two men. That Richard farmed at Killaloe, near Callan, and his wife was Bridget Egan.\n\nTwo of his sons, James and John, are said to have been evicted from holdings at Tullamaine in the 1840s or 1850s. Both were still there in May 1849.",
   "records": [
    {
     "label": "Death of John Rice, Queensland, 5 January 1883: parents Richard Rice and Bridget Healy (death index, no. 1297)",
@@ -5752,19 +5752,28 @@
     "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262825755617/gallery"
    },
    {
-    "label": "Administration of Richard Rice to Bridget Rice of Westcourt, widow, 1832-33 (possibly him)",
-    "url": "https://www.ancestry.com.au/imageviewer/collections/62076/images/62076_b959514-00177"
-   },
-   {
     "label": "Griffith's Valuation, Tullamaine (Ashbrook), May 1849: John and James Rice",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8K-ZNXY?view=fullText"
+   },
+   {
+    "label": "Tithe agreement for Tullamaine, signed at Callan, 9 April 1827",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:939F-GMSH-4H?view=fullText"
+   },
+   {
+    "label": "Edmund Rice's brothers, with Richard of Killaloe and his wife Bridget Egan (Br Barney Garvan)",
+    "url": "http://edmundrice.net/edmund-rice/lives-of-edmund/1499-give-to-the-poor-in-handfuls-br-barney-garvan"
+   },
+   {
+    "label": "Grove graveyard inscriptions (Kilkenny Archaeological Society)",
+    "url": "https://kilkennyarchaeologicalsociety.ie/wp-content/uploads/2018/03/Grove-KAS.pdf"
    }
   ],
   "checks": [
-   "A Richard Rice left 92 pounds to his widow Bridget Rice of Westcourt, Callan (Ossory, 24 January, in the register for 1832-33). Westcourt was the home of Edmund Rice's family, so this could be our Richard and support the tradition. But the date is before his reported death of 6 February 1834, and the address is not Tullamaine. He may be another man.",
-   "His dates and burial place come from family trees and a forum post of 2013. To find: his gravestone at Grove, and a will or lease.",
-   "For the Edmund Rice tradition: a pedigree of the Rices of Westcourt naming his uncles and their children.",
-   "Other trees name his parents as Robert Rice of Westcourt and Margaret Tierney. No record has been seen."
+   "To settle the Edmund Rice tradition: M. C. Normoyle, A Tree is Planted (2nd edition, 1976), has a chapter on the house of Rice, a genealogy of the family, and plans of the graveyards at Grove and Tullamaine. See whether it names the Rices of Tullamaine.",
+   "Other trees name Richard's parents as Robert Rice of Westcourt and Margaret Tierney. That would make him Edmund's brother, and is wrong: their son Richard married Bridget Egan.",
+   "The Richard Rice whose widow Bridget, of Westcourt, was granted 92 pounds in 1832-33 was more likely Edmund's brother than this man. The address and the widow's name both fit the brother.",
+   "His burial at Grove in 1834 comes from family trees. The printed inscriptions for Grove have many Rices, mostly of Carlon, but not him. The stone may be lost, or he may lie with one of those families.",
+   "DNA could test the tradition: a descendant of Edmund's brothers Richard or Michael compared with John Rice's descendants in Queensland. Both sides posted on the MyIrishAncestry forum."
   ]
  },
  "IHEALYBRIDGET_TM": {
@@ -5781,14 +5790,10 @@
    {
     "label": "MyIrishAncestry forum, 11 February 2013: Richard Rice of Tullamaine and Bridget Healy (no source given)",
     "url": "http://www.myirishancestry.com/genealogy-forums/kilkenny/rice"
-   },
-   {
-    "label": "Administration of Richard Rice to Bridget Rice of Westcourt, widow, 1832-33 (possibly them)",
-    "url": "https://www.ancestry.com.au/imageviewer/collections/62076/images/62076_b959514-00177"
    }
   ],
   "checks": [
-   "One lead, not proved: the Bridget Rice of Westcourt, widow, of 1832-33. The Bridget Rice who died in 1865 aged 85 is ruled out: she died near Gowran and was a labourer's widow. Other trees call her father Frank Healy."
+   "Two Bridget Rices are ruled out or unlikely. The one who died in 1865 aged 85 lived near Gowran and was a labourer's widow. Bridget Rice of Westcourt, widow, of 1832-33, was more likely Bridget Egan, wife of Edmund Rice's brother Richard. Other trees call this Bridget's father Frank Healy."
   ]
  },
  "IRICEJOHN1802": {
