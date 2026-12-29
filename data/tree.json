@@ -17633,6 +17633,18 @@
     {
      "type": "RESI",
      "label": "Residence",
+     "date": "21 Apr 1900",
+     "sort": [
+      1900,
+      4,
+      21
+     ],
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Munster Express, 21 April 1900, page 1: owed 2 pounds 6s 7d to the late James Bowers, grocer, Fiddown"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
      "date": "31 Mar 1901",
      "sort": [
       1901,
@@ -17711,11 +17723,25 @@
    "given": "Thomas",
    "surname": "Lyndon",
    "sex": "M",
-   "famc": [],
+   "famc": [
+    "FLYNDONGT"
+   ],
    "fams": [
     "FLYNDONTHOMAS1811"
    ],
    "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "3 Apr 1783",
+     "sort": [
+      1783,
+      4,
+      3
+     ],
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Marriage settlement, 3 April 1783 (Registry of Deeds, memorial 237931): farmer, son of John Lyndon deceased"
+    },
     {
      "type": "RESI",
      "label": "Farmer of Gurtrush; with Richard Lyndon senior, made over the family's Bessborough lease of the farm to his son Richard (marriage articles, 15 May 1811)",
@@ -28314,6 +28340,154 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "ILYNDONJOHN_GT": {
+   "id": "ILYNDONJOHN_GT",
+   "given": "John",
+   "surname": "Lyndon",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FLYNDONGT"
+   ],
+   "events": [
+    {
+     "type": "PROP",
+     "label": "Lease",
+     "date": "19 Aug 1767",
+     "sort": [
+      1767,
+      8,
+      19
+     ],
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Lease of 61 acres of Gurtrush from the Earl of Bessborough, for three lives, at 43 pounds a year (recited in memorial 237931)"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "before Apr 1783",
+     "sort": [
+      1783,
+      4,
+      2
+     ],
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Marriage settlement, 3 April 1783 (Registry of Deeds, memorial 237931): called deceased"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "ILYNDONMARY_GT": {
+   "id": "ILYNDONMARY_GT",
+   "given": "Mary",
+   "surname": "",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FLYNDONGT"
+   ],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "3 Apr 1783",
+     "sort": [
+      1783,
+      4,
+      3
+     ],
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Marriage settlement, 3 April 1783 (Registry of Deeds, memorial 237931): widow of John Lyndon"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "ILYNDONRICHARDSR": {
+   "id": "ILYNDONRICHARDSR",
+   "given": "Richard",
+   "surname": "Lyndon",
+   "sex": "M",
+   "famc": [
+    "FLYNDONGT"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "3 Apr 1783",
+     "sort": [
+      1783,
+      4,
+      3
+     ],
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Marriage settlement, 3 April 1783 (Registry of Deeds, memorial 237931): farmer, son of John Lyndon deceased"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "15 May 1811",
+     "sort": [
+      1811,
+      5,
+      15
+     ],
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Marriage articles (memorial 439963): Richard Lyndon senior, farmer. Very probably the same man"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "ILYNDONJOHN1783": {
+   "id": "ILYNDONJOHN1783",
+   "given": "John",
+   "surname": "Lyndon",
+   "sex": "M",
+   "famc": [
+    "FLYNDONGT"
+   ],
+   "fams": [
+    "FLYNDONSLOAN"
+   ],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "3 Apr 1783",
+     "sort": [
+      1783,
+      4,
+      3
+     ],
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Marriage settlement, 3 April 1783 (Registry of Deeds, memorial 237931): farmer, youngest son of John Lyndon deceased"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "ISLOANMARY1783": {
+   "id": "ISLOANMARY1783",
+   "given": "Mary",
+   "surname": "Sloan",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FLYNDONSLOAN"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -31467,6 +31641,37 @@
      ],
      "place": "Tullamaine, Callan, Kilkenny, Ireland",
      "note": "From WikiTree; the register entry has not been read"
+    }
+   ]
+  },
+  "FLYNDONGT": {
+   "id": "FLYNDONGT",
+   "husb": "ILYNDONJOHN_GT",
+   "wife": "ILYNDONMARY_GT",
+   "chil": [
+    "ILYNDONRICHARDSR",
+    "ILYNDONTHOMAS1811",
+    "ILYNDONJOHN1783"
+   ],
+   "events": []
+  },
+  "FLYNDONSLOAN": {
+   "id": "FLYNDONSLOAN",
+   "husb": "ILYNDONJOHN1783",
+   "wife": "ISLOANMARY1783",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage settlement",
+     "date": "3 Apr 1783",
+     "sort": [
+      1783,
+      4,
+      3
+     ],
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Marriage settlement, 3 April 1783 (Registry of Deeds, memorial 237931): portion 60 pounds"
     }
    ]
   }

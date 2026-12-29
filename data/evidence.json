@@ -7195,5 +7195,50 @@
   "h": 516,
   "url": "https://www.ancestry.com.au/search/collections/1779/records/5381640",
   "via": "Australia, Death Index, 1787-1985 (Ancestry), read 29 Dec 2026"
+ },
+ {
+  "id": "ev-lyndon-sloan-settlement-1783",
+  "file": "media/evidence/lyndon-sloan-settlement-1783.jpg",
+  "thumb": "media/evidence/thumb/lyndon-sloan-settlement-1783.jpg",
+  "title": "The Lyndons of Gurtrush: marriage settlement of John Lyndon and Mary Sloan, 3 April 1783",
+  "cat": "record",
+  "date": "3 Apr 1783",
+  "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+  "desc": "Names Mary Lyndon, widow of John Lyndon of Gurtrush, and their sons Richard, Thomas and John, the youngest. Recites the lease of 61 acres from the Earl of Bessborough, 19 August 1767, at 43 pounds a year.",
+  "year": 1783,
+  "people": [
+   "ILYNDONJOHN_GT",
+   "ILYNDONMARY_GT",
+   "ILYNDONTHOMAS1811",
+   "ILYNDONRICHARDSR",
+   "ILYNDONJOHN1783",
+   "ISLOANMARY1783",
+   "ILYNDONRICHARD1811",
+   "I262557480178"
+  ],
+  "prim": [],
+  "w": 1300,
+  "h": 2142,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-7Y2J?view=fullText",
+  "via": "Registry of Deeds, Dublin, memorial 237931, pages 524-525 (FamilySearch; found by John McCarthy, 29 Dec 2026)"
+ },
+ {
+  "id": "ev-news-lyndon-john-1900-bowers",
+  "file": "media/evidence/news-lyndon-john-1900-bowers.jpg",
+  "thumb": "media/evidence/thumb/news-lyndon-john-1900-bowers.jpg",
+  "title": "John Lyndon of Gurtrush and his neighbours owe the Fiddown grocer, Munster Express, 21 April 1900",
+  "cat": "record",
+  "date": "21 Apr 1900",
+  "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+  "desc": "After James Bowers, spirit grocer of Fiddown, died, his mother recovered his customers' debts. John Lyndon owed 2 pounds 6s 7d.",
+  "year": 1900,
+  "people": [
+   "ILYNDONJOHN1857"
+  ],
+  "prim": [],
+  "w": 857,
+  "h": 1665,
+  "url": "https://irishnewsarchive.com/?a=d&d=MEX19000421.1.1",
+  "via": "Munster Express, 21 April 1900, page 1 (found by John McCarthy, 29 Dec 2026)"
  }
 ]

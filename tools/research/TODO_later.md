@@ -164,3 +164,9 @@ Richard Rice and Bridget Healy added as Catherine Rice's parents, TENTATIVE, fro
 2. Tithe book, Tullamaine; Griffith's 1849 (James and John).
 3. Grove graveyard: Richard Rice, 1834.
 4. Edmund Rice's uncles and cousins: is Richard among them?
+
+## Lyndons of Gurtrush (29 Dec 2026)
+Settlement of 3 April 1783, memorial 237931 (FamilySearch 3Q9M-CSJ4-7Y2J): John Lyndon (d. before 1783), widow Mary, sons Richard, Thomas, John (m. Mary Sloan). The 1767 rent of 43 pounds matches the 1802 list.
+1. Was Mary a GAMBLE of Cullenagh (will of Richard Gamble, 1764, memorial 217717)? Waterford and Lismore licence index before 1764; +Lyndon +Gamble in FamilySearch full text.
+2. The lease of 19 August 1767: the three lives would probably be John's children, with ages. +Lyndon +Bessborough 1767; Bessborough papers.
+3. +Lyndon +Sloan, +Lyndon +Brownstown.

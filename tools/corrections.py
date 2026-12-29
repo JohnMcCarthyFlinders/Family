@@ -3881,6 +3881,27 @@ def rice_gympie_29dec2026(d):
         {"type": "DEAT", "label": "Death", "date": "28 Jun 1908", "sort": [1908, 6, 28], "place": G, "note": "Gympie cemetery index; Queensland death index, 1908"}], "media": [], "aka": [], "cites": []}
     F["FRICEHENNESSY"] = {"id": "FRICEHENNESSY", "husb": "IRICEJOHN1802", "wife": "IHENNESSYBARBARA1820", "chil": [], "events": [{"type": "MARR", "label": "Marriage", "date": "1841", "sort": [1841, 0, 0], "place": "Tullamaine, Callan, Kilkenny, Ireland", "note": "From WikiTree; the register entry has not been read"}]}
 
+def lyndon_settlement_29dec2026(d):
+    """John and Mary Lyndon of Gurtrush and their sons, from the settlement of 1783 sent by John. Runs once."""
+    P, F = d["people"], d["families"]
+    if "ILYNDONJOHN_GT" in P: return
+    GT = "Gortrush, Fiddown, Kilkenny, Ireland"
+    N = "Marriage settlement, 3 April 1783 (Registry of Deeds, memorial 237931): "
+    def ev(date, sort, n, t="RESI", label="Residence"): return {"type": t, "label": label, "date": date, "sort": sort, "place": GT, "note": n}
+    def person(pid, given, sur, sex, famc, fams, events): P[pid] = {"id": pid, "given": given, "surname": sur, "sex": sex, "famc": famc, "fams": fams, "events": events, "media": [], "aka": [], "cites": []}
+    A = ("3 Apr 1783", [1783, 4, 3])
+    person("ILYNDONJOHN_GT", "John", "Lyndon", "M", [], ["FLYNDONGT"], [ev("19 Aug 1767", [1767, 8, 19], "Lease of 61 acres of Gurtrush from the Earl of Bessborough, for three lives, at 43 pounds a year (recited in memorial 237931)", "PROP", "Lease"), ev("before Apr 1783", [1783, 4, 2], N + "called deceased", "DEAT", "Death")])
+    person("ILYNDONMARY_GT", "Mary", "", "F", [], ["FLYNDONGT"], [ev(*A, N + "widow of John Lyndon")])
+    person("ILYNDONRICHARDSR", "Richard", "Lyndon", "M", ["FLYNDONGT"], [], [ev(*A, N + "farmer, son of John Lyndon deceased"), ev("15 May 1811", [1811, 5, 15], "Marriage articles (memorial 439963): Richard Lyndon senior, farmer. Very probably the same man")])
+    person("ILYNDONJOHN1783", "John", "Lyndon", "M", ["FLYNDONGT"], ["FLYNDONSLOAN"], [ev(*A, N + "farmer, youngest son of John Lyndon deceased")])
+    person("ISLOANMARY1783", "Mary", "Sloan", "F", [], ["FLYNDONSLOAN"], [])
+    F["FLYNDONGT"] = {"id": "FLYNDONGT", "husb": "ILYNDONJOHN_GT", "wife": "ILYNDONMARY_GT", "chil": ["ILYNDONRICHARDSR", "ILYNDONTHOMAS1811", "ILYNDONJOHN1783"], "events": []}
+    F["FLYNDONSLOAN"] = {"id": "FLYNDONSLOAN", "husb": "ILYNDONJOHN1783", "wife": "ISLOANMARY1783", "chil": [], "events": [{"type": "MARR", "label": "Marriage settlement", "date": "3 Apr 1783", "sort": [1783, 4, 3], "place": GT, "note": N + "portion 60 pounds"}]}
+    P["ILYNDONTHOMAS1811"]["famc"] = ["FLYNDONGT"]
+    P["ILYNDONTHOMAS1811"]["events"].insert(0, ev(*A, N + "farmer, son of John Lyndon deceased"))
+    P["ILYNDONJOHN1857"]["events"].append(ev("21 Apr 1900", [1900, 4, 21], "Munster Express, 21 April 1900, page 1: owed 2 pounds 6s 7d to the late James Bowers, grocer, Fiddown"))
+    P["ILYNDONJOHN1857"]["events"].sort(key=lambda e: e.get("sort") or [0])
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]

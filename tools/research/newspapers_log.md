@@ -184,3 +184,4 @@ Searched with nothing found that is ours: "Maurice McCarthy" and "Jack McCarthy"
 - Munster Express, 18 July 1975, p20 (MEX19750718.1.20), 'Late Mr J. Kickham, Castlejohn': almost word for word the 1945 report, so probably a '30 years ago' column. Not used. Check the heading of the column.
 - Brigid Kickham's obituary is also in the Tipperary Star, 8 June 1940, p8 (TIS19400608.1.8): same text as The Nationalist.
 - Grazing at Tarsna for Edmond Kickham (sent by John): The Nationalist, 17 Jan 1903, p7 (TNT19030117.1.7) and 17 Jan 1906, p2 (TNT19060117.1.2).
+- **John Lyndon, Gurtrush:** Munster Express, 21 Apr 1900, p1 (MEX19000421.1.1), now read in full and added: debts to the late James Bowers, Fiddown. Also in the list: John Daniel, Blackbog, 5 pounds 13s 9d (either John b. 1854 or his cousin John b. about 1867: not attached), Mary Daniel, Ardclone, 5 pounds 4s, and Kate Dalton and Mary Brien of Corlohan.
