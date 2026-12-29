@@ -3798,6 +3798,15 @@ def coolquill_registers_29dec2026(d):
         person(pid, g, "Kickham", s, ["FKICKHAMKELLY"], [], [ev("BAPM", "Baptism", dt, so, "Ballyneale, Tipperary, Ireland", "Ballyneale register (index): parents William and Catherine")])
     F["FKICKHAMKELLY"]["chil"] = [k for k in ("IKICKHAMBRIDGET1871", "IKICKHAMELLEN1875", "IKICKHAMLAURENCE1878W")] + F["FKICKHAMKELLY"]["chil"]
 
+def coolquill_civil_marriages_29dec2026(d):
+    """Bridget and Catherine Kickham's civil marriage entries. Runs once."""
+    P, F = d["people"], d["families"]
+    if P["IBRETTTHOMAS_CQ"]["surname"] == "Britt": return
+    P["IBRETTTHOMAS_CQ"].update(surname="Britt", aka=["Thomas Brett"])
+    P["IBRETTTHOMAS_CQ"]["events"].append({"type": "RESI", "label": "Residence", "date": "11 Feb 1868", "sort": [1868, 2, 11], "place": "Ballincurry, Crohane, Tipperary, Ireland", "note": "Civil marriage entry: farmer, 25, son of John Britt, farmer"})
+    F["FBRETTKICKHAM"]["events"][0]["note"] = "Civil marriage register, Callan district (cima-2973218): Bridget, 22, of Coolquill, daughter of Lawrence Kickham, farmer"
+    F["FRYANKICKHAM"]["events"][0]["note"] = "Civil marriage register, Callan district (cima-2811139): Catherine, of Coolquill, daughter of Laurence Kickham, farmer, dead"
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]

@@ -6938,5 +6938,66 @@
   "h": 112,
   "url": "https://www.ancestry.com.au/search/collections/61039/records/4766027",
   "via": "Catholic parish registers (National Library of Ireland), read on Ancestry, 29 Dec 2026"
+ },
+ {
+  "id": "ev-kickham-britt-marriage-1868",
+  "file": "media/evidence/kickham-britt-marriage-1868.jpg",
+  "thumb": "media/evidence/thumb/kickham-britt-marriage-1868.jpg",
+  "title": "Thomas Britt and Bridget Kickham: civil marriage, Ballingarry, 11 February 1868",
+  "cat": "record",
+  "date": "11 Feb 1868",
+  "place": "Coolquill, Crohane, Tipperary, Ireland",
+  "desc": "Bridget, 22, of Coolquill, daughter of Lawrence Kickham, farmer. Thomas, 25, farmer, of Ballincurry, son of John Britt. Witnesses John Flannery and Johanna McNamara.",
+  "year": 1868,
+  "people": [
+   "I262557481482",
+   "IBRETTTHOMAS_CQ",
+   "I262556942324"
+  ],
+  "prim": [],
+  "w": 1168,
+  "h": 360,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2973218",
+  "via": "Civil marriage register, Callan district (irishgenealogy.ie), read 29 Dec 2026"
+ },
+ {
+  "id": "ev-kickham-ryan-marriage-1873",
+  "file": "media/evidence/kickham-ryan-marriage-1873.jpg",
+  "thumb": "media/evidence/thumb/kickham-ryan-marriage-1873.jpg",
+  "title": "Martin Ryan and Catherine Kickham: civil marriage, Ballingarry, 9 February 1873",
+  "cat": "record",
+  "date": "9 Feb 1873",
+  "place": "Coolquill, Crohane, Tipperary, Ireland",
+  "desc": "Catherine, of Coolquill, daughter of Laurence Kickham, farmer, dead. Martin, farmer, son of Richard Ryan. Witnesses Michael Ryan and Kate P. Cunningham.",
+  "year": 1873,
+  "people": [
+   "IKICKHAMCATHERINE1841",
+   "IRYANMARTIN_CQ",
+   "I262556942324"
+  ],
+  "prim": [],
+  "w": 1565,
+  "h": 460,
+  "url": "https://www.irishgenealogy.ie/view/?record_id=cima-2811139",
+  "via": "Civil marriage register, Callan district (irishgenealogy.ie), read 29 Dec 2026"
+ },
+ {
+  "id": "ev-kickham-james-coolquill-1845",
+  "file": "media/evidence/kickham-james-coolquill-1845.jpg",
+  "thumb": "media/evidence/thumb/kickham-james-coolquill-1845.jpg",
+  "title": "A son of James Kickham of Coolquill: baptism, Ballingarry, 20 May 1845",
+  "cat": "record",
+  "date": "20 May 1845",
+  "place": "Coolquill, Crohane, Tipperary, Ireland",
+  "desc": "'Ed. of Jas Kickham & Mary Ford', with Anne Kickham as a sponsor, Coolquil. James was probably Laurence's brother.",
+  "year": 1845,
+  "people": [
+   "I262556942324"
+  ],
+  "prim": [],
+  "w": 1213,
+  "h": 120,
+  "url": "https://www.ancestry.com.au/search/collections/61039/records/4760754",
+  "via": "Catholic parish registers (National Library of Ireland), read on Ancestry, 29 Dec 2026"
  }
 ]

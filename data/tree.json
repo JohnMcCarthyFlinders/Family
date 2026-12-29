@@ -27931,15 +27931,30 @@
   "IBRETTTHOMAS_CQ": {
    "id": "IBRETTTHOMAS_CQ",
    "given": "Thomas",
-   "surname": "Brett",
+   "surname": "Britt",
    "sex": "M",
    "famc": [],
    "fams": [
     "FBRETTKICKHAM"
    ],
-   "events": [],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "11 Feb 1868",
+     "sort": [
+      1868,
+      2,
+      11
+     ],
+     "place": "Ballincurry, Crohane, Tipperary, Ireland",
+     "note": "Civil marriage entry: farmer, 25, son of John Britt, farmer"
+    }
+   ],
    "media": [],
-   "aka": [],
+   "aka": [
+    "Thomas Brett"
+   ],
    "cites": []
   },
   "IKICKHAMBRIDGET1871": {
@@ -31101,7 +31116,7 @@
       9
      ],
      "place": "Ballingarry, County Tipperary, Ireland",
-     "note": "Ballingarry register: of Coolquil; witnesses Michael Ryan and Kate Cunningham"
+     "note": "Civil marriage register, Callan district (cima-2811139): Catherine, of Coolquill, daughter of Laurence Kickham, farmer, dead"
     }
    ]
   },
@@ -31121,7 +31136,7 @@
       11
      ],
      "place": "Ballingarry, County Tipperary, Ireland",
-     "note": "Ballingarry register: of Coolquil"
+     "note": "Civil marriage register, Callan district (cima-2973218): Bridget, 22, of Coolquill, daughter of Lawrence Kickham, farmer"
     }
    ]
   }

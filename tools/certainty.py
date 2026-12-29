@@ -62,6 +62,7 @@ OVERRIDES = {
     "I262552579584>*": ("proven", "Ballingarry register, 3 May 1839: son of Laurence Kickham and Catherine Rice of Coolquill."),
     **{f"{i}>*": ("probable", "Ballyneale register (index): child of William and Catherine Kickham. The townland and the mother's surname have not been read.") for i in ("IKICKHAMBRIDGET1871", "IKICKHAMELLEN1875", "IKICKHAMLAURENCE1878W")},
     **{f"{i}>*": ("proven", "1901 census, Tarsna: listed as a son in Edmond (Edward) and Margaret Kickham's house, and a chief mourner at Margaret's funeral (The Nationalist, 25 April 1903).") for i in ("IKICKHAMLAURENCE1879", "IKICKHAMPATRICK1883")},
+    "I262556942324>*": ("tentative", "Doubtful. The Laurence baptised at Mullinahone in 1816, son of Thomas Kickham and Ellenor Neill, would have been only 18 when Laurence married Catherine Rice in 1835, and nothing ties him to Coolquill, where Laurence and Catherine lived in 1839. Laurence was more likely a son or nephew of Edmund Kickham of Coolquill."),
     "I262557289516>I262557289512": ("tentative", "From the family's own notes and other trees. The 1812 licence index names him and his bride, not his parents."),
     "I262553185312>I262557289512": ("tentative", "From the family's own notes and other trees. The 1825 licence index names him and his bride, not his parents."),
     "I262557289516>I262557289513": ("tentative", "From the family's own notes and other trees. The 1812 licence index names him and his bride, not his parents."),
