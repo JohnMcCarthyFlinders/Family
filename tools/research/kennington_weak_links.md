@@ -142,3 +142,10 @@ Open it from the item page with "View inside". Image number = page number + 7. O
 - **Findmypast 1798 index:** cul*ton 1 hit in all, 0 with place Kilkenny. The one entry was not opened (needs sign-in).
 - **Bolger thesis:** now queried to the end by section. No Kennington, no Iverk or Piltown corps. (App. 6 has a Burke/Culleton marriage, 24th Regt, July 1831.)
 - **Officer lists:** not seen. "A List of the officers of the several district corps of Ireland" (Dublin Castle, 26 Jan 1797) names yeomanry officers with an index: it would at least show whether there was a Piltown corps. The Gazette refused the cloud browser; Google Books showed a bot check, left alone. The tithe website was down.
+
+### Full text: 16 transcripts sent by John (29 Dec 2026), Moses and Ralph
+- **Already held (7):** the 1802 Bessborough settlement (2 pages), Ralph's probate 1905, the Daniel settlement 1904, Richard's administration 1912, Moses's administration 1909, and one repeat (the Ballyglassoon return, twice).
+- **New, added:** Griffith's page image; 1901 returns for Ballyglassoon and Corloughan; Land Registry 1924 (Ralph, blacksmith, 5a 1r 16p); Dunn's Indiana and Indianans (1919), pp. 1440-42: John of Indianapolis settled first in MASSACHUSETTS and married Elizabeth BROWN.
+- **Not placed (2):** William Henry Kennington of Afton, Wyoming, and family (Blanchard genealogy, 3QHV-13P2-85M2 and -D3P). Nothing on the pages ties him to Kilkenny.
+- **Lead:** enumerator 'William Kennington', Corloughan, 1901.
+- Nothing here bears on the parents of Moses (c. 1750) or of Ralph (c. 1690).

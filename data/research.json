@@ -586,6 +586,10 @@
    {
     "label": "Griffith's Valuation, Fiddown parish, Co. Kilkenny (printed 1850): Ballyglassoon and Tinnakilly",
     "url": "https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&Freetext=true&familyname=Kennington&firstname=&baronyname=&countyname=KILKENNY&unionname=&parishname="
+   },
+   {
+    "label": "1901 census, Ballyglassoon: house and building return",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-67VW-3JL?view=fullText"
    }
   ],
   "checks": [
@@ -628,7 +632,7 @@
   ]
  },
  "I262557081310": {
-  "bio": "Ralph Kennington, a son of Moses Kennington the Piltown shoemaker, was born about 1837. On 29 March 1860, in Fiddown Church, he married Margaret Lyndon of Gurtrush, the daughter of John Lyndon, a farmer. Her father and his father were the witnesses.\n\nRalph farmed at Corloughan, Fiddown, where he and Margaret raised eleven children. They lost several of them young. Molly died at 13 in 1878 after a fall from a pony and trap, and Sarah died at 10 in 1879. Two sons, Moses and Richard, are believed to have joined the Royal Irish Constabulary; Moses died in 1886 aged 23 and Richard in 1889 aged 22. Their eldest daughter, Rosanna, married Henry Taylor in 1888 and died in 1892, aged 30.\n\nOn census night 1901 Ralph was 62, with Margaret and five grown children still at home. Margaret died in March 1905, and Ralph was buried on 23 September 1905, aged 68.\n\nThere were two Ralph Kenningtons of almost the same age in Fiddown. The other, a bachelor farmer at Ballyglassoon, was born about 1839 and died on 10 April 1917, aged 77. He was probably the son of the Moses Kennington who died in 1894, and in 1909 he took out administration of that Moses's estate. This Ralph's father was \"Moses, Shoemaker\".\n\n**His will.** The will calendar for 1905 says that Ralph died on 21 September 1905, two days before his burial. He left effects of £455 7s 11d, a good sum for a tenant farmer. His executors were two Church of Ireland clergymen, the Rev. Thomas E. Winder and the Rev. George W. Greene. In 1910 the same two men were trustees in a deed with his daughter-in-law Hannah at Ballygown.",
+  "bio": "Ralph Kennington, a son of Moses Kennington the Piltown shoemaker, was born about 1837. On 29 March 1860, in Fiddown Church, he married Margaret Lyndon of Gurtrush, the daughter of John Lyndon, a farmer. Her father and his father were the witnesses.\n\nRalph farmed at Corloughan, Fiddown, where he and Margaret raised eleven children. They lost several of them young. Molly died at 13 in 1878 after a fall from a pony and trap, and Sarah died at 10 in 1879. Two sons, Moses and Richard, are believed to have joined the Royal Irish Constabulary; Moses died in 1886 aged 23 and Richard in 1889 aged 22. Their eldest daughter, Rosanna, married Henry Taylor in 1888 and died in 1892, aged 30.\n\nOn census night 1901 Ralph was 62, with Margaret and five grown children still at home. The house had five rooms and a slate or tiled roof, with eight outbuildings. Margaret died in March 1905, and Ralph was buried on 23 September 1905, aged 68.\n\nThere were two Ralph Kenningtons of almost the same age in Fiddown. The other, a bachelor farmer at Ballyglassoon, was born about 1839 and died on 10 April 1917, aged 77. He was probably the son of the Moses Kennington who died in 1894, and in 1909 he took out administration of that Moses's estate. This Ralph's father was \"Moses, Shoemaker\".\n\n**His will.** The will calendar for 1905 says that Ralph died on 21 September 1905, two days before his burial. He left effects of £455 7s 11d, a good sum for a tenant farmer. His executors were two Church of Ireland clergymen, the Rev. Thomas E. Winder and the Rev. George W. Greene. In 1910 the same two men were trustees in a deed with his daughter-in-law Hannah at Ballygown.",
   "records": [
    {
     "label": "1901 census return, Corloughan (Form A)",
@@ -645,10 +649,19 @@
    {
     "label": "Probate of the will of Ralph Kennington of Corloughan, 27 October 1905",
     "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GTMX-DP4"
+   },
+   {
+    "label": "1901 census, Corloughan: Ralph Kennington's household (page image)",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-67VW-38Q?view=fullText"
+   },
+   {
+    "label": "1901 census, Corloughan: house and building return",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-67VW-H91?view=fullText"
    }
   ],
   "checks": [
-   "To revisit: the National Archives will calendars (from 1858; also on FamilySearch), 1905–06; Griffith's Valuation (askaboutireland.ie) and the Valuation Office revision ('cancelled') books, which track a holding year by year and often give the year of death by a change of occupier, for Corloughan; the revision books should show the farm passing from his father's generation to him; the Bessborough estate rentals at the NLI (MS 29,791 (1)–(17), 1826–42), if Corloughan was on that estate as Gurtrush was."
+   "To revisit: the National Archives will calendars (from 1858; also on FamilySearch), 1905–06; Griffith's Valuation (askaboutireland.ie) and the Valuation Office revision ('cancelled') books, which track a holding year by year and often give the year of death by a change of occupier, for Corloughan; the revision books should show the farm passing from his father's generation to him; the Bessborough estate rentals at the NLI (MS 29,791 (1)–(17), 1826–42), if Corloughan was on that estate as Gurtrush was.",
+   "The enumerator who signed the 1901 form looks like 'William Kennington'. Enumerators were usually policemen. No William Kennington of the right age is known here: look for him in the Royal Irish Constabulary records."
   ],
   "refs": [
    {
@@ -1408,6 +1421,10 @@
    {
     "label": "Marriage licence index: Moses Kennington and Rose Deacon, 1825",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94X-BR7G"
+   },
+   {
+    "label": "Griffith's Valuation, parish of Fiddown, page 11, 1850: Ballyglassoon (page image)",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8K-ZG67?view=fullText"
    }
   ],
   "checks": [
@@ -1715,7 +1732,7 @@
   ]
  },
  "I262557289516": {
-  "bio": "John Kennington was a blacksmith at The Avenue, Piltown. His gravestone in Fiddown churchyard was put up by his son Richard. He married Anne Matthews, who died on 1 April 1861, aged 50.\n\nTheir daughter Mary, of Ballynameatha, married Joseph Doherty in Fiddown Church on 24 December 1848. Joseph was a widower and wood ranger of Ballyglassoon, the son of James Doherty, a farmer. Henry Kennington and John Corjacques were the witnesses. Their son Richard, also a blacksmith and farmer at The Avenue, married Eliza Gamble, the daughter of Francis Gamble of Cullinagh, in 1867. Richard's son Ralph (1869–1947), farmer and blacksmith of Ballyglassoon, married Maria Power of Tobernabrone in 1915, and they had seven children.\n\nThe family chronology dates John's death to 20 September 1865, aged 78, from The Avenue, with burial at Fiddown.\n\nGriffith's Valuation (1850) shows John holding a house, offices and about three acres at Ballyglassoon, next to the three Moses Kenningtons.",
+  "bio": "John Kennington was a blacksmith at The Avenue, Piltown. His gravestone in Fiddown churchyard was put up by his son Richard. He married Anne Matthews, who died on 1 April 1861, aged 50.\n\nTheir daughter Mary, of Ballynameatha, married Joseph Doherty in Fiddown Church on 24 December 1848. Joseph was a widower and wood ranger of Ballyglassoon, the son of James Doherty, a farmer. Henry Kennington and John Corjacques were the witnesses. Their son Richard, also a blacksmith and farmer at The Avenue, married Eliza Gamble, the daughter of Francis Gamble of Cullinagh, in 1867. Richard's son Ralph (1869–1947), farmer and blacksmith of Ballyglassoon, married Maria Power of Tobernabrone in 1915, and they had seven children.\n\nThe family chronology dates John's death to 20 September 1865, aged 78, from The Avenue, with burial at Fiddown.\n\nGriffith's Valuation (1850) shows John holding a house, offices and about three acres at Ballyglassoon, next to the three Moses Kenningtons. His son-in-law Joseph Doherty had a house and an acre in the same townland.",
   "records": [
    {
     "label": "Griffith's Valuation, Fiddown parish, Co. Kilkenny (printed 1850): Ballyglassoon and Tinnakilly",
@@ -1724,6 +1741,10 @@
    {
     "label": "Marriage licence index: John Kennington and Ann Mathews, 1812",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994X-YRDN"
+   },
+   {
+    "label": "Griffith's Valuation, parish of Fiddown, page 11, 1850: Ballyglassoon (page image)",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8K-ZG67?view=fullText"
    }
   ],
   "checks": [
@@ -1750,6 +1771,10 @@
    {
     "label": "Marriage licence index: Henry Kenington and Margaret Lindon, 1810",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994X-B538"
+   },
+   {
+    "label": "Griffith's Valuation, parish of Fiddown, page 11, 1850: Ballyglassoon (page image)",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8K-ZG67?view=fullText"
    }
   ],
   "checks": [
@@ -2152,6 +2177,10 @@
    {
     "label": "Calendar of Wills and Administrations 1909, p. 294: Moses Kennington of Ballyglassoon (FamilySearch image)",
     "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GTMJ-B9B"
+   },
+   {
+    "label": "Griffith's Valuation, parish of Fiddown, page 11, 1850: Ballyglassoon (page image)",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8K-ZG67?view=fullText"
    }
   ],
   "checks": [
@@ -5062,7 +5091,7 @@
   "checks": []
  },
  "IKENRALPH1870_BG": {
-  "bio": "Ralph Kennington was born at The Avenue, Piltown, on 15 July 1870, a son of Richard Kennington, blacksmith, and Eliza Gamble. In his youth he was the outstanding bowler of the Bessborough cricket team.\n\nHe followed his father into the forge. In 1915 he married Maria Power, and they had six children at Ballyglassoon. He is the 'Rafe Kennington' of 'The Local Forge', written down by a schoolboy of Tobernabrone in the late 1930s: the only forge in the district, near a crossroads and a stream, with a door shaped like a horseshoe. His people, the boy wrote, had been smiths for many years.\n\nRalph died on 26 November 1947. The Munster Express remembered a skilled blacksmith and farrier with a cheery word for everyone. His son Billy kept the trade going until 1975.",
+  "bio": "Ralph Kennington was born at The Avenue, Piltown, on 15 July 1870, a son of Richard Kennington, blacksmith, and Eliza Gamble. In his youth he was the outstanding bowler of the Bessborough cricket team.\n\nHe followed his father into the forge. In 1915 he married Maria Power, and they had six children at Ballyglassoon. On 4 July 1924 he was registered as the owner of his five acres there, land his family had long rented from the Earls of Bessborough. He is the 'Rafe Kennington' of 'The Local Forge', written down by a schoolboy of Tobernabrone in the late 1930s: the only forge in the district, near a crossroads and a stream, with a door shaped like a horseshoe. His people, the boy wrote, had been smiths for many years.\n\nRalph died on 26 November 1947. The Munster Express remembered a skilled blacksmith and farrier with a cheery word for everyone. His son Billy kept the trade going until 1975.",
   "records": [
    {
     "label": "Administration of the estate of Richard Kennington, blacksmith, 4 July 1912",
@@ -5071,6 +5100,10 @@
    {
     "label": "'The Local Forge', Schools' Collection, vol. 0842, pages 79-80",
     "url": "https://www.duchas.ie/en/cbes/4758487/4747984/4780304"
+   },
+   {
+    "label": "Land Registry memorial, 4 July 1924: Ralph Kennington, blacksmith, folio 9523, Ballyglassoon",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVT-DGPL?view=fullText"
    }
   ],
   "checks": []
@@ -5525,6 +5558,45 @@
   ],
   "checks": [
    "Ancestry's index gives his parents as Laurence and Joan. That is a slip from the line above: the register reads 'Thos & Ellenor Neill'."
+  ]
+ },
+ "IKENJOHN1829": {
+  "bio": "John Kennington was an Irish immigrant who made good in Indianapolis. A history of Indiana published in 1919 says that he came to America as a young man in the late 1850s, settled first in Massachusetts, and married Elizabeth Brown at Christ Church, Indianapolis. He owned and worked farms in Marion County, was a building contractor, and at one time ran the by-products side of the old city gas company. The city directory of 1868 has him as a labourer at the gas works.",
+  "records": [
+   {
+    "label": "Jacob Piatt Dunn, Indiana and Indianans (1919), pages 1442-1443: his parents and grandparents",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99DF-BVBL?view=fullText"
+   }
+  ],
+  "checks": [
+   "The history of 1919 disagrees with other records on two points. It says he was born at Belfast, but his grave record says 'Pilltown', and his son gave Scotland on the death certificate. It also says he died near Portland, Oregon, at 93; the certificate shows that he died at Indianapolis on 2 May 1915, aged 90.",
+   "The stay in Massachusetts is new, and fits a Piltown man: Moses Kennington, son of Henry the Piltown shoemaker, was at Hopkinton and then Worcester, Massachusetts, from 1855. Look for John in the Massachusetts state census of 1855, and for the marriage at Christ Church, Indianapolis, about 1858 to 1860."
+  ]
+ },
+ "IKENRALPH1861": {
+  "bio": "Ralph Edward Kennington was a railwayman in Indianapolis, the son of John Kennington, an Irish immigrant, and Elizabeth Brown. He worked for the Big Four Railway for nineteen years, and in January 1901 became general yardmaster of the Monon Railway's Indianapolis terminals, a post he still held in 1919.\n\nHe married Effie Kealing, a teacher and a leader in women's reform work in Indiana, daughter of Peter Kealing and sister of the lawyer Joseph B. Kealing. Their only child, Robert, was killed in France in 1918.",
+  "records": [
+   {
+    "label": "Jacob Piatt Dunn, Indiana and Indianans (1919), pages 1442-1443: his parents and grandparents",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99DF-BVBL?view=fullText"
+   }
+  ],
+  "checks": []
+ },
+ "IKENROBERTE1893": {
+  "bio": "Robert Edward Kennington was a young Indianapolis lawyer, killed in France in the First World War. He was the only child of Ralph and Effie Kennington. He went to Shortridge High School, Butler College and the University of Michigan, finished at the Indianapolis Law School, and was admitted to the bar in 1916. He was also a trained musician.\n\nIn 1917 he was one of the first into the officers' training camp at Fort Benjamin Harrison. He landed in France in April 1918 and became a first lieutenant in the 58th Infantry. In early August a shell struck his position near Chéry-Chartreuve, killing him and several of his men. The Indianapolis Bar Association mourned him as the first of the city's lawyers to die in the war.",
+  "records": [
+   {
+    "label": "Jacob Piatt Dunn, Indiana and Indianans (1919), pages 1440-1441: Lieutenant Robert E. Kennington",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9DF-BKCQ?view=fullText"
+   },
+   {
+    "label": "Jacob Piatt Dunn, Indiana and Indianans (1919), pages 1442-1443: his parents and grandparents",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99DF-BVBL?view=fullText"
+   }
+  ],
+  "checks": [
+   "The history of 1919 prints the date of his death as 4 October 1918, clearly a slip for 4 August: the fighting there followed the battle of Château-Thierry in July. It gives his birthday as 25 May 1893, a day later than the date on this page."
   ]
  }
 }

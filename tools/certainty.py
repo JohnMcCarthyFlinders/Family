@@ -245,6 +245,7 @@ _both("proven", "Record seen: the death certificate names the parents as Mose Ke
 _both("probable", "Son or daughter in Robert and Bridget Kennington's house in the censuses of 1860 to 1900 (index).", "IKENCATHERINE1858", "IKENJOHNR1859", "IKENELIZABETH1865", "IKENANNA1871", "IKENFRANK1875")
 _both("proven", "The Gold Star Honor Roll of 1921 names his parents as Ralph and Effie Kealing Kennington, and the 1900 census has him in their house.", "IKENROBERTE1893")
 _r("probable", "Son in John and Eliza Kennington's house in the censuses of 1870 and 1880 (index).", "IKENRALPH1861>IKENJOHN1829", "IKENRALPH1861>IKENELIZAJ")
+_both("proven", "Dunn, Indiana and Indianans (1919), page 1442, names his parents as John Kennington and Elizabeth Brown.", "IKENRALPH1861")
 _both("proven", "Record seen: the death certificate names the parents as John Kennington and Helena (or Anna) McGuire.", "IKENRALPHE1895", "IKENROBERTF1899", "IKENJAMESD1904")
 _both("probable", "Listed as a child of John and Helena in the 1900 census or in the index of Indiana death certificates. The images have not been read.", "IKENCATHERINEE1893", "IKENEFFIE1897", "IKENMARYALICE1900", "IKENJOHNJ1903")
 _both("probable", "The index of Indiana death certificates names his father as John. He gave the details for John's own certificate in 1950.", "IKENARTHUR1906")

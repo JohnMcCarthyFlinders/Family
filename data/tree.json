@@ -21427,6 +21427,18 @@
      ],
      "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
      "note": "Civil death register (image read 21 Dec 2026), Piltown district, Thomastown superintendent registrar's district, 1947, entry 69: Ralph Kennington died 26 November 1947 at Ballyglassoon; male, married, 78, blacksmith; senile decay, cardiac failure, certified; informant Phyllis Kennington, daughter of deceased, present at death, Ballyglassoon; registered 29 November 1947 (irishgenealogy.ie cide-2596801)."
+    },
+    {
+     "type": "PROP",
+     "label": "Property",
+     "date": "4 Jul 1924",
+     "sort": [
+      1924,
+      7,
+      4
+     ],
+     "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland",
+     "note": "Registered as owner of 5 acres 1 rood 16 perches, folio 9523 (Land Registry memorial)"
     }
    ]
   },
@@ -25085,8 +25097,8 @@
   },
   "IKENELIZAJ": {
    "id": "IKENELIZAJ",
-   "given": "Eliza J",
-   "surname": "",
+   "given": "Elizabeth Jane (Eliza)",
+   "surname": "Brown",
    "sex": "F",
    "famc": [],
    "fams": [
@@ -25108,6 +25120,7 @@
    ],
    "media": [],
    "aka": [
+    "Eliza Kennington",
     "Elizabeth Jane Kennington"
    ],
    "cites": []
@@ -30945,7 +30958,20 @@
    "chil": [
     "IKENRALPH1861"
    ],
-   "events": []
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "before 1861",
+     "sort": [
+      1860,
+      0,
+      0
+     ],
+     "place": "Indianapolis, Indiana, USA",
+     "note": "Christ Church, Indianapolis (Dunn, Indiana and Indianans, 1919, page 1442). Their son Ralph was born in April 1861"
+    }
+   ]
   },
   "FKENJOHN1893": {
    "id": "FKENJOHN1893",

@@ -3828,6 +3828,14 @@ def laurence_of_coolquill_29dec2026(d):
     if L in d["notes"]: d["notes"][N] = d["notes"].pop(L)
     note(L, "Father changed on 29 Dec 2026 from Thomas Kickham of Mullinahone (with Ellen Neill) to Edmund Kickham of Coolquill, needing verification. The Laurence baptised at Mullinahone in 1816 is now a separate person.")
 
+def kennington_full_text_29dec2026(d):
+    """Kennington finds from FamilySearch full text, sent by John: Eliza's maiden name, Ralph's land in 1924. Runs once."""
+    P, F = d["people"], d["families"]
+    if P["IKENELIZAJ"]["surname"] == "Brown": return
+    P["IKENELIZAJ"].update(given="Elizabeth Jane (Eliza)", surname="Brown", aka=["Eliza Kennington", "Elizabeth Jane Kennington"])
+    F["FKENJOHN1829"]["events"].append({"type": "MARR", "label": "Marriage", "date": "before 1861", "sort": [1860, 0, 0], "place": "Indianapolis, Indiana, USA", "note": "Christ Church, Indianapolis (Dunn, Indiana and Indianans, 1919, page 1442). Their son Ralph was born in April 1861"})
+    P["IKENRALPH1870_BG"]["events"].append({"type": "PROP", "label": "Property", "date": "4 Jul 1924", "sort": [1924, 7, 4], "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland", "note": "Registered as owner of 5 acres 1 rood 16 perches, folio 9523 (Land Registry memorial)"})
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]

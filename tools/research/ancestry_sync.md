@@ -396,3 +396,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - [ ] 29 Dec 2026: Bridget Kickham's husband is Thomas BRITT of Ballincurry (not Brett). Add the civil marriage images for Bridget (1868) and Catherine (1873). Laurence (262556942324): parents Thomas and Ellen Neill now doubtful on the site.
 - [ ] 29 Dec 2026: add the 1821 Coolquill deed image (`ev-kickham-coolquill-deed-1821`) to Laurence (262556942324) and Edmond Kickham.
 - [ ] 29 Dec 2026: Laurence Kickham (262556942324): father changed on the site to Edmund of Coolquill (262557482024), needing verification; parents Thomas and Ellen Neill removed. Add a separate Laurence bap. 8 May 1816 as their son, and Thomas, eldest son of Edmund.
+- [ ] 29 Dec 2026: Kennington: Eliza J of Indianapolis is Elizabeth Jane BROWN; six new images (Griffith's 1850, two 1901 returns, Land Registry 1924, Dunn 1919 pp. 1441-42).
