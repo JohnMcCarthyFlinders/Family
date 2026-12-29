@@ -17631,6 +17631,18 @@
      "place": "Gortrush, Fiddown, Kilkenny, Ireland"
     },
     {
+     "type": "EVEN",
+     "label": "Fined at petty sessions",
+     "date": "14 Aug 1895",
+     "sort": [
+      1895,
+      8,
+      14
+     ],
+     "place": "Portlaw, Waterford, Ireland",
+     "note": "Probably him: John Lyndon, Gurtrush, drunk at Portlaw on 16 June 1895"
+    },
+    {
      "type": "RESI",
      "label": "Residence",
      "date": "21 Apr 1900",
@@ -17730,6 +17742,18 @@
     "FLYNDONTHOMAS1811"
    ],
    "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "20 Feb 1781",
+     "sort": [
+      1781,
+      2,
+      20
+     ],
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Lease to Andrew Oats of Fiddown (Registry of Deeds, memorial 227620)"
+    },
     {
      "type": "RESI",
      "label": "Residence",
@@ -28366,14 +28390,14 @@
     {
      "type": "DEAT",
      "label": "Death",
-     "date": "before Apr 1783",
+     "date": "before Feb 1781",
      "sort": [
-      1783,
-      4,
-      2
+      1781,
+      2,
+      19
      ],
      "place": "Gortrush, Fiddown, Kilkenny, Ireland",
-     "note": "Marriage settlement, 3 April 1783 (Registry of Deeds, memorial 237931): called deceased"
+     "note": "His widow and sons let part of the farm without him on 20 February 1781 (memorial 227620); called deceased in April 1783 (memorial 237931)"
     }
    ],
    "media": [],
@@ -28390,6 +28414,18 @@
     "FLYNDONGT"
    ],
    "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "20 Feb 1781",
+     "sort": [
+      1781,
+      2,
+      20
+     ],
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Lease to Andrew Oats of Fiddown (Registry of Deeds, memorial 227620)"
+    },
     {
      "type": "RESI",
      "label": "Residence",
@@ -28417,6 +28453,18 @@
    ],
    "fams": [],
    "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "20 Feb 1781",
+     "sort": [
+      1781,
+      2,
+      20
+     ],
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Lease to Andrew Oats of Fiddown (Registry of Deeds, memorial 227620)"
+    },
     {
      "type": "RESI",
      "label": "Residence",
@@ -28458,6 +28506,18 @@
     "FLYNDONSLOAN"
    ],
    "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "20 Feb 1781",
+     "sort": [
+      1781,
+      2,
+      20
+     ],
+     "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+     "note": "Lease to Andrew Oats of Fiddown (Registry of Deeds, memorial 227620)"
+    },
     {
      "type": "RESI",
      "label": "Residence",

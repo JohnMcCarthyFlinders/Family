@@ -7240,5 +7240,47 @@
   "h": 1665,
   "url": "https://irishnewsarchive.com/?a=d&d=MEX19000421.1.1",
   "via": "Munster Express, 21 April 1900, page 1 (found by John McCarthy, 29 Dec 2026)"
+ },
+ {
+  "id": "ev-lyndon-oats-lease-1781",
+  "file": "media/evidence/lyndon-oats-lease-1781.jpg",
+  "thumb": "media/evidence/thumb/lyndon-oats-lease-1781.jpg",
+  "title": "The Lyndons of Gurtrush let land to Andrew Oats, 20 February 1781",
+  "cat": "record",
+  "date": "20 Feb 1781",
+  "place": "Gortrush, Fiddown, Kilkenny, Ireland",
+  "desc": "Mary, Richard, Thomas and John Lyndon, farmers of Gurtrush, let 15 acres to Andrew Oats of Fiddown for 21 years at 15 pounds a year.",
+  "year": 1781,
+  "people": [
+   "ILYNDONMARY_GT",
+   "ILYNDONRICHARDSR",
+   "ILYNDONTHOMAS1811",
+   "ILYNDONJOHN1783",
+   "ILYNDONJOHN_GT"
+  ],
+  "prim": [],
+  "w": 1300,
+  "h": 1430,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-9937-7?view=fullText",
+  "via": "Registry of Deeds, Dublin, memorial 227620, pages 430-431 (FamilySearch; found by John McCarthy, 29 Dec 2026)"
+ },
+ {
+  "id": "ev-lyndon-john-portlaw-1895",
+  "file": "media/evidence/lyndon-john-portlaw-1895.jpg",
+  "thumb": "media/evidence/thumb/lyndon-john-portlaw-1895.jpg",
+  "title": "John Lyndon of Gurtrush at Portlaw petty sessions, 14 August 1895",
+  "cat": "record",
+  "date": "14 Aug 1895",
+  "place": "Portlaw, Waterford, Ireland",
+  "desc": "Drunk on the public street at Portlaw on Sunday 16 June 1895: fined 5 shillings, with 1s 6d costs, paid on 20 September.",
+  "year": 1895,
+  "people": [
+   "ILYNDONJOHN1857"
+  ],
+  "prim": [],
+  "w": 1600,
+  "h": 138,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:9396-ZT3Y-G?view=fullText",
+  "via": "Petty sessions order book, Portlaw, Co. Waterford (FamilySearch; found by John McCarthy, 29 Dec 2026)"
  }
 ]

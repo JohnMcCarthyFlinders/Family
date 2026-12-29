@@ -170,3 +170,5 @@ Settlement of 3 April 1783, memorial 237931 (FamilySearch 3Q9M-CSJ4-7Y2J): John 
 1. Was Mary a GAMBLE of Cullenagh (will of Richard Gamble, 1764, memorial 217717)? Waterford and Lismore licence index before 1764; +Lyndon +Gamble in FamilySearch full text.
 2. The lease of 19 August 1767: the three lives would probably be John's children, with ages. +Lyndon +Bessborough 1767; Bessborough papers.
 3. +Lyndon +Sloan, +Lyndon +Brownstown.
+4. Lease of 20 Feb 1781, memorial 227620 (3Q9M-CSJ4-9937-7), read: John senior very probably dead by then; Alice Clifford (1765) ruled out.
+5. Portlaw petty sessions, Aug 1895 (9396-ZT3Y-G): read the page before (image 620) for John Lyndon's other case, no. 39.

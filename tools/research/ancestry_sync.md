@@ -401,3 +401,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - [ ] 29 Dec 2026: Catherine Rice (262557481475): parents Richard Rice and Bridget Healy (needs verification), brother John Rice (1802-1883).
 - [ ] 29 Dec 2026: John Rice d. 5 Jan 1883, Gympie, with wife Barbara Hennessy (abt 1820 to 28 Jun 1908); parents Richard Rice and Bridget Healy now probable.
 - [ ] 29 Dec 2026: Thomas Lyndon of Gurtrush: add parents John Lyndon (d. before Apr 1783) and Mary, brothers Richard and John (m. Mary Sloan 1783), with the deed image; cutting of 21 Apr 1900 to John Lyndon (b. about 1857).
+- [ ] 29 Dec 2026: Lyndons of Gurtrush: lease of 20 Feb 1781 to Mary, Richard, Thomas and John; John senior d. before Feb 1781. John (b. about 1857): Portlaw, 1895 (probably him).

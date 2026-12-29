@@ -3902,6 +3902,17 @@ def lyndon_settlement_29dec2026(d):
     P["ILYNDONJOHN1857"]["events"].append(ev("21 Apr 1900", [1900, 4, 21], "Munster Express, 21 April 1900, page 1: owed 2 pounds 6s 7d to the late James Bowers, grocer, Fiddown"))
     P["ILYNDONJOHN1857"]["events"].sort(key=lambda e: e.get("sort") or [0])
 
+def lyndon_oats_lease_29dec2026(d):
+    """The Lyndon lease of 1781 and John Lyndon at Portlaw petty sessions, 1895, sent by John. Runs once."""
+    P = d["people"]
+    if any("227620" in e.get("note", "") for e in P["ILYNDONMARY_GT"]["events"]): return
+    for i in ("ILYNDONMARY_GT", "ILYNDONRICHARDSR", "ILYNDONTHOMAS1811", "ILYNDONJOHN1783"):
+        P[i]["events"].insert(0, {"type": "RESI", "label": "Residence", "date": "20 Feb 1781", "sort": [1781, 2, 20], "place": "Gortrush, Fiddown, Kilkenny, Ireland", "note": "Lease to Andrew Oats of Fiddown (Registry of Deeds, memorial 227620)"})
+    for e in P["ILYNDONJOHN_GT"]["events"]:
+        if e["type"] == "DEAT": e.update(date="before Feb 1781", sort=[1781, 2, 19], note="His widow and sons let part of the farm without him on 20 February 1781 (memorial 227620); called deceased in April 1783 (memorial 237931)")
+    P["ILYNDONJOHN1857"]["events"].append({"type": "EVEN", "label": "Fined at petty sessions", "date": "14 Aug 1895", "sort": [1895, 8, 14], "place": "Portlaw, Waterford, Ireland", "note": "Probably him: John Lyndon, Gurtrush, drunk at Portlaw on 16 June 1895"})
+    P["ILYNDONJOHN1857"]["events"].sort(key=lambda e: e.get("sort") or [0])
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]
