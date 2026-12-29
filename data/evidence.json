@@ -6876,5 +6876,67 @@
   "h": 705,
   "url": "https://irishnewsarchive.com/?a=d&d=MEX19470523.1.3",
   "via": "Munster Express, 23 May 1947, page 3 (found by John McCarthy, 29 Dec 2026)"
+ },
+ {
+  "id": "ev-kickham-john-1839-coolquill",
+  "file": "media/evidence/kickham-john-1839-coolquill.jpg",
+  "thumb": "media/evidence/thumb/kickham-john-1839-coolquill.jpg",
+  "title": "John Kickham of Coolquill: baptism, Ballingarry, 3 May 1839",
+  "cat": "record",
+  "date": "3 May 1839",
+  "place": "Coolquill, Crohane, Tipperary, Ireland",
+  "desc": "Part of the register line: '& Cath Rice', sponsors Patk Kennedy and Judy Power, and the family's townland, 'Coolquil'.",
+  "year": 1839,
+  "people": [
+   "I262552579584",
+   "I262556942324",
+   "I262557481475"
+  ],
+  "prim": [],
+  "w": 1500,
+  "h": 100,
+  "url": "https://www.ancestry.com.au/search/collections/61039/records/4758767",
+  "via": "Catholic parish registers (National Library of Ireland), read on Ancestry, 29 Dec 2026"
+ },
+ {
+  "id": "ev-kickham-rice-marriage-1835",
+  "file": "media/evidence/kickham-rice-marriage-1835.jpg",
+  "thumb": "media/evidence/thumb/kickham-rice-marriage-1835.jpg",
+  "title": "Laurence Kickham and Catherine Rice: marriage, Callan, 26 February 1835",
+  "cat": "record",
+  "date": "26 Feb 1835",
+  "place": "Callan, Kilkenny Ireland",
+  "desc": "Witnesses John Rice and Mary Nolan. The place, 'T. Main', is probably Tullamaine, beside Callan. The payment of about 8 pounds 14 shillings is the largest on the page.",
+  "year": 1835,
+  "people": [
+   "I262556942324",
+   "I262557481475"
+  ],
+  "prim": [],
+  "w": 1290,
+  "h": 230,
+  "url": "https://www.ancestry.com.au/search/collections/61039/records/4503148",
+  "via": "Catholic parish registers (National Library of Ireland), read on Ancestry, 29 Dec 2026"
+ },
+ {
+  "id": "ev-kickham-laurence-1878-coolquill",
+  "file": "media/evidence/kickham-laurence-1878-coolquill.jpg",
+  "thumb": "media/evidence/thumb/kickham-laurence-1878-coolquill.jpg",
+  "title": "Laurence Kickham of Coolquill: baptism, Ballingarry, 26 October 1878",
+  "cat": "record",
+  "date": "26 Oct 1878",
+  "place": "Coolquill, Crohane, Tipperary, Ireland",
+  "desc": "'Laurence of Ned Kickham & Margt Maher', sponsors John and Kate Kickham, Coolquil. Ned is Edmond.",
+  "year": 1878,
+  "people": [
+   "IKICKHAMLAURENCE1879",
+   "IKICKHAMEDMOND1836",
+   "IMAHERMARGARET_CQ"
+  ],
+  "prim": [],
+  "w": 1088,
+  "h": 112,
+  "url": "https://www.ancestry.com.au/search/collections/61039/records/4766027",
+  "via": "Catholic parish registers (National Library of Ireland), read on Ancestry, 29 Dec 2026"
  }
 ]

@@ -142,4 +142,7 @@ The Laurence who married Catherine Rice in 1835 is a direct ancestor (`I26255694
 2. DONE 29 Dec: Griffith's Valuation (now at https://griffiths.librariesireland.ie): no Kickham in Crohane; the only Laurence is at Castlejohn, 1850.
 3. Tithe book, Crohane (when the National Archives site is back).
 4. Deed 520376, book 767, page 241 (1821), Edmund Kickham and his eldest son Thomas: any younger sons named.
-5. Ballingarry Catholic baptisms, about 1800 to 1815 (a Laurence, son of Edmund) and the 1840s (an Edmond, son of Laurence).
+5. DONE 29 Dec: Ballingarry, Callan and Mullinahone registers, through Ancestry's index (collection 61039) and page images. The index misreads Kickham as Kirkham, Kickam, Kicham and Hickham: search all of them. John's baptism in 1839 gives the townland, Coolquil. Bridget (1868) and Catherine (1873) married from Coolquil. No Laurence, son of Edmund, about 1800-1815 (Ballingarry starts in 1814), and no Edmond, son of Laurence, in the 1840s.
+   - Ancestry gives the parents of the 1816 Laurence as 'Laurence, Joan'. That is an indexing slip from the line above: the page reads 'Thos & Ellenor Neill'.
+   - Bulk OCR of the NLI registers was considered and dropped: handwritten, faint, and the site blocks automated reading.
+6. Civil marriages on irishgenealogy.ie: Thomas Brett and Bridget Kickham (Feb 1868), Martin Ryan and Catherine Kickham (Feb 1873). Each should name her father.

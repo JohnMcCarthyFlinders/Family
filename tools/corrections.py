@@ -3774,6 +3774,30 @@ def coolquill_marriage_29dec2026(d):
     P["IMAHERMARGARET_CQ"]["aka"] = ["Margaret Meagher"]
     P["I262556942324"]["events"].append({"type": "RESI", "label": "Residence", "date": "1850", "sort": [1850, 0, 0], "place": "Castlejohn, County Tipperary, Ireland", "note": "Griffith's Valuation, printed 1850: Lawrence Kickham, Castlejohn, Templemichael; lessor John Maher"})
 
+def coolquill_registers_29dec2026(d):
+    """Kickhams of Coolquill in the Ballingarry, Callan and Ballyneale registers. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IKICKHAMCATHERINE1841" in P: return
+    CQ, B = "Coolquill, Crohane, Tipperary, Ireland", "Ballingarry, County Tipperary, Ireland"
+    def ev(t, label, date, sort, place, n): return {"type": t, "label": label, "date": date, "sort": sort, "place": place, "note": n}
+    def person(pid, given, sur, sex, famc, fams, events): P[pid] = {"id": pid, "given": given, "surname": sur, "sex": sex, "famc": famc, "fams": fams, "events": events, "media": [], "aka": [], "cites": []}
+    for e in P["I262552579584"]["events"]:
+        if e.get("place") == "Coolgeric, County Tipperary, Ireland": e["place"] = CQ; e["note"] = "Baptised at Ballingarry; the register gives the townland, Coolquil"
+    F["F24"]["events"][0]["note"] = "Callan register: witnesses John Rice and Mary Nolan; place T. Main, probably Tullamaine"
+    P["I262556942324"]["events"].append(ev("RESI", "Residence", "3 May 1839", [1839, 5, 3], CQ, "Ballingarry register, baptism of his son John"))
+    person("IKICKHAMCATHERINE1841", "Catherine", "Kickham", "F", ["F24"], ["FRYANKICKHAM"], [ev("BAPM", "Baptism", "10 Jun 1841", [1841, 6, 10], B, "Ballingarry register: sponsors James Kickham and Mary Graham")])
+    c = F["F24"]["chil"]; c.insert(c.index("I262552579584") + 1, "IKICKHAMCATHERINE1841")
+    person("IRYANMARTIN_CQ", "Martin", "Ryan", "M", [], ["FRYANKICKHAM"], [])
+    person("IBRETTTHOMAS_CQ", "Thomas", "Brett", "M", [], ["FBRETTKICKHAM"], [])
+    F["FRYANKICKHAM"] = {"id": "FRYANKICKHAM", "husb": "IRYANMARTIN_CQ", "wife": "IKICKHAMCATHERINE1841", "chil": [], "events": [ev("MARR", "Marriage", "9 Feb 1873", [1873, 2, 9], B, "Ballingarry register: of Coolquil; witnesses Michael Ryan and Kate Cunningham")]}
+    F["FBRETTKICKHAM"] = {"id": "FBRETTKICKHAM", "husb": "IBRETTTHOMAS_CQ", "wife": "I262557481482", "chil": [], "events": [ev("MARR", "Marriage", "11 Feb 1868", [1868, 2, 11], B, "Ballingarry register: of Coolquil")]}
+    P["I262557481482"]["fams"].append("FBRETTKICKHAM")
+    P["I262557481482"]["events"] = [e for e in P["I262557481482"]["events"] if e["type"] != "MARR"]
+    b = P["IKICKHAMLAURENCE1879"]["events"][0]; b.update(type="BAPM", label="Baptism", date="26 Oct 1878", sort=[1878, 10, 26], place=B, note="Ballingarry register: parents Ned Kickham and Margaret Maher of Coolquil; sponsors John and Kate Kickham")
+    for pid, g, s, dt, so in [('IKICKHAMBRIDGET1871', 'Bridget', 'F', '1 Jan 1871', [1871, 1, 1]), ('IKICKHAMELLEN1875', 'Ellen', 'F', '11 Jul 1875', [1875, 7, 11]), ('IKICKHAMLAURENCE1878W', 'Laurence', 'M', '23 Jul 1878', [1878, 7, 23])]:
+        person(pid, g, "Kickham", s, ["FKICKHAMKELLY"], [], [ev("BAPM", "Baptism", dt, so, "Ballyneale, Tipperary, Ireland", "Ballyneale register (index): parents William and Catherine")])
+    F["FKICKHAMKELLY"]["chil"] = [k for k in ("IKICKHAMBRIDGET1871", "IKICKHAMELLEN1875", "IKICKHAMLAURENCE1878W")] + F["FKICKHAMKELLY"]["chil"]
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]

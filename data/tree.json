@@ -3728,7 +3728,7 @@
       5,
       3
      ],
-     "place": "Coolgeric, County Tipperary, Ireland",
+     "place": "Coolquill, Crohane, Tipperary, Ireland",
      "cites": [
       {
        "s": "S908282189"
@@ -3739,7 +3739,8 @@
       {
        "s": "S908238036"
       }
-     ]
+     ],
+     "note": "Baptised at Ballingarry; the register gives the townland, Coolquil"
     },
     {
      "type": "BIRT",
@@ -8678,6 +8679,18 @@
      ],
      "place": "Castlejohn, County Tipperary, Ireland",
      "note": "Griffith's Valuation, printed 1850: Lawrence Kickham, Castlejohn, Templemichael; lessor John Maher"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "3 May 1839",
+     "sort": [
+      1839,
+      5,
+      3
+     ],
+     "place": "Coolquill, Crohane, Tipperary, Ireland",
+     "note": "Ballingarry register, baptism of his son John"
     }
    ],
    "media": [],
@@ -10419,7 +10432,9 @@
    "famc": [
     "F24"
    ],
-   "fams": [],
+   "fams": [
+    "FBRETTKICKHAM"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -10431,19 +10446,6 @@
       22
      ],
      "place": "Ballingarry, County Tipperary, Ireland"
-    },
-    {
-     "type": "MARR",
-     "label": "Marriage",
-     "date": "11 Feb 1868",
-     "sort": [
-      1868,
-      0,
-      0
-     ],
-     "note": "Catholic parish register and Ireland Select Marriages (Ancestry): Bridget Kickham married Thomas Britt on 11 February 1868; a son Laurence Britt's baptism names them. Possible later records (not confirmed): a Bridget Britt married in the Thurles district in 1877, and a Bridget Britt, about 49, died in the Callan district in March quarter 1888.",
-     "src": "s5",
-     "place": "Ireland"
     }
    ],
    "media": [],
@@ -27780,16 +27782,16 @@
    "fams": [],
    "events": [
     {
-     "type": "BIRT",
-     "label": "Birth",
-     "date": "abt 1879",
+     "type": "BAPM",
+     "label": "Baptism",
+     "date": "26 Oct 1878",
      "sort": [
-      1879,
-      0,
-      0
+      1878,
+      10,
+      26
      ],
-     "place": "Tarsna, Crohane, Tipperary, Ireland",
-     "note": "From his census ages, 22 in 1901 and 32 in 1911"
+     "place": "Ballingarry, County Tipperary, Ireland",
+     "note": "Ballingarry register: parents Ned Kickham and Margaret Maher of Coolquil; sponsors John and Kate Kickham"
     },
     {
      "type": "RESI",
@@ -27877,6 +27879,144 @@
      ],
      "place": "Tarsna, Crohane, Tipperary, Ireland",
      "note": "1901 census, Tarsna: Patrick Kickham, 18, son"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKICKHAMCATHERINE1841": {
+   "id": "IKICKHAMCATHERINE1841",
+   "given": "Catherine",
+   "surname": "Kickham",
+   "sex": "F",
+   "famc": [
+    "F24"
+   ],
+   "fams": [
+    "FRYANKICKHAM"
+   ],
+   "events": [
+    {
+     "type": "BAPM",
+     "label": "Baptism",
+     "date": "10 Jun 1841",
+     "sort": [
+      1841,
+      6,
+      10
+     ],
+     "place": "Ballingarry, County Tipperary, Ireland",
+     "note": "Ballingarry register: sponsors James Kickham and Mary Graham"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IRYANMARTIN_CQ": {
+   "id": "IRYANMARTIN_CQ",
+   "given": "Martin",
+   "surname": "Ryan",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FRYANKICKHAM"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IBRETTTHOMAS_CQ": {
+   "id": "IBRETTTHOMAS_CQ",
+   "given": "Thomas",
+   "surname": "Brett",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FBRETTKICKHAM"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKICKHAMBRIDGET1871": {
+   "id": "IKICKHAMBRIDGET1871",
+   "given": "Bridget",
+   "surname": "Kickham",
+   "sex": "F",
+   "famc": [
+    "FKICKHAMKELLY"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BAPM",
+     "label": "Baptism",
+     "date": "1 Jan 1871",
+     "sort": [
+      1871,
+      1,
+      1
+     ],
+     "place": "Ballyneale, Tipperary, Ireland",
+     "note": "Ballyneale register (index): parents William and Catherine"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKICKHAMELLEN1875": {
+   "id": "IKICKHAMELLEN1875",
+   "given": "Ellen",
+   "surname": "Kickham",
+   "sex": "F",
+   "famc": [
+    "FKICKHAMKELLY"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BAPM",
+     "label": "Baptism",
+     "date": "11 Jul 1875",
+     "sort": [
+      1875,
+      7,
+      11
+     ],
+     "place": "Ballyneale, Tipperary, Ireland",
+     "note": "Ballyneale register (index): parents William and Catherine"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKICKHAMLAURENCE1878W": {
+   "id": "IKICKHAMLAURENCE1878W",
+   "given": "Laurence",
+   "surname": "Kickham",
+   "sex": "M",
+   "famc": [
+    "FKICKHAMKELLY"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BAPM",
+     "label": "Baptism",
+     "date": "23 Jul 1878",
+     "sort": [
+      1878,
+      7,
+      23
+     ],
+     "place": "Ballyneale, Tipperary, Ireland",
+     "note": "Ballyneale register (index): parents William and Catherine"
     }
    ],
    "media": [],
@@ -28316,6 +28456,7 @@
     "IKICKHAMEDMOND1836",
     "I262557481482",
     "I262552579584",
+    "IKICKHAMCATHERINE1841",
     "I262557481484"
    ],
    "events": [
@@ -28328,7 +28469,8 @@
       2,
       26
      ],
-     "place": "Callan, Kilkenny Ireland"
+     "place": "Callan, Kilkenny Ireland",
+     "note": "Callan register: witnesses John Rice and Mary Nolan; place T. Main, probably Tullamaine"
     }
    ]
   },
@@ -30893,6 +31035,9 @@
    "husb": "I262557481484",
    "wife": "IKELLYCATHERINE_K",
    "chil": [
+    "IKICKHAMBRIDGET1871",
+    "IKICKHAMELLEN1875",
+    "IKICKHAMLAURENCE1878W",
     "IKICKHAMJOHN1881"
    ],
    "events": [
@@ -30937,6 +31082,46 @@
      ],
      "place": "Grangemockler, Tipperary, Ireland",
      "note": "Civil marriage register, Carrick-on-Suir district, no. 14 (cima-2865910; read by John McCarthy): Edmund Kickham, 28, farmer, Coolquill, son of Laurence Kickham, farmer, deceased; Margaret Meagher, 27, Blenaleen, daughter of Patrick Meagher, farmer, deceased"
+    }
+   ]
+  },
+  "FRYANKICKHAM": {
+   "id": "FRYANKICKHAM",
+   "husb": "IRYANMARTIN_CQ",
+   "wife": "IKICKHAMCATHERINE1841",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "9 Feb 1873",
+     "sort": [
+      1873,
+      2,
+      9
+     ],
+     "place": "Ballingarry, County Tipperary, Ireland",
+     "note": "Ballingarry register: of Coolquil; witnesses Michael Ryan and Kate Cunningham"
+    }
+   ]
+  },
+  "FBRETTKICKHAM": {
+   "id": "FBRETTKICKHAM",
+   "husb": "IBRETTTHOMAS_CQ",
+   "wife": "I262557481482",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "11 Feb 1868",
+     "sort": [
+      1868,
+      2,
+      11
+     ],
+     "place": "Ballingarry, County Tipperary, Ireland",
+     "note": "Ballingarry register: of Coolquil"
     }
    ]
   }
