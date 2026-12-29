@@ -3943,6 +3943,64 @@ def callaghan_birth_29dec2026(d):
     if any(e["type"] == "BIRT" for e in p["events"]): return
     p["events"].insert(0, {"type": "BIRT", "label": "Birth", "date": "abt 1811", "sort": [1811, 0, 0], "note": "Aged 40 in the 1851 census at Graig, Kilworth, Co. Cork, with her husband Eugene Byrne. The index gives her mother as Johanna Callaghan"})
 
+def hints_round_29dec2026(d):
+    """Boston, Killeagh and Kinsale O'Neills, and Margaret and James Kickham, from Ancestry hints. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IDRUMMYWILLIAM" in P: return
+    SO, CA, KI, MU = "Somerville, Massachusetts, USA", "Carlisle, Massachusetts, USA", "Killeagh, Cork, Ireland", "Mullinahone, Tipperary, Ireland"
+    BO = "Boston, Massachusetts, USA"
+    def ev(p, t, label, date, sort, place, n, value=None):
+        e = {"type": t, "label": label, "date": date, "sort": sort, "note": n}
+        if place: e["place"] = place
+        if value: e["value"] = value
+        P[p]["events"].append(e)
+    def drop(p, t): P[p]["events"] = [e for e in P[p]["events"] if e["type"] != t]
+    def person(pid, given, sur, sex, famc=None):
+        P[pid] = {"id": pid, "given": given, "surname": sur, "sex": sex, "famc": [famc] if famc else [], "fams": [], "events": [], "media": [], "aka": [], "cites": []}
+        if famc: F[famc]["chil"].append(pid)
+    def fam(fid, h, w, events):
+        F[fid] = {"id": fid, "husb": h, "wife": w, "chil": [], "events": events}
+        P[h]["fams"].append(fid); P[w]["fams"].append(fid)
+    def marr(date, sort, place, n):
+        e = {"type": "MARR", "label": "Marriage", "date": date, "sort": sort, "note": n}
+        if place: e["place"] = place
+        return [e]
+    c, m, e, t, h = "IONEILLCATHERINE1883", "IONEILLMARGARET1876", "IONEILLEDWARDPHILIP", "IONEILLTHOMAS1881", "ICONDONHONORA"
+    P[c]["given"] = "Catherine Hanora"
+    drop(c, "BAPM")
+    ev(c, "BIRT", "Birth", "4 Nov 1883", [1883, 11, 4], BO, "Boston birth register, image read")
+    ev(c, "BAPM", "Baptism", "9 Dec 1883", [1883, 12, 9], "South Boston, Massachusetts, USA", "Written 12/9/1883; the index turns it into 12 September (Ancestry 61585/131618507)")
+    ev(c, "DEAT", "Death", "30 Mar 1948", [1948, 3, 30], None, "Find a Grave")
+    ev(c, "BURI", "Burial", "1948", [1948, 4, 0], "Newton Cemetery, Newton, Massachusetts, USA", "Find a Grave")
+    person("IDRUMMYWILLIAM", "William Henry", "Drummy", "M")
+    fam("FDRUMMY1911", "IDRUMMYWILLIAM", c, marr("8 Oct 1911", [1911, 10, 8], None, "Massachusetts marriage register, 1911 (index)"))
+    drop(m, "BIRT")
+    ev(m, "BIRT", "Birth", "3 Jan 1876", [1876, 1, 3], BO, "Massachusetts birth register (index)")
+    ev(m, "RESI", "Residence", "1930", [1930, 4, 1], CA, "Census 1930 (index), with her mother")
+    person("INAPIERWILLIAM", "William L.", "Napier", "M")
+    fam("FNAPIER1910", "INAPIERWILLIAM", m, marr("abt 1910", [1910, 0, 0], None, "She was 33 at marriage (census 1930, index)"))
+    ev(e, "RESI", "Residence", "1910", [1910, 4, 15], SO, "Census 1910 (index): widowed, with his mother")
+    person("IONEILLEDWARD1908", "Edward P.", "O'Neill", "M", "FONEILLEDWARDPH")
+    ev("IONEILLEDWARD1908", "BIRT", "Birth", "19 May 1908", [1908, 5, 19], BO, "Aged four days at death")
+    ev("IONEILLEDWARD1908", "DEAT", "Death", "23 May 1908", [1908, 5, 23], BO, "Boston death return no. 4955, St Mary's Hospital; image read")
+    ev("IOCONNORMARY1907", "DEAT", "Death", "bef Apr 1910", [1910, 4, 0], None, "Her husband was a widower in the 1910 census")
+    ev(t, "RESI", "Residence", "1910", [1910, 4, 15], SO, "Census 1910 (index), with his mother: labourer, machine shop")
+    ev(h, "RESI", "Residence", "1910", [1910, 4, 15], SO, "Census 1910 (index), Kingston Street: owner, with a mortgage")
+    ev(h, "RESI", "Residence", "1930", [1930, 4, 1], CA, "Census 1930 (index): aged 83, with her daughter Margaret Napier")
+    ev("IONEILLPATRICK_PH", "BIRT", "Birth", "11 May 1874", [1874, 5, 11], "Co Cork, Ireland", "Ireland, Select Births and Baptisms (index): parents Philip O'Neill and Ellen Keleher")
+    q = "IONEILLPHILIP_JR"
+    ev(q, "BAPM", "Baptism", "16 Apr 1880", [1880, 4, 16], KI, "Killeagh Catholic register (index)")
+    ev(q, "RESI", "Residence", "18 Apr 1926", [1926, 4, 18], KI, "Census 1926 (index)")
+    ev(q, "DEAT", "Death", "3 Aug 1966", [1966, 8, 3], None, "Find a Grave; no age given")
+    ev(q, "BURI", "Burial", "1966", [1966, 8, 4], KI, "Old Killeagh Cemetery (Find a Grave)")
+    ev("IONEILLPHILSR", "BIRT", "Birth", "1885", [1885, 0, 0], "Kinsale, Cork, Ireland", "Civil birth index, Kinsale, July to September 1885")
+    ev("IKICKHAMBETTY", "RESI", "Residence", "18 Apr 1926", [1926, 4, 18], "Templeshannon, Enniscorthy, Wexford, Ireland", "Census 1926 (index), with her parents")
+    ev("I262557482028", "RESI", "Tenant of 26 acres at Clashakenny under Charles Kickham's lease of 1790, 28 acres more, and a plot at Killaghy", "21 Feb 1851", [1851, 2, 21], MU, "Incumbered Estates rental, estate of William Despard")
+    person("IDUNNEJOHN1814", "John", "Dunne", "M")
+    ev("IDUNNEJOHN1814", "RESI", "Residence", "14 Aug 1814", [1814, 8, 14], "Kilmaganny, Kilkenny, Ireland", "Mullinahone marriage register")
+    fam("FDUNNE1814", "IDUNNEJOHN1814", "I262557482018", marr("14 Aug 1814", [1814, 8, 14], MU, "Mullinahone Catholic register, image read. Witnesses Michael and Mary Kickham and Michael Duggan"))
+
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]

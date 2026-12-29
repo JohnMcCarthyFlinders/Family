@@ -10873,7 +10873,9 @@
    "famc": [
     "F43"
    ],
-   "fams": [],
+   "fams": [
+    "FDUNNE1814"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -11061,6 +11063,18 @@
       2,
       16
      ],
+     "place": "Mullinahone, Tipperary, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Tenant of 26 acres at Clashakenny under Charles Kickham's lease of 1790, 28 acres more, and a plot at Killaghy",
+     "date": "21 Feb 1851",
+     "sort": [
+      1851,
+      2,
+      21
+     ],
+     "note": "Incumbered Estates rental, estate of William Despard",
      "place": "Mullinahone, Tipperary, Ireland"
     }
    ],
@@ -24418,6 +24432,18 @@
      ],
      "note": "Wrote on Gaelic games as 'Sliabh Ruadh' (Waterford News, 29 October 1937)",
      "value": "Journalist and writer"
+    },
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "1885",
+     "sort": [
+      1885,
+      0,
+      0
+     ],
+     "note": "Civil birth index, Kinsale, July to September 1885",
+     "place": "Kinsale, Cork, Ireland"
     }
    ],
    "media": [],
@@ -24478,7 +24504,55 @@
     "FONEILLPHILIP"
    ],
    "fams": [],
-   "events": [],
+   "events": [
+    {
+     "type": "BAPM",
+     "label": "Baptism",
+     "date": "16 Apr 1880",
+     "sort": [
+      1880,
+      4,
+      16
+     ],
+     "note": "Killeagh Catholic register (index)",
+     "place": "Killeagh, Cork, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "note": "Census 1926 (index)",
+     "place": "Killeagh, Cork, Ireland"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "3 Aug 1966",
+     "sort": [
+      1966,
+      8,
+      3
+     ],
+     "note": "Find a Grave; no age given"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "1966",
+     "sort": [
+      1966,
+      8,
+      4
+     ],
+     "note": "Old Killeagh Cemetery (Find a Grave)",
+     "place": "Killeagh, Cork, Ireland"
+    }
+   ],
    "media": [],
    "aka": [],
    "cites": []
@@ -24492,7 +24566,20 @@
     "FONEILLPHILIP"
    ],
    "fams": [],
-   "events": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "11 May 1874",
+     "sort": [
+      1874,
+      5,
+      11
+     ],
+     "note": "Ireland, Select Births and Baptisms (index): parents Philip O'Neill and Ellen Keleher",
+     "place": "Co Cork, Ireland"
+    }
+   ],
    "media": [],
    "aka": [],
    "cites": []
@@ -24530,6 +24617,18 @@
      "note": "Her mother's obituary, The Nationalist (Clonmel), 1 June 1940",
      "place": "Rathfarnham Abbey, Dublin, Ireland",
      "value": "Loreto nun, as Sister M. Eucharia"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "note": "Census 1926 (index), with her parents",
+     "place": "Templeshannon, Enniscorthy, Wexford, Ireland"
     }
    ],
    "media": [],
@@ -24690,6 +24789,30 @@
      ],
      "note": "Return of a death, City of Somerville, 1909, no. 833 (Ancestry 2101/2554154; image read 22 Dec 2026)",
      "place": "31 Kingston Street, Somerville, Massachusetts, USA"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1910",
+     "sort": [
+      1910,
+      4,
+      15
+     ],
+     "note": "Census 1910 (index), Kingston Street: owner, with a mortgage",
+     "place": "Somerville, Massachusetts, USA"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1930",
+     "sort": [
+      1930,
+      4,
+      1
+     ],
+     "note": "Census 1930 (index): aged 83, with her daughter Margaret Napier",
+     "place": "Carlisle, Massachusetts, USA"
     }
    ],
    "media": [],
@@ -24704,19 +24827,33 @@
    "famc": [
     "FONEILLTHOMAS"
    ],
-   "fams": [],
+   "fams": [
+    "FNAPIER1910"
+   ],
    "events": [
     {
      "type": "BIRT",
      "label": "Birth",
-     "date": "abt 1876",
+     "date": "3 Jan 1876",
      "sort": [
       1876,
-      0,
-      0
+      1,
+      3
      ],
-     "note": "1880 United States census, 126 Broadway, Boston (Ancestry 6742/44081404, index): aged 4",
-     "place": "South Boston, Massachusetts, USA"
+     "note": "Massachusetts birth register (index)",
+     "place": "Boston, Massachusetts, USA"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1930",
+     "sort": [
+      1930,
+      4,
+      1
+     ],
+     "note": "Census 1930 (index), with her mother",
+     "place": "Carlisle, Massachusetts, USA"
     }
    ],
    "media": [],
@@ -24746,6 +24883,18 @@
      ],
      "note": "Aged 29 at marriage in November 1907; 3 in 1880; baptised in South Boston in 1879 (Ancestry 61585/1282160, index)",
      "place": "South Boston, Massachusetts, USA"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1910",
+     "sort": [
+      1910,
+      4,
+      15
+     ],
+     "note": "Census 1910 (index): widowed, with his mother",
+     "place": "Somerville, Massachusetts, USA"
     }
    ],
    "media": [],
@@ -24800,6 +24949,18 @@
      ],
      "note": "Baptised 29 November 1881, South Boston (Ancestry 61585/131617474 and 131634957, index)",
      "place": "South Boston, Massachusetts, USA"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1910",
+     "sort": [
+      1910,
+      4,
+      15
+     ],
+     "note": "Census 1910 (index), with his mother: labourer, machine shop",
+     "place": "Somerville, Massachusetts, USA"
     }
    ],
    "media": [],
@@ -24808,25 +24969,62 @@
   },
   "IONEILLCATHERINE1883": {
    "id": "IONEILLCATHERINE1883",
-   "given": "Catherine",
+   "given": "Catherine Hanora",
    "surname": "O'Neill",
    "sex": "F",
    "famc": [
     "FONEILLTHOMAS"
    ],
-   "fams": [],
+   "fams": [
+    "FDRUMMY1911"
+   ],
    "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "4 Nov 1883",
+     "sort": [
+      1883,
+      11,
+      4
+     ],
+     "note": "Boston birth register, image read",
+     "place": "Boston, Massachusetts, USA"
+    },
     {
      "type": "BAPM",
      "label": "Baptism",
-     "date": "12 Sep 1883",
+     "date": "9 Dec 1883",
      "sort": [
       1883,
-      9,
-      12
+      12,
+      9
      ],
-     "note": "Ancestry 61585/131618507, index",
+     "note": "Written 12/9/1883; the index turns it into 12 September (Ancestry 61585/131618507)",
      "place": "South Boston, Massachusetts, USA"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "30 Mar 1948",
+     "sort": [
+      1948,
+      3,
+      30
+     ],
+     "note": "Find a Grave"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "1948",
+     "sort": [
+      1948,
+      4,
+      0
+     ],
+     "note": "Find a Grave",
+     "place": "Newton Cemetery, Newton, Massachusetts, USA"
     }
    ],
    "media": [],
@@ -24842,7 +25040,19 @@
    "fams": [
     "FONEILLEDWARDPH"
    ],
-   "events": [],
+   "events": [
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "bef Apr 1910",
+     "sort": [
+      1910,
+      4,
+      0
+     ],
+     "note": "Her husband was a widower in the 1910 census"
+    }
+   ],
    "media": [],
    "aka": [],
    "cites": []
@@ -28777,6 +28987,100 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "IDRUMMYWILLIAM": {
+   "id": "IDRUMMYWILLIAM",
+   "given": "William Henry",
+   "surname": "Drummy",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FDRUMMY1911"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "INAPIERWILLIAM": {
+   "id": "INAPIERWILLIAM",
+   "given": "William L.",
+   "surname": "Napier",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FNAPIER1910"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IONEILLEDWARD1908": {
+   "id": "IONEILLEDWARD1908",
+   "given": "Edward P.",
+   "surname": "O'Neill",
+   "sex": "M",
+   "famc": [
+    "FONEILLEDWARDPH"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "19 May 1908",
+     "sort": [
+      1908,
+      5,
+      19
+     ],
+     "note": "Aged four days at death",
+     "place": "Boston, Massachusetts, USA"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "23 May 1908",
+     "sort": [
+      1908,
+      5,
+      23
+     ],
+     "note": "Boston death return no. 4955, St Mary's Hospital; image read",
+     "place": "Boston, Massachusetts, USA"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IDUNNEJOHN1814": {
+   "id": "IDUNNEJOHN1814",
+   "given": "John",
+   "surname": "Dunne",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FDUNNE1814"
+   ],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "14 Aug 1814",
+     "sort": [
+      1814,
+      8,
+      14
+     ],
+     "note": "Mullinahone marriage register",
+     "place": "Kilmaganny, Kilkenny, Ireland"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -31581,7 +31885,9 @@
    "id": "FONEILLEDWARDPH",
    "husb": "IONEILLEDWARDPHILIP",
    "wife": "IOCONNORMARY1907",
-   "chil": [],
+   "chil": [
+    "IONEILLEDWARD1908"
+   ],
    "events": [
     {
      "type": "MARR",
@@ -31974,6 +32280,64 @@
      ],
      "place": "Gortrush, Fiddown, Kilkenny, Ireland",
      "note": "Marriage settlement, 3 April 1783 (Registry of Deeds, memorial 237931): portion 60 pounds"
+    }
+   ]
+  },
+  "FDRUMMY1911": {
+   "id": "FDRUMMY1911",
+   "husb": "IDRUMMYWILLIAM",
+   "wife": "IONEILLCATHERINE1883",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "8 Oct 1911",
+     "sort": [
+      1911,
+      10,
+      8
+     ],
+     "note": "Massachusetts marriage register, 1911 (index)"
+    }
+   ]
+  },
+  "FNAPIER1910": {
+   "id": "FNAPIER1910",
+   "husb": "INAPIERWILLIAM",
+   "wife": "IONEILLMARGARET1876",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "abt 1910",
+     "sort": [
+      1910,
+      0,
+      0
+     ],
+     "note": "She was 33 at marriage (census 1930, index)"
+    }
+   ]
+  },
+  "FDUNNE1814": {
+   "id": "FDUNNE1814",
+   "husb": "IDUNNEJOHN1814",
+   "wife": "I262557482018",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "14 Aug 1814",
+     "sort": [
+      1814,
+      8,
+      14
+     ],
+     "note": "Mullinahone Catholic register, image read. Witnesses Michael and Mary Kickham and Michael Duggan",
+     "place": "Mullinahone, Tipperary, Ireland"
     }
    ]
   }

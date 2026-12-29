@@ -7506,5 +7506,63 @@
   "h": 270,
   "url": "https://www.ancestry.com.au/imageviewer/collections/62076/images/62076_b959514-00177",
   "via": "Inland Revenue register of administrations, National Archives of Ireland (Ancestry)"
+ },
+ {
+  "id": "ev-kickham-margaret-1814-marriage",
+  "file": "media/evidence/kickham-margaret-1814-marriage.jpg",
+  "thumb": "media/evidence/thumb/kickham-margaret-1814-marriage.jpg",
+  "title": "Margaret Kickham and John Dunne: marriage, Mullinahone, 14 August 1814",
+  "cat": "record",
+  "date": "14 Aug 1814",
+  "place": "Mullinahone, Tipperary, Ireland",
+  "desc": "'14th. John Dunne of Kilmogany & Margt Kickham of Kilvemnon. Prest: Ml. Kickham, Mary Do. & Michl. Duggan. £5-0-0.'",
+  "year": 1814,
+  "people": [
+   "I262557482018"
+  ],
+  "prim": [],
+  "w": 1522,
+  "h": 300,
+  "url": "https://www.ancestry.com.au/mediaui-viewer/tree/198783144/person/122685804078/media/fce56095-5b77-46cc-b9b8-87dc3760576e",
+  "via": "Mullinahone Catholic register, National Library of Ireland (shared on Ancestry, 2025)"
+ },
+ {
+  "id": "ev-kickham-clashakenny-1851",
+  "file": "media/evidence/kickham-clashakenny-1851.jpg",
+  "thumb": "media/evidence/thumb/kickham-clashakenny-1851.jpg",
+  "title": "James and Edward Kickham in the rental of Clashakenny and Mullinahone, 1851",
+  "cat": "record",
+  "date": "21 Feb 1851",
+  "place": "Mullinahone, Tipperary, Ireland",
+  "desc": "Sale of William Despard's estate, Lot 3. James Kickham holds 26 acres by 'Lease dated April 24th, 1790, for 99 years', the lease made to Charles Kickham the blacksmith.",
+  "year": 1851,
+  "people": [
+   "I262557482028",
+   "I262557481718"
+  ],
+  "prim": [],
+  "w": 1450,
+  "h": 625,
+  "url": "https://www.ancestry.com.au/imageviewer/collections/61939/images/ire_lec_4506849_01112",
+  "via": "Incumbered Estates Court rentals, National Archives of Ireland (Ancestry)"
+ },
+ {
+  "id": "ev-kickham-killaghy-1851",
+  "file": "media/evidence/kickham-killaghy-1851.jpg",
+  "thumb": "media/evidence/thumb/kickham-killaghy-1851.jpg",
+  "title": "James Kickham in the rental of Killaghy, Mullinahone, 1851",
+  "cat": "record",
+  "date": "21 Feb 1851",
+  "place": "Mullinahone, Tipperary, Ireland",
+  "desc": "Same sale, Lot 1. James Kickham has 1a 1r 20p in Mullinahone, leased on 26 May 1843 for the lives of James and Charles Kickham and Thomas Brien, all living.",
+  "year": 1851,
+  "people": [
+   "I262557482028"
+  ],
+  "prim": [],
+  "w": 1324,
+  "h": 1140,
+  "url": "https://www.ancestry.com.au/imageviewer/collections/61939/images/ire_lec_4506849_01110",
+  "via": "Incumbered Estates Court rentals, National Archives of Ireland (Ancestry)"
  }
 ]

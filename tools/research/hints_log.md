@@ -97,3 +97,12 @@ Other members' trees offer Margaret Egan as Maria Power's mother (John Power's w
 - Added to Ancestry, 29 Dec 2026: Jane Cronyn 262825755524, Ann 262825755538 and Susanna 262825755549 (Gamble wives), John Lyndon 262825755570 and Mary 262825755576, Richard Rice 262825755617 and Bridget Healy 262825755636. Names only, plus Richard abt 1770 and John d. before Feb 1781.
 - Their hints. Accepted: Jane, Saunders's News-Letter 6 June 1786; Richard Rice, tithe 1827 and son John's death; Bridget Healy, John's death. Maybe: Richard Rice, Westcourt administration; Bridget Rice d. 1865. Ignored: Jane Cronyn alias Sowton, Jane Goldsmith Gamble, Richard D. Rice of Malone 1904. Member trees left.
 - 'Shared DNA origins' on a potential parent means shared regions, not a DNA match.
+
+## Recently added relatives, 29 Dec 2026
+- Accepted (citation only): Boston O'Neills: Thomas sr (death, marriage, grave), John (death, marriage, grave), Honora (1872 marriage, 1910, 1930), Margaret (birth, 1930), Edward Philip (1907 marriage, 1910), Thomas jr (birth, 1910), Catherine (birth, 1911 marriage, grave). Philip O'Neill's sons: Patrick (birth 1874), Philip (baptism 1880, 1926, grave). Phil O'Neill, Sliabh Ruadh (birth, death). Margaret Kickham (1814 marriage), Ellenor Neill (Mary's baptism), Betty Kickham (1926), Theobald and Deborah (burials), Catherine Kennington (baptism), Ralph Kennington (1860 marriage).
+- Accepting Catherine O'Neill's marriage also ADDED her husband William Henry Drummy to Ancestry. He is the right man and stays.
+- Ignored: John O'Neill, 1859 directory, San Francisco 1868, Youghal marriage 1867; Philip O'Neill, Dublin North birth.
+- Left: Patrick O'Neill, 1926 Midleton (age five years out) and prison register; James Kickham (1770-1823), Incumbered Estates: it is the later James (1800-1873); Edward Philip, Arlington 1920/1940 and grave (probable only); Ellenor Neill, 'Mrs Kirkham' of Philadelphia (wrong); Ellen O'Connor, Wisconsin and California (probably wrong); family trees.
+- Bridget Rice d. 1865: register read. Gowran district, 85, labourer's widow, informant Edward Nolan. NOT Bridget Healy.
+- Lead: Ralph Kennington in the Waterford News, 6 July 1889, page 4 (Newspapers.com 61111502, needs a subscription). Try Irish Newspaper Archives.
+- Lead: photograph of Phil O'Neill (Sliabh Ruadh) shared by Triona O'Neill on Ancestry, who has an O'Neill family tree. Ask before using it.
