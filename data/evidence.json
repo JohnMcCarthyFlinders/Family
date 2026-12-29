@@ -7734,7 +7734,7 @@
   "cat": "record",
   "date": "21 Sep 1787",
   "place": "Westcourt, Callan, Kilkenny, Ireland",
-  "desc": "Sketch pedigree from the lost will of Robert Rice of West Court, farmer. It shows his seven sons, his brother Michael of Waterford with sons Patrick and Robert, a sister who married John Croak, and an uncle, Patrick Rice. A later pencil note adds a cousin, Maurice Rice. Richard of Tullamaine is not named, so this does not prove that he was related.",
+  "desc": "Sketch pedigree from the lost will of Robert Rice of West Court, farmer. It shows his seven sons, his brother Michael of Waterford with sons Patrick and Robert, a sister who married John Croak, and an uncle, Patrick Rice. Pencil notes, which match an abstract of the will, add a cousin, Maurice Rice. Richard of Tullamaine is not named, so this does not prove that he was related.",
   "year": 1787,
   "people": [
    "IRICERICHARD1770"
@@ -7744,5 +7744,24 @@
   "h": 1295,
   "url": "https://catalogue.nli.ie/Record/vtls000541481",
   "via": "Sir William Betham's abstracts of Prerogative wills, new series vol. 22, page 376, image 191 (National Library of Ireland)"
+ },
+ {
+  "id": "ev-rice-patrick-1771-will-abstract",
+  "file": "media/evidence/rice-patrick-1771-will-abstract.jpg",
+  "thumb": "media/evidence/thumb/rice-patrick-1771-will-abstract.jpg",
+  "title": "Will of Patrick Rice, great-uncle of Blessed Edmund Rice, proved 1771",
+  "cat": "record",
+  "date": "21 Feb 1771",
+  "place": "Attateenoe, Coolaghmore, Kilkenny, Ireland",
+  "desc": "Notes from the lost will of Patrick Rice of 'Attitin', farmer. He names his brother Edmond and his nephew Robert Rice of Westcourt, with Robert's sons, the young Edmund among them. He also names nephews Richard, Michael, Laughlin and Maurice Rice. The nephew Richard was of an older generation than Richard of Tullamaine, and no link between them is proved.",
+  "year": 1771,
+  "people": [
+   "IRICERICHARD1770"
+  ],
+  "prim": [],
+  "w": 807,
+  "h": 986,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99L4-FQVB",
+  "via": "Sir William Betham's genealogical abstracts, wills, vol. 60, pages 43-44, no. 112 (National Archives of Ireland; FamilySearch film 7635220, images 222-223)"
  }
 ]
