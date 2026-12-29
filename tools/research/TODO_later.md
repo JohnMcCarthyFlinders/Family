@@ -141,10 +141,13 @@ The Laurence who married Catherine Rice in 1835 is a direct ancestor (`I26255694
 1. DONE 29 Dec: Edmond's marriage, 9 Feb 1875: father Laurence, farmer, deceased.
 2. DONE 29 Dec: Griffith's Valuation (now at https://griffiths.librariesireland.ie): no Kickham in Crohane; the only Laurence is at Castlejohn, 1850.
 3. Tithe book, Crohane (when the National Archives site is back).
-4. Deed 520376, book 767, page 241 (1821), Edmund Kickham and his eldest son Thomas: any younger sons named.
+4. DONE 29 Dec: deed 520376 read (FamilySearch 3Q9M-CSJN-494X-Y). Thomas is the 'eldest' son; no other son named. Farm: 96 acres, Garrysalla and Tarsna.
 5. DONE 29 Dec: Ballingarry, Callan and Mullinahone registers, through Ancestry's index (collection 61039) and page images. The index misreads Kickham as Kirkham, Kickam, Kicham and Hickham: search all of them. John's baptism in 1839 gives the townland, Coolquil. Bridget (1868) and Catherine (1873) married from Coolquil. No Laurence, son of Edmund, about 1800-1815 (Ballingarry starts in 1814), and no Edmond, son of Laurence, in the 1840s.
    - Ancestry gives the parents of the 1816 Laurence as 'Laurence, Joan'. That is an indexing slip from the line above: the page reads 'Thos & Ellenor Neill'.
    - Bulk OCR of the NLI registers was considered and dropped: handwritten, faint, and the site blocks automated reading.
 6. DONE 29 Dec: civil marriages of Bridget (cima-2973218) and Catherine (cima-2811139): both of Coolquill, father Laurence Kickham, farmer.
 7. James Kickham and Mary Ford of Coolquill (children Edward 1845, Mary 1847): probably Laurence's brother. Find his marriage, death and any later trace.
 8. Kickham deaths 1871-76 in Mullinahone (Catherine 75, James 73, Charles 60) and Hardbog (Thomas 77) read and set aside: not Coolquill people. Mary Kickham, widow of a labourer, 65, died at Castlejohn 8 Feb 1875 (cide-7611863), with Catherine Kickham present: possibly Laurence's second wife, Mary Bryan. Unproven.
+9. FamilySearch full text, +Kickham +Tipperary: 701 results. The search takes 20 to 30 seconds to load. Read: 1820 and 1824 (Edward Kickham, shopkeeper of Mullinahone, witness), 1821 (Coolquill), 1837 and 1838 (James Kickham buys Ballynaclough), 1847 (Catherine, daughter of James, marries John Nicholas Shee), 1856 (James sells land to John Murphy), 1857 (John, shopkeeper, Fethard Street), 1863 (Maria, daughter of John, marries James Cleary; Charles Kickham a trustee), 1894 and 1928 (Kilvemnon and Ballingarry). 1823 opened: the page mostly concerns other people, its Kickham entry not read. Not opened: 1858, 1863 (R7Q8), Land Records 1851-1879, the later deeds, and pages 2 to 8. +Castlejohn failed to load twice.
+10. Clonmel court books: the one hit opened is only 'Kickham Row', the street.
+11. Michael Kickham of Echuca, Victoria (living 1928), brother of Philip of Ballingarry: Victorian probate files appear in the same search.

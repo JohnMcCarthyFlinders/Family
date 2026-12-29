@@ -6999,5 +6999,25 @@
   "h": 120,
   "url": "https://www.ancestry.com.au/search/collections/61039/records/4760754",
   "via": "Catholic parish registers (National Library of Ireland), read on Ancestry, 29 Dec 2026"
+ },
+ {
+  "id": "ev-kickham-coolquill-deed-1821",
+  "file": "media/evidence/kickham-coolquill-deed-1821.jpg",
+  "thumb": "media/evidence/thumb/kickham-coolquill-deed-1821.jpg",
+  "title": "Edmund Kickham of Coolquill to his eldest son Thomas: deed of 1 February 1821",
+  "cat": "record",
+  "date": "1 Feb 1821",
+  "place": "Coolquill, Crohane, Tipperary, Ireland",
+  "desc": "For 100 pounds, and to advance Thomas in the world, Edmund gave him his farm of 96 acres at Garrysalla and Tarsna, with 13 milch cows, 3 heifers, yearlings, 4 horses and 40 sheep.",
+  "year": 1821,
+  "people": [
+   "I262556942324",
+   "IKICKHAMEDMOND1836"
+  ],
+  "prim": [],
+  "w": 1275,
+  "h": 704,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJN-494X-Y?view=fullText",
+  "via": "Registry of Deeds, Dublin, book 767, page 241, no. 520376 (FamilySearch full text, read 29 Dec 2026)"
  }
 ]
