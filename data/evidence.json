@@ -7652,7 +7652,7 @@
   "cat": "photo",
   "date": "before 1926",
   "place": "",
-  "desc": "Margaret, wife of John Power of Tobernabrone and mother of Hannah and Maria, who both married Kenningtons. Undated. The name is the sharer's.",
+  "desc": "Margaret, wife of John Power of Tobernabrone and mother of Hannah and Maria, who both married Kenningtons. Undated.",
   "year": 1925,
   "people": [
    "IPOWERMARGARET1858"
@@ -7663,6 +7663,47 @@
   "w": 1799,
   "h": 1349,
   "url": "https://www.ancestry.com.au/mediaui-viewer/tree/83244190/person/30542638548/media/28179b20-8875-46d1-8f7d-c73cc95e7aa4",
-  "via": "Shared on Ancestry by kate_allan428, 31 January 2018; used with permission"
+  "via": "Ancestry"
+ },
+ {
+  "id": "ev-photo-phil-oneill-sliabh-ruadh",
+  "file": "media/evidence/photo-phil-oneill-sliabh-ruadh.jpg",
+  "thumb": "media/evidence/thumb/photo-phil-oneill-sliabh-ruadh.jpg",
+  "title": "Phil O'Neill, 'Sliabh Ruadh'",
+  "cat": "photo",
+  "date": "before 1938",
+  "place": "",
+  "desc": "Undated.",
+  "year": 1937,
+  "people": [
+   "IONEILLPHILSR"
+  ],
+  "prim": [
+   "IONEILLPHILSR"
+  ],
+  "w": 1155,
+  "h": 1899,
+  "url": "https://www.ancestry.com.au/mediaui-viewer/tree/197882490/person/182577409931/media/5b516f53-d83e-4caa-a4c7-1965c53c9184",
+  "via": "Ancestry"
+ },
+ {
+  "id": "ev-headstone-kennington-michael-lorna-barrie",
+  "file": "media/evidence/headstone-kennington-michael-lorna-barrie.jpg",
+  "thumb": "media/evidence/thumb/headstone-kennington-michael-lorna-barrie.jpg",
+  "title": "Gravestone of Michael Kennington and Lorna L. Sweeney, Barrie Union Cemetery",
+  "cat": "headstone",
+  "date": "1964",
+  "place": "Barrie, Simcoe, Ontario, Canada",
+  "desc": "'Michael Kennington 1902-1964, beloved husband of Lorna L. Sweeney 1913-1995. Ever remembered.'",
+  "year": 1964,
+  "people": [
+   "IKENMICHAEL1902",
+   "ISWEENEYLORNA"
+  ],
+  "prim": [],
+  "w": 1306,
+  "h": 868,
+  "url": "https://www.ancestry.com.au/mediaui-viewer/tree/117878602/person/340177842150/media/5d013bcd-0b3c-45bd-819c-42c2ea495d3f",
+  "via": "Ancestry"
  }
 ]

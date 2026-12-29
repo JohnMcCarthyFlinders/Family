@@ -18429,6 +18429,29 @@
      ],
      "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Hannah Kennington, 42, head, farmer's wife (married 13 years, 9 children born, 7 living); Margaret 11, Ralph 10, Michael 9, Hannah 8, Roseanna 7, Robert 6, Richard 5. Her husband John was away on census night"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1964",
+     "sort": [
+      1964,
+      0,
+      0
+     ],
+     "note": "Gravestone, Barrie Union Cemetery"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "1964",
+     "sort": [
+      1964,
+      0,
+      0
+     ],
+     "note": "Gravestone, Barrie Union Cemetery",
+     "place": "Barrie, Simcoe, Ontario, Canada"
     }
    ],
    "media": [],
@@ -29527,7 +29550,30 @@
    "fams": [
     "FKENMICHAEL1935"
    ],
-   "events": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "1913",
+     "sort": [
+      1913,
+      0,
+      0
+     ],
+     "note": "Gravestone, Barrie Union Cemetery"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1995",
+     "sort": [
+      1995,
+      0,
+      0
+     ],
+     "note": "Gravestone, Barrie Union Cemetery"
+    }
+   ],
    "media": [],
    "aka": [],
    "cites": []

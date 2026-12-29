@@ -4077,6 +4077,17 @@ def powers_29dec2026(d):
     N[j] = [n.replace(" Annie Power sent a wreath, so she was probably still living and unmarried.", " Annie had died in 1950, so the Annie Power who sent a wreath was someone else.").replace(" His own parentage beyond William has not been looked for.", "") for n in N[j]]
 
 
+def michael_grave_29dec2026(d):
+    """Michael Kennington and Lorna Sweeney's gravestone, Barrie. Runs once."""
+    P, BA = d["people"], "Barrie, Simcoe, Ontario, Canada"
+    if any(e["type"] == "DEAT" for e in P["IKENMICHAEL1902"]["events"]): return
+    G = "Gravestone, Barrie Union Cemetery"
+    for p, t, label, date, y, place in (("IKENMICHAEL1902", "DEAT", "Death", "1964", 1964, None), ("IKENMICHAEL1902", "BURI", "Burial", "1964", 1964, BA), ("ISWEENEYLORNA", "BIRT", "Birth", "1913", 1913, None), ("ISWEENEYLORNA", "DEAT", "Death", "1995", 1995, None)):
+        e = {"type": t, "label": label, "date": date, "sort": [y, 0, 0], "note": G}
+        if place: e["place"] = place
+        P[p]["events"].append(e)
+
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]
