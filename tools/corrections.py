@@ -3836,6 +3836,21 @@ def kennington_full_text_29dec2026(d):
     F["FKENJOHN1829"]["events"].append({"type": "MARR", "label": "Marriage", "date": "before 1861", "sort": [1860, 0, 0], "place": "Indianapolis, Indiana, USA", "note": "Christ Church, Indianapolis (Dunn, Indiana and Indianans, 1919, page 1442). Their son Ralph was born in April 1861"})
     P["IKENRALPH1870_BG"]["events"].append({"type": "PROP", "label": "Property", "date": "4 Jul 1924", "sort": [1924, 7, 4], "place": "Ballyglassoon, Fiddown, Kilkenny, Ireland", "note": "Registered as owner of 5 acres 1 rood 16 perches, folio 9523 (Land Registry memorial)"})
 
+def carr_deed_29dec2026(d):
+    """The Carr and Daniel deed of 24 October 1892, sent by John. Runs once."""
+    P, F = d["people"], d["families"]
+    if P["ICARRMARYW"]["given"] == "Mary Alice": return
+    CC = "Curraghacronacon, Abbeyleix, Laois, Ireland"
+    N = "Deed (Registry of Deeds, 1893, no. 206): "
+    def ev(place, note): return {"type": "RESI", "label": "Residence", "date": "24 Oct 1892", "sort": [1892, 10, 24], "place": place, "note": N + note}
+    P["ICARRMARYW"]["given"] = "Mary Alice"; P["ICARRMARYW"]["aka"] = ["Mary Warren"]
+    P["ICARRMARYW"]["events"].append(ev(CC, "Mary Alice Carr otherwise Warren, wife of Henry Carr"))
+    P["ICARRHENRY1828"]["events"].insert(1, ev(CC, "Henry Carr, farmer, 'Curraghcronin otherwise Curraghnacronin otherwise Lisbigney'"))
+    P["I262552053402"]["events"].insert(1, ev(CC, "William Warren Carr, gentleman, with his wife Sarah"))
+    P["I262552053123"]["events"].append(ev(CC, "Sarah Carr otherwise Daniel"))
+    P["I262553955285"]["events"].insert(1, ev("Waterford, Ireland", "James T. Daniel, bank clerk, 4 The Manor"))
+    d["notes"]["I262552053402"] = [n.replace("The link to Mary Warren is a strong inference, not yet read from a baptism.", "The deed of 24 October 1892 calls him the son of Henry Carr and Mary Alice Carr otherwise Warren.") for n in d["notes"].get("I262552053402", [])]
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]

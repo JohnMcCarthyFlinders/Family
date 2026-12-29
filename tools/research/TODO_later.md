@@ -151,3 +151,9 @@ The Laurence who married Catherine Rice in 1835 is a direct ancestor (`I26255694
 9. FamilySearch full text, +Kickham +Tipperary: 701 results. The search takes 20 to 30 seconds to load. Read: 1820 and 1824 (Edward Kickham, shopkeeper of Mullinahone, witness), 1821 (Coolquill), 1837 and 1838 (James Kickham buys Ballynaclough), 1847 (Catherine, daughter of James, marries John Nicholas Shee), 1856 (James sells land to John Murphy), 1857 (John, shopkeeper, Fethard Street), 1863 (Maria, daughter of John, marries James Cleary; Charles Kickham a trustee), 1894 and 1928 (Kilvemnon and Ballingarry). 1823 opened: the page mostly concerns other people, its Kickham entry not read. Not opened: 1858, 1863 (R7Q8), Land Records 1851-1879, the later deeds, and pages 2 to 8. +Castlejohn failed to load twice.
 10. Clonmel court books: the one hit opened is only 'Kickham Row', the street.
 11. Michael Kickham of Echuca, Victoria (living 1928), brother of Philip of Ballingarry: Victorian probate files appear in the same search.
+
+## The Carr farm at Curraghacronacon (29 Dec 2026)
+The deed of 24 October 1892 (Registry of Deeds, 1893, no. 206; FamilySearch 3Q9M-CSVT-8S4D-N and -J) settles William Warren Carr's mother and shows that Henry and Mary Alice Carr had William Warren's farm. Spelled 'Curraghcronin' and 'Curraghnacronin': search those too.
+1. Valuation Office revision books, Curraghacronacon: when the farm passed from Warren to Carr (about when William Warren died), and who had it after 1894.
+2. FamilySearch full text: +Warren +Curraghnacronin, +Carr +Lisbigney, +Warren +Lisbigney.
+3. Probate or administration of Henry Carr, d. 30 September 1894, and of Mary Alice Carr.

@@ -712,6 +712,18 @@
      ],
      "place": "Raheenarran, Boolyglass, Kilkenny, Ireland",
      "note": "Census of Ireland 1926 (National Archives of Ireland), 18 April 1926: Sarah Carr, 57, widow, farmer, head; Arthur 27, married, assisting on his mother's farm; 'Mary' 26, married, assisting (she is Arthur's wife, entered as a daughter); William 21; Olivia 18; grandchildren William 2, Sarah 2 and Bridget 1. Church of Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "24 Oct 1892",
+     "sort": [
+      1892,
+      10,
+      24
+     ],
+     "place": "Curraghacronacon, Abbeyleix, Laois, Ireland",
+     "note": "Deed (Registry of Deeds, 1893, no. 206): Sarah Carr otherwise Daniel"
     }
    ],
    "media": [
@@ -1285,6 +1297,18 @@
        "s": "S908238036"
       }
      ]
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "24 Oct 1892",
+     "sort": [
+      1892,
+      10,
+      24
+     ],
+     "place": "Curraghacronacon, Abbeyleix, Laois, Ireland",
+     "note": "Deed (Registry of Deeds, 1893, no. 206): William Warren Carr, gentleman, with his wife Sarah"
     },
     {
      "type": "RESI",
@@ -8138,6 +8162,18 @@
       23
      ],
      "place": "Whitechurch, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "24 Oct 1892",
+     "sort": [
+      1892,
+      10,
+      24
+     ],
+     "place": "Waterford, Ireland",
+     "note": "Deed (Registry of Deeds, 1893, no. 206): James T. Daniel, bank clerk, 4 The Manor"
     },
     {
      "type": "RESI",
@@ -15939,6 +15975,18 @@
      "place": "Queen's County, Ireland"
     },
     {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "24 Oct 1892",
+     "sort": [
+      1892,
+      10,
+      24
+     ],
+     "place": "Curraghacronacon, Abbeyleix, Laois, Ireland",
+     "note": "Deed (Registry of Deeds, 1893, no. 206): Henry Carr, farmer, 'Curraghcronin otherwise Curraghnacronin otherwise Lisbigney'"
+    },
+    {
      "type": "DEAT",
      "label": "Death",
      "date": "30 Sep 1894",
@@ -15957,7 +16005,7 @@
   },
   "ICARRMARYW": {
    "id": "ICARRMARYW",
-   "given": "Mary",
+   "given": "Mary Alice",
    "surname": "Warren",
    "sex": "F",
    "famc": [
@@ -15966,9 +16014,24 @@
    "fams": [
     "FCARR1855"
    ],
-   "events": [],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "24 Oct 1892",
+     "sort": [
+      1892,
+      10,
+      24
+     ],
+     "place": "Curraghacronacon, Abbeyleix, Laois, Ireland",
+     "note": "Deed (Registry of Deeds, 1893, no. 206): Mary Alice Carr otherwise Warren, wife of Henry Carr"
+    }
+   ],
    "media": [],
-   "aka": [],
+   "aka": [
+    "Mary Warren"
+   ],
    "cites": []
   },
   "ICARRJOHNT1865": {
@@ -31639,7 +31702,7 @@
   "I262552053402": [
    "Marriage of William Warren Carr and Sarah Daniel: 9 Nov 1891 in Kilmoganny Church (Callan was the registration district).",
    "Death corrected from September 1922 at Carrick-on-Suir to 31 Mar 1922 at Raheenarran, from Valerie Daniels' notes on the Daniel family (2023).",
-   "Parents added: Henry Carr and Mary Warren, married at Abbeyleix on 6 December 1855. William's 1891 marriage names his father as Henry Carr, farmer; his middle name is Mary's maiden name; and he gave his birthplace as Lisbigney, in the Abbeyleix registration district. The link to Mary Warren is a strong inference, not yet read from a baptism.",
+   "Parents added: Henry Carr and Mary Warren, married at Abbeyleix on 6 December 1855. William's 1891 marriage names his father as Henry Carr, farmer; his middle name is Mary's maiden name; and he gave his birthplace as Lisbigney, in the Abbeyleix registration district. The deed of 24 October 1892 calls him the son of Henry Carr and Mary Alice Carr otherwise Warren.",
    "In 1920, some time before the middle of August, James Leahy and four other men of the 7th Battalion, Kilkenny Brigade, IRA, raided 'the Daniels and Carrs of Blackbog' for arms. The sons were said to have formed an anti-IRA group (Bureau of Military History, witness statement 1335, pages 9-11: https://bmh.militaryarchives.ie/reels/bmh/BMH.WS1335.pdf). At the Carrs' they took a shotgun, some cartridges and a revolver. The Carrs lived at Raheenarran, next door."
   ],
   "I262552053123": [
