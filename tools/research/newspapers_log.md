@@ -176,3 +176,4 @@ Searched with nothing found that is ours: "Maurice McCarthy" and "Jack McCarthy"
 
 ## 29 Dec 2026 (sent by John)
 - William (Billy) Kennington, farrier: Munster Express, 24 Oct 1975, p6 (MEX19751024.1.6). Doreen (Dodie) Kennington: Munster Express, 27 Apr 1984, p13 (MEX19840427.1.13). Text used; the cuttings are inside the 70-year limit (2046 and 2055), so not shown. Dodie's report names her nine children, now on the tree as living (names and links only). It also gives where each lived in 1984, which is left out.
+- James O'Neill and Sons, Kinsale (sent by John): best bread in Ireland, Kerry News, 10 Feb 1913, p4 (KNW19130210.1.4); farm catalogue, Skibbereen Eagle, 7 March 1914, p12 (SKE19140307.1.12). Both cuttings shown. Could be followed up: the firm's catalogue itself, and its later history.

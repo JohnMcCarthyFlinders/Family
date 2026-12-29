@@ -6700,5 +6700,43 @@
   "h": 250,
   "url": "https://www.irishmanuscripts.ie/digital/censusofireland1659/Census%20Of%20Ireland%201659.pdf",
   "via": "Pender, A Census of Ireland c.1659 (Irish Manuscripts Commission)"
+ },
+ {
+  "id": "ev-news-oneill-bread-1913",
+  "file": "media/evidence/news-oneill-bread-1913.jpg",
+  "thumb": "media/evidence/thumb/news-oneill-bread-1913.jpg",
+  "title": "'The best bread in Ireland': James O'Neill and Sons of Kinsale, Kerry News, 10 February 1913",
+  "cat": "record",
+  "date": "10 Feb 1913",
+  "place": "Kinsale, Cork, Ireland",
+  "desc": "The firm's machine-made bread took first prize, a gold medal and a diploma of honour in the all-Ireland class at the Birmingham Bread Exhibition, ahead of three Belfast bakeries.",
+  "year": 1913,
+  "people": [
+   "IONEILLJAMES1850"
+  ],
+  "prim": [],
+  "w": 990,
+  "h": 977,
+  "url": "https://irishnewsarchive.com/?a=d&d=KNW19130210.1.4",
+  "via": "Kerry News, 10 February 1913, page 4 (found by John McCarthy, 29 Dec 2026)"
+ },
+ {
+  "id": "ev-news-oneill-seeds-1914",
+  "file": "media/evidence/news-oneill-seeds-1914.jpg",
+  "thumb": "media/evidence/thumb/news-oneill-seeds-1914.jpg",
+  "title": "James O'Neill and Sons of Kinsale: the annual farm catalogue, Skibbereen Eagle, 7 March 1914",
+  "cat": "record",
+  "date": "7 Mar 1914",
+  "place": "Kinsale, Cork, Ireland",
+  "desc": "The paper praises the firm as a first-class seed warehouse, long trusted by the farmers of south and west Cork, and mentions its cheap Drogheda manures.",
+  "year": 1914,
+  "people": [
+   "IONEILLJAMES1850"
+  ],
+  "prim": [],
+  "w": 1057,
+  "h": 1447,
+  "url": "https://irishnewsarchive.com/?a=d&d=SKE19140307.1.12",
+  "via": "Skibbereen Eagle, 7 March 1914, page 12 (found by John McCarthy, 29 Dec 2026)"
  }
 ]
