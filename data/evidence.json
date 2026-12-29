@@ -7725,5 +7725,24 @@
   "h": 1246,
   "url": "https://www.familysearch.org/ark:/61903/3:1:939F-GMSH-4H?view=fullText",
   "via": "Tithe papers, National Archives of Ireland (FamilySearch)"
+ },
+ {
+  "id": "ev-rice-westcourt-pedigree-1787",
+  "file": "media/evidence/rice-westcourt-pedigree-1787.jpg",
+  "thumb": "media/evidence/thumb/rice-westcourt-pedigree-1787.jpg",
+  "title": "The family of Blessed Edmund Rice, from his father's will of 1787",
+  "cat": "record",
+  "date": "21 Sep 1787",
+  "place": "Westcourt, Callan, Kilkenny, Ireland",
+  "desc": "Sketch pedigree from the lost will of Robert Rice of West Court, farmer. It shows his seven sons, his brother Michael of Waterford with sons Patrick and Robert, a sister who married John Croak, and an uncle, Patrick Rice. A later pencil note adds a cousin, Maurice Rice. Richard of Tullamaine is not named, so this does not prove that he was related.",
+  "year": 1787,
+  "people": [
+   "IRICERICHARD1770"
+  ],
+  "prim": [],
+  "w": 1112,
+  "h": 1295,
+  "url": "https://catalogue.nli.ie/Record/vtls000541481",
+  "via": "Sir William Betham's abstracts of Prerogative wills, new series vol. 22, page 376, image 191 (National Library of Ireland)"
  }
 ]
