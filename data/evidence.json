@@ -7705,5 +7705,26 @@
   "h": 868,
   "url": "https://www.ancestry.com.au/mediaui-viewer/tree/117878602/person/340177842150/media/5d013bcd-0b3c-45bd-819c-42c2ea495d3f",
   "via": "Ancestry"
+ },
+ {
+  "id": "ev-rice-griffith-tullamaine-1849",
+  "file": "media/evidence/rice-griffith-tullamaine-1849.jpg",
+  "thumb": "media/evidence/thumb/rice-griffith-tullamaine-1849.jpg",
+  "title": "John and James Rice in Griffith's Valuation, Tullamaine, May 1849",
+  "cat": "record",
+  "date": "May 1849",
+  "place": "Tullamaine, Callan, Kilkenny, Ireland",
+  "desc": "No. 6: John and James Rice, each with a house, offices and land, share just over 100 acres held from Viscount Ashbrook. John also holds no. 11 and lets no. 10 and two small houses.",
+  "year": 1849,
+  "people": [
+   "IRICEJOHN1802",
+   "IRICEJAMES_TM",
+   "IRICERICHARD1770"
+  ],
+  "prim": [],
+  "w": 1360,
+  "h": 1130,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8K-ZNXY?view=fullText",
+  "via": "Primary Valuation of Ireland, Tullamaine parish, page 42 (FamilySearch; found by John McCarthy, 29 Dec 2026)"
  }
 ]

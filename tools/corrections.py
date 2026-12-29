@@ -4088,6 +4088,17 @@ def michael_grave_29dec2026(d):
         P[p]["events"].append(e)
 
 
+def rice_griffith_29dec2026(d):
+    """John and James Rice at Tullamaine in Griffith's Valuation, 1849. Runs once."""
+    P, F, TU = d["people"], d["families"], "Tullamaine, Callan, Kilkenny, Ireland"
+    if "IRICEJAMES_TM" in P: return
+    P["IRICEJAMES_TM"] = {"id": "IRICEJAMES_TM", "given": "James", "surname": "Rice", "sex": "M", "famc": ["FRICETULLAMAINE"], "fams": [], "events": [], "media": [], "aka": [], "cites": []}
+    F["FRICETULLAMAINE"]["chil"].append("IRICEJAMES_TM")
+    n = "Griffith's Valuation, Tullamaine (Ashbrook), no. 6: John and James Rice, 100 acres 1 rood 18 perches, from Viscount Ashbrook"
+    P["IRICEJAMES_TM"]["events"].append({"type": "RESI", "label": "Residence", "date": "May 1849", "sort": [1849, 5, 0], "place": TU, "note": n})
+    P["IRICEJOHN1802"]["events"].append({"type": "RESI", "label": "Residence", "date": "May 1849", "sort": [1849, 5, 0], "place": TU, "note": n + ". He also held no. 11, 14 acres 2 roods 37 perches"})
+
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]

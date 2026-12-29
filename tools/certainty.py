@@ -34,6 +34,7 @@ OVERRIDES = {
     "IONEILLEDWARD1908>IONEILLEDWARDPHILIP": ("proven", "Boston death return, 23 May 1908, which gives his parents and their address, 31 Kingston Street, Somerville."),
     "IONEILLEDWARD1908>IOCONNORMARY1907": ("proven", "Boston death return, 23 May 1908, which gives his parents and their address, 31 Kingston Street, Somerville."),
     "I262557482028>I262557481718": ("probable", "In 1851 James held the 26 acres under the lease made to Charles in 1790, and had the house plot too, so he was very probably his son and heir."),
+    "IRICEJAMES_TM>*": ("probable", "In 1849 James shared with John Rice, what was probably Richard's farm of 1827. Other researchers name him as a son. No record states it."),
     "IONEILLEDWARDPHILIP>IONEILLTHOMAS1842": ("proven", "His Somerville marriage (1907) names Thomas O'Neill and Norah Condon."),
     "IONEILLEDWARDPHILIP>ICONDONHONORA": ("proven", "His Somerville marriage (1907) names Thomas O'Neill and Norah Condon."),
     "IONEILLTHOMAS1881>IONEILLTHOMAS1842": ("proven", "South Boston baptism index names Thomas O'Neil and Hanora Condon."),

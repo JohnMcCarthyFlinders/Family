@@ -28987,6 +28987,18 @@
      ],
      "note": "Queensland death index, no. 1297: father Richard Rice, mother Bridget Healy",
      "place": "Gympie, Queensland, Australia"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "May 1849",
+     "sort": [
+      1849,
+      5,
+      0
+     ],
+     "place": "Tullamaine, Callan, Kilkenny, Ireland",
+     "note": "Griffith's Valuation, Tullamaine (Ashbrook), no. 6: John and James Rice, 100 acres 1 rood 18 perches, from Viscount Ashbrook. He also held no. 11, 14 acres 2 roods 37 perches"
     }
    ],
    "media": [],
@@ -29572,6 +29584,33 @@
       0
      ],
      "note": "Gravestone, Barrie Union Cemetery"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IRICEJAMES_TM": {
+   "id": "IRICEJAMES_TM",
+   "given": "James",
+   "surname": "Rice",
+   "sex": "M",
+   "famc": [
+    "FRICETULLAMAINE"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "May 1849",
+     "sort": [
+      1849,
+      5,
+      0
+     ],
+     "place": "Tullamaine, Callan, Kilkenny, Ireland",
+     "note": "Griffith's Valuation, Tullamaine (Ashbrook), no. 6: John and James Rice, 100 acres 1 rood 18 perches, from Viscount Ashbrook"
     }
    ],
    "media": [],
@@ -32738,7 +32777,8 @@
    "wife": "IHEALYBRIDGET_TM",
    "chil": [
     "IRICEJOHN1802",
-    "I262557481475"
+    "I262557481475",
+    "IRICEJAMES_TM"
    ],
    "events": []
   },
