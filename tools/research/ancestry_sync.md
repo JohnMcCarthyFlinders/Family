@@ -386,3 +386,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - [ ] 28 Dec 2026: add Lynn McCarthy (d. about 2000), daughter of Robert Gerald McCarthy and Catherine Kickham, sister of Rory. Named with him in their father's death notice, 3 May 1967.
   - John, later on 28 Dec: Shayle is living, of the Briscoes of Harristown (by the Kilmogue dolmen, Leac an Scáil); William died very young. Schools' Collection vol. 0842 p. 176 puts the dolmen on Dick Briscoe's land; how Dick was related to her is not known.
 - [ ] 29 Dec 2026: add Shayle's parents, Joseph Rivers Briscoe (abt 1882 to Aug 1970) and Ida Barnes (d. 1944), of Harristown House. Burials of James (262552727415) and Maggie (262552727468) Kennington: Graigavine.
+- [ ] 29 Dec 2026: Billy (William Henry) Kennington: died Oct 1975, buried Piltown 14 Oct 1975, farrier (Munster Express, 24 Oct 1975, p6).

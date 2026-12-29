@@ -173,3 +173,6 @@ Essay: `tools/essays/kenningtons_of_indianapolis.py`. All from Ancestry unless s
 
 Second pass (24 Dec 2026): the American tour of 1936. Read: Cork Examiner 9 May 1936 p10 (team list, Manhattan); Evening Echo 9 May 1936 p8 (portraits, "T. McCarthy") and 25 May p8; Irish Independent 25 May p16; Kerryman 30 May scan p23 (first match, line-ups, team picture) and 6 June scan p23 (second match; one mention of McCarthy, no line-up); Limerick Leader 10 and 13 June (homecoming). Not read: Irish Press 18 and 19 May, Limerick Leader 9 May p15.
 Searched with nothing found that is ours: "Maurice McCarthy" and "Jack McCarthy" with Kilfinane hurling 1922-1950; Kilfinane camogie McCarthy 1920-1950; Kilfinane tennis or golf "Miss McCarthy" 1920-1950; "Tommy McCarthy" Kilfinane New York 1938-1968 (first pages of results only for the larger sets). Limerick library's profiles of Denis Grimes and Michael Downes, by text recognition, which is poor: no mention of McCarthy found.
+
+## 29 Dec 2026 (sent by John)
+- William (Billy) Kennington, farrier: Munster Express, 24 Oct 1975, p6 (MEX19751024.1.6). Doreen (Dodie) Kennington: Munster Express, 27 Apr 1984, p13 (MEX19840427.1.13). Text used; the cuttings are inside the 70-year limit (2046 and 2055), so not shown. Dodie's report names her nine children: not put on the site or in this file, because they may be living.

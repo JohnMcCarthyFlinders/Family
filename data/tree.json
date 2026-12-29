@@ -23183,14 +23183,26 @@
     {
      "type": "DEAT",
      "label": "Death",
-     "date": "abt Oct 1975",
+     "date": "Oct 1975",
      "sort": [
       1975,
       10,
       0
      ],
-     "note": "The Nationalist, 8 November 1975; buried at Piltown",
+     "note": "Munster Express, 24 October 1975, page 6: died aged 58; also The Nationalist, 8 November 1975",
      "place": "The Avenue, Piltown, Kilkenny, Ireland"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "14 Oct 1975",
+     "sort": [
+      1975,
+      10,
+      14
+     ],
+     "place": "Piltown, Kilkenny, Ireland",
+     "note": "Munster Express, 24 October 1975, page 6: service in Piltown Church 'on Tuesday of last week', which was 14 October, and burial in the adjoining cemetery"
     }
    ],
    "media": [],
@@ -31204,7 +31216,8 @@
   "IKENPHYLLIS1926": [
    "Added 20 Dec 2026 from the 1926 census as the infant daughter of Ralph Kennington, blacksmith, of Ballyglassoon. Not attached to the tree, because Ralph himself is not yet placed.",
    "Mrs Phyllis Saunders, living in England, in January 1975 (her mother's obituary, Kilkenny People, 3 January 1975).",
-   "First for knitting among the Piltown schoolchildren in September 1937, aged 11 (Munster Express, 17 September 1937, page 5), and a special prize for sewing in 1938 (2 September 1938, page 5). Danced a hornpipe with her sisters at the Christmas party of 1934."
+   "First for knitting among the Piltown schoolchildren in September 1937, aged 11 (Munster Express, 17 September 1937, page 5), and a special prize for sewing in 1938 (2 September 1938, page 5). Danced a hornpipe with her sisters at the Christmas party of 1934.",
+   "Mrs Phyllis Saunders, The Avenue, Piltown, in October 1975 (Munster Express, 24 October 1975, page 6). Her mother's obituary that January had her living in England."
   ],
   "IKENMAY1912": [
    "Added 20 Dec 2026 as a PROBABLE daughter of James Kennington and Hannah Power. In the 1926 census she is 14, a granddaughter whose father is dead, living at Tobernabrone, Fiddown. Tobernabrone is where Hannah Power's own family farmed in 1901, and James was dead by 1926, so she fits. Her birth register entry would confirm it."
@@ -31435,19 +31448,23 @@
   ],
   "IKENETHEL1915": [
    "Known as Etta; Mrs Dawson, living in England, in January 1975 (her mother's obituary, Kilkenny People, 3 January 1975).",
-   "Second for white pot bread at the Piltown show, September 1935 (Munster Express, 20 September 1935, page 5)."
+   "Second for white pot bread at the Piltown show, September 1935 (Munster Express, 20 September 1935, page 5).",
+   "Mrs Ettie Dawson, of Oxford, in October 1975 (Munster Express, 24 October 1975, page 6)."
   ],
   "IKENEMILY1920": [
    "Mrs Emilie Bates, living in England, in January 1975 (her mother's obituary). First for sewing at Piltown School in 1933 (Munster Express, 15 September 1933).",
    "First prize for bread at the Piltown show in 1936 and 1937 (Munster Express, 18 September 1936 and 17 September 1937, page 5), and captain of the Carrick technical school camogie team in November 1936 (Munster Express, 20 November 1936, page 8).",
-   "Scored Carrick technical school's only point, from a seventy, as captain against Mooncoin in November 1936 (Munster Express, 20 November 1936, page 8). Third for apples in the Colonel Vaughan class, September 1934 (Munster Express, 7 September 1934, page 8)."
+   "Scored Carrick technical school's only point, from a seventy, as captain against Mooncoin in November 1936 (Munster Express, 20 November 1936, page 8). Third for apples in the Colonel Vaughan class, September 1934 (Munster Express, 7 September 1934, page 8).",
+   "Mrs Emily Bates, of Reigate, Surrey, in October 1975 (Munster Express, 24 October 1975, page 6)."
   ],
   "IKENJOHN1921": [
    "'Johnny' was working in Britain and home on holiday in November 1947, just as his father died (Munster Express, 28 November 1947); living in England in January 1975.",
-   "Probably the J. Kennington of Piltown in the Carrick technical school boys' team that beat Mooncoin, late November 1936 (Munster Express, 4 December 1936, page 5)."
+   "Probably the J. Kennington of Piltown in the Carrick technical school boys' team that beat Mooncoin, late November 1936 (Munster Express, 4 December 1936, page 5).",
+   "Living at Newbury in October 1975 (Munster Express, 24 October 1975, page 6, which puts Newbury in Wiltshire; it is in Berkshire)."
   ],
   "IKENWILLIAM1917": [
-   "Known as Billy. He bought a house at Kilmanahan from the Earl of Bessborough on 18 March 1947 (Munster Express, 24 September 1948)."
+   "Known as Billy. He bought a house at Kilmanahan from the Earl of Bessborough on 18 March 1947 (Munster Express, 24 September 1948).",
+   "A farrier, of 'a family associated with the business of farrier in the district for generations'. He carried on the trade after his father Ralph died in 1947, up to his last illness. Brother of John (Newbury), Olive O'Dea (Kilmeaden), Emily Bates (Reigate), Ettie Dawson (Oxford) and Phyllis Saunders (The Avenue). Service by Precentor R. J. Hazelton (Munster Express, 24 October 1975, page 6)."
   ],
   "I262566991156": [
    "He farmed at Corloughan with his wife; a son was born on 3 October 1940 (Kilkenny People, 26 October 1940). The third Piltown ploughing match was held in his field in January 1944. He sold Corloughan, 58 acres, in autumn 1945, bought a small farm at Bawnreigh, Tullahought, and sold that too in December 1946, with a clearance sale in January 1947 (Munster Express). He died in Yorkshire in 1986.",
@@ -31606,6 +31623,9 @@
   "IMCCJUSTIN1893": [
    "His statement of 21 March 1952 (Bureau of Military History, WS 659) says he was born at Kilfinane in 1893 and went to St Munchin's College, Limerick. Secretary of the Kilfinane Sinn Fein club and Gaelic League branch from 1917; quartermaster of the company in 1918; on outpost duty at the attacks on Ballylanders and Kilmallock barracks; joined the East Limerick column in July 1920; commanded the battalion from October 1920, and a battalion column of fifteen from May 1921 to the Truce. He was then a civil servant. Text read by machine from the PDF, 24 Dec 2026.",
    "Not the Justin of Ballyeagogue, a farmer's son of 11 in 1911. That boy's father, Justin H., aged 65 in 1926, may be another son of Henry (died 1871): Patrick H. and Thomas H. have the same initial. No record says so."
+  ],
+  "IJONESDOREEN": [
+   "Report of her death, Munster Express, 27 April 1984, page 13: died in St Patrick's Hospital, Waterford, after a brief illness, survived by three sons and six daughters and by her brother, the Rev. Warren Jones of Lisburn, Co. Antrim, who assisted Canon Hazelton at the funeral in Piltown Church. The children's names are left off because they may be living."
   ]
  },
  "corrections": [

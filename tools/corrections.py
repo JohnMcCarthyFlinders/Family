@@ -3682,6 +3682,20 @@ def briscoe_29dec2026(d):
     note("I262552727415", "Buried at Graigavine with others of the family. A granddaughter of Percy thought his parents were at Fiddown (29 Dec 2026); the newspaper of 1961 says Graigavine, a couple of miles away.")
     note("I262558352597", "Family tradition at the Avenue, passed on in December 2026, is that the first Kenningtons were in Waterford and are buried in a graveyard high on the right of the road from Waterford to Piltown, marked by a very large cross. The Waterford part agrees with the records of his marriage and his first children. The graveyard may be Rathkieran, near Mooncoin, where the family were buried from the 1760s to the 1850s, but the cross has not been identified.")
 
+def munster_express_29dec2026(d):
+    """Two Munster Express reports sent by John: William the farrier (1975) and Doreen Kennington (1984). Runs once."""
+    P = d["people"]
+    W = "Munster Express, 24 October 1975, page 6"
+    for e in P["IKENWILLIAM1917"]["events"]:
+        if e["type"] == "DEAT": e.update(date="Oct 1975", sort=[1975, 10, 0], note=f"{W}: died aged 58; also The Nationalist, 8 November 1975")
+    P["IKENWILLIAM1917"]["events"].append({"type": "BURI", "label": "Burial", "date": "14 Oct 1975", "sort": [1975, 10, 14], "place": "Piltown, Kilkenny, Ireland", "note": f"{W}: service in Piltown Church 'on Tuesday of last week', which was 14 October, and burial in the adjoining cemetery"})
+    note("IKENWILLIAM1917", f"A farrier, of 'a family associated with the business of farrier in the district for generations'. He carried on the trade after his father Ralph died in 1947, up to his last illness. Brother of John (Newbury), Olive O'Dea (Kilmeaden), Emily Bates (Reigate), Ettie Dawson (Oxford) and Phyllis Saunders (The Avenue). Service by Precentor R. J. Hazelton ({W}).")
+    note("IKENETHEL1915", f"Mrs Ettie Dawson, of Oxford, in October 1975 ({W}).")
+    note("IKENEMILY1920", f"Mrs Emily Bates, of Reigate, Surrey, in October 1975 ({W}).")
+    note("IKENJOHN1921", f"Living at Newbury in October 1975 ({W}, which puts Newbury in Wiltshire; it is in Berkshire).")
+    note("IKENPHYLLIS1926", f"Mrs Phyllis Saunders, The Avenue, Piltown, in October 1975 ({W}). Her mother's obituary that January had her living in England.")
+    note("IJONESDOREEN", "Report of her death, Munster Express, 27 April 1984, page 13: died in St Patrick's Hospital, Waterford, after a brief illness, survived by three sons and six daughters and by her brother, the Rev. Warren Jones of Lisburn, Co. Antrim, who assisted Canon Hazelton at the funeral in Piltown Church. The children's names are left off because they may be living.")
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]
