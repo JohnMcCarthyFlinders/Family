@@ -4001,6 +4001,82 @@ def hints_round_29dec2026(d):
     fam("FDUNNE1814", "IDUNNEJOHN1814", "I262557482018", marr("14 Aug 1814", [1814, 8, 14], MU, "Mullinahone Catholic register, image read. Witnesses Michael and Mary Kickham and Michael Duggan"))
 
 
+def powers_29dec2026(d):
+    """The Powers of Tobernabrone and Ballygown, and Ralph and Michael Kennington in Ontario, from Ancestry hints. Runs once."""
+    P, F, N = d["people"], d["families"], d["notes"]
+    if "IPOWERMICHAEL_BG" in P: return
+    TB, BG, PC = "Tobernabrone, Fiddown, Kilkenny, Ireland", "Ballygowan, Fiddown, Kilkenny, Ireland", "Piltown Church, Piltown, Kilkenny, Ireland"
+    BA = "Barrie, Simcoe, Ontario, Canada"
+    def ev(p, t, label, date, sort, place, n, value=None):
+        e = {"type": t, "label": label, "date": date, "sort": sort, "note": n}
+        if place: e["place"] = place
+        if value: e["value"] = value
+        P[p]["events"].append(e)
+    def drop(p, t): P[p]["events"] = [e for e in P[p]["events"] if e["type"] != t]
+    def person(pid, given, sur, sex, famc=None):
+        P[pid] = {"id": pid, "given": given, "surname": sur, "sex": sex, "famc": [famc] if famc else [], "fams": [], "events": [], "media": [], "aka": [], "cites": []}
+        if famc: F[famc]["chil"].append(pid)
+    def fam(fid, h, w, events, chil=()):
+        F[fid] = {"id": fid, "husb": h, "wife": w, "chil": list(chil), "events": events}
+        P[h]["fams"].append(fid); P[w]["fams"].append(fid)
+        for c in chil: P[c]["famc"] = [fid]
+    def marr(date, sort, place, n): return {"type": "MARR", "label": "Marriage", "date": date, "sort": sort, "place": place, "note": n}
+    j, m, a, an, k, mi, w = "IPOWERJOHN1859", "IPOWERMARGARET1858", "IPOWERANNEHANNAH", "IPOWERANNIE1889", "IPOWERKATHLEEN_TB", "IPOWERMICHAEL_TB", "IPOWERWILLIAM_TB"
+    r, mk = "IKENRALPH1900", "IKENMICHAEL1902"
+    person("IPOWERMICHAEL_BG", "Michael", "Power", "M")
+    ev("IPOWERMICHAEL_BG", "OCCU", "Occupation", "20 Sep 1881", [1881, 9, 20], BG, "Named in his daughter Margaret's marriage register", "Farmer")
+    person("IEGANHANNAH", "Hannah", "Egan", "F")
+    fam("FPOWERMICHAEL_BG", "IPOWERMICHAEL_BG", "IEGANHANNAH", [], [m, a])
+    F["FPOWERJOHN"]["events"].append(marr("20 Sep 1881", [1881, 9, 20], PC, "Civil marriage register, image read. Witnesses John Barry and John Egan"))
+    ev(m, "RESI", "Residence", "2 Apr 1911", [1911, 4, 2], TB, "Census 1911 (index), house 11")
+    ev(m, "DEAT", "Death", "bef Mar 1926", [1926, 3, 0], TB, "Civil death index, Thomastown, January to March 1926, aged 68")
+    drop(j, "DEAT")
+    ev(j, "RESI", "Residence", "18 Apr 1926", [1926, 4, 18], TB, "Census 1926 (index): widower, 67, with Kathleen and Michael")
+    ev(j, "DEAT", "Death", "14 Apr 1955", [1955, 4, 14], TB, "Civil death register, image read: widower, 96, retired farmer; informant his son Michael")
+    ev("IPOWERWILLIAM1825", "RESI", "Residence", "2 Apr 1911", [1911, 4, 2], TB, "Census 1911 (index), where he is 95")
+    drop(a, "BIRT")
+    ev(a, "BIRT", "Birth", "8 Sep 1868", [1868, 9, 8], "Whitechurch, Kilkenny, Ireland", "Ireland, Select Births and Baptisms (index): Anne, daughter of Michael Power and Hannah Egan")
+    drop(an, "BIRT")
+    ev(an, "BIRT", "Birth", "17 Dec 1888", [1888, 12, 17], TB, "Civil birth register, image read")
+    ev(an, "RESI", "Residence", "2 Apr 1911", [1911, 4, 2], "Corloughan, Fiddown, Kilkenny, Ireland", "Census 1911 (index): visitor, dressmaker, in James and Hannah Kennington's house")
+    ev(an, "DEAT", "Death", "17 Dec 1950", [1950, 12, 17], None, "Cemetery record, and civil death index, Dublin South")
+    ev(an, "BURI", "Burial", "19 Dec 1950", [1950, 12, 19], "Deansgrange Burial Ground, Dublin, Ireland", "Cemetery record (index)")
+    person("IGILLJOSEPH", "Joseph", "Gill", "M")
+    ev("IGILLJOSEPH", "OCCU", "Occupation", "18 Aug 1914", [1914, 8, 18], None, "Marriage register; of Kilcock, Co. Kildare, son of Richard Gill, farmer", "Gardener")
+    fam("FGILL1914", "IGILLJOSEPH", an, [marr("18 Aug 1914", [1914, 8, 18], "Kilternan, Dublin, Ireland", "Civil marriage register, image read")])
+    ev(k, "BIRT", "Birth", "15 Apr 1900", [1900, 4, 15], TB, "Civil birth register, image read")
+    person("IMURRAYJAMES1932", "James", "Murray", "M")
+    ev("IMURRAYJAMES1932", "OCCU", "Occupation", "30 Nov 1932", [1932, 11, 30], None, "Marriage register; of 3 Benburb Street, Dublin, son of Francis Murray, farmer", "Shopkeeper")
+    fam("FMURRAY1932", "IMURRAYJAMES1932", k, [marr("30 Nov 1932", [1932, 11, 30], "D\u00fan Laoghaire, Dublin, Ireland", "Civil marriage register, St Michael's, image read")])
+    ev(mi, "BIRT", "Birth", "28 Oct 1890", [1890, 10, 28], TB, "Civil birth register, image read")
+    ev(mi, "DEAT", "Death", "9 Feb 1972", [1972, 2, 9], None, "Find a Grave; probably him")
+    ev(mi, "BURI", "Burial", "1972", [1972, 2, 10], "Piltown Church of Ireland, Kilkenny, Ireland", "Find a Grave; probably him")
+    P[w]["given"] = "William Henry"
+    P[w].setdefault("aka", []).append("William H. Powers")
+    ev(w, "BIRT", "Birth", "14 Jun 1902", [1902, 6, 14], TB, "Illinois naturalisation record and draft card (index)")
+    ev(w, "NATU", "Naturalisation", "21 Oct 1937", [1937, 10, 21], "Chicago, Cook, Illinois, USA", "Naturalisation index")
+    ev(w, "OCCU", "Occupation", "1950", [1950, 4, 1], "Bremen Township, Cook, Illinois, USA", "Census 1950 (index)", "Express marker, Railway Express")
+    ev(w, "DEAT", "Death", "1983", [1983, 0, 0], None, "Find a Grave")
+    ev(w, "BURI", "Burial", "1983", [1983, 12, 0], "Terre Haute, Indiana, USA", "Roselawn Memorial Park (Find a Grave)")
+    person("IPOWERSJOSEPHINE", "Josephine A.", "", "F")
+    fam("FPOWERS1930", w, "IPOWERSJOSEPHINE", [marr("9 Jun 1930", [1930, 6, 9], "Valparaiso, Indiana, USA", "Illinois naturalisation record (index)")])
+    person("IPOWERLIZZIE1895", "Elizabeth (Lizzie)", "Power", "F", "FPOWERJOHN")
+    ev("IPOWERLIZZIE1895", "BIRT", "Birth", "abt 1895", [1895, 0, 0], TB, "Aged 6 in 1901 and 15 in 1911 (census index)")
+    ev(r, "MILI", "Military service", "16 Jul 1922", [1922, 7, 16], "Kilkenny, Ireland", "National Army census, November 1922: volunteer, Military Police; next of kin Mrs H. Kennington, Ballygowan")
+    ev(r, "IMMI", "Immigration", "2 May 1925", [1925, 5, 2], "Quebec, Canada", "Canadian passenger list (index): from Cobh, bound for Craigvale, Ontario")
+    ev(r, "OCCU", "Occupation", "1940", [1940, 0, 0], BA, "Voters list, Simcoe North", "Yard foreman")
+    ev(r, "DEAT", "Death", "1969", [1969, 0, 0], None, "Find a Grave")
+    ev(r, "BURI", "Burial", "1969", [1969, 1, 0], BA, "Barrie Union Cemetery (Find a Grave)")
+    person("IJOHNSTONELIZABETH1905", "Elizabeth", "Johnston", "F")
+    ev("IJOHNSTONELIZABETH1905", "BIRT", "Birth", "abt 1905", [1905, 0, 0], "Scotland", "Aged 28 at marriage")
+    fam("FKENRALPH1933", r, "IJOHNSTONELIZABETH1905", [marr("15 Jun 1933", [1933, 6, 15], BA, "Ontario marriage certificate, image read. Witnesses Michael Kennington and Margaret Johnston")])
+    person("ISWEENEYLORNA", "Lorna Lillian", "Sweeney", "F")
+    fam("FKENMICHAEL1935", mk, "ISWEENEYLORNA", [marr("2 Oct 1935", [1935, 10, 2], "Churchill, Simcoe, Ontario, Canada", "Ontario marriages (index)")])
+    N["IKENRALPH1839"] = [n.replace("third for a heifer calf, 1902;", "third for a heifer calf, 1902; first for a dairy cow in milk, 1903;").replace("6 September 1902 and 10 September 1904; Waterford News, 9 September 1904", "6 September 1902 and 10 September 1904; Waterford News, 18 September 1903 and 9 September 1904") for n in N["IKENRALPH1839"]]
+    N[an] = []
+    N[j] = [n.replace(" Annie Power sent a wreath, so she was probably still living and unmarried.", " Annie had died in 1950, so the Annie Power who sent a wreath was someone else.").replace(" His own parentage beyond William has not been looked for.", "") for n in N[j]]
+
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]

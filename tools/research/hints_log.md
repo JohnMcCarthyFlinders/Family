@@ -84,8 +84,7 @@ Next on resuming:
 Born in Ireland about 1823-27; parents Henry and Margaret (1882 marriage register). Married (1) Bridget O'Brien, July 1854, Boston; (2) Mary Hession, 4 Sep 1882. Children: Amanda (c. 1856-1869), William Henry (16 Dec 1856-28 Oct 1882), Edward (11 Jan 1859), George B. McClellan (12 Mar 1862). Iron foundry worker, 254 West Third Street, South Boston, in 1880, a widower of 53. An Edward, father Harry, d. Boston 2 Jul 1895 (age given as 59) may be him.
 The parents' names match Henry Kennington and Margaret Lindon (m. 1810), parents of Moses of Worcester. No record gives his county, so he is a good lead and no more. The 1882 register image was read: moulder, 55, born Ireland, parents Henry and Margaret, HIS THIRD MARRIAGE. So the first was to Ann Stone, 3 Jan 1848, Boston, and he is the moulder of 28 in Boston Ward 12 in 1850 with Ann and a son Charles E., 1. An 1855 household (Edward 28, Mary 25, Anna 2 months, Ward 2) does not fit and may be another man. NEXT: the 1895 death register image, a naturalisation, and Boston Catholic marriage registers (July 1854 and Sept 1882 often name the home parish).
 
-### Powers of Tobernabrone: hints not yet reviewed
-Other members' trees offer Margaret Egan as Maria Power's mother (John Power's wife) and Maria Stephenson as John's mother. No record seen. To check: John Power's marriage, c. 1883, civil register. John Power 262823366695 has 11 hints, Maria 262823388208 has 10, Olive 262823388241 has 7.
+### Powers of Tobernabrone: done 29 Dec 2026, see below
 
 ## Recently added direct ancestors, 29 Dec 2026
 - Accepted (citation only): Henry Carr (death 1894, marriage 1855, John Thomas's baptism); Mary Warren (marriage, baptism); Kate O'Neill (1868 marriage register, Find a Grave); Edmund O'Neill (death, Find a Grave, Philip's baptism); Bridget Callaghan (1851 census: aged 40, mother Johanna); Margaret Mara (Walsh baptism); Ellen Quaid (Ellen Dillon's baptism).
@@ -106,3 +105,11 @@ Other members' trees offer Margaret Egan as Maria Power's mother (John Power's w
 - Bridget Rice d. 1865: register read. Gowran district, 85, labourer's widow, informant Edward Nolan. NOT Bridget Healy.
 - Lead: Ralph Kennington in the Waterford News, 6 July 1889, page 4 (Newspapers.com 61111502, needs a subscription). Try Irish Newspaper Archives.
 - Lead: photograph of Phil O'Neill (Sliabh Ruadh) shared by Triona O'Neill on Ancestry, who has an O'Neill family tree. Ask before using it.
+
+## Powers of Tobernabrone and Ballygown, 29 Dec 2026
+- Accepted (citation only, no person or fact added): John (1901, 1911, 1926); Margaret (1901, 1911, death index 1926); William senior (1901); Maria (1901, 1915 marriage, 1926); Annie (1901, 1911, 1926, death, burial, grave); Kathleen (1901, 1911, 1926); Michael (school 1902, 1911, 1926, grave 1972); William Henry (1911, border crossing, three naturalisation, draft card, 1940, 1950, grave); Anne Hannah (birth 1868, 1901, 1911, 1926, death 1948, son Ralph's marriage); Olive (all six); Ralph b. 1900 (1901, 1911, National Army twice, passenger list, marriage, voters list, grave); Michael b. 1902 (1911, 1935 marriage).
+- Ignored: John Power, 1882 Waterford marriage, 1881 Farnborough, 1824 marriage; Maria, Tipperary 1911, Canada 1925, Ightermurragh grave; Annie, 1911 Dublin marriage; Kathleen, 1935 death and Kilkenny birth; William, Callan birth; Michael, Carlow 1901 and Thomastown birth; Anne Hannah, 1896 marriage.
+- Left: Maria, a birth index for a Gladys Kennington, mother Power (she had only six children by 1926, all known); Annie, New York 1909 and the Cheshire baptism of her son Cyril; Kathleen Murray d. 1987; Indiana certificate for William H. Powers; Ralph, 'Ralph Bennington' 1934.
+- Leads: Robert and Michael Power of Ballygown (greyhounds); Lizzie Power b. c. 1895; relationship of Mary Egan, 70, on the 1911 form; Maria Stephenson as mother of John Power (trees only).
+- kate_allan428 on Ancestry shared the register images and a photograph of Margaret Power. Worth a message: probably a descendant. Rachel's Family Tree has a photograph of Michael Kennington (1902-1964).
+- 1889: Irish Newspaper Archives does not have the Waterford News for that year (John, 29 Dec 2026), so the 6 July 1889 item needs Newspapers.com or a library.

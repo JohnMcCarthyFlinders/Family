@@ -7564,5 +7564,84 @@
   "h": 640,
   "url": "https://www.ancestry.com.au/imageviewer/collections/61939/images/ire_lec_4506849_01110",
   "via": "Incumbered Estates Court rentals, National Archives of Ireland (Ancestry)"
+ },
+ {
+  "id": "ev-power-john-margaret-1881-marriage",
+  "file": "media/evidence/power-john-margaret-1881-marriage.jpg",
+  "thumb": "media/evidence/thumb/power-john-margaret-1881-marriage.jpg",
+  "title": "John Power and Margaret Power: marriage, Piltown Church, 20 September 1881",
+  "cat": "record",
+  "date": "20 Sep 1881",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "John, 22, of Tobernabrone, son of William Power, farmer. Margaret, 23, of Ballygown, daughter of Michael Power, farmer. Witnesses John Barry and John Egan.",
+  "year": 1881,
+  "people": [
+   "IPOWERJOHN1859",
+   "IPOWERMARGARET1858"
+  ],
+  "prim": [],
+  "w": 1552,
+  "h": 490,
+  "url": "https://www.ancestry.com.au/mediaui-viewer/tree/83244190/person/30542638532/media/8c1049a5-abd1-4c0b-b2dc-aa29be1c48b0",
+  "via": "Civil marriage register (shared on Ancestry by kate_allan428, 2018)"
+ },
+ {
+  "id": "ev-kennington-power-1915-marriage",
+  "file": "media/evidence/kennington-power-1915-marriage.jpg",
+  "thumb": "media/evidence/thumb/kennington-power-1915-marriage.jpg",
+  "title": "Ralph Kennington and Maria Power: marriage, Piltown Church, 10 April 1915",
+  "cat": "record",
+  "date": "10 Apr 1915",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Ralph, farmer and blacksmith, of Ballyglassoon, son of Richard Kennington, blacksmith. Maria of Tobernabrone, daughter of John Power, farmer. Witnesses Michael and Kathleen Power.",
+  "year": 1915,
+  "people": [
+   "IKENRALPH1870_BG",
+   "IPOWERMARIA1894"
+  ],
+  "prim": [],
+  "w": 944,
+  "h": 310,
+  "url": "https://www.ancestry.com.au/mediaui-viewer/tree/83244190/person/30552504264/media/89dd847f-420e-4c60-9a4b-200056c7855a",
+  "via": "Civil marriage register (shared on Ancestry by kate_allan428, 2017)"
+ },
+ {
+  "id": "ev-kennington-ralph-1933-barrie-marriage",
+  "file": "media/evidence/kennington-ralph-1933-barrie-marriage.jpg",
+  "thumb": "media/evidence/thumb/kennington-ralph-1933-barrie-marriage.jpg",
+  "title": "Ralph Kennington and Elizabeth Johnston: marriage, Barrie, Ontario, 15 June 1933",
+  "cat": "record",
+  "date": "15 Jun 1933",
+  "place": "Barrie, Simcoe, Ontario, Canada",
+  "desc": "Ralph, 33, hotel porter, son of John Kennington and Hannah Power. His brother Michael, of Stroud, Ontario, was a witness.",
+  "year": 1933,
+  "people": [
+   "IKENRALPH1900",
+   "IKENMICHAEL1902"
+  ],
+  "prim": [],
+  "w": 1589,
+  "h": 805,
+  "url": "https://www.ancestry.com.au/imageviewer/collections/7921/images/45716_83024005548_1623-00655",
+  "via": "Archives of Ontario, marriage licences and certificates (Ancestry)"
+ },
+ {
+  "id": "ev-news-kennington-ralph-1903-dairy-cow",
+  "file": "media/evidence/news-kennington-ralph-1903-dairy-cow.jpg",
+  "thumb": "media/evidence/thumb/news-kennington-ralph-1903-dairy-cow.jpg",
+  "title": "Ralph Kennington's dairy cow takes first prize: Waterford News, 18 September 1903",
+  "cat": "record",
+  "date": "18 Sep 1903",
+  "place": "Piltown, Kilkenny, Ireland",
+  "desc": "Class 31, for farmers valued at 30 pounds and under: best dairy cow in milk, first prize, Ralph Kennington, Ballyglassoon.",
+  "year": 1903,
+  "people": [
+   "IKENRALPH1839"
+  ],
+  "prim": [],
+  "w": 1771,
+  "h": 584,
+  "url": "https://irishnewsarchive.com/?a=d&d=WNS19030918.1.2",
+  "via": "Waterford News and Star, 18 September 1903, page 2 (Irish Newspaper Archives; found by John McCarthy, 29 Dec 2026)"
  }
 ]

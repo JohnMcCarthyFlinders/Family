@@ -18034,21 +18034,13 @@
    "given": "Anne Hannah",
    "surname": "Power",
    "sex": "F",
-   "famc": [],
+   "famc": [
+    "FPOWERMICHAEL_BG"
+   ],
    "fams": [
     "FKENJOHN1897"
    ],
    "events": [
-    {
-     "type": "BIRT",
-     "label": "Birth",
-     "date": "abt 1868",
-     "sort": [
-      1868,
-      0,
-      0
-     ]
-    },
     {
      "type": "BURI",
      "label": "Burial",
@@ -18107,6 +18099,18 @@
      ],
      "note": "Irish Independent, 28 October 1948, page 1",
      "place": "Ballygowan, Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "8 Sep 1868",
+     "sort": [
+      1868,
+      9,
+      8
+     ],
+     "note": "Ireland, Select Births and Baptisms (index): Anne, daughter of Michael Power and Hannah Egan",
+     "place": "Whitechurch, Kilkenny, Ireland"
     }
    ],
    "media": [],
@@ -18207,7 +18211,9 @@
    "famc": [
     "FKENJOHN1897"
    ],
-   "fams": [],
+   "fams": [
+    "FKENRALPH1933"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -18253,6 +18259,66 @@
      ],
      "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
      "note": "Census of Ireland, National Archives of Ireland (census.nationalarchives.ie), 1911: Hannah Kennington, 42, head, farmer's wife (married 13 years, 9 children born, 7 living); Margaret 11, Ralph 10, Michael 9, Hannah 8, Roseanna 7, Robert 6, Richard 5. Her husband John was away on census night"
+    },
+    {
+     "type": "MILI",
+     "label": "Military service",
+     "date": "16 Jul 1922",
+     "sort": [
+      1922,
+      7,
+      16
+     ],
+     "note": "National Army census, November 1922: volunteer, Military Police; next of kin Mrs H. Kennington, Ballygowan",
+     "place": "Kilkenny, Ireland"
+    },
+    {
+     "type": "IMMI",
+     "label": "Immigration",
+     "date": "2 May 1925",
+     "sort": [
+      1925,
+      5,
+      2
+     ],
+     "note": "Canadian passenger list (index): from Cobh, bound for Craigvale, Ontario",
+     "place": "Quebec, Canada"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1940",
+     "sort": [
+      1940,
+      0,
+      0
+     ],
+     "note": "Voters list, Simcoe North",
+     "place": "Barrie, Simcoe, Ontario, Canada",
+     "value": "Yard foreman"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1969",
+     "sort": [
+      1969,
+      0,
+      0
+     ],
+     "note": "Find a Grave"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "1969",
+     "sort": [
+      1969,
+      1,
+      0
+     ],
+     "note": "Barrie Union Cemetery (Find a Grave)",
+     "place": "Barrie, Simcoe, Ontario, Canada"
     }
    ],
    "media": [],
@@ -18327,7 +18393,9 @@
    "famc": [
     "FKENJOHN1897"
    ],
-   "fams": [],
+   "fams": [
+    "FKENMICHAEL1935"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -22445,18 +22513,6 @@
      "note": "Census 1901 (Tobernabrone house 3): John Power, 42, farmer, in his widowed father William's household, with his wife Margaret, 43"
     },
     {
-     "type": "DEAT",
-     "label": "Death",
-     "date": "abt 15 Apr 1955",
-     "sort": [
-      1955,
-      4,
-      15
-     ],
-     "note": "Munster Express, 22 April 1955, page 8: died at his residence, Tobernabrone, aged 96, 'practically the oldest inhabitant in the southern area'. Taken to church on the Saturday, 16 April",
-     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland"
-    },
-    {
      "type": "BURI",
      "label": "Burial",
      "date": "16 Apr 1955",
@@ -22467,6 +22523,30 @@
      ],
      "note": "Munster Express, 22 April 1955, page 8: service at Piltown Church on Saturday evening, read by the Rev. Mr Waterstone, then burial at Fiddown",
      "place": "Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "18 Apr 1926",
+     "sort": [
+      1926,
+      4,
+      18
+     ],
+     "note": "Census 1926 (index): widower, 67, with Kathleen and Michael",
+     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "14 Apr 1955",
+     "sort": [
+      1955,
+      4,
+      14
+     ],
+     "note": "Civil death register, image read: widower, 96, retired farmer; informant his son Michael",
+     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland"
     }
    ],
    "media": [],
@@ -22478,7 +22558,9 @@
    "given": "Margaret",
    "surname": "Power",
    "sex": "F",
-   "famc": [],
+   "famc": [
+    "FPOWERMICHAEL_BG"
+   ],
    "fams": [
     "FPOWERJOHN"
    ],
@@ -22505,6 +22587,30 @@
      ],
      "place": "Tobernabrone, Fiddown, Kilkenny, Ireland",
      "note": "Census 1901: Margaret Power, 43, daughter-in-law in William Power's household at Tobernabrone"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "note": "Census 1911 (index), house 11",
+     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "bef Mar 1926",
+     "sort": [
+      1926,
+      3,
+      0
+     ],
+     "note": "Civil death index, Thomastown, January to March 1926, aged 68",
+     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland"
     }
    ],
    "media": [],
@@ -22519,20 +22625,10 @@
    "famc": [
     "FPOWERJOHN"
    ],
-   "fams": [],
+   "fams": [
+    "FGILL1914"
+   ],
    "events": [
-    {
-     "type": "BIRT",
-     "label": "Birth",
-     "date": "abt 1889",
-     "sort": [
-      1889,
-      0,
-      0
-     ],
-     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland",
-     "note": "Aged 12 in the 1901 census"
-    },
     {
      "type": "RESI",
      "label": "Residence",
@@ -22544,6 +22640,53 @@
      ],
      "place": "Tobernabrone, Fiddown, Kilkenny, Ireland",
      "note": "Census 1901: Annie Power, 12, at Tobernabrone"
+    },
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "17 Dec 1888",
+     "sort": [
+      1888,
+      12,
+      17
+     ],
+     "note": "Civil birth register, image read",
+     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "note": "Census 1911 (index): visitor, dressmaker, in James and Hannah Kennington's house",
+     "place": "Corloughan, Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "17 Dec 1950",
+     "sort": [
+      1950,
+      12,
+      17
+     ],
+     "note": "Cemetery record, and civil death index, Dublin South"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "19 Dec 1950",
+     "sort": [
+      1950,
+      12,
+      19
+     ],
+     "note": "Cemetery record (index)",
+     "place": "Deansgrange Burial Ground, Dublin, Ireland"
     }
    ],
    "media": [],
@@ -22583,6 +22726,18 @@
      ],
      "place": "Tobernabrone, Fiddown, Kilkenny, Ireland",
      "note": "Census 1901 (Tobernabrone house 3): William Power, 76, widower, farmer, head, with his son John, John's wife Margaret, two daughters, four grandchildren and his brother Richard, 60. Church of Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "note": "Census 1911 (index), where he is 95",
+     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland"
     }
    ],
    "media": [],
@@ -24199,22 +24354,124 @@
     "FPOWERJOHN"
    ],
    "fams": [],
-   "events": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "28 Oct 1890",
+     "sort": [
+      1890,
+      10,
+      28
+     ],
+     "note": "Civil birth register, image read",
+     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "9 Feb 1972",
+     "sort": [
+      1972,
+      2,
+      9
+     ],
+     "note": "Find a Grave; probably him"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "1972",
+     "sort": [
+      1972,
+      2,
+      10
+     ],
+     "note": "Find a Grave; probably him",
+     "place": "Piltown Church of Ireland, Kilkenny, Ireland"
+    }
+   ],
    "media": [],
    "cites": []
   },
   "IPOWERWILLIAM_TB": {
    "id": "IPOWERWILLIAM_TB",
-   "given": "William",
+   "given": "William Henry",
    "surname": "Power",
    "sex": "M",
    "famc": [
     "FPOWERJOHN"
    ],
-   "fams": [],
-   "events": [],
+   "fams": [
+    "FPOWERS1930"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "14 Jun 1902",
+     "sort": [
+      1902,
+      6,
+      14
+     ],
+     "note": "Illinois naturalisation record and draft card (index)",
+     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland"
+    },
+    {
+     "type": "NATU",
+     "label": "Naturalisation",
+     "date": "21 Oct 1937",
+     "sort": [
+      1937,
+      10,
+      21
+     ],
+     "note": "Naturalisation index",
+     "place": "Chicago, Cook, Illinois, USA"
+    },
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "1950",
+     "sort": [
+      1950,
+      4,
+      1
+     ],
+     "note": "Census 1950 (index)",
+     "place": "Bremen Township, Cook, Illinois, USA",
+     "value": "Express marker, Railway Express"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1983",
+     "sort": [
+      1983,
+      0,
+      0
+     ],
+     "note": "Find a Grave"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "1983",
+     "sort": [
+      1983,
+      12,
+      0
+     ],
+     "note": "Roselawn Memorial Park (Find a Grave)",
+     "place": "Terre Haute, Indiana, USA"
+    }
+   ],
    "media": [],
-   "cites": []
+   "cites": [],
+   "aka": [
+    "William H. Powers"
+   ]
   },
   "IPOWERKATHLEEN_TB": {
    "id": "IPOWERKATHLEEN_TB",
@@ -24224,8 +24481,23 @@
    "famc": [
     "FPOWERJOHN"
    ],
-   "fams": [],
-   "events": [],
+   "fams": [
+    "FMURRAY1932"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "15 Apr 1900",
+     "sort": [
+      1900,
+      4,
+      15
+     ],
+     "note": "Civil birth register, image read",
+     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland"
+    }
+   ],
    "media": [],
    "cites": []
   },
@@ -29081,6 +29353,184 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "IPOWERMICHAEL_BG": {
+   "id": "IPOWERMICHAEL_BG",
+   "given": "Michael",
+   "surname": "Power",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FPOWERMICHAEL_BG"
+   ],
+   "events": [
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "20 Sep 1881",
+     "sort": [
+      1881,
+      9,
+      20
+     ],
+     "note": "Named in his daughter Margaret's marriage register",
+     "place": "Ballygowan, Fiddown, Kilkenny, Ireland",
+     "value": "Farmer"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IEGANHANNAH": {
+   "id": "IEGANHANNAH",
+   "given": "Hannah",
+   "surname": "Egan",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FPOWERMICHAEL_BG"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IGILLJOSEPH": {
+   "id": "IGILLJOSEPH",
+   "given": "Joseph",
+   "surname": "Gill",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FGILL1914"
+   ],
+   "events": [
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "18 Aug 1914",
+     "sort": [
+      1914,
+      8,
+      18
+     ],
+     "note": "Marriage register; of Kilcock, Co. Kildare, son of Richard Gill, farmer",
+     "value": "Gardener"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IMURRAYJAMES1932": {
+   "id": "IMURRAYJAMES1932",
+   "given": "James",
+   "surname": "Murray",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FMURRAY1932"
+   ],
+   "events": [
+    {
+     "type": "OCCU",
+     "label": "Occupation",
+     "date": "30 Nov 1932",
+     "sort": [
+      1932,
+      11,
+      30
+     ],
+     "note": "Marriage register; of 3 Benburb Street, Dublin, son of Francis Murray, farmer",
+     "value": "Shopkeeper"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IPOWERSJOSEPHINE": {
+   "id": "IPOWERSJOSEPHINE",
+   "given": "Josephine A.",
+   "surname": "",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FPOWERS1930"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IPOWERLIZZIE1895": {
+   "id": "IPOWERLIZZIE1895",
+   "given": "Elizabeth (Lizzie)",
+   "surname": "Power",
+   "sex": "F",
+   "famc": [
+    "FPOWERJOHN"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1895",
+     "sort": [
+      1895,
+      0,
+      0
+     ],
+     "note": "Aged 6 in 1901 and 15 in 1911 (census index)",
+     "place": "Tobernabrone, Fiddown, Kilkenny, Ireland"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IJOHNSTONELIZABETH1905": {
+   "id": "IJOHNSTONELIZABETH1905",
+   "given": "Elizabeth",
+   "surname": "Johnston",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FKENRALPH1933"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1905",
+     "sort": [
+      1905,
+      0,
+      0
+     ],
+     "note": "Aged 28 at marriage",
+     "place": "Scotland"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "ISWEENEYLORNA": {
+   "id": "ISWEENEYLORNA",
+   "given": "Lorna Lillian",
+   "surname": "Sweeney",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FKENMICHAEL1935"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -31448,9 +31898,23 @@
     "IPOWERMARIA1894",
     "IPOWERMICHAEL_TB",
     "IPOWERWILLIAM_TB",
-    "IPOWERKATHLEEN_TB"
+    "IPOWERKATHLEEN_TB",
+    "IPOWERLIZZIE1895"
    ],
-   "events": []
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "20 Sep 1881",
+     "sort": [
+      1881,
+      9,
+      20
+     ],
+     "place": "Piltown Church, Piltown, Kilkenny, Ireland",
+     "note": "Civil marriage register, image read. Witnesses John Barry and John Egan"
+    }
+   ]
   },
   "FPOWERWILLIAM": {
    "id": "FPOWERWILLIAM",
@@ -32338,6 +32802,116 @@
      ],
      "note": "Mullinahone Catholic register, image read. Witnesses Michael and Mary Kickham and Michael Duggan",
      "place": "Mullinahone, Tipperary, Ireland"
+    }
+   ]
+  },
+  "FPOWERMICHAEL_BG": {
+   "id": "FPOWERMICHAEL_BG",
+   "husb": "IPOWERMICHAEL_BG",
+   "wife": "IEGANHANNAH",
+   "chil": [
+    "IPOWERMARGARET1858",
+    "IPOWERANNEHANNAH"
+   ],
+   "events": []
+  },
+  "FGILL1914": {
+   "id": "FGILL1914",
+   "husb": "IGILLJOSEPH",
+   "wife": "IPOWERANNIE1889",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "18 Aug 1914",
+     "sort": [
+      1914,
+      8,
+      18
+     ],
+     "place": "Kilternan, Dublin, Ireland",
+     "note": "Civil marriage register, image read"
+    }
+   ]
+  },
+  "FMURRAY1932": {
+   "id": "FMURRAY1932",
+   "husb": "IMURRAYJAMES1932",
+   "wife": "IPOWERKATHLEEN_TB",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "30 Nov 1932",
+     "sort": [
+      1932,
+      11,
+      30
+     ],
+     "place": "Dún Laoghaire, Dublin, Ireland",
+     "note": "Civil marriage register, St Michael's, image read"
+    }
+   ]
+  },
+  "FPOWERS1930": {
+   "id": "FPOWERS1930",
+   "husb": "IPOWERWILLIAM_TB",
+   "wife": "IPOWERSJOSEPHINE",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "9 Jun 1930",
+     "sort": [
+      1930,
+      6,
+      9
+     ],
+     "place": "Valparaiso, Indiana, USA",
+     "note": "Illinois naturalisation record (index)"
+    }
+   ]
+  },
+  "FKENRALPH1933": {
+   "id": "FKENRALPH1933",
+   "husb": "IKENRALPH1900",
+   "wife": "IJOHNSTONELIZABETH1905",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "15 Jun 1933",
+     "sort": [
+      1933,
+      6,
+      15
+     ],
+     "place": "Barrie, Simcoe, Ontario, Canada",
+     "note": "Ontario marriage certificate, image read. Witnesses Michael Kennington and Margaret Johnston"
+    }
+   ]
+  },
+  "FKENMICHAEL1935": {
+   "id": "FKENMICHAEL1935",
+   "husb": "IKENMICHAEL1902",
+   "wife": "ISWEENEYLORNA",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "2 Oct 1935",
+     "sort": [
+      1935,
+      10,
+      2
+     ],
+     "place": "Churchill, Simcoe, Ontario, Canada",
+     "note": "Ontario marriages (index)"
     }
    ]
   }
@@ -33253,15 +33827,13 @@
    "PROVEN 21 Dec 2026: her marriage register of 25 March 1908 names her father as James Quigley, farmer, of Ballyquin, Portlaw, Co. Waterford, which matches her census birthplace and the William Quigley who lived with the family at Raheenarran. John Quigley, who married Elizabeth Jane Ruck at Owning two months earlier and whose father was the same James Quigley of Ballyquin, was very probably her brother."
   ],
   "IPOWERJOHN1859": [
-   "Added 21 Dec 2026 from his daughter Hannah's 1904 marriage register, which names her father as John Power, farmer, of Tobernabrone, and from the 1901 census, where he is 42 and living in his widowed father William's house at Tobernabrone with his wife Margaret. His own parentage beyond William has not been looked for.",
-   "Obituary, Munster Express, 22 April 1955: father of Michael, Tobernabrone; William, USA; Mrs Kennington, The Avenue; and Mrs J. Murray, Ranelagh, Dublin. His daughter Hannah had died in 1939 and is not mentioned. Annie Power sent a wreath, so she was probably still living and unmarried."
+   "Added 21 Dec 2026 from his daughter Hannah's 1904 marriage register, which names her father as John Power, farmer, of Tobernabrone, and from the 1901 census, where he is 42 and living in his widowed father William's house at Tobernabrone with his wife Margaret.",
+   "Obituary, Munster Express, 22 April 1955: father of Michael, Tobernabrone; William, USA; Mrs Kennington, The Avenue; and Mrs J. Murray, Ranelagh, Dublin. His daughter Hannah had died in 1939 and is not mentioned. Annie had died in 1950, so the Annie Power who sent a wreath was someone else."
   ],
   "IPOWERWILLIAM1825": [
    "Added 21 Dec 2026. Head of the Tobernabrone household in 1901, aged 76 and a widower, with his son John, John's wife and children, and his own brother Richard, 60. He was Hannah Power's grandfather, not her father, as her 1904 marriage register shows."
   ],
-  "IPOWERANNIE1889": [
-   "Added 21 Dec 2026 from the 1901 census, where she is 12 at Tobernabrone, most likely Hannah's younger sister. The relationship is from the census column alone."
-  ],
+  "IPOWERANNIE1889": [],
   "IDANHENRYJR": [
    "His son George was identified on 21 Dec 2026 from George's 1891 marriage register, which names the father as Henry Daniel, farmer. Until then this couple had no children recorded. George farmed at Raheenarran, beside James Daniel's family, and William Prior Daniel and his brother Michael (born about 1838) are likely to be Henry's sons as well.",
    "Two of his sons are now identified from their marriage registers: George (1891) and William Prior (1908), both of Raheenarran. A third brother, Michael, born about 1838, was living with William in 1901. Henry himself was still being described as a farmer in 1891 and died in 1896 in the Carrick-on-Suir district.",
@@ -33528,7 +34100,7 @@
    "'Ballinvrana', his birthplace, is taken to be Ballinvana, in the parish of Athneasy: four of his brothers and sisters (Margaret, Mary Teresa, William and Edward, 1843-48) are recorded there. Ballinvreena, about four kilometres away, is the other possibility: his brother Thomas died there in 1920."
   ],
   "IKENRALPH1839": [
-   "Prizes at the Iverk show, as Ralph Kennington of Ballyglassoon: second for a cow in calf and third for a heifer calf, 1901; third for a heifer calf, 1902; second for a heifer calf, 1904, with a cow highly commended (Munster Express, 14 September 1901, 6 September 1902 and 10 September 1904; Waterford News, 9 September 1904)."
+   "Prizes at the Iverk show, as Ralph Kennington of Ballyglassoon: second for a cow in calf and third for a heifer calf, 1901; third for a heifer calf, 1902; first for a dairy cow in milk, 1903; second for a heifer calf, 1904, with a cow highly commended (Munster Express, 14 September 1901, 6 September 1902 and 10 September 1904; Waterford News, 18 September 1903 and 9 September 1904)."
   ],
   "IDANIELJOHN1896": [
    "The 'one time famous Blackbog point to point course ran mostly through his land', and in his earlier years he was prominently associated with the Kilmoganny Harriers (Kilkenny People, 1 September 1972, page 9). He is very probably the J. Daniels who lent land for the races in 1928.",

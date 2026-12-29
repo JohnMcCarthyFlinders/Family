@@ -1599,7 +1599,7 @@
   ]
  },
  "I262567801132": {
-  "bio": "Hannah Power was born at Tobernabrone, near Piltown, on 13 July 1884, a daughter of John Power, a farmer. She married James Kennington of Corloughan in Piltown Church on 27 October 1904, aged 20. She was widowed at 32, in November 1916, with five children under twelve, and stayed at Corloughan. She died on 8 July 1939, aged 54. A younger Power woman from Tobernabrone, Maria, married another Kennington, Ralph the blacksmith of Ballyglassoon, in 1915.",
+  "bio": "Hannah Power was born at Tobernabrone, near Piltown, on 13 July 1884, a daughter of John Power, a farmer. She married James Kennington of Corloughan in Piltown Church on 27 October 1904, aged 20. She was widowed at 32, in November 1916, with five children under twelve, and stayed at Corloughan. She died on 8 July 1939, aged 54. Her sister Maria married another Kennington, Ralph the blacksmith of Ballyglassoon, in 1915. Her mother's sister, Anne Hannah Power, had already married James's brother John.",
   "records": [],
   "checks": [],
   "refs": [
@@ -5242,14 +5242,20 @@
   "checks": []
  },
  "IPOWERANNEHANNAH": {
-  "bio": "",
+  "bio": "Anne Hannah Power was born on 8 September 1868, a daughter of Michael Power, a farmer of Ballygown, and Hannah Egan. She married John Kennington in Piltown Church on 25 November 1897, and he came to live at her family's place.\n\nHer sister Margaret, ten years older, had married John Power of Tobernabrone. Margaret's daughter Hannah married John Kennington's brother James in 1904, so the two brothers had an aunt and her niece for wives.\n\nShe died at Ballygown on 27 October 1948, aged 80. Her brothers Robert and Michael were well known for coursing greyhounds.",
   "records": [
    {
     "label": "Deed of Hannah Kennington of Ballygown and Robert Power, 13 January 1910",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-KS3D-3"
+   },
+   {
+    "label": "Birth 1868, census 1901-1926, and death 1948 (sources on Ancestry)",
+    "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262823347784/facts"
    }
   ],
-  "checks": []
+  "checks": [
+   "The birth index gives the place as Whitechurch, the parish around Ballygown. Read the register to confirm the townland."
+  ]
  },
  "IKENAL": {
   "bio": "Albert Kennington, known as Al, grew up at Blackbog, near Kilmoganny, one of the six children of Percy Kennington and Olivia Carr. He went to the Flood Memorial School in Stoneyford with Bobby and Jimmy, and the three brothers are together in a family snapshot of 1945. He shared his name with his mother's brother, Albert Edward Carr.\n\nAl made his home in Pembrokeshire, in south-west Wales, where his sister Sara also settled. In 1963 he married Shayle Briscoe in St Paul's Church, Piltown, and they had three children, Rose, William and Clive. Shayle is a daughter of Joseph Rivers Briscoe (about 1882 to 1970) and Ida Barnes (died 1944) of Harristown House, less than three miles from Blackbog. Joseph had grown up there in a large family, a son of Edward Whitby Briscoe and Ellen Hearne, and he is buried at Piltown. Ireland's tallest dolmen, Leac an Scáil, stands at Harristown, and local schoolchildren of the 1930s wrote that it was on Dick Briscoe's land.",
@@ -6233,5 +6239,177 @@
    "The 1966 grave has no age. The place and the wife's name (Helen) fit, and another tree gives the same date.",
    "His brother John was 21 in the 1901 census, so also born about 1880. One of the two ages must be out, or they were twins."
   ]
+ },
+ "IKENRALPH1839": {
+  "bio": "Ralph was a bachelor farmer at Ballyglassoon, where he lived with his sister Catherine in a thatched house beside his cousins Richard and Moses. He did well with his cattle at the Iverk show in the early 1900s, and in September 1903 he won first prize for the best dairy cow in milk. He died in April 1917, aged 77.",
+  "records": [
+   {
+    "label": "'Class 31, best dairy cow in milk', Waterford News, 18 September 1903",
+    "url": "https://irishnewsarchive.com/?a=d&d=WNS19030918.1.2"
+   }
+  ],
+  "checks": [
+   "Two Ralph Kenningtons lived at Ballyglassoon in 1903. The other was the blacksmith's son, then 33. This Ralph is the likelier prize-winner because he had the farm."
+  ]
+ },
+ "IPOWERJOHN1859": {
+  "bio": "John Power farmed at Tobernabrone. On 20 September 1881, in Piltown Church, he married Margaret Power of Ballygown, who had the same surname before and after. He signed with a mark.\n\nHis father William was still in the house in 1911, aged about 90. John himself died at Tobernabrone on 14 April 1955, aged 96, with his son Michael beside him.",
+  "records": [
+   {
+    "label": "Marriage of John Power and Margaret Power, Piltown Church, 20 September 1881",
+    "url": "https://www.ancestry.com.au/mediaui-viewer/tree/83244190/person/30542638532/media/8c1049a5-abd1-4c0b-b2dc-aa29be1c48b0"
+   },
+   {
+    "label": "Census 1901, 1911 and 1926, and the 1955 death register (sources on Ancestry)",
+    "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262823366695/facts"
+   }
+  ],
+  "checks": []
+ },
+ "IPOWERMARGARET1858": {
+  "bio": "Margaret was a Power by birth as well as by marriage. She grew up at Ballygown, a daughter of Michael Power, a farmer there, and married John Power of Tobernabrone in 1881.\n\n**An aunt and a niece who married two brothers.** Anne Hannah Power, who married John Kennington of Corloughan in 1897, was also a daughter of Michael Power of Ballygown, so she was very probably Margaret's younger sister. Margaret's daughter Hannah then married John's brother James in 1904.\n\nShe died in the winter of 1925-26, aged 68. John was a widower by the census of April 1926.",
+  "records": [
+   {
+    "label": "Marriage of John Power and Margaret Power, Piltown Church, 20 September 1881",
+    "url": "https://www.ancestry.com.au/mediaui-viewer/tree/83244190/person/30542638532/media/8c1049a5-abd1-4c0b-b2dc-aa29be1c48b0"
+   },
+   {
+    "label": "Census 1901 and 1911, and death index 1926 (sources on Ancestry)",
+    "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262823366713/facts"
+   }
+  ],
+  "checks": [
+   "Another member's tree dates her death to 8 December 1925. The index has it registered in January to March 1926, which fits.",
+   "A photograph of her in old age is on Ancestry, shared by kate_allan428. Ask before using it here.",
+   "Mary Egan, 70, was in the house in 1911. She may be a sister of Margaret's mother, Hannah Egan. The census form should give the relationship."
+  ]
+ },
+ "IPOWERMICHAEL_BG": {
+  "bio": "Michael Power farmed at Ballygown, near Piltown. He is named as the father of two brides: Margaret, who married John Power of Tobernabrone in 1881, and Anne Hannah, who married John Kennington in 1897. Robert and Michael Power, the greyhound breeders, were his sons.",
+  "records": [
+   {
+    "label": "Marriage of John Power and Margaret Power, Piltown Church, 20 September 1881",
+    "url": "https://www.ancestry.com.au/mediaui-viewer/tree/83244190/person/30542638532/media/8c1049a5-abd1-4c0b-b2dc-aa29be1c48b0"
+   }
+  ],
+  "checks": []
+ },
+ "IEGANHANNAH": {
+  "bio": "Hannah Egan is named as the mother of Anne Power in the birth index of 1868. A John Egan witnessed the marriage of Margaret Power in 1881, and a Mary Egan, 70, was living with Margaret in 1911.",
+  "records": [
+   {
+    "label": "Anne Power's birth, 8 September 1868 (sources on Ancestry)",
+    "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262823347784/facts"
+   }
+  ],
+  "checks": []
+ },
+ "IPOWERANNIE1889": {
+  "bio": "Annie was born at Tobernabrone on 17 December 1888. In 1911 she was a dressmaker, staying with her sister Hannah Kennington at Corloughan. She married Joseph Gill, a gardener, at Kilternan, Co. Dublin, on 18 August 1914, and they had at least three sons, one of them baptised in Cheshire.\n\nShe died in Dublin on 17 December 1950, her sixty-second birthday, and is buried at Deansgrange.",
+  "records": [
+   {
+    "label": "Marriage of Joseph Gill and Annie Power, Kilternan, 18 August 1914",
+    "url": "https://www.ancestry.com.au/mediaui-viewer/tree/83244190/person/30552503079/media/f96a18b8-9b8b-4b22-b621-80881de99139"
+   },
+   {
+    "label": "Birth register, 17 December 1888",
+    "url": "https://www.ancestry.com.au/mediaui-viewer/tree/83244190/person/30552503079/media/277b3173-850d-4ead-9275-9e80114cead2"
+   },
+   {
+    "label": "Census 1911 and 1926, death, burial (sources on Ancestry)",
+    "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262823366761/facts"
+   }
+  ],
+  "checks": []
+ },
+ "IPOWERKATHLEEN_TB": {
+  "bio": "Kathleen was born at Tobernabrone on 15 April 1900. She was at home with her widowed father in 1926. On 30 November 1932 she married James Murray, a Dublin shopkeeper, at St Michael's Catholic church, Dún Laoghaire. They lived at Ranelagh.",
+  "records": [
+   {
+    "label": "Birth register, 15 April 1900",
+    "url": "https://www.ancestry.com.au/mediaui-viewer/tree/83244190/person/30542638900/media/e80cd374-4aa6-4d47-88c7-b9baafedb320"
+   },
+   {
+    "label": "Marriage of James Murray and Kathleen Power, 30 November 1932",
+    "url": "https://www.ancestry.com.au/mediaui-viewer/tree/83244190/person/30542638900/media/bc4d8b02-a82b-4027-87ef-84924440de24"
+   }
+  ],
+  "checks": [
+   "A Kathleen Murray who died on 20 April 1987 is buried at Mount Jerome, Dublin. Nothing yet shows that it is her."
+  ]
+ },
+ "IPOWERMICHAEL_TB": {
+  "bio": "Michael was born at Tobernabrone on 28 October 1890 and went to Templeorum school in 1902. He stayed on the farm, and was with his father John when he died there in 1955. He is probably the Michael Power who died on 9 February 1972 and is buried with his wife Margaret in the Church of Ireland cemetery at Piltown.",
+  "records": [
+   {
+    "label": "Birth register, 28 October 1890",
+    "url": "https://www.ancestry.com.au/mediaui-viewer/tree/83244190/person/30542638899/media/8dcf3d1d-0006-4162-8b0f-8162ebfa567f"
+   },
+   {
+    "label": "Find a Grave: Michael Power, Piltown, 1972",
+    "url": "https://www.findagrave.com/memorial/198449929/michael-power"
+   },
+   {
+    "label": "School register 1902, census 1911 and 1926 (sources on Ancestry)",
+    "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262823594648/facts"
+   }
+  ],
+  "checks": []
+ },
+ "IPOWERWILLIAM_TB": {
+  "bio": "William Henry was born at Tobernabrone on 14 June 1902. He went out to Canada and crossed into the United States at Port Huron, Michigan, in the mid 1920s. On 9 June 1930 he married Josephine at Valparaiso, Indiana. She already had children named Ramsey.\n\nHe became an American citizen at Chicago in 1937 and lived in the southern suburbs, where he worked for the Railway Express in 1950. He used the surname Powers. He died in 1983 and is buried with Josephine at Terre Haute, Indiana.",
+  "records": [
+   {
+    "label": "Naturalisation, border crossing, draft card, census 1940 and 1950, and grave (sources on Ancestry)",
+    "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262823594654/facts"
+   }
+  ],
+  "checks": [
+   "The border crossing is April 1924 in one index and 27 February 1926 in his naturalisation. He may have crossed twice.",
+   "His sister Maria's obituary put him in Buffalo in 1975. No record of Buffalo has turned up."
+  ]
+ },
+ "IPOWERLIZZIE1895": {
+  "bio": "Elizabeth, called Lizzie, was at home at Tobernabrone in 1901, aged 6, and in 1911, aged 15. What became of her is not known. Her father's obituary in 1955 does not mention her.",
+  "records": [],
+  "checks": []
+ },
+ "IKENRALPH1900": {
+  "bio": "Ralph spent census night 1901 with his grandparents at Corloughan, where he was called Ralphie. He joined the new National Army at Kilkenny on 16 July 1922, soon after the Civil War began, and served in the Military Police.\n\nHe sailed from Cobh to Quebec, landing on 2 May 1925, bound for Craigvale, Ontario. On 15 June 1933 he married Elizabeth Johnston, from Scotland, at Barrie. He was a hotel porter then, and his brother Michael was a witness. By 1940 he was a yard foreman. He died in 1969 and is buried at Barrie Union Cemetery.",
+  "records": [
+   {
+    "label": "Marriage of Ralph Kennington and Elizabeth Johnston, Barrie, 15 June 1933",
+    "url": "https://www.ancestry.com.au/imageviewer/collections/7921/images/45716_83024005548_1623-00655"
+   },
+   {
+    "label": "National Army census 1922, passenger list 1925, voters list 1940, and grave (sources on Ancestry)",
+    "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262823362840/facts"
+   }
+  ],
+  "checks": [
+   "The marriage index says 10 June 1933. That is the day the licence was sworn; the certificate says the fifteenth."
+  ]
+ },
+ "IKENMICHAEL1902": {
+  "bio": "Michael followed his brother Ralph to Ontario. He was living at Stroud when he witnessed Ralph's wedding in 1933. On 2 October 1935 he married Lorna Lillian Sweeney at Churchill, a few miles away.",
+  "records": [
+   {
+    "label": "Marriage, 2 October 1935 (sources on Ancestry)",
+    "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262823362900/facts"
+   }
+  ],
+  "checks": [
+   "Another member's tree says he died at Barrie on 24 February 1964. No record seen."
+  ]
+ },
+ "IJOHNSTONELIZABETH1905": {
+  "bio": "Elizabeth Johnston was born in Scotland about 1905, a daughter of Matthew Johnston and Elizabeth Campbell. She was living at Barrie, Ontario, when she married Ralph Kennington there in 1933.",
+  "records": [
+   {
+    "label": "Marriage, Barrie, 15 June 1933",
+    "url": "https://www.ancestry.com.au/imageviewer/collections/7921/images/45716_83024005548_1623-00655"
+   }
+  ],
+  "checks": []
  }
 }
