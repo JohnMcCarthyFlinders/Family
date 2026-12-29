@@ -2364,8 +2364,12 @@
   ]
  },
  "I262557481475": {
-  "bio": "Catherine Rice married Laurence Kickham in the Catholic parish of Callan, Co. Kilkenny, on 26 February 1835. The tree gives her birth as 1806 at Tullamaine, a townland in Callan parish. She is named as the mother at the baptisms of Edward (Callan, 1836) and of Bridget (1838), John (1839) and Catherine (1841) at Ballingarry, Co. Tipperary.\n\n**Her family: probably the Rices of Tullamaine.** Other researchers make Catherine a daughter of Richard Rice of Tullamaine and Bridget Healy. **No record yet names her parents**, but the registers support the idea. The place written beside her marriage looks like Tullamaine, and John Rice was a witness. A John Rice, given in the same trees as her brother, lived at Tullamaine with his wife Barbara Hennessy. Bridget Rice stood sponsor to Catherine's daughter Bridget in 1838, and a Biddy Rice to John's son in 1843.",
+  "bio": "Catherine Rice married Laurence Kickham in the Catholic parish of Callan, Co. Kilkenny, on 26 February 1835. The tree gives her birth as 1806 at Tullamaine, a townland in Callan parish. She is named as the mother at the baptisms of Edward (Callan, 1836) and of Bridget (1838), John (1839) and Catherine (1841) at Ballingarry, Co. Tipperary.\n\n**Her family: probably the Rices of Tullamaine.** Catherine was **very probably** a daughter of Richard Rice of Tullamaine and Bridget Healy, as other researchers have her. No record names her parents, but several fit. The place written beside her marriage looks like Tullamaine, and John Rice was a witness. A John Rice, given in the same trees as her brother, lived at Tullamaine with his wife Barbara Hennessy. When he died in Queensland in 1883, his parents were registered as Richard Rice and Bridget Healy. Bridget Rice stood sponsor to Catherine's daughter Bridget in 1838, and a Biddy Rice to John's son in 1843.",
   "records": [
+   {
+    "label": "Death of John Rice, Queensland, 5 January 1883: parents Richard Rice and Bridget Healy (death index, no. 1297)",
+    "url": "https://www.ancestry.com.au/search/collections/1779/records/5381640"
+   },
    {
     "label": "Marriage of Laurence Kickham and Catherine Rice, Callan, 26 Feb 1835 (FamilySearch index)",
     "url": "https://www.familysearch.org/ark:/61903/1:1:6KB8-K6LY"
@@ -2392,7 +2396,7 @@
    "Lead from another member's Ancestry tree (no source shown): parents Richard Rice and Bridget Healy, of Tullamaine, Callan. Unverified: look for her baptism, about 1806, in the Callan Catholic registers (registers.nli.ie).",
    "ThruLines still offers Richard Rice and Bridget Healy as her parents. The DNA behind it is a single match sharing 12 centimorgans, descending through a woman another member's tree makes her sister (married a Murray). One small segment is not evidence, so this stays a lead.",
    "Her baptism, about 1806, cannot be found at all: the National Library's Callan (Ossory) registers begin on 27 January 1821, for baptisms and marriages alike, and nothing earlier survives for the parish. Her parents will have to come from another kind of record, such as her 1835 marriage entry, a will or the Tullamaine land records.",
-   "Richard Rice and Bridget Healy were added as her parents on 29 Dec 2026, needing verification. The sources are family trees and a forum post that give no record. Next: the tithe book for Tullamaine (five Rice entries, names not seen), the gravestone at Grove, and any will or lease of Richard Rice, about 1834."
+   "Richard Rice and Bridget Healy are proved as John Rice's parents by the index of his death (1883). That Catherine was John's sister is probable: she married from Tullamaine, John Rice was a witness, and Bridget Rice was sponsor to her daughter. To prove it: a will, a gravestone at Grove, or a stronger DNA match with John's Queensland descendants."
   ],
   "refs": [
    {
@@ -5649,8 +5653,12 @@
   ]
  },
  "IRICERICHARD1770": {
-  "bio": "Richard Rice farmed at Tullamaine, near Callan, Co. Kilkenny. Other researchers give his dates as about 1770 to 6 February 1834, his burial place as Grove, and his wife as Bridget Healy. They name nine children: Margaret, James, John, Catherine, Patrick, Mary, Laurence, Bridget and Ellen. He was probably the father of Catherine Rice, who married Laurence Kickham in 1835, but no record seen here proves it.\n\n**Edmund Rice.** Richard is reported to have been a first cousin of Blessed Edmund Rice of Westcourt, Callan, founder of the Christian Brothers. This is a family tradition. No source is given for it, and it has not been checked.\n\nTwo of his sons, James and John, are said to have been evicted from holdings at Tullamaine in the 1840s or 1850s.",
+  "bio": "Richard Rice farmed at Tullamaine, near Callan, Co. Kilkenny. Other researchers give his dates as about 1770 to 6 February 1834, his burial place as Grove, and his wife as Bridget Healy. They name nine children: Margaret, James, John, Catherine, Patrick, Mary, Laurence, Bridget and Ellen. His son John's death registration (Queensland, 1883) names him and Bridget Healy as the parents. He was very probably also the father of Catherine Rice, who married Laurence Kickham in 1835.\n\n**Edmund Rice.** Richard is reported to have been a first cousin of Blessed Edmund Rice of Westcourt, Callan, founder of the Christian Brothers. This is a family tradition. No source is given for it, and it has not been checked.\n\nTwo of his sons, James and John, are said to have been evicted from holdings at Tullamaine in the 1840s or 1850s.",
   "records": [
+   {
+    "label": "Death of John Rice, Queensland, 5 January 1883: parents Richard Rice and Bridget Healy (death index, no. 1297)",
+    "url": "https://www.ancestry.com.au/search/collections/1779/records/5381640"
+   },
    {
     "label": "WikiTree: John Rice (1802-1883) of Tullamaine, with his parents and brothers and sisters",
     "url": "https://www.wikitree.com/wiki/Rice-3181"
@@ -5661,13 +5669,17 @@
    }
   ],
   "checks": [
-   "Everything here comes from family trees and a forum post of 2013. To find: his gravestone at Grove, the tithe book for Tullamaine, and a will or lease.",
+   "His dates and burial place come from family trees and a forum post of 2013. To find: his gravestone at Grove, the tithe book for Tullamaine, and a will or lease.",
    "For the Edmund Rice tradition: a pedigree of the Rices of Westcourt naming his uncles and their children."
   ]
  },
  "IHEALYBRIDGET_TM": {
-  "bio": "Bridget Healy is named by other researchers as the wife of Richard Rice of Tullamaine, near Callan, and the mother of his nine children. No record of her has been seen here.",
+  "bio": "Bridget Healy was the wife of Richard Rice of Tullamaine, near Callan. She is named as the mother of John Rice in the registration of his death at Gympie, Queensland, in 1883. Other researchers give her nine children, Catherine among them.",
   "records": [
+   {
+    "label": "Death of John Rice, Queensland, 5 January 1883: parents Richard Rice and Bridget Healy (death index, no. 1297)",
+    "url": "https://www.ancestry.com.au/search/collections/1779/records/5381640"
+   },
    {
     "label": "WikiTree: John Rice (1802-1883) of Tullamaine, with his parents and brothers and sisters",
     "url": "https://www.wikitree.com/wiki/Rice-3181"
@@ -5678,12 +5690,16 @@
    }
   ],
   "checks": [
-   "Her name rests on family trees and a forum post of 2013, with no source given."
+   "Nothing else is known of her yet: no birth, death or family."
   ]
  },
  "IRICEJOHN1802": {
-  "bio": "John Rice farmed at Tullamaine, near Callan, and married Barbara Hennessy in 1841. The Callan register has eight of their children, baptised between 1842 and 1856, and gives their home in 1848 as Tullamaine. Sponsors included Biddy Rice in 1843 and Ellen Rice in 1848, probably his sisters.\n\nHe was very likely the John Rice who witnessed Catherine Rice's marriage to Laurence Kickham in 1835, and so probably her brother.\n\nHe is said to have been evicted from his holding, and to have emigrated to Australia in 1862 with Barbara and nine children. He died in 1883.",
+  "bio": "John Rice farmed at Tullamaine, near Callan, and married Barbara Hennessy in 1841. The Callan register has eight of their children, baptised between 1842 and 1856, and gives their home in 1848 as Tullamaine. Sponsors included Biddy Rice in 1843 and Ellen Rice in 1848, probably his sisters.\n\nHe was very likely the John Rice who witnessed Catherine Rice's marriage to Laurence Kickham in 1835, and so probably her brother.\n\nHe is said to have been evicted from his holding, and to have emigrated to Australia in 1862 with Barbara and nine children. He died at Gympie, Queensland, on 5 January 1883, aged about 81, and Barbara died there on 28 June 1908. They are buried together in Gympie cemetery. His death registration names his parents as **Richard Rice and Bridget Healy**.",
   "records": [
+   {
+    "label": "Death of John Rice, Queensland, 5 January 1883: parents Richard Rice and Bridget Healy (death index, no. 1297)",
+    "url": "https://www.ancestry.com.au/search/collections/1779/records/5381640"
+   },
    {
     "label": "WikiTree: John Rice (1802-1883) of Tullamaine, with his parents and brothers and sisters",
     "url": "https://www.wikitree.com/wiki/Rice-3181"
@@ -5703,10 +5719,29 @@
    {
     "label": "Marriage of Laurence Kickham and Catherine Rice, Callan, 26 Feb 1835; witness John Rice (Catholic parish register, Ancestry index and image)",
     "url": "https://www.ancestry.com.au/search/collections/61039/records/4503148"
+   },
+   {
+    "label": "Gympie General Cemetery: John Rice and Barbara Rice (Hennessey) (Australian Cemeteries Index)",
+    "url": "https://austcemindex.com/?cemetery=2720&page=2"
    }
   ],
   "checks": [
-   "The eviction and the emigration come from a forum post of 2013, and his dates from WikiTree. An Australian death certificate (1883) should name both his parents, and would be the best test of this whole family. The colony is not known."
+   "The eviction comes from a forum post of 2013. The death index names his parents; the full certificate (Queensland 1883, no. 1297) would add his birthplace, years in Queensland, marriage and children.",
+   "The cemetery index gives his death as 5 January 1885, aged 83. The registration says 1883."
   ]
+ },
+ "IHENNESSYBARBARA1820": {
+  "bio": "Barbara Hennessy married John Rice of Tullamaine, near Callan, in 1841. The Callan register has eight of their children between 1842 and 1856. In 1862 the family emigrated to Queensland. She died on 28 June 1908, aged 88, and is buried with John at Gympie. The cemetery index names her parents as Martin and Barbara (Moor).",
+  "records": [
+   {
+    "label": "Death of Barbara Rice, Queensland, 1908 (death index)",
+    "url": "https://www.ancestry.com.au/search/collections/1779/records/4820405"
+   },
+   {
+    "label": "Gympie General Cemetery: John Rice and Barbara Rice (Hennessey) (Australian Cemeteries Index)",
+    "url": "https://austcemindex.com/?cemetery=2720&page=2"
+   }
+  ],
+  "checks": []
  }
 }

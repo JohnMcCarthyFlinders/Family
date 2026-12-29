@@ -399,3 +399,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - [ ] 29 Dec 2026: Kennington: Eliza J of Indianapolis is Elizabeth Jane BROWN; six new images (Griffith's 1850, two 1901 returns, Land Registry 1924, Dunn 1919 pp. 1441-42).
 - [ ] 29 Dec 2026: Mary Warren (wife of Henry Carr) is Mary ALICE. Add the deed of 24 Oct 1892 (`ev-carr-daniel-deed-1892`) to William Warren Carr, his parents, Sarah Daniel, her father James and brother James.
 - [ ] 29 Dec 2026: Catherine Rice (262557481475): parents Richard Rice and Bridget Healy (needs verification), brother John Rice (1802-1883).
+- [ ] 29 Dec 2026: John Rice d. 5 Jan 1883, Gympie, with wife Barbara Hennessy (abt 1820 to 28 Jun 1908); parents Richard Rice and Bridget Healy now probable.

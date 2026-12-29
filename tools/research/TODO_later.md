@@ -160,7 +160,7 @@ The deed of 24 October 1892 (Registry of Deeds, 1893, no. 206; FamilySearch 3Q9M
 
 ## Rice of Tullamaine (29 Dec 2026)
 Richard Rice and Bridget Healy added as Catherine Rice's parents, TENTATIVE, from an AI summary John sent. Checked: WikiTree Rice-3181 lists Catherine (Rice) Kickham among the siblings (seen in a search extract; WikiTree refuses the cloud browser). The forum post (janeb, 2013) gives no source. The Walsh article (Old Kilkenny Review, 1966-71) names NO Rice of Tullamaine, Healy or Grove: the summary cites it wrongly. irishroots.ie shows only counts (5 tithe, 6 Griffith's).
-1. John Rice, d. 1883, and Barbara Hennessy, d. 1908, in Australia: death certificates naming parents. BEST TEST.
+1. DONE 29 Dec: John Rice, d. 5 Jan 1883, Gympie (Queensland death index 1297, on Ancestry 1779/5381640): parents Richard Rice and Bridget Healy. Still worth buying the image. The Queensland index site refuses the cloud browser.
 2. Tithe book, Tullamaine; Griffith's 1849 (James and John).
 3. Grove graveyard: Richard Rice, 1834.
 4. Edmund Rice's uncles and cousins: is Richard among them?

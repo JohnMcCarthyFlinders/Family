@@ -7174,5 +7174,26 @@
   "h": 917,
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVT-8S4D-N?view=fullText",
   "via": "Registry of Deeds, Dublin, 1893, no. 206 (FamilySearch; found by John McCarthy, 29 Dec 2026)"
+ },
+ {
+  "id": "ev-rice-john-1883-death-index",
+  "file": "media/evidence/rice-john-1883-death-index.jpg",
+  "thumb": "media/evidence/thumb/rice-john-1883-death-index.jpg",
+  "title": "John Rice: Queensland death index, 5 January 1883",
+  "cat": "record",
+  "date": "5 Jan 1883",
+  "place": "Gympie, Queensland, Australia",
+  "desc": "Father Richard Rice, mother Bridget Healy. Registration number 001297.",
+  "year": 1883,
+  "people": [
+   "IRICEJOHN1802",
+   "IRICERICHARD1770",
+   "IHEALYBRIDGET_TM"
+  ],
+  "prim": [],
+  "w": 515,
+  "h": 516,
+  "url": "https://www.ancestry.com.au/search/collections/1779/records/5381640",
+  "via": "Australia, Death Index, 1787-1985 (Ancestry), read 29 Dec 2026"
  }
 ]

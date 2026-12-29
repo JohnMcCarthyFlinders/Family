@@ -28232,7 +28232,9 @@
    "famc": [
     "FRICETULLAMAINE"
    ],
-   "fams": [],
+   "fams": [
+    "FRICEHENNESSY"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -28261,13 +28263,52 @@
     {
      "type": "DEAT",
      "label": "Death",
-     "date": "1883",
+     "date": "5 Jan 1883",
      "sort": [
       1883,
+      1,
+      5
+     ],
+     "note": "Queensland death index, no. 1297: father Richard Rice, mother Bridget Healy",
+     "place": "Gympie, Queensland, Australia"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IHENNESSYBARBARA1820": {
+   "id": "IHENNESSYBARBARA1820",
+   "given": "Barbara",
+   "surname": "Hennessy",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FRICEHENNESSY"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1820",
+     "sort": [
+      1820,
       0,
       0
      ],
-     "note": "From other researchers' trees (WikiTree); no record seen"
+     "note": "Aged 88 at her death"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "28 Jun 1908",
+     "sort": [
+      1908,
+      6,
+      28
+     ],
+     "place": "Gympie, Queensland, Australia",
+     "note": "Gympie cemetery index; Queensland death index, 1908"
     }
    ],
    "media": [],
@@ -31408,6 +31449,26 @@
     "I262557481475"
    ],
    "events": []
+  },
+  "FRICEHENNESSY": {
+   "id": "FRICEHENNESSY",
+   "husb": "IRICEJOHN1802",
+   "wife": "IHENNESSYBARBARA1820",
+   "chil": [],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "1841",
+     "sort": [
+      1841,
+      0,
+      0
+     ],
+     "place": "Tullamaine, Callan, Kilkenny, Ireland",
+     "note": "From WikiTree; the register entry has not been read"
+    }
+   ]
   }
  },
  "sources": {

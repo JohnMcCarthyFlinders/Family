@@ -3868,6 +3868,19 @@ def rice_tullamaine_29dec2026(d):
     F["FRICETULLAMAINE"] = {"id": "FRICETULLAMAINE", "husb": "IRICERICHARD1770", "wife": "IHEALYBRIDGET_TM", "chil": ["IRICEJOHN1802", "I262557481475"], "events": []}
     P["I262557481475"]["famc"] = ["FRICETULLAMAINE"]
 
+def rice_gympie_29dec2026(d):
+    """John Rice's death at Gympie, 1883, and his wife Barbara Hennessy. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IHENNESSYBARBARA1820" in P: return
+    G = "Gympie, Queensland, Australia"
+    for e in P["IRICEJOHN1802"]["events"]:
+        if e["type"] == "DEAT": e.update(date="5 Jan 1883", sort=[1883, 1, 5], place=G, note="Queensland death index, no. 1297: father Richard Rice, mother Bridget Healy")
+    P["IRICEJOHN1802"]["fams"] = ["FRICEHENNESSY"]
+    P["IHENNESSYBARBARA1820"] = {"id": "IHENNESSYBARBARA1820", "given": "Barbara", "surname": "Hennessy", "sex": "F", "famc": [], "fams": ["FRICEHENNESSY"], "events": [
+        {"type": "BIRT", "label": "Birth", "date": "abt 1820", "sort": [1820, 0, 0], "note": "Aged 88 at her death"},
+        {"type": "DEAT", "label": "Death", "date": "28 Jun 1908", "sort": [1908, 6, 28], "place": G, "note": "Gympie cemetery index; Queensland death index, 1908"}], "media": [], "aka": [], "cites": []}
+    F["FRICEHENNESSY"] = {"id": "FRICEHENNESSY", "husb": "IRICEJOHN1802", "wife": "IHENNESSYBARBARA1820", "chil": [], "events": [{"type": "MARR", "label": "Marriage", "date": "1841", "sort": [1841, 0, 0], "place": "Tullamaine, Callan, Kilkenny, Ireland", "note": "From WikiTree; the register entry has not been read"}]}
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]
