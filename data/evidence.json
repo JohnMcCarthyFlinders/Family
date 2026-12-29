@@ -7344,5 +7344,108 @@
   "h": 1047,
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKS-PNWX?view=fullText",
   "via": "Registry of Deeds, Dublin, 1873, no. 141 (FamilySearch; found by John McCarthy, 29 Dec 2026)"
+ },
+ {
+  "id": "ev-gamble-mortgage-1739-1",
+  "file": "media/evidence/gamble-mortgage-1739-1.jpg",
+  "thumb": "media/evidence/thumb/gamble-mortgage-1739-1.jpg",
+  "title": "Richard and William Gamble, sons of Thomas Gamble of Cullinagh, 26 May 1739",
+  "cat": "record",
+  "date": "26 May 1739",
+  "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+  "desc": "The deed calls Richard and William the sons of Thomas Gamble, late of Cullinagh, and recites John Otterington's lease of 1 February 1695 for the lives of Thomas, his daughter Margaret and his son Richard.",
+  "year": 1739,
+  "people": [
+   "IGAMBLETHOMAS_1695",
+   "IGAMBLERICHARD_C4",
+   "IGAMBLEWILLIAM_C"
+  ],
+  "prim": [],
+  "w": 1500,
+  "h": 887,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-SWPK-8?view=fullText",
+  "via": "Registry of Deeds, Dublin, memorial 67490 (FamilySearch; found 29 Dec 2026)"
+ },
+ {
+  "id": "ev-gamble-mortgage-1739-2",
+  "file": "media/evidence/gamble-mortgage-1739-2.jpg",
+  "thumb": "media/evidence/thumb/gamble-mortgage-1739-2.jpg",
+  "title": "The same deed, continued: Thomas Gamble's will of 8 March 1734",
+  "cat": "record",
+  "date": "26 May 1739",
+  "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+  "desc": "Thomas left Cullinagh by will to Richard and William. They borrowed 70 pounds on it from William Dennis, Archdeacon of Lismore.",
+  "year": 1739,
+  "people": [
+   "IGAMBLETHOMAS_1695",
+   "IGAMBLERICHARD_C4",
+   "IGAMBLEWILLIAM_C"
+  ],
+  "prim": [],
+  "w": 1500,
+  "h": 827,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-SWPS-T?view=fullText",
+  "via": "Registry of Deeds, Dublin, memorial 67490 (FamilySearch; found 29 Dec 2026)"
+ },
+ {
+  "id": "ev-gamble-will-1764",
+  "file": "media/evidence/gamble-will-1764.jpg",
+  "thumb": "media/evidence/thumb/gamble-will-1764.jpg",
+  "title": "The will of Richard Gamble of Cullenagh, 31 December 1764",
+  "cat": "record",
+  "date": "31 Dec 1764",
+  "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+  "desc": "He leaves part of Cullenagh to his eldest son Thomas, and other parts to his sons Richard, Robert and George. Further down he names his daughters Mary Lyndon and Susanna Gamble.",
+  "year": 1764,
+  "people": [
+   "IGAMBLERICHARD_C4",
+   "IGAMBLETHOMAS_C3"
+  ],
+  "prim": [],
+  "w": 870,
+  "h": 247,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-69C3-P?view=fullText",
+  "via": "Registry of Deeds, Dublin, memorial 217717 (FamilySearch; found 29 Dec 2026)"
+ },
+ {
+  "id": "ev-gamble-cronyn-1786",
+  "file": "media/evidence/gamble-cronyn-1786.jpg",
+  "thumb": "media/evidence/thumb/gamble-cronyn-1786.jpg",
+  "title": "Marriage articles of Richard Gamble and Jane Cronyn, 14 May 1786",
+  "cat": "record",
+  "date": "14 May 1786",
+  "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+  "desc": "Thomas Gamble, who held Cullenagh in right of his father Richard, settles half his share on the marriage of Richard Gamble of Cullenagh and Jane Cronyn.",
+  "year": 1786,
+  "people": [
+   "IGAMBLERICHARD1744",
+   "IGAMBLETHOMAS_C3",
+   "ICRONYNJANE"
+  ],
+  "prim": [],
+  "w": 1232,
+  "h": 480,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-7TJ?view=fullText",
+  "via": "Registry of Deeds, Dublin, memorial 282089 (FamilySearch; found 29 Dec 2026)"
+ },
+ {
+  "id": "ev-gamble-renewal-1816",
+  "file": "media/evidence/gamble-renewal-1816.jpg",
+  "thumb": "media/evidence/thumb/gamble-renewal-1816.jpg",
+  "title": "Lord Doneraile renews the lease of Cullinagh, 20 October 1816",
+  "cat": "record",
+  "date": "20 Oct 1816",
+  "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+  "desc": "One of the tenants is Richard Gamble, 'minor, son and heir at law of George Gamble, late of Cullinagh, deceased'. Richard was then four years old.",
+  "year": 1816,
+  "people": [
+   "I262557103200",
+   "I262558740398"
+  ],
+  "prim": [],
+  "w": 920,
+  "h": 277,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVT-C7K9-N?view=fullText",
+  "via": "Registry of Deeds, Dublin, memorial 536962 (FamilySearch; found 29 Dec 2026)"
  }
 ]

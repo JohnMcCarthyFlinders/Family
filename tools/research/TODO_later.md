@@ -179,6 +179,10 @@ Deeds of 30 Sept 1834 (FamilySearch CSJW-C9W4-B, -C9WF-H, -C9W9-Y): Thomas (coro
 2. +Gamble +Doneraile, +Gamble +Otterington: renewals of the 1695 lease name lives, often sons with ages. BEST CHANCE for the elder line.
 3. Francis Gamble (d. 1874): whose son? A grantee of 1855 with Stephen, Richard and Robert Gunston.
 4. Railway deed 1876 (CSK3-3SDQ-K): already known, image now added.
-5. Deed of 24 May 1873 (CSKS-PNWX, -PN9N): Richard Gamble bought 4a 1r Irish at Cullinagh from the Powers and Mary Nolan. Supports the bible's 'about five and a half acres' in part.
-6. Bible's weak point: 'great great grandfather Thomas made another division ... about seventy years ago' (1819) is impossible as written.
-7. Read the will of Richard Gamble of Cullenagh, 31 Dec 1764 (memorial 217717, film 008093387, image 296) again, for ALL the children named: it could test the bible's Richard, Thomas, Richard, Richard.
+
+### Gambles of Cullinagh, after the deeds of 29 Dec 2026
+- PROVEN now: Thomas (1695) > Richard and William; Richard > Thomas; Thomas > Richard; George > Richard (1812). See memorials 67490, 217717, 304690, 536962.
+- OPEN: one Richard or two between Thomas and George. Need a baptism at Kilmeaden or Abbeylands (Kilculliheen), or a will about 1797.
+- FamilySearch full text: '+Gamble +Cullinagh' (175 hits) and '+Gamble +Cullenagh' (69). Read: 1729, 1748, 1750, 1759, 1764, 1776, 1786, 1790, 1793, 1812, 1814-17, 1821, 1824, 1827, 1831, 1835-6, 1873, 1876-8. NOT read: 1827 (CSJ7-BVP2, CSJW-H9P5), 1840s, 1851-70, 1890s, 1905, 1914.
+- '+Cronyn +Gamble' and '+Cronyn +Kilkenny' for Jane's family.
+- Memorial 62768 continues on the next image (Fogarty half of Cullinagh).

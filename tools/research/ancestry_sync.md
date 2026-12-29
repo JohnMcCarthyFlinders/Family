@@ -404,3 +404,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - [ ] 29 Dec 2026: Lyndons of Gurtrush: lease of 20 Feb 1781 to Mary, Richard, Thomas and John; John senior d. before Feb 1781. John (b. about 1857): Portlaw, 1895 (probably him).
 - [ ] 29 Dec 2026: Gambles: deed of 1834 image to Richard Gamble (262557103200); railway deed of 1876 to Francis and William Gamble, Eliza Gamble and Richard Kennington.
 - [ ] 29 Dec 2026: Richard Gamble (262557103200): deed of 24 May 1873 with image.
+- [ ] 29 Dec 2026: Gambles of Cullinagh: wives Jane Cronyn, Susanna and Ann; deeds of 1739, 1764, 1786, 1793 and 1816 with images.

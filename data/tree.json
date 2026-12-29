@@ -8870,6 +8870,30 @@
      ]
     },
     {
+     "type": "BAPM",
+     "label": "Baptism",
+     "date": "17 Jun 1812",
+     "sort": [
+      1812,
+      6,
+      17
+     ],
+     "place": "Kilmeaden, Waterford, Ireland",
+     "note": "'I was baptized in Kilmeaden church on the 17th of June, 1812, by Rev. Henry Archdale.' The date the tree carries as his birth is in fact his baptism."
+    },
+    {
+     "type": "PROP",
+     "label": "Lease renewed",
+     "date": "20 Oct 1816",
+     "sort": [
+      1816,
+      10,
+      20
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "Minor, son and heir at law of George Gamble deceased (memorial 536962)"
+    },
+    {
      "type": "RESI",
      "label": "Residence",
      "date": "31 Mar 1901",
@@ -8887,6 +8911,18 @@
      ]
     },
     {
+     "type": "PROB",
+     "label": "Probate",
+     "date": "1907",
+     "sort": [
+      1907,
+      0,
+      0
+     ],
+     "place": "Ireland",
+     "note": "Calendar of Wills and Administrations, 1907 (Ancestry index of the National Archives of Ireland calendars): Richard Gamble, died 31 Mar 1907, Waterford; primary beneficiary Richard Gamble, which will be his youngest son. The calendar page itself, with the value of the effects, has not been read."
+    },
+    {
      "type": "DEAT",
      "label": "Death",
      "date": "31 Mar 1907",
@@ -8901,30 +8937,6 @@
        "s": "S908238502"
       }
      ]
-    },
-    {
-     "type": "BAPM",
-     "label": "Baptism",
-     "date": "17 Jun 1812",
-     "sort": [
-      1812,
-      6,
-      17
-     ],
-     "place": "Kilmeaden, Waterford, Ireland",
-     "note": "'I was baptized in Kilmeaden church on the 17th of June, 1812, by Rev. Henry Archdale.' The date the tree carries as his birth is in fact his baptism."
-    },
-    {
-     "type": "PROB",
-     "label": "Probate",
-     "date": "1907",
-     "sort": [
-      1907,
-      0,
-      0
-     ],
-     "place": "Ireland",
-     "note": "Calendar of Wills and Administrations, 1907 (Ancestry index of the National Archives of Ireland calendars): Richard Gamble, died 31 Mar 1907, Waterford; primary beneficiary Richard Gamble, which will be his youngest son. The calendar page itself, with the value of the effects, has not been read."
     }
    ],
    "media": [
@@ -20741,19 +20753,7 @@
    "fams": [
     "FGAMBLE_C0"
    ],
-   "events": [
-    {
-     "type": "BIRT",
-     "label": "Birth",
-     "date": "abt 1744",
-     "sort": [
-      1744,
-      0,
-      0
-     ],
-     "note": "Estimated from the generations below him"
-    }
-   ],
+   "events": [],
    "media": [],
    "cites": []
   },
@@ -20768,7 +20768,20 @@
    "fams": [
     "FGAMBLE_C1"
    ],
-   "events": [],
+   "events": [
+    {
+     "type": "PROP",
+     "label": "Lease",
+     "date": "26 Oct 1793",
+     "sort": [
+      1793,
+      10,
+      26
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "Of the Abbey Lands, Co. Kilkenny, eldest son of Thomas Gamble (memorial 304690)"
+    }
+   ],
    "media": [],
    "cites": []
   },
@@ -20783,7 +20796,32 @@
    "fams": [
     "FGAMBLE_C2"
    ],
-   "events": [],
+   "events": [
+    {
+     "type": "PROP",
+     "label": "Lease",
+     "date": "2 Aug 1776",
+     "sort": [
+      1776,
+      8,
+      2
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "With his brothers, let a mill site to William Phair"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "14 May 1786",
+     "sort": [
+      1786,
+      5,
+      14
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "Marriage articles of Richard Gamble and Jane Cronyn (memorial 282089)"
+    }
+   ],
    "media": [],
    "cites": []
   },
@@ -20798,7 +20836,56 @@
    "fams": [
     "FGAMBLE_C3"
    ],
-   "events": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "before Feb 1695",
+     "sort": [
+      1695,
+      1,
+      31
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "A life in the lease of 1 February 1695"
+    },
+    {
+     "type": "PROP",
+     "label": "Lease",
+     "date": "19 Aug 1740",
+     "sort": [
+      1740,
+      8,
+      19
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "New lease of Cullinagh from Lord Doneraile (memorial 536962)"
+    },
+    {
+     "type": "WILL",
+     "label": "Will",
+     "date": "31 Dec 1764",
+     "sort": [
+      1764,
+      12,
+      31
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "Memorial 217717"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "between 1764 and 1778",
+     "sort": [
+      1778,
+      10,
+      7
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "Will dated 31 December 1764 and registered in November 1778"
+    }
+   ],
    "media": [],
    "cites": []
   },
@@ -20811,7 +20898,44 @@
    "fams": [
     "FGAMBLE_C4"
    ],
-   "events": [],
+   "events": [
+    {
+     "type": "PROP",
+     "label": "Lease",
+     "date": "1 Feb 1695",
+     "sort": [
+      1695,
+      2,
+      1
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "Lease of Cullinagh from John Otterington, renewable for ever (memorials 62768 and 67490)"
+    },
+    {
+     "type": "WILL",
+     "label": "Will",
+     "date": "8 Mar 1734",
+     "sort": [
+      1734,
+      3,
+      8
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "Left Cullinagh to his sons Richard and William (memorial 67490)"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "between 1734 and 1739",
+     "sort": [
+      1739,
+      5,
+      25
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "Dead by 26 May 1739 (memorial 67490)"
+    }
+   ],
    "media": [],
    "cites": []
   },
@@ -20824,7 +20948,32 @@
     "FGAMBLE_C4"
    ],
    "fams": [],
-   "events": [],
+   "events": [
+    {
+     "type": "PROP",
+     "label": "Lease",
+     "date": "30 Apr 1726",
+     "sort": [
+      1726,
+      4,
+      30
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "Lease of part of Cullinagh from his father Thomas (memorial 43505)"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "16 Jun 1750",
+     "sort": [
+      1750,
+      6,
+      16
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "Marriage articles of his son Thomas (memorial 130013)"
+    }
+   ],
    "media": [],
    "cites": []
   },
@@ -28548,6 +28697,74 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "ICRONYNJANE": {
+   "id": "ICRONYNJANE",
+   "given": "Jane",
+   "surname": "Cronyn",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FGAMBLE_C0"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IGAMBLEANN_1695": {
+   "id": "IGAMBLEANN_1695",
+   "given": "Ann",
+   "surname": "",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FGAMBLE_C4"
+   ],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "30 Apr 1726",
+     "sort": [
+      1726,
+      4,
+      30
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "Wife of Thomas Gamble in his lease to William (memorial 43505)"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IGAMBLESUSANNA_C4": {
+   "id": "IGAMBLESUSANNA_C4",
+   "given": "Susanna",
+   "surname": "",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FGAMBLE_C3"
+   ],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "3 Mar 1746",
+     "sort": [
+      1746,
+      3,
+      3
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "'Susanna his now wife', in Robert Gamble's marriage settlement"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -30715,11 +30932,24 @@
   "FGAMBLE_C0": {
    "id": "FGAMBLE_C0",
    "husb": "IGAMBLERICHARD1744",
-   "wife": "",
+   "wife": "ICRONYNJANE",
    "chil": [
     "I262558740398"
    ],
-   "events": []
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage articles",
+     "date": "14 May 1786",
+     "sort": [
+      1786,
+      5,
+      14
+     ],
+     "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+     "note": "Registry of Deeds, memorial 282089"
+    }
+   ]
   },
   "FGAMBLE_C1": {
    "id": "FGAMBLE_C1",
@@ -30742,7 +30972,7 @@
   "FGAMBLE_C3": {
    "id": "FGAMBLE_C3",
    "husb": "IGAMBLERICHARD_C4",
-   "wife": "",
+   "wife": "IGAMBLESUSANNA_C4",
    "chil": [
     "IGAMBLETHOMAS_C3"
    ],
@@ -30751,7 +30981,7 @@
   "FGAMBLE_C4": {
    "id": "FGAMBLE_C4",
    "husb": "IGAMBLETHOMAS_1695",
-   "wife": "",
+   "wife": "IGAMBLEANN_1695",
    "chil": [
     "IGAMBLERICHARD_C4",
     "IGAMBLEWILLIAM_C"
@@ -32479,19 +32709,19 @@
    "Maiden name Deacon added 14 Dec 2026 from the 1825 marriage licence index (Moses Kennington and Rose Deacon). A different Moses Kenington married Susanna Deacon in Co. Waterford in 1838: the Deacons and Kenningtons intermarried more than once."
   ],
   "IGAMBLERICHARD1744": [
-   "Added 15 Dec 2026 from the Cullinagh Cottage bible, transcribed in 1936 and shared on Ancestry in 2019 ('Transcribed From Cullinagh Cottage Bible in 1936 Plus Notes'). TENTATIVE: the pedigree rests on one family statement, written in 1889 and copied in 1936. Father of George. ThruLines offers a Richard (or Robert) Gamble, 1744-1797, married to Jane Cronyn, in this place; the forename agrees with the bible, but the dates and the wife come from other people's trees and are not proven."
+   "Added 15 Dec 2026 from the Cullinagh Cottage bible, transcribed in 1936 and shared on Ancestry in 2019 ('Transcribed From Cullinagh Cottage Bible in 1936 Plus Notes'). Deeds of 1739 to 1816 have since been found; see the text above. Father of George. ThruLines offers a Richard (or Robert) Gamble, 1744-1797, married to Jane Cronyn, in this place; the forename agrees with the bible, but the dates and the wife come from other people's trees and are not proven."
   ],
   "IGAMBLERICHARD_C2": [
-   "Added 15 Dec 2026 from the Cullinagh Cottage bible, transcribed in 1936 and shared on Ancestry in 2019 ('Transcribed From Cullinagh Cottage Bible in 1936 Plus Notes'). TENTATIVE: the pedigree rests on one family statement, written in 1889 and copied in 1936. Grandfather of George. Named only in the 1889 statement."
+   "Added 15 Dec 2026 from the Cullinagh Cottage bible, transcribed in 1936 and shared on Ancestry in 2019 ('Transcribed From Cullinagh Cottage Bible in 1936 Plus Notes'). Deeds of 1739 to 1816 have since been found; see the text above. Grandfather of George."
   ],
   "IGAMBLETHOMAS_C3": [
-   "Added 15 Dec 2026 from the Cullinagh Cottage bible, transcribed in 1936 and shared on Ancestry in 2019 ('Transcribed From Cullinagh Cottage Bible in 1936 Plus Notes'). TENTATIVE: the pedigree rests on one family statement, written in 1889 and copied in 1936. Richard Gamble's great-great-grandfather, who 'made another division of his part' of Cullinagh about 1819; the land was held in common before that. The only son of his father."
+   "Added 15 Dec 2026 from the Cullinagh Cottage bible, transcribed in 1936 and shared on Ancestry in 2019 ('Transcribed From Cullinagh Cottage Bible in 1936 Plus Notes'). Deeds of 1739 to 1816 have since been found; see the text above. Richard Gamble's great-great-grandfather, who 'made another division of his part' of Cullinagh about 1819; the land was held in common before that. The only son of his father."
   ],
   "IGAMBLERICHARD_C4": [
-   "Added 15 Dec 2026 from the Cullinagh Cottage bible, transcribed in 1936 and shared on Ancestry in 2019 ('Transcribed From Cullinagh Cottage Bible in 1936 Plus Notes'). TENTATIVE: the pedigree rests on one family statement, written in 1889 and copied in 1936. Eldest son of Thomas of Cullinagh, and the branch from which Richard Gamble of 1812 descended."
+   "Added 15 Dec 2026 from the Cullinagh Cottage bible, transcribed in 1936 and shared on Ancestry in 2019 ('Transcribed From Cullinagh Cottage Bible in 1936 Plus Notes'). Deeds of 1739 to 1816 have since been found; see the text above. Eldest son of Thomas of Cullinagh, and the branch from which Richard Gamble of 1812 descended."
   ],
   "IGAMBLETHOMAS_1695": [
-   "Added 15 Dec 2026 from the Cullinagh Cottage bible, transcribed in 1936 and shared on Ancestry in 2019 ('Transcribed From Cullinagh Cottage Bible in 1936 Plus Notes'). TENTATIVE: the pedigree rests on one family statement, written in 1889 and copied in 1936. Thomas Gamble of Cullinagh, who took a lease of Cullinagh from John Otterington in 1695, 'and that forever'. He left the townland between his sons Richard and William."
+   "Added 15 Dec 2026 from the Cullinagh Cottage bible, transcribed in 1936 and shared on Ancestry in 2019 ('Transcribed From Cullinagh Cottage Bible in 1936 Plus Notes'). Deeds of 1739 to 1816 have since been found; see the text above. Thomas Gamble of Cullinagh, who took a lease of Cullinagh from John Otterington in 1695, 'and that forever'. He left the townland between his sons Richard and William."
   ],
   "IGAMBLEWILLIAM_C": [
    "Added 15 Dec 2026: the second son of Thomas Gamble of Cullinagh, named in Richard Gamble's 1889 statement as the one 'from whom Thomas and Stephen are descended'. A Stephen Gamble offered his interest in Cullenagh for sale in the Encumbered Estates Court in 1855 and again in the Landed Estates Court in 1864 (landedestates.ie), which fits.",

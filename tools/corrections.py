@@ -3913,6 +3913,30 @@ def lyndon_oats_lease_29dec2026(d):
     P["ILYNDONJOHN1857"]["events"].append({"type": "EVEN", "label": "Fined at petty sessions", "date": "14 Aug 1895", "sort": [1895, 8, 14], "place": "Portlaw, Waterford, Ireland", "note": "Probably him: John Lyndon, Gurtrush, drunk at Portlaw on 16 June 1895"})
     P["ILYNDONJOHN1857"]["events"].sort(key=lambda e: e.get("sort") or [0])
 
+def gamble_deeds_29dec2026(d):
+    """The Gambles of Cullinagh from the Registry of Deeds, 1695-1816. Runs once."""
+    P, F = d["people"], d["families"]
+    if "ICRONYNJANE" in P: return
+    CU = "Cullinagh, Kilmeaden, Waterford, Ireland"
+    def ev(t, label, date, sort, n, place=CU): return {"type": t, "label": label, "date": date, "sort": sort, "place": place, "note": n}
+    def person(pid, given, sur, fam, events): P[pid] = {"id": pid, "given": given, "surname": sur, "sex": "F", "famc": [], "fams": [fam], "events": events, "media": [], "aka": [], "cites": []}
+    person("ICRONYNJANE", "Jane", "Cronyn", "FGAMBLE_C0", [])
+    person("IGAMBLEANN_1695", "Ann", "", "FGAMBLE_C4", [ev("RESI", "Residence", "30 Apr 1726", [1726, 4, 30], "Wife of Thomas Gamble in his lease to William (memorial 43505)")])
+    person("IGAMBLESUSANNA_C4", "Susanna", "", "FGAMBLE_C3", [ev("RESI", "Residence", "3 Mar 1746", [1746, 3, 3], "'Susanna his now wife', in Robert Gamble's marriage settlement")])
+    F["FGAMBLE_C0"]["wife"], F["FGAMBLE_C4"]["wife"], F["FGAMBLE_C3"]["wife"] = "ICRONYNJANE", "IGAMBLEANN_1695", "IGAMBLESUSANNA_C4"
+    F["FGAMBLE_C0"]["events"].append({"type": "MARR", "label": "Marriage articles", "date": "14 May 1786", "sort": [1786, 5, 14], "place": CU, "note": "Registry of Deeds, memorial 282089"})
+    P["IGAMBLERICHARD1744"]["events"] = []
+    P["IGAMBLETHOMAS_1695"]["events"] += [ev("PROP", "Lease", "1 Feb 1695", [1695, 2, 1], "Lease of Cullinagh from John Otterington, renewable for ever (memorials 62768 and 67490)"), ev("WILL", "Will", "8 Mar 1734", [1734, 3, 8], "Left Cullinagh to his sons Richard and William (memorial 67490)"), ev("DEAT", "Death", "between 1734 and 1739", [1739, 5, 25], "Dead by 26 May 1739 (memorial 67490)")]
+    P["IGAMBLERICHARD_C4"]["events"] += [ev("BIRT", "Birth", "before Feb 1695", [1695, 1, 31], "A life in the lease of 1 February 1695"), ev("PROP", "Lease", "19 Aug 1740", [1740, 8, 19], "New lease of Cullinagh from Lord Doneraile (memorial 536962)"), ev("WILL", "Will", "31 Dec 1764", [1764, 12, 31], "Memorial 217717"), ev("DEAT", "Death", "between 1764 and 1778", [1778, 10, 7], "Will dated 31 December 1764 and registered in November 1778")]
+    P["IGAMBLEWILLIAM_C"]["events"] += [ev("PROP", "Lease", "30 Apr 1726", [1726, 4, 30], "Lease of part of Cullinagh from his father Thomas (memorial 43505)"), ev("RESI", "Residence", "16 Jun 1750", [1750, 6, 16], "Marriage articles of his son Thomas (memorial 130013)")]
+    P["IGAMBLETHOMAS_C3"]["events"] += [ev("PROP", "Lease", "2 Aug 1776", [1776, 8, 2], "With his brothers, let a mill site to William Phair"), ev("RESI", "Residence", "14 May 1786", [1786, 5, 14], "Marriage articles of Richard Gamble and Jane Cronyn (memorial 282089)")]
+    P["IGAMBLERICHARD_C2"]["events"].append(ev("PROP", "Lease", "26 Oct 1793", [1793, 10, 26], "Of the Abbey Lands, Co. Kilkenny, eldest son of Thomas Gamble (memorial 304690)"))
+    P["I262557103200"]["events"].append(ev("PROP", "Lease renewed", "20 Oct 1816", [1816, 10, 20], "Minor, son and heir at law of George Gamble deceased (memorial 536962)"))
+    P["I262557103200"]["events"].sort(key=lambda e: e.get("sort") or [0])
+    OLD = "TENTATIVE: the pedigree rests on one family statement, written in 1889 and copied in 1936."
+    for i in ("IGAMBLERICHARD_C4", "IGAMBLETHOMAS_1695", "IGAMBLETHOMAS_C3", "IGAMBLERICHARD_C2", "IGAMBLERICHARD1744"):
+        d["notes"][i] = [n.replace(OLD, "Deeds of 1739 to 1816 have since been found; see the text above.").replace(" Named only in the 1889 statement.", "") for n in d["notes"].get(i, [])]
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]
