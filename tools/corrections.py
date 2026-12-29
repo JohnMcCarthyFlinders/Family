@@ -3694,7 +3694,24 @@ def munster_express_29dec2026(d):
     note("IKENEMILY1920", f"Mrs Emily Bates, of Reigate, Surrey, in October 1975 ({W}).")
     note("IKENJOHN1921", f"Living at Newbury in October 1975 ({W}, which puts Newbury in Wiltshire; it is in Berkshire).")
     note("IKENPHYLLIS1926", f"Mrs Phyllis Saunders, The Avenue, Piltown, in October 1975 ({W}). Her mother's obituary that January had her living in England.")
-    note("IJONESDOREEN", "Report of her death, Munster Express, 27 April 1984, page 13: died in St Patrick's Hospital, Waterford, after a brief illness, survived by three sons and six daughters and by her brother, the Rev. Warren Jones of Lisburn, Co. Antrim, who assisted Canon Hazelton at the funeral in Piltown Church. The children's names are left off because they may be living.")
+    note("IJONESDOREEN", "Report of her death, Munster Express, 27 April 1984, page 13: died in St Patrick's Hospital, Waterford, after a brief illness, survived by three sons and six daughters and by her brother, the Rev. Warren Jones of Lisburn, Co. Antrim, who assisted Canon Hazelton at the funeral in Piltown Church.")
+
+MOSES_DODIE = [("IKENJIMMD", "Jim", "M", None), ("IKENTOMMD", "Tom", "M", None), ("IKENROBERTMD", "Robert", "M", None), ("IKENAILEENMD", "Aileen", "F", "Walsh"), ("IKENSARAHMD", "Sarah", "F", "Melbourne"),
+               ("IKENJANEMD", "Jane", "F", "Richards"), ("IKENVIOLETMD", "Violet", "F", "Purcell"), ("IKENANNMD", "Ann", "F", "Melbourne"), ("IKENELLENMD", "Ellen", "F", "Melbourne")]
+
+
+def moses_dodie_children_29dec2026(d):
+    """The nine children of Moses and Dodie, named in the report of her death (Munster Express, 27 April 1984).
+    John, 29 Dec 2026: any descendants of James 'the Ripper' may be added. Taken as living: names and links only. Runs once."""
+    P, F = d["people"], d["families"]
+    for pid, g, sx, married in MOSES_DODIE:
+        if pid in P: continue
+        P[pid] = {"id": pid, "given": g, "surname": "Kennington", "sex": sx, "famc": ["FKENMOSES1949"], "fams": [], "events": [], "media": [], "aka": [f"{g} {married}"] if married else [], "cites": [], "living": True}
+        F["FKENMOSES1949"]["chil"].append(pid)
+        if pid not in d["living"]: d["living"].append(pid)
+    old = " The children's names are left off because they may be living."
+    n = d["notes"]["IJONESDOREEN"]; assert any(old in x for x in n)
+    d["notes"]["IJONESDOREEN"] = [x.replace(old, "") for x in n]
 
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""

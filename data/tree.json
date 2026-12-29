@@ -27356,6 +27356,153 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "IKENJIMMD": {
+   "id": "IKENJIMMD",
+   "given": "Jim",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENMOSES1949"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "living": true
+  },
+  "IKENTOMMD": {
+   "id": "IKENTOMMD",
+   "given": "Tom",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENMOSES1949"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "living": true
+  },
+  "IKENROBERTMD": {
+   "id": "IKENROBERTMD",
+   "given": "Robert",
+   "surname": "Kennington",
+   "sex": "M",
+   "famc": [
+    "FKENMOSES1949"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "living": true
+  },
+  "IKENAILEENMD": {
+   "id": "IKENAILEENMD",
+   "given": "Aileen",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENMOSES1949"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [
+    "Aileen Walsh"
+   ],
+   "cites": [],
+   "living": true
+  },
+  "IKENSARAHMD": {
+   "id": "IKENSARAHMD",
+   "given": "Sarah",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENMOSES1949"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [
+    "Sarah Melbourne"
+   ],
+   "cites": [],
+   "living": true
+  },
+  "IKENJANEMD": {
+   "id": "IKENJANEMD",
+   "given": "Jane",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENMOSES1949"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [
+    "Jane Richards"
+   ],
+   "cites": [],
+   "living": true
+  },
+  "IKENVIOLETMD": {
+   "id": "IKENVIOLETMD",
+   "given": "Violet",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENMOSES1949"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [
+    "Violet Purcell"
+   ],
+   "cites": [],
+   "living": true
+  },
+  "IKENANNMD": {
+   "id": "IKENANNMD",
+   "given": "Ann",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENMOSES1949"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [
+    "Ann Melbourne"
+   ],
+   "cites": [],
+   "living": true
+  },
+  "IKENELLENMD": {
+   "id": "IKENELLENMD",
+   "given": "Ellen",
+   "surname": "Kennington",
+   "sex": "F",
+   "famc": [
+    "FKENMOSES1949"
+   ],
+   "fams": [],
+   "events": [],
+   "media": [],
+   "aka": [
+    "Ellen Melbourne"
+   ],
+   "cites": [],
+   "living": true
   }
  },
  "families": {
@@ -29252,7 +29399,17 @@
    "id": "FKENMOSES1949",
    "husb": "I262557654412",
    "wife": "IJONESDOREEN",
-   "chil": [],
+   "chil": [
+    "IKENJIMMD",
+    "IKENTOMMD",
+    "IKENROBERTMD",
+    "IKENAILEENMD",
+    "IKENSARAHMD",
+    "IKENJANEMD",
+    "IKENVIOLETMD",
+    "IKENANNMD",
+    "IKENELLENMD"
+   ],
    "events": [
     {
      "type": "MARR",
@@ -31625,7 +31782,7 @@
    "Not the Justin of Ballyeagogue, a farmer's son of 11 in 1911. That boy's father, Justin H., aged 65 in 1926, may be another son of Henry (died 1871): Patrick H. and Thomas H. have the same initial. No record says so."
   ],
   "IJONESDOREEN": [
-   "Report of her death, Munster Express, 27 April 1984, page 13: died in St Patrick's Hospital, Waterford, after a brief illness, survived by three sons and six daughters and by her brother, the Rev. Warren Jones of Lisburn, Co. Antrim, who assisted Canon Hazelton at the funeral in Piltown Church. The children's names are left off because they may be living."
+   "Report of her death, Munster Express, 27 April 1984, page 13: died in St Patrick's Hospital, Waterford, after a brief illness, survived by three sons and six daughters and by her brother, the Rev. Warren Jones of Lisburn, Co. Antrim, who assisted Canon Hazelton at the funeral in Piltown Church."
   ]
  },
  "corrections": [
@@ -31827,6 +31984,15 @@
   "IMCCSARAH1984",
   "IMCCSONJA1977",
   "IMCCTHOMAS1980",
-  "ISTRANDSKJALG"
+  "ISTRANDSKJALG",
+  "IKENJIMMD",
+  "IKENTOMMD",
+  "IKENROBERTMD",
+  "IKENAILEENMD",
+  "IKENSARAHMD",
+  "IKENJANEMD",
+  "IKENVIOLETMD",
+  "IKENANNMD",
+  "IKENELLENMD"
  ]
 }

@@ -29,6 +29,7 @@ Repo `JohnMcCarthyFlinders/Family`, clone at `/home/claude/family` (`add_repo` i
 - Read the image before attaching a parent. Log every search. Record images go on the person's entry. In-person work goes in `TODO_later.md`.
 - Newspaper pictures: only those 70 years old or more are shown (1956 or earlier in 2026). Newer ones go in `withheld/newsprint/`. Run `python3 -I tools/newsprint_rule.py` after adding any cutting, before `sides.py`.
 - Copyright articles John sends (JSTOR and so on): cite and paraphrase. Do not put their pages in the repo.
+- **Any descendant of James 'the Ripper' Kennington may go on the tree** (John, 29 Dec 2026), living ones by name and family links only. Moses and Dodie's nine children are on. Missing: their husbands, wives and children, and any children of Margaret and Robert Newman. Tony Kennington may know.
 - **Someone who married in: their parents may go on the tree, but no further back** (John, 29 Dec 2026: it is his family's tree and must not grow chaotic). Earlier generations go in the text of an entry. The Kennington and McCarthy trees leave in-laws' parents out altogether (`sides.py`), so name them in the couple's entry as well. Three grandparents were already there and were left: Patrick Daniel of Dowling, John Nicholas Leader, William Power (1825).
 - British spelling. Say how sure each link is, and label guesses as guesses.
 
