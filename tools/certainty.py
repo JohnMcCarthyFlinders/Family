@@ -66,6 +66,8 @@ OVERRIDES = {
     "IKICKHAMTHOMAS_CQ>I262557482024": ("proven", "Deed of 1 February 1821 (Registry of Deeds, no. 520376): Thomas is called the eldest son of Edmund Kickham of Coolquill."),
     "IKICKHAMLAURENCE1816>*": ("proven", "Record seen: Laurence Kickham, baptism, Mullinahone, 8 May 1816: Thos Kickham and Ellenor Neill."),
     "I262557482024>*": ("tentative", "From other people's trees. No record joins Edmund Kickham of Coolquill to the Kickhams of Kilvemnon."),
+    "I262557481475>*": ("tentative", "From other researchers' trees, with no record. In support: she married from Tullamaine in 1835, John Rice was a witness, and a John Rice lived at Tullamaine."),
+    "IRICEJOHN1802>*": ("tentative", "From other researchers' trees (WikiTree); no record seen here names his parents."),
     "I262557289516>I262557289512": ("tentative", "From the family's own notes and other trees. The 1812 licence index names him and his bride, not his parents."),
     "I262553185312>I262557289512": ("tentative", "From the family's own notes and other trees. The 1825 licence index names him and his bride, not his parents."),
     "I262557289516>I262557289513": ("tentative", "From the family's own notes and other trees. The 1812 licence index names him and his bride, not his parents."),

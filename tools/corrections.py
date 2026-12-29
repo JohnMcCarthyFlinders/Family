@@ -3851,6 +3851,23 @@ def carr_deed_29dec2026(d):
     P["I262553955285"]["events"].insert(1, ev("Waterford, Ireland", "James T. Daniel, bank clerk, 4 The Manor"))
     d["notes"]["I262552053402"] = [n.replace("The link to Mary Warren is a strong inference, not yet read from a baptism.", "The deed of 24 October 1892 calls him the son of Henry Carr and Mary Alice Carr otherwise Warren.") for n in d["notes"].get("I262552053402", [])]
 
+def rice_tullamaine_29dec2026(d):
+    """Richard Rice and Bridget Healy of Tullamaine, needing verification, and their son John. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IRICERICHARD1770" in P: return
+    T = "Tullamaine, Callan, Kilkenny, Ireland"
+    def ev(t, label, date, sort, place, n):
+        e = {"type": t, "label": label, "date": date, "sort": sort, "note": n}
+        if place: e["place"] = place
+        return e
+    def person(pid, given, sur, sex, famc, fams, events): P[pid] = {"id": pid, "given": given, "surname": sur, "sex": sex, "famc": famc, "fams": fams, "events": events, "media": [], "aka": [], "cites": []}
+    W = "From other researchers' trees (WikiTree); no record seen"
+    person("IRICERICHARD1770", "Richard", "Rice", "M", [], ["FRICETULLAMAINE"], [ev("BIRT", "Birth", "abt 1770", [1770, 0, 0], None, W), ev("DEAT", "Death", "6 Feb 1834", [1834, 2, 6], T, W + ". Said to be buried at Grove")])
+    person("IHEALYBRIDGET_TM", "Bridget", "Healy", "F", [], ["FRICETULLAMAINE"], [])
+    person("IRICEJOHN1802", "John", "Rice", "M", ["FRICETULLAMAINE"], [], [ev("BIRT", "Birth", "1802", [1802, 0, 0], T, W), ev("RESI", "Residence", "3 Dec 1848", [1848, 12, 3], T, "Callan register, baptism of his daughter Kate"), ev("DEAT", "Death", "1883", [1883, 0, 0], None, W)])
+    F["FRICETULLAMAINE"] = {"id": "FRICETULLAMAINE", "husb": "IRICERICHARD1770", "wife": "IHEALYBRIDGET_TM", "chil": ["IRICEJOHN1802", "I262557481475"], "events": []}
+    P["I262557481475"]["famc"] = ["FRICETULLAMAINE"]
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]

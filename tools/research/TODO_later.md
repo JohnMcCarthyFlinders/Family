@@ -157,3 +157,10 @@ The deed of 24 October 1892 (Registry of Deeds, 1893, no. 206; FamilySearch 3Q9M
 1. Valuation Office revision books, Curraghacronacon: when the farm passed from Warren to Carr (about when William Warren died), and who had it after 1894.
 2. FamilySearch full text: +Warren +Curraghnacronin, +Carr +Lisbigney, +Warren +Lisbigney.
 3. Probate or administration of Henry Carr, d. 30 September 1894, and of Mary Alice Carr.
+
+## Rice of Tullamaine (29 Dec 2026)
+Richard Rice and Bridget Healy added as Catherine Rice's parents, TENTATIVE, from an AI summary John sent. Checked: WikiTree Rice-3181 lists Catherine (Rice) Kickham among the siblings (seen in a search extract; WikiTree refuses the cloud browser). The forum post (janeb, 2013) gives no source. The Walsh article (Old Kilkenny Review, 1966-71) names NO Rice of Tullamaine, Healy or Grove: the summary cites it wrongly. irishroots.ie shows only counts (5 tithe, 6 Griffith's).
+1. John Rice, d. 1883, and Barbara Hennessy, d. 1908, in Australia: death certificates naming parents. BEST TEST.
+2. Tithe book, Tullamaine; Griffith's 1849 (James and John).
+3. Grove graveyard: Richard Rice, 1834.
+4. Edmund Rice's uncles and cousins: is Richard among them?

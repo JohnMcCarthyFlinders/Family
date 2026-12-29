@@ -10424,7 +10424,9 @@
    "given": "Catherine",
    "surname": "Rice",
    "sex": "F",
-   "famc": [],
+   "famc": [
+    "FRICETULLAMAINE"
+   ],
    "fams": [
     "F24"
    ],
@@ -28169,6 +28171,108 @@
    "media": [],
    "aka": [],
    "cites": []
+  },
+  "IRICERICHARD1770": {
+   "id": "IRICERICHARD1770",
+   "given": "Richard",
+   "surname": "Rice",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FRICETULLAMAINE"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1770",
+     "sort": [
+      1770,
+      0,
+      0
+     ],
+     "note": "From other researchers' trees (WikiTree); no record seen"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "6 Feb 1834",
+     "sort": [
+      1834,
+      2,
+      6
+     ],
+     "note": "From other researchers' trees (WikiTree); no record seen. Said to be buried at Grove",
+     "place": "Tullamaine, Callan, Kilkenny, Ireland"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IHEALYBRIDGET_TM": {
+   "id": "IHEALYBRIDGET_TM",
+   "given": "Bridget",
+   "surname": "Healy",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FRICETULLAMAINE"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IRICEJOHN1802": {
+   "id": "IRICEJOHN1802",
+   "given": "John",
+   "surname": "Rice",
+   "sex": "M",
+   "famc": [
+    "FRICETULLAMAINE"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "1802",
+     "sort": [
+      1802,
+      0,
+      0
+     ],
+     "note": "From other researchers' trees (WikiTree); no record seen",
+     "place": "Tullamaine, Callan, Kilkenny, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "3 Dec 1848",
+     "sort": [
+      1848,
+      12,
+      3
+     ],
+     "note": "Callan register, baptism of his daughter Kate",
+     "place": "Tullamaine, Callan, Kilkenny, Ireland"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1883",
+     "sort": [
+      1883,
+      0,
+      0
+     ],
+     "note": "From other researchers' trees (WikiTree); no record seen"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -31292,6 +31396,16 @@
    "chil": [
     "IKICKHAMTHOMAS_CQ",
     "I262556942324"
+   ],
+   "events": []
+  },
+  "FRICETULLAMAINE": {
+   "id": "FRICETULLAMAINE",
+   "husb": "IRICERICHARD1770",
+   "wife": "IHEALYBRIDGET_TM",
+   "chil": [
+    "IRICEJOHN1802",
+    "I262557481475"
    ],
    "events": []
   }
