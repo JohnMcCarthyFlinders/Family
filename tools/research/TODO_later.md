@@ -172,3 +172,10 @@ Settlement of 3 April 1783, memorial 237931 (FamilySearch 3Q9M-CSJ4-7Y2J): John 
 3. +Lyndon +Sloan, +Lyndon +Brownstown.
 4. Lease of 20 Feb 1781, memorial 227620 (3Q9M-CSJ4-9937-7), read: John senior very probably dead by then; Alice Clifford (1765) ruled out.
 5. Portlaw petty sessions, Aug 1895 (9396-ZT3Y-G): read the page before (image 620) for John Lyndon's other case, no. 39.
+
+## Gambles of Cullinagh, the junior branch (29 Dec 2026)
+Deeds of 30 Sept 1834 (FamilySearch CSJW-C9W4-B, -C9WF-H, -C9W9-Y): Thomas (coroner) and Stephen were sons of AUSTIN Gamble, deceased, and Rebecca; sisters Susanna, Rebecca, Mary, Eliza. Debt of 2,318 pounds 5s to the Hardums, paper manufacturers. Cullinagh: 193 acres plantation in all, Thomas's share about 120; Doneraile lease, three lives renewable for ever, 30 pounds old Irish currency. This supports the bible's account but does not test the elder line (Richard, Thomas, Richard).
+1. +Gamble +Austin: his father, and the link to William.
+2. +Gamble +Doneraile, +Gamble +Otterington: renewals of the 1695 lease name lives, often sons with ages. BEST CHANCE for the elder line.
+3. Francis Gamble (d. 1874): whose son? A grantee of 1855 with Stephen, Richard and Robert Gunston.
+4. Railway deed 1876 (CSK3-3SDQ-K): already known, image now added.

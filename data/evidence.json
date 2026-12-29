@@ -7282,5 +7282,47 @@
   "h": 138,
   "url": "https://www.familysearch.org/ark:/61903/3:1:9396-ZT3Y-G?view=fullText",
   "via": "Petty sessions order book, Portlaw, Co. Waterford (FamilySearch; found by John McCarthy, 29 Dec 2026)"
+ },
+ {
+  "id": "ev-gamble-hardum-annuity-1834",
+  "file": "media/evidence/gamble-hardum-annuity-1834.jpg",
+  "thumb": "media/evidence/thumb/gamble-hardum-annuity-1834.jpg",
+  "title": "Thomas Gamble of Cullinagh and his family charge the land with a debt, 30 September 1834",
+  "cat": "record",
+  "date": "30 Sep 1834",
+  "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+  "desc": "Names Thomas's parents, Austin Gamble, dead, and Rebecca, and his brother Stephen and sisters Susanna, Rebecca, Mary and Eliza. He owed 2,318 pounds to the paper makers of Fairbrook.",
+  "year": 1834,
+  "people": [
+   "IGAMBLEWILLIAM_C",
+   "I262557103200"
+  ],
+  "prim": [],
+  "w": 1500,
+  "h": 1150,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-C9W4-B?view=fullText",
+  "via": "Registry of Deeds, Dublin, 1835, no. 225 (FamilySearch; found by John McCarthy, 29 Dec 2026)"
+ },
+ {
+  "id": "ev-gamble-railway-1876",
+  "file": "media/evidence/gamble-railway-1876.jpg",
+  "thumb": "media/evidence/thumb/gamble-railway-1876.jpg",
+  "title": "William Gamble sells a strip of Cullinagh to the railway, 4 November 1876",
+  "cat": "record",
+  "date": "4 Nov 1876",
+  "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+  "desc": "First page. It sets out the family's title: Lord Doneraile's grant of 1855, Francis Gamble's will and death, and William's marriage settlement with Jane Thompson, with Richard Kennington as a trustee.",
+  "year": 1876,
+  "people": [
+   "IGAMBLEWILLIAM1874",
+   "IGAMBLEFRANCIS",
+   "IGAMBLEELIZA1845",
+   "IKENRICHARD1843"
+  ],
+  "prim": [],
+  "w": 1500,
+  "h": 1489,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-3SDQ-K?view=fullText",
+  "via": "Registry of Deeds, Dublin, 1877, no. 10 (FamilySearch; found by John McCarthy, 29 Dec 2026)"
  }
 ]
