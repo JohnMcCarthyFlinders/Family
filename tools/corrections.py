@@ -3766,6 +3766,14 @@ def coolquill_kickhams_29dec2026(d):
     F["F24"]["chil"].insert(0, "IKICKHAMEDMOND1836")
     F["FKICKHAMMAHER"] = {"id": "FKICKHAMMAHER", "husb": "IKICKHAMEDMOND1836", "wife": "IMAHERMARGARET_CQ", "chil": ["IKICKHAMLAURENCE1879", "IKICKHAMPATRICK1883"], "events": []}
 
+def coolquill_marriage_29dec2026(d):
+    """Edmond Kickham's marriage entry (found by John) and Laurence in Griffith's Valuation. Runs once."""
+    P, F = d["people"], d["families"]
+    if F["FKICKHAMMAHER"]["events"]: return
+    F["FKICKHAMMAHER"]["events"].append({"type": "MARR", "label": "Marriage", "date": "9 Feb 1875", "sort": [1875, 2, 9], "place": "Grangemockler, Tipperary, Ireland", "note": "Civil marriage register, Carrick-on-Suir district, no. 14 (cima-2865910; read by John McCarthy): Edmund Kickham, 28, farmer, Coolquill, son of Laurence Kickham, farmer, deceased; Margaret Meagher, 27, Blenaleen, daughter of Patrick Meagher, farmer, deceased"})
+    P["IMAHERMARGARET_CQ"]["aka"] = ["Margaret Meagher"]
+    P["I262556942324"]["events"].append({"type": "RESI", "label": "Residence", "date": "1850", "sort": [1850, 0, 0], "place": "Castlejohn, County Tipperary, Ireland", "note": "Griffith's Valuation, printed 1850: Lawrence Kickham, Castlejohn, Templemichael; lessor John Maher"})
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]

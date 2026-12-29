@@ -138,7 +138,8 @@ Round 2, 25 Dec 2026: CSPD 1651 pp. 55-6 read on the page (planters, 20 Feb; sea
 
 ## Whose son was Laurence Kickham? (29 Dec 2026)
 The Laurence who married Catherine Rice in 1835 is a direct ancestor (`I262556942324`), and his link to the 1816 Mullinahone baptism is an assumption. The Coolquill family may be his. In order:
-1. Edmond Kickham and Margaret Maher's marriage (about 1870 to 1878, Grangemockler; irishgenealogy.ie, Carrick-on-Suir or Callan district): father's name.
-2. Griffith's Valuation, Crohane parish, Tarsna, Garrysallagh and Coolquill: any Laurence.
+1. DONE 29 Dec: Edmond's marriage, 9 Feb 1875: father Laurence, farmer, deceased.
+2. DONE 29 Dec: Griffith's Valuation (now at https://griffiths.librariesireland.ie): no Kickham in Crohane; the only Laurence is at Castlejohn, 1850.
 3. Tithe book, Crohane (when the National Archives site is back).
 4. Deed 520376, book 767, page 241 (1821), Edmund Kickham and his eldest son Thomas: any younger sons named.
+5. Ballingarry Catholic baptisms, about 1800 to 1815 (a Laurence, son of Edmund) and the 1840s (an Edmond, son of Laurence).

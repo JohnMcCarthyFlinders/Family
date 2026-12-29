@@ -8666,6 +8666,18 @@
       8
      ],
      "place": "Tipperary, Ireland"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1850",
+     "sort": [
+      1850,
+      0,
+      0
+     ],
+     "place": "Castlejohn, County Tipperary, Ireland",
+     "note": "Griffith's Valuation, printed 1850: Lawrence Kickham, Castlejohn, Templemichael; lessor John Maher"
     }
    ],
    "media": [],
@@ -27752,7 +27764,9 @@
     }
    ],
    "media": [],
-   "aka": [],
+   "aka": [
+    "Margaret Meagher"
+   ],
    "cites": []
   },
   "IKICKHAMLAURENCE1879": {
@@ -30911,7 +30925,20 @@
     "IKICKHAMLAURENCE1879",
     "IKICKHAMPATRICK1883"
    ],
-   "events": []
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "9 Feb 1875",
+     "sort": [
+      1875,
+      2,
+      9
+     ],
+     "place": "Grangemockler, Tipperary, Ireland",
+     "note": "Civil marriage register, Carrick-on-Suir district, no. 14 (cima-2865910; read by John McCarthy): Edmund Kickham, 28, farmer, Coolquill, son of Laurence Kickham, farmer, deceased; Margaret Meagher, 27, Blenaleen, daughter of Patrick Meagher, farmer, deceased"
+    }
+   ]
   }
  },
  "sources": {
