@@ -91,6 +91,9 @@ Other members' trees offer Margaret Egan as Maria Power's mother (John Power's w
 - Accepted (citation only): Henry Carr (death 1894, marriage 1855, John Thomas's baptism); Mary Warren (marriage, baptism); Kate O'Neill (1868 marriage register, Find a Grave); Edmund O'Neill (death, Find a Grave, Philip's baptism); Bridget Callaghan (1851 census: aged 40, mother Johanna); Margaret Mara (Walsh baptism); Ellen Quaid (Ellen Dillon's baptism).
 - Ignored: Carr and Warren, Brooklyn 1855; Kate O'Neill, 1866 marriage and Massachusetts passenger; Edmund O'Neill, 1851 Kerry form; Bridget Callaghan, four for a Bridget Byrne of Ballarat; George Gamble (1787-1813), will of 1785/1800 (his great-uncle).
 - Left: Youghal prison register (Cath Ahern, b. 1843); Edmund O'Neill, Massachusetts entries for John; Michael Ahern and Mary Flyn (baptism 1836, tentative); Richard Gamble (Valuation; 1797 bond, gauger); Henry Carr, Griffith's.
-- Henry Carr has a SECOND marriage fact on Ancestry (6 Dec 1855, no spouse) made by accident: delete if John agrees.
-- NOT READ (page text withheld by the browser's filter): Henry Carr senior, William, John and Thomas Warren, John Dillon, Thomas Lyndon, Sarah Taylor, and the four earlier Gambles.
+- The accidental second marriage on Henry Carr was deleted with John's agreement.
+- No hints at all: Henry Carr senior, William, John and Thomas Warren, John Dillon, Thomas Lyndon, Sarah Taylor and the four earliest Gambles.
 - The box for a new marriage is ticked by default: untick it first.
+- Added to Ancestry, 29 Dec 2026: Jane Cronyn 262825755524, Ann 262825755538 and Susanna 262825755549 (Gamble wives), John Lyndon 262825755570 and Mary 262825755576, Richard Rice 262825755617 and Bridget Healy 262825755636. Names only, plus Richard abt 1770 and John d. before Feb 1781.
+- Their hints. Accepted: Jane, Saunders's News-Letter 6 June 1786; Richard Rice, tithe 1827 and son John's death; Bridget Healy, John's death. Maybe: Richard Rice, Westcourt administration; Bridget Rice d. 1865. Ignored: Jane Cronyn alias Sowton, Jane Goldsmith Gamble, Richard D. Rice of Malone 1904. Member trees left.
+- 'Shared DNA origins' on a potential parent means shared regions, not a DNA match.

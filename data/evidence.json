@@ -7447,5 +7447,64 @@
   "h": 277,
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVT-C7K9-N?view=fullText",
   "via": "Registry of Deeds, Dublin, memorial 536962 (FamilySearch; found 29 Dec 2026)"
+ },
+ {
+  "id": "ev-news-gamble-cronyn-1786",
+  "file": "media/evidence/news-gamble-cronyn-1786.jpg",
+  "thumb": "media/evidence/thumb/news-gamble-cronyn-1786.jpg",
+  "title": "Gamble and Cronyn marriage notice, Saunders's News-Letter, 6 June 1786",
+  "cat": "record",
+  "date": "6 Jun 1786",
+  "place": "Cullinagh, Kilmeaden, Waterford, Ireland",
+  "desc": "'Mr. Robert Gamble, of Kilmeaden, county Waterford, to Miss Jane Cronyn, of Walton's-grove, county Kilkenny.' The marriage articles, signed three weeks earlier, call him Richard.",
+  "year": 1786,
+  "people": [
+   "IGAMBLERICHARD1744",
+   "ICRONYNJANE"
+  ],
+  "prim": [],
+  "w": 995,
+  "h": 500,
+  "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262825755524/gallery",
+  "via": "Found and shared on Ancestry by a descendant, 2024 (British Library image)"
+ },
+ {
+  "id": "ev-rice-tithe-1827",
+  "file": "media/evidence/rice-tithe-1827.jpg",
+  "thumb": "media/evidence/thumb/rice-tithe-1827.jpg",
+  "title": "Richard Rice in the tithe book, Tullamaine Ashbrook, 1827",
+  "cat": "record",
+  "date": "1827",
+  "place": "Tullamaine, Callan, Kilkenny, Ireland",
+  "desc": "Richard Rice is second on the list, with 60 acres and a yearly charge of 10 pounds 14s 2½d, one of the largest farms in the townland.",
+  "year": 1827,
+  "people": [
+   "IRICERICHARD1770"
+  ],
+  "prim": [],
+  "w": 1142,
+  "h": 730,
+  "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262825755617/gallery",
+  "via": "Tithe Applotment Books, National Archives of Ireland (shared on Ancestry, 2014)"
+ },
+ {
+  "id": "ev-rice-westcourt-administration",
+  "file": "media/evidence/rice-westcourt-administration.jpg",
+  "thumb": "media/evidence/thumb/rice-westcourt-administration.jpg",
+  "title": "Administration of Richard Rice to his widow Bridget, of Westcourt, 1832-33",
+  "cat": "record",
+  "date": "24 Jan 1832-33",
+  "place": "Tullamaine, Callan, Kilkenny, Ireland",
+  "desc": "Diocese of Ossory: Richard Rice, 92 pounds, to Bridget Rice of Westcourt, widow. Possibly Richard Rice of Tullamaine and Bridget Healy, but not proved.",
+  "year": 1833,
+  "people": [
+   "IRICERICHARD1770",
+   "IHEALYBRIDGET_TM"
+  ],
+  "prim": [],
+  "w": 1377,
+  "h": 270,
+  "url": "https://www.ancestry.com.au/imageviewer/collections/62076/images/62076_b959514-00177",
+  "via": "Inland Revenue register of administrations, National Archives of Ireland (Ancestry)"
  }
 ]

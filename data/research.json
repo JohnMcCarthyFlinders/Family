@@ -5702,7 +5702,7 @@
   ]
  },
  "IRICERICHARD1770": {
-  "bio": "Richard Rice farmed at Tullamaine, near Callan, Co. Kilkenny. Other researchers give his dates as about 1770 to 6 February 1834, his burial place as Grove, and his wife as Bridget Healy. They name nine children: Margaret, James, John, Catherine, Patrick, Mary, Laurence, Bridget and Ellen. His son John's death registration (Queensland, 1883) names him and Bridget Healy as the parents. He was very probably also the father of Catherine Rice, who married Laurence Kickham in 1835.\n\n**Edmund Rice.** Richard is reported to have been a first cousin of Blessed Edmund Rice of Westcourt, Callan, founder of the Christian Brothers. This is a family tradition. No source is given for it, and it has not been checked.\n\nTwo of his sons, James and John, are said to have been evicted from holdings at Tullamaine in the 1840s or 1850s.",
+  "bio": "Richard Rice farmed at Tullamaine, near Callan, Co. Kilkenny. The tithe book of 1827 gives him 60 acres at Tullamaine Ashbrook, one of the largest farms there. Other researchers give his dates as about 1770 to 6 February 1834, his burial place as Grove, and his wife as Bridget Healy. They name nine children: Margaret, James, John, Catherine, Patrick, Mary, Laurence, Bridget and Ellen. His son John's death registration (Queensland, 1883) names him and Bridget Healy as the parents. He was very probably also the father of Catherine Rice, who married Laurence Kickham in 1835.\n\n**Edmund Rice.** Richard is reported to have been a first cousin of Blessed Edmund Rice of Westcourt, Callan, founder of the Christian Brothers. This is a family tradition. No source is given for it, and it has not been checked.\n\nTwo of his sons, James and John, are said to have been evicted from holdings at Tullamaine in the 1840s or 1850s.",
   "records": [
    {
     "label": "Death of John Rice, Queensland, 5 January 1883: parents Richard Rice and Bridget Healy (death index, no. 1297)",
@@ -5715,11 +5715,21 @@
    {
     "label": "MyIrishAncestry forum, 11 February 2013: Richard Rice of Tullamaine and Bridget Healy (no source given)",
     "url": "http://www.myirishancestry.com/genealogy-forums/kilkenny/rice"
+   },
+   {
+    "label": "Tithe Applotment Book, Tullamaine Ashbrook, 1827",
+    "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262825755617/gallery"
+   },
+   {
+    "label": "Administration of Richard Rice to Bridget Rice of Westcourt, widow, 1832-33 (possibly him)",
+    "url": "https://www.ancestry.com.au/imageviewer/collections/62076/images/62076_b959514-00177"
    }
   ],
   "checks": [
-   "His dates and burial place come from family trees and a forum post of 2013. To find: his gravestone at Grove, the tithe book for Tullamaine, and a will or lease.",
-   "For the Edmund Rice tradition: a pedigree of the Rices of Westcourt naming his uncles and their children."
+   "A Richard Rice left 92 pounds to his widow Bridget Rice of Westcourt, Callan (Ossory, 24 January, in the register for 1832-33). Westcourt was the home of Edmund Rice's family, so this could be our Richard and support the tradition. But the date is before his reported death of 6 February 1834, and the address is not Tullamaine. He may be another man.",
+   "His dates and burial place come from family trees and a forum post of 2013. To find: his gravestone at Grove, and a will or lease.",
+   "For the Edmund Rice tradition: a pedigree of the Rices of Westcourt naming his uncles and their children.",
+   "Other trees name his parents as Robert Rice of Westcourt and Margaret Tierney. No record has been seen."
   ]
  },
  "IHEALYBRIDGET_TM": {
@@ -5736,10 +5746,14 @@
    {
     "label": "MyIrishAncestry forum, 11 February 2013: Richard Rice of Tullamaine and Bridget Healy (no source given)",
     "url": "http://www.myirishancestry.com/genealogy-forums/kilkenny/rice"
+   },
+   {
+    "label": "Administration of Richard Rice to Bridget Rice of Westcourt, widow, 1832-33 (possibly them)",
+    "url": "https://www.ancestry.com.au/imageviewer/collections/62076/images/62076_b959514-00177"
    }
   ],
   "checks": [
-   "Nothing else is known of her yet: no birth, death or family."
+   "Two leads, not proved: the Bridget Rice of Westcourt, widow, of 1832-33, and a Bridget Rice who died in 1865 aged 85 (Kilkenny district, vol. 13, p. 338). Read the 1865 entry on irishgenealogy.ie. Other trees call her father Frank Healy."
   ]
  },
  "IRICEJOHN1802": {
@@ -6037,7 +6051,7 @@
   "searched": []
  },
  "IGAMBLERICHARD1744": {
-  "bio": "Richard Gamble of Cullenagh married Jane Cronyn in 1786. The marriage articles, dated 14 May, are between Thomas Gamble, who gave half his share of Cullenagh, George Cronyn, farmer, of Co. Kilkenny, and Richard himself.\n\nThe family bible says George Gamble was the eldest son of a Richard. George is said to have been born in 1787, the year after this marriage. Other people's trees, which drew nothing from the bible, also give George's parents as Richard Gamble and Jane Cronyn.",
+  "bio": "Richard Gamble of Cullenagh married Jane Cronyn in 1786. The marriage articles, dated 14 May, are between Thomas Gamble, who gave half his share of Cullenagh, George Cronyn, farmer, of Co. Kilkenny, and Richard himself. The wedding was in the Dublin papers by 6 June.\n\nThe family bible says George Gamble was the eldest son of a Richard. George is said to have been born in 1787, the year after this marriage. Other people's trees, which drew nothing from the bible, also give George's parents as Richard Gamble and Jane Cronyn.",
   "records": [
    {
     "label": "Marriage articles of Richard Gamble and Jane Cronyn, 14 May 1786, memorial 282089 (Registry of Deeds)",
@@ -6046,9 +6060,14 @@
    {
     "label": "Austin Gamble and the two Richard Gambles to the Flings, 26 October 1793, memorial 304690 (Registry of Deeds)",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-Q9YT-1?view=fullText"
+   },
+   {
+    "label": "Marriage notice, Saunders's News-Letter, 6 June 1786",
+    "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262825755524/gallery"
    }
   ],
   "checks": [
+   "The newspaper calls him Robert, and the marriage articles call him Richard. The articles are a legal document and he sealed the registered copy as 'Richd Gamble', so Richard is right. The slip explains why other trees have 'Richard (Robert)'.",
    "The articles do not say in the registered copy that Richard was Thomas's son, though that is the natural reading. They name no children, so George's place here is probable.",
    "Other trees give Richard's dates as 1744 to 1797 and Jane's as 1765 to 1818. No record has been seen for them. He may be the same man as the Richard of the Abbey Lands shown as his father."
   ],
@@ -6056,15 +6075,19 @@
   "searched": []
  },
  "ICRONYNJANE": {
-  "bio": "Jane Cronyn married Richard Gamble of Cullenagh in 1786. George Cronyn, a farmer of Co. Kilkenny, acted for her in the marriage articles, and was probably her father or brother.",
+  "bio": "Jane Cronyn of Walton's Grove, Co. Kilkenny, married Richard Gamble of Cullenagh in May or early June 1786. The marriage articles are dated 14 May, and Saunders's News-Letter printed the notice on 6 June. George Cronyn, a farmer of Co. Kilkenny, acted for her in the articles, and was probably her father or brother.",
   "records": [
    {
     "label": "Marriage articles of Richard Gamble and Jane Cronyn, 14 May 1786, memorial 282089 (Registry of Deeds)",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-7TJ?view=fullText"
+   },
+   {
+    "label": "Marriage notice, Saunders's News-Letter, 6 June 1786",
+    "url": "https://www.ancestry.com.au/family-tree/person/tree/195534832/person/262825755524/gallery"
    }
   ],
   "checks": [
-   "Other people's trees give her dates as 1765 to 1818. No record has been seen."
+   "Other people's trees give her dates as about 1765 to 26 May 1818 and her parents as John Cronyn and Abigail Prim. No record has been seen for these."
   ],
   "refs": [],
   "searched": []

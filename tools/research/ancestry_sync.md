@@ -405,3 +405,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - [ ] 29 Dec 2026: Gambles: deed of 1834 image to Richard Gamble (262557103200); railway deed of 1876 to Francis and William Gamble, Eliza Gamble and Richard Kennington.
 - [ ] 29 Dec 2026: Richard Gamble (262557103200): deed of 24 May 1873 with image.
 - [ ] 29 Dec 2026: Gambles of Cullinagh: wives Jane Cronyn, Susanna and Ann; deeds of 1739, 1764, 1786, 1793 and 1816 with images.
+- [x] 29 Dec 2026: seven new direct ancestors added (ids in hints_log.md). STILL TO ADD: the deed facts and images for the Gambles and Lyndons; John Rice of Gympie; the Lyndon brothers.
