@@ -389,3 +389,4 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - [ ] 29 Dec 2026: Billy (William Henry) Kennington: died Oct 1975, buried Piltown 14 Oct 1975, farrier (Munster Express, 24 Oct 1975, p6).
 - [ ] 29 Dec 2026: Moses (262557654412) and Dodie Kennington: add their nine children, marked living: Jim, Tom, Robert, Aileen, Sarah, Jane, Violet, Ann, Ellen.
 - [ ] 29 Dec 2026: James O'Neill of Kinsale (1850-1922): add the cuttings `ev-news-oneill-bread-1913` and `ev-news-oneill-seeds-1914`.
+- [ ] 29 Dec 2026: William Kickham (262557481484): add wife Catherine Kelly, son John (abt 1881 to Jul 1945) and John's wife Bridget, with the cutting `ev-news-kickham-john-1945`.

@@ -271,7 +271,7 @@
   ]
  },
  "I262552054140": {
-  "bio": "Patrick Joseph Kickham was born at Castlejohn, Co. Tipperary, on 29 April 1878, one of at least nine children of John Kickham, a slate maker, and Mary Walsh. In 1901 his parents, brother Michael and sister Mary were still at Castlejohn, where the men were slate makers. That was most likely at the slate quarries around Ahenny and Carrick-on-Suir.\n\nBy April 1911 Patrick was a bookkeeper living over his father-in-law Michael Ahern's shop on Market Quay, Youghal. He had married Ahern's daughter Bridget in the Catholic church at Youghal on 6 September 1910. The register calls him an accountant and his father, John Kickham, a shopkeeper, though John had been a slate maker in 1901. Their first child, Catherine, was born in Youghal that August, followed by Rosemary (1913), Ellen (1914) and John Laurence (1915).\n\nThe family later moved to Enniscorthy, Co. Wexford, where Patrick's mother died in 1917 and his wife in 1940. Patrick died at Enniscorthy on 30 April 1950. The tree notes a probate grant in London in January 1950, before he died; the year is probably a slip for 1951.\n\n**At Enniscorthy.** Patrick was secretary and later managing director of J. Donohoe, Ltd, merchants and mineral-water makers of Templeshannon, and lived at Abbey House from about 1915. In June 1917 he spoke for the Enniscorthy vintners against Lloyd George's drink restrictions, and promised that the town would add 'the finishing touch to the staggering blow'. In the 1930s he played golf off a handicap of 17.\n\nHe was proud of his relation to Charles J. Kickham, the Fenian and author of Knocknagow. In June 1940, five weeks after his wife's death, he gave the vote of thanks at a lecture on his 'kinsman' in Enniscorthy. His own obituary says his father was the novelist's cousin.",
+  "bio": "Patrick Joseph Kickham was born at Castlejohn, Co. Tipperary, on 29 April 1878, one of at least nine children of John Kickham, a slate maker, and Mary Walsh. In 1901 his parents, brother Michael and sister Mary were still at Castlejohn, where the men were slate makers. That was most likely at the slate quarries around Ahenny and Carrick-on-Suir.\n\nBy April 1911 Patrick was a bookkeeper living over his father-in-law Michael Ahern's shop on Market Quay, Youghal. He had married Ahern's daughter Bridget in the Catholic church at Youghal on 6 September 1910. The register calls him an accountant and his father, John Kickham, a shopkeeper, though John had been a slate maker in 1901. Their first child, Catherine, was born in Youghal that August, followed by Rosemary (1913), Ellen (1914) and John Laurence (1915).\n\nPatrick was already living at Enniscorthy, Co. Wexford, by January 1914, when he put the Ahern shop up for auction, and the family settled there. His mother died there in 1917 and his wife in 1940. Patrick died at Enniscorthy on 30 April 1950. The tree notes a probate grant in London in January 1950, before he died; the year is probably a slip for 1951.\n\n**At Enniscorthy.** Patrick was secretary and later managing director of J. Donohoe, Ltd, merchants and mineral-water makers of Templeshannon, and lived at Abbey House from about 1915. In June 1917 he spoke for the Enniscorthy vintners against Lloyd George's drink restrictions, and promised that the town would add 'the finishing touch to the staggering blow'. In the 1930s he played golf off a handicap of 17.\n\nHe was proud of his relation to Charles J. Kickham, the Fenian and author of Knocknagow. In June 1940, five weeks after his wife's death, he gave the vote of thanks at a lecture on his 'kinsman' in Enniscorthy. His own obituary says his father was the novelist's cousin.",
   "records": [
    {
     "label": "1911 census return, Market Quay, Youghal (Form A)",
@@ -5157,6 +5157,44 @@
   ],
   "checks": [
    "Where Ida came from, and who her parents were, is not known yet. The family may be able to say."
+  ]
+ },
+ "IKICKHAMJOHN1881": {
+  "bio": "John Kickham was born about 1881 and lived at Castlejohn, in the slate country north of Carrick-on-Suir. He was very probably the son of William Kickham and Catherine Kelly, and so a first cousin of Patrick Kickham of Enniscorthy.\n\nIn 1901, at 19, he was a slate maker like his uncle John next door, and in 1911 a slate miner, living with his widowed mother. He was still single in 1926, and later married Bridget. They had a young family when he died in July 1945.\n\nThe Nationalist called him 'a most esteemed resident in the district' and a kinsman of Charles J. Kickham, the Fenian and author of Knocknagow. There was a large attendance at his burial, and American papers were asked to copy the notice.",
+  "records": [
+   {
+    "label": "John Kickham of Castlejohn: The Nationalist, 21 July 1945",
+    "url": "https://irishnewsarchive.com/?a=d&d=TNT19450721.1.3"
+   },
+   {
+    "label": "1901 and 1911 census, Castlejohn: Catherine Kickham, widow, with her son John (National Archives of Ireland)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/"
+   }
+  ],
+  "checks": [
+   "That he was William's son is probable, not proven: it rests on the widow Catherine at Castlejohn being Catherine Kelly. His birth entry (Carrick-on-Suir district, about 1881) should name both parents.",
+   "His marriage to Bridget (after 1926) and her maiden name are still to be found."
+  ]
+ },
+ "IKICKHAMBRIDGET_CJ": {
+  "bio": "Bridget married John Kickham of Castlejohn some time after 1926. After he died in 1945 she kept on the farm at Castlejohn and brought up their two children there. In April 1947 a tree she had paid to have felled was taken from her land. When the case came to court she asked for no compensation.",
+  "records": [
+   {
+    "label": "Court report: a tree taken from Mrs Bridget Kickham's farm, Munster Express, 23 May 1947, page 3 (subscription)",
+    "url": "https://irishnewsarchive.com/?a=d&d=MEX19470523.1.3"
+   }
+  ]
+ },
+ "IKELLYCATHERINE_K": {
+  "bio": "Catherine Kelly married William Kickham of Castlejohn at Tullahaught, Co. Kilkenny, on 29 October 1866. He died in July 1881. She was very probably the widow Catherine Kickham, born in Co. Kilkenny, who was living at Castlejohn with her son John in 1901 and 1911, a few doors from her sister-in-law Mary.",
+  "records": [
+   {
+    "label": "1901 and 1911 census, Castlejohn: Catherine Kickham, widow, with her son John (National Archives of Ireland)",
+    "url": "https://nationalarchives.ie/collections/search-the-census/"
+   }
+  ],
+  "checks": [
+   "The census widow and Catherine Kelly are taken to be the same person from the place, the county of birth and the date of William's death."
   ]
  }
 }

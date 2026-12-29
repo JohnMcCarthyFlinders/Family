@@ -3713,6 +3713,29 @@ def moses_dodie_children_29dec2026(d):
     n = d["notes"]["IJONESDOREEN"]; assert any(old in x for x in n)
     d["notes"]["IJONESDOREEN"] = [x.replace(old, "") for x in n]
 
+def castlejohn_kickhams_29dec2026(d):
+    """William Kickham's widow and son at Castlejohn, from the census and two newspaper reports sent by John. Runs once."""
+    P, F = d["people"], d["families"]
+    if "IKICKHAMJOHN1881" in P: return
+    CJ = "Castlejohn, County Tipperary, Ireland"
+    def ev(t, label, date, sort, n, place=CJ): return {"type": t, "label": label, "date": date, "sort": sort, "place": place, "note": n}
+    def person(pid, given, sur, sex, famc, fams, events): P[pid] = {"id": pid, "given": given, "surname": sur, "sex": sex, "famc": famc, "fams": fams, "events": events, "media": [], "aka": [], "cites": []}
+    person("IKELLYCATHERINE_K", "Catherine", "Kelly", "F", [], ["FKICKHAMKELLY"], [
+        ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "1901 census, Castlejohn, house 11: Catherine Kickham, 56, widow, housekeeper, born Co. Kilkenny, with son John"),
+        ev("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], "1911 census, Castlejohn, house 20: Catherine Kickham, 69, widow, born Co. Kilkenny, with son John")])
+    person("IKICKHAMJOHN1881", "John", "Kickham", "M", ["FKICKHAMKELLY"], ["FKICKHAMBRIDGET"], [
+        ev("BIRT", "Birth", "abt 1881", [1881, 0, 0], "From his census ages, 19 in 1901 and 30 in 1911"),
+        ev("RESI", "Residence", "31 Mar 1901", [1901, 3, 31], "1901 census, Castlejohn: John Kickham, 19, slate maker, son of Catherine"),
+        ev("RESI", "Residence", "2 Apr 1911", [1911, 4, 2], "1911 census, Castlejohn: John Kickham, 30, slate miner, single, son of Catherine"),
+        ev("DEAT", "Death", "Jul 1945", [1945, 7, 0], "The Nationalist, 21 July 1945, page 3")])
+    person("IKICKHAMBRIDGET_CJ", "Bridget", "", "F", [], ["FKICKHAMBRIDGET"], [
+        ev("RESI", "Residence", "Apr 1947", [1947, 4, 5], "Munster Express, 23 May 1947, page 3: Mrs Bridget Kickham, Castlejohn, a widow with two children")])
+    m = next(e for e in P["I262557481484"]["events"] if e["type"] == "MARR")
+    F["FKICKHAMKELLY"] = {"id": "FKICKHAMKELLY", "husb": "I262557481484", "wife": "IKELLYCATHERINE_K", "chil": ["IKICKHAMJOHN1881"], "events": [{k: v for k, v in m.items() if k != "src"}]}
+    F["FKICKHAMBRIDGET"] = {"id": "FKICKHAMBRIDGET", "husb": "IKICKHAMJOHN1881", "wife": "IKICKHAMBRIDGET_CJ", "chil": [], "events": []}
+    P["I262557481484"]["fams"].append("FKICKHAMKELLY")
+    note("I262552579584", "The Kickham widow a few doors away, Catherine, with her son John, was very probably the wife of his brother William: placed 29 Dec 2026.")
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]

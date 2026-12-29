@@ -10450,7 +10450,9 @@
    "famc": [
     "F24"
    ],
-   "fams": [],
+   "fams": [
+    "FKICKHAMKELLY"
+   ],
    "events": [
     {
      "type": "BIRT",
@@ -27503,6 +27505,137 @@
    ],
    "cites": [],
    "living": true
+  },
+  "IKELLYCATHERINE_K": {
+   "id": "IKELLYCATHERINE_K",
+   "given": "Catherine",
+   "surname": "Kelly",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FKICKHAMKELLY"
+   ],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Castlejohn, County Tipperary, Ireland",
+     "note": "1901 census, Castlejohn, house 11: Catherine Kickham, 56, widow, housekeeper, born Co. Kilkenny, with son John"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Castlejohn, County Tipperary, Ireland",
+     "note": "1911 census, Castlejohn, house 20: Catherine Kickham, 69, widow, born Co. Kilkenny, with son John"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKICKHAMJOHN1881": {
+   "id": "IKICKHAMJOHN1881",
+   "given": "John",
+   "surname": "Kickham",
+   "sex": "M",
+   "famc": [
+    "FKICKHAMKELLY"
+   ],
+   "fams": [
+    "FKICKHAMBRIDGET"
+   ],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1881",
+     "sort": [
+      1881,
+      0,
+      0
+     ],
+     "place": "Castlejohn, County Tipperary, Ireland",
+     "note": "From his census ages, 19 in 1901 and 30 in 1911"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "31 Mar 1901",
+     "sort": [
+      1901,
+      3,
+      31
+     ],
+     "place": "Castlejohn, County Tipperary, Ireland",
+     "note": "1901 census, Castlejohn: John Kickham, 19, slate maker, son of Catherine"
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "2 Apr 1911",
+     "sort": [
+      1911,
+      4,
+      2
+     ],
+     "place": "Castlejohn, County Tipperary, Ireland",
+     "note": "1911 census, Castlejohn: John Kickham, 30, slate miner, single, son of Catherine"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "Jul 1945",
+     "sort": [
+      1945,
+      7,
+      0
+     ],
+     "place": "Castlejohn, County Tipperary, Ireland",
+     "note": "The Nationalist, 21 July 1945, page 3"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "IKICKHAMBRIDGET_CJ": {
+   "id": "IKICKHAMBRIDGET_CJ",
+   "given": "Bridget",
+   "surname": "",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FKICKHAMBRIDGET"
+   ],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "Apr 1947",
+     "sort": [
+      1947,
+      4,
+      5
+     ],
+     "place": "Castlejohn, County Tipperary, Ireland",
+     "note": "Munster Express, 23 May 1947, page 3: Mrs Bridget Kickham, Castlejohn, a widow with two children"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
   }
  },
  "families": {
@@ -30507,6 +30640,35 @@
     "IBRISCOESHAYLEE"
    ],
    "events": []
+  },
+  "FKICKHAMKELLY": {
+   "id": "FKICKHAMKELLY",
+   "husb": "I262557481484",
+   "wife": "IKELLYCATHERINE_K",
+   "chil": [
+    "IKICKHAMJOHN1881"
+   ],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "29 Oct 1866",
+     "sort": [
+      1866,
+      0,
+      0
+     ],
+     "note": "Ireland Select Marriages and the civil index (1866, Carrick-on-Suir): William Kickham married Catherine Kelly on 29 October 1866 at Tullahaught; a daughter Johanna's baptism names them. Death index: William Kickham, September quarter 1881, Carrick-on-Suir.",
+     "place": "Tullahaught, Kilkenny, Ireland"
+    }
+   ]
+  },
+  "FKICKHAMBRIDGET": {
+   "id": "FKICKHAMBRIDGET",
+   "husb": "IKICKHAMJOHN1881",
+   "wife": "IKICKHAMBRIDGET_CJ",
+   "chil": [],
+   "events": []
   }
  },
  "sources": {
@@ -30763,7 +30925,8 @@
   ],
   "I262552579584": [
    "Duplicate John Kickham (Patrick Joseph's father) merged.",
-   "Next door at Castlejohn in 1901 and 1911 was another Kickham widow, Catherine (56 in 1901, 69 in 1911), also born in Co. Kilkenny, with her son John (19, then 30). Kickham servants Thomas (36) and Martin (34) worked at Castlejohn in 1911. Probably his brother's family; not yet placed."
+   "Next door at Castlejohn in 1901 and 1911 was another Kickham widow, Catherine (56 in 1901, 69 in 1911), also born in Co. Kilkenny, with her son John (19, then 30). Kickham servants Thomas (36) and Martin (34) worked at Castlejohn in 1911. Probably his brother's family; not yet placed.",
+   "The Kickham widow a few doors away, Catherine, with her son John, was very probably the wife of his brother William: placed 29 Dec 2026."
   ],
   "I262552579585": [
    "Duplicate Mary Walsh (Patrick Joseph's mother) merged.",

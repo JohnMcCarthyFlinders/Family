@@ -54,6 +54,7 @@ OVERRIDES = {
     **{f"{i}>{p}": ("proven", "Named as a child of Moses and Doreen (Dodie) Kennington in the report of her death, Munster Express, 27 April 1984.")
        for i in ("IKENJIMMD", "IKENTOMMD", "IKENROBERTMD", "IKENAILEENMD", "IKENSARAHMD", "IKENJANEMD", "IKENVIOLETMD", "IKENANNMD", "IKENELLENMD") for p in ("I262557654412", "IJONESDOREEN")},
     "I262557654412>*": ("proven", "1911 and 1926 census, Ballyglassoon: a son in James and Margaret (Maggie) Kennington's house. His marriage entry (Piltown, 25 February 1949) names his father as James Kennington, farmer."),
+    "IKICKHAMJOHN1881>*": ("probable", "Son of the widow Catherine Kickham of Castlejohn in the 1901 and 1911 census. William Kickham of Castlejohn, who married Catherine Kelly at Tullahaught, Co. Kilkenny, died in July 1881, and the widow was born in Co. Kilkenny."),
     "I262557289516>I262557289512": ("tentative", "From the family's own notes and other trees. The 1812 licence index names him and his bride, not his parents."),
     "I262553185312>I262557289512": ("tentative", "From the family's own notes and other trees. The 1825 licence index names him and his bride, not his parents."),
     "I262557289516>I262557289513": ("tentative", "From the family's own notes and other trees. The 1812 licence index names him and his bride, not his parents."),

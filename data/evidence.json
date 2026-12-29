@@ -4805,10 +4805,10 @@
    "I262552054143"
   ],
   "prim": [],
-  "w": 985,
-  "h": 1128,
+  "w": 1520,
+  "h": 1612,
   "url": "https://irishnewsarchive.com/?a=d&d=IEX19140124.1.4",
-  "via": "Cork Examiner, 24 January 1914, page 4 (read 22 Dec 2026)"
+  "via": "Cork Examiner, 24 January 1914, page 4 (clearer copy from John McCarthy, 29 Dec 2026)"
  },
  {
   "id": "ev-news-kickham-strandst-1917",
@@ -6738,5 +6738,24 @@
   "h": 1447,
   "url": "https://irishnewsarchive.com/?a=d&d=SKE19140307.1.12",
   "via": "Skibbereen Eagle, 7 March 1914, page 12 (found by John McCarthy, 29 Dec 2026)"
+ },
+ {
+  "id": "ev-news-kickham-john-1945",
+  "file": "media/evidence/news-kickham-john-1945.jpg",
+  "thumb": "media/evidence/thumb/news-kickham-john-1945.jpg",
+  "title": "John Kickham of Castlejohn: The Nationalist, 21 July 1945",
+  "cat": "record",
+  "date": "21 Jul 1945",
+  "place": "Castlejohn, County Tipperary, Ireland",
+  "desc": "'A kinsman of Charles J. Kickham, poet, novelist and Fenian', and a most esteemed resident of the district.",
+  "year": 1945,
+  "people": [
+   "IKICKHAMJOHN1881"
+  ],
+  "prim": [],
+  "w": 1577,
+  "h": 840,
+  "url": "https://irishnewsarchive.com/?a=d&d=TNT19450721.1.3",
+  "via": "The Nationalist (Clonmel), 21 July 1945, page 3 (found by John McCarthy, 29 Dec 2026)"
  }
 ]
