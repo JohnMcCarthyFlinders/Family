@@ -86,3 +86,11 @@ The parents' names match Henry Kennington and Margaret Lindon (m. 1810), parents
 
 ### Powers of Tobernabrone: hints not yet reviewed
 Other members' trees offer Margaret Egan as Maria Power's mother (John Power's wife) and Maria Stephenson as John's mother. No record seen. To check: John Power's marriage, c. 1883, civil register. John Power 262823366695 has 11 hints, Maria 262823388208 has 10, Olive 262823388241 has 7.
+
+## Recently added direct ancestors, 29 Dec 2026
+- Accepted (citation only): Henry Carr (death 1894, marriage 1855, John Thomas's baptism); Mary Warren (marriage, baptism); Kate O'Neill (1868 marriage register, Find a Grave); Edmund O'Neill (death, Find a Grave, Philip's baptism); Bridget Callaghan (1851 census: aged 40, mother Johanna); Margaret Mara (Walsh baptism); Ellen Quaid (Ellen Dillon's baptism).
+- Ignored: Carr and Warren, Brooklyn 1855; Kate O'Neill, 1866 marriage and Massachusetts passenger; Edmund O'Neill, 1851 Kerry form; Bridget Callaghan, four for a Bridget Byrne of Ballarat; George Gamble (1787-1813), will of 1785/1800 (his great-uncle).
+- Left: Youghal prison register (Cath Ahern, b. 1843); Edmund O'Neill, Massachusetts entries for John; Michael Ahern and Mary Flyn (baptism 1836, tentative); Richard Gamble (Valuation; 1797 bond, gauger); Henry Carr, Griffith's.
+- Henry Carr has a SECOND marriage fact on Ancestry (6 Dec 1855, no spouse) made by accident: delete if John agrees.
+- NOT READ (page text withheld by the browser's filter): Henry Carr senior, William, John and Thomas Warren, John Dillon, Thomas Lyndon, Sarah Taylor, and the four earlier Gambles.
+- The box for a new marriage is ticked by default: untick it first.

@@ -16951,7 +16951,19 @@
    "fams": [
     "F79"
    ],
-   "events": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "abt 1811",
+     "sort": [
+      1811,
+      0,
+      0
+     ],
+     "note": "Aged 40 in the 1851 census at Graig, Kilworth, Co. Cork, with her husband Eugene Byrne. The index gives her mother as Johanna Callaghan"
+    }
+   ],
    "media": [],
    "aka": [],
    "cites": []

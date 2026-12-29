@@ -44,9 +44,9 @@ Bill books only: they give the parties and dates, not the matter. The bills them
 All Irish results for Kennington dated 1600s and 1700s read in summary (36), plus Kenington (2) and Kinnington (5). The search only finds what the machine transcribed, so absence proves little. Use the filters `f.recordPlace1=9,Ireland` and `f.recordYear0=1700`.
 - **Ralph, Milltown and Mocully, Knocktopher barony (lease of 28 Jun 1748; 3Q9M-CSNH-WG2Z).** Landlord George Nixon of Newtown, Co. Wexford, co-defendant with Ralph in 1733.
 - **Captain Thomas (13 Jun 1657; 3Q9M-CSL4-2QJH-W).** Colonel Foulkes's regiment; land in Cremorne, Co. Monaghan, sold to Edmond Leach, his co-defendant of May 1658.
-- Thomas Kennington: swore affidavits as a magistrate or master in Chancery at Killarney, 1716-1727 (some 15 memorials). The Thomas of Faranagatt?
+- Thomas Kennington: swore affidavits as a magistrate or master in Chancery at Killarney, 1716-1727 (some 15 memorials) [seen again 29 Dec 2026: 3Q9M-CSH3-943G-8 and CSH3-9477-X, 1 Nov 1716; CSN1-6QYJ, Aug 1725]. The Thomas of Faranagatt?
 - Joseph Kennington of Bushfield, Kerry, 1746; John Kennington of Bushfield, about 1750 (1749-51 volume). A John in 1771-73, unread.
-- The Bourke suit of 1763 belongs to a Thomas Kennington connected with Co. Mayo; Thomas Kennington, silk weaver of Dublin, 1762-66. Neither placed.
+- **Thomas Kennington, velvet and silk weaver of Dublin, 1762-1776 (not placed).** The Bourke suit of 1763 was his. Edmond Bourke, a Catholic, could not safely hold land given him by his brother Ulick (Creaghduff, Co. Mayo), so Thomas filed a friendly bill as 'first Protestant Discoverer' and on 20 May 1763 signed the benefit back to Bourke for a few shillings (memorial 146567, 3Q9M-CSH3-39GK-F). He won the decree and released it on 14 Apr 1767 (recited 1781, memorial 227765, 3Q9M-CSJ4-W9K5-3). So he had no Mayo link of his own. Silk weaver, witness to a lease in Hanover Lane, Dublin, 7 Feb 1776 (3Q9M-CSNH-89LR-7; a 'John Kennington' in the transcript is probably a slip for Thomas).
 - Ossory administration bonds index: Robert Kennington, Polrone, about 1759, already known. No Ralph.
 - No deed links Kennington with Weldon or Lock.
 **Next:** how Ralph got Milltown (Nixon deeds 1713-1748; Nixon, Milltown, 1761-63, 3Q9M-CSN1-195Z-X), and the Exchequer bill of 1733.

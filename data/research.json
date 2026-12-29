@@ -4568,8 +4568,8 @@
   "checks": [
    "His parents are now probable. The bible makes him the eldest son of a Richard, other trees give Richard Gamble and Jane Cronyn, and a deed of 1786 shows that such a couple did marry at Cullenagh. No record yet names George as their son.",
    "ThruLines, on 15 December 2026, offers Richard (or Robert) Gamble, 1744-1797, and Jane Cronyn, 1765-1818, as his parents, and gives him a brother, Dr T C Gamble, 1788-1872. One of John's matches, sharing 13 centimorgans, descends that way, through the doctor's son Thomas W Gamble (1822-1868) and grandson John F Gamble (1864-1939). Thirteen centimorgans at that distance is slight, but the path runs through another child and not through George himself, which is more than almost any other suggestion in this set manages, and it is the only parent lead George has. A doctor is also the kind of man who leaves records: finding Dr T C Gamble, and whether he was a brother of the George who died in 1813 aged twenty-six, would test the whole thing.",
-   "No will has been found for him. He died in December 1813, before the civil calendars begin, so it would be a Waterford and Lismore diocesan will; the Phillimore indexes (FamilySearch collection 3498611) have not been searched.",
-   "To revisit: the indexes of Waterford and Lismore diocesan wills (FamilySearch collection 3498611, Phillimore indexes) for a Gamble will about 1813–14; the diocesan marriage licence bond indexes (FamilySearch, 'Ireland, Diocesan and Prerogative Marriage License Bonds Indexes', 1623–1866), for a Gamble–Power licence about 1810."
+   "No will has been found for him. The printed index of Waterford and Lismore wills (Phillimore and Thrift) stops at 1800. Its George Gamble of Cullinagh, will dated 1785 and proved 1800, is an older man: the youngest son in the will of 1764.",
+   "To revisit: a Gamble and Power marriage licence about 1810 in the diocesan bonds index."
   ],
   "refs": [],
   "searched": [
@@ -5977,11 +5977,16 @@
    {
     "label": "Lease from Richard Gamble to his youngest son George, 18 January 1759 (Registry of Deeds)",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-PHWS?view=fullText"
+   },
+   {
+    "label": "George Gamble, Cullinagh: will dated 1785, proved 1800 (Phillimore and Thrift index, Ancestry)",
+    "url": "https://www.ancestry.com.au/imageviewer/collections/9144/images/irishwillsiii-002727"
    }
   ],
   "checks": [
    "Susanna was his wife in 1746 ('his now wife', which may mean a second wife). She may not have been Thomas's mother.",
-   "His daughter Mary may be the Mary Lyndon of Gurtrush, Fiddown, on this tree. That is still not proved."
+   "His daughter Mary may be the Mary Lyndon of Gurtrush, Fiddown, on this tree. That is still not proved.",
+   "His youngest son George made a will in 1785, proved in 1800."
   ],
   "refs": [],
   "searched": []
@@ -6018,10 +6023,15 @@
    {
     "label": "Austin Gamble and the two Richard Gambles to the Flings, 26 October 1793, memorial 304690 (Registry of Deeds)",
     "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-Q9YT-1?view=fullText"
+   },
+   {
+    "label": "Richard Gamble, Waterford, gauger: administration bond, about 1797 (National Archives index, Ancestry)",
+    "url": "https://www.ancestry.com.au/imageviewer/collections/62077/images/62077_b996494-00179"
    }
   ],
   "checks": [
-   "One Richard or two? The bible has two Richards in a row between Thomas and George. The deeds name only one son Richard for Thomas. This man may be the Richard who married Jane Cronyn in 1786, in which case the bible counts him twice. If other trees are right that Richard was born in 1744, he could instead have had a grown son Richard by 1786. A Kilmeaden or Abbeylands baptism or a will would decide it."
+   "One Richard or two? The bible has two Richards in a row between Thomas and George. The deeds name only one son Richard for Thomas. This man may be the Richard who married Jane Cronyn in 1786, in which case the bible counts him twice. If other trees are right that Richard was born in 1744, he could instead have had a grown son Richard by 1786. A Kilmeaden or Abbeylands baptism or a will would decide it.",
+   "The Waterford and Lismore administration bonds have a Richard Gamble of Waterford, gauger (excise officer), about 1797. Other trees say Richard died on 19 October 1797, and the Abbey Lands faced Waterford across the ferry, so this may be him. Not proved."
   ],
   "refs": [],
   "searched": []

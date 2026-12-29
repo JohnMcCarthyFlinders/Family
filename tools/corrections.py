@@ -3937,6 +3937,12 @@ def gamble_deeds_29dec2026(d):
     for i in ("IGAMBLERICHARD_C4", "IGAMBLETHOMAS_1695", "IGAMBLETHOMAS_C3", "IGAMBLERICHARD_C2", "IGAMBLERICHARD1744"):
         d["notes"][i] = [n.replace(OLD, "Deeds of 1739 to 1816 have since been found; see the text above.").replace(" Named only in the 1889 statement.", "") for n in d["notes"].get(i, [])]
 
+def callaghan_birth_29dec2026(d):
+    """Bridget Callaghan's age in the 1851 census. Runs once."""
+    p = d["people"]["ICALLAGHANBRIDGET"]
+    if any(e["type"] == "BIRT" for e in p["events"]): return
+    p["events"].insert(0, {"type": "BIRT", "label": "Birth", "date": "abt 1811", "sort": [1811, 0, 0], "note": "Aged 40 in the 1851 census at Graig, Kilworth, Co. Cork, with her husband Eugene Byrne. The index gives her mother as Johanna Callaghan"})
+
 def henry_line_24dec2026(d):
     """Henry McCarthy's son Patrick Henry and his family, Main Street, Kilfinane (24 Dec 2026). Runs once."""
     P, F = d["people"], d["families"]
