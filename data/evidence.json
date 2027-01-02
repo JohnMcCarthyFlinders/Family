@@ -8050,5 +8050,26 @@
   "h": 375,
   "url": "https://www.findagrave.com/memorial/199436510/william-edward-daniel",
   "via": "Photograph from Find a Grave memorial 199436510, Alberton Cemetery, taken by one of the memorial's contributors."
+ },
+ {
+  "id": "ev-dillon-kilfinane-relief-fund-1846",
+  "file": "media/evidence/dillon-kilfinane-relief-fund-1846.jpg",
+  "thumb": "media/evidence/thumb/dillon-kilfinane-relief-fund-1846.jpg",
+  "title": "Kilfinane Relief Fund subscription list, 23 May 1846",
+  "cat": "newspaper",
+  "date": "23 May 1846",
+  "place": "Kilfinane, Limerick, Ireland",
+  "desc": "“Kilfinane Relief Fund. The Committee gratefully acknowledge the receipt of the following sums”, headed by the Misses Gascoigne with £100 and Trinity College, Dublin. “Mr. John Dillon” gave a pound, in the last lines of the column, among the townspeople who gave a pound or ten shillings each. Michael and Jeremiah M‘Carthy are in the same part of the list.",
+  "year": 1846,
+  "people": [
+   "IDILLONJOHN1834"
+  ],
+  "prim": [
+   "IDILLONJOHN1834"
+  ],
+  "w": 650,
+  "h": 1757,
+  "url": "",
+  "via": "Limerick Chronicle, Saturday 23 May 1846, page 1; the cutting John sent on 2 January 2027."
  }
 ]
