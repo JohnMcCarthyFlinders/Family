@@ -147,3 +147,22 @@ The parents' names match Henry Kennington and Margaret Lindon (m. 1810), parents
   Thomas P. Kickham of Clonagoose 6 (Encumbered Estates at Killaghy 1857, Griffith's 1853, tithe book 1816 -
   all noted); The Dovey 12, mostly an American namesake.
 - Not checked for hints: Mary Clancy, Edmund and Michael Kickham.
+
+## 2 Jan 2027, later: the two hints John asked to be followed up
+- **Encumbered Estates, Thomas P Kickham, Killaghy 1857** (262557482029). It is a Landed Estates Court rental
+  of 1858: "In the Matter of the Estate of ALEXANDER F. KICKHAM, Owner; Exparte - JOHN THOMAS HINDS,
+  Petitioner", four fee-farm rents out of houses in Killaghy Street and Fethard Street, Mullinahone, with part
+  of the lands of Killaghy, sold in one lot before Judge Flanagan. Lot 8 is "Thomas P. Kickham, rep. of Mr.
+  Meagher", 16 perches in Killaghy Street at GBP 5 a year under a fee-farm grant of 20 Nov 1857 from the Rev.
+  James Wm. Despard to John Meagher. ACCEPTED on Ancestry (Residence 1857, Killaghy). It does NOT answer who
+  seized the cattle at Clonagoose in 1850 (Mr Drought, receiver under Chancery). Caveat recorded: the
+  novelist's brother was also a Thomas P. Kickham, aged 21 in 1857.
+- **Catholic Parish Registers, Charles J. Kickham** (262557483291). Cashel register, copied from Father
+  Patrick Murphy's book: "5th: Charles of John Kickham, Cashel, & Anne Mahoney. Spons: Patrick Mahony & Anne
+  Mahony", 5 May 1828. ACCEPTED on Ancestry as a Baptism fact; the record's name "Charles Richam", its 1828
+  birth and the father were left unticked. On the site this moved his links to both parents from tentative to
+  proven. It also sets up a conflict: the baptism of 5 May 1828 is four days BEFORE the birth date of 9 May
+  1828 that the family and his biographers give.
+- Captures kept: ev-kickham-killaghy-rental-1858-title, ev-kickham-killaghy-rental-1858-lot8,
+  ev-kickham-charles-baptism-1828. New entry written for Alexander Kickham (1834-1884), with the open question
+  whether he is the Alexander F. Kickham of the rental.
