@@ -28507,6 +28507,18 @@
      ],
      "place": "Tarsna, Crohane, Tipperary, Ireland",
      "note": "1911 census, Tarsna, house 1: Edmond Kickham, 75, farmer, widower, born Kilkenny"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "abt 1926",
+     "sort": [
+      1926,
+      0,
+      0
+     ],
+     "place": null,
+     "note": "About 1926: The Nationalist, 4 September 1982, page 9, quoting a granddaughter, says he lived to be ninety. A family account, not a record; his death has not been found"
     }
    ],
    "media": [],
