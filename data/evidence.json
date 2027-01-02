@@ -7820,5 +7820,81 @@
   "h": 931,
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSN1-19PY-X",
   "via": "Registry of Deeds, book 213, page 586, memorial 143420, registered 24 July 1762 (FamilySearch film 008088412, image 307)"
+ },
+ {
+  "id": "ev-tearney-stone-shelly-1877",
+  "file": "media/evidence/tearney-stone-shelly-1877.jpg",
+  "thumb": "media/evidence/thumb/tearney-stone-shelly-1877.jpg",
+  "title": "The Tearney gravestone in Callan, as printed by Thomas Shelly in the 1870s",
+  "cat": "record",
+  "date": "1777",
+  "place": "Callan, Kilkenny, Ireland",
+  "desc": "'Here lies the body of John Tearney of Westcourt, who parted this life, 14th March, aged 60 years. Also his children, Thomas, Mary, and Margaret Tearney. Erected by his wife, Margaret Tearney, and William Tearney, his son, A.D. 1777.' Shelly calls it 'the humble monument of the grand parents and maternal relations' of Edmund Rice, and says the slab was later moved to lie over the graves of the Rices of Westcourt. The stone itself does not name Edmund.",
+  "year": 1777,
+  "people": [
+   "IRICERICHARD1770"
+  ],
+  "prim": [],
+  "w": 780,
+  "h": 735,
+  "url": "https://sources.nli.ie/Record/PS_UR_090269",
+  "via": "T. Shelly, 'Transcripts from the monuments in Callan church', Transactions of the Ossory Archaeological Society 1 (1874-79), pages 288-9. From John's research register, 2 January 2027."
+ },
+ {
+  "id": "ev-tearney-maxtown-land-index",
+  "file": "media/evidence/tearney-maxtown-land-index.jpg",
+  "thumb": "media/evidence/thumb/tearney-maxtown-land-index.jpg",
+  "title": "Registry of Deeds land index, Maxtown: the three Tearney leases",
+  "cat": "record",
+  "date": "",
+  "place": "Maxtown, Callan, Kilkenny, Ireland",
+  "desc": "'Maxtown ... O'Brien to Tearny book 141 page 532 No. 98386. O'Brien to Tearney b. 213 p. 586 No. 143420. Cuffe to Tearney b. 336 p. 232 No. 2246[?]3 ...' (the memorial itself reads 224643), followed by Lord Desart to Cuffe and Cuff to Davis. The index led to the 1742, 1758 and 1780 leases on this page.",
+  "year": 1780,
+  "people": [
+   "IRICERICHARD1770"
+  ],
+  "prim": [],
+  "w": 2048,
+  "h": 526,
+  "url": "https://familysearch.org/search/film/008076911?cat=185720&i=112",
+  "via": "Registry of Deeds, county land index, Kilkenny 1739-1810 (FamilySearch film 008076911, Maxtown section, about images 113-120). From John's research register, 2 January 2027."
+ },
+ {
+  "id": "ev-tearney-maxtown-lease-1780-p232",
+  "file": "media/evidence/tearney-maxtown-lease-1780-p232.jpg",
+  "thumb": "media/evidence/thumb/tearney-maxtown-lease-1780-p232.jpg",
+  "title": "Lease of Maxtown and Corbally to Daniel Tearney, farmer, 1780",
+  "cat": "record",
+  "date": "26 Jul 1780",
+  "place": "Maxtown, Callan, Kilkenny, Ireland",
+  "desc": "'No. 224643 ... A Memorial of an Indented Deed of Lease bearing date the Twenty sixth day of July one thousand seven hundred and eighty and made between the Honble and Revd Hamilton Cuffe of the County of Meath of the one part and Daniel Tearney of Maxtown in the County of Kilkenny farmer of the other part ... All that and those the Town and Lands of Maxtown and Corbally together with the Lott of ground formerly held by Edmund Cox and Thomas Grace which said Lands and premises are now in the possession of the said Daniel Tearney ... for the Term of one hundred years provided the lives mentioned in said lease or any of them shall so long live at the yearly rent of forty five [?] pounds Sterling for the first nine years ... and for the remainder ... Eighteen Shillings for each and every acre ...' Registered 27 July 1780.",
+  "year": 1780,
+  "people": [
+   "IRICERICHARD1770"
+  ],
+  "prim": [],
+  "w": 920,
+  "h": 530,
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-P9MC-M",
+  "via": "Registry of Deeds, book 336, page 232, memorial 224643 (FamilySearch film 008093702, image 124). From John's research register, 2 January 2027."
+ },
+ {
+  "id": "ev-tearney-maxtown-lease-1780-p233",
+  "file": "media/evidence/tearney-maxtown-lease-1780-p233.jpg",
+  "thumb": "media/evidence/thumb/tearney-maxtown-lease-1780-p233.jpg",
+  "title": "Lease of Maxtown to Daniel Tearney, 1780: execution",
+  "cat": "record",
+  "date": "27 Jul 1780",
+  "place": "Maxtown, Callan, Kilkenny, Ireland",
+  "desc": "'... Daniel Tearney (seal). Signed and sealed in the presence of us John Smith, James Smyth ... he saw the said Deed and Memorial duly executed by the above named Daniel Tearney ...' James Smyth, a Dublin attorney, swore to it on 27 July 1780. No lives or relatives are named.",
+  "year": 1780,
+  "people": [
+   "IRICERICHARD1770"
+  ],
+  "prim": [],
+  "w": 1500,
+  "h": 505,
+  "url": "https://www.familysearch.org/search/film/008093702?cat=185720&i=124",
+  "via": "Registry of Deeds, book 336, page 233, memorial 224643 (FamilySearch film 008093702, image 125). From John's research register, 2 January 2027."
  }
 ]
