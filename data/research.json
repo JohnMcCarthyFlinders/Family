@@ -6740,7 +6740,7 @@
   "searched": []
  },
  "I262557483291": {
-  "bio": "Charles Joseph Kickham, the novelist and poet, was a first cousin three times removed of John's great-great-grandfather John Kickham of Castlejohn: both descend from Thomas Kickham of Kilvemnon. He is best known for Knocknagow and for the song 'She Lived Beside the Anner'. He was born at his grandparents' house at Mocklershill in 1828 and died at Blackrock, Co. Dublin, on 22 August 1882.\n\nHis grandmother was Mary Clancy of Killusty, and he went there to fish the Anner. A feature in The Nationalist of 4 September 1982, written for the centenary of his death, gives the local account of the girl in the song: Catherine Carew of Killusty, the Maid of Anner, a cousin he admired and visited. Her family disliked a match between second cousins and sent her to America, and when he went to look for her in New York he was told at the bar where she worked that she had died. Michael Cavanagh, who met him in New York in 1864, was shown her photograph. The article also reports that the brothers and sisters in the song are the poet's invention.\n\nDr William Nolan, lecturing on the geography of Knocknagow in 1982, said there is no such place: the book is about a community rather than a townland, and its setting is all or part of the Catholic parish of Mullinahone, whatever the likeness between the name and the townland of Knickeenagow near Mocklershill, where he was born. Nolan called the book a masterly analysis of class in nineteenth century Ireland, and put the author's own family in the middle element of it: his uncle Thomas held ninety-two acres at Clonagoose, and Kickhams held village buildings in Mullinahone valued at 77 pounds out of 410.",
+  "bio": "Charles Joseph Kickham, the novelist and poet, was a first cousin three times removed of John's great-great-grandfather John Kickham of Castlejohn: both descend from Thomas Kickham of Kilvemnon. He is best known for Knocknagow and for the song 'She Lived Beside the Anner'. He was born at his grandparents' house at Mocklershill in 1828 and died at Blackrock, Co. Dublin, on 22 August 1882.\n\nHis grandmother was Mary Clancy of Killusty, and he went there to fish the Anner. A feature in The Nationalist of 4 September 1982, written for the centenary of his death, gives the local account of the girl in the song: Catherine Carew of Killusty, the Maid of Anner, a cousin he admired and visited. Her family disliked a match between second cousins and sent her to America, and when he went to look for her in New York he was told at the bar where she worked that she had died. Michael Cavanagh, who met him in New York in 1864, was shown her photograph. The article also reports that the brothers and sisters in the song are the poet's invention.\n\nDr William Nolan, lecturing on the geography of Knocknagow in 1982, said there is no such place: the book is about a community rather than a townland, and its setting is all or part of the Catholic parish of Mullinahone, whatever the likeness between the name and the townland of Knickeenagow near Mocklershill, where he was born. Nolan called the book a masterly analysis of class in nineteenth century Ireland, and put the author's own family in the middle element of it: his uncle Thomas held ninety-two acres at Clonagoose, and Kickhams held village buildings in Mullinahone valued at 77 pounds out of 410.\n\nTwo later cuttings keep his name in the papers. The Nation of 11 March 1876 reported his brother Thomas heading the Mullinahone deputation to a meeting at Kilmoganny, and the Irish Press of 19 March 1938 announced the death in a Dublin nursing home of Rev. Thomas Kickham C.M., a native of Mullinahone and 'a kinsman of Charles Kickham, the patriot author of Knocknagow'. The priest was formerly superior at St Peter's, Phibsborough; he studied at Mount Melleray and All Hallows, entered the Vincentian novitiate at St Joseph's, Blackrock, in 1892, was ordained in 1896, and gave missions and retreats in Lanark, Sheffield, Cork and Dublin. How he was related is not stated, and he is not on this tree.",
   "records": [
    {
     "label": "The Nationalist (Clonmel), 4 September 1982, page 9: Peggy Hickey, 'Off the Cuff: Retracing the Maid of Anner' (copy supplied by John, 2 January 2027)",
@@ -6749,10 +6749,19 @@
    {
     "label": "The Nationalist & Munster Times, 17 April 1982: report of Dr William Nolan's lecture 'The Geography of Knocknagow' to the Tipperary Association in Dublin (copy supplied by John, 2 January 2027)",
     "url": ""
+   },
+   {
+    "label": "The Nation, 11 March 1876, page 11 (Irish News Archive): his brother Thomas at Kilmoganny",
+    "url": "https://irishnewsarchive.com/?a=d&d=NAT18760311.1.11"
+   },
+   {
+    "label": "Irish Press, 19 March 1938, page 9 (Irish News Archive): death of Rev. Thomas Kickham C.M., a kinsman",
+    "url": "https://irishnewsarchive.com/?a=d&d=IPR19380319.1.9"
    }
   ],
   "checks": [
-   "The Maid of Anner account comes from a 1982 newspaper feature and from James Maher's article in the Irish Independent of 21 August 1953, which it quotes. Neither is a record, and the Carews are not on this tree."
+   "The Maid of Anner account comes from a 1982 newspaper feature and from James Maher's article in the Irish Independent of 21 August 1953, which it quotes. Neither is a record, and the Carews are not on this tree.",
+   "Rev. Thomas Kickham C.M. (died 1938) is called a kinsman but not placed. He was a native of Mullinahone and entered the novitiate in 1892, so he was probably born in the early 1870s: the Mullinahone baptisms of those years, and the Vincentian records, would name his parents."
   ],
   "refs": [],
   "searched": []
@@ -6772,7 +6781,8 @@
   "checks": [
    "The ninety-two acres at Clonagoose come from the 1982 lecture, not from a record on this page. Griffith's Valuation for Mullinahone would confirm the holding and name the immediate lessor.",
    "Whose receiver was Mr Drought? A Chancery receivership means the landlord's estate was in court, and the Chancery papers or the Landed Estates Court rentals would name the estate and the tenants.",
-   "No record of the rent, the outcome or any prosecution after the rescue of July 1850 has been looked for. The Clonmel Chronicle itself, and the petty sessions, would carry it."
+   "No record of the rent, the outcome or any prosecution after the rescue of July 1850 has been looked for. The Clonmel Chronicle itself, and the petty sessions, would carry it.",
+   "The Thomas Kickham who headed the Mullinahone deputation at Kilmoganny on 11 March 1876 was the novelist's brother, not this man: The Nation names him as Charles J. Kickham's brother, and this Thomas died twelve days later, on 23 March 1876."
   ],
   "refs": [],
   "searched": []
@@ -6787,6 +6797,21 @@
   ],
   "checks": [
    "Nothing on this page comes from a record. His baptism, his death in 1850 and the Kilvemnon holding are all still to be found: the Mullinahone register, the civil death register and Griffith's Valuation."
+  ],
+  "refs": [],
+  "searched": []
+ },
+ "I262557483289": {
+  "bio": "Thomas P. Kickham, known in the family as 'The Dovey', was born at Mullinahone on 21 April 1836, a son of John Kickham and Anne Teresa Mahony, and a younger brother of Charles J. Kickham the novelist. He died at Clonagoose on 13 March 1895.\n\nThe Nation of 11 March 1876 shows him in public life. At a meeting at Kilmoganny, Co. Kilkenny, where a platform had been put up beside the chapel and the local band met the visitors outside the village, the deputations arrived shortly before one o'clock: one from Carrick headed by Mr P. Quirk, solicitor, and then, in the paper's words, 'another deputation from Mullinahone, at whose head was none other than Mr. Thomas Kickham, brother to the popular and well-beloved patriot and writer—Charles J. Kickham'. The part of the report John sent does not say what the meeting was called for.\n\nHe is not the Thomas Kickham of Clonagoose whose cattle were seized for rent in 1850: that was his uncle, born about 1800, who died on 23 March 1876, twelve days after this meeting.",
+  "records": [
+   {
+    "label": "The Nation, 11 March 1876, page 11 (Irish News Archive): the Mullinahone deputation at Kilmoganny",
+    "url": "https://irishnewsarchive.com/?a=d&d=NAT18760311.1.11"
+   }
+  ],
+  "checks": [
+   "What the Kilmoganny meeting of March 1876 was for is not in the part of the report supplied. The rest of the column, and the Kilkenny papers of that week, would say.",
+   "Nothing else of his life is on this page: his marriage, his family and his holding at Clonagoose are all still to be found."
   ],
   "refs": [],
   "searched": []
