@@ -128,3 +128,22 @@ The parents' names match Henry Kennington and Margaret Lindon (m. 1810), parents
 - On Ancestry: a Property fact for 1831 at Old Connaught, and a Description fact of Jul 1844 for the death notice.
 - Hints: none on John Ralph Warren (checked 2 Jan 2027).
 - Open: "Clonekerin" is unmatched; George Frederick is not on the tree; the 1831 lease is in TODO_later.md for the Ireland trip.
+
+## 2 Jan 2027: the Kickham cuttings John sent
+- Four cuttings read: The Nationalist 4 Sep 1982 (Killusty and the Maid of Anner), The Nationalist 17 Apr 1982
+  (Dr William Nolan on the geography of Knocknagow), Cork Constitution 27 Jul 1850 (the seizure at Clonagoose)
+  and The Nation 11 Mar 1876 (the Kilmoganny deputation), with the Irish Press of 19 Mar 1938.
+- On the site: Edmond Kickham of Tarsna (age at death about 1926, daughter Josephine); first entries for Mary
+  Clancy, Charles J. Kickham the novelist, Thomas P. Kickham of Clonagoose, Thomas P. "The Dovey" Kickham and
+  Michael Kickham. Captures kept: ev-kickham-clonagoose-distress-1850, ev-kickham-kilmoganny-deputation-1876,
+  ev-kickham-rev-thomas-1938. The two 1982 pages are inside the 70-year rule, so they are cited, not shown.
+- On Ancestry: Edmond Kickham was not there at all, so he was added as a son of Laurence Kickham and Catherine
+  Rice (262826664809) with baptism, 1901 and 1911 residences, death about 1926 and the 1982 account. Description
+  facts added to Thomas P. Kickham of Clonagoose (262557482029), Thomas P. "The Dovey" (262557483289), Charles
+  J. Kickham (262557483291), Mary Clancy (262557482026), Edmund Kickham (262557482024) and Michael Kickham
+  (262557482012).
+- Hints reviewed, none accepted: Edmond Kickham none; Charles J. Kickham 21 (leads noted on his page: baptism
+  5 May 1828, death 23 Aug 1882 against the 22nd here, New York arrival 2 Oct 1863, prison register);
+  Thomas P. Kickham of Clonagoose 6 (Encumbered Estates at Killaghy 1857, Griffith's 1853, tithe book 1816 -
+  all noted); The Dovey 12, mostly an American namesake.
+- Not checked for hints: Mary Clancy, Edmund and Michael Kickham.
