@@ -8029,5 +8029,26 @@
   "h": 570,
   "url": "https://www.ancestry.com.au/imageviewer/collections/61039/images/02501_02_0181",
   "via": "Baptism of Charles Kickham, 5 May 1828, Cashel: Catholic parish register, National Library of Ireland microfilm 02501/02, image 181 (Ireland, Catholic Parish Registers, 1655-1915). Read on Ancestry, 2 January 2027."
+ },
+ {
+  "id": "ev-daniel-william-edward-headstone-alberton",
+  "file": "media/evidence/daniel-william-edward-headstone-alberton.jpg",
+  "thumb": "media/evidence/thumb/daniel-william-edward-headstone-alberton.jpg",
+  "title": "The headstone of William Edward Daniel, Alberton Cemetery",
+  "cat": "grave",
+  "date": "",
+  "place": "Alberton Cemetery, Alberton, Wellington Shire, Victoria, Australia",
+  "desc": "In sacred memory of William Edward, beloved son of the late James Daniel, Kilkenny, Ireland, who departed this life 26th July 1898, aged 34 years. ‘Thy will be done.’ The last figure of the year is worn in the photograph and can be read as 1896, but the death was registered in Victoria on 26 July 1898 and his will was proved that October.",
+  "year": 1898,
+  "people": [
+   "I262553836720"
+  ],
+  "prim": [
+   "I262553836720"
+  ],
+  "w": 250,
+  "h": 375,
+  "url": "https://www.findagrave.com/memorial/199436510/william-edward-daniel",
+  "via": "Photograph from Find a Grave memorial 199436510, Alberton Cemetery, taken by one of the memorial's contributors."
  }
 ]
