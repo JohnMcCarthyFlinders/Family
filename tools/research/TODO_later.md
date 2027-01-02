@@ -40,6 +40,7 @@ First check which registers survive: RCB "List of Parish Registers", https://www
   - MS 39,020/2–3 (agent's letters, 1850–1855).
   
   Look for William Warren and Henry Carr senior (`IWARRENWILL`, `ICARRHENRYSR`).
+- **Riall Papers, MS 52,002/771:** lease of 1831 from Henry Broderick to John Ralph Warren, of Old Connaught, Co. Dublin (`IWARRENJOHNRALPH`). Not digitised; Manuscripts Reading Room. Read who else is named, the term and the lives, and anything that ties him to the Lisbigny Warrens or to his brother William. The same collection has "Deeds relating to land holdings in county Kilkenny, 1713-1805" (8 folders, Ormonde to Putland), not examined.
 - **Earl of Stanhope's Ballinakill estate papers:** if Henry Carr senior's farm was in Ballinakill rather than on de Vesci land.
 - **Newspapers (free in the NLI reading room):** the Leinster Express, for Warren and Carr death notices around Abbeyleix; the Limerick Leader / Nationalist, May 1967, for Robert Gerald McCarthy (`I262552053082`).
 

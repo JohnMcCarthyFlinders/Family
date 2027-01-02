@@ -4516,7 +4516,7 @@
   "searched": []
  },
  "IWARRENJOHNRALPH": {
-  "bio": "John Ralph Warren continued the Warrens of Lisbigny, according to Rev. Thomas Warren's family history (1902). He lived in Upper Baggot Street, Dublin, and died in 1862. He married Caroline Turpin, who died in 1846 aged 56. Of their children only Rev. John Thomas Warren (1820-1897), rector of Ballymascanlon, Co. Louth, for 45 years, grew up; the compiler's information on the family probably came through his line. A John Ralph Warren still held land at Curraclone, Queen's County, in 1844 (Valuation Office books).\n\nHe is shown as a brother of William Warren of Curraghacronacon; that depends on the tentative link between William and this family.",
+  "bio": "John Ralph Warren continued the Warrens of Lisbigny, according to Rev. Thomas Warren's family history (1902). He lived in Upper Baggot Street, Dublin, and died in 1862. He married Caroline Turpin, who died in 1846 aged 56. Of their children only Rev. John Thomas Warren (1820-1897), rector of Ballymascanlon, Co. Louth, for 45 years, grew up; the compiler's information on the family probably came through his line. A John Ralph Warren still held land at Curraclone, Queen's County, in 1844 (Valuation Office books).\n\nHe is shown as a brother of William Warren of Curraghacronacon; that depends on the tentative link between William and this family.\n\nTwo records John found in January 2027 add to this. The first is a lease of 1831 from Henry Broderick to John Ralph Warren of property at Old Connaught, Co. Dublin, which survives in the Riall Papers at the National Library of Ireland (MS 52,002/771). Old Connaught lies south of Dublin, beside Bray, and the lease fits the Dublin life the 1902 genealogy describes. The second is a death notice in a Limerick newspaper of about 6 July 1844: “George Frederick, second son of John Ralph Warren, Esq. of Clonekerin, Queen’s County.” It gives no date, age or place of death. It names a second son who did not grow up, and it puts the family in Queen’s County in the same year as the valuation entry at Curraclone. “Clonekerin” is the newspaper’s spelling and no townland of that name has been found; the likeliest reading is Clonkeen, where the family tombstone stood, though Curraclone cannot be ruled out.",
   "records": [
    {
     "label": "Rev. Thomas Warren, A History and Genealogy of the Warren Family (1902), p. 316 (FamilySearch Books, image 331)",
@@ -4525,10 +4525,21 @@
    {
     "label": "Valuation Office books, 1844: John Ralph Warren, Curraclone, Queen's County (FamilySearch index)",
     "url": "https://www.familysearch.org/ark:/61903/1:1:QVMG-JN53"
+   },
+   {
+    "label": "Lease from Henry Broderick to John Ralph Warren relating to Old Connaught, Co. Dublin, 1831: National Library of Ireland, Riall Papers, MS 52,002/771 (Manuscripts Reading Room, not digitised)",
+    "url": "https://catalogue.nli.ie/Record/vtls000948143"
+   },
+   {
+    "label": "Death of George Frederick, his second son: a Limerick newspaper of about 6 July 1844 (the copy John supplied; the masthead is not on the page)",
+    "url": ""
    }
   ],
   "checks": [
-   "His will or administration (1862) in the NAI calendars may name his brother William or his nieces, which would settle the link to Mary Warren."
+   "His will or administration (1862) in the NAI calendars may name his brother William or his nieces, which would settle the link to Mary Warren.",
+   "George Frederick Warren, his second son, is known only from the notice of July 1844. No date, age or place of death is given, and he is not on the tree. A burial register, or the family tombstone, would place him.",
+   "“Clonekerin, Queen’s County”, as the 1844 notice spells it, has not been matched to a townland. Clonkeen and Curraclone are the nearest candidates. Griffith’s Valuation for the parish would settle where he was living.",
+   "The 1831 lease of Old Connaught is at the National Library and is not digitised. It would show what he held near Dublin, and may name his family."
   ],
   "refs": [],
   "searched": []
