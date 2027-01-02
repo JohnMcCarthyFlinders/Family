@@ -166,3 +166,15 @@ The parents' names match Henry Kennington and Margaret Lindon (m. 1810), parents
 - Captures kept: ev-kickham-killaghy-rental-1858-title, ev-kickham-killaghy-rental-1858-lot8,
   ev-kickham-charles-baptism-1828. New entry written for Alexander Kickham (1834-1884), with the open question
   whether he is the Alexander F. Kickham of the rental.
+
+## 2 Jan 2027: William Edward Daniel (262553836720), the Find a Grave link
+- He was already on the tree: 1863 Monteen, died 26 Jul 1898 at Alberton, Victoria, son of James Daniel and
+  Anne Boyle, and John's great-granduncle. Ancestry already held the Find a Grave index, the Australian death
+  index, a newspaper notice, the Victorian probate and the gravestone photograph index as accepted sources.
+- Added: the memorial (199436510) as a record on the site with John's link, a Burial event at Alberton on both
+  sites, and on Ancestry a Burial fact plus a web link to the memorial.
+- The memorial page itself could not be read: Find a Grave turned the cloud browser away ("automated traffic is
+  prohibited"), and opening it in John's Chrome was refused by the session's auto mode. So the cemetery's full
+  name, the inscription and any photograph are still to be taken from it by hand.
+- Hints open on him: 2, neither accepted. One is a member tree (Mansfield/Phelan), the other a member's photo
+  captioned "Church Baptism Record for: William Daniel". 7 hints were accepted on him before today.
