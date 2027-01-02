@@ -3042,5 +3042,11 @@
   "lon": -7.3664,
   "approx": false,
   "q": "Maxtown, Callan, Kilkenny, Ireland"
+ },
+ "Alberton Cemetery, Alberton, Wellington Shire, Victoria, Australia": {
+  "lat": -38.6353888,
+  "lon": 146.6736364,
+  "approx": false,
+  "q": "Alberton Cemetery, Alberton, Wellington Shire, Victoria, Australia"
  }
 }

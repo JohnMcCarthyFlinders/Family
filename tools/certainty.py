@@ -315,7 +315,8 @@ _both("probable", "1926 census, Raheenarran: a grandchild in Sarah Carr's house.
 
 # -- Daniels --
 _both("probable", "Valerie Daniels' family notes (2023) give the exact birth date and the Kilmoganny baptism. The register entry hasn't been read here.", "I262553955274", "I262553955276", "I262553955280", "I262553955283")
-_both("probable", "The Victorian death index (1898) names his parents as James Daniel and Anne Boyle.", "I262553836720")
+_r("proven", "Record seen: his gravestone at Alberton calls him the beloved son of the late James Daniel of Kilkenny, Ireland, and the Victorian death index (1898) names the same father.", "I262553836720>I262552729491")
+_r("probable", "The Victorian death index (1898) names his mother as Anne Boyle. No other record read here names her.", "I262553836720>I262553836810")
 _r("proven", "1901 census, Newtown, Kilculliheen: Anne Daniel, widow, in the house of her son James.", "I262553955285>I262553836810")
 _r("probable", "The Kilmoganny baptism index has him in 1869, and his mother Anne was James Daniel's wife from 1853 to 1893. The register entry hasn't been read here.", "I262553955285>I262552729491")
 _r("tentative", "The sons' marriage entries name only their father. That his widow was the Mary Daniel who died at Ballycahane in August 1864 is a possibility, not a finding.", "I262552729491>IUNK_DANIEL_M", "I262555174523>IUNK_DANIEL_M", "I262555174524>IUNK_DANIEL_M", "IDANSAMUEL>IUNK_DANIEL_M")
