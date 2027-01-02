@@ -178,3 +178,21 @@ The parents' names match Henry Kennington and Margaret Lindon (m. 1810), parents
   name, the inscription and any photograph are still to be taken from it by hand.
 - Hints open on him: 2, neither accepted. One is a member tree (Mansfield/Phelan), the other a member's photo
   captioned "Church Baptism Record for: William Daniel". 7 hints were accepted on him before today.
+
+## 2 Jan 2027: the Alberton headstone and the 1846 Kilfinane relief fund
+- William Edward Daniel: John approved opening the memorial, so it was read in his Chrome. Alberton Cemetery,
+  C.E. private section 1, GPS -38.6354, 146.6736. The stone: "In sacred memory of William Edward, beloved son
+  of the late James Daniel, Kilkenny, Ireland, who departed this life 26th July 1898, aged 34 years. 'Thy will
+  be done.'" Find a Grave's own transcript has "who died on the", which the photograph shows is wrong.
+- That stone names his father, so his link to James Daniel now reads as proven; his mother Anne Boyle stays
+  probable on the death index alone. The cemetery is a new map point. The stone's age of 34 puts his birth in
+  1863 or 1864 against the 10 January 1863 of the family notes, and the worn last figure of the year can be
+  read as 1896; the registration and the probate both give 1898.
+- The photograph came from John, from the memorial. It is a contributor's work, credited in the capture's
+  source line. He may want the photographer's permission before it stays on a public page.
+- John Dillon of Kilfinane (IDILLONJOHN1834, Ancestry 262821483902, John's third great-grandfather): the
+  Limerick Chronicle of 23 May 1846 has "Mr. John Dillon, £1" in the Kilfinane Relief Fund's list. Very
+  probably him: no other John Dillon of the right age is known there, his own son John being eight. Added as
+  an event with the cutting, and as a description fact on Ancestry. He has no open hints.
+- The part of the column John sent ends at John Dillon's line, so no Richard Rice appears on it. Michael and
+  Jeremiah M'Carthy are in the same part of the list; neither matches a McCarthy on the tree at that date.
