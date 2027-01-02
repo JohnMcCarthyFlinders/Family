@@ -4530,3 +4530,84 @@ def registers_dowling_21dec2026(d):
         "the tree, and the name is distinctive enough to be traceable: Leader is a well-recorded Co. Cork and Co. Limerick family, and "
         "medical registers, Griffith's Valuation and the Fiddown vestry books are the obvious places to look for him next.")
     LOG.append("Four more register images read (21 Dec 2026): Richard Daniel junior born 22 July 1875 at Dowling; his parents Richard Daniel and Margaret LEADER married 8 January 1872 at Fiddown; Richard senior proven a son of PATRICK Daniel of Dowling (d. 19 Dec 1894, aged 84), who is added; and Michael Daniel of Raheenarran proven a son of HENRY Daniel from his 1860 marriage to Sarah Richardson.")
+
+
+def rice_westcourt_2jan2027(d):
+    """The Westcourt Rices, 2 Jan 2027: Richard of Tullamaine joined back to Blessed Edmund Rice's
+    family through an unnamed son of Edmond Rice of Westcourt. Everything above Richard is tentative.
+    Runs once."""
+    P, F = d["people"], d["families"]
+    if "IRICEEDMOND_WX" in P: return
+    WX = "Westcourt, Callan, Kilkenny, Ireland"
+    MX = "Maxtown, Callan, Kilkenny, Ireland"
+    CA = "Callan, Kilkenny, Ireland"
+    WA = "Waterford City, Waterford, Ireland"
+
+    def ev(t, label, date, sort, place=None, n=None):
+        x = {"type": t, "label": label, "date": date, "sort": sort}
+        if place: x["place"] = place
+        if n: x["note"] = n
+        return x
+
+    def person(pid, given, surname, sex, events, famc=(), fams=(), aka=(), ph=False):
+        P[pid] = {"id": pid, "given": given, "surname": surname, "sex": sex, "famc": list(famc),
+                  "fams": list(fams), "events": events, "media": [], "aka": list(aka), "cites": []}
+        if ph: P[pid]["placeholder"] = True
+
+    person("IRICEEDMOND_WX", "Edmond", "Rice", "M", [
+        ev("RESI", "Residence", "1754", [1754, 0, 0], WX, "Keogh (2007): an applotter for Callan parish in 1754"),
+        ev("EVEN", "Gave the farm to his son", "1757", [1757, 0, 0], WX, "Walsh (1966): 'In 1757 it was assigned to Robert Rice by his father Edmond Rice, the grandfather of Edmond Ignatius Rice.' About 150 acres held of Lord Desart"),
+        ev("EVEN", "Living", "1771", [1771, 0, 0], CA, "Named as a living brother in the will of Patrick Rice of Attateenoe, proved 21 February 1771"),
+    ], [], ["FRICEWESTCOURT"], ["Edmund Rice"])
+
+    person("IUNK_RICE_WX", "Unknown", "(Rice)", "F", [], [], ["FRICEWESTCOURT"], ph=True)
+
+    person("IRICEUNK_TM", "Unknown", "(Rice)", "M", [], ["FRICEWESTCOURT"], ["FRICEUNKTM"], ph=True)
+
+    person("IRICEROBERT_WX", "Robert", "Rice", "M", [
+        ev("RESI", "Residence", "1757", [1757, 0, 0], WX, "Walsh (1966): his father assigned him the Westcourt farm, about 150 acres at two sovereigns an acre, £300 a year to Lord Desart"),
+        ev("OCCU", "Farmer", "1762", [1762, 0, 0], CA, "Keogh (2007): market juror for the town in 1762"),
+        ev("EVEN", "Took the oath of allegiance", "1779", [1779, 0, 0], CA, "Keogh (2007), from the Catholic qualification rolls"),
+        ev("PROB", "Will", "21 Sep 1787", [1787, 9, 21], WX, "Made 21 September 1787, proved 11 December 1787. It names his wife Margaret, his seven sons, his stepdaughters Jane and Joan Murphy, his brother Michael of Waterford, his uncle Patrick and his cousin Maurice"),
+        ev("DEAT", "Death", "1787", [1787, 0, 0], WX, "Between making his will on 21 September 1787 and its proving on 11 December"),
+    ], ["FRICEWESTCOURT"], ["FRICEROBERT_WX"])
+
+    person("ITIERNEYMARGARET_WX", "Margaret", "Tierney", "F", [
+        ev("MARR", "First marriage", "", None, CA, "Walsh (1966): her first husband was named Murphy, and they lived at Minauns. Their daughters were Joan and Jane"),
+        ev("EVEN", "Living", "21 Sep 1787", [1787, 9, 21], WX, "Named as his wife in Robert Rice's will"),
+    ], ["FTEARNEYMAXTOWN"], ["FRICEROBERT_WX"], ["Margaret Tearney", "Margaret Rice"])
+
+    person("IRICEEDMUND1762", "Edmund", "Rice", "M", [
+        ev("BIRT", "Birth", "1762", [1762, 0, 0], WX, "The fourth of Robert and Margaret's seven sons"),
+        ev("OCCU", "Merchant", "1779 to 1802", [1779, 0, 0], WA, "Apprenticed to his uncle Michael Rice, a Waterford victualler, and later ran the business himself"),
+        ev("EVEN", "Founded the Christian Brothers", "1802", [1802, 0, 0], WA, "Opened his first school at New Street, Waterford, and went on to found the Congregation of Christian Brothers and the Presentation Brothers"),
+        ev("DEAT", "Death", "29 Aug 1844", [1844, 8, 29], WA, "Died at Mount Sion, Waterford; beatified in 1996"),
+    ], ["FRICEROBERT_WX"], [], ["Edmund Ignatius Rice", "Blessed Edmund Rice"])
+
+    person("ITEARNEYJOHN_MX", "John", "Tearney", "M", [
+        ev("RESI", "Residence", "1742", [1742, 0, 0], MX, "Took a lease of part of Maxtown from Brien O'Brien, at £41 a year (memorial 98386)"),
+        ev("OCCU", "Farmer", "1758", [1758, 0, 0], MX, "Described as a farmer of Maxtown in the lease of 1758 (memorial 143420)"),
+        ev("DEAT", "Death", "14 Mar", None, WX, "'John Tearney of Westcourt, who parted this life, 14th March, aged 60 years', on the stone his widow and son put up in 1777. The year of death is not given"),
+        ev("BURI", "Burial", "", None, "Callan, Kilkenny, Ireland", "St Mary's churchyard, Callan, tomb 67. Thomas Shelly calls it the monument of Edmund Rice's grandparents"),
+    ], [], ["FTEARNEYMAXTOWN"], ["John Tierney", "John Tearny"])
+
+    person("ITEARNEYMARGARET_MX", "Margaret", "Tearney", "F", [
+        ev("EVEN", "Put up her husband's monument", "1777", [1777, 0, 0], "Callan, Kilkenny, Ireland", "'Erected by his wife, Margaret Tearney, and William Tearney, his son, A.D. 1777'"),
+    ], [], ["FTEARNEYMAXTOWN"], ["Margaret Tierney"])
+
+    F["FRICEWESTCOURT"] = {"id": "FRICEWESTCOURT", "husb": "IRICEEDMOND_WX", "wife": "IUNK_RICE_WX",
+                           "chil": ["IRICEROBERT_WX", "IRICEUNK_TM"], "events": []}
+    F["FRICEUNKTM"] = {"id": "FRICEUNKTM", "husb": "IRICEUNK_TM", "wife": None, "chil": ["IRICERICHARD1770"], "events": []}
+    F["FRICEROBERT_WX"] = {"id": "FRICEROBERT_WX", "husb": "IRICEROBERT_WX", "wife": "ITIERNEYMARGARET_WX",
+                           "chil": ["IRICEEDMUND1762"], "events": [
+                               {"type": "MARR", "label": "Marriage", "date": "1757", "sort": [1757, 0, 0], "place": CA,
+                                "note": "Walsh (1966): she was a widow, Mrs Murphy, when she married him in 1757"}]}
+    F["FTEARNEYMAXTOWN"] = {"id": "FTEARNEYMAXTOWN", "husb": "ITEARNEYJOHN_MX", "wife": "ITEARNEYMARGARET_MX",
+                            "chil": ["ITIERNEYMARGARET_WX"], "events": []}
+    P["IRICERICHARD1770"]["famc"] = ["FRICEUNKTM"]
+
+    note("IRICEUNK_TM", "Placeholder for an unknown ancestor: the father of Richard Rice of Tullamaine, and a son of Edmond Rice of Westcourt. His name is not yet known. The family tradition that Richard was a first cousin of Blessed Edmund Rice puts him here. The two best candidates are Richard and Laughlin Rice, named as nephews in the 1771 will of Patrick Rice of Attateenoe beside Robert of Westcourt and his brother Michael. No record names Richard of Tullamaine's father, so this link is marked as needing verification.")
+    note("IUNK_RICE_WX", "Placeholder for an unknown ancestor: the wife of Edmond Rice of Westcourt and grandmother of Blessed Edmund Rice. Her name has not been found. She is named in no published account of the family.")
+    note("IRICEEDMOND_WX", "Shown here as Richard of Tullamaine's grandfather because of the family tradition that Richard was Edmund Rice's first cousin. No record yet joins the two branches, so the two links below him are marked as needing verification.")
+    note("ITIERNEYMARGARET_WX", "Her own mother is uncertain. The Callan stone of 1777 names a daughter Margaret among John Tearney's children buried there, yet Robert Rice's will of September 1787 names his wife Margaret as living. Either John had two daughters of the name, the names were cut at different times, or Shelly's link between the stone and Edmund's family is wrong.")
+    LOG.append("The Westcourt Rices (2 Jan 2027): Richard Rice of Tullamaine joined back to Blessed Edmund Rice's family through an unnamed son of Edmond Rice of Westcourt, on the family tradition that Richard was Edmund's first cousin. Edmond of Westcourt and his wife, Robert Rice and Margaret Tierney, Edmund himself, and Margaret's parents John and Margaret Tearney of Maxtown are added. Every link above Richard is marked as needing verification.")

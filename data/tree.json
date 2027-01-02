@@ -28893,7 +28893,9 @@
    "given": "Richard",
    "surname": "Rice",
    "sex": "M",
-   "famc": [],
+   "famc": [
+    "FRICEUNKTM"
+   ],
    "fams": [
     "FRICETULLAMAINE"
    ],
@@ -29615,6 +29617,361 @@
    ],
    "media": [],
    "aka": [],
+   "cites": []
+  },
+  "IRICEEDMOND_WX": {
+   "id": "IRICEEDMOND_WX",
+   "given": "Edmond",
+   "surname": "Rice",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FRICEWESTCOURT"
+   ],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1754",
+     "sort": [
+      1754,
+      0,
+      0
+     ],
+     "place": "Westcourt, Callan, Kilkenny, Ireland",
+     "note": "Keogh (2007): an applotter for Callan parish in 1754"
+    },
+    {
+     "type": "EVEN",
+     "label": "Gave the farm to his son",
+     "date": "1757",
+     "sort": [
+      1757,
+      0,
+      0
+     ],
+     "place": "Westcourt, Callan, Kilkenny, Ireland",
+     "note": "Walsh (1966): 'In 1757 it was assigned to Robert Rice by his father Edmond Rice, the grandfather of Edmond Ignatius Rice.' About 150 acres held of Lord Desart"
+    },
+    {
+     "type": "EVEN",
+     "label": "Living",
+     "date": "1771",
+     "sort": [
+      1771,
+      0,
+      0
+     ],
+     "place": "Callan, Kilkenny, Ireland",
+     "note": "Named as a living brother in the will of Patrick Rice of Attateenoe, proved 21 February 1771"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Edmund Rice"
+   ],
+   "cites": []
+  },
+  "IUNK_RICE_WX": {
+   "id": "IUNK_RICE_WX",
+   "given": "Unknown",
+   "surname": "(Rice)",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FRICEWESTCOURT"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "placeholder": true
+  },
+  "IRICEUNK_TM": {
+   "id": "IRICEUNK_TM",
+   "given": "Unknown",
+   "surname": "(Rice)",
+   "sex": "M",
+   "famc": [
+    "FRICEWESTCOURT"
+   ],
+   "fams": [
+    "FRICEUNKTM"
+   ],
+   "events": [],
+   "media": [],
+   "aka": [],
+   "cites": [],
+   "placeholder": true
+  },
+  "IRICEROBERT_WX": {
+   "id": "IRICEROBERT_WX",
+   "given": "Robert",
+   "surname": "Rice",
+   "sex": "M",
+   "famc": [
+    "FRICEWESTCOURT"
+   ],
+   "fams": [
+    "FRICEROBERT_WX"
+   ],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1757",
+     "sort": [
+      1757,
+      0,
+      0
+     ],
+     "place": "Westcourt, Callan, Kilkenny, Ireland",
+     "note": "Walsh (1966): his father assigned him the Westcourt farm, about 150 acres at two sovereigns an acre, £300 a year to Lord Desart"
+    },
+    {
+     "type": "OCCU",
+     "label": "Farmer",
+     "date": "1762",
+     "sort": [
+      1762,
+      0,
+      0
+     ],
+     "place": "Callan, Kilkenny, Ireland",
+     "note": "Keogh (2007): market juror for the town in 1762"
+    },
+    {
+     "type": "EVEN",
+     "label": "Took the oath of allegiance",
+     "date": "1779",
+     "sort": [
+      1779,
+      0,
+      0
+     ],
+     "place": "Callan, Kilkenny, Ireland",
+     "note": "Keogh (2007), from the Catholic qualification rolls"
+    },
+    {
+     "type": "PROB",
+     "label": "Will",
+     "date": "21 Sep 1787",
+     "sort": [
+      1787,
+      9,
+      21
+     ],
+     "place": "Westcourt, Callan, Kilkenny, Ireland",
+     "note": "Made 21 September 1787, proved 11 December 1787. It names his wife Margaret, his seven sons, his stepdaughters Jane and Joan Murphy, his brother Michael of Waterford, his uncle Patrick and his cousin Maurice"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "1787",
+     "sort": [
+      1787,
+      0,
+      0
+     ],
+     "place": "Westcourt, Callan, Kilkenny, Ireland",
+     "note": "Between making his will on 21 September 1787 and its proving on 11 December"
+    }
+   ],
+   "media": [],
+   "aka": [],
+   "cites": []
+  },
+  "ITIERNEYMARGARET_WX": {
+   "id": "ITIERNEYMARGARET_WX",
+   "given": "Margaret",
+   "surname": "Tierney",
+   "sex": "F",
+   "famc": [
+    "FTEARNEYMAXTOWN"
+   ],
+   "fams": [
+    "FRICEROBERT_WX"
+   ],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "First marriage",
+     "date": "",
+     "sort": null,
+     "place": "Callan, Kilkenny, Ireland",
+     "note": "Walsh (1966): her first husband was named Murphy, and they lived at Minauns. Their daughters were Joan and Jane"
+    },
+    {
+     "type": "EVEN",
+     "label": "Living",
+     "date": "21 Sep 1787",
+     "sort": [
+      1787,
+      9,
+      21
+     ],
+     "place": "Westcourt, Callan, Kilkenny, Ireland",
+     "note": "Named as his wife in Robert Rice's will"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Margaret Tearney",
+    "Margaret Rice"
+   ],
+   "cites": []
+  },
+  "IRICEEDMUND1762": {
+   "id": "IRICEEDMUND1762",
+   "given": "Edmund",
+   "surname": "Rice",
+   "sex": "M",
+   "famc": [
+    "FRICEROBERT_WX"
+   ],
+   "fams": [],
+   "events": [
+    {
+     "type": "BIRT",
+     "label": "Birth",
+     "date": "1762",
+     "sort": [
+      1762,
+      0,
+      0
+     ],
+     "place": "Westcourt, Callan, Kilkenny, Ireland",
+     "note": "The fourth of Robert and Margaret's seven sons"
+    },
+    {
+     "type": "OCCU",
+     "label": "Merchant",
+     "date": "1779 to 1802",
+     "sort": [
+      1779,
+      0,
+      0
+     ],
+     "place": "Waterford City, Waterford, Ireland",
+     "note": "Apprenticed to his uncle Michael Rice, a Waterford victualler, and later ran the business himself"
+    },
+    {
+     "type": "EVEN",
+     "label": "Founded the Christian Brothers",
+     "date": "1802",
+     "sort": [
+      1802,
+      0,
+      0
+     ],
+     "place": "Waterford City, Waterford, Ireland",
+     "note": "Opened his first school at New Street, Waterford, and went on to found the Congregation of Christian Brothers and the Presentation Brothers"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "29 Aug 1844",
+     "sort": [
+      1844,
+      8,
+      29
+     ],
+     "place": "Waterford City, Waterford, Ireland",
+     "note": "Died at Mount Sion, Waterford; beatified in 1996"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Edmund Ignatius Rice",
+    "Blessed Edmund Rice"
+   ],
+   "cites": []
+  },
+  "ITEARNEYJOHN_MX": {
+   "id": "ITEARNEYJOHN_MX",
+   "given": "John",
+   "surname": "Tearney",
+   "sex": "M",
+   "famc": [],
+   "fams": [
+    "FTEARNEYMAXTOWN"
+   ],
+   "events": [
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1742",
+     "sort": [
+      1742,
+      0,
+      0
+     ],
+     "place": "Maxtown, Callan, Kilkenny, Ireland",
+     "note": "Took a lease of part of Maxtown from Brien O'Brien, at £41 a year (memorial 98386)"
+    },
+    {
+     "type": "OCCU",
+     "label": "Farmer",
+     "date": "1758",
+     "sort": [
+      1758,
+      0,
+      0
+     ],
+     "place": "Maxtown, Callan, Kilkenny, Ireland",
+     "note": "Described as a farmer of Maxtown in the lease of 1758 (memorial 143420)"
+    },
+    {
+     "type": "DEAT",
+     "label": "Death",
+     "date": "14 Mar",
+     "sort": null,
+     "place": "Westcourt, Callan, Kilkenny, Ireland",
+     "note": "'John Tearney of Westcourt, who parted this life, 14th March, aged 60 years', on the stone his widow and son put up in 1777. The year of death is not given"
+    },
+    {
+     "type": "BURI",
+     "label": "Burial",
+     "date": "",
+     "sort": null,
+     "place": "Callan, Kilkenny, Ireland",
+     "note": "St Mary's churchyard, Callan, tomb 67. Thomas Shelly calls it the monument of Edmund Rice's grandparents"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "John Tierney",
+    "John Tearny"
+   ],
+   "cites": []
+  },
+  "ITEARNEYMARGARET_MX": {
+   "id": "ITEARNEYMARGARET_MX",
+   "given": "Margaret",
+   "surname": "Tearney",
+   "sex": "F",
+   "famc": [],
+   "fams": [
+    "FTEARNEYMAXTOWN"
+   ],
+   "events": [
+    {
+     "type": "EVEN",
+     "label": "Put up her husband's monument",
+     "date": "1777",
+     "sort": [
+      1777,
+      0,
+      0
+     ],
+     "place": "Callan, Kilkenny, Ireland",
+     "note": "'Erected by his wife, Margaret Tearney, and William Tearney, his son, A.D. 1777'"
+    }
+   ],
+   "media": [],
+   "aka": [
+    "Margaret Tierney"
+   ],
    "cites": []
   }
  },
@@ -33000,6 +33357,56 @@
      "note": "Ontario marriages (index)"
     }
    ]
+  },
+  "FRICEWESTCOURT": {
+   "id": "FRICEWESTCOURT",
+   "husb": "IRICEEDMOND_WX",
+   "wife": "IUNK_RICE_WX",
+   "chil": [
+    "IRICEROBERT_WX",
+    "IRICEUNK_TM"
+   ],
+   "events": []
+  },
+  "FRICEUNKTM": {
+   "id": "FRICEUNKTM",
+   "husb": "IRICEUNK_TM",
+   "chil": [
+    "IRICERICHARD1770"
+   ],
+   "events": [],
+   "wife": null
+  },
+  "FRICEROBERT_WX": {
+   "id": "FRICEROBERT_WX",
+   "husb": "IRICEROBERT_WX",
+   "wife": "ITIERNEYMARGARET_WX",
+   "chil": [
+    "IRICEEDMUND1762"
+   ],
+   "events": [
+    {
+     "type": "MARR",
+     "label": "Marriage",
+     "date": "1757",
+     "sort": [
+      1757,
+      0,
+      0
+     ],
+     "place": "Callan, Kilkenny, Ireland",
+     "note": "Walsh (1966): she was a widow, Mrs Murphy, when she married him in 1757"
+    }
+   ]
+  },
+  "FTEARNEYMAXTOWN": {
+   "id": "FTEARNEYMAXTOWN",
+   "husb": "ITEARNEYJOHN_MX",
+   "wife": "ITEARNEYMARGARET_MX",
+   "chil": [
+    "ITIERNEYMARGARET_WX"
+   ],
+   "events": []
   }
  },
  "sources": {
@@ -34278,6 +34685,18 @@
   ],
   "I262556942324": [
    "Father changed on 29 Dec 2026 from Thomas Kickham of Mullinahone (with Ellen Neill) to Edmund Kickham of Coolquill, needing verification. The Laurence baptised at Mullinahone in 1816 is now a separate person."
+  ],
+  "IRICEUNK_TM": [
+   "Placeholder for an unknown ancestor: the father of Richard Rice of Tullamaine, and a son of Edmond Rice of Westcourt. His name is not yet known. The family tradition that Richard was a first cousin of Blessed Edmund Rice puts him here. The two best candidates are Richard and Laughlin Rice, named as nephews in the 1771 will of Patrick Rice of Attateenoe beside Robert of Westcourt and his brother Michael. No record names Richard of Tullamaine's father, so this link is marked as needing verification."
+  ],
+  "IUNK_RICE_WX": [
+   "Placeholder for an unknown ancestor: the wife of Edmond Rice of Westcourt and grandmother of Blessed Edmund Rice. Her name has not been found. She is named in no published account of the family."
+  ],
+  "IRICEEDMOND_WX": [
+   "Shown here as Richard of Tullamaine's grandfather because of the family tradition that Richard was Edmund Rice's first cousin. No record yet joins the two branches, so the two links below him are marked as needing verification."
+  ],
+  "ITIERNEYMARGARET_WX": [
+   "Her own mother is uncertain. The Callan stone of 1777 names a daughter Margaret among John Tearney's children buried there, yet Robert Rice's will of September 1787 names his wife Margaret as living. Either John had two daughters of the name, the names were cut at different times, or Shelly's link between the stone and Edmund's family is wrong."
   ]
  },
  "corrections": [
@@ -34418,7 +34837,8 @@
   "Margaret Kennington's full name entered as Margaret Ellen, from her son John McCarthy (23 Dec 2026).",
   "John the blacksmith's wife is Ann Mathews, and three of their children, Catherine, Robert and Jane, are added from Indianapolis death certificates (23 Dec 2026). Eliza Gamble left Richard for Indianapolis in 1899 and died there on 16 March 1922. Their eldest son, unnamed in the register, was John.",
   "The Indianapolis Kenningtons (23 Dec 2026): John senior (d. 1915) added as a son of John the blacksmith, with his son Ralph Edward; Richard and Eliza's son John married Helena McGuire, and eight of their children are added, among them James David, an Indianapolis fireman from 1931 to 1968, and his son William, a fireman from 1947 to 1972.",
-  "Moses Kennington of Shelbyville, Indiana, added as a tentative son of John the blacksmith. Robert of Indianapolis (1832-1910) was a city councilman from 1869 to 1875; his obituary confirms Catherine and Jane as his sisters. His wife and five children are added, with Lieutenant Robert E. Kennington, killed in France in August 1918 (23 Dec 2026)."
+  "Moses Kennington of Shelbyville, Indiana, added as a tentative son of John the blacksmith. Robert of Indianapolis (1832-1910) was a city councilman from 1869 to 1875; his obituary confirms Catherine and Jane as his sisters. His wife and five children are added, with Lieutenant Robert E. Kennington, killed in France in August 1918 (23 Dec 2026).",
+  "The Westcourt Rices (2 Jan 2027): Richard Rice of Tullamaine joined back to Blessed Edmund Rice's family through an unnamed son of Edmond Rice of Westcourt, on the family tradition that Richard was Edmund's first cousin. Edmond of Westcourt and his wife, Robert Rice and Margaret Tierney, Edmund himself, and Margaret's parents John and Margaret Tearney of Maxtown are added. Every link above Richard is marked as needing verification."
  ],
  "merged": {
   "I262552335896": "I262552335905",

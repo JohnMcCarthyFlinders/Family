@@ -408,3 +408,7 @@ Added under Josias (262558356155): Theobald 262823614487, Deborah 262823614547, 
 - [x] 29 Dec 2026: seven new direct ancestors added (ids in hints_log.md). STILL TO ADD: the deed facts and images for the Gambles and Lyndons; John Rice of Gympie; the Lyndon brothers.
 - [ ] 29 Dec 2026, still to add on Ancestry: Catherine O'Neill's birth 4 Nov 1883 and baptism 9 Dec 1883; William L. Napier; baby Edward P. O'Neill (1908); John Dunne (m. Margaret Kickham 1814) and the register image; James Kickham's 1851 rental (two images).
 - [ ] 29 Dec 2026, Powers, still to add on Ancestry: Michael Power and Hannah Egan as parents of Margaret and Anne Hannah; Lizzie Power; spouses Joseph Gill, James Murray, Josephine, Elizabeth Johnston and Lorna Sweeney; the 1881 and 1903 images.
+
+## 2 Jan 2027, the Westcourt Rices
+- [x] Added on Ancestry and on the site: the unnamed son of Edmond Rice (placeholder), Edmond Rice of Westcourt, Robert Rice (d. 1787), Margaret Tierney, Blessed Edmund Rice (1762-1844), John Tearney of Maxtown, Margaret Tearney. Ids in hints_log.md.
+- [ ] Still to do on Ancestry: Edmond's unnamed wife (left off on purpose); Robert's other six sons and his stepdaughters Jane and Joan Murphy; the 1757 marriage fact; source citations for Walsh (1966), Keogh (2007) and the two Betham will abstracts.

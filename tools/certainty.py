@@ -201,6 +201,14 @@ OVERRIDES = {
     "IFITZELLENEILY>*": ("proven", "1911 census, Mortlestown house no. 3: Ellen, daughter, in the household of William and Mary Anne Fitzgerald; her death notice calls her a sister of Dr M. M. Fitzgerald."),
     "IFITZMARGARETM>*": ("proven", "1911 census, Mortlestown house no. 3: Margaret M., daughter, in the household of William and Mary Anne Fitzgerald."),
     "IONEILLKATE>IMCCARTHYMARY_ON": ("probable", "The index of Kate's 1868 Youghal marriage (Ancestry record 9271952) names her parents as Edmond O'Neil and Mary McCarthy; the register image hasn't been checked."),
+    # -- The Westcourt Rices, 2 Jan 2027. Everything above Richard of Tullamaine rests on family tradition.
+    # The link from Richard to his unnamed father carries no colour: the parent is a placeholder, and placeholders are not rated. --
+    "IRICEUNK_TM>IRICEEDMOND_WX": ("tentative", "The same tradition. The 1771 will of Patrick Rice of Attateenoe names nephews Richard and Laughlin Rice beside Robert of Westcourt, so Edmond probably had sons of those names, but no record joins either to Tullamaine."),
+    "IRICEROBERT_WX>IRICEEDMOND_WX": ("probable", "Walsh (1966): the Westcourt farm 'was assigned to Robert Rice by his father Edmond Rice' in 1757. Patrick Rice's will of 1771 names Edmond as his brother and Robert as his nephew. The original deed has not been seen."),
+    "IRICEEDMUND1762>IRICEROBERT_WX": ("probable", "Robert Rice's will of 21 September 1787 names his sons, Edmund among them, and every published life of Edmund names Robert as his father. The will itself is lost; what survives is Betham's abstract."),
+    "IRICEEDMUND1762>ITIERNEYMARGARET_WX": ("probable", "Robert's will names his wife Margaret, and Walsh (1966) and Keogh (2007) both name Margaret Tierney as Edmund's mother. The will is lost and no baptism survives."),
+    "ITIERNEYMARGARET_WX>ITEARNEYJOHN_MX": ("probable", "Walsh (1966) calls Edmund's mother 'a daughter of John Tierney of Maxtown', and Shelly reports the Callan stone of John Tearney of Westcourt as the monument of Edmund's grandparents. No record names her among his children."),
+    "ITIERNEYMARGARET_WX>ITEARNEYMARGARET_MX": ("tentative", "The 1777 stone names Margaret as John's wife, and a daughter Margaret among the children buried with him. Robert Rice's wife Margaret was alive in 1787, so the two Margarets cannot both be the same woman, and nothing shows that John's wife was the mother of Edmund's mother."),
 }
 
 # ---- Review of every link, 23 Dec 2026. Each link was read against the evidence now on file:
