@@ -113,3 +113,7 @@ The parents' names match Henry Kennington and Margaret Lindon (m. 1810), parents
 - Leads: Robert and Michael Power of Ballygown (greyhounds); Lizzie Power b. c. 1895; relationship of Mary Egan, 70, on the 1911 form; Maria Stephenson as mother of John Power (trees only).
 - kate_allan428 on Ancestry shared the register images and a photograph of Margaret Power. Worth a message: probably a descendant. The photograph of Margaret went on the site on 29 Dec 2026. Michael Kennington's gravestone (Barrie) is on the site too.
 - 1889: Irish Newspaper Archives does not have the Waterford News for that year (John, 29 Dec 2026), so the 6 July 1889 item needs Newspapers.com or a library.
+
+## Richard Rice (262825755617), 2 Jan 2027 (Rice and Tierney register)
+- Nothing new to add on Ancestry: the register is about Edmund Rice's mother's family (Tearney of Maxtown), which is not Richard's line; it went into his site entry only.
+- Hints: two member trees (Geneanet index; Howard Ahern) still give Robert Rice and Margaret Tierney as his parents, b. 1769 Westcourt. Left, not accepted (their son Richard married Bridget Egan). The ThruLines 'potential father/mother' (Robert Rice, Margaret Tierney) also left unaccepted. Undecided: Wills and Administrations 1828-85, 'Richd. Rice', spouse Bridget (the Westcourt administration, as on 29 Dec).
