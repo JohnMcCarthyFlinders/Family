@@ -186,6 +186,10 @@ Richard Rice and Bridget Healy added as Catherine Rice's parents, TENTATIVE, fro
    - Searched without result: full text +Rice with Tullamaine, Tullamain, Tullymaine, Westcourt+Callan; WikiTree refuses WebFetch.
    - Forum posters 2016: djbw (descends from brother Richard and Bridget Egan), mjellis (from brother Michael).
    - Edmund Rice centre, Mount Sion, Waterford: reception@edmundrice.ie.
+   - 2 JAN 2027: John's ChatGPT register 'Rice and Tierney v6' (Edmund's grandparents) added to Richard Rice's entry (tools/research/research_rice_tearney_jan2027.py), NOT to the tree: the Tearneys are Edmund's mother's family, so not Richard's line even if the cousin tradition is true. Deed images checked on FamilySearch: 98386 (1742, image 581 of film 007906142) reads John Tearny 'Farmer' (register said tanner), witnesses Nichs Keogh, Callan blacksmith, and 'Wm. Kearny of West Court, Farmer'; 143420 (1758) is image 307 of film 008088412 (register estimated 302); Cuffe 1780 image 124 of film 008093702. Register's open 'no. 375' = Betham no. 375 (already found). Conflict: Robert's wife Margaret alive 1787, but the 1777 stone lists a dead daughter Margaret.
+   - Register PDF (pp. 25-29, deed scans) not received; captures on the site are from FamilySearch instead.
+   - Lead: 1858 administration, Johanna Rice widow late of Maxtown, to Stephen Tierney of Maxtown (FamilySearch full text 'Maxtown Kilkenny', Intestate Indexes 1858).
+   - Next on the Tearneys: Maxtown/Westcourt settlement or will naming Daniel with John, William or Margaret; the land index (film 008076911, Maxtown images 113-120) for later Tearney entries.
 
 ## Lyndons of Gurtrush (29 Dec 2026)
 Settlement of 3 April 1783, memorial 237931 (FamilySearch 3Q9M-CSJ4-7Y2J): John Lyndon (d. before 1783), widow Mary, sons Richard, Thomas, John (m. Mary Sloan). The 1767 rent of 43 pounds matches the 1802 list.
