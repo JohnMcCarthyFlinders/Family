@@ -11129,6 +11129,18 @@
      ],
      "place": "Clonagoose, Mullinahone, Tipperary, Ireland",
      "note": "Eleven cows and two horses distrained for rent by Mr Drought, receiver under the Court of Chancery; the cattle were kept in and the seizure resisted. Cork Constitution, Saturday 27 July 1850, page 2, quoting the Clonmel Chronicle of Wednesday: 'Distress for rent, and rescue'. The Chronicle's 'Friday, the 17th inst.' does not fit July 1850, when the 17th was a Wednesday; the Friday before its issue of Wednesday 24 July was the 19th."
+    },
+    {
+     "type": "RESI",
+     "label": "Residence",
+     "date": "1857",
+     "sort": [
+      1857,
+      0,
+      0
+     ],
+     "place": "Killaghy Street, Mullinahone, Tipperary, Ireland",
+     "note": "Landed Estates Court rental of 1858, lot 8: 'Thomas P. Kickham, rep. of Mr. Meagher', a house and premises of 16 perches at £5 a year, under a fee-farm grant of 20 Nov 1857 from the Rev. James Wm. Despard to John Meagher"
     }
    ],
    "media": [],
@@ -11697,6 +11709,18 @@
       22
      ],
      "place": "2 Montpelier Place, Blackrock, Dublin, Ireland"
+    },
+    {
+     "type": "BAPM",
+     "label": "Baptism",
+     "date": "5 May 1828",
+     "sort": [
+      1828,
+      5,
+      5
+     ],
+     "place": "Cashel, Tipperary, Ireland",
+     "note": "Cashel register, copied from Father Patrick Murphy's book: 'Charles of John Kickham, Cashel, & Anne Mahoney. Spons: Patrick Mahony & Anne Mahony'. Four days before the birth date of 9 May 1828 that the family gives"
     }
    ],
    "media": [],
