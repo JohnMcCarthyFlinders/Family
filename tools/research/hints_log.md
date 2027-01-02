@@ -119,3 +119,12 @@ The parents' names match Henry Kennington and Margaret Lindon (m. 1810), parents
 - Hints: two member trees (Geneanet index; Howard Ahern) still give Robert Rice and Margaret Tierney as his parents, b. 1769 Westcourt. Left, not accepted (their son Richard married Bridget Egan). The ThruLines 'potential father/mother' (Robert Rice, Margaret Tierney) also left unaccepted. Undecided: Wills and Administrations 1828-85, 'Richd. Rice', spouse Bridget (the Westcourt administration, as on 29 Dec).
 - Hints reviewed 2 Jan 2027 on the new people. Edmund Ignatius Rice has 16 (DNB, Find a Grave, Casey indexes, family-history books, member trees, seven shared photographs) and Robert 9. None accepted: the record hints would add nothing the published lives do not already give, and the member trees are unsourced ('Robert Vey Rice', parents Edmund and Anne, a Southwark burial of 1787 that belongs to another man). Ancestry now reckons Edmund a first cousin six times removed of John, which is the tradition, not proof.
 - Worth following: Ireland, Tithe Applotment Books, 'Mr Edmond Rice' at Maxtown Commons, Callan, 1827, and the member trees' birth of 1 June 1762 and marriage to Mary Elliott in January 1785.
+
+## 2 Jan 2027: John Ralph Warren (Ancestry 262822057889)
+- John sent the National Library catalogue entry for a lease of 1831, Henry Broderick to John Ralph Warren, of Old
+  Connaught, Co. Dublin (Riall Papers, MS 52,002/771, not digitised), and a scan of a deaths column of about 6 July 1844:
+  "George Frederick, second son of John Ralph Warren, Esq. of Clonekerin, Queen's County."
+- On the site: a 1831 land event, the capture ev-warren-george-frederick-1844, a bio paragraph, two records and three checks.
+- On Ancestry: a Property fact for 1831 at Old Connaught, and a Description fact of Jul 1844 for the death notice.
+- Hints: none on John Ralph Warren (checked 2 Jan 2027).
+- Open: "Clonekerin" is unmatched; George Frederick is not on the tree; the 1831 lease is in TODO_later.md for the Ireland trip.
